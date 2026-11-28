@@ -1,26 +1,31 @@
 [
 {
-"label": "google results intern",
-"url": "https://www.google.com/about/careers/applications/jobs/results/?q=intern&sort_by=date&target_level=INTERN_AND_APPRENTICE",
+"label": "google struct",
+"url": "https://www.google.com/about/careers/applications/jobs/results/?q=intern&sort_by=date",
+"grep": "(\\[\\\"95046224276529862\\\".{0,1500})"
+},
+{
+"label": "google struct2",
+"url": "https://www.google.com/about/careers/applications/jobs/results/?q=intern&sort_by=date",
+"grep": "(\\\"73308226560369350\\\".{0,1500})"
+},
+{
+"label": "google ds1 head",
+"url": "https://www.google.com/about/careers/applications/jobs/results/?q=intern&sort_by=date",
+"grep": "(AF_initDataCallback\\(\\{key: 'ds:1'.{0,400})"
+},
+{
+"label": "google ds1 tail",
+"url": "https://www.google.com/about/careers/applications/jobs/results/?q=intern&sort_by=date",
+"grep": "(.{600}\\]\\], sideChannel)"
+},
+{
+"label": "google page size",
+"url": "https://www.google.com/about/careers/applications/jobs/results/?q=intern&sort_by=date&page=3",
 "grep": "jobs/results/(\\d{6,}-[a-z0-9-]+)"
 },
 {
-"label": "google ds keys",
-"url": "https://www.google.com/about/careers/applications/jobs/results/?q=intern&sort_by=date",
-"grep": "AF_initDataCallback\\(\\{key: '(ds:\\d+)'"
-},
-{
-"label": "google titles",
-"url": "https://www.google.com/about/careers/applications/jobs/results/?q=intern&sort_by=date",
-"grep": "\\[\\\"(\\d{15,})\\\",\\\"([^\\\"]{5,120})\\\""
-},
-{
-"label": "google page2",
-"url": "https://www.google.com/about/careers/applications/jobs/results/?q=intern&sort_by=date&page=2",
-"grep": "jobs/results/(\\d{6,}-[a-z0-9-]+)"
-},
-{
-"label": "apple search",
+"label": "apple first",
 "url": "https://jobs.apple.com/api/v1/search",
 "data": {
 "query": "intern",
@@ -36,99 +41,47 @@
 "longDate": "MMMM D, YYYY",
 "mediumDate": "MMM D, YYYY"
 }
-}
+},
+"grep": "(\\{\\\"id\\\":\\\"[^\\\"]+\\\",\\\"jobSummary\\\".{0,1400})"
 },
 {
-"label": "apple html",
-"url": "https://jobs.apple.com/en-us/search?search=intern&sort=newest&location=united-states-USA",
+"label": "apple total",
+"url": "https://jobs.apple.com/api/v1/search",
+"data": {
+"query": "intern",
+"filters": {
+"locations": [
+"postLocation-USA"
+]
+},
+"page": 1,
+"locale": "en-us",
+"sort": "newest",
+"format": {
+"longDate": "MMMM D, YYYY",
+"mediumDate": "MMM D, YYYY"
+}
+},
+"grep": "(\\\"totalRecords\\\":\\d+)"
+},
+{
+"label": "apple titles",
+"url": "https://jobs.apple.com/api/v1/search",
+"data": {
+"query": "intern",
+"filters": {
+"locations": [
+"postLocation-USA"
+]
+},
+"page": 1,
+"locale": "en-us",
+"sort": "newest",
+"format": {
+"longDate": "MMMM D, YYYY",
+"mediumDate": "MMM D, YYYY"
+}
+},
 "grep": "\\\"postingTitle\\\":\\\"([^\\\"]+)\\\""
-},
-{
-"label": "meta graphql page",
-"url": "https://www.metacareers.com/jobs/?q=intern",
-"grep": "\\\"title\\\":\\\"([^\\\"]*[Ii]ntern[^\\\"]*)\\\""
-},
-{
-"label": "tesla",
-"url": "https://www.tesla.com/cua-api/apps/careers/state",
-"headers": {
-"Accept": "application/json"
-}
-},
-{
-"label": "deepmind gh2",
-"url": "https://boards-api.greenhouse.io/v1/boards/googledeepmind/jobs"
-},
-{
-"label": "groq gh2",
-"url": "https://boards-api.greenhouse.io/v1/boards/groqinc/jobs"
-},
-{
-"label": "groq ashby",
-"url": "https://api.ashbyhq.com/posting-api/job-board/groq"
-},
-{
-"label": "groq lever",
-"url": "https://api.lever.co/v0/postings/groq?mode=json"
-},
-{
-"label": "intuit wd",
-"url": "https://intuit.wd1.myworkdayjobs.com/wday/cxs/intuit/IntuitCareers/jobs",
-"data": {
-"appliedFacets": {},
-"limit": 5,
-"offset": 0,
-"searchText": "intern"
-}
-},
-{
-"label": "netflix v2",
-"url": "https://explore.jobs.netflix.net/api/apply/v2/jobs?domain=netflix.com&query=intern&start=0&num=10&sort_by=timestamp"
-},
-{
-"label": "netflix ef pcsx",
-"url": "https://netflix.eightfold.ai/api/pcsx/search?domain=netflix.com&query=intern&location=&start=0&sort_by=timestamp"
-},
-{
-"label": "att v2",
-"url": "https://att.eightfold.ai/api/apply/v2/jobs?domain=att.com&query=intern&start=0&num=10&sort_by=timestamp"
-},
-{
-"label": "boston sci pcsx",
-"url": "https://bostonscientific.eightfold.ai/api/pcsx/search?domain=bostonscientific.com&query=intern&location=&start=0&sort_by=timestamp"
-},
-{
-"label": "eaton pcsx",
-"url": "https://eaton.eightfold.ai/api/pcsx/search?domain=eaton.com&query=intern&location=&start=0&sort_by=timestamp"
-},
-{
-"label": "ups wd",
-"url": "https://hcmportal.wd5.myworkdayjobs.com/wday/cxs/hcmportal/Search/jobs",
-"data": {
-"appliedFacets": {},
-"limit": 5,
-"offset": 0,
-"searchText": "intern"
-}
-},
-{
-"label": "verizon wd",
-"url": "https://verizon.wd12.myworkdayjobs.com/wday/cxs/verizon/verizon-careers/jobs",
-"data": {
-"appliedFacets": {},
-"limit": 5,
-"offset": 0,
-"searchText": "intern"
-}
-},
-{
-"label": "arm wd5",
-"url": "https://arm.wd3.myworkdayjobs.com/wday/cxs/arm/Careers/jobs",
-"data": {
-"appliedFacets": {},
-"limit": 5,
-"offset": 0,
-"searchText": "intern"
-}
 }
 ]
