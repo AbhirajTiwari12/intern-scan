@@ -172,14 +172,14 @@ def url_key(url):
 # Bump FILTER_VERSION whenever these change: the next run baselines postings that only now match
 # (except ones posted in the last 14 days, reported once as backfill) instead of flooding.
 FILTER_VERSION = 2
-INTERN_RE = re.compile(r"(\bintern\b|\binterns\b|internship|\bco-?op\b|\bcoops?\b|\bco-?op/|working student|\bstudent\b|summer (?:analyst|associate|engineer|scholar|program|fellow)|apprentice(?:ship)?|\btrainee\b|\bfellow(?:ship)?\b|\bextern(?:ship)?\b|\bfintern\b|\bresident\b|residency|\bundergrad(?:uate)? (?:researcher|research|program|engineer))", re.I)
+INTERN_RE = re.compile(r"(\bintern\b|\binterns\b|internship|\bco-?op\b|\bcoops?\b|\bco-?op/|working student|\bstudent\b|summer (?:analyst|associate|engineer|scholar|program|fellow)|apprentice(?:ship)?|\btrainee\b|fellowship|(?:summer|student|undergrad(?:uate)?) fellows?\b|\bextern(?:ship)?\b|\bfintern\b|residency|\bundergrad(?:uate)? (?:researcher|research|program|engineer))", re.I)
 ROLE_RE = re.compile(r"(software|\bswe\b|\bsde\b|developer|develop(?:ment)? (?:intern|co-?op|engineer)|application development|\bapp dev|programm|coding|firmware|embedded|hardware|electrical|electronic|\bece\b|\bee\b|fpga|asic|vlsi|\brtl\b|verification|validation|\bdft\b|physical design|layout|silicon|chip|semiconductor|wafer|\bfab\b|lithograph|deposition|\betch|thin film|tapeout|yield|circuit|analog|mixed.signal|digital|\bpcb\b|board design|\bsoc\b|\bic\b|robot|autonom|controls?\b|mechatronic|avionic|sensor|signal|integrity|optic|photonic|laser|quantum|\brf\b|microwave|wireless|antenna|radar|\bdsp\b|power|energy|battery|grid|machine learning|\bml\b|\bai\b|\bai/|artificial intelligence|deep learning|\bllm|\bnlp\b|generative|data|analytics|computer vision|perception|research|scientist|science|compiler|\bgpu|\bcuda|computing|computer|compute|systems?\b|infrastructure|platform|backend|back-end|frontend|front-end|full.?stack|\bweb\b|mobile|\bios\b|android|cloud|devops|\bsre\b|reliability|security|cyber|network|quant|algorithm|math|simulation|modeling|modelling|automation|technolog|technical|tech\b|\bit\b|information technology|test|product engineer|product development|r&d|vision|learning|optimiz|architect|applications|packaging|engineer|engineering)", re.I)
 STRONG_RE = re.compile(r"(software|firmware|embedded|hardware|electrical|electronic|fpga|asic|vlsi|\brtl\b|verification|silicon|chip|semiconductor|wafer|deposition|\betch|lithograph|tapeout|circuit|analog|digital|\bpcb\b|robot|autonom|mechatronic|avionic|sensor|machine learning|\bml\b|\bai\b|computer vision|perception|compiler|\bgpu|data scien|data engineer|signal|integrity|\brf\b|power electronics|controls|automation|developer|programm|computing|cyber|optic|photonic|quantum)", re.I)
 # Core technical titles: only CORE_DROP_RE removes these (e.g. "Software Engineer Intern - HR Data").
 CORE_RE = re.compile(r"(software|developer|firmware|embedded|hardware|fpga|asic|\brtl\b|machine learning|\bml\b|engineer intern|engineering intern)", re.I)
 CORE_DROP_RE = re.compile(r"(product manag|product owner|program manag|project manag|\bmba\b|ph\.?\s?d|doctoral|post.?doc)", re.I)
 # Otherwise always dropped, even with a technical word in the title.
-HARD_EXCLUDE_RE = re.compile(r"(marketing|\bsales\b|account(ing|ant)\b|\bfp&a\b|human resources|\bhr\b|people (ops|operations|partner)|\btalent (acquisition|management|intern)|recruit|\blegal\b|paralegal|counsel\b|public relations|graphic design|ux design|ui/ux|\bux\b|social media|product manag|product owner|program manag|project manag|\bmba\b|ph\.?\s?d|doctoral|post.?doc|master'?s (student|degree|candidate)? ?(only|intern)|\bms intern|nurs(e|ing)|pharmacy|pharmacist|clinical (intern|research|operations)|journalis|copywrit|investment banking|wealth management|insurance agent|actuar|underwriting|\bclaims\b|customer (success|service|support)|real estate|merchandis|\baudit|\btax\b)", re.I)
+HARD_EXCLUDE_RE = re.compile(r"(marketing|surg(ery|ical)|\bortho|physician|\bpatient|dental|veterinar|\bsales\b|account(ing|ant)\b|\bfp&a\b|human resources|\bhr\b|people (ops|operations|partner)|\btalent (acquisition|management|intern)|recruit|\blegal\b|paralegal|counsel\b|public relations|graphic design|ux design|ui/ux|\bux\b|social media|product manag|product owner|program manag|project manag|\bmba\b|ph\.?\s?d|doctoral|post.?doc|master'?s (student|degree|candidate)? ?(only|intern)|\bms intern|nurs(e|ing)|pharmacy|pharmacist|clinical (intern|research|operations)|journalis|copywrit|investment banking|wealth management|insurance agent|actuar|underwriting|\bclaims\b|customer (success|service|support)|real estate|merchandis|\baudit|\btax\b)", re.I)
 # Dropped unless the title also has a strong technical word.
 EXCLUDE_RE = re.compile(r"(financ(e|ial) (intern|analyst|analysis)|talent|communications intern|content|editor|writer|supply chain|procurement|purchasing|buyer|sourcing|operations (analyst|intern|associate)|business (analyst|development|intern|operations)|strategy|consult(ant|ing)|biolog|chemist|\bhealth\b|art intern|design intern|facilities|warehouse|retail|\bstores?\b|logistics|treasury|credit (analyst|risk)|sustainability|\besg\b|environmental|safety intern|quality (assurance )?intern|\bmarkets\b|trading analyst|economics?|policy|\bgis\b|geographic)", re.I)
 OTHER_ENG_RE = re.compile(r"(property|facilit|hvac|building|plumbing|mechanical|civil|chemical|manufacturing|industrial|structural|process engineer|materials|geotechnical|petroleum|mining|biomedical|aerospace structures|construction|field service|maintenance|\bestimat(or|ing)\b|\bmep\b|project engineer|transportation|traffic|roadway|water|wastewater|hydraulic|environmental)", re.I)
@@ -538,6 +538,7 @@ def ats_smartrecruiters(b):
     for j in d.get("content", []):
         loc = j.get("location") or {}
         yield {"title": j.get("name", ""), "location": ", ".join(x for x in [loc.get("city"), loc.get("region"), loc.get("country")] if x),
+               "country": "" if loc.get("remote") and not loc.get("country") else (loc.get("country") or ""),
                "url": f"https://jobs.smartrecruiters.com/{b['slug']}/{j.get('id')}", "posted": _iso(j.get("releasedDate")),
                "detail": ("sr", b["slug"], j.get("id")), "id": f"u:sr:{j.get('id')}"}
 
@@ -906,7 +907,8 @@ def main():
                 ok, why = False, "grad only"
         if not ok:
             continue
-        if not is_us(it.get("location", "")):
+        cc = (it.get("country") or "").strip().upper()
+        if cc and cc not in ("US", "USA", "UNITED STATES", "UNITED STATES OF AMERICA") or not is_us(it.get("location", "")):
             continue
         rc = reg.lookup(company)
         if rc:
