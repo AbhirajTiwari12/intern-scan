@@ -1,10 +1,11 @@
 {
- "generated_utc": "2026-11-28T19:07:40Z",
+ "generated_utc": "2026-11-28T19:17:51Z",
  "window_hours": 72,
+ "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-11-28T19:03:13Z",
-  "elapsed_s": 266.6,
-  "new_count": 0,
+  "run_utc": "2026-11-28T19:13:21Z",
+  "elapsed_s": 269.8,
+  "new_count": 3,
   "errors": 67,
   "blocked_families": [],
   "skipped_out_of_time": 0,
@@ -658,7 +659,11 @@
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": true
+   "dc_area": true,
+   "published_utc": "2026-11-28T18:32Z",
+   "due_hour_utc": "2026-11-28T19:00Z",
+   "due_half_hour_utc": "2026-11-28T19:00Z",
+   "send_slot_utc": "2026-11-28T19:00Z"
   },
   {
    "company": "GGP",
@@ -681,7 +686,11 @@
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T18:32Z",
+   "due_hour_utc": "2026-11-28T19:00Z",
+   "due_half_hour_utc": "2026-11-28T19:00Z",
+   "send_slot_utc": "2026-11-28T19:00Z"
   },
   {
    "company": "MechSpire",
@@ -704,7 +713,11 @@
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T18:32Z",
+   "due_hour_utc": "2026-11-28T19:00Z",
+   "due_half_hour_utc": "2026-11-28T19:00Z",
+   "send_slot_utc": "2026-11-28T19:00Z"
   },
   {
    "company": "Grande Cheese Company",
@@ -727,7 +740,11 @@
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T18:32Z",
+   "due_hour_utc": "2026-11-28T19:00Z",
+   "due_half_hour_utc": "2026-11-28T19:00Z",
+   "send_slot_utc": "2026-11-28T19:00Z"
   },
   {
    "company": "Sensata",
@@ -750,7 +767,11 @@
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T18:32Z",
+   "due_hour_utc": "2026-11-28T19:00Z",
+   "due_half_hour_utc": "2026-11-28T19:00Z",
+   "send_slot_utc": "2026-11-28T19:00Z"
   },
   {
    "company": "Burns & McDonnell",
@@ -773,7 +794,11 @@
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T18:32Z",
+   "due_hour_utc": "2026-11-28T19:00Z",
+   "due_half_hour_utc": "2026-11-28T19:00Z",
+   "send_slot_utc": "2026-11-28T19:00Z"
   },
   {
    "company": "York Space Systems",
@@ -796,7 +821,11 @@
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T18:32Z",
+   "due_hour_utc": "2026-11-28T19:00Z",
+   "due_half_hour_utc": "2026-11-28T19:00Z",
+   "send_slot_utc": "2026-11-28T19:00Z"
   },
   {
    "company": "Burns & McDonnell",
@@ -819,7 +848,11 @@
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T18:32Z",
+   "due_hour_utc": "2026-11-28T19:00Z",
+   "due_half_hour_utc": "2026-11-28T19:00Z",
+   "send_slot_utc": "2026-11-28T19:00Z"
   },
   {
    "company": "Veltrana Group",
@@ -842,7 +875,11 @@
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T18:32Z",
+   "due_hour_utc": "2026-11-28T19:00Z",
+   "due_half_hour_utc": "2026-11-28T19:00Z",
+   "send_slot_utc": "2026-11-28T19:00Z"
   },
   {
    "company": "Burns & McDonnell",
@@ -865,7 +902,11 @@
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T18:32Z",
+   "due_hour_utc": "2026-11-28T19:00Z",
+   "due_half_hour_utc": "2026-11-28T19:00Z",
+   "send_slot_utc": "2026-11-28T19:00Z"
   },
   {
    "company": "Nikkiso Clean Energy &amp; Industrial Gases",
@@ -888,7 +929,11 @@
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T18:32Z",
+   "due_hour_utc": "2026-11-28T19:00Z",
+   "due_half_hour_utc": "2026-11-28T19:00Z",
+   "send_slot_utc": "2026-11-28T19:00Z"
   },
   {
    "company": "York Space Systems",
@@ -911,7 +956,11 @@
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T18:32Z",
+   "due_hour_utc": "2026-11-28T19:00Z",
+   "due_half_hour_utc": "2026-11-28T19:00Z",
+   "send_slot_utc": "2026-11-28T19:00Z"
   },
   {
    "company": "Trex Company",
@@ -934,7 +983,11 @@
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": true
+   "dc_area": true,
+   "published_utc": "2026-11-28T18:32Z",
+   "due_hour_utc": "2026-11-28T19:00Z",
+   "due_half_hour_utc": "2026-11-28T19:00Z",
+   "send_slot_utc": "2026-11-28T19:00Z"
   },
   {
    "company": "Trex Company",
@@ -957,7 +1010,11 @@
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": true
+   "dc_area": true,
+   "published_utc": "2026-11-28T18:32Z",
+   "due_hour_utc": "2026-11-28T19:00Z",
+   "due_half_hour_utc": "2026-11-28T19:00Z",
+   "send_slot_utc": "2026-11-28T19:00Z"
   },
   {
    "company": "Sedaro",
@@ -980,7 +1037,11 @@
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": true
+   "dc_area": true,
+   "published_utc": "2026-11-28T18:02Z",
+   "due_hour_utc": "2026-11-28T19:00Z",
+   "due_half_hour_utc": "2026-11-28T18:30Z",
+   "send_slot_utc": "2026-11-28T19:00Z"
   },
   {
    "company": "NielsenIQ",
@@ -1003,7 +1064,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T18:02Z",
+   "due_hour_utc": "2026-11-28T19:00Z",
+   "due_half_hour_utc": "2026-11-28T18:30Z",
+   "send_slot_utc": "2026-11-28T19:00Z"
   },
   {
    "company": "Mayo Clinic",
@@ -1026,7 +1091,11 @@
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T18:02Z",
+   "due_hour_utc": "2026-11-28T19:00Z",
+   "due_half_hour_utc": "2026-11-28T18:30Z",
+   "send_slot_utc": "2026-11-28T19:00Z"
   },
   {
    "company": "SEL",
@@ -1048,7 +1117,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T17:23Z",
+   "due_hour_utc": "2026-11-28T18:00Z",
+   "due_half_hour_utc": "2026-11-28T17:30Z",
+   "send_slot_utc": "2026-11-28T18:00Z"
   },
   {
    "company": "SEL",
@@ -1070,7 +1143,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T17:23Z",
+   "due_hour_utc": "2026-11-28T18:00Z",
+   "due_half_hour_utc": "2026-11-28T17:30Z",
+   "send_slot_utc": "2026-11-28T18:00Z"
   },
   {
    "company": "Techtronic Industries (TTI)",
@@ -1092,7 +1169,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T17:23Z",
+   "due_hour_utc": "2026-11-28T18:00Z",
+   "due_half_hour_utc": "2026-11-28T17:30Z",
+   "send_slot_utc": "2026-11-28T18:00Z"
   },
   {
    "company": "Smith+Nephew",
@@ -1114,7 +1195,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T17:23Z",
+   "due_hour_utc": "2026-11-28T18:00Z",
+   "due_half_hour_utc": "2026-11-28T17:30Z",
+   "send_slot_utc": "2026-11-28T18:00Z"
   },
   {
    "company": "Amazon",
@@ -1136,7 +1221,11 @@
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T17:21Z",
+   "due_hour_utc": "2026-11-28T18:00Z",
+   "due_half_hour_utc": "2026-11-28T17:30Z",
+   "send_slot_utc": "2026-11-28T17:30Z"
   },
   {
    "company": "IBM",
@@ -1158,7 +1247,11 @@
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T17:21Z",
+   "due_hour_utc": "2026-11-28T18:00Z",
+   "due_half_hour_utc": "2026-11-28T17:30Z",
+   "send_slot_utc": "2026-11-28T18:00Z"
   },
   {
    "company": "Blue Ventis",
@@ -1180,7 +1273,11 @@
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T17:21Z",
+   "due_hour_utc": "2026-11-28T18:00Z",
+   "due_half_hour_utc": "2026-11-28T17:30Z",
+   "send_slot_utc": "2026-11-28T18:00Z"
   },
   {
    "company": "Genuine Parts Company",
@@ -1202,7 +1299,11 @@
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T17:21Z",
+   "due_hour_utc": "2026-11-28T18:00Z",
+   "due_half_hour_utc": "2026-11-28T17:30Z",
+   "send_slot_utc": "2026-11-28T18:00Z"
   },
   {
    "company": "Genuine Parts Company",
@@ -1224,7 +1325,11 @@
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T17:21Z",
+   "due_hour_utc": "2026-11-28T18:00Z",
+   "due_half_hour_utc": "2026-11-28T17:30Z",
+   "send_slot_utc": "2026-11-28T18:00Z"
   },
   {
    "company": "Hidden Level",
@@ -1246,7 +1351,11 @@
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T17:21Z",
+   "due_hour_utc": "2026-11-28T18:00Z",
+   "due_half_hour_utc": "2026-11-28T17:30Z",
+   "send_slot_utc": "2026-11-28T18:00Z"
   },
   {
    "company": "MedPro Group",
@@ -1268,7 +1377,11 @@
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T17:21Z",
+   "due_hour_utc": "2026-11-28T18:00Z",
+   "due_half_hour_utc": "2026-11-28T17:30Z",
+   "send_slot_utc": "2026-11-28T18:00Z"
   },
   {
    "company": "Hays Electrical Services",
@@ -1290,7 +1403,11 @@
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T17:21Z",
+   "due_hour_utc": "2026-11-28T18:00Z",
+   "due_half_hour_utc": "2026-11-28T17:30Z",
+   "send_slot_utc": "2026-11-28T18:00Z"
   },
   {
    "company": "Shure",
@@ -1312,7 +1429,11 @@
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T17:21Z",
+   "due_hour_utc": "2026-11-28T18:00Z",
+   "due_half_hour_utc": "2026-11-28T17:30Z",
+   "send_slot_utc": "2026-11-28T18:00Z"
   },
   {
    "company": "Shure",
@@ -1334,7 +1455,11 @@
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T17:21Z",
+   "due_hour_utc": "2026-11-28T18:00Z",
+   "due_half_hour_utc": "2026-11-28T17:30Z",
+   "send_slot_utc": "2026-11-28T18:00Z"
   },
   {
    "company": "Bluecrest Partners",
@@ -1356,7 +1481,11 @@
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T17:21Z",
+   "due_hour_utc": "2026-11-28T18:00Z",
+   "due_half_hour_utc": "2026-11-28T17:30Z",
+   "send_slot_utc": "2026-11-28T18:00Z"
   },
   {
    "company": "Arcadis",
@@ -1378,7 +1507,11 @@
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T17:21Z",
+   "due_hour_utc": "2026-11-28T18:00Z",
+   "due_half_hour_utc": "2026-11-28T17:30Z",
+   "send_slot_utc": "2026-11-28T18:00Z"
   },
   {
    "company": "Schaeffler",
@@ -1400,7 +1533,11 @@
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T17:21Z",
+   "due_hour_utc": "2026-11-28T18:00Z",
+   "due_half_hour_utc": "2026-11-28T17:30Z",
+   "send_slot_utc": "2026-11-28T18:00Z"
   },
   {
    "company": "Hubbell Incorporated",
@@ -1422,7 +1559,11 @@
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T17:21Z",
+   "due_hour_utc": "2026-11-28T18:00Z",
+   "due_half_hour_utc": "2026-11-28T17:30Z",
+   "send_slot_utc": "2026-11-28T18:00Z"
   },
   {
    "company": "Arcadis",
@@ -1444,7 +1585,11 @@
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T17:21Z",
+   "due_hour_utc": "2026-11-28T18:00Z",
+   "due_half_hour_utc": "2026-11-28T17:30Z",
+   "send_slot_utc": "2026-11-28T18:00Z"
   },
   {
    "company": "Mott MacDonald",
@@ -1466,7 +1611,11 @@
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": true
+   "dc_area": true,
+   "published_utc": "2026-11-28T17:21Z",
+   "due_hour_utc": "2026-11-28T18:00Z",
+   "due_half_hour_utc": "2026-11-28T17:30Z",
+   "send_slot_utc": "2026-11-28T18:00Z"
   },
   {
    "company": "REDLattice, Inc.",
@@ -1488,7 +1637,11 @@
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": true
+   "dc_area": true,
+   "published_utc": "2026-11-28T17:21Z",
+   "due_hour_utc": "2026-11-28T18:00Z",
+   "due_half_hour_utc": "2026-11-28T17:30Z",
+   "send_slot_utc": "2026-11-28T18:00Z"
   },
   {
    "company": "Valorantum",
@@ -1510,7 +1663,11 @@
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T17:21Z",
+   "due_hour_utc": "2026-11-28T18:00Z",
+   "due_half_hour_utc": "2026-11-28T17:30Z",
+   "send_slot_utc": "2026-11-28T18:00Z"
   },
   {
    "company": "WSP in the U.S.",
@@ -1532,7 +1689,11 @@
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T17:21Z",
+   "due_hour_utc": "2026-11-28T18:00Z",
+   "due_half_hour_utc": "2026-11-28T17:30Z",
+   "send_slot_utc": "2026-11-28T18:00Z"
   },
   {
    "company": "Packsize",
@@ -1554,7 +1715,11 @@
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T17:21Z",
+   "due_hour_utc": "2026-11-28T18:00Z",
+   "due_half_hour_utc": "2026-11-28T17:30Z",
+   "send_slot_utc": "2026-11-28T18:00Z"
   },
   {
    "company": "ProAmpac",
@@ -1576,7 +1741,11 @@
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T17:21Z",
+   "due_hour_utc": "2026-11-28T18:00Z",
+   "due_half_hour_utc": "2026-11-28T17:30Z",
+   "send_slot_utc": "2026-11-28T18:00Z"
   },
   {
    "company": "Cemex US",
@@ -1598,7 +1767,11 @@
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T17:21Z",
+   "due_hour_utc": "2026-11-28T18:00Z",
+   "due_half_hour_utc": "2026-11-28T17:30Z",
+   "send_slot_utc": "2026-11-28T18:00Z"
   },
   {
    "company": "Cemex US",
@@ -1620,7 +1793,11 @@
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T17:21Z",
+   "due_hour_utc": "2026-11-28T18:00Z",
+   "due_half_hour_utc": "2026-11-28T17:30Z",
+   "send_slot_utc": "2026-11-28T18:00Z"
   },
   {
    "company": "AES",
@@ -1642,11 +1819,96 @@
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T08:23Z",
+   "due_hour_utc": "2026-11-28T09:00Z",
+   "due_half_hour_utc": "2026-11-28T08:30Z",
+   "send_slot_utc": "2026-11-28T09:00Z"
   }
  ],
- "backfill_count": 248,
+ "backfill_count": 251,
  "backfill": [
+  {
+   "company": "Accenture",
+   "title": "Digital Engineering Internship",
+   "location": "",
+   "tier": "C-",
+   "group": "2",
+   "crucial": false,
+   "group_label": "Group 2 (C- tier)",
+   "pursuing": false,
+   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Amsterdam/Supply-Chain---Engineering-Internship_R00327505",
+   "posted_utc": "2026-10-29T19:13Z",
+   "posted_hours_ago": 720.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-11-28T19:13Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
+  },
+  {
+   "company": "Accenture",
+   "title": "Digital transformation intern",
+   "location": "",
+   "tier": "C-",
+   "group": "2",
+   "crucial": false,
+   "group_label": "Group 2 (C- tier)",
+   "pursuing": false,
+   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Milano/Digital-transformation-intern_R00354466",
+   "posted_utc": "2026-10-29T19:13Z",
+   "posted_hours_ago": 720.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-11-28T19:13Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
+  },
+  {
+   "company": "Accenture",
+   "title": "Intellera Public Service Local - Digital Transformation Intern",
+   "location": "",
+   "tier": "C-",
+   "group": "2",
+   "crucial": false,
+   "group_label": "Group 2 (C- tier)",
+   "pursuing": false,
+   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Milano-Via-Gaetano-de-Castillia-23/Intellera---Candidatura-Assessment-Day_R00333132",
+   "posted_utc": "2026-11-05T19:13Z",
+   "posted_hours_ago": 552.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-11-28T19:13Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
+  },
   {
    "company": "Seven Research",
    "title": "Seven Research Spring Camp - Undergrad Student",
@@ -1668,7 +1930,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Western Aircraft",
@@ -1691,7 +1957,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Oceanus Marine Technologies",
@@ -1714,7 +1984,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "NewsBreak",
@@ -1737,7 +2011,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Voloridge",
@@ -1760,7 +2038,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Quadrillion",
@@ -1783,7 +2065,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Waggoner Financial",
@@ -1806,7 +2092,11 @@
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Vendelux",
@@ -1829,7 +2119,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Reply",
@@ -1852,7 +2146,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Syngenta Group",
@@ -1875,7 +2173,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Winsupply",
@@ -1898,7 +2200,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "National Information Solutions Cooperative",
@@ -1921,7 +2227,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "National Information Solutions Cooperative",
@@ -1944,7 +2254,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "WebFX",
@@ -1967,7 +2281,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "WebFX",
@@ -1990,7 +2308,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Syngenta Group",
@@ -2013,7 +2335,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "National Life",
@@ -2036,7 +2362,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Stand Together",
@@ -2059,7 +2389,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": true
+   "dc_area": true,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "New York ISO",
@@ -2082,7 +2416,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "New York ISO",
@@ -2105,7 +2443,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "New York ISO",
@@ -2128,7 +2470,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Winsupply",
@@ -2151,7 +2497,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Stand Together",
@@ -2174,7 +2524,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": true
+   "dc_area": true,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "SharkNinja",
@@ -2197,7 +2551,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "SharkNinja",
@@ -2220,7 +2578,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Syngenta Group",
@@ -2243,7 +2605,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Stand Together",
@@ -2266,7 +2632,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": true
+   "dc_area": true,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "RF-SMART",
@@ -2289,7 +2659,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Stand Together",
@@ -2312,7 +2686,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Stand Together",
@@ -2335,7 +2713,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": true
+   "dc_area": true,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Stand Together",
@@ -2358,7 +2740,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": true
+   "dc_area": true,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Stand Together",
@@ -2381,7 +2767,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": true
+   "dc_area": true,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Stand Together",
@@ -2404,7 +2794,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": true
+   "dc_area": true,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Muon",
@@ -2427,7 +2821,11 @@
    "eligibility": "us_person",
    "eligibility_note": "licable to that information, applicant must either be (A) a U.S. person, defined as a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (green card holder), (iii) refugee unde",
    "citizen_heavy_company": false,
-   "dc_area": true
+   "dc_area": true,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Muon Space",
@@ -2450,7 +2848,11 @@
    "eligibility": "us_person",
    "eligibility_note": "licable to that information, applicant must either be (A) a U.S. person, defined as a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (green card holder), (iii) refugee unde",
    "citizen_heavy_company": false,
-   "dc_area": true
+   "dc_area": true,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Solidigm",
@@ -2473,7 +2875,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Stand Together",
@@ -2496,7 +2902,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": true
+   "dc_area": true,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Stand Together",
@@ -2519,7 +2929,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": true
+   "dc_area": true,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Profluent",
@@ -2542,7 +2956,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Stand Together",
@@ -2565,7 +2983,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": true
+   "dc_area": true,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Scout Clean Energy",
@@ -2588,7 +3010,11 @@
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Solid Power",
@@ -2611,7 +3037,11 @@
    "eligibility": "us_person",
    "eligibility_note": "Deadline: This role will be posted until a suitable candidate has been identified.&nbsp; Export Control Requirements: &nbsp; This position requires access to technology, software, and other inf",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Syngenta Group",
@@ -2634,7 +3064,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Syngenta Group",
@@ -2657,7 +3091,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Reflect Orbital",
@@ -2680,7 +3118,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Syngenta Group",
@@ -2703,7 +3145,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Seven Research",
@@ -2726,7 +3172,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Trace",
@@ -2749,7 +3199,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "The Allen Institute for AI",
@@ -2772,7 +3226,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Trace3",
@@ -2795,7 +3253,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Trace3",
@@ -2818,7 +3280,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "OpusClip",
@@ -2841,7 +3307,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Strada Education Foundation",
@@ -2864,7 +3334,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": true
+   "dc_area": true,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Strada Education Foundation",
@@ -2887,7 +3361,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "PA Consulting",
@@ -2910,7 +3388,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Stand Together",
@@ -2933,7 +3415,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "ParetoHealth",
@@ -2956,7 +3442,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Metalenz",
@@ -2979,7 +3469,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Stand Together",
@@ -3002,7 +3496,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": true
+   "dc_area": true,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "SharkNinja",
@@ -3025,7 +3523,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "SharkNinja",
@@ -3048,7 +3550,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "SharkNinja",
@@ -3071,7 +3577,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Metalenz",
@@ -3094,7 +3604,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Match Group",
@@ -3117,7 +3631,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Tinder",
@@ -3140,7 +3658,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "REGENT",
@@ -3163,7 +3685,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "SharkNinja",
@@ -3186,7 +3712,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Xcimer Energy",
@@ -3209,7 +3739,11 @@
    "eligibility": "us_person",
    "eligibility_note": "l communication. Available to work full-time onsite in Denver for all 12 weeks. Must be a U.S. citizen or national, U.S. permanent resident (current Green Card holder), or lawfully admitted in",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Xcimer Energy",
@@ -3232,7 +3766,11 @@
    "eligibility": "us_person",
    "eligibility_note": "chnical results. Available to work full-time onsite in Denver for all 12 weeks. Must be a U.S. citizen or national, U.S. permanent resident (current Green Card holder), or lawfully admitted in",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Marathon Fusion",
@@ -3255,7 +3793,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Pacific Fusion",
@@ -3278,7 +3820,11 @@
    "eligibility": "us_person",
    "eligibility_note": "is provided only to individuals who are classified as 'U.S. Persons.'This status includes U.S. citizens, U.S. nationals, lawful permanent residents (green card holders), and asylees and refuge",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Mom's Meals",
@@ -3301,7 +3847,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "The Allen Institute for AI",
@@ -3324,7 +3874,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Red Bull",
@@ -3347,7 +3901,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Medpace",
@@ -3370,7 +3928,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Medpace",
@@ -3393,7 +3955,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Post Holdings",
@@ -3416,7 +3982,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Tradeweb",
@@ -3439,7 +4009,11 @@
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "TRC Companies",
@@ -3462,7 +4036,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "TRC Companies",
@@ -3485,7 +4063,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "TRC Companies",
@@ -3508,7 +4090,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Michelin",
@@ -3531,7 +4117,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Nissan",
@@ -3554,7 +4144,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Nissan",
@@ -3577,7 +4171,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Nissan",
@@ -3600,7 +4198,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Nissan",
@@ -3623,7 +4225,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Nissan",
@@ -3646,7 +4252,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Nissan",
@@ -3669,7 +4279,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Nissan",
@@ -3692,7 +4306,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Nissan",
@@ -3715,7 +4333,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Nissan",
@@ -3738,7 +4360,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Nissan",
@@ -3761,7 +4387,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Nissan",
@@ -3784,7 +4414,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Nissan",
@@ -3807,7 +4441,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Nissan",
@@ -3830,7 +4468,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Nissan",
@@ -3853,7 +4495,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Nissan",
@@ -3876,7 +4522,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Nissan",
@@ -3899,7 +4549,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Prysmian Cables & Systems",
@@ -3922,7 +4576,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Roche",
@@ -3945,7 +4603,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Werner Enterprises",
@@ -3968,7 +4630,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Werner Enterprises",
@@ -3991,7 +4657,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Roche",
@@ -4014,7 +4684,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Roche",
@@ -4037,7 +4711,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Roche",
@@ -4060,7 +4738,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Roche",
@@ -4083,7 +4765,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Medpace",
@@ -4106,7 +4792,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "M&G",
@@ -4129,7 +4819,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Roche",
@@ -4152,7 +4846,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Multimatic",
@@ -4175,7 +4873,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Roche",
@@ -4198,7 +4900,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Roche",
@@ -4221,7 +4927,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Roche",
@@ -4244,7 +4954,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Sanofi",
@@ -4267,7 +4981,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Michelin",
@@ -4290,7 +5008,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Sanofi",
@@ -4313,7 +5035,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Takeda",
@@ -4336,7 +5062,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Takeda",
@@ -4359,7 +5089,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Sanofi",
@@ -4382,7 +5116,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Sanofi",
@@ -4405,7 +5143,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Sanofi",
@@ -4428,7 +5170,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Stantec",
@@ -4451,7 +5197,11 @@
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Takeda",
@@ -4474,7 +5224,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Takeda",
@@ -4497,7 +5251,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Takeda",
@@ -4520,7 +5278,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Post Holdings",
@@ -4543,7 +5305,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Roche",
@@ -4566,7 +5332,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Sanofi",
@@ -4589,7 +5359,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Vishay Intertechnology",
@@ -4612,7 +5386,11 @@
    "eligibility": "us_person",
    "eligibility_note": "ify as \u201cU.S. Persons\u201d as defined by 22 C.F.R. \u00a7120.15 is required. \u201cU.S. Person\u201d includes U.S. Citizen, lawful permanent resident, refugee, or asylee.\u201d It is the policy of Vishay to provide eq",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Mayo Clinic",
@@ -4635,7 +5413,11 @@
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Mayo Clinic",
@@ -4658,7 +5440,11 @@
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Roche",
@@ -4681,7 +5467,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Roche",
@@ -4704,7 +5494,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Dick's Sporting Goods",
@@ -4726,7 +5520,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Entegris",
@@ -4748,7 +5546,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Equinix",
@@ -4770,7 +5572,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Flex",
@@ -4792,7 +5598,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Flex",
@@ -4814,7 +5624,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Flextronics International",
@@ -4836,7 +5650,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Flextronics International",
@@ -4858,7 +5676,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Highmark Health",
@@ -4880,7 +5702,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Highmark Health",
@@ -4902,7 +5728,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Hitachi",
@@ -4924,7 +5754,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Hitachi",
@@ -4946,7 +5780,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Hitachi Energy",
@@ -4968,7 +5806,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Hitachi Energy",
@@ -4990,7 +5832,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Ingredion",
@@ -5012,7 +5858,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Ingredion",
@@ -5034,7 +5884,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Ingredion",
@@ -5056,7 +5910,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Insulet",
@@ -5078,7 +5936,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "iRhythm",
@@ -5100,7 +5962,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "iRhythm",
@@ -5122,7 +5988,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Ketjen",
@@ -5144,7 +6014,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Lumentum",
@@ -5166,7 +6040,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Midland States Bank",
@@ -5188,7 +6066,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Midland States Bank",
@@ -5210,7 +6092,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "National Laboratory of the Rockies",
@@ -5232,7 +6118,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "National Laboratory of the Rockies",
@@ -5254,7 +6144,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "National Laboratory of the Rockies",
@@ -5276,7 +6170,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "NCR Atleos",
@@ -5298,7 +6196,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "NCR Atleos",
@@ -5320,7 +6222,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Novanta",
@@ -5342,7 +6248,11 @@
    "eligibility": "us_person",
    "eligibility_note": "d communication skills. Due to ITAR compliance, this position requires candidates to be a US citizen or green card holder Must have dependable transportation. GPA of 3.5+ Management Prefers",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "nVent",
@@ -5364,7 +6274,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "nVent",
@@ -5386,7 +6300,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "ONEOK",
@@ -5408,7 +6326,11 @@
    "eligibility": "us_person",
    "eligibility_note": "n by means of the spoken word (Frequently) Hearing: Perceiving the nature of sound by the ear (Constantly) Tasting/Smelling: (Occasionally) Near Vision: Clarity of vision at 20 inches",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "ONEOK",
@@ -5430,7 +6352,11 @@
    "eligibility": "us_person",
    "eligibility_note": "n by means of the spoken word (Frequently) Hearing: Perceiving the nature of sound by the ear (Frequently) Tasting/Smelling: (Occasionally) Near Vision: Clarity of vision at 20 inches",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "ONEOK",
@@ -5452,7 +6378,11 @@
    "eligibility": "us_person",
    "eligibility_note": "n by means of the spoken word (Frequently) Hearing: Perceiving the nature of sound by the ear (Constantly) Tasting/Smelling: (Occasionally) Near Vision: Clarity of vision at 20 inches",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Plains All American Pipeline",
@@ -5474,7 +6404,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "POET",
@@ -5496,7 +6430,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Polaris",
@@ -5518,7 +6456,11 @@
    "eligibility": "us_person",
    "eligibility_note": "7. May 31 st \u2013 August 20 th , 2027. Willing and able to relocate . Must be a U.S. person (U.S. citizen, U.S. national, lawful permanent resident, asylee, or refugee) and not require sponsorshi",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Regal Rexnord",
@@ -5540,7 +6482,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Resolve Tech Solutions",
@@ -5562,7 +6508,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Solar Turbines",
@@ -5584,7 +6534,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Solar Turbines",
@@ -5606,7 +6560,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Solar Turbines",
@@ -5628,7 +6586,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Sonoco",
@@ -5650,7 +6612,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Sonoco",
@@ -5672,7 +6638,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "SWBC",
@@ -5694,7 +6664,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Swivel",
@@ -5716,7 +6690,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Tencent",
@@ -5738,7 +6716,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "The Campbell's Company",
@@ -5760,7 +6742,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "The Campbell's Company",
@@ -5782,7 +6768,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "TTM Technologies",
@@ -5804,7 +6794,11 @@
    "eligibility": "us_person",
    "eligibility_note": "understand that access to these products and related technical data is restricted to only US Citizens and US Permanent Residents; b) recognition of Foreign Person visitors by badge different",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "TTM Technologies",
@@ -5826,7 +6820,11 @@
    "eligibility": "us_person",
    "eligibility_note": "understand that access to these products and related technical data is restricted to only US Citizens and US Permanent Residents; b) recognition of Foreign Person visitors by badge different",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "TTM Technologies",
@@ -5848,7 +6846,11 @@
    "eligibility": "us_person",
    "eligibility_note": "understand that access to these products and related technical data is restricted to only US Citizens and US Permanent Residents; b) recognition of Foreign Person visitors by badge different",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "TTM Technologies",
@@ -5870,7 +6872,11 @@
    "eligibility": "us_person",
    "eligibility_note": "understand that access to these products and related technical data is restricted to only US Citizens and US Permanent Residents; b) recognition of Foreign Person visitors by badge different",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "TTM Technologies",
@@ -5892,7 +6898,11 @@
    "eligibility": "us_person",
    "eligibility_note": "understand that access to these products and related technical data is restricted to only US Citizens and US Permanent Residents; b) recognition of Foreign Person visitors by badge different",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "TTM Technologies",
@@ -5914,7 +6924,11 @@
    "eligibility": "us_person",
    "eligibility_note": "understand that access to these products and related technical data is restricted to only US Citizens and US Permanent Residents; b) recognition of Foreign Person visitors by badge different",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Vermeer",
@@ -5936,7 +6950,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Vermeer",
@@ -5958,7 +6976,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Jain Global",
@@ -5980,7 +7002,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Jain Global",
@@ -6002,7 +7028,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Jain Global",
@@ -6024,7 +7054,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Jainglobal",
@@ -6046,7 +7080,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Jainglobal",
@@ -6068,7 +7106,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Jainglobal",
@@ -6090,7 +7132,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Fenwick & West",
@@ -6112,7 +7158,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Highmark Health",
@@ -6134,7 +7184,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Marsh",
@@ -6156,7 +7210,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Flex",
@@ -6178,7 +7236,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Flextronics International",
@@ -6200,7 +7262,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Neogen",
@@ -6222,7 +7288,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Semtech",
@@ -6244,7 +7314,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Eversource Energy",
@@ -6266,7 +7340,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Eversource Energy",
@@ -6288,7 +7366,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Lumentum",
@@ -6310,7 +7392,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "nVent",
@@ -6332,7 +7418,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Ryan",
@@ -6354,7 +7444,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Zoll",
@@ -6376,7 +7470,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "ZOLL Medical",
@@ -6398,7 +7496,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Invesco",
@@ -6420,7 +7522,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "PTC",
@@ -6442,7 +7548,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Entegris",
@@ -6464,7 +7574,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Entegris",
@@ -6486,7 +7600,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Entegris",
@@ -6508,7 +7626,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Entegris",
@@ -6530,7 +7652,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Nexstar",
@@ -6552,7 +7678,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Valmont",
@@ -6574,7 +7704,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "NCR Atleos",
@@ -6596,7 +7730,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Solar Turbines",
@@ -6618,7 +7756,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Eversource Energy",
@@ -6640,7 +7782,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Entegris",
@@ -6662,7 +7808,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Entegris",
@@ -6684,7 +7834,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Entegris",
@@ -6706,7 +7860,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Smith+Nephew",
@@ -6728,7 +7886,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "TruStage",
@@ -6750,7 +7912,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Zoetis Services",
@@ -6772,7 +7938,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Momentive",
@@ -6794,7 +7964,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Schnucks",
@@ -6816,7 +7990,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "National Laboratory of the Rockies",
@@ -6838,7 +8016,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Nelnet",
@@ -6860,7 +8042,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "STV",
@@ -6882,7 +8068,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "STV",
@@ -6904,7 +8094,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "STV",
@@ -6926,7 +8120,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "STV",
@@ -6948,7 +8146,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "STV",
@@ -6970,7 +8172,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "STV",
@@ -6992,7 +8198,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Entegris",
@@ -7014,7 +8224,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "STV",
@@ -7036,7 +8250,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "STV",
@@ -7058,7 +8276,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "University of Texas at Austin",
@@ -7080,7 +8302,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Xcel Energy",
@@ -7102,7 +8328,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Semtech",
@@ -7124,7 +8354,11 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Leidos",
@@ -7146,7 +8380,11 @@
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": true,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Campbell Soup Company",
@@ -7168,7 +8406,11 @@
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Campbell Soup Company",
@@ -7190,7 +8432,11 @@
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Campbell Soup Company",
@@ -7212,7 +8458,11 @@
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   },
   {
    "company": "Campbell Soup Company",
@@ -7234,7 +8484,11 @@
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:17Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T19:30Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
   }
  ]
 }
