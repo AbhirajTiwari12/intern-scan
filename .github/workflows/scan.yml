@@ -58,8 +58,7 @@ jobs:
             git add seen.json firstseen.json board_state.json sources_seen.json
           fi
           git commit -m "scan $(date -u +%FT%TZ)" || exit 0
-          git pull --rebase -X theirs || true
-          git push
+          for i in 1 2 3; do git pull --rebase --autostash -X theirs && git push && break; sleep 3; done
       # GitHub's cron often fires late or skips runs, so each run also queues the next one
       # about 10 minutes after it started. Disable the workflow in the Actions tab to stop both.
       - name: Queue next run

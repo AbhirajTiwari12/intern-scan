@@ -1,13 +1,178 @@
 [
 {
-"label": "google rec",
-"url": "https://www.google.com/about/careers/applications/jobs/results/?q=intern&sort_by=date",
-"grep": "(\\[\\\"73308226560369350\\\".{0,9000})",
-"skel": 5000
+"label": "nvidia intern",
+"url": "https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs",
+"data": {
+"appliedFacets": {},
+"limit": 20,
+"offset": 0,
+"searchText": "intern"
+},
+"grep": "(\\\"total\\\":\\d+|\\\"title\\\":\\\"[^\\\"]+\\\")"
 },
 {
-"label": "google count",
-"url": "https://www.google.com/about/careers/applications/jobs/results/?q=intern&sort_by=date",
-"grep": "(\\]\\]\\],(\\d+),(\\d+)[^\\]]{0,40})"
+"label": "nvidia internship",
+"url": "https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs",
+"data": {
+"appliedFacets": {},
+"limit": 20,
+"offset": 0,
+"searchText": "internship"
+},
+"grep": "(\\\"total\\\":\\d+|\\\"title\\\":\\\"[^\\\"]+\\\")"
+},
+{
+"label": "nvidia interns",
+"url": "https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs",
+"data": {
+"appliedFacets": {},
+"limit": 20,
+"offset": 0,
+"searchText": "interns"
+},
+"grep": "(\\\"total\\\":\\d+|\\\"title\\\":\\\"[^\\\"]+\\\")"
+},
+{
+"label": "nvidia co-op",
+"url": "https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs",
+"data": {
+"appliedFacets": {},
+"limit": 20,
+"offset": 0,
+"searchText": "co-op"
+},
+"grep": "(\\\"total\\\":\\d+|\\\"title\\\":\\\"[^\\\"]+\\\")"
+},
+{
+"label": "leidos intern",
+"url": "https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs",
+"data": {
+"appliedFacets": {},
+"limit": 20,
+"offset": 0,
+"searchText": "intern"
+},
+"grep": "(\\\"total\\\":\\d+|\\\"title\\\":\\\"[^\\\"]+\\\")"
+},
+{
+"label": "leidos internship",
+"url": "https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs",
+"data": {
+"appliedFacets": {},
+"limit": 20,
+"offset": 0,
+"searchText": "internship"
+},
+"grep": "(\\\"total\\\":\\d+|\\\"title\\\":\\\"[^\\\"]+\\\")"
+},
+{
+"label": "leidos interns",
+"url": "https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs",
+"data": {
+"appliedFacets": {},
+"limit": 20,
+"offset": 0,
+"searchText": "interns"
+},
+"grep": "(\\\"total\\\":\\d+|\\\"title\\\":\\\"[^\\\"]+\\\")"
+},
+{
+"label": "leidos co-op",
+"url": "https://leidos.wd5.myworkdayjobs.com/wday/cxs/leidos/External/jobs",
+"data": {
+"appliedFacets": {},
+"limit": 20,
+"offset": 0,
+"searchText": "co-op"
+},
+"grep": "(\\\"total\\\":\\d+|\\\"title\\\":\\\"[^\\\"]+\\\")"
+},
+{
+"label": "ngc intern",
+"url": "https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs",
+"data": {
+"appliedFacets": {},
+"limit": 20,
+"offset": 0,
+"searchText": "intern"
+},
+"grep": "(\\\"total\\\":\\d+|\\\"title\\\":\\\"[^\\\"]+\\\")"
+},
+{
+"label": "ngc internship",
+"url": "https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs",
+"data": {
+"appliedFacets": {},
+"limit": 20,
+"offset": 0,
+"searchText": "internship"
+},
+"grep": "(\\\"total\\\":\\d+|\\\"title\\\":\\\"[^\\\"]+\\\")"
+},
+{
+"label": "ngc interns",
+"url": "https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs",
+"data": {
+"appliedFacets": {},
+"limit": 20,
+"offset": 0,
+"searchText": "interns"
+},
+"grep": "(\\\"total\\\":\\d+|\\\"title\\\":\\\"[^\\\"]+\\\")"
+},
+{
+"label": "ngc co-op",
+"url": "https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs",
+"data": {
+"appliedFacets": {},
+"limit": 20,
+"offset": 0,
+"searchText": "co-op"
+},
+"grep": "(\\\"total\\\":\\d+|\\\"title\\\":\\\"[^\\\"]+\\\")"
+},
+{
+"label": "verizon intern",
+"url": "https://verizon.wd12.myworkdayjobs.com/wday/cxs/verizon/verizon-careers/jobs",
+"data": {
+"appliedFacets": {},
+"limit": 20,
+"offset": 0,
+"searchText": "intern"
+},
+"grep": "(\\\"total\\\":\\d+|\\\"title\\\":\\\"[^\\\"]+\\\")"
+},
+{
+"label": "verizon internship",
+"url": "https://verizon.wd12.myworkdayjobs.com/wday/cxs/verizon/verizon-careers/jobs",
+"data": {
+"appliedFacets": {},
+"limit": 20,
+"offset": 0,
+"searchText": "internship"
+},
+"grep": "(\\\"total\\\":\\d+|\\\"title\\\":\\\"[^\\\"]+\\\")"
+},
+{
+"label": "verizon interns",
+"url": "https://verizon.wd12.myworkdayjobs.com/wday/cxs/verizon/verizon-careers/jobs",
+"data": {
+"appliedFacets": {},
+"limit": 20,
+"offset": 0,
+"searchText": "interns"
+},
+"grep": "(\\\"total\\\":\\d+|\\\"title\\\":\\\"[^\\\"]+\\\")"
+},
+{
+"label": "verizon co-op",
+"url": "https://verizon.wd12.myworkdayjobs.com/wday/cxs/verizon/verizon-careers/jobs",
+"data": {
+"appliedFacets": {},
+"limit": 20,
+"offset": 0,
+"searchText": "co-op"
+},
+"grep": "(\\\"total\\\":\\d+|\\\"title\\\":\\\"[^\\\"]+\\\")"
 }
 ]
