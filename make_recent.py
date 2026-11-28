@@ -34,6 +34,12 @@ os.replace(LOG + ".tmp", LOG)
 
 recent = [r for r in keep if not r.get("skip_reason") and now - ts(r.get("first_seen_utc", "")) < 72 * 3600]
 recent.sort(key=lambda r: r.get("first_seen_utc", ""), reverse=True)
+
+def is_backfill(r):
+    # older postings the scanner only just started seeing (new board, looser filter): digest, not alert
+    return bool(r.get("backfill")) or (r.get("posted_hours_ago") or 0) > 48
+fresh = [r for r in recent if not is_backfill(r)]
+backfill = [r for r in recent if is_backfill(r)]
 last = {}
 try:
     lt = json.load(open(LATEST))
@@ -66,11 +72,28 @@ try:
             ok_t, err_t = st.get("ok") or 0, st.get("err_t") or 0
             health.append({"company": c["name"], "ats": b.get("ats"), "ok": bool(ok_t) and ok_t >= err_t,
                            "postings": st.get("n"), "err": "" if ok_t >= err_t else (st.get("err") or "never fetched")[-120:]})
+    # every board, compact, no timestamps (so the committed file only changes when a status flips)
+    allb = []
+    for c in reg["companies"]:
+        if not c.get("scan", True):
+            continue
+        for b in c.get("boards", []):
+            if b.get("disabled"):
+                continue
+            bk = b.get("key") or json.dumps({k: v for k, v in b.items() if k in ("ats", "slug", "host", "tenant", "site")}, sort_keys=True)
+            st = bs.get(bk, {})
+            ok_t, err_t = st.get("ok") or 0, st.get("err_t") or 0
+            ok = bool(ok_t) and ok_t >= err_t
+            allb.append([c["name"], c.get("tier") or "", b.get("ats"), b.get("slug") or b.get("host") or "", 1 if ok else 0,
+                         st.get("n") if ok else (st.get("err") or "never fetched").split(": ", 1)[-1][-80:]])
+    json.dump({"columns": ["company", "tier", "ats", "board", "ok", "postings_or_error"], "boards": allb},
+              open(os.path.join(HERE, "board_health.json"), "w"), separators=(",", ":"))
 except Exception as e:
     health = [{"error": "health unavailable: %s" % e}]
 last["key_boards_failing"] = sorted({h["company"] for h in health if h.get("ok") is False})
 
 json.dump({"generated_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(now)), "window_hours": 72,
-           "last_run": last, "key_boards": health, "count": len(recent), "items": recent}, open(OUT, "w"), indent=1)
+           "last_run": last, "key_boards": health, "count": len(fresh), "items": fresh,
+           "backfill_count": len(backfill), "backfill": backfill}, open(OUT, "w"), indent=1)
 print(json.dumps(last))
 print(json.dumps([h for h in health if not h.get('ok')], indent=0)[:3000])

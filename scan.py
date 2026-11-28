@@ -164,22 +164,42 @@ def url_key(url):
     return None
 
 # ----------------------------------------------------------------------------- filters
-INTERN_RE = re.compile(r"\b(intern|interns|internship|internships|co-?op|coop|working student|student (?:researcher|engineer|developer|trainee)|summer (?:analyst|associate|engineer|student)|apprentice(?:ship)?|trainee)\b", re.I)
-ROLE_RE = re.compile(r"(software|\bswe\b|developer|programm|firmware|embedded|hardware|electrical|electronic|\bece\b|\bee\b|fpga|asic|vlsi|\brtl\b|verification|\bdft\b|physical design|silicon|chip|semiconductor|circuit|analog|mixed.signal|digital design|\bpcb\b|board design|robot|autonom|controls?\b|mechatronic|machine learning|\bml\b|\bai\b|artificial intelligence|deep learning|\bllm|data scien|computer vision|perception|research engineer|research scientist|compiler|\bgpu|\bcuda|systems? engineer|infrastructure|platform|backend|back-end|frontend|front-end|full.?stack|cloud|devops|\bsre\b|reliability|security engineer|cyber|quant|algorithm|signal processing|\bdsp\b|\brf\b|wireless|antenna|power electronics|power systems|test engineer|validation|product engineer|technical engineer|engineering intern|engineer intern|intern,? engineer|\bengineer\b|engineering)", re.I)
-STRONG_RE = re.compile(r"(software|firmware|embedded|hardware|electrical|electronic|fpga|asic|vlsi|\brtl\b|verification|silicon|chip|semiconductor|circuit|analog|digital|\bpcb\b|robot|autonom|machine learning|\bml\b|\bai\b|computer vision|perception|compiler|\bgpu|data scien|signal|\brf\b|power electronics|controls)", re.I)
-EXCLUDE_RE = re.compile(r"(marketing|\bsales\b|account(ing|ant)|financ(e|ial) (intern|analyst|analysis)|\bfp&a\b|human resources|\bhr\b|people (ops|operations|partner)|talent|recruit|legal|paralegal|counsel|communications|public relations|graphic|ux design|ui/ux|\bux\b|content|social media|supply chain|procurement|purchasing|buyer|sourcing|operations (analyst|intern|associate)|business (analyst|development|intern|operations)|strategy|consult(ant|ing)|audit|\btax\b|actuar|underwriting|claims|customer (success|service|support)|project manag|program manag|product manag|product owner|\bmba\b|ph\.?\s?d|doctoral|post.?doc|master'?s (student|degree|candidate)? ?(only|intern)|\bms intern|nurs|pharm|clinical|biolog|chemist|\bhealth|journalis|editor|writer|art intern|design intern|facilities|warehouse|retail|store|logistics|investment banking|wealth|insurance agent|treasury|credit (analyst|risk)|sustainability|esg|environmental|safety intern|quality (assurance )?intern|merchandis|real estate|\bmarkets\b|trading analyst)", re.I)
-OTHER_ENG_RE = re.compile(r"(property|facilit|hvac|building|plumbing|mechanical|civil|chemical|manufacturing|industrial|structural|process|materials|environmental|geotechnical|petroleum|mining|nuclear|biomedical|aerospace structures|construction|field service|maintenance|estimat|\bmep\b|project engineer)", re.I)
+# Role matching. Errs toward keeping postings: a false positive costs a glance, a miss costs an application.
+# Bump FILTER_VERSION whenever these change: the next run baselines postings that only now match
+# (except ones posted in the last 14 days, reported once as backfill) instead of flooding.
+FILTER_VERSION = 2
+INTERN_RE = re.compile(r"(\bintern\b|\binterns\b|internship|\bco-?op\b|\bcoops?\b|\bco-?op/|working student|\bstudent\b|summer (?:analyst|associate|engineer|scholar|program|fellow)|apprentice(?:ship)?|\btrainee\b|\bfellow(?:ship)?\b|\bextern(?:ship)?\b|\bfintern\b|\bresident\b|residency|\bundergrad(?:uate)? (?:researcher|research|program|engineer))", re.I)
+ROLE_RE = re.compile(r"(software|\bswe\b|\bsde\b|developer|develop(?:ment)? (?:intern|co-?op|engineer)|application development|\bapp dev|programm|coding|firmware|embedded|hardware|electrical|electronic|\bece\b|\bee\b|fpga|asic|vlsi|\brtl\b|verification|validation|\bdft\b|physical design|layout|silicon|chip|semiconductor|wafer|\bfab\b|lithograph|deposition|\betch|thin film|tapeout|yield|circuit|analog|mixed.signal|digital|\bpcb\b|board design|\bsoc\b|\bic\b|robot|autonom|controls?\b|mechatronic|avionic|sensor|signal|integrity|optic|photonic|laser|quantum|\brf\b|microwave|wireless|antenna|radar|\bdsp\b|power|energy|battery|grid|machine learning|\bml\b|\bai\b|\bai/|artificial intelligence|deep learning|\bllm|\bnlp\b|generative|data|analytics|computer vision|perception|research|scientist|science|compiler|\bgpu|\bcuda|computing|computer|compute|systems?\b|infrastructure|platform|backend|back-end|frontend|front-end|full.?stack|\bweb\b|mobile|\bios\b|android|cloud|devops|\bsre\b|reliability|security|cyber|network|quant|algorithm|math|simulation|modeling|modelling|automation|technolog|technical|tech\b|\bit\b|information technology|test|product engineer|product development|r&d|vision|learning|optimiz|architect|applications|packaging|engineer|engineering)", re.I)
+STRONG_RE = re.compile(r"(software|firmware|embedded|hardware|electrical|electronic|fpga|asic|vlsi|\brtl\b|verification|silicon|chip|semiconductor|wafer|deposition|\betch|lithograph|tapeout|circuit|analog|digital|\bpcb\b|robot|autonom|mechatronic|avionic|sensor|machine learning|\bml\b|\bai\b|computer vision|perception|compiler|\bgpu|data scien|data engineer|signal|integrity|\brf\b|power electronics|controls|automation|developer|programm|computing|cyber|optic|photonic|quantum)", re.I)
+# Core technical titles: only CORE_DROP_RE removes these (e.g. "Software Engineer Intern - HR Data").
+CORE_RE = re.compile(r"(software|developer|firmware|embedded|hardware|fpga|asic|\brtl\b|machine learning|\bml\b|engineer intern|engineering intern)", re.I)
+CORE_DROP_RE = re.compile(r"(product manag|product owner|program manag|project manag|\bmba\b|ph\.?\s?d|doctoral|post.?doc)", re.I)
+# Otherwise always dropped, even with a technical word in the title.
+HARD_EXCLUDE_RE = re.compile(r"(marketing|\bsales\b|account(ing|ant)\b|\bfp&a\b|human resources|\bhr\b|people (ops|operations|partner)|\btalent (acquisition|management|intern)|recruit|\blegal\b|paralegal|counsel\b|public relations|graphic design|ux design|ui/ux|\bux\b|social media|product manag|product owner|program manag|project manag|\bmba\b|ph\.?\s?d|doctoral|post.?doc|master'?s (student|degree|candidate)? ?(only|intern)|\bms intern|nurs(e|ing)|pharmacy|pharmacist|clinical (intern|research|operations)|journalis|copywrit|investment banking|wealth management|insurance agent|actuar|underwriting|\bclaims\b|customer (success|service|support)|real estate|merchandis|\baudit|\btax\b)", re.I)
+# Dropped unless the title also has a strong technical word.
+EXCLUDE_RE = re.compile(r"(financ(e|ial) (intern|analyst|analysis)|talent|communications intern|content|editor|writer|supply chain|procurement|purchasing|buyer|sourcing|operations (analyst|intern|associate)|business (analyst|development|intern|operations)|strategy|consult(ant|ing)|biolog|chemist|\bhealth\b|art intern|design intern|facilities|warehouse|retail|\bstores?\b|logistics|treasury|credit (analyst|risk)|sustainability|\besg\b|environmental|safety intern|quality (assurance )?intern|\bmarkets\b|trading analyst|economics?|policy|\bgis\b|geographic)", re.I)
+OTHER_ENG_RE = re.compile(r"(property|facilit|hvac|building|plumbing|mechanical|civil|chemical|manufacturing|industrial|structural|process engineer|materials|geotechnical|petroleum|mining|biomedical|aerospace structures|construction|field service|maintenance|\bestimat(or|ing)\b|\bmep\b|project engineer|transportation|traffic|roadway|water|wastewater|hydraulic|environmental)", re.I)
 OLD_TERM_RE = re.compile(r"\b(?:summer|fall|autumn|winter|spring)\s*'?(?:20)?(2[0-6])\b|\b20(?:2[0-6])\s*(?:summer|fall|winter|spring)\b", re.I)
 TERM27_RE = re.compile(r"\b(?:summer|fall|autumn|winter|spring)\s*(?:20)?27\b|\b2027\b", re.I)
 
 US_STATES = "AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY DC".split()
 US_RE = re.compile(r"(united states|\busa\b|\bu\.s\.|\bus\b|\bremote\b|,\s*(%s)\b|\b(%s)\s*,?\s*(usa|us|united states)?$|california|texas|virginia|maryland|washington|new york|massachusetts|georgia|colorado|oregon|arizona|florida|illinois|michigan|ohio|north carolina|pennsylvania|santa clara|san jose|san francisco|seattle|austin|boston|atlanta|herndon|reston|mclean|arlington|alexandria|chantilly|tysons|fairfax|bethesda|rockville|columbia|baltimore|annapolis|laurel|huntsville|denver|boulder|pittsburgh|chicago|los angeles|san diego|mountain view|sunnyvale|palo alto|redmond|hillsboro|phoenix|chandler|raleigh|durham|detroit|dallas|houston|new jersey|minneapolis|salt lake|portland|irvine|nashville|charlotte|miami|tampa|orlando|madison|ann arbor|cambridge, ma|princeton)" % ("|".join(US_STATES), "|".join(US_STATES)), re.I)
-NONUS_RE = re.compile(r"(canada|ontario|quebec|qu[eé]bec|british columbia|alberta|toronto|vancouver|montr[eé]al|ottawa|waterloo|calgary|kanata|markham|\bon\b, ?ca|united kingdom|\buk\b|england|scotland|london(?!,\s*(ky|oh|on))|cambridge, uk|edinburgh|ireland|dublin|cork|germany|munich|m[uü]nchen|berlin|stuttgart|dresden|france|paris|grenoble|netherlands|amsterdam|eindhoven|veldhoven|belgium|leuven|switzerland|z[uü]rich|geneva|basel|sweden|stockholm|norway|denmark|finland|poland|warsaw|krak[oó]w|czech|prague|hungary|budapest|romania|bucharest|iasi|spain|madrid|barcelona|portugal|lisbon|italy|milan|austria|vienna(?!,\s*va)|luxembourg|israel|tel aviv|haifa|india|bangalore|bengaluru|hyderabad|pune|chennai|noida|gurgaon|gurugram|mumbai|delhi|china|beijing|shanghai|shenzhen|hangzhou|suzhou|hong kong|taiwan|taipei|hsinchu|japan|tokyo|osaka|korea|seoul|singapore|malaysia|penang|kuala lumpur|vietnam|philippines|manila|thailand|indonesia|australia|sydney|melbourne|new zealand|mexico|guadalajara|brazil|s[aã]o paulo|argentina|chile|colombia|costa rica|uruguay|egypt|cairo|uae|dubai|abu dhabi|saudi|qatar|south africa|nigeria|kenya|turkey|istanbul|greece|serbia|ukraine|bulgaria|croatia|slovakia|estonia|latvia|lithuania|oxford(?!,\s*(ms|oh|ct|al|nc|pa|mi|ga|me|ma))|cramlington|newcastle|manchester(?!,\s*(nh|ct|ma|vt))|bristol(?!,\s*(ct|tn|va|pa|ri))|belfast|glasgow|warrington|reading, uk|guildford|bath, uk|swindon|derby, uk|stevenage|cheltenham|harlow|aberdeen)", re.I)
+NONUS_RE = re.compile(r"(frankfurt|hesse|dundee|canada|ontario|quebec|qu[eé]bec|british columbia|alberta|toronto|vancouver|montr[eé]al|ottawa|waterloo|calgary|kanata|markham|\bon\b, ?ca|united kingdom|\buk\b|england|scotland|london(?!,\s*(ky|oh|on))|cambridge, uk|edinburgh|ireland|dublin|cork|germany|munich|m[uü]nchen|berlin|stuttgart|dresden|france|paris|grenoble|netherlands|amsterdam|eindhoven|veldhoven|belgium|leuven|switzerland|z[uü]rich|geneva|basel|sweden|stockholm|norway|denmark|finland|poland|warsaw|krak[oó]w|czech|prague|hungary|budapest|romania|bucharest|iasi|spain|madrid|barcelona|portugal|lisbon|italy|milan|austria|vienna(?!,\s*va)|luxembourg|israel|tel aviv|haifa|india\b|bangalore|bengaluru|hyderabad|pune|chennai|noida|gurgaon|gurugram|mumbai|delhi|china|beijing|shanghai|shenzhen|hangzhou|suzhou|hong kong|taiwan|taipei|hsinchu|japan|tokyo|osaka|korea|seoul|singapore|malaysia|penang|kuala lumpur|vietnam|philippines|manila|thailand|indonesia|australia|sydney|melbourne|new zealand|mexico|guadalajara|brazil|s[aã]o paulo|argentina|chile|colombia|costa rica|uruguay|egypt|cairo|uae|dubai|abu dhabi|saudi|qatar|south africa|nigeria|kenya|turkey|istanbul|greece|serbia|ukraine|bulgaria|croatia|slovakia|estonia|latvia|lithuania|oxford(?!,\s*(ms|oh|ct|al|nc|pa|mi|ga|me|ma))|cramlington|newcastle|manchester(?!,\s*(nh|ct|ma|vt))|bristol(?!,\s*(ct|tn|va|pa|ri))|belfast|glasgow|warrington|reading, uk|guildford|bath, uk|swindon|derby, uk|stevenage|cheltenham|harlow|aberdeen)", re.I)
 DC_RE = re.compile(r"(,\s*(va|md|dc)\b|virginia|maryland|washington,?\s*d\.?c|district of columbia|herndon|reston|mclean|arlington|alexandria|chantilly|tysons|fairfax|vienna, va|sterling|ashburn|dulles|manassas|springfield, va|bethesda|rockville|gaithersburg|germantown|columbia, md|baltimore|annapolis|laurel|college park|silver spring|hanover, md|greenbelt|frederick)", re.I)
+
+# ISO country codes Workday and others put in locations ("DUNDEE-GBR", "TWN - Remote"); case-sensitive
+ISO_NONUS_RE = re.compile(r"(?<![A-Za-z])(GBR|DEU|IND|CAN|MEX|CHN|JPN|KOR|TWN|SGP|FRA|NLD|IRL|ISR|POL|BRA|ESP|ITA|CHE|SWE|AUS|PHL|MYS|CZE|HUN|ROU|BEL|AUT|DNK|FIN|NOR|PRT|VNM|THA|IDN|ARG|CHL|COL|CRI|HKG|ARE|SAU|TUR|ZAF|EGY|NZL)(?![A-Za-z])")
+
+# US match without bare state codes, so "Bangalore-IN" or "Toronto, ON" don't pass as US
+US_STRONG_RE = re.compile(US_RE.pattern.replace(r"|,\s*(%s)\b|\b(%s)\s*,?\s*(usa|us|united states)?$" % ("|".join(US_STATES), "|".join(US_STATES)), "").replace(r"|\bus\b", "").replace(r"|\bremote\b", ""), re.I)
 
 def is_us(loc):
     if not loc:
         return True
+    if ISO_NONUS_RE.search(loc) and not re.search(r"(united states|\busa\b|\bUS\b)", loc):
+        return False
+    if NONUS_RE.search(loc) and not US_STRONG_RE.search(loc):
+        return False
     if US_RE.search(loc):
         return True
     return not NONUS_RE.search(loc)
@@ -190,7 +210,12 @@ def role_ok(title):
         return False, "not intern"
     if OLD_TERM_RE.search(t) and not TERM27_RE.search(t):
         return False, "old term"
-    if EXCLUDE_RE.search(t):
+    if CORE_RE.search(t):
+        if CORE_DROP_RE.search(t):
+            return False, "excluded role"
+    elif HARD_EXCLUDE_RE.search(t):
+        return False, "excluded role"
+    if EXCLUDE_RE.search(t) and not STRONG_RE.search(t):
         return False, "excluded role"
     if OTHER_ENG_RE.search(t) and not STRONG_RE.search(t):
         return False, "other engineering"
@@ -230,6 +255,8 @@ def eligibility_from_text(txt):
     return "ok", ""
 
 # ----------------------------------------------------------------------------- registry / tiers
+GROUP_LABELS = {"top": "Top tier (B+ or above)", "1": "Group 1 (B to C tier)", "2": "Group 2 (C- tier)",
+                "3": "Group 3 (smaller company)", "4": "Group 4 (big non-tech company)"}
 TIER_RANK = {"A+": 9, "A": 8, "A-": 7, "B+": 6, "B": 5, "B-": 4, "C+": 3, "C": 2, "C-": 1, "G4": 0, "": -1, None: -1}
 
 class Registry:
@@ -480,8 +507,17 @@ def ats_workday(b):
     page_root = f"https://{host}/recruiting/{tenant}/{site}" if "myworkdaysite" in host else f"https://{host}/{site}"
     seen = set()
     for q in b.get("queries") or ["intern", "internship", "co-op"]:
-        d = post_json(f"{base}/jobs", {"appliedFacets": {}, "limit": 20, "offset": 0, "searchText": q})
-        for j in d.get("jobPostings", []) or []:
+        posts, off, total = [], 0, None
+        while True:
+            d = post_json(f"{base}/jobs", {"appliedFacets": {}, "limit": 20, "offset": off, "searchText": q})
+            page = d.get("jobPostings", []) or []
+            posts += page
+            if total is None:
+                total = d.get("total") or 0
+            off += 20
+            if not page or off >= min(total, b.get("max_results", 200)):
+                break
+        for j in posts:
             p = j.get("externalPath", "")
             if p in seen:
                 continue
@@ -657,6 +693,7 @@ def main():
     err_log = os.path.join(sd, "errors.log")
     seen = load_json(seen_path, {"last_check_utc": 0, "seen_ids": []})
     seen_set = set(seen.get("seen_ids", []))
+    filter_changed = seen.get("filter_version", 1) != FILTER_VERSION
     firstseen = load_json(fs_path, {})          # key -> {"t": first ts, "src": {source: ts}}
     board_state = load_json(bs_path, {})        # board_key -> {"first": ts, "ok": ts, "err": str, "n": int}
     reg = Registry(args.registry)
@@ -708,6 +745,8 @@ def main():
             add_items(res, name, ats, bk)
             if bk:
                 st = board_state.setdefault(bk, {"first": NOW})
+                if not st.get("first"):
+                    st["first"] = NOW   # first successful fetch: baseline it
                 st.update(ok=NOW, n=len(res), err="")
         except Blocked as e:
             stats.setdefault(name, {"ok": 0, "items": 0, "errors": 0, "blocked": 0})
@@ -733,6 +772,11 @@ def main():
         if not title:
             continue
         ok, why = role_ok(title)
+        if not ok and why == "not role type":
+            # "Intern", "Intern - Multiple Teams" etc. at a B-or-better company: keep it
+            rc0 = reg.lookup(company)
+            if rc0 and TIER_RANK.get(rc0.get("tier"), -1) >= 5:
+                ok, why = True, ""
         terms = it.get("terms") or []
         if it["source"] == "simplify":
             if terms and not any(("2027" in t) or t == "N/A" for t in terms):
@@ -800,6 +844,10 @@ def main():
             fs["src"].setdefault(s, NOW)
         fresh_posted = g["posted"] and NOW - g["posted"] < 6 * 3600
         report = (not is_seen) and (not g["baseline"] or fresh_posted)
+        if report and filter_changed and not fresh_posted:
+            # matches only because the filter got looser: report once as backfill if posted in the last 14 days
+            report = bool(g["posted"] and NOW - g["posted"] < 14 * 86400)
+            g["backfill"] = True
         if not report and args.lookback_hours and known_before and NOW - fs["t"] < args.lookback_hours * 3600:
             report = True
         if not report and args.lookback_hours and g["posted"] and NOW - g["posted"] < args.lookback_hours * 3600:
@@ -824,6 +872,7 @@ def main():
         rec = {
             "company": cls["canonical"] if cls["tier"] != "unrated" else g["company"], "title": g["title"],
             "location": g["location"][:160], "tier": cls["tier"], "group": cls["group"], "crucial": cls["crucial"] and st != "citizen_or_clearance",
+            "group_label": GROUP_LABELS.get(cls["group"], "Group " + cls["group"]),
             "pursuing": cls["pursuing"], "url": g["url"],
             "posted_utc": time.strftime("%Y-%m-%dT%H:%MZ", time.gmtime(posted)) if posted else None,
             "posted_hours_ago": round((NOW - posted) / 3600, 1) if posted else None,
@@ -835,6 +884,8 @@ def main():
         }
         if st == "citizen_or_clearance":
             rec["skip_reason"] = "posting requires U.S. citizenship or a clearance"
+        if g.get("backfill"):
+            rec["backfill"] = True
         results.append(rec)
     order = {"top": 0, "1": 1, "2": 2, "3": 3, "4": 4}
     results.sort(key=lambda r: (r.get("skip_reason") is not None, not r["crucial"], order.get(r["group"], 5), -TIER_RANK.get(r["tier"], -1), r["posted_utc"] or ""))
@@ -846,6 +897,7 @@ def main():
         if len(merged) > 120000:
             merged = merged[-120000:]
         cur["seen_ids"] = merged
+        cur["filter_version"] = FILTER_VERSION
         cur["last_check_utc"] = int(NOW)
         cur["schema"] = 2
         atomic_write(seen_path, cur)
