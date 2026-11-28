@@ -46,7 +46,7 @@ try:
     src = lt.get("sources", {})
     direct = {k: v for k, v in src.items() if k.startswith("direct:")}
     last = {"run_utc": lt.get("run_utc"), "elapsed_s": lt.get("elapsed_s"), "new_count": lt.get("new_count"),
-            "errors": lt.get("errors"), "blocked_families": lt.get("blocked_families"),
+            "errors": lt.get("errors"), "blocked_families": lt.get("blocked_families"), "skipped_out_of_time": lt.get("skipped_out_of_time"),
             "direct_boards_ok": sum(v.get("ok", 0) for v in direct.values()),
             "direct_boards_errors": sum(v.get("errors", 0) for v in direct.values()),
             "direct_boards_blocked": sum(v.get("blocked", 0) for v in direct.values())}

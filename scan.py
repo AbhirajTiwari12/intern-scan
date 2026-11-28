@@ -519,7 +519,8 @@ def ats_workday(b):
             if total is None:
                 total = d.get("total") or 0
             off += 20
-            if not page or off >= min(total, b.get("max_results", 200)):
+            # Workday search is fuzzy and sorted by relevance: stop once a page has no intern-like titles
+            if not page or off >= min(total, b.get("max_results", 120)) or not any(INTERN_RE.search(x.get("title", "")) for x in page):
                 break
         for j in posts:
             p = j.get("externalPath", "")
@@ -822,9 +823,13 @@ def main():
                 return [dict(x, company=x.pop("company_override", None) or c["name"]) for x in ATS[b["ats"]](b)]
             jobs.append(("direct:" + b["ats"], b["ats"], bk, pool.submit(run)))
     deadline = t0 + args.max_seconds
+    skipped = 0
     for name, ats, bk, fut in jobs:
+        if time.time() > deadline and not fut.done():
+            skipped += 1   # out of time this run: try again next run, don't count as a board error
+            continue
         try:
-            res = fut.result(timeout=max(1, deadline - time.time()))
+            res = fut.result(timeout=max(0, deadline - time.time()))
             add_items(res, name, ats, bk)
             if bk:
                 st = board_state.setdefault(bk, {"first": NOW})
@@ -1002,7 +1007,7 @@ def main():
     out = {"run_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(NOW)), "elapsed_s": round(time.time() - t0, 1),
            "new_count": len([r for r in results if not r.get("skip_reason")]), "new": results,
            "sources": stats, "blocked_families": sorted(set(blocked_fams) | {n.split(":")[1] for n, v in stats.items() if n.startswith("direct:") and v.get("blocked") and not v["ok"]}), "errors": len(errors),
-           "baseline_sources": sorted(new_sources), "baseline_boards": len(new_boards)}
+           "baseline_sources": sorted(new_sources), "baseline_boards": len(new_boards), "skipped_out_of_time": skipped}
     json.dump(out, sys.stdout, indent=1)
     print()
 
