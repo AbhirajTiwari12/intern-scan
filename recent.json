@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-11-28T19:17:51Z",
+ "generated_utc": "2026-11-28T19:28:10Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-11-28T19:13:21Z",
-  "elapsed_s": 269.8,
-  "new_count": 3,
+  "run_utc": "2026-11-28T19:23:29Z",
+  "elapsed_s": 281.2,
+  "new_count": 0,
   "errors": 67,
   "blocked_families": [],
   "skipped_out_of_time": 0,
