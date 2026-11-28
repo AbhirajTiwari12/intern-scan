@@ -32,6 +32,14 @@ jobs:
             sources_seen.json
           key: scan-state-${{ github.run_id }}
           restore-keys: scan-state-
+      # new_log.jsonl is committed, but the cache copy wins so a failed push never drops a row
+      # (separate cache: changing the dedupe cache's path list would orphan its entries)
+      - name: Restore new log
+        uses: actions/cache/restore@v4
+        with:
+          path: new_log.jsonl
+          key: newlog-${{ github.run_id }}
+          restore-keys: newlog-
       - name: Scan
         run: |
           timeout 420 python3 scan.py --state-dir . --registry companies.json --workers 48 --max-seconds 300 > latest.json
@@ -48,6 +56,12 @@ jobs:
             board_state.json
             sources_seen.json
           key: scan-state-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Save new log
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: new_log.jsonl
+          key: newlog-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Commit results
         run: |
           git config user.name "scan-bot"

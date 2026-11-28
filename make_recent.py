@@ -27,17 +27,35 @@ if os.path.exists(LOG):
         except Exception:
             pass
 keep = [r for r in rows if now - ts(r.get("first_seen_utc", "")) < 30 * 86400]
+
+def is_backfill(r):
+    # older postings the scanner only just started seeing (new board, looser filter): digest, not alert
+    return bool(r.get("backfill")) or (r.get("posted_hours_ago") or 0) > 48
+
+# Stateless delivery: each row gets published_utc the first time it appears in recent.json, plus the
+# hourly and half-hourly slot it belongs to. A routine that runs once per slot reports exactly the rows
+# whose slot is the one it is running for, so nothing repeats and nothing is skipped, with no state.
+NOW_MIN = time.strftime("%Y-%m-%dT%H:%MZ", time.gmtime(now))
+migrating = not any(r.get("published_utc") for r in keep)
+def iso(t):
+    return time.strftime("%Y-%m-%dT%H:%MZ", time.gmtime(t))
+def ceil_to(t, step):
+    return -(-int(t) // step) * step
+for r in keep:
+    if not r.get("published_utc"):
+        # first rollout: alerts already sent from first_seen keep that time; the held backfill goes out once now
+        r["published_utc"] = r.get("first_seen_utc") if (migrating and not is_backfill(r) and r.get("first_seen_utc")) else NOW_MIN
+    p = ts(r["published_utc"])
+    r["due_hour_utc"] = iso(ceil_to(p, 3600))
+    r["due_half_hour_utc"] = iso(ceil_to(p, 1800))
+
 with open(LOG + ".tmp", "w") as f:
     for r in keep:
         f.write(json.dumps(r) + "\n")
 os.replace(LOG + ".tmp", LOG)
 
-recent = [r for r in keep if not r.get("skip_reason") and now - ts(r.get("first_seen_utc", "")) < 72 * 3600]
-recent.sort(key=lambda r: r.get("first_seen_utc", ""), reverse=True)
-
-def is_backfill(r):
-    # older postings the scanner only just started seeing (new board, looser filter): digest, not alert
-    return bool(r.get("backfill")) or (r.get("posted_hours_ago") or 0) > 48
+recent = [r for r in keep if not r.get("skip_reason") and now - ts(r.get("published_utc") or r.get("first_seen_utc", "")) < 72 * 3600]
+recent.sort(key=lambda r: (r.get("published_utc", ""), r.get("first_seen_utc", "")), reverse=True)
 fresh = [r for r in recent if not is_backfill(r)]
 backfill = [r for r in recent if is_backfill(r)]
 last = {}

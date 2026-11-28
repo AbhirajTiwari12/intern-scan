@@ -135,6 +135,21 @@ def norm_title(s, company="", location=""):
 def k_key(company, title, location=""):
     return "k:" + hashlib.sha1(f"{norm_company(company).replace(' ', '')}|{norm_title(title, company, location)}".encode()).hexdigest()[:16]
 
+TRACKER_HOST_RE = re.compile(r"^https?://(?:[^/]*\.)?(?:jobright\.ai|zapply\.jobs|simplify\.jobs|intern-list\.com|"
+                             r"github\.com|linkedin\.com|indeed\.com|glassdoor\.com|handshake|ziprecruiter|"
+                             r"bit\.ly|tinyurl|lnkd\.in)(?:[/?#:]|$)", re.I)
+
+def url_rank(u):
+    """2 = company's own posting (ATS or careers site), 1 = other link, 0 = tracker/aggregator or none."""
+    if not u or not u.startswith("http"):
+        return 0
+    if TRACKER_HOST_RE.search(u):
+        return 0
+    return 2 if url_key(u) or re.search(r"/(?:jobs?|careers?|job-?details?|positions?|requisitions?|opening)s?\b", u, re.I) else 1
+
+def better_url(cand, cur):
+    return url_rank(cand) > url_rank(cur)
+
 def url_key(url):
     """Canonical job id from a posting URL, or None."""
     if not url:
@@ -455,8 +470,7 @@ def parse_md_tables(text, source):
             if k in row:
                 links += _links(row[k])
         links += _links(title_cell)
-        direct = [l for l in links if url_key(l) and "zapply" not in l]
-        url = (direct or links or [""])[0]
+        url = max(links, key=url_rank) if links else ""
         if not title or "🔒" in s:
             continue
         out.append({"company": company, "title": title, "location": loc, "url": url, "all_urls": links,
@@ -933,9 +947,10 @@ def main():
         g["sources"].setdefault(it["source"], it.get("url"))
         if it.get("posted") and (not g["posted"] or it["posted"] < g["posted"]):
             g["posted"] = it["posted"]
-        # prefer a direct employer URL over tracker redirect links
-        if url_key(it.get("url")) and not url_key(g["url"]):
-            g["url"] = it["url"]
+        # prefer the company's own posting URL over tracker links (jobright, zapply, simplify...)
+        for u in [it.get("url")] + (it.get("all_urls") or []):
+            if better_url(u, g["url"]):
+                g["url"] = u
         if it.get("location") and it["location"] not in g["location"] and len(g["location"]) < 120:
             g["location"] = (g["location"] + "; " + it["location"]).strip("; ")
         if it["source"] in new_sources or (it.get("board_key") in new_boards):
