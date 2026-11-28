@@ -48,6 +48,8 @@ for r in keep:
     p = ts(r["published_utc"])
     r["due_hour_utc"] = iso(ceil_to(p, 3600))
     r["due_half_hour_utc"] = iso(ceil_to(p, 1800))
+    # crucial rows go out at the next :00 or :30, everything else at the next :00
+    r["send_slot_utc"] = r["due_half_hour_utc"] if r.get("crucial") else r["due_hour_utc"]
 
 with open(LOG + ".tmp", "w") as f:
     for r in keep:
@@ -110,7 +112,9 @@ except Exception as e:
     health = [{"error": "health unavailable: %s" % e}]
 last["key_boards_failing"] = sorted({h["company"] for h in health if h.get("ok") is False})
 
-json.dump({"generated_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(now)), "window_hours": 72,
+SEND_RULE = ("S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose "
+             "send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).")
+json.dump({"generated_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(now)), "window_hours": 72, "send_rule": SEND_RULE,
            "last_run": last, "key_boards": health, "count": len(fresh), "items": fresh,
            "backfill_count": len(backfill), "backfill": backfill}, open(OUT, "w"), indent=1)
 print(json.dumps(last))
