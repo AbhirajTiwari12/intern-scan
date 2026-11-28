@@ -641,10 +641,62 @@ def ats_amazon(b):
                "url": "https://www.amazon.jobs" + (j.get("job_path") or ""), "posted": parse_posted(j.get("posted_date")),
                "text": (j.get("basic_qualifications") or "") + " " + (j.get("description") or ""), "id": f"u:amz:{j.get('id_icims') or j.get('id')}"}
 
+def _gslug(t):
+    return "-".join(re.sub(r"[^a-z0-9 ]+", "", (t or "").lower()).split())
+
+def ats_google(b):
+    # google.com/about/careers server-renders the newest results as JSON inside the page (ds:1)
+    seen = set()
+    for q in ("intern", "student researcher"):
+        for page in (1, 2, 3):
+            raw = _req("https://www.google.com/about/careers/applications/jobs/results/?" + urllib.parse.urlencode(
+                {"q": q, "sort_by": "date", "page": page}), timeout=30).decode("utf-8", "replace")
+            i = raw.find("key: 'ds:1'")
+            j = raw.find("data:", i)
+            k = raw.find(", sideChannel", j)
+            if i < 0 or j < 0 or k < 0:
+                raise ValueError("Google careers page layout changed")
+            data = json.loads(raw[j + 5:k])
+            recs = (data[0] if data else None) or []
+            for r in recs:
+                if not r or r[0] in seen:
+                    continue
+                seen.add(r[0])
+                org = r[7] if len(r) > 7 and isinstance(r[7], str) else "Google"
+                company = "Google DeepMind" if "deepmind" in org.lower() else ("Google" if org in ("Google", "YouTube") else org)
+                locs = "; ".join(l[0] for l in (r[9] or []) if l and isinstance(l[0], str)) if len(r) > 9 else ""
+                ts = r[12][0] if len(r) > 12 and isinstance(r[12], list) and r[12] else None
+                url = f"https://www.google.com/about/careers/applications/jobs/results/{r[0]}-{_gslug(r[1])}"
+                yield {"title": r[1], "location": locs, "url": url, "posted": int(ts) if ts else None,
+                       "id": f"u:google:{r[0]}", "company_override": company}
+            if len(recs) < 20:
+                break
+
+def ats_apple(b):
+    # jobs.apple.com's own search API; the Students > Internships team holds every US internship posting
+    seen = set()
+    for page in (1, 2, 3):
+        d = post_json("https://jobs.apple.com/api/v1/search", {
+            "query": "", "page": page, "locale": "en-us", "sort": "newest",
+            "filters": {"locations": ["postLocation-USA"], "teams": [{"team": "teamsAndSubTeams-STDNT", "subTeam": "subTeam-INTRN"}]},
+            "format": {"longDate": "MMMM D, YYYY", "mediumDate": "MMM D, YYYY"}})
+        res = ((d.get("res") or {}).get("searchResults")) or []
+        for j in res:
+            pid = j.get("positionId") or j.get("id")
+            if pid in seen:
+                continue
+            seen.add(pid)
+            url = f"https://jobs.apple.com/en-us/details/{pid}/{j.get('transformedPostingTitle') or 'job'}"
+            locs = "; ".join(", ".join(x for x in [l.get("name"), l.get("countryName")] if x) for l in (j.get("locations") or []))
+            yield {"title": j.get("postingTitle", "").strip(), "location": locs or "United States", "url": url,
+                   "posted": _iso(j.get("postDateInGMT")), "id": f"u:apple:{pid}", "text": j.get("jobSummary")}
+        if len(res) < 20:
+            break
+
 ATS = {"greenhouse": ats_greenhouse, "lever": ats_lever, "ashby": ats_ashby, "workday": ats_workday,
        "smartrecruiters": ats_smartrecruiters, "oracle": ats_oracle, "jibe": ats_jibe, "eightfold": ats_eightfold,
        "rippling": ats_rippling, "workable": ats_workable, "recruitee": ats_recruitee, "bamboohr": ats_bamboohr,
-       "successfactors": ats_successfactors, "icims": ats_icims, "amazon": ats_amazon}
+       "successfactors": ats_successfactors, "icims": ats_icims, "amazon": ats_amazon, "apple": ats_apple, "google": ats_google}
 
 PROBES = {  # one cheap request per ATS family to learn if this network can reach it at all
     "greenhouse": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs",
@@ -767,7 +819,7 @@ def main():
                 continue
             bk = b.get("key") or json.dumps({k: v for k, v in b.items() if k in ("ats", "slug", "host", "tenant", "site")}, sort_keys=True)
             def run(b=b, c=c):
-                return [dict(x, company=c["name"]) for x in ATS[b["ats"]](b)]
+                return [dict(x, company=x.pop("company_override", None) or c["name"]) for x in ATS[b["ats"]](b)]
             jobs.append(("direct:" + b["ats"], b["ats"], bk, pool.submit(run)))
     deadline = t0 + args.max_seconds
     for name, ats, bk, fut in jobs:
