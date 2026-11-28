@@ -46,6 +46,31 @@ try:
             "direct_boards_blocked": sum(v.get("blocked", 0) for v in direct.values())}
 except Exception as e:
     last = {"error": "latest.json unreadable: %s" % e}
+# board health for top-tier and pursuing companies, so a reader can see if a key board is failing
+health = []
+try:
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("tiers", os.path.join(HERE, "tiers.py"))
+    tiers = importlib.util.module_from_spec(spec); spec.loader.exec_module(tiers)
+    pursuing = {n.lower() for n in tiers.PURSUING}
+    bs = json.load(open(os.path.join(HERE, "board_state.json")))
+    reg = json.load(open(os.path.join(HERE, "companies.json")))
+    for c in reg["companies"]:
+        if not (c.get("tier") in ("A+", "A", "A-", "B+") or c["name"].lower() in pursuing):
+            continue
+        for b in c.get("boards", []):
+            if b.get("disabled"):
+                continue
+            bk = b.get("key") or json.dumps({k: v for k, v in b.items() if k in ("ats", "slug", "host", "tenant", "site")}, sort_keys=True)
+            st = bs.get(bk, {})
+            ok_t, err_t = st.get("ok") or 0, st.get("err_t") or 0
+            health.append({"company": c["name"], "ats": b.get("ats"), "ok": bool(ok_t) and ok_t >= err_t,
+                           "postings": st.get("n"), "err": "" if ok_t >= err_t else (st.get("err") or "never fetched")[-120:]})
+except Exception as e:
+    health = [{"error": "health unavailable: %s" % e}]
+last["key_boards_failing"] = sorted({h["company"] for h in health if h.get("ok") is False})
+
 json.dump({"generated_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(now)), "window_hours": 72,
-           "last_run": last, "count": len(recent), "items": recent}, open(OUT, "w"), indent=1)
+           "last_run": last, "key_boards": health, "count": len(recent), "items": recent}, open(OUT, "w"), indent=1)
 print(json.dumps(last))
+print(json.dumps([h for h in health if not h.get('ok')], indent=0)[:3000])

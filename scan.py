@@ -23,7 +23,7 @@ Output (stdout): one JSON object {run_utc, elapsed_s, new:[...], sources:{...}, 
 Each new item: company, title, location, tier, group, crucial, url, posted_utc, first_seen_utc,
 term, source, also_in, eligibility, eligibility_note, dc_area.
 """
-import argparse, concurrent.futures as cf, hashlib, html, json, os, re, sys, time, threading
+import argparse, concurrent.futures as cf, hashlib, html, json, os, random, re, sys, time, threading
 import urllib.request, urllib.error, urllib.parse
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -37,6 +37,20 @@ BLOCKED_HOSTS = set()
 class Blocked(Exception):
     pass
 
+# Hosts that share one rate limit per client IP: cap how many requests run at once.
+_SEM_LIMITS = {"myworkdayjobs.com": 6, "icims.com": 8, "oraclecloud.com": 8, "successfactors.com": 6}
+_sems, _sems_lock = {}, threading.Lock()
+_nolimit = threading.BoundedSemaphore(10000)
+
+def _host_sem(host):
+    for suf, n in _SEM_LIMITS.items():
+        if host == suf or host.endswith("." + suf):
+            with _sems_lock:
+                if suf not in _sems:
+                    _sems[suf] = threading.BoundedSemaphore(n)
+                return _sems[suf]
+    return _nolimit
+
 def _req(url, data=None, headers=None, timeout=20, method=None):
     host = urllib.parse.urlparse(url).netloc
     if host in BLOCKED_HOSTS:
@@ -49,9 +63,23 @@ def _req(url, data=None, headers=None, timeout=20, method=None):
         body = json.dumps(data).encode() if not isinstance(data, (bytes, str)) else (data.encode() if isinstance(data, str) else data)
         h.setdefault("Content-Type", "application/json")
     r = urllib.request.Request(url, data=body, headers=h, method=method)
+    sem = _host_sem(host)
     try:
-        with urllib.request.urlopen(r, timeout=timeout) as resp:
-            return resp.read()
+        for attempt in range(4):
+            try:
+                with sem:
+                    with urllib.request.urlopen(r, timeout=timeout) as resp:
+                        return resp.read()
+            except urllib.error.HTTPError as e:
+                # Workday (and some others) rate-limit per client IP across tenants; back off and retry
+                if e.code in (429, 503) and attempt < 3:
+                    try:
+                        wait = float(e.headers.get("Retry-After") or 0)
+                    except Exception:
+                        wait = 0
+                    time.sleep(min(max(wait, 2 * (attempt + 1) + random.random() * 2), 20))
+                    continue
+                raise
     except urllib.error.URLError as e:
         msg = str(e)
         if "Tunnel connection failed" in msg and ("403" in msg or "407" in msg):
