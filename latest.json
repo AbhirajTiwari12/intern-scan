@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-11-28T22:05:33Z",
- "elapsed_s": 269.8,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-11-28T22:15:42Z",
+ "elapsed_s": 262.3,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Moderna",
+   "title": "2027 Intern, Data Management",
+   "location": "Cambridge, Massachusetts,...",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-modernatx-m-tx-R20100?s=gh-awesome-ml-internships-2027",
+   "posted_utc": "2026-11-07T22:15Z",
+   "posted_hours_ago": 504.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-11-28T22:15Z",
+   "terms": [],
+   "source": [
+    "zapply-ml"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -21,7 +45,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 318,
+   "items": 316,
    "errors": 0
   },
   "swejoblists": {
@@ -61,7 +85,7 @@
   },
   "direct:greenhouse": {
    "ok": 484,
-   "items": 38256,
+   "items": 38255,
    "errors": 14
   },
   "direct:ashby": {
@@ -75,9 +99,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 1038,
+   "ok": 1039,
    "items": 25039,
-   "errors": 29
+   "errors": 28
   },
   "direct:google": {
    "ok": 1,
@@ -126,7 +150,7 @@
   },
   "direct:successfactors": {
    "ok": 56,
-   "items": 1106,
+   "items": 1098,
    "errors": 2
   },
   "direct:bamboohr": {
@@ -146,24 +170,24 @@
   }
  },
  "blocked_families": [],
- "errors": 69,
+ "errors": 68,
  "baseline_sources": [],
  "baseline_boards": 0,
  "skipped_out_of_time": 0,
  "family_seconds": {
-  "workday": 1568,
-  "lever": 157,
-  "oracle": 136,
-  "icims": 63,
-  "ashby": 59,
+  "workday": 1523,
+  "oracle": 135,
+  "lever": 66,
+  "ashby": 64,
+  "icims": 62,
   "successfactors": 54,
   "jibe": 54,
-  "greenhouse": 50,
-  "eightfold": 42,
-  "smartrecruiters": 30,
-  "bamboohr": 20,
-  "workable": 15,
-  "rippling": 10,
+  "greenhouse": 46,
+  "eightfold": 38,
+  "smartrecruiters": 29,
+  "bamboohr": 19,
+  "workable": 13,
+  "rippling": 9,
   "google": 4,
   "recruitee": 2,
   "amazon": 1,
