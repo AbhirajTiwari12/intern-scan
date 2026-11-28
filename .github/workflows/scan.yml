@@ -8,14 +8,16 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: scan
   cancel-in-progress: false
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 9
+    timeout-minutes: 14
     steps:
+      - run: echo "T0=$(date +%s)" >> "$GITHUB_ENV"
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
@@ -32,7 +34,7 @@ jobs:
           restore-keys: scan-state-
       - name: Scan
         run: |
-          python3 scan.py --state-dir . --registry companies.json --workers 48 --max-seconds 300 > latest.json
+          timeout 420 python3 scan.py --state-dir . --registry companies.json --workers 48 --max-seconds 300 > latest.json
           python3 make_recent.py
           echo "--- errors by family"; cut -d" " -f2 errors.log 2>/dev/null | sort | uniq -c || true
           echo "--- non-404 errors"; grep -v "404: Not Found" errors.log 2>/dev/null | tail -n 60 || true
@@ -58,3 +60,13 @@ jobs:
           git commit -m "scan $(date -u +%FT%TZ)" || exit 0
           git pull --rebase -X theirs || true
           git push
+      # GitHub's cron often fires late or skips runs, so each run also queues the next one
+      # about 10 minutes after it started. Disable the workflow in the Actions tab to stop both.
+      - name: Queue next run
+        if: ${{ !cancelled() && github.ref_name == github.event.repository.default_branch }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          w=$(( 600 - ($(date +%s) - T0) ))
+          [ "$w" -gt 0 ] && sleep "$w"
+          gh workflow run scan.yml --ref "${{ github.ref_name }}" -R "${{ github.repository }}"
