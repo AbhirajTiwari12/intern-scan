@@ -9,6 +9,7 @@ class NoRedir(urllib.request.HTTPRedirectHandler):
 NOREDIR = urllib.request.build_opener(NoRedir)
 
 import re
+SKEL = {}
 def go(label, url, data=None, headers=None, noredirect=False, grep=None):
     h = dict(BROWSER); h.update(headers or {})
     body = json.dumps(data).encode() if data is not None else None
@@ -21,7 +22,12 @@ def go(label, url, data=None, headers=None, noredirect=False, grep=None):
             if grep:
                 txt = b.decode("utf-8", "replace")
                 for m in list(dict.fromkeys(re.findall(grep, txt)))[:40]:
-                    print("   GREP", label, (m if isinstance(m, str) else " | ".join(m))[:240])
+                    m = m if isinstance(m, str) else " | ".join(m)
+                    if SKEL.get(label):
+                        m = re.sub(r'"(?:[^"\\]|\\.){80,}"', lambda x: '"<%d chars>"' % len(x.group(0)), m)
+                        print("   GREP", label, m[:SKEL[label]])
+                    else:
+                        print("   GREP", label, m[:240])
     except urllib.error.HTTPError as e:
         if e.code in (301, 302, 303, 307, 308):
             print("RED", e.code, label, e.headers.get("Location")); return
@@ -31,6 +37,8 @@ def go(label, url, data=None, headers=None, noredirect=False, grep=None):
 tests = json.load(open(sys.argv[1]))
 import time
 for t in tests:
+    if t.get("skel"):
+        SKEL[t["label"]] = t["skel"]
     go(t["label"], t["url"], t.get("data"), t.get("headers"), t.get("noredirect", False), t.get("grep"))
     if "myworkdayjobs" in t["url"]:
         time.sleep(1.5)

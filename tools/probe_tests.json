@@ -1,31 +1,12 @@
 [
 {
-"label": "google struct",
+"label": "google rec",
 "url": "https://www.google.com/about/careers/applications/jobs/results/?q=intern&sort_by=date",
-"grep": "(\\[\\\"95046224276529862\\\".{0,1500})"
+"grep": "(\\[\\\"73308226560369350\\\".{0,20000}?\\]\\],\\[\\\")",
+"skel": 6000
 },
 {
-"label": "google struct2",
-"url": "https://www.google.com/about/careers/applications/jobs/results/?q=intern&sort_by=date",
-"grep": "(\\\"73308226560369350\\\".{0,1500})"
-},
-{
-"label": "google ds1 head",
-"url": "https://www.google.com/about/careers/applications/jobs/results/?q=intern&sort_by=date",
-"grep": "(AF_initDataCallback\\(\\{key: 'ds:1'.{0,400})"
-},
-{
-"label": "google ds1 tail",
-"url": "https://www.google.com/about/careers/applications/jobs/results/?q=intern&sort_by=date",
-"grep": "(.{600}\\]\\], sideChannel)"
-},
-{
-"label": "google page size",
-"url": "https://www.google.com/about/careers/applications/jobs/results/?q=intern&sort_by=date&page=3",
-"grep": "jobs/results/(\\d{6,}-[a-z0-9-]+)"
-},
-{
-"label": "apple first",
+"label": "apple rec",
 "url": "https://jobs.apple.com/api/v1/search",
 "data": {
 "query": "intern",
@@ -42,16 +23,23 @@
 "mediumDate": "MMM D, YYYY"
 }
 },
-"grep": "(\\{\\\"id\\\":\\\"[^\\\"]+\\\",\\\"jobSummary\\\".{0,1400})"
+"grep": "(\\{\\\"id\\\":\\\"200696388-0836\\\".{0,4000}?\\}(?=,\\{\\\"id\\\"))",
+"skel": 3000
 },
 {
-"label": "apple total",
+"label": "apple team filter",
 "url": "https://jobs.apple.com/api/v1/search",
 "data": {
 "query": "intern",
 "filters": {
 "locations": [
 "postLocation-USA"
+],
+"teams": [
+{
+"team": "teamsAndSubTeams-STDNT",
+"subTeam": "subTeam-INTRN"
+}
 ]
 },
 "page": 1,
@@ -62,26 +50,11 @@
 "mediumDate": "MMM D, YYYY"
 }
 },
-"grep": "(\\\"totalRecords\\\":\\d+)"
+"grep": "(\\\"totalRecords\\\":\\d+|\\\"postingTitle\\\":\\\"[^\\\"]+\\\")"
 },
 {
-"label": "apple titles",
-"url": "https://jobs.apple.com/api/v1/search",
-"data": {
-"query": "intern",
-"filters": {
-"locations": [
-"postLocation-USA"
-]
-},
-"page": 1,
-"locale": "en-us",
-"sort": "newest",
-"format": {
-"longDate": "MMMM D, YYYY",
-"mediumDate": "MMM D, YYYY"
-}
-},
-"grep": "\\\"postingTitle\\\":\\\"([^\\\"]+)\\\""
+"label": "apple students html",
+"url": "https://jobs.apple.com/en-us/search?location=united-states-USA&team=internships-STDNT-INTRN&sort=newest",
+"grep": "(\\\"postingTitle\\\":\\\"[^\\\"]+\\\"|\\\"totalRecords\\\":\\d+|teamsAndSubTeams[^\\\"]*|STDNT[^\\\"]*)"
 }
 ]
