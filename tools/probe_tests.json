@@ -1,28 +1,920 @@
 [
- {"label":"qualcomm ef v2","url":"https://qualcomm.eightfold.ai/api/apply/v2/jobs?domain=qualcomm.com&query=intern&sort_by=timestamp&num=10"},
- {"label":"qualcomm ef v2 referer","url":"https://qualcomm.eightfold.ai/api/apply/v2/jobs?domain=qualcomm.com&query=intern&sort_by=timestamp&num=10","headers":{"Referer":"https://qualcomm.eightfold.ai/careers?query=intern"}},
- {"label":"qualcomm careers page","url":"https://qualcomm.eightfold.ai/careers?query=intern"},
- {"label":"qualcomm pcsx","url":"https://qualcomm.eightfold.ai/api/pcsx/search?domain=qualcomm.com&query=intern&location=&start=0&sort_by=timestamp"},
- {"label":"careers.qualcomm.com pcsx","url":"https://careers.qualcomm.com/api/pcsx/search?domain=qualcomm.com&query=intern&start=0&sort_by=timestamp"},
- {"label":"careers.qualcomm.com v2","url":"https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&query=intern&sort_by=timestamp&num=10"},
- {"label":"msft pcsx","url":"https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&query=intern&location=United%20States&start=0&sort_by=timestamp"},
- {"label":"msft v2","url":"https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&query=intern&sort_by=timestamp&num=10"},
- {"label":"msft gcs","url":"https://gcsservices.careers.microsoft.com/search/api/v1/search?q=intern&l=en_us&pg=1&pgSz=20&o=Recent"},
- {"label":"paypal pcsx","url":"https://paypal.eightfold.ai/api/pcsx/search?domain=paypal.com&query=intern&start=0&sort_by=timestamp"},
- {"label":"arm wd careers","url":"https://arm.wd3.myworkdayjobs.com/wday/cxs/arm/Careers/jobs","data":{"appliedFacets":{},"limit":20,"offset":0,"searchText":"intern"}},
- {"label":"arm wd careers noquery","url":"https://arm.wd3.myworkdayjobs.com/wday/cxs/arm/Careers/jobs","data":{"appliedFacets":{},"limit":20,"offset":0,"searchText":""}},
- {"label":"arm wd co-op","url":"https://arm.wd3.myworkdayjobs.com/wday/cxs/arm/Careers/jobs","data":{"appliedFacets":{},"limit":20,"offset":0,"searchText":"co-op"}},
- {"label":"lam wd","url":"https://lamresearch.wd1.myworkdayjobs.com/wday/cxs/lamresearch/LAM/jobs","data":{"appliedFacets":{},"limit":20,"offset":0,"searchText":"intern"}},
- {"label":"lam wd page","url":"https://lamresearch.wd1.myworkdayjobs.com/LAM"},
- {"label":"nvidia wd","url":"https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs","data":{"appliedFacets":{},"limit":20,"offset":0,"searchText":"intern"}},
- {"label":"google careers","url":"https://www.google.com/about/careers/applications/jobs/results/?q=intern&target_level=INTERN_AND_APPRENTICE"},
- {"label":"apple search","url":"https://jobs.apple.com/api/v1/search","data":{"query":"intern","filters":{"range":{"standardWeeklyHours":{"start":null,"end":null}}},"page":1,"locale":"en-us","sort":"newest"}},
- {"label":"meta","url":"https://www.metacareers.com/jobs?q=intern"},
- {"label":"deepmind gh","url":"https://boards-api.greenhouse.io/v1/boards/deepmind/jobs"},
- {"label":"groq gh","url":"https://boards-api.greenhouse.io/v1/boards/groqinc/jobs"},
- {"label":"cerebras gh","url":"https://boards-api.greenhouse.io/v1/boards/cerebras/jobs"},
- {"label":"applied intuition ashby","url":"https://api.ashbyhq.com/posting-api/job-board/appliedintuition"},
- {"label":"imc gh","url":"https://boards-api.greenhouse.io/v1/boards/imc/jobs"},
- {"label":"mistral lever","url":"https://api.lever.co/v0/postings/mistral?mode=json"},
- {"label":"deepmind gh2","url":"https://boards-api.greenhouse.io/v1/boards/googledeepmind/jobs"}
+{
+"label": "wdroot mitre wd1",
+"url": "https://mitre.wd1.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot mitre wd5",
+"url": "https://mitre.wd5.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot baesystems wd1",
+"url": "https://baesystems.wd1.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot baesystems wd5",
+"url": "https://baesystems.wd5.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot saic wd1",
+"url": "https://saic.wd1.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot saic wd5",
+"url": "https://saic.wd5.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot infineon wd1",
+"url": "https://infineon.wd1.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot infineon wd5",
+"url": "https://infineon.wd5.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot skyworks wd1",
+"url": "https://skyworks.wd1.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot skyworks wd5",
+"url": "https://skyworks.wd5.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot lattice wd1",
+"url": "https://lattice.wd1.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot lattice wd5",
+"url": "https://lattice.wd5.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot latticesemi wd1",
+"url": "https://latticesemi.wd1.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot latticesemi wd5",
+"url": "https://latticesemi.wd5.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot att wd1",
+"url": "https://att.wd1.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot att wd5",
+"url": "https://att.wd5.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot ebay wd1",
+"url": "https://ebay.wd1.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot ebay wd5",
+"url": "https://ebay.wd5.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot nintendo wd1",
+"url": "https://nintendo.wd1.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot nintendo wd5",
+"url": "https://nintendo.wd5.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot juniper wd1",
+"url": "https://juniper.wd1.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot juniper wd5",
+"url": "https://juniper.wd5.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot intuit wd1",
+"url": "https://intuit.wd1.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot intuit wd5",
+"url": "https://intuit.wd5.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot fedex wd1",
+"url": "https://fedex.wd1.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot fedex wd5",
+"url": "https://fedex.wd5.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot bloomberg wd1",
+"url": "https://bloomberg.wd1.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot bloomberg wd5",
+"url": "https://bloomberg.wd5.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot textron wd1",
+"url": "https://textron.wd1.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot textron wd5",
+"url": "https://textron.wd5.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot jhuapl wd1",
+"url": "https://jhuapl.wd1.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot jhuapl wd5",
+"url": "https://jhuapl.wd5.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot amperecomputing wd1",
+"url": "https://amperecomputing.wd1.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot amperecomputing wd5",
+"url": "https://amperecomputing.wd5.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot synopsys wd1",
+"url": "https://synopsys.wd1.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot synopsys wd5",
+"url": "https://synopsys.wd5.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot ibm wd1",
+"url": "https://ibm.wd1.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot ibm wd5",
+"url": "https://ibm.wd5.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot emerson wd1",
+"url": "https://emerson.wd1.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot emerson wd5",
+"url": "https://emerson.wd5.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot delta wd1",
+"url": "https://delta.wd1.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot delta wd5",
+"url": "https://delta.wd5.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot ups wd1",
+"url": "https://ups.wd1.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot ups wd5",
+"url": "https://ups.wd5.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot synaptics wd1",
+"url": "https://synaptics.wd1.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot synaptics wd5",
+"url": "https://synaptics.wd5.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot keysight wd1",
+"url": "https://keysight.wd1.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot keysight wd5",
+"url": "https://keysight.wd5.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot arista wd1",
+"url": "https://arista.wd1.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot arista wd5",
+"url": "https://arista.wd5.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot cadence wd1",
+"url": "https://cadence.wd1.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot cadence wd5",
+"url": "https://cadence.wd5.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot ti wd1",
+"url": "https://ti.wd1.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot ti wd5",
+"url": "https://ti.wd5.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot analog wd1",
+"url": "https://analog.wd1.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot analog wd5",
+"url": "https://analog.wd5.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot adi wd1",
+"url": "https://adi.wd1.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot adi wd5",
+"url": "https://adi.wd5.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot micron wd1",
+"url": "https://micron.wd1.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot micron wd5",
+"url": "https://micron.wd5.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot broadcom wd1",
+"url": "https://broadcom.wd1.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot broadcom wd5",
+"url": "https://broadcom.wd5.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot globalfoundries wd1",
+"url": "https://globalfoundries.wd1.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot globalfoundries wd5",
+"url": "https://globalfoundries.wd5.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot westerndigital wd1",
+"url": "https://westerndigital.wd1.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot westerndigital wd5",
+"url": "https://westerndigital.wd5.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot seagate wd1",
+"url": "https://seagate.wd1.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot seagate wd5",
+"url": "https://seagate.wd5.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot intel wd1",
+"url": "https://intel.wd1.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot intel wd5",
+"url": "https://intel.wd5.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot appliedmaterials wd1",
+"url": "https://appliedmaterials.wd1.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot appliedmaterials wd5",
+"url": "https://appliedmaterials.wd5.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot kla wd1",
+"url": "https://kla.wd1.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot kla wd5",
+"url": "https://kla.wd5.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot asml wd1",
+"url": "https://asml.wd1.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot asml wd5",
+"url": "https://asml.wd5.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot raytheon wd1",
+"url": "https://raytheon.wd1.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot raytheon wd5",
+"url": "https://raytheon.wd5.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot rtx wd1",
+"url": "https://rtx.wd1.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot rtx wd5",
+"url": "https://rtx.wd5.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot collins wd1",
+"url": "https://collins.wd1.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot collins wd5",
+"url": "https://collins.wd5.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot boeing wd1",
+"url": "https://boeing.wd1.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot boeing wd5",
+"url": "https://boeing.wd5.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot geaerospace wd1",
+"url": "https://geaerospace.wd1.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot geaerospace wd5",
+"url": "https://geaerospace.wd5.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot ge wd1",
+"url": "https://ge.wd1.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot ge wd5",
+"url": "https://ge.wd5.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot honeywell wd1",
+"url": "https://honeywell.wd1.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot honeywell wd5",
+"url": "https://honeywell.wd5.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot capitalone wd1",
+"url": "https://capitalone.wd1.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot capitalone wd5",
+"url": "https://capitalone.wd5.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot hp wd1",
+"url": "https://hp.wd1.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot hp wd5",
+"url": "https://hp.wd5.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot dell wd1",
+"url": "https://dell.wd1.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot dell wd5",
+"url": "https://dell.wd5.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot nxp wd1",
+"url": "https://nxp.wd1.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot nxp wd5",
+"url": "https://nxp.wd5.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot lam wd1",
+"url": "https://lam.wd1.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot lam wd5",
+"url": "https://lam.wd5.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot samsung wd1",
+"url": "https://samsung.wd1.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "wdroot samsung wd5",
+"url": "https://samsung.wd5.myworkdayjobs.com/",
+"noredirect": true
+},
+{
+"label": "gh cerebras",
+"url": "https://boards-api.greenhouse.io/v1/boards/cerebras/jobs?content=false"
+},
+{
+"label": "ashby cerebras",
+"url": "https://api.ashbyhq.com/posting-api/job-board/cerebras"
+},
+{
+"label": "lever cerebras",
+"url": "https://api.lever.co/v0/postings/cerebras?mode=json&limit=1"
+},
+{
+"label": "gh cerebrassystems",
+"url": "https://boards-api.greenhouse.io/v1/boards/cerebrassystems/jobs?content=false"
+},
+{
+"label": "ashby cerebrassystems",
+"url": "https://api.ashbyhq.com/posting-api/job-board/cerebrassystems"
+},
+{
+"label": "lever cerebrassystems",
+"url": "https://api.lever.co/v0/postings/cerebrassystems?mode=json&limit=1"
+},
+{
+"label": "gh groq",
+"url": "https://boards-api.greenhouse.io/v1/boards/groq/jobs?content=false"
+},
+{
+"label": "ashby groq",
+"url": "https://api.ashbyhq.com/posting-api/job-board/groq"
+},
+{
+"label": "lever groq",
+"url": "https://api.lever.co/v0/postings/groq?mode=json&limit=1"
+},
+{
+"label": "gh groqinc",
+"url": "https://boards-api.greenhouse.io/v1/boards/groqinc/jobs?content=false"
+},
+{
+"label": "ashby groqinc",
+"url": "https://api.ashbyhq.com/posting-api/job-board/groqinc"
+},
+{
+"label": "lever groqinc",
+"url": "https://api.lever.co/v0/postings/groqinc?mode=json&limit=1"
+},
+{
+"label": "gh sambanova",
+"url": "https://boards-api.greenhouse.io/v1/boards/sambanova/jobs?content=false"
+},
+{
+"label": "ashby sambanova",
+"url": "https://api.ashbyhq.com/posting-api/job-board/sambanova"
+},
+{
+"label": "lever sambanova",
+"url": "https://api.lever.co/v0/postings/sambanova?mode=json&limit=1"
+},
+{
+"label": "gh sambanovasystems",
+"url": "https://boards-api.greenhouse.io/v1/boards/sambanovasystems/jobs?content=false"
+},
+{
+"label": "ashby sambanovasystems",
+"url": "https://api.ashbyhq.com/posting-api/job-board/sambanovasystems"
+},
+{
+"label": "lever sambanovasystems",
+"url": "https://api.lever.co/v0/postings/sambanovasystems?mode=json&limit=1"
+},
+{
+"label": "gh ayarlabs",
+"url": "https://boards-api.greenhouse.io/v1/boards/ayarlabs/jobs?content=false"
+},
+{
+"label": "ashby ayarlabs",
+"url": "https://api.ashbyhq.com/posting-api/job-board/ayarlabs"
+},
+{
+"label": "lever ayarlabs",
+"url": "https://api.lever.co/v0/postings/ayarlabs?mode=json&limit=1"
+},
+{
+"label": "gh cursor",
+"url": "https://boards-api.greenhouse.io/v1/boards/cursor/jobs?content=false"
+},
+{
+"label": "ashby cursor",
+"url": "https://api.ashbyhq.com/posting-api/job-board/cursor"
+},
+{
+"label": "lever cursor",
+"url": "https://api.lever.co/v0/postings/cursor?mode=json&limit=1"
+},
+{
+"label": "gh anysphere",
+"url": "https://boards-api.greenhouse.io/v1/boards/anysphere/jobs?content=false"
+},
+{
+"label": "ashby anysphere",
+"url": "https://api.ashbyhq.com/posting-api/job-board/anysphere"
+},
+{
+"label": "lever anysphere",
+"url": "https://api.lever.co/v0/postings/anysphere?mode=json&limit=1"
+},
+{
+"label": "gh lattice",
+"url": "https://boards-api.greenhouse.io/v1/boards/lattice/jobs?content=false"
+},
+{
+"label": "ashby lattice",
+"url": "https://api.ashbyhq.com/posting-api/job-board/lattice"
+},
+{
+"label": "lever lattice",
+"url": "https://api.lever.co/v0/postings/lattice?mode=json&limit=1"
+},
+{
+"label": "gh deepmind",
+"url": "https://boards-api.greenhouse.io/v1/boards/deepmind/jobs?content=false"
+},
+{
+"label": "ashby deepmind",
+"url": "https://api.ashbyhq.com/posting-api/job-board/deepmind"
+},
+{
+"label": "lever deepmind",
+"url": "https://api.lever.co/v0/postings/deepmind?mode=json&limit=1"
+},
+{
+"label": "gh rivos",
+"url": "https://boards-api.greenhouse.io/v1/boards/rivos/jobs?content=false"
+},
+{
+"label": "ashby rivos",
+"url": "https://api.ashbyhq.com/posting-api/job-board/rivos"
+},
+{
+"label": "lever rivos",
+"url": "https://api.lever.co/v0/postings/rivos?mode=json&limit=1"
+},
+{
+"label": "gh ampere",
+"url": "https://boards-api.greenhouse.io/v1/boards/ampere/jobs?content=false"
+},
+{
+"label": "ashby ampere",
+"url": "https://api.ashbyhq.com/posting-api/job-board/ampere"
+},
+{
+"label": "lever ampere",
+"url": "https://api.lever.co/v0/postings/ampere?mode=json&limit=1"
+},
+{
+"label": "gh amperecomputing",
+"url": "https://boards-api.greenhouse.io/v1/boards/amperecomputing/jobs?content=false"
+},
+{
+"label": "ashby amperecomputing",
+"url": "https://api.ashbyhq.com/posting-api/job-board/amperecomputing"
+},
+{
+"label": "lever amperecomputing",
+"url": "https://api.lever.co/v0/postings/amperecomputing?mode=json&limit=1"
+},
+{
+"label": "gh fiveringsllc",
+"url": "https://boards-api.greenhouse.io/v1/boards/fiveringsllc/jobs?content=false"
+},
+{
+"label": "ashby fiveringsllc",
+"url": "https://api.ashbyhq.com/posting-api/job-board/fiveringsllc"
+},
+{
+"label": "lever fiveringsllc",
+"url": "https://api.lever.co/v0/postings/fiveringsllc?mode=json&limit=1"
+},
+{
+"label": "gh tenstorrent",
+"url": "https://boards-api.greenhouse.io/v1/boards/tenstorrent/jobs?content=false"
+},
+{
+"label": "ashby tenstorrent",
+"url": "https://api.ashbyhq.com/posting-api/job-board/tenstorrent"
+},
+{
+"label": "lever tenstorrent",
+"url": "https://api.lever.co/v0/postings/tenstorrent?mode=json&limit=1"
+},
+{
+"label": "gh etched",
+"url": "https://boards-api.greenhouse.io/v1/boards/etched/jobs?content=false"
+},
+{
+"label": "ashby etched",
+"url": "https://api.ashbyhq.com/posting-api/job-board/etched"
+},
+{
+"label": "lever etched",
+"url": "https://api.lever.co/v0/postings/etched?mode=json&limit=1"
+},
+{
+"label": "gh mistral.ai",
+"url": "https://boards-api.greenhouse.io/v1/boards/mistral.ai/jobs?content=false"
+},
+{
+"label": "ashby mistral.ai",
+"url": "https://api.ashbyhq.com/posting-api/job-board/mistral.ai"
+},
+{
+"label": "lever mistral.ai",
+"url": "https://api.lever.co/v0/postings/mistral.ai?mode=json&limit=1"
+},
+{
+"label": "gh applied",
+"url": "https://boards-api.greenhouse.io/v1/boards/applied/jobs?content=false"
+},
+{
+"label": "ashby applied",
+"url": "https://api.ashbyhq.com/posting-api/job-board/applied"
+},
+{
+"label": "lever applied",
+"url": "https://api.lever.co/v0/postings/applied?mode=json&limit=1"
+},
+{
+"label": "gh skydio",
+"url": "https://boards-api.greenhouse.io/v1/boards/skydio/jobs?content=false"
+},
+{
+"label": "ashby skydio",
+"url": "https://api.ashbyhq.com/posting-api/job-board/skydio"
+},
+{
+"label": "lever skydio",
+"url": "https://api.lever.co/v0/postings/skydio?mode=json&limit=1"
+},
+{
+"label": "gh zipline",
+"url": "https://boards-api.greenhouse.io/v1/boards/zipline/jobs?content=false"
+},
+{
+"label": "ashby zipline",
+"url": "https://api.ashbyhq.com/posting-api/job-board/zipline"
+},
+{
+"label": "lever zipline",
+"url": "https://api.lever.co/v0/postings/zipline?mode=json&limit=1"
+},
+{
+"label": "gh figure",
+"url": "https://boards-api.greenhouse.io/v1/boards/figure/jobs?content=false"
+},
+{
+"label": "ashby figure",
+"url": "https://api.ashbyhq.com/posting-api/job-board/figure"
+},
+{
+"label": "lever figure",
+"url": "https://api.lever.co/v0/postings/figure?mode=json&limit=1"
+},
+{
+"label": "gh neuralink",
+"url": "https://boards-api.greenhouse.io/v1/boards/neuralink/jobs?content=false"
+},
+{
+"label": "ashby neuralink",
+"url": "https://api.ashbyhq.com/posting-api/job-board/neuralink"
+},
+{
+"label": "lever neuralink",
+"url": "https://api.lever.co/v0/postings/neuralink?mode=json&limit=1"
+},
+{
+"label": "gh xai",
+"url": "https://boards-api.greenhouse.io/v1/boards/xai/jobs?content=false"
+},
+{
+"label": "ashby xai",
+"url": "https://api.ashbyhq.com/posting-api/job-board/xai"
+},
+{
+"label": "lever xai",
+"url": "https://api.lever.co/v0/postings/xai?mode=json&limit=1"
+},
+{
+"label": "gh physicalintelligence",
+"url": "https://boards-api.greenhouse.io/v1/boards/physicalintelligence/jobs?content=false"
+},
+{
+"label": "ashby physicalintelligence",
+"url": "https://api.ashbyhq.com/posting-api/job-board/physicalintelligence"
+},
+{
+"label": "lever physicalintelligence",
+"url": "https://api.lever.co/v0/postings/physicalintelligence?mode=json&limit=1"
+},
+{
+"label": "gh cognition",
+"url": "https://boards-api.greenhouse.io/v1/boards/cognition/jobs?content=false"
+},
+{
+"label": "ashby cognition",
+"url": "https://api.ashbyhq.com/posting-api/job-board/cognition"
+},
+{
+"label": "lever cognition",
+"url": "https://api.lever.co/v0/postings/cognition?mode=json&limit=1"
+},
+{
+"label": "gh perplexity",
+"url": "https://boards-api.greenhouse.io/v1/boards/perplexity/jobs?content=false"
+},
+{
+"label": "ashby perplexity",
+"url": "https://api.ashbyhq.com/posting-api/job-board/perplexity"
+},
+{
+"label": "lever perplexity",
+"url": "https://api.lever.co/v0/postings/perplexity?mode=json&limit=1"
+},
+{
+"label": "gh scaleai",
+"url": "https://boards-api.greenhouse.io/v1/boards/scaleai/jobs?content=false"
+},
+{
+"label": "ashby scaleai",
+"url": "https://api.ashbyhq.com/posting-api/job-board/scaleai"
+},
+{
+"label": "lever scaleai",
+"url": "https://api.lever.co/v0/postings/scaleai?mode=json&limit=1"
+},
+{
+"label": "gh openai",
+"url": "https://boards-api.greenhouse.io/v1/boards/openai/jobs?content=false"
+},
+{
+"label": "ashby openai",
+"url": "https://api.ashbyhq.com/posting-api/job-board/openai"
+},
+{
+"label": "lever openai",
+"url": "https://api.lever.co/v0/postings/openai?mode=json&limit=1"
+},
+{
+"label": "gh anthropic",
+"url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs?content=false"
+},
+{
+"label": "ashby anthropic",
+"url": "https://api.ashbyhq.com/posting-api/job-board/anthropic"
+},
+{
+"label": "lever anthropic",
+"url": "https://api.lever.co/v0/postings/anthropic?mode=json&limit=1"
+},
+{
+"label": "ef explore.jobs.netflix.net",
+"url": "https://explore.jobs.netflix.net/api/pcsx/search?domain=netflix.com&query=intern&location=&start=0&sort_by=timestamp"
+},
+{
+"label": "ef morganstanley.eightfold.ai",
+"url": "https://morganstanley.eightfold.ai/api/pcsx/search?domain=morganstanley.com&query=intern&location=&start=0&sort_by=timestamp"
+},
+{
+"label": "ef ebay.eightfold.ai",
+"url": "https://ebay.eightfold.ai/api/pcsx/search?domain=ebay.com&query=intern&location=&start=0&sort_by=timestamp"
+},
+{
+"label": "ef att.eightfold.ai",
+"url": "https://att.eightfold.ai/api/pcsx/search?domain=att.com&query=intern&location=&start=0&sort_by=timestamp"
+},
+{
+"label": "ef qualcomm.eightfold.ai",
+"url": "https://qualcomm.eightfold.ai/api/pcsx/search?domain=qualcomm.com&query=intern&location=&start=0&sort_by=timestamp"
+},
+{
+"label": "ef lockheedmartin.eightfold.ai",
+"url": "https://lockheedmartin.eightfold.ai/api/pcsx/search?domain=lockheedmartin.com&query=intern&location=&start=0&sort_by=timestamp"
+},
+{
+"label": "ef johndeere.eightfold.ai",
+"url": "https://johndeere.eightfold.ai/api/pcsx/search?domain=johndeere.com&query=intern&location=&start=0&sort_by=timestamp"
+},
+{
+"label": "ef starbucks.eightfold.ai",
+"url": "https://starbucks.eightfold.ai/api/pcsx/search?domain=starbucks.com&query=intern&location=&start=0&sort_by=timestamp"
+},
+{
+"label": "ef amex.eightfold.ai",
+"url": "https://amex.eightfold.ai/api/pcsx/search?domain=aexp.com&query=intern&location=&start=0&sort_by=timestamp"
+},
+{
+"label": "ef vmware.eightfold.ai",
+"url": "https://vmware.eightfold.ai/api/pcsx/search?domain=broadcom.com&query=intern&location=&start=0&sort_by=timestamp"
+},
+{
+"label": "jpmc oracle",
+"url": "https://jpmc.fa.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&finder=findReqs;siteNumber=CX_1001,limit=5,keyword=intern,sortBy=POSTING_DATES_DESC"
+},
+{
+"label": "emerson oracle",
+"url": "https://hdjq.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&finder=findReqs;siteNumber=CX_1,limit=5,keyword=intern,sortBy=POSTING_DATES_DESC"
+}
 ]

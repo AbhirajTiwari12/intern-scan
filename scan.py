@@ -474,7 +474,8 @@ def _iso(s):
     return parse_posted(s) if s else None
 
 def ats_greenhouse(b):
-    base = "https://boards-api.eu.greenhouse.io" if b.get("eu") else "https://boards-api.greenhouse.io"
+    # EU-hosted boards are served by the main API too (boards-api.eu.greenhouse.io doesn't resolve)
+    base = "https://boards-api.greenhouse.io"
     d = get_json(f"{base}/v1/boards/{b['slug']}/jobs")
     for j in d.get("jobs", []):
         yield {"title": j.get("title", ""), "location": (j.get("location") or {}).get("name", ""),
@@ -557,13 +558,27 @@ def ats_jibe(b):
                "text": (j.get("description") or "") + " " + (j.get("qualifications") or ""), "id": f"u:jb:{b['host']}:{rid}"}
 
 def ats_eightfold(b):
+    # /api/apply/v2/jobs now answers 403 "Not authorized for PCSX"; /api/pcsx/search is the live endpoint
     host = b.get("host") or f"{b['slug']}.eightfold.ai"
     dom = b.get("domain") or f"{b['slug']}.com"
-    d = get_json(f"https://{host}/api/apply/v2/jobs?domain={dom}&query=intern&sort_by=timestamp&num=50")
-    for j in d.get("positions", []):
-        yield {"title": j.get("name", ""), "location": j.get("location", ""),
-               "url": j.get("canonicalPositionUrl") or f"https://{host}/careers/job/{j.get('id')}",
-               "posted": j.get("t_create"), "id": f"u:ef:{host}:{j.get('id')}"}
+    seen = set()
+    for q in ("intern", "co-op"):
+        for start in (0, 10, 20, 30, 40):
+            d = get_json(f"https://{host}/api/pcsx/search?domain={dom}&query={urllib.parse.quote(q)}&location=&start={start}&sort_by=timestamp")
+            pos = ((d.get("data") or {}).get("positions")) or []
+            for j in pos:
+                if j.get("id") in seen:
+                    continue
+                seen.add(j.get("id"))
+                locs = j.get("standardizedLocations") or j.get("locations") or []
+                url = j.get("positionUrl") or j.get("canonicalPositionUrl") or f"/careers/job/{j.get('id')}"
+                if url.startswith("/"):
+                    url = f"https://{host}{url}"
+                ts = j.get("postedTs") or j.get("t_create")
+                yield {"title": j.get("name", ""), "location": "; ".join(locs) if isinstance(locs, list) else str(locs),
+                       "url": url, "posted": int(ts) if ts else None, "id": f"u:ef:{host}:{j.get('id')}"}
+            if len(pos) < 10:
+                break
 
 def ats_rippling(b):
     d = get_json(f"https://api.rippling.com/platform/api/ats/v1/board/{b['slug']}/jobs")
