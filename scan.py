@@ -41,6 +41,7 @@ class Blocked(Exception):
 _SEM_LIMITS = {"myworkdayjobs.com": 6, "icims.com": 8, "oraclecloud.com": 8, "successfactors.com": 6}
 _sems, _sems_lock = {}, threading.Lock()
 _nolimit = threading.BoundedSemaphore(10000)
+FAMILY_SECONDS = {}   # summed fetch time per ATS family, for tuning
 DEADLINE = None   # set in main(); requests stop soon after it so the run always ends on time
 
 def _host_sem(host):
@@ -510,7 +511,7 @@ def ats_workday(b):
     base = f"https://{host}/wday/cxs/{tenant}/{site}"
     page_root = f"https://{host}/recruiting/{tenant}/{site}" if "myworkdaysite" in host else f"https://{host}/{site}"
     seen = set()
-    for q in b.get("queries") or ["intern", "internship", "co-op"]:
+    for q in b.get("queries") or ["internship", "intern", "co-op"]:
         posts, off, total = [], 0, None
         while True:
             d = post_json(f"{base}/jobs", {"appliedFacets": {}, "limit": 20, "offset": off, "searchText": q})
@@ -797,6 +798,17 @@ def main():
 
     jobs = []
     pool = cf.ThreadPoolExecutor(max_workers=args.workers)
+    # Rate-limited hosts get their own small pools, so their queue can't tie up the workers
+    # that serve every other ATS (they'd otherwise sit blocked on the host semaphore).
+    side_pools = {}
+    def fam_pool(b):
+        host = b.get("host") or ""
+        for suf, n in _SEM_LIMITS.items():
+            if b["ats"] == "workday" and suf == "myworkdayjobs.com" or host.endswith(suf):
+                if suf not in side_pools:
+                    side_pools[suf] = cf.ThreadPoolExecutor(max_workers=n)
+                return side_pools[suf]
+        return pool
     if "simplify" in srcs:
         jobs.append(("simplify", None, None, pool.submit(fetch_simplify)))
     if "trackers" in srcs:
@@ -812,6 +824,17 @@ def main():
                 if b.get("disabled") or b.get("ats") not in ATS:
                     continue
                 boards.append((c, b))
+        # Rated (tier list, incl. G4), pursued and DC-area companies first, every run. The rest go
+        # stalest-first, so if a run runs out of time the boards it skipped are first next run.
+        pursuing = {norm_company(n) for n in reg.data.get("pursuing", [])}
+        def _bkey(b):
+            return b.get("key") or json.dumps({k: v for k, v in b.items() if k in ("ats", "slug", "host", "tenant", "site")}, sort_keys=True)
+        def _prio(cb):
+            c, b = cb
+            top = TIER_RANK.get(c.get("tier"), -1) >= 0 or c.get("dc_area") or norm_company(c["name"]) in pursuing
+            st = board_state.get(_bkey(b), {})
+            return (0, -TIER_RANK.get(c.get("tier"), -1), 0) if top else (1, 0, max(st.get("ok") or 0, st.get("err_t") or 0))
+        boards.sort(key=_prio)
         fams = sorted({b["ats"] for _, b in boards})
         probe = dict(zip(fams, pool.map(probe_family, fams)))
         blocked_fams = [f for f, ok in probe.items() if not ok]
@@ -820,8 +843,13 @@ def main():
                 continue
             bk = b.get("key") or json.dumps({k: v for k, v in b.items() if k in ("ats", "slug", "host", "tenant", "site")}, sort_keys=True)
             def run(b=b, c=c):
-                return [dict(x, company=x.pop("company_override", None) or c["name"]) for x in ATS[b["ats"]](b)]
-            jobs.append(("direct:" + b["ats"], b["ats"], bk, pool.submit(run)))
+                t1 = time.time()
+                try:
+                    return [dict(x, company=x.pop("company_override", None) or c["name"]) for x in ATS[b["ats"]](b)]
+                finally:
+                    with _blocked_lock:
+                        FAMILY_SECONDS[b["ats"]] = FAMILY_SECONDS.get(b["ats"], 0) + time.time() - t1
+            jobs.append(("direct:" + b["ats"], b["ats"], bk, fam_pool(b).submit(run)))
     deadline = t0 + args.max_seconds
     skipped = 0
     for name, ats, bk, fut in jobs:
@@ -848,7 +876,8 @@ def main():
             if bk:
                 st = board_state.setdefault(bk, {"first": None})
                 st.update(err=msg[:200], err_t=NOW)
-    pool.shutdown(wait=False, cancel_futures=True)
+    for p in [pool] + list(side_pools.values()):
+        p.shutdown(wait=False, cancel_futures=True)
 
     # ---- classify, filter, dedupe
     known_sources = set(load_json(os.path.join(sd, "sources_seen.json"), []))
@@ -1007,7 +1036,8 @@ def main():
     out = {"run_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(NOW)), "elapsed_s": round(time.time() - t0, 1),
            "new_count": len([r for r in results if not r.get("skip_reason")]), "new": results,
            "sources": stats, "blocked_families": sorted(set(blocked_fams) | {n.split(":")[1] for n, v in stats.items() if n.startswith("direct:") and v.get("blocked") and not v["ok"]}), "errors": len(errors),
-           "baseline_sources": sorted(new_sources), "baseline_boards": len(new_boards), "skipped_out_of_time": skipped}
+           "baseline_sources": sorted(new_sources), "baseline_boards": len(new_boards), "skipped_out_of_time": skipped,
+           "family_seconds": {k: round(v) for k, v in sorted(FAMILY_SECONDS.items(), key=lambda kv: -kv[1])}}
     json.dump(out, sys.stdout, indent=1)
     print()
 

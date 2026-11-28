@@ -128,7 +128,8 @@ def main():
         for b in c['boards'].values():
             b['evidence']['sources'] = sorted(b['evidence']['sources'])
             if b['ats'] == 'workday':
-                b['queries'] = ['intern', 'internship', 'co-op'] if rated else ['intern', 'internship']
+                # Workday search stems 'internship' to match Intern titles too; bare 'intern' is fuzzy (also hits Internal, International), so it goes second and stops early
+                b['queries'] = ['internship', 'intern', 'co-op'] if rated else ['internship']
             b['verified'] = 'live posting URL' if b['evidence']['postings'] else 'manual, unverified'
             boards.append(b)
         # drop stale duplicate Workday sites: keep sites with a posting in the last 400 days, or the newest one
