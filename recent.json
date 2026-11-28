@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-11-28T19:47:59Z",
+ "generated_utc": "2026-11-28T19:58:01Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-11-28T19:43:41Z",
-  "elapsed_s": 257.2,
-  "new_count": 3,
-  "errors": 67,
+  "run_utc": "2026-11-28T19:53:48Z",
+  "elapsed_s": 253.0,
+  "new_count": 1,
+  "errors": 69,
   "blocked_families": [],
   "skipped_out_of_time": 0,
-  "direct_boards_ok": 2746,
-  "direct_boards_errors": 67,
+  "direct_boards_ok": 2744,
+  "direct_boards_errors": 69,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "Arm",
@@ -636,8 +636,35 @@
    "err": ""
   }
  ],
- "count": 48,
+ "count": 49,
  "items": [
+  {
+   "company": "BetaNXT",
+   "title": "Intern - Cloud &Technology Infrastructure",
+   "location": "Cary, NC",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=21b5e71b-5e64-4d33-b8de-26ea145e664a&jobId=624270",
+   "posted_utc": "2026-11-28T19:53Z",
+   "posted_hours_ago": 0.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-11-28T19:53Z",
+   "terms": [],
+   "source": [
+    "speedyapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "published_utc": "2026-11-28T19:58Z",
+   "due_hour_utc": "2026-11-28T20:00Z",
+   "due_half_hour_utc": "2026-11-28T20:00Z",
+   "send_slot_utc": "2026-11-28T20:00Z"
+  },
   {
    "company": "Jacobs",
    "title": "Engineer/Architecture Intern - Airports/ Aviation Infrastructure - Summer 2027",
