@@ -41,6 +41,7 @@ class Blocked(Exception):
 _SEM_LIMITS = {"myworkdayjobs.com": 6, "icims.com": 8, "oraclecloud.com": 8, "successfactors.com": 6}
 _sems, _sems_lock = {}, threading.Lock()
 _nolimit = threading.BoundedSemaphore(10000)
+DEADLINE = None   # set in main(); requests stop soon after it so the run always ends on time
 
 def _host_sem(host):
     for suf, n in _SEM_LIMITS.items():
@@ -66,13 +67,15 @@ def _req(url, data=None, headers=None, timeout=20, method=None):
     sem = _host_sem(host)
     try:
         for attempt in range(4):
+            if DEADLINE and time.time() > DEADLINE + 90:
+                raise TimeoutError("past run time budget")
             try:
                 with sem:
                     with urllib.request.urlopen(r, timeout=timeout) as resp:
                         return resp.read()
             except urllib.error.HTTPError as e:
                 # Workday (and some others) rate-limit per client IP across tenants; back off and retry
-                if e.code in (429, 503) and attempt < 3:
+                if e.code in (429, 503) and attempt < 3 and not (DEADLINE and time.time() > DEADLINE):
                     try:
                         wait = float(e.headers.get("Retry-After") or 0)
                     except Exception:
@@ -564,13 +567,24 @@ def ats_eightfold(b):
     seen = set()
     for q in ("intern", "co-op"):
         for start in (0, 10, 20, 30, 40):
-            d = get_json(f"https://{host}/api/pcsx/search?domain={dom}&query={urllib.parse.quote(q)}&location=&start={start}&sort_by=timestamp")
-            pos = ((d.get("data") or {}).get("positions")) or []
+            if b.get("_v2"):
+                d = get_json(f"https://{host}/api/apply/v2/jobs?domain={dom}&query={urllib.parse.quote(q)}&start={start}&num=10&sort_by=timestamp")
+                pos = d.get("positions") or []
+            else:
+                try:
+                    d = get_json(f"https://{host}/api/pcsx/search?domain={dom}&query={urllib.parse.quote(q)}&location=&start={start}&sort_by=timestamp")
+                except urllib.error.HTTPError as e:
+                    if e.code != 403:
+                        raise
+                    b["_v2"] = True   # some tenants (e.g. Netflix) haven't moved to PCSX: use the older endpoint
+                    d = get_json(f"https://{host}/api/apply/v2/jobs?domain={dom}&query={urllib.parse.quote(q)}&start={start}&num=10&sort_by=timestamp")
+                pos = ((d.get("data") or {}).get("positions")) if "data" in d else d.get("positions")
+                pos = pos or []
             for j in pos:
                 if j.get("id") in seen:
                     continue
                 seen.add(j.get("id"))
-                locs = j.get("standardizedLocations") or j.get("locations") or []
+                locs = j.get("standardizedLocations") or j.get("locations") or j.get("location") or []
                 url = j.get("positionUrl") or j.get("canonicalPositionUrl") or f"/careers/job/{j.get('id')}"
                 if url.startswith("/"):
                     url = f"https://{host}{url}"
@@ -703,6 +717,8 @@ def main():
     ap.add_argument("--no-detail", action="store_true", help="skip per-posting citizenship check")
     args = ap.parse_args()
     t0 = time.time()
+    global DEADLINE
+    DEADLINE = t0 + args.max_seconds
     sd = args.state_dir
     seen_path, fs_path, bs_path = (os.path.join(sd, n) for n in ("seen.json", "firstseen.json", "board_state.json"))
     err_log = os.path.join(sd, "errors.log")
@@ -874,7 +890,9 @@ def main():
     def elig(g):
         if g.get("sponsorship") == "U.S. Citizenship is Required":
             return "citizen_or_clearance", "Simplify marks this as U.S. citizenship required"
-        txt = None if args.no_detail else fetch_detail_text(g)
+        # backfill isn't urgent, and the run must end on time: skip the detail fetch for those
+        skip = args.no_detail or g.get("backfill") or time.time() > deadline + 60
+        txt = None if skip else fetch_detail_text(g)
         return eligibility_from_text(txt or g.get("text"))
     with cf.ThreadPoolExecutor(max_workers=8) as p2:
         eligs = list(p2.map(elig, out_new)) if out_new else []
@@ -938,3 +956,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+    sys.stdout.flush()
+    os._exit(0)   # don't wait on worker threads still stuck in slow requests

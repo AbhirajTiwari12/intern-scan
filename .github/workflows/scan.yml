@@ -32,7 +32,7 @@ jobs:
           restore-keys: scan-state-
       - name: Scan
         run: |
-          python3 scan.py --state-dir . --registry companies.json --workers 48 --max-seconds 360 > latest.json
+          python3 scan.py --state-dir . --registry companies.json --workers 48 --max-seconds 300 > latest.json
           python3 make_recent.py
           echo "--- errors by family"; cut -d" " -f2 errors.log 2>/dev/null | sort | uniq -c || true
           echo "--- non-404 errors"; grep -v "404: Not Found" errors.log 2>/dev/null | tail -n 60 || true

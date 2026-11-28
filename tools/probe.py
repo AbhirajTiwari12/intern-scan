@@ -8,7 +8,8 @@ class NoRedir(urllib.request.HTTPRedirectHandler):
         return None
 NOREDIR = urllib.request.build_opener(NoRedir)
 
-def go(label, url, data=None, headers=None, noredirect=False):
+import re
+def go(label, url, data=None, headers=None, noredirect=False, grep=None):
     h = dict(BROWSER); h.update(headers or {})
     body = json.dumps(data).encode() if data is not None else None
     if body: h["Content-Type"] = "application/json"
@@ -17,6 +18,10 @@ def go(label, url, data=None, headers=None, noredirect=False):
         with opener(urllib.request.Request(url, data=body, headers=h), timeout=20) as r:
             b = r.read()
             print("OK ", r.status, label, len(b), b[:300].decode("utf-8", "replace").replace("\n", " "))
+            if grep:
+                txt = b.decode("utf-8", "replace")
+                for m in list(dict.fromkeys(re.findall(grep, txt)))[:40]:
+                    print("   GREP", label, (m if isinstance(m, str) else " | ".join(m))[:240])
     except urllib.error.HTTPError as e:
         if e.code in (301, 302, 303, 307, 308):
             print("RED", e.code, label, e.headers.get("Location")); return
@@ -26,6 +31,6 @@ def go(label, url, data=None, headers=None, noredirect=False):
 tests = json.load(open(sys.argv[1]))
 import time
 for t in tests:
-    go(t["label"], t["url"], t.get("data"), t.get("headers"), t.get("noredirect", False))
+    go(t["label"], t["url"], t.get("data"), t.get("headers"), t.get("noredirect", False), t.get("grep"))
     if "myworkdayjobs" in t["url"]:
         time.sleep(1.5)

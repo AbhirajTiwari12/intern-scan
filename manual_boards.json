@@ -1,48 +1,379 @@
 {
  "_note": "Board ids for tier-list companies whose postings use custom domains, so build_registry.py can't read the slug from a URL. Unverified until scan.py gets jobs back on an open network (see board_state.json).",
- "Stripe": [{"ats": "greenhouse", "slug": "stripe"}],
- "Databricks": [{"ats": "greenhouse", "slug": "databricks"}],
- "Google DeepMind": [{"ats": "greenhouse", "slug": "deepmind"}],
- "OpenAI": [{"ats": "ashby", "slug": "openai"}],
- "Cerebras": [{"ats": "greenhouse", "slug": "cerebrassystems"}],
- "Waymo": [{"ats": "greenhouse", "slug": "waymo"}],
- "Zipline": [{"ats": "greenhouse", "slug": "flyzipline"}],
- "Airbnb": [{"ats": "greenhouse", "slug": "airbnb"}],
- "Pinterest": [{"ats": "greenhouse", "slug": "pinterest"}],
- "Roblox": [{"ats": "greenhouse", "slug": "roblox"}],
- "Coinbase": [{"ats": "greenhouse", "slug": "coinbase"}],
- "Datadog": [{"ats": "greenhouse", "slug": "datadog"}],
- "Reddit": [{"ats": "greenhouse", "slug": "reddit"}],
- "Lyft": [{"ats": "greenhouse", "slug": "lyft"}],
- "Discord": [{"ats": "greenhouse", "slug": "discord"}],
- "Brex": [{"ats": "greenhouse", "slug": "brex"}],
- "Instacart": [{"ats": "greenhouse", "slug": "instacart"}],
- "Samsara": [{"ats": "greenhouse", "slug": "samsara"}],
- "MongoDB": [{"ats": "greenhouse", "slug": "mongodb"}],
- "Okta": [{"ats": "greenhouse", "slug": "okta"}],
- "Dropbox": [{"ats": "greenhouse", "slug": "dropbox"}],
- "Asana": [{"ats": "greenhouse", "slug": "asana"}],
- "Toast": [{"ats": "greenhouse", "slug": "toast"}],
- "Chime": [{"ats": "greenhouse", "slug": "chime"}],
- "Airtable": [{"ats": "greenhouse", "slug": "airtable"}],
- "Epic Games": [{"ats": "greenhouse", "slug": "epicgames"}],
- "Groq": [{"ats": "greenhouse", "slug": "groq"}],
- "Nuro": [{"ats": "greenhouse", "slug": "nuro"}],
- "Jump Trading": [{"ats": "greenhouse", "slug": "jumptrading"}],
- "Tower Research": [{"ats": "greenhouse", "slug": "towerresearchcapital"}],
- "Hudson River Trading": [{"ats": "greenhouse", "slug": "wehrtyou"}],
- "Agility Robotics": [{"ats": "greenhouse", "slug": "agilityrobotics"}],
- "Plaid": [{"ats": "lever", "slug": "plaid"}],
- "Netflix": [{"ats": "eightfold", "host": "explore.jobs.netflix.net", "slug": "netflix", "domain": "netflix.com"}],
- "Microsoft": [{"ats": "eightfold", "host": "apply.careers.microsoft.com", "slug": "microsoft", "domain": "microsoft.com"}],
- "Arm": [{"ats": "workday", "host": "arm.wd3.myworkdayjobs.com", "tenant": "arm", "site": "Careers", "queries": ["intern", "internship", "graduate"]}],
- "Broadcom": [{"ats": "workday", "host": "broadcom.wd1.myworkdayjobs.com", "tenant": "broadcom", "site": "External_Career", "queries": ["intern", "internship", "co-op"]}],
- "Lam Research": [{"ats": "workday", "host": "lamresearch.wd1.myworkdayjobs.com", "tenant": "lamresearch", "site": "LAM", "queries": ["intern", "internship", "co-op"]}],
- "Amazon": [{"ats": "amazon", "slug": "amazon"}],
- "HawkEye 360": [{"ats": "greenhouse", "slug": "hawkeye360"}],
- "IonQ": [{"ats": "greenhouse", "slug": "ionq"}],
- "Shield AI": [{"ats": "lever", "slug": "shieldai"}],
- "Saronic": [{"ats": "ashby", "slug": "saronic"}],
- "Cognition": [{"ats": "ashby", "slug": "cognition"}],
- "Physical Intelligence": [{"ats": "ashby", "slug": "physicalintelligence"}]
+ "Stripe": [
+  {
+   "ats": "greenhouse",
+   "slug": "stripe"
+  }
+ ],
+ "Databricks": [
+  {
+   "ats": "greenhouse",
+   "slug": "databricks"
+  }
+ ],
+ "Google DeepMind": [
+  {
+   "ats": "greenhouse",
+   "slug": "deepmind"
+  }
+ ],
+ "OpenAI": [
+  {
+   "ats": "ashby",
+   "slug": "openai"
+  }
+ ],
+ "Cerebras": [
+  {
+   "ats": "ashby",
+   "slug": "cerebras"
+  },
+  {
+   "ats": "greenhouse",
+   "slug": "cerebrassystems",
+   "disabled": true
+  }
+ ],
+ "Waymo": [
+  {
+   "ats": "greenhouse",
+   "slug": "waymo"
+  }
+ ],
+ "Zipline": [
+  {
+   "ats": "greenhouse",
+   "slug": "flyzipline"
+  }
+ ],
+ "Airbnb": [
+  {
+   "ats": "greenhouse",
+   "slug": "airbnb"
+  }
+ ],
+ "Pinterest": [
+  {
+   "ats": "greenhouse",
+   "slug": "pinterest"
+  }
+ ],
+ "Roblox": [
+  {
+   "ats": "greenhouse",
+   "slug": "roblox"
+  }
+ ],
+ "Coinbase": [
+  {
+   "ats": "greenhouse",
+   "slug": "coinbase"
+  }
+ ],
+ "Datadog": [
+  {
+   "ats": "greenhouse",
+   "slug": "datadog"
+  }
+ ],
+ "Reddit": [
+  {
+   "ats": "greenhouse",
+   "slug": "reddit"
+  }
+ ],
+ "Lyft": [
+  {
+   "ats": "greenhouse",
+   "slug": "lyft"
+  }
+ ],
+ "Discord": [
+  {
+   "ats": "greenhouse",
+   "slug": "discord"
+  }
+ ],
+ "Brex": [
+  {
+   "ats": "greenhouse",
+   "slug": "brex"
+  }
+ ],
+ "Instacart": [
+  {
+   "ats": "greenhouse",
+   "slug": "instacart"
+  }
+ ],
+ "Samsara": [
+  {
+   "ats": "greenhouse",
+   "slug": "samsara"
+  }
+ ],
+ "MongoDB": [
+  {
+   "ats": "greenhouse",
+   "slug": "mongodb"
+  }
+ ],
+ "Okta": [
+  {
+   "ats": "greenhouse",
+   "slug": "okta"
+  }
+ ],
+ "Dropbox": [
+  {
+   "ats": "greenhouse",
+   "slug": "dropbox"
+  }
+ ],
+ "Asana": [
+  {
+   "ats": "greenhouse",
+   "slug": "asana"
+  }
+ ],
+ "Toast": [
+  {
+   "ats": "greenhouse",
+   "slug": "toast"
+  }
+ ],
+ "Chime": [
+  {
+   "ats": "greenhouse",
+   "slug": "chime"
+  }
+ ],
+ "Airtable": [
+  {
+   "ats": "greenhouse",
+   "slug": "airtable"
+  }
+ ],
+ "Epic Games": [
+  {
+   "ats": "greenhouse",
+   "slug": "epicgames"
+  }
+ ],
+ "Groq": [
+  {
+   "ats": "greenhouse",
+   "slug": "groq"
+  }
+ ],
+ "Nuro": [
+  {
+   "ats": "greenhouse",
+   "slug": "nuro"
+  }
+ ],
+ "Jump Trading": [
+  {
+   "ats": "greenhouse",
+   "slug": "jumptrading"
+  }
+ ],
+ "Tower Research": [
+  {
+   "ats": "greenhouse",
+   "slug": "towerresearchcapital"
+  }
+ ],
+ "Hudson River Trading": [
+  {
+   "ats": "greenhouse",
+   "slug": "wehrtyou"
+  }
+ ],
+ "Agility Robotics": [
+  {
+   "ats": "greenhouse",
+   "slug": "agilityrobotics"
+  }
+ ],
+ "Plaid": [
+  {
+   "ats": "lever",
+   "slug": "plaid"
+  }
+ ],
+ "Netflix": [
+  {
+   "ats": "eightfold",
+   "host": "explore.jobs.netflix.net",
+   "slug": "netflix",
+   "domain": "netflix.com"
+  }
+ ],
+ "Microsoft": [
+  {
+   "ats": "eightfold",
+   "host": "apply.careers.microsoft.com",
+   "slug": "microsoft",
+   "domain": "microsoft.com"
+  }
+ ],
+ "Arm": [
+  {
+   "ats": "workday",
+   "host": "arm.wd3.myworkdayjobs.com",
+   "tenant": "arm",
+   "site": "Careers",
+   "queries": [
+    "intern",
+    "internship",
+    "graduate"
+   ]
+  }
+ ],
+ "Broadcom": [
+  {
+   "ats": "workday",
+   "host": "broadcom.wd1.myworkdayjobs.com",
+   "tenant": "broadcom",
+   "site": "External_Career",
+   "queries": [
+    "intern",
+    "internship",
+    "co-op"
+   ]
+  }
+ ],
+ "Lam Research": [
+  {
+   "ats": "workday",
+   "host": "lamresearch.wd1.myworkdayjobs.com",
+   "tenant": "lamresearch",
+   "site": "LAM",
+   "queries": [
+    "intern",
+    "internship",
+    "co-op"
+   ]
+  }
+ ],
+ "Amazon": [
+  {
+   "ats": "amazon",
+   "slug": "amazon"
+  }
+ ],
+ "HawkEye 360": [
+  {
+   "ats": "greenhouse",
+   "slug": "hawkeye360"
+  }
+ ],
+ "IonQ": [
+  {
+   "ats": "greenhouse",
+   "slug": "ionq"
+  }
+ ],
+ "Shield AI": [
+  {
+   "ats": "lever",
+   "slug": "shieldai"
+  }
+ ],
+ "Saronic": [
+  {
+   "ats": "ashby",
+   "slug": "saronic"
+  }
+ ],
+ "Cognition": [
+  {
+   "ats": "ashby",
+   "slug": "cognition"
+  }
+ ],
+ "Physical Intelligence": [
+  {
+   "ats": "ashby",
+   "slug": "physicalintelligence"
+  }
+ ],
+ "Mistral": [
+  {
+   "ats": "ashby",
+   "slug": "mistral.ai"
+  },
+  {
+   "ats": "ashby",
+   "slug": "mtesting.ai",
+   "disabled": true
+  }
+ ],
+ "Applied Intuition": [
+  {
+   "ats": "ashby",
+   "slug": "applied"
+  },
+  {
+   "ats": "greenhouse",
+   "slug": "appliedintuition",
+   "disabled": true
+  }
+ ],
+ "Five Rings": [
+  {
+   "ats": "greenhouse",
+   "slug": "fiveringsllc"
+  }
+ ],
+ "SambaNova": [
+  {
+   "ats": "greenhouse",
+   "slug": "sambanovasystems"
+  }
+ ],
+ "Cursor": [
+  {
+   "ats": "ashby",
+   "slug": "cursor"
+  }
+ ],
+ "Tenstorrent": [
+  {
+   "ats": "greenhouse",
+   "slug": "tenstorrent"
+  }
+ ],
+ "Morgan Stanley": [
+  {
+   "ats": "eightfold",
+   "slug": "morganstanley",
+   "host": "morganstanley.eightfold.ai",
+   "domain": "morganstanley.com"
+  }
+ ],
+ "JPMorgan": [
+  {
+   "ats": "oracle",
+   "host": "jpmc.fa.oraclecloud.com",
+   "site": "CX_1001"
+  }
+ ],
+ "Emerson": [
+  {
+   "ats": "oracle",
+   "host": "hdjq.fa.us2.oraclecloud.com",
+   "site": "CX_1"
+  }
+ ],
+ "Verizon": [
+  {
+   "ats": "workday",
+   "host": "verizon.wd12.myworkdayjobs.com",
+   "tenant": "verizon",
+   "site": "verizon-careers"
+  }
+ ]
 }

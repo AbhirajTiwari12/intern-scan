@@ -107,7 +107,11 @@ def main():
         if cname.startswith('_'): continue
         c = comps.setdefault(cname, {'name': cname, 'tier': tier_of.get(scan.norm_company(cname)), 'aliases': set(aliases.get(cname, [])), 'boards': {}, 'n_rel': 0, 'last': 0, 'dc_hits': 0})
         for b in blist:
-            c['boards'].setdefault(bkey(b), dict(b, evidence={'postings': 0, 'last_posting_utc': 0, 'sources': {'manual'}}))
+            k = bkey(b)
+            if k in c['boards']:
+                c['boards'][k].update({x: v for x, v in b.items() if x not in ('ats', 'slug', 'host', 'tenant', 'site')})   # e.g. "disabled": true for a dead board
+            else:
+                c['boards'][k] = dict(b, evidence={'postings': 0, 'last_posting_utc': 0, 'sources': {'manual'}})
     # tier companies with no board at all
     for t_norm, t in tier_of.items():
         cn = canon[t_norm]
@@ -130,7 +134,7 @@ def main():
         # drop stale duplicate Workday sites: keep sites with a posting in the last 400 days, or the newest one
         out.append({'name': c['name'], 'tier': c['tier'], 'aliases': sorted(a for a in c['aliases'] if a != c['name'])[:12],
                     'dc_area': is_dc, 'citizen_heavy': nn in cit, 'relevant_postings': c['n_rel'],
-                    'last_posting_utc': c['last'], 'scan': bool(boards) and (rated or is_dc or recent_rel), 'boards': boards})
+                    'last_posting_utc': c['last'], 'scan': any(not b.get('disabled') for b in boards) and (rated or is_dc or recent_rel), 'boards': boards})
     out.sort(key=lambda c: (-scan.TIER_RANK.get(c['tier'], -1), c['name'].lower()))
     reg = {'generated_utc': time.strftime('%Y-%m-%dT%H:%MZ', time.gmtime()), 'pursuing': tiers.PURSUING, 'companies': out}
     scan.atomic_write(os.path.join(HERE, 'companies.json'), reg)
