@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-11-29T15:59:14Z",
+ "generated_utc": "2026-11-29T16:09:36Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-11-29T15:54:40Z",
-  "elapsed_s": 273.8,
-  "new_count": 0,
-  "errors": 67,
+  "run_utc": "2026-11-29T16:04:52Z",
+  "elapsed_s": 283.3,
+  "new_count": 1,
+  "errors": 70,
   "blocked_families": [],
   "skipped_out_of_time": 0,
-  "direct_boards_ok": 2746,
-  "direct_boards_errors": 67,
+  "direct_boards_ok": 2743,
+  "direct_boards_errors": 70,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "Arm",
@@ -4879,8 +4879,35 @@
    "send_slot_utc": "2026-11-28T09:00Z"
   }
  ],
- "backfill_count": 500,
+ "backfill_count": 501,
  "backfill": [
+  {
+   "company": "Micron",
+   "title": "Intern - HVM Area Manufacturing Engineer (AME)",
+   "location": "Boise, ID - Main Site",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---HVM-Area-Manufacturing-Engineer--AME-_JR116168",
+   "posted_utc": "2026-11-02T16:04Z",
+   "posted_hours_ago": 648.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-11-29T16:04Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "published_utc": "2026-11-29T16:09Z",
+   "due_hour_utc": "2026-11-29T17:00Z",
+   "due_half_hour_utc": "2026-11-29T16:30Z",
+   "send_slot_utc": "2026-11-29T17:00Z"
+  },
   {
    "company": "Schneider Electric",
    "title": "Summer 2027 Technical Offer Management Intern",
