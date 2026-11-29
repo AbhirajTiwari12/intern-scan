@@ -1,1688 +1,814 @@
 [
-{
-"company": "Arm",
-"group": "top",
-"aliases": [
-"ARM"
-],
-"boards": [
-{
-"ats": "workday",
-"host": "arm.wd3.myworkdayjobs.com"
-}
-],
-"auto": true
-},
-{
-"company": "Character.AI",
-"group": "top",
-"aliases": [],
-"boards": [
-{
-"ats": "ashby",
-"slug": "character"
-},
-{
-"ats": "greenhouse",
-"slug": "character"
-}
-],
-"auto": true
-},
-{
-"company": "Citadel",
-"group": "top",
-"aliases": [],
-"boards": [],
-"auto": true
-},
-{
-"company": "Citadel Securities",
-"group": "top",
-"aliases": [],
-"boards": [],
-"auto": true
-},
-{
-"company": "D. E. Shaw",
-"group": "top",
-"aliases": [
-"D.E. Shaw",
-"DE Shaw"
-],
-"boards": [],
-"auto": true
-},
-{
-"company": "Google DeepMind",
-"group": "top",
-"aliases": [
-"DeepMind"
-],
-"boards": [
-{
-"ats": "greenhouse",
-"slug": "deepmind"
-},
-{
-"ats": "greenhouse",
-"slug": "googledeepmind"
-}
-],
-"auto": true
-},
-{
-"company": "Groq",
-"group": "top",
-"aliases": [],
-"boards": [
-{
-"ats": "greenhouse",
-"slug": "groq"
-},
-{
-"ats": "ashby",
-"slug": "groq"
-},
-{
-"ats": "lever",
-"slug": "groq"
-}
-],
-"auto": true
-},
-{
-"company": "Hebbia",
-"group": "top",
-"aliases": [],
-"boards": [
-{
-"ats": "ashby",
-"slug": "hebbia"
-},
-{
-"ats": "greenhouse",
-"slug": "hebbia"
-}
-],
-"auto": true
-},
-{
-"company": "Hugging Face",
-"group": "top",
-"aliases": [],
-"boards": [
-{
-"ats": "workable",
-"slug": "huggingface"
-}
-],
-"auto": true
-},
-{
-"company": "Isomorphic Labs",
-"group": "top",
-"aliases": [],
-"boards": [
-{
-"ats": "greenhouse",
-"slug": "isomorphiclabs"
-}
-],
-"auto": true
-},
-{
-"company": "Jump",
-"group": "top",
-"aliases": [],
-"boards": [
-{
-"ats": "greenhouse",
-"slug": "jumptrading"
-}
-],
-"auto": true
-},
-{
-"company": "Linear",
-"group": "top",
-"aliases": [],
-"boards": [
-{
-"ats": "ashby",
-"slug": "linear"
-}
-],
-"auto": true
-},
-{
-"company": "Meta",
-"group": "top",
-"aliases": [
-"Facebook"
-],
-"boards": [],
-"auto": true
-},
-{
-"company": "Millennium",
-"group": "top",
-"aliases": [
-"Millennium Management"
-],
-"boards": [
-{
-"ats": "workday",
-"host": "mlp.wd5.myworkdayjobs.com"
-},
-{
-"ats": "workday",
-"host": "mlp.wd1.myworkdayjobs.com"
-}
-],
-"auto": true
-},
-{
-"company": "Reflection AI",
-"group": "top",
-"aliases": [],
-"boards": [
-{
-"ats": "ashby",
-"slug": "reflectionai"
-},
-{
-"ats": "greenhouse",
-"slug": "reflectionai"
-},
-{
-"ats": "ashby",
-"slug": "reflection"
-}
-],
-"auto": true
-},
-{
-"company": "Rivos",
-"group": "top",
-"aliases": [],
-"boards": [
-{
-"ats": "greenhouse",
-"slug": "rivos"
-},
-{
-"ats": "ashby",
-"slug": "rivos"
-}
-],
-"auto": true
-},
-{
-"company": "Squarepoint",
-"group": "top",
-"aliases": [
-"Squarepoint Capital"
-],
-"boards": [
-{
-"ats": "greenhouse",
-"slug": "squarepointcapital"
-},
-{
-"ats": "greenhouse",
-"slug": "squarepoint"
-}
-],
-"auto": true
-},
-{
-"company": "Tesla",
-"group": "top",
-"aliases": [],
-"boards": [],
-"auto": true
-},
-{
-"company": "Thinking Machines",
-"group": "top",
-"aliases": [
-"Thinking Machines Lab"
-],
-"boards": [
-{
-"ats": "greenhouse",
-"slug": "thinkingmachines"
-},
-{
-"ats": "ashby",
-"slug": "thinkingmachines"
-}
-],
-"auto": true
-},
-{
-"company": "Two Sigma",
-"group": "top",
-"aliases": [],
-"boards": [],
-"auto": true
-},
-{
-"company": "X Development",
-"group": "top",
-"aliases": [
-"X, the moonshot factory"
-],
-"boards": [],
-"auto": true
-},
-{
-"company": "AT&T",
-"group": "1",
-"aliases": [],
-"boards": [
-{
-"ats": "workday",
-"host": "att.wd1.myworkdayjobs.com",
-"tenant": "att",
-"site": "ATTGeneral"
-},
-{
-"ats": "workday",
-"host": "att.wd1.myworkdayjobs.com",
-"tenant": "att",
-"site": "attcollege"
-}
-],
-"auto": true
-},
-{
-"company": "Activision",
-"group": "1",
-"aliases": [
-"Activision Blizzard"
-],
-"boards": [
-{
-"ats": "workday",
-"host": "activision.wd1.myworkdayjobs.com"
-}
-],
-"auto": true
-},
-{
-"company": "Akamai",
-"group": "1",
-"aliases": [
-"Akamai Technologies"
-],
-"boards": [
-{
-"ats": "oracle",
-"host": "fa-extu-saasfaprod1.fa.ocs.oraclecloud.com",
-"site": "CX_1"
-},
-{
-"ats": "workday",
-"host": "akamai.wd1.myworkdayjobs.com"
-}
-],
-"auto": true
-},
-{
-"company": "Amazon Robotics",
-"group": "1",
-"aliases": [],
-"boards": [],
-"auto": true
-},
-{
-"company": "Ampere",
-"group": "1",
-"aliases": [
-"Ampere Computing"
-],
-"boards": [
-{
-"ats": "workday",
-"host": "amperecomputing.wd1.myworkdayjobs.com"
-},
-{
-"ats": "workday",
-"host": "amperecomputing.wd5.myworkdayjobs.com"
-}
-],
-"auto": true
-},
-{
-"company": "Analog",
-"group": "1",
-"aliases": [],
-"boards": [],
-"auto": true
-},
-{
-"company": "Ansys",
-"group": "1",
-"aliases": [],
-"boards": [],
-"auto": true
-},
-{
-"company": "Applied Materials India",
-"group": "1",
-"aliases": [],
-"boards": [],
-"auto": true
-},
-{
-"company": "Archer",
-"group": "1",
-"aliases": [
-"Archer Aviation"
-],
-"boards": [
-{
-"ats": "greenhouse",
-"slug": "archer56"
-}
-],
-"auto": true
-},
-{
-"company": "Aurora Flight Sciences",
-"group": "1",
-"aliases": [],
-"boards": [],
-"auto": true
-},
-{
-"company": "Ayar Labs",
-"group": "1",
-"aliases": [],
-"boards": [
-{
-"ats": "greenhouse",
-"slug": "ayarlabs"
-},
-{
-"ats": "lever",
-"slug": "ayarlabs"
-}
-],
-"auto": true
-},
-{
-"company": "BAE Systems",
-"group": "1",
-"aliases": [],
-"boards": [
-{
-"ats": "smartrecruiters",
-"slug": "BAESystems3"
-}
-],
-"auto": true
-},
-{
-"company": "BETA Technologies",
-"group": "1",
-"aliases": [],
-"boards": [
-{
-"ats": "greenhouse",
-"slug": "betatechnologiesinc"
-}
-],
-"auto": true
-},
-{
-"company": "Balyasny",
-"group": "1",
-"aliases": [
-"Balyasny Asset Management"
-],
-"boards": [
-{
-"ats": "greenhouse",
-"slug": "balyasnyassetmanagementlp"
-},
-{
-"ats": "greenhouse",
-"slug": "balyasny"
-}
-],
-"auto": true
-},
-{
-"company": "Block",
-"group": "1",
-"aliases": [
-"Square"
-],
-"boards": [
-{
-"ats": "greenhouse",
-"slug": "block"
-}
-],
-"auto": true
-},
-{
-"company": "Bloomberg",
-"group": "1",
-"aliases": [],
-"boards": [],
-"auto": true
-},
-{
-"company": "Bosch Rexroth",
-"group": "1",
-"aliases": [],
-"boards": [
-{
-"ats": "smartrecruiters",
-"slug": "BoschGroup"
-}
-],
-"auto": true
-},
-{
-"company": "Bridgewater",
-"group": "1",
-"aliases": [
-"Bridgewater Associates"
-],
-"boards": [
-{
-"ats": "greenhouse",
-"slug": "bwaltpostings"
-},
-{
-"ats": "greenhouse",
-"slug": "bridgewater89"
-}
-],
-"auto": true
-},
-{
-"company": "ByteDance",
-"group": "1",
-"aliases": [],
-"boards": [],
-"auto": true
-},
-{
-"company": "Captura",
-"group": "1",
-"aliases": [],
-"boards": [
-{
-"ats": "ashby",
-"slug": "captura"
-}
-],
-"auto": true
-},
-{
-"company": "Celestial AI",
-"group": "1",
-"aliases": [],
-"boards": [
-{
-"ats": "greenhouse",
-"slug": "celestialai"
-},
-{
-"ats": "ashby",
-"slug": "celestialai"
-}
-],
-"auto": true
-},
-{
-"company": "Comcast",
-"group": "1",
-"aliases": [],
-"boards": [
-{
-"ats": "workday",
-"host": "comcast.wd5.myworkdayjobs.com",
-"tenant": "comcast",
-"site": "Comcast_Careers"
-},
-{
-"ats": "workday",
-"host": "comcast.wd5.myworkdayjobs.com"
-}
-],
-"auto": true
-},
-{
-"company": "Confluent",
-"group": "1",
-"aliases": [],
-"boards": [
-{
-"ats": "ashby",
-"slug": "confluent"
-},
-{
-"ats": "greenhouse",
-"slug": "confluent"
-}
-],
-"auto": true
-},
-{
-"company": "Credo",
-"group": "1",
-"aliases": [
-"Credo Technology"
-],
-"boards": [
-{
-"ats": "workday",
-"host": "credosemi.wd1.myworkdayjobs.com"
-},
-{
-"ats": "workday",
-"host": "credo.wd1.myworkdayjobs.com"
-}
-],
-"auto": true
-},
-{
-"company": "Deel",
-"group": "1",
-"aliases": [],
-"boards": [
-{
-"ats": "ashby",
-"slug": "deel"
-}
-],
-"auto": true
-},
-{
-"company": "Dexterity",
-"group": "1",
-"aliases": [],
-"boards": [
-{
-"ats": "greenhouse",
-"slug": "dexterity"
-},
-{
-"ats": "lever",
-"slug": "dexterity"
-}
-],
-"auto": true
-},
-{
-"company": "Discover",
-"group": "1",
-"aliases": [
-"Discover Financial"
-],
-"boards": [],
-"auto": true
-},
-{
-"company": "Dolby",
-"group": "1",
-"aliases": [
-"Dolby Laboratories"
-],
-"boards": [
-{
-"ats": "workday",
-"host": "dolby.wd1.myworkdayjobs.com"
-}
-],
-"auto": true
-},
-{
-"company": "Elastic",
-"group": "1",
-"aliases": [],
-"boards": [
-{
-"ats": "greenhouse",
-"slug": "elastic"
-}
-],
-"auto": true
-},
-{
-"company": "Electronic Arts",
-"group": "1",
-"aliases": [
-"EA"
-],
-"boards": [
-{
-"ats": "workday",
-"host": "ea.wd1.myworkdayjobs.com"
-}
-],
-"auto": true
-},
-{
-"company": "Enphase",
-"group": "1",
-"aliases": [
-"Enphase Energy"
-],
-"boards": [
-{
-"ats": "workday",
-"host": "enphase.wd1.myworkdayjobs.com"
-}
-],
-"auto": true
-},
-{
-"company": "Epirus",
-"group": "1",
-"aliases": [],
-"boards": [
-{
-"ats": "greenhouse",
-"slug": "epirus"
-},
-{
-"ats": "lever",
-"slug": "epirus"
-},
-{
-"ats": "greenhouse",
-"slug": "epirusinc"
-}
-],
-"auto": true
-},
-{
-"company": "Flexport",
-"group": "1",
-"aliases": [],
-"boards": [
-{
-"ats": "greenhouse",
-"slug": "flexport"
-}
-],
-"auto": true
-},
-{
-"company": "Form Energy",
-"group": "1",
-"aliases": [],
-"boards": [
-{
-"ats": "greenhouse",
-"slug": "formenergy"
-},
-{
-"ats": "lever",
-"slug": "formenergy"
-}
-],
-"auto": true
-},
-{
-"company": "Gatik",
-"group": "1",
-"aliases": [],
-"boards": [
-{
-"ats": "greenhouse",
-"slug": "gatik"
-},
-{
-"ats": "lever",
-"slug": "gatik"
-}
-],
-"auto": true
-},
-{
-"company": "Ghost Robotics",
-"group": "1",
-"aliases": [],
-"boards": [
-{
-"ats": "greenhouse",
-"slug": "ghostrobotics"
-},
-{
-"ats": "lever",
-"slug": "ghostrobotics"
-}
-],
-"auto": true
-},
-{
-"company": "GoPro",
-"group": "1",
-"aliases": [],
-"boards": [
-{
-"ats": "workday",
-"host": "gopro.wd1.myworkdayjobs.com"
-}
-],
-"auto": true
-},
-{
-"company": "Goldman Sachs",
-"group": "1",
-"aliases": [
-"Goldman Sachs Group"
-],
-"boards": [
-{
-"ats": "oracle",
-"host": "hdpc.fa.us2.oraclecloud.com",
-"site": "LateralHiring"
-}
-],
-"auto": true
-},
-{
-"company": "Grammarly",
-"group": "1",
-"aliases": [],
-"boards": [
-{
-"ats": "greenhouse",
-"slug": "grammarly"
-}
-],
-"auto": true
-},
-{
-"company": "HashiCorp",
-"group": "1",
-"aliases": [],
-"boards": [],
-"auto": true
-},
-{
-"company": "Headlands",
-"group": "1",
-"aliases": [
-"Headlands Technologies"
-],
-"boards": [
-{
-"ats": "greenhouse",
-"slug": "headlandstech"
-}
-],
-"auto": true
-},
-{
-"company": "Honda",
-"group": "1",
-"aliases": [],
-"boards": [
-{
-"ats": "workday",
-"host": "honda.wd5.myworkdayjobs.com"
-}
-],
-"auto": true
-},
-{
-"company": "IBM",
-"group": "1",
-"aliases": [],
-"boards": [],
-"auto": true
-},
-{
-"company": "Impulse Space",
-"group": "1",
-"aliases": [],
-"boards": [],
-"auto": true
-},
-{
-"company": "Infineon",
-"group": "1",
-"aliases": [
-"Infineon Technologies"
-],
-"boards": [
-{
-"ats": "workday",
-"host": "infineon.wd3.myworkdayjobs.com"
-}
-],
-"auto": true
-},
-{
-"company": "Intuit",
-"group": "1",
-"aliases": [],
-"boards": [
-{
-"ats": "workday",
-"host": "intuit.wd1.myworkdayjobs.com"
-}
-],
-"auto": true
-},
-{
-"company": "Jane",
-"group": "1",
-"aliases": [],
-"boards": [],
-"auto": true
-},
-{
-"company": "Joby",
-"group": "1",
-"aliases": [
-"Joby Aviation"
-],
-"boards": [
-{
-"ats": "greenhouse",
-"slug": "jobyaviation"
-}
-],
-"auto": true
-},
-{
-"company": "Juniper",
-"group": "1",
-"aliases": [
-"Juniper Networks"
-],
-"boards": [
-{
-"ats": "workday",
-"host": "juniper.wd1.myworkdayjobs.com"
-}
-],
-"auto": true
-},
-{
-"company": "Lam Research",
-"group": "1",
-"aliases": [],
-"boards": [
-{
-"ats": "workday",
-"host": "lamresearch.wd1.myworkdayjobs.com"
-}
-],
-"auto": true
-},
-{
-"company": "Lattice",
-"group": "1",
-"aliases": [
-"Lattice Semiconductor"
-],
-"boards": [
-{
-"ats": "workday",
-"host": "latticesemi.wd5.myworkdayjobs.com",
-"tenant": "latticesemi",
-"site": "latticesemiconductorscareers"
-}
-],
-"auto": true
-},
-{
-"company": "Leonardo DRS",
-"group": "1",
-"aliases": [
-"DRS"
-],
-"boards": [
-{
-"ats": "workday",
-"host": "leonardodrs.wd1.myworkdayjobs.com"
-}
-],
-"auto": true
-},
-{
-"company": "Logitech",
-"group": "1",
-"aliases": [],
-"boards": [
-{
-"ats": "workday",
-"host": "logitech.wd5.myworkdayjobs.com"
-}
-],
-"auto": true
-},
-{
-"company": "MACOM",
-"group": "1",
-"aliases": [],
-"boards": [
-{
-"ats": "workday",
-"host": "macom.wd1.myworkdayjobs.com"
-}
-],
-"auto": true
-},
-{
-"company": "MITRE",
-"group": "1",
-"aliases": [],
-"boards": [
-{
-"ats": "workday",
-"host": "mitre.wd5.myworkdayjobs.com"
-}
-],
-"auto": true
-},
-{
-"company": "May Mobility",
-"group": "1",
-"aliases": [],
-"boards": [
-{
-"ats": "greenhouse",
-"slug": "maymobility"
-}
-],
-"auto": true
-},
-{
-"company": "Moody's",
-"group": "1",
-"aliases": [],
-"boards": [
-{
-"ats": "workday",
-"host": "moodys.wd5.myworkdayjobs.com"
-}
-],
-"auto": true
-},
-{
-"company": "Motional",
-"group": "1",
-"aliases": [],
-"boards": [
-{
-"ats": "greenhouse",
-"slug": "motional"
-},
-{
-"ats": "lever",
-"slug": "motional"
-}
-],
-"auto": true
-},
-{
-"company": "NI",
-"group": "1",
-"aliases": [
-"National Instruments"
-],
-"boards": [],
-"auto": true
-},
-{
-"company": "NXP",
-"group": "1",
-"aliases": [
-"NXP Semiconductors"
-],
-"boards": [
-{
-"ats": "workday",
-"host": "nxp.wd3.myworkdayjobs.com",
-"tenant": "nxp",
-"site": "careers"
-},
-{
-"ats": "workday",
-"host": "nxp.wd3.myworkdayjobs.com"
-}
-],
-"auto": true
-},
-{
-"company": "Nutanix",
-"group": "1",
-"aliases": [],
-"boards": [],
-"auto": true
-},
-{
-"company": "Oklo",
-"group": "1",
-"aliases": [],
-"boards": [
-{
-"ats": "greenhouse",
-"slug": "oklo"
-},
-{
-"ats": "ashby",
-"slug": "oklo"
-}
-],
-"auto": true
-},
-{
-"company": "Peloton",
-"group": "1",
-"aliases": [],
-"boards": [
-{
-"ats": "greenhouse",
-"slug": "peloton"
-}
-],
-"auto": true
-},
-{
-"company": "Plaid",
-"group": "1",
-"aliases": [],
-"boards": [
-{
-"ats": "ashby",
-"slug": "plaid"
-},
-{
-"ats": "ashby",
-"slug": "plaid"
-}
-],
-"auto": true
-},
-{
-"company": "PsiQuantum",
-"group": "1",
-"aliases": [],
-"boards": [
-{
-"ats": "greenhouse",
-"slug": "psiquantum"
-},
-{
-"ats": "lever",
-"slug": "psiquantum"
-}
-],
-"auto": true
-},
-{
-"company": "Quantlab",
-"group": "1",
-"aliases": [],
-"boards": [
-{
-"ats": "greenhouse",
-"slug": "quantlab"
-}
-],
-"auto": true
-},
-{
-"company": "QuantumScape",
-"group": "1",
-"aliases": [],
-"boards": [
-{
-"ats": "greenhouse",
-"slug": "quantumscape"
-},
-{
-"ats": "lever",
-"slug": "quantumscape"
-}
-],
-"auto": true
-},
-{
-"company": "Relativity",
-"group": "1",
-"aliases": [
-"Relativity Space"
-],
-"boards": [
-{
-"ats": "greenhouse",
-"slug": "relativity"
-},
-{
-"ats": "workday",
-"host": "kcura.wd1.myworkdayjobs.com",
-"tenant": "kcura",
-"site": "External_Career_Site"
-},
-{
-"ats": "greenhouse",
-"slug": "relativityspace"
-},
-{
-"ats": "greenhouse",
-"slug": "relativity"
-}
-],
-"auto": true
-},
-{
-"company": "Retool",
-"group": "1",
-"aliases": [],
-"boards": [
-{
-"ats": "ashby",
-"slug": "retool"
-},
-{
-"ats": "greenhouse",
-"slug": "retool"
-}
-],
-"auto": true
-},
-{
-"company": "SAIC",
-"group": "1",
-"aliases": [],
-"boards": [
-{
-"ats": "oracle",
-"host": "eihu.fa.us8.oraclecloud.com",
-"site": "CX"
-}
-],
-"auto": true
-},
-{
-"company": "SAP",
-"group": "1",
-"aliases": [],
-"boards": [],
-"auto": true
-},
-{
-"company": "STMicroelectronics",
-"group": "1",
-"aliases": [],
-"boards": [
-{
-"ats": "workday",
-"host": "st.wd3.myworkdayjobs.com"
-}
-],
-"auto": true
-},
-{
-"company": "Sail",
-"group": "1",
-"aliases": [
-"Sail Research"
-],
-"boards": [],
-"auto": true
-},
-{
-"company": "Shopify",
-"group": "1",
-"aliases": [],
-"boards": [],
-"auto": true
-},
-{
-"company": "Siemens",
-"group": "1",
-"aliases": [],
-"boards": [],
-"auto": true
-},
-{
-"company": "Siemens EDA",
-"group": "1",
-"aliases": [
-"Siemens Digital Industries Software"
-],
-"boards": [],
-"auto": true
-},
-{
-"company": "Siemens Healthineers",
-"group": "1",
-"aliases": [],
-"boards": [
-{
-"ats": "workday",
-"host": "healthineers.wd3.myworkdayjobs.com"
-}
-],
-"auto": true
-},
-{
-"company": "Silicon Labs",
-"group": "1",
-"aliases": [],
-"boards": [
-{
-"ats": "workday",
-"host": "silabs.wd1.myworkdayjobs.com"
-}
-],
-"auto": true
-},
-{
-"company": "Skyworks",
-"group": "1",
-"aliases": [
-"Skyworks Solutions"
-],
-"boards": [
-{
-"ats": "workday",
-"host": "skyworks.wd1.myworkdayjobs.com"
-}
-],
-"auto": true
-},
-{
-"company": "SoFi",
-"group": "1",
-"aliases": [],
-"boards": [],
-"auto": true
-},
-{
-"company": "Splunk",
-"group": "1",
-"aliases": [],
-"boards": [],
-"auto": true
-},
-{
-"company": "Supabase",
-"group": "1",
-"aliases": [],
-"boards": [
-{
-"ats": "ashby",
-"slug": "supabase"
-}
-],
-"auto": true
-},
-{
-"company": "Synopsys",
-"group": "1",
-"aliases": [],
-"boards": [],
-"auto": true
-},
-{
-"company": "TAE",
-"group": "1",
-"aliases": [
-"TAE Technologies"
-],
-"boards": [
-{
-"ats": "greenhouse",
-"slug": "taetechnologies"
-}
-],
-"auto": true
-},
-{
-"company": "TSMC",
-"group": "1",
-"aliases": [],
-"boards": [],
-"auto": true
-},
-{
-"company": "Tektronix",
-"group": "1",
-"aliases": [],
-"boards": [
-{
-"ats": "eightfold",
-"slug": "ralliant"
-}
-],
-"auto": true
-},
-{
-"company": "Tesla Energy",
-"group": "1",
-"aliases": [],
-"boards": [],
-"auto": true
-},
-{
-"company": "Textron",
-"group": "1",
-"aliases": [
-"Textron Systems"
-],
-"boards": [
-{
-"ats": "workday",
-"host": "textron.wd5.myworkdayjobs.com"
-}
-],
-"auto": true
-},
-{
-"company": "TikTok",
-"group": "1",
-"aliases": [],
-"boards": [],
-"auto": true
-},
-{
-"company": "Ursa Major",
-"group": "1",
-"aliases": [],
-"boards": [
-{
-"ats": "greenhouse",
-"slug": "ursamajortechnologies"
-},
-{
-"ats": "greenhouse",
-"slug": "ursamajor"
-}
-],
-"auto": true
-},
-{
-"company": "Valar Atomics",
-"group": "1",
-"aliases": [],
-"boards": [
-{
-"ats": "ashby",
-"slug": "valaratomics"
-},
-{
-"ats": "ashby",
-"slug": "valar"
-}
-],
-"auto": true
-},
-{
-"company": "Wayfair",
-"group": "1",
-"aliases": [],
-"boards": [
-{
-"ats": "greenhouse",
-"slug": "wayfair"
-}
-],
-"auto": true
-},
-{
-"company": "Wayve",
-"group": "1",
-"aliases": [],
-"boards": [
-{
-"ats": "greenhouse",
-"slug": "wayve"
-}
-],
-"auto": true
-},
-{
-"company": "Whatnot",
-"group": "1",
-"aliases": [
-"WhatNot"
-],
-"boards": [
-{
-"ats": "ashby",
-"slug": "whatnot"
-},
-{
-"ats": "ashby",
-"slug": "whatnot"
-},
-{
-"ats": "greenhouse",
-"slug": "whatnot"
-}
-],
-"auto": true
-},
-{
-"company": "Wisk",
-"group": "1",
-"aliases": [
-"Wisk Aero"
-],
-"boards": [
-{
-"ats": "workday",
-"host": "wisk.wd108.myworkdayjobs.com",
-"tenant": "wisk",
-"site": "Wisk_Careers"
-}
-],
-"auto": true
-},
-{
-"company": "Wolfspeed",
-"group": "1",
-"aliases": [],
-"boards": [
-{
-"ats": "workday",
-"host": "wolfspeed.wd1.myworkdayjobs.com"
-}
-],
-"auto": true
-},
-{
-"company": "Wolverine",
-"group": "1",
-"aliases": [
-"Wolverine Trading"
-],
-"boards": [],
-"auto": true
-},
-{
-"company": "X-energy",
-"group": "1",
-"aliases": [],
-"boards": [
-{
-"ats": "workday",
-"host": "xenergy.wd5.myworkdayjobs.com",
-"tenant": "xenergy",
-"site": "X-energyUS"
-}
-],
-"auto": true
-},
-{
-"company": "ZF",
-"group": "1",
-"aliases": [],
-"boards": [
-{
-"ats": "workday",
-"host": "zf.wd3.myworkdayjobs.com"
-}
-],
-"auto": true
-},
-{
-"company": "eBay",
-"group": "1",
-"aliases": [],
-"boards": [
-{
-"ats": "workday",
-"host": "ebay.wd5.myworkdayjobs.com",
-"tenant": "ebay",
-"site": "apply"
-}
-],
-"auto": true
-},
-{
-"company": "iRobot",
-"group": "1",
-"aliases": [],
-"boards": [
-{
-"ats": "workday",
-"host": "irobot.wd1.myworkdayjobs.com"
-}
-],
-"auto": true
-},
-{
-"company": "Cognizant",
-"group": "2",
-"aliases": [],
-"boards": [
-{
-"ats": "workday",
-"host": "cognizant.wd1.myworkdayjobs.com"
-}
-],
-"auto": true
-},
-{
-"company": "Deloitte",
-"group": "2",
-"aliases": [],
-"boards": [],
-"auto": true
-},
-{
-"company": "EY",
-"group": "2",
-"aliases": [
-"Ernst & Young"
-],
-"boards": [],
-"auto": true
-},
-{
-"company": "Infosys",
-"group": "2",
-"aliases": [],
-"boards": [],
-"auto": true
-},
-{
-"company": "Jacobs",
-"group": "2",
-"aliases": [],
-"boards": [
-{
-"ats": "workday",
-"host": "jacobs.wd1.myworkdayjobs.com"
-}
-],
-"auto": true
-},
-{
-"company": "ManTech",
-"group": "2",
-"aliases": [],
-"boards": [],
-"auto": true
-},
-{
-"company": "PNC",
-"group": "2",
-"aliases": [],
-"boards": [
-{
-"ats": "workday",
-"host": "pnc.wd5.myworkdayjobs.com"
-}
-],
-"auto": true
-},
-{
-"company": "PwC",
-"group": "2",
-"aliases": [],
-"boards": [
-{
-"ats": "workday",
-"host": "pwc.wd3.myworkdayjobs.com"
-}
-],
-"auto": true
-},
-{
-"company": "Slalom",
-"group": "2",
-"aliases": [],
-"boards": [
-{
-"ats": "workday",
-"host": "slalom.wd1.myworkdayjobs.com"
-}
-],
-"auto": true
-},
-{
-"company": "Stellantis",
-"group": "2",
-"aliases": [],
-"boards": [
-{
-"ats": "workday",
-"host": "stellantis.wd3.myworkdayjobs.com"
-}
-],
-"auto": true
-},
-{
-"company": "TCS",
-"group": "2",
-"aliases": [
-"Tata Consultancy Services"
-],
-"boards": [],
-"auto": true
-},
-{
-"company": "West Monroe",
-"group": "2",
-"aliases": [],
-"boards": [],
-"auto": true
-},
-{
-"company": "Wipro",
-"group": "2",
-"aliases": [],
-"boards": [],
-"auto": true
-}
+ {
+  "company": "Arm",
+  "group": "top",
+  "aliases": [],
+  "boards": [],
+  "auto": false,
+  "wd_auto": true,
+  "wd_tenants": [
+   "arm"
+  ]
+ },
+ {
+  "company": "Millennium",
+  "group": "top",
+  "aliases": [],
+  "boards": [],
+  "auto": false,
+  "wd_auto": true,
+  "wd_tenants": [
+   "mlp",
+   "millennium",
+   "mlpcareers"
+  ]
+ },
+ {
+  "company": "Hebbia",
+  "group": "top",
+  "aliases": [],
+  "boards": [
+   {
+    "ats": "greenhouse",
+    "slug": "hebbiaai"
+   },
+   {
+    "ats": "ashby",
+    "slug": "Hebbia"
+   },
+   {
+    "ats": "ashby",
+    "slug": "hebbia-ai"
+   }
+  ],
+  "auto": false,
+  "wd_auto": false,
+  "wd_tenants": []
+ },
+ {
+  "company": "Activision",
+  "group": "1",
+  "aliases": [],
+  "boards": [],
+  "auto": false,
+  "wd_auto": true,
+  "wd_tenants": [
+   "activision",
+   "activisionblizzard"
+  ]
+ },
+ {
+  "company": "Ampere",
+  "group": "1",
+  "aliases": [],
+  "boards": [],
+  "auto": false,
+  "wd_auto": true,
+  "wd_tenants": [
+   "ampere",
+   "amperecomputing"
+  ]
+ },
+ {
+  "company": "Ayar Labs",
+  "group": "1",
+  "aliases": [],
+  "boards": [
+   {
+    "ats": "ashby",
+    "slug": "AyarLabs"
+   },
+   {
+    "ats": "greenhouse",
+    "slug": "ayarlabsinc"
+   }
+  ],
+  "auto": false,
+  "wd_auto": true,
+  "wd_tenants": [
+   "ayarlabs"
+  ]
+ },
+ {
+  "company": "BAE Systems",
+  "group": "1",
+  "aliases": [],
+  "boards": [],
+  "auto": false,
+  "wd_auto": true,
+  "wd_tenants": [
+   "baesystems",
+   "baesystemsinc",
+   "baesystemsus"
+  ]
+ },
+ {
+  "company": "Balyasny",
+  "group": "1",
+  "aliases": [],
+  "boards": [
+   {
+    "ats": "greenhouse",
+    "slug": "bamfunds"
+   },
+   {
+    "ats": "greenhouse",
+    "slug": "balyasnyassetmanagement"
+   },
+   {
+    "ats": "greenhouse",
+    "slug": "balyasnyassetmanagementlp"
+   }
+  ],
+  "auto": false,
+  "wd_auto": true,
+  "wd_tenants": [
+   "bamfunds",
+   "balyasny"
+  ]
+ },
+ {
+  "company": "Comcast",
+  "group": "1",
+  "aliases": [],
+  "boards": [],
+  "auto": false,
+  "wd_auto": true,
+  "wd_tenants": [
+   "comcast"
+  ]
+ },
+ {
+  "company": "Confluent",
+  "group": "1",
+  "aliases": [],
+  "boards": [],
+  "auto": false,
+  "wd_auto": true,
+  "wd_tenants": [
+   "confluent"
+  ]
+ },
+ {
+  "company": "Credo",
+  "group": "1",
+  "aliases": [],
+  "boards": [],
+  "auto": false,
+  "wd_auto": true,
+  "wd_tenants": [
+   "credosemi",
+   "credo",
+   "credotech"
+  ]
+ },
+ {
+  "company": "Deel",
+  "group": "1",
+  "aliases": [],
+  "boards": [
+   {
+    "ats": "ashby",
+    "slug": "Deel"
+   },
+   {
+    "ats": "greenhouse",
+    "slug": "deel"
+   }
+  ],
+  "auto": false,
+  "wd_auto": false,
+  "wd_tenants": []
+ },
+ {
+  "company": "Dolby",
+  "group": "1",
+  "aliases": [],
+  "boards": [],
+  "auto": false,
+  "wd_auto": true,
+  "wd_tenants": [
+   "dolby"
+  ]
+ },
+ {
+  "company": "Enphase",
+  "group": "1",
+  "aliases": [],
+  "boards": [],
+  "auto": false,
+  "wd_auto": true,
+  "wd_tenants": [
+   "enphase",
+   "enphaseenergy"
+  ]
+ },
+ {
+  "company": "GoPro",
+  "group": "1",
+  "aliases": [],
+  "boards": [],
+  "auto": false,
+  "wd_auto": true,
+  "wd_tenants": [
+   "gopro"
+  ]
+ },
+ {
+  "company": "Grammarly",
+  "group": "1",
+  "aliases": [],
+  "boards": [
+   {
+    "ats": "greenhouse",
+    "slug": "superhuman"
+   },
+   {
+    "ats": "ashby",
+    "slug": "superhuman"
+   },
+   {
+    "ats": "ashby",
+    "slug": "Superhuman"
+   },
+   {
+    "ats": "greenhouse",
+    "slug": "grammarlyinc"
+   }
+  ],
+  "auto": false,
+  "wd_auto": false,
+  "wd_tenants": []
+ },
+ {
+  "company": "Honda",
+  "group": "1",
+  "aliases": [],
+  "boards": [],
+  "auto": false,
+  "wd_auto": true,
+  "wd_tenants": [
+   "honda",
+   "americanhonda",
+   "hondaamerica"
+  ]
+ },
+ {
+  "company": "Infineon",
+  "group": "1",
+  "aliases": [],
+  "boards": [
+   {
+    "ats": "successfactors",
+    "host": "jobs.infineon.com"
+   }
+  ],
+  "auto": false,
+  "wd_auto": true,
+  "wd_tenants": [
+   "infineon"
+  ]
+ },
+ {
+  "company": "Joby",
+  "group": "1",
+  "aliases": [],
+  "boards": [
+   {
+    "ats": "greenhouse",
+    "slug": "jobyaviation"
+   },
+   {
+    "ats": "ashby",
+    "slug": "joby-aviation"
+   },
+   {
+    "ats": "lever",
+    "slug": "jobyaviation"
+   }
+  ],
+  "auto": false,
+  "wd_auto": true,
+  "wd_tenants": [
+   "joby",
+   "jobyaviation"
+  ]
+ },
+ {
+  "company": "Lam Research",
+  "group": "1",
+  "aliases": [],
+  "boards": [],
+  "auto": false,
+  "wd_auto": true,
+  "wd_tenants": [
+   "lamresearch"
+  ]
+ },
+ {
+  "company": "Logitech",
+  "group": "1",
+  "aliases": [],
+  "boards": [],
+  "auto": false,
+  "wd_auto": true,
+  "wd_tenants": [
+   "logitech"
+  ]
+ },
+ {
+  "company": "MACOM",
+  "group": "1",
+  "aliases": [],
+  "boards": [],
+  "auto": false,
+  "wd_auto": true,
+  "wd_tenants": [
+   "macom",
+   "macomtech"
+  ]
+ },
+ {
+  "company": "MITRE",
+  "group": "1",
+  "aliases": [],
+  "boards": [],
+  "auto": false,
+  "wd_auto": true,
+  "wd_tenants": [
+   "mitre"
+  ]
+ },
+ {
+  "company": "Moody's",
+  "group": "1",
+  "aliases": [],
+  "boards": [],
+  "auto": false,
+  "wd_auto": true,
+  "wd_tenants": [
+   "moodys"
+  ]
+ },
+ {
+  "company": "NXP",
+  "group": "1",
+  "aliases": [],
+  "boards": [],
+  "auto": false,
+  "wd_auto": true,
+  "wd_tenants": [
+   "nxp"
+  ]
+ },
+ {
+  "company": "QuantumScape",
+  "group": "1",
+  "aliases": [],
+  "boards": [
+   {
+    "ats": "ashby",
+    "slug": "quantumscape"
+   },
+   {
+    "ats": "lever",
+    "slug": "quantumscape"
+   }
+  ],
+  "auto": false,
+  "wd_auto": true,
+  "wd_tenants": [
+   "quantumscape"
+  ]
+ },
+ {
+  "company": "SAP",
+  "group": "1",
+  "aliases": [],
+  "boards": [
+   {
+    "ats": "successfactors",
+    "host": "jobs.sap.com"
+   }
+  ],
+  "auto": false,
+  "wd_auto": false,
+  "wd_tenants": []
+ },
+ {
+  "company": "STMicroelectronics",
+  "group": "1",
+  "aliases": [],
+  "boards": [],
+  "auto": false,
+  "wd_auto": true,
+  "wd_tenants": [
+   "st",
+   "stmicroelectronics"
+  ]
+ },
+ {
+  "company": "Silicon Labs",
+  "group": "1",
+  "aliases": [],
+  "boards": [],
+  "auto": false,
+  "wd_auto": true,
+  "wd_tenants": [
+   "silabs",
+   "siliconlabs"
+  ]
+ },
+ {
+  "company": "Skyworks",
+  "group": "1",
+  "aliases": [],
+  "boards": [],
+  "auto": false,
+  "wd_auto": true,
+  "wd_tenants": [
+   "skyworks",
+   "skyworksinc"
+  ]
+ },
+ {
+  "company": "TAE",
+  "group": "1",
+  "aliases": [],
+  "boards": [],
+  "auto": false,
+  "wd_auto": true,
+  "wd_tenants": [
+   "tae",
+   "taetechnologies"
+  ]
+ },
+ {
+  "company": "Textron",
+  "group": "1",
+  "aliases": [],
+  "boards": [],
+  "auto": false,
+  "wd_auto": true,
+  "wd_tenants": [
+   "textron"
+  ]
+ },
+ {
+  "company": "Wayfair",
+  "group": "1",
+  "aliases": [],
+  "boards": [],
+  "auto": false,
+  "wd_auto": true,
+  "wd_tenants": [
+   "wayfair"
+  ]
+ },
+ {
+  "company": "Wisk",
+  "group": "1",
+  "aliases": [],
+  "boards": [
+   {
+    "ats": "greenhouse",
+    "slug": "wiskaero"
+   },
+   {
+    "ats": "greenhouse",
+    "slug": "wisk-aero"
+   },
+   {
+    "ats": "ashby",
+    "slug": "wisk"
+   },
+   {
+    "ats": "lever",
+    "slug": "wiskaero"
+   }
+  ],
+  "auto": false,
+  "wd_auto": true,
+  "wd_tenants": [
+   "wisk"
+  ]
+ },
+ {
+  "company": "Wolfspeed",
+  "group": "1",
+  "aliases": [],
+  "boards": [],
+  "auto": false,
+  "wd_auto": true,
+  "wd_tenants": [
+   "wolfspeed",
+   "cree"
+  ]
+ },
+ {
+  "company": "Wolverine",
+  "group": "1",
+  "aliases": [],
+  "boards": [
+   {
+    "ats": "greenhouse",
+    "slug": "wolverinetrading"
+   },
+   {
+    "ats": "lever",
+    "slug": "wolverinetrading"
+   },
+   {
+    "ats": "greenhouse",
+    "slug": "wolve"
+   }
+  ],
+  "auto": false,
+  "wd_auto": false,
+  "wd_tenants": []
+ },
+ {
+  "company": "ZF",
+  "group": "1",
+  "aliases": [],
+  "boards": [
+   {
+    "ats": "successfactors",
+    "host": "jobs.zf.com"
+   }
+  ],
+  "auto": false,
+  "wd_auto": true,
+  "wd_tenants": [
+   "zf",
+   "zfgroup"
+  ]
+ },
+ {
+  "company": "iRobot",
+  "group": "1",
+  "aliases": [],
+  "boards": [],
+  "auto": false,
+  "wd_auto": true,
+  "wd_tenants": [
+   "irobot"
+  ]
+ },
+ {
+  "company": "Gatik",
+  "group": "1",
+  "aliases": [],
+  "boards": [
+   {
+    "ats": "greenhouse",
+    "slug": "gatikai"
+   },
+   {
+    "ats": "ashby",
+    "slug": "Gatik"
+   },
+   {
+    "ats": "ashby",
+    "slug": "gatik-ai"
+   }
+  ],
+  "auto": false,
+  "wd_auto": false,
+  "wd_tenants": []
+ },
+ {
+  "company": "Retool",
+  "group": "1",
+  "aliases": [],
+  "boards": [
+   {
+    "ats": "ashby",
+    "slug": "Retool"
+   },
+   {
+    "ats": "greenhouse",
+    "slug": "retool-careers"
+   }
+  ],
+  "auto": false,
+  "wd_auto": false,
+  "wd_tenants": []
+ },
+ {
+  "company": "Whatnot",
+  "group": "1",
+  "aliases": [],
+  "boards": [
+   {
+    "ats": "ashby",
+    "slug": "Whatnot"
+   },
+   {
+    "ats": "greenhouse",
+    "slug": "whatnotinc"
+   }
+  ],
+  "auto": false,
+  "wd_auto": false,
+  "wd_tenants": []
+ },
+ {
+  "company": "Celestial AI",
+  "group": "1",
+  "aliases": [],
+  "boards": [
+   {
+    "ats": "ashby",
+    "slug": "celestial-ai"
+   },
+   {
+    "ats": "greenhouse",
+    "slug": "celestialai"
+   }
+  ],
+  "auto": false,
+  "wd_auto": false,
+  "wd_tenants": []
+ },
+ {
+  "company": "Headlands",
+  "group": "1",
+  "aliases": [],
+  "boards": [
+   {
+    "ats": "greenhouse",
+    "slug": "headlandstech"
+   },
+   {
+    "ats": "lever",
+    "slug": "headlandstech"
+   }
+  ],
+  "auto": false,
+  "wd_auto": false,
+  "wd_tenants": []
+ },
+ {
+  "company": "Quantlab",
+  "group": "1",
+  "aliases": [],
+  "boards": [
+   {
+    "ats": "greenhouse",
+    "slug": "quantlabfinancial"
+   },
+   {
+    "ats": "lever",
+    "slug": "quantlab"
+   }
+  ],
+  "auto": false,
+  "wd_auto": false,
+  "wd_tenants": []
+ },
+ {
+  "company": "Jacobs",
+  "group": "2",
+  "aliases": [],
+  "boards": [],
+  "auto": false,
+  "wd_auto": true,
+  "wd_tenants": [
+   "jacobs",
+   "jacobsengineering"
+  ]
+ },
+ {
+  "company": "ManTech",
+  "group": "2",
+  "aliases": [],
+  "boards": [],
+  "auto": false,
+  "wd_auto": true,
+  "wd_tenants": [
+   "mantech"
+  ]
+ },
+ {
+  "company": "PNC",
+  "group": "2",
+  "aliases": [],
+  "boards": [],
+  "auto": false,
+  "wd_auto": true,
+  "wd_tenants": [
+   "pnc"
+  ]
+ },
+ {
+  "company": "PwC",
+  "group": "2",
+  "aliases": [],
+  "boards": [],
+  "auto": false,
+  "wd_auto": true,
+  "wd_tenants": [
+   "pwc"
+  ]
+ },
+ {
+  "company": "Stellantis",
+  "group": "2",
+  "aliases": [],
+  "boards": [],
+  "auto": false,
+  "wd_auto": true,
+  "wd_tenants": [
+   "stellantis"
+  ]
+ },
+ {
+  "company": "Slalom",
+  "group": "2",
+  "aliases": [],
+  "boards": [
+   {
+    "ats": "lever",
+    "slug": "slalom"
+   },
+   {
+    "ats": "ashby",
+    "slug": "slalom"
+   }
+  ],
+  "auto": false,
+  "wd_auto": false,
+  "wd_tenants": []
+ },
+ {
+  "company": "West Monroe",
+  "group": "2",
+  "aliases": [],
+  "boards": [
+   {
+    "ats": "lever",
+    "slug": "westmonroe"
+   },
+   {
+    "ats": "ashby",
+    "slug": "westmonroe"
+   }
+  ],
+  "auto": false,
+  "wd_auto": true,
+  "wd_tenants": [
+   "westmonroe"
+  ]
+ },
+ {
+  "company": "Wipro",
+  "group": "2",
+  "aliases": [],
+  "boards": [
+   {
+    "ats": "successfactors",
+    "host": "careers.wipro.com"
+   }
+  ],
+  "auto": false,
+  "wd_auto": false,
+  "wd_tenants": []
+ },
+ {
+  "company": "EY",
+  "group": "2",
+  "aliases": [],
+  "boards": [
+   {
+    "ats": "successfactors",
+    "host": "careers.ey.com"
+   }
+  ],
+  "auto": false,
+  "wd_auto": false,
+  "wd_tenants": []
+ },
+ {
+  "company": "Cognizant",
+  "group": "2",
+  "aliases": [],
+  "boards": [],
+  "auto": false,
+  "wd_auto": true,
+  "wd_tenants": [
+   "cognizant"
+  ]
+ },
+ {
+  "company": "Infosys",
+  "group": "2",
+  "aliases": [],
+  "boards": [],
+  "auto": false,
+  "wd_auto": true,
+  "wd_tenants": [
+   "infosys"
+  ]
+ }
 ]
