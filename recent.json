@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-11-29T14:27:11Z",
+ "generated_utc": "2026-11-29T14:37:38Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-11-29T14:22:55Z",
-  "elapsed_s": 256.2,
-  "new_count": 0,
-  "errors": 67,
+  "run_utc": "2026-11-29T14:33:06Z",
+  "elapsed_s": 271.6,
+  "new_count": 1,
+  "errors": 70,
   "blocked_families": [],
   "skipped_out_of_time": 0,
-  "direct_boards_ok": 2746,
-  "direct_boards_errors": 67,
+  "direct_boards_ok": 2743,
+  "direct_boards_errors": 70,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "Arm",
@@ -636,8 +636,35 @@
    "err": ""
   }
  ],
- "count": 144,
+ "count": 145,
  "items": [
+  {
+   "company": "Methode Electronics",
+   "title": "Manufacturing Engineering Intern",
+   "location": "Rolling Meadows, IL, United States",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobright.ai/jobs/info/6adb77dec5c64fa3d9caf83a?utm_campaign=1048&utm_source=git",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-11-29T14:33Z",
+   "terms": [],
+   "source": [
+    "jobright-eng"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "published_utc": "2026-11-29T14:37Z",
+   "due_hour_utc": "2026-11-29T15:00Z",
+   "due_half_hour_utc": "2026-11-29T15:00Z",
+   "send_slot_utc": "2026-11-29T15:00Z"
+  },
   {
    "company": "Honeywell",
    "title": "Intern (Bachelor's) - Fall Co-Op",
