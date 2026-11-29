@@ -1,23 +1,21 @@
 {
- "generated_utc": "2026-11-29T22:37:00Z",
+ "generated_utc": "2026-11-29T22:47:12Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-11-29T22:32:30Z",
-  "elapsed_s": 270.7,
-  "new_count": 127,
-  "errors": 69,
+  "run_utc": "2026-11-29T22:42:43Z",
+  "elapsed_s": 269.4,
+  "new_count": 2,
+  "errors": 67,
   "blocked_families": [],
   "skipped_out_of_time": 0,
-  "direct_boards_ok": 2799,
-  "direct_boards_errors": 69,
+  "direct_boards_ok": 2801,
+  "direct_boards_errors": 67,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "Arm",
    "Google DeepMind",
-   "Groq",
-   "Qualcomm",
-   "SpaceX"
+   "Groq"
   ]
  },
  "key_boards": [
@@ -108,9 +106,9 @@
   {
    "company": "SpaceX",
    "ats": "greenhouse",
-   "ok": false,
-   "postings": 2891,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"spacex\"}: TimeoutError The read operation timed out"
+   "ok": true,
+   "postings": 2892,
+   "err": ""
   },
   {
    "company": "Stripe",
@@ -689,9 +687,9 @@
   {
    "company": "Qualcomm",
    "ats": "eightfold",
-   "ok": false,
+   "ok": true,
    "postings": 61,
-   "err": "direct:eightfold {\"ats\": \"eightfold\", \"slug\": \"qualcomm\"}: HTTPError HTTP Error 429: TOO MANY REQUESTS"
+   "err": ""
   },
   {
    "company": "Reliable Robotics",
@@ -735,8 +733,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 23,
+ "count": 25,
  "items": [
+  {
+   "company": "TikTok",
+   "title": "Talent Acquisition Project Intern (Global Functions) - 2026 Start",
+   "location": "New York, New York, United States of America",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://lifeattiktok.com/search/7677828221800401157",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-11-29T22:42Z",
+   "terms": [],
+   "source": [
+    "direct:tiktok"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-11-29T22:47Z",
+   "due_hour_utc": "2026-11-29T23:00Z",
+   "due_half_hour_utc": "2026-11-29T23:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-11-29T23:00Z"
+  },
+  {
+   "company": "TikTok",
+   "title": "Food & Beverage Project Intern (TikTok Shop - US Operation) - 2026 Start",
+   "location": "Los Angeles, California, United States of America",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://lifeattiktok.com/search/7701663223860070661",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-11-29T22:42Z",
+   "terms": [],
+   "source": [
+    "direct:tiktok"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-11-29T22:47Z",
+   "due_hour_utc": "2026-11-29T23:00Z",
+   "due_half_hour_utc": "2026-11-29T23:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-11-29T23:00Z"
+  },
   {
    "company": "Gd Ais",
    "title": "DevOps Engineer Intern",
