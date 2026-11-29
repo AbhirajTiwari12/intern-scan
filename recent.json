@@ -1,21 +1,22 @@
 {
- "generated_utc": "2026-11-29T22:57:34Z",
+ "generated_utc": "2026-11-29T23:07:27Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-11-29T22:52:53Z",
-  "elapsed_s": 280.5,
-  "new_count": 0,
-  "errors": 67,
+  "run_utc": "2026-11-29T23:03:09Z",
+  "elapsed_s": 257.5,
+  "new_count": 1,
+  "errors": 147,
   "blocked_families": [],
   "skipped_out_of_time": 0,
-  "direct_boards_ok": 2801,
-  "direct_boards_errors": 67,
+  "direct_boards_ok": 2721,
+  "direct_boards_errors": 147,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "Arm",
    "Google DeepMind",
-   "Groq"
+   "Groq",
+   "Hugging Face"
   ]
  },
  "key_boards": [
@@ -289,7 +290,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 200,
+   "postings": 199,
    "err": ""
   },
   {
@@ -442,9 +443,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": true,
+   "ok": false,
    "postings": 2,
-   "err": ""
+   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Intrinsic",
@@ -1484,8 +1485,38 @@
    "fast": false
   }
  ],
- "backfill_count": 628,
+ "backfill_count": 629,
  "backfill": [
+  {
+   "company": "Airbus",
+   "title": "#Discover I 2027-2028  A330 MRTT Industrial Performance Improvement Internship",
+   "location": "Getafe",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe/XMLNAME--Discover-I-2027-2028--A330-MRTT-Industrial-Performance-Improvement-Internship_JR10456444",
+   "posted_utc": "2026-11-19T23:03Z",
+   "posted_hours_ago": 240.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-11-29T23:03Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-11-29T23:07Z",
+   "due_hour_utc": "2026-11-30T00:00Z",
+   "due_half_hour_utc": "2026-11-29T23:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-11-30T00:00Z"
+  },
   {
    "company": "D. E. Shaw",
    "title": "Quantitative Researcher Intern (New York) \u2013 Summer 2027",

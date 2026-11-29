@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-11-29T22:52:53Z",
- "elapsed_s": 280.5,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-11-29T23:03:09Z",
+ "elapsed_s": 257.5,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Airbus",
+   "title": "#Discover I 2027-2028  A330 MRTT Industrial Performance Improvement Internship",
+   "location": "Getafe",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe/XMLNAME--Discover-I-2027-2028--A330-MRTT-Industrial-Performance-Improvement-Internship_JR10456444",
+   "posted_utc": "2026-11-19T23:03Z",
+   "posted_hours_ago": 240.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-11-29T23:03Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,12 +75,12 @@
   },
   "direct:greenhouse": {
    "ok": 505,
-   "items": 40517,
+   "items": 40516,
    "errors": 14
   },
   "direct:ashby": {
    "ok": 391,
-   "items": 17132,
+   "items": 17131,
    "errors": 13
   },
   "direct:apple": {
@@ -71,7 +95,7 @@
   },
   "direct:workday": {
    "ok": 1045,
-   "items": 25171,
+   "items": 25148,
    "errors": 28
   },
   "direct:google": {
@@ -95,9 +119,9 @@
    "errors": 2
   },
   "direct:workable": {
-   "ok": 80,
-   "items": 324,
-   "errors": 4
+   "ok": 0,
+   "items": 0,
+   "errors": 84
   },
   "direct:eightfold": {
    "ok": 10,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 67,
+ "errors": 147,
  "baseline_sources": [],
  "baseline_boards": 0,
  "skipped_out_of_time": 0,
  "family_seconds": {
-  "workday": 1637,
-  "oracle": 143,
-  "lever": 138,
-  "greenhouse": 73,
-  "ashby": 60,
-  "jibe": 47,
-  "icims": 41,
-  "successfactors": 41,
-  "eightfold": 38,
-  "smartrecruiters": 28,
-  "bamboohr": 23,
-  "avature": 15,
-  "rippling": 14,
-  "workable": 12,
-  "tiktok": 6,
+  "workable": 5047,
+  "workday": 1503,
+  "lever": 322,
+  "oracle": 115,
+  "eightfold": 36,
+  "ashby": 32,
+  "successfactors": 30,
+  "greenhouse": 27,
+  "smartrecruiters": 21,
+  "icims": 20,
+  "jibe": 17,
+  "rippling": 12,
+  "bamboohr": 12,
+  "avature": 12,
+  "tiktok": 4,
   "google": 3,
-  "amazon": 2,
+  "talentbrew": 2,
   "deshaw": 1,
   "ibm": 1,
   "recruitee": 1,
-  "talentbrew": 1,
-  "apple": 1
+  "amazon": 1,
+  "apple": 0
  }
 }
