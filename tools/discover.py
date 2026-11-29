@@ -88,10 +88,16 @@ def run_company(c):
     cands = candidates_for(c)
     # Workday: explicit hosts without a site, plus tenant guesses
     wd_hosts = [b["host"] for b in cands if b.get("ats") == "workday" and not b.get("site")]
-    if c.get("wd_auto", c.get("auto", True)):
+    if c.get("wd_auto", c.get("auto", True)) and not c.get("wd_sites"):
         for t in (c.get("wd_tenants") or variants(c["company"])[:2]):
             wd_hosts += [f"{t}.{w}.myworkdayjobs.com" for w in WD]
     cands = [b for b in cands if not (b.get("ats") == "workday" and not b.get("site"))]
+    # Workday site-name guesses: the tenant root page now answers 406, so sites can't be read from a redirect
+    for t in (c.get("wd_tenants") or []) if c.get("wd_sites") else []:
+        T = t[:1].upper() + t[1:]
+        for w in c.get("wd_hosts") or ["wd1", "wd3", "wd5", "wd12"]:
+            for site in dict.fromkeys(x.format(t=t, T=T) for x in c["wd_sites"]):
+                cands.append({"ats": "workday", "host": f"{t}.{w}.myworkdayjobs.com", "tenant": t, "site": site, "max_results": 40})
     for host in dict.fromkeys(wd_hosts):
         site = wd_site(host)
         tried += 1
@@ -116,7 +122,7 @@ def run_company(c):
 def main():
     cands = json.load(open(sys.argv[1]))
     t0 = time.time()
-    with cf.ThreadPoolExecutor(max_workers=int(os.environ.get("WORKERS", "12"))) as ex:
+    with cf.ThreadPoolExecutor(max_workers=int(os.environ.get("WORKERS", "16"))) as ex:
         for name, found, tried in ex.map(run_company, cands):
             for f in found:
                 print("FOUND", json.dumps(f), flush=True)

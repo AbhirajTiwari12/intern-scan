@@ -743,8 +743,9 @@ def ats_avature(b):
         for off in (0, 50, 100):
             t = get_text(f"{base}/SearchJobs/{urllib.parse.quote(q)}?jobRecordsPerPage=50&jobOffset={off}")
             n = 0
-            for m in re.finditer(r'<a[^>]+href="(https?://[^"]+/JobDetail/([^"/]+)/(\d+))"[^>]*>(.*?)</a>', t, re.S):
+            for m in re.finditer(r'<a[^>]+href="((?:https?://[^"/]+)?/[^"]*?JobDetail/([^"/?]+)/(\d+))[^"]*"[^>]*>(.*?)</a>', t, re.S):
                 url, slug, jid, inner = m.groups()
+                url = urllib.parse.urljoin(base + "/", url)
                 if jid in seen:
                     continue
                 title = _strip(inner) or slug.replace("-", " ")
@@ -763,7 +764,7 @@ def ats_talentbrew(b):
     seen = set()
     for q in b.get("queries") or ["intern"]:
         for pg in (1, 2, 3):
-            t = get_text(f"https://{b['host']}/search-jobs/{urllib.parse.quote(q)}?p={pg}")
+            t = get_text(f"https://{b['host']}/search-jobs/{urllib.parse.quote(q)}" + (f"?p={pg}" if pg > 1 else ""))
             n = 0
             for m in re.finditer(r'<a href="(/job/[^"]+/(\d{6,}))"[^>]*>(.*?)</a>', t, re.S):
                 path, jid, inner = m.groups()
@@ -849,8 +850,9 @@ def ats_deshaw(b):
             if jid in seen:
                 continue
             seen.add(jid)
-            title = _strip(inner) or slug.replace("-", " ").title()
-            yield {"title": title, "location": "", "url": "https://www.deshaw.com" + path, "posted": None, "id": f"u:des:{jid}"}
+            title = re.sub(r"^icon\s+", "", _strip(inner)).split(" : ")[0].strip() or slug.replace("-", " ").title()
+            loc = re.search(r"\(([^)]+)\)", title)
+            yield {"title": title, "location": loc.group(1) if loc else "", "url": "https://www.deshaw.com" + path, "posted": None, "id": f"u:des:{jid}"}
 
 ATS = {"greenhouse": ats_greenhouse, "lever": ats_lever, "ashby": ats_ashby, "workday": ats_workday,
        "smartrecruiters": ats_smartrecruiters, "oracle": ats_oracle, "jibe": ats_jibe, "eightfold": ats_eightfold,
