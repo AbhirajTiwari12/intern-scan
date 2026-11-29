@@ -1,22 +1,21 @@
 {
- "generated_utc": "2026-11-29T15:08:28Z",
+ "generated_utc": "2026-11-29T15:18:24Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-11-29T15:03:44Z",
-  "elapsed_s": 284.3,
-  "new_count": 1,
-  "errors": 71,
+  "run_utc": "2026-11-29T15:13:54Z",
+  "elapsed_s": 270.4,
+  "new_count": 0,
+  "errors": 68,
   "blocked_families": [],
   "skipped_out_of_time": 0,
-  "direct_boards_ok": 2742,
-  "direct_boards_errors": 71,
+  "direct_boards_ok": 2745,
+  "direct_boards_errors": 68,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "Arm",
    "Google DeepMind",
-   "Groq",
-   "Palantir"
+   "Groq"
   ]
  },
  "key_boards": [
@@ -471,9 +470,9 @@
   {
    "company": "Palantir",
    "ats": "lever",
-   "ok": false,
+   "ok": true,
    "postings": 305,
-   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"palantir\"}: HTTPError HTTP Error 502: Bad Gateway"
+   "err": ""
   },
   {
    "company": "Periodic Labs",
