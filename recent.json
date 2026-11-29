@@ -1,15 +1,15 @@
 {
- "generated_utc": "2026-11-29T22:16:35Z",
+ "generated_utc": "2026-11-29T22:27:09Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-11-29T22:12:04Z",
-  "elapsed_s": 270.6,
+  "run_utc": "2026-11-29T22:22:17Z",
+  "elapsed_s": 291.5,
   "new_count": 0,
   "errors": 67,
   "blocked_families": [],
   "skipped_out_of_time": 0,
-  "direct_boards_ok": 2789,
+  "direct_boards_ok": 2801,
   "direct_boards_errors": 67,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
@@ -59,6 +59,13 @@
    "ats": "apple",
    "ok": true,
    "postings": 24,
+   "err": ""
+  },
+  {
+   "company": "D. E. Shaw",
+   "ats": "deshaw",
+   "ok": true,
+   "postings": 109,
    "err": ""
   },
   {
@@ -416,6 +423,13 @@
    "ats": "ashby",
    "ok": true,
    "postings": 387,
+   "err": ""
+  },
+  {
+   "company": "Hebbia",
+   "ats": "ashby",
+   "ok": true,
+   "postings": 23,
    "err": ""
   },
   {
