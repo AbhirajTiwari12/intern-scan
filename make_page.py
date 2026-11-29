@@ -10,30 +10,13 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 OUT_DIR = os.path.join(HERE, "site")
 now = time.time()
 
-# Whole-name matching: a name must not touch another letter on either side, so
-# "San Francisco" never matches Cisco and "Applied" never matches Apple.
-CRITICAL = [
-    "Microsoft", "Amazon", "AWS", "IBM", "Google", "Alphabet", "Apple", "Meta",
-    "NVIDIA", "Intel", "AMD", "Advanced Micro Devices", "Qualcomm", "Texas Instruments", "Micron",
-    "Analog Devices", "Marvell", "Broadcom", "Samsung", "Arm", "Synopsys", "Cadence",
-    "Applied Materials", "KLA", "Lam Research",
-    "Cisco", "Oracle", "Salesforce", "Adobe", "Dell", "HP", "HP Inc", "Hewlett-Packard", "HPE",
-    "Hewlett Packard Enterprise",
-    "Capital One", "JPMorgan", "JP Morgan", "J.P. Morgan", "JPMorgan Chase",
-    "Lockheed Martin", "Lockheed", "RTX", "Raytheon", "Collins Aerospace", "Pratt & Whitney",
-    "Northrop Grumman", "Boeing", "GE", "GE Aerospace", "GE Vernova", "GE HealthCare",
-    "General Electric", "Honeywell", "SpaceX",
-    "GM", "General Motors", "Ford", "Ford Motor", "Tesla", "Siemens", "Bosch", "Robert Bosch",
-    "Etched", "Reliable Robotics", "d_model", "d-model", "Figma", "ASML",
-]
-_short = [n for n in CRITICAL if len(n) <= 4]          # case-sensitive: GE, HP, GM, Arm, Lam, Meta...
-_long = [n for n in CRITICAL if len(n) > 4]
-CRIT_SHORT = re.compile(r"(?<![A-Za-z])(?:%s)(?![A-Za-z])" % "|".join(map(re.escape, _short)))
-CRIT_LONG = re.compile(r"(?<![A-Za-z])(?:%s)(?![A-Za-z])" % "|".join(map(re.escape, _long)), re.I)
+import sys
+sys.path.insert(0, HERE)
+from critical import is_critical_name
 
 def is_critical(r):
     c = r.get("company") or ""
-    return bool(r.get("crucial")) or bool(CRIT_SHORT.search(c) or CRIT_LONG.search(c))
+    return bool(r.get("crucial")) or is_critical_name(c)
 
 def ts(s):
     try:

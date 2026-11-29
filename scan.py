@@ -186,7 +186,7 @@ def url_key(url):
 # Role matching. Errs toward keeping postings: a false positive costs a glance, a miss costs an application.
 # Bump FILTER_VERSION whenever these change: the next run baselines postings that only now match
 # (except ones posted in the last 14 days, reported once as backfill) instead of flooding.
-FILTER_VERSION = 2
+FILTER_VERSION = 3
 INTERN_RE = re.compile(r"(\bintern\b|\binterns\b|internship|\bco-?op\b|\bcoops?\b|\bco-?op/|working student|\bstudent\b|summer (?:analyst|associate|engineer|scholar|program|fellow)|apprentice(?:ship)?|\btrainee\b|fellowship|(?:summer|student|undergrad(?:uate)?) fellows?\b|\bextern(?:ship)?\b|\bfintern\b|residency|\bundergrad(?:uate)? (?:researcher|research|program|engineer))", re.I)
 ROLE_RE = re.compile(r"(software|\bswe\b|\bsde\b|developer|develop(?:ment)? (?:intern|co-?op|engineer)|application development|\bapp dev|programm|coding|firmware|embedded|hardware|electrical|electronic|\bece\b|\bee\b|fpga|asic|vlsi|\brtl\b|verification|validation|\bdft\b|physical design|layout|silicon|chip|semiconductor|wafer|\bfab\b|lithograph|deposition|\betch|thin film|tapeout|yield|circuit|analog|mixed.signal|digital|\bpcb\b|board design|\bsoc\b|\bic\b|robot|autonom|controls?\b|mechatronic|avionic|sensor|signal|integrity|optic|photonic|laser|quantum|\brf\b|microwave|wireless|antenna|radar|\bdsp\b|power|energy|battery|grid|machine learning|\bml\b|\bai\b|\bai/|artificial intelligence|deep learning|\bllm|\bnlp\b|generative|data|analytics|computer vision|perception|research|scientist|science|compiler|\bgpu|\bcuda|computing|computer|compute|systems?\b|infrastructure|platform|backend|back-end|frontend|front-end|full.?stack|\bweb\b|mobile|\bios\b|android|cloud|devops|\bsre\b|reliability|security|cyber|network|quant|algorithm|math|simulation|modeling|modelling|automation|technolog|technical|tech\b|\bit\b|information technology|test|product engineer|product development|r&d|vision|learning|optimiz|architect|applications|packaging|engineer|engineering)", re.I)
 STRONG_RE = re.compile(r"(software|firmware|embedded|hardware|electrical|electronic|fpga|asic|vlsi|\brtl\b|verification|silicon|chip|semiconductor|wafer|deposition|\betch|lithograph|tapeout|circuit|analog|digital|\bpcb\b|robot|autonom|mechatronic|avionic|sensor|machine learning|\bml\b|\bai\b|computer vision|perception|compiler|\bgpu|data scien|data engineer|signal|integrity|\brf\b|power electronics|controls|automation|developer|programm|computing|cyber|optic|photonic|quantum)", re.I)
@@ -196,8 +196,8 @@ CORE_DROP_RE = re.compile(r"(product manag|product owner|program manag|project m
 # Otherwise always dropped, even with a technical word in the title.
 HARD_EXCLUDE_RE = re.compile(r"(marketing|surg(ery|ical)|\bortho|physician|\bpatient|dental|veterinar|\bsales\b|account(ing|ant)\b|\bfp&a\b|human resources|\bhr\b|people (ops|operations|partner)|\btalent (acquisition|management|intern)|recruit|\blegal\b|paralegal|counsel\b|public relations|graphic design|ux design|ui/ux|\bux\b|social media|product manag|product owner|program manag|project manag|\bmba\b|ph\.?\s?d|doctoral|post.?doc|master'?s (student|degree|candidate)? ?(only|intern)|\bms intern|nurs(e|ing)|pharmacy|pharmacist|clinical (intern|research|operations)|journalis|copywrit|investment banking|wealth management|insurance agent|actuar|underwriting|\bclaims\b|customer (success|service|support)|real estate|merchandis|\baudit|\btax\b)", re.I)
 # Dropped unless the title also has a strong technical word.
-EXCLUDE_RE = re.compile(r"(financ(e|ial) (intern|analyst|analysis)|talent|communications intern|content|editor|writer|supply chain|procurement|purchasing|buyer|sourcing|operations (analyst|intern|associate)|business (analyst|development|intern|operations)|strategy|consult(ant|ing)|biolog|chemist|\bhealth\b|art intern|design intern|facilities|warehouse|retail|\bstores?\b|logistics|treasury|credit (analyst|risk)|sustainability|\besg\b|environmental|safety intern|quality (assurance )?intern|\bmarkets\b|trading analyst|economics?|policy|\bgis\b|geographic)", re.I)
-OTHER_ENG_RE = re.compile(r"(property|facilit|hvac|building|plumbing|mechanical|civil|chemical|manufacturing|industrial|structural|process engineer|materials|geotechnical|petroleum|mining|biomedical|aerospace structures|construction|field service|maintenance|\bestimat(or|ing)\b|\bmep\b|project engineer|transportation|traffic|roadway|water|wastewater|hydraulic|environmental)", re.I)
+EXCLUDE_RE = re.compile(r"(financ(e|ial) (intern|analyst|analysis)|talent|communications intern|content|editor|writer|supply chain|procurement|purchasing|buyer|sourcing|operations (analyst|intern|associate)|business (analyst|development|intern|operations)|strategy|consult(ant|ing)|biolog|chemist|\bhealth\b|art intern|facilities|warehouse|retail|\bstores?\b|logistics|treasury|credit (analyst|risk)|sustainability|\besg\b|environmental|safety intern|\bmarkets\b|trading analyst|economics?|policy|\bgis\b|geographic)", re.I)
+OTHER_ENG_RE = re.compile(r"(property|facilit|hvac|building|plumbing|civil|structural|geotechnical|petroleum|mining|biomedical|construction|field service|maintenance|\bestimat(or|ing)\b|\bmep\b|transportation|traffic|roadway|water|wastewater|hydraulic|environmental)", re.I)
 OLD_TERM_RE = re.compile(r"\b(?:summer|fall|autumn|winter|spring)\s*'?(?:20)?(2[0-6])\b|\b20(?:2[0-6])\s*(?:summer|fall|winter|spring)\b", re.I)
 TERM27_RE = re.compile(r"\b(?:summer|fall|autumn|winter|spring)\s*(?:20)?27\b|\b2027\b", re.I)
 
@@ -222,6 +222,27 @@ def is_us(loc):
     if US_RE.search(loc):
         return True
     return not NONUS_RE.search(loc)
+
+from critical import is_critical_name
+
+# Titles with nothing but intern words, seasons, years and filler ("Summer Intern 2027", "Intern - Multiple Teams")
+GENERIC_STRIP_RE = re.compile(r"(\bintern(ship)?s?\b|\bco-?ops?\b|apprentice(ship)?|\bstudent\b|\btrainee\b|\bsummer\b|\bfall\b|\bwinter\b|\bspring\b|\b20\d\d\b|\bprogram\b|\bmultiple\b|\bteams?\b|\bvarious\b|\bgeneral\b|\bopen\b|\bapplication\b|\bfuture\b|\btalent\b|\bearly\b|\bcareers?\b|\bpool\b|\bus\b|\busa\b|\bremote\b|\bhybrid\b|\bonsite\b|\bundergrad(uate)?\b|\bcollege\b|\buniversity\b|\bpaid\b|\bfull.?time\b|\bpart.?time\b|\bof\b|\band\b|\bthe\b|\bfor\b|\bin\b|[^a-z])", re.I)
+
+def is_generic(title):
+    return not GENERIC_STRIP_RE.sub("", title or "").strip()
+
+def role_ok_wide(title):
+    """At critical, tier B-or-better and pursued companies: every 2027 intern/co-op/apprentice
+    posting, whatever the role (their intern roles are nearly all tech). Only old terms and
+    grad-only (PhD, MBA, postdoc) postings are dropped."""
+    t = title or ""
+    if not INTERN_RE.search(t):
+        return False, "not intern"
+    if OLD_TERM_RE.search(t) and not TERM27_RE.search(t):
+        return False, "old term"
+    if re.search(r"(ph\.?\s?d|doctoral|post.?doc|\bmba\b)", t, re.I):
+        return False, "grad only"
+    return True, ""
 
 def role_ok(title):
     t = title or ""
@@ -903,19 +924,21 @@ def main():
         title, company = it.get("title", ""), it.get("company", "")
         if not title:
             continue
-        ok, why = role_ok(title)
-        if not ok and why == "not role type":
-            # "Intern", "Intern - Multiple Teams" etc. at a B-or-better company: keep it
-            rc0 = reg.lookup(company)
-            if rc0 and TIER_RANK.get(rc0.get("tier"), -1) >= 5:
-                ok, why = True, ""
+        rc0 = reg.lookup(company)
+        rank0 = TIER_RANK.get((rc0 or {}).get("tier"), -1)
+        wide = (rank0 >= 5 or is_critical_name(company) or (rc0 and is_critical_name(rc0["name"]))
+                or norm_company(company) in reg.pursuing or (rc0 and norm_company(rc0["name"]) in reg.pursuing))
+        ok, why = role_ok_wide(title) if wide else role_ok(title)
+        if not ok and why == "not role type" and (rank0 >= 0 or is_generic(title)):
+            # "Intern", "Summer Intern 2027" etc.: at any rated company, or anywhere when the title says nothing else
+            ok, why = True, ""
         terms = it.get("terms") or []
         if it["source"] == "simplify":
             if terms and not any(("2027" in t) or t == "N/A" for t in terms):
                 # Simplify sometimes labels brand-new postings "Summer 2026"; trust the post date instead
                 if not (any("Summer 2026" in t for t in terms) and (it.get("posted") or 0) > 1788220800):  # 2026-09-01
                     ok, why = False, "old term"
-            if it.get("category") in ("Product", "Product Management") and ok:
+            if it.get("category") in ("Product", "Product Management") and ok and not wide:
                 ok, why = False, "excluded role"
             if set(it.get("degrees") or []) and not ({"Bachelor's", "Associate's", "Bachelors"} & set(it.get("degrees") or [])):
                 ok, why = False, "grad only"
@@ -978,8 +1001,9 @@ def main():
             fs["src"].setdefault(s, NOW)
         fresh_posted = g["posted"] and NOW - g["posted"] < 6 * 3600
         report = (not is_seen) and (not g["baseline"] or fresh_posted)
-        if report and filter_changed and not fresh_posted:
-            # matches only because the filter got looser: report once as backfill if posted in the last 14 days
+        if report and filter_changed and not (g["posted"] and NOW - g["posted"] < 24 * 3600):
+            # matches only because the filter got looser: posted in the last 24 h is a normal alert;
+            # older, report once as backfill if posted in the last 14 days
             report = bool(g["posted"] and NOW - g["posted"] < 14 * 86400)
             g["backfill"] = True
         if not report and args.lookback_hours and known_before and NOW - fs["t"] < args.lookback_hours * 3600:
