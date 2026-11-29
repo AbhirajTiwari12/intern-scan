@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-11-29T00:01:16Z",
+ "generated_utc": "2026-11-29T00:11:38Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-11-28T23:57:02Z",
-  "elapsed_s": 253.8,
-  "new_count": 0,
+  "run_utc": "2026-11-29T00:07:09Z",
+  "elapsed_s": 269.1,
+  "new_count": 1,
   "errors": 67,
   "blocked_families": [],
   "skipped_out_of_time": 0,
@@ -636,8 +636,37 @@
    "err": ""
   }
  ],
- "count": 74,
+ "count": 75,
  "items": [
+  {
+   "company": "General Dynamics",
+   "title": "Electrical Design Engineer-Hardware Intern",
+   "location": "Pittsfield, MA",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://careers-gdms.icims.com/jobs/82923/job?mobile=true&needsRedirect=false",
+   "posted_utc": "2026-11-28T00:00Z",
+   "posted_hours_ago": 24.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-11-29T00:07Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "published_utc": "2026-11-29T00:11Z",
+   "due_hour_utc": "2026-11-29T01:00Z",
+   "due_half_hour_utc": "2026-11-29T00:30Z",
+   "send_slot_utc": "2026-11-29T01:00Z"
+  },
   {
    "company": "Kiewit",
    "title": "Scheduling Intern - Kiewit Infrastructure Engineers (Summer 2027)",
