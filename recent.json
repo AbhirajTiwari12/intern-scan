@@ -1,10 +1,10 @@
 {
- "generated_utc": "2026-11-29T00:31:32Z",
+ "generated_utc": "2026-11-29T00:41:57Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-11-29T00:27:25Z",
-  "elapsed_s": 247.3,
+  "run_utc": "2026-11-29T00:37:34Z",
+  "elapsed_s": 262.4,
   "new_count": 0,
   "errors": 67,
   "blocked_families": [],
@@ -254,7 +254,7 @@
    "company": "Waymo",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 354,
+   "postings": 353,
    "err": ""
   },
   {
