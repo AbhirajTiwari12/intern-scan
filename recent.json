@@ -1,15 +1,15 @@
 {
- "generated_utc": "2026-11-29T22:06:27Z",
+ "generated_utc": "2026-11-29T22:16:35Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-11-29T22:01:50Z",
-  "elapsed_s": 277.0,
-  "new_count": 1,
+  "run_utc": "2026-11-29T22:12:04Z",
+  "elapsed_s": 270.6,
+  "new_count": 0,
   "errors": 67,
   "blocked_families": [],
   "skipped_out_of_time": 0,
-  "direct_boards_ok": 2746,
+  "direct_boards_ok": 2789,
   "direct_boards_errors": 67,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
@@ -202,6 +202,13 @@
    "err": ""
   },
   {
+   "company": "Jump",
+   "ats": "greenhouse",
+   "ok": true,
+   "postings": 83,
+   "err": ""
+  },
+  {
    "company": "Neuralink",
    "ats": "greenhouse",
    "ok": true,
@@ -335,6 +342,13 @@
    "err": ""
   },
   {
+   "company": "Character.AI",
+   "ats": "ashby",
+   "ok": true,
+   "postings": 13,
+   "err": ""
+  },
+  {
    "company": "Cohere",
    "ats": "ashby",
    "ok": true,
@@ -412,6 +426,13 @@
    "err": ""
   },
   {
+   "company": "Hugging Face",
+   "ats": "workable",
+   "ok": true,
+   "postings": 2,
+   "err": ""
+  },
+  {
    "company": "Intrinsic",
    "ats": "greenhouse",
    "ok": true,
@@ -419,10 +440,24 @@
    "err": ""
   },
   {
+   "company": "Isomorphic Labs",
+   "ats": "greenhouse",
+   "ok": true,
+   "postings": 38,
+   "err": ""
+  },
+  {
    "company": "Lightmatter",
    "ats": "greenhouse",
    "ok": true,
    "postings": 89,
+   "err": ""
+  },
+  {
+   "company": "Linear",
+   "ats": "ashby",
+   "ok": true,
+   "postings": 30,
    "err": ""
   },
   {
@@ -496,6 +531,13 @@
    "err": ""
   },
   {
+   "company": "Reflection AI",
+   "ats": "ashby",
+   "ok": true,
+   "postings": 41,
+   "err": ""
+  },
+  {
    "company": "Replit",
    "ats": "ashby",
    "ok": true,
@@ -542,6 +584,20 @@
    "ats": "ashby",
    "ok": true,
    "postings": 186,
+   "err": ""
+  },
+  {
+   "company": "Squarepoint",
+   "ats": "greenhouse",
+   "ok": true,
+   "postings": 88,
+   "err": ""
+  },
+  {
+   "company": "Thinking Machines",
+   "ats": "ashby",
+   "ok": true,
+   "postings": 60,
    "err": ""
   },
   {
