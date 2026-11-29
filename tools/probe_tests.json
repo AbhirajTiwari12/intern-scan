@@ -1,3 +1,2 @@
-[
-{"label": "pages site", "url": "https://abhirajtiwari12.github.io/intern-scan/", "headers": {"Accept": "text/html"}, "grep": "(<title>[^<]*</title>|<h2>[^<]*</h2>|Updated <time data-utc=\"[^\"]*\")"}
-]
+[{"label": "pages site", "url": "https://abhirajtiwari12.github.io/intern-scan/", "headers": {"Accept": "text/html"}, "grep": "(Updated <time data-utc=\"[^\"]*\"|<h[23]>[^<]*</h[23]>|postings\\.csv)"},
+ {"label": "csv raw", "url": "https://raw.githubusercontent.com/AbhirajTiwari12/intern-scan/claude/project-thread-21d1uf/postings.csv", "grep": "^Group,Company,Role[^\\n]*"}]
