@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-11-29T00:52:12Z",
+ "generated_utc": "2026-11-29T01:02:30Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-11-29T00:47:48Z",
-  "elapsed_s": 264.0,
-  "new_count": 0,
+  "run_utc": "2026-11-29T00:57:53Z",
+  "elapsed_s": 276.5,
+  "new_count": 2,
   "errors": 68,
   "blocked_families": [],
   "skipped_out_of_time": 0,
@@ -636,8 +636,62 @@
    "err": ""
   }
  ],
- "count": 75,
+ "count": 77,
  "items": [
+  {
+   "company": "AMETEK",
+   "title": "Atlanta Engineering Intern GA 30339",
+   "location": "Atlanta, US",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/successfactors-ametek-1435733800?s=gh-internships-2027",
+   "posted_utc": "2026-11-28T08:57Z",
+   "posted_hours_ago": 16.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-11-29T00:57Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "published_utc": "2026-11-29T01:02Z",
+   "due_hour_utc": "2026-11-29T02:00Z",
+   "due_half_hour_utc": "2026-11-29T01:30Z",
+   "send_slot_utc": "2026-11-29T02:00Z"
+  },
+  {
+   "company": "Tech World Networking",
+   "title": "Test Engineering Intern",
+   "location": "Milwaukee, WI, United States",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobright.ai/jobs/info/6b0b59d4de8d0a95e27d946a?utm_campaign=1048&utm_source=git",
+   "posted_utc": "2026-11-28T12:00Z",
+   "posted_hours_ago": 13.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-11-29T00:57Z",
+   "terms": [],
+   "source": [
+    "jobright-eng"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "published_utc": "2026-11-29T01:02Z",
+   "due_hour_utc": "2026-11-29T02:00Z",
+   "due_half_hour_utc": "2026-11-29T01:30Z",
+   "send_slot_utc": "2026-11-29T02:00Z"
+  },
   {
    "company": "General Dynamics",
    "title": "Electrical Design Engineer-Hardware Intern",
