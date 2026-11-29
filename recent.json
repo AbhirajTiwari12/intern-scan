@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-11-29T01:53:06Z",
+ "generated_utc": "2026-11-29T02:02:57Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-11-29T01:48:40Z",
-  "elapsed_s": 265.3,
-  "new_count": 0,
+  "run_utc": "2026-11-29T01:58:45Z",
+  "elapsed_s": 252.4,
+  "new_count": 2,
   "errors": 67,
   "blocked_families": [],
   "skipped_out_of_time": 0,
@@ -636,8 +636,62 @@
    "err": ""
   }
  ],
- "count": 77,
+ "count": 79,
  "items": [
+  {
+   "company": "Soch, Inc",
+   "title": "Angular Developer - Intern",
+   "location": "Richmond, VA, United States",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobright.ai/jobs/info/6b0b73f435efce80a22a325b?utm_campaign=1079&utm_source=git",
+   "posted_utc": "2026-11-28T12:00Z",
+   "posted_hours_ago": 14.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-11-29T01:58Z",
+   "terms": [],
+   "source": [
+    "jobright-swe"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": true,
+   "published_utc": "2026-11-29T02:02Z",
+   "due_hour_utc": "2026-11-29T03:00Z",
+   "due_half_hour_utc": "2026-11-29T02:30Z",
+   "send_slot_utc": "2026-11-29T03:00Z"
+  },
+  {
+   "company": "Kiewit",
+   "title": "Field/Office Engineer Intern - Kiewit Bridge and Marine District (Summer 2027)",
+   "location": "Vancouver, WA, United States; Seattle, WA, United States",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobright.ai/jobs/info/6ae512c6c3139b475b5b896b?utm_campaign=1048&utm_source=git",
+   "posted_utc": "2026-11-28T12:00Z",
+   "posted_hours_ago": 14.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-11-29T01:58Z",
+   "terms": [],
+   "source": [
+    "jobright-eng"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "published_utc": "2026-11-29T02:02Z",
+   "due_hour_utc": "2026-11-29T03:00Z",
+   "due_half_hour_utc": "2026-11-29T02:30Z",
+   "send_slot_utc": "2026-11-29T03:00Z"
+  },
   {
    "company": "AMETEK",
    "title": "Atlanta Engineering Intern GA 30339",
