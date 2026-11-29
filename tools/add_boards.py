@@ -5,7 +5,7 @@ import json, os, sys, time
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 sys.path.insert(0, ROOT)
 import scan
-KEYS = ("ats", "slug", "host", "tenant", "site", "domain")
+KEYS = ("ats", "slug", "host", "tenant", "site", "domain", "path", "website_path")
 def bkey(b): return tuple((k, b.get(k)) for k in KEYS)
 adds = json.load(open(sys.argv[1]))
 man = json.load(open(os.path.join(ROOT, "manual_boards.json")))

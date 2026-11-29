@@ -730,10 +730,134 @@ def ats_apple(b):
         if len(res) < 20:
             break
 
+
+# ----------------------------------------------------------------------------- company career sites (no standard ATS)
+def _strip(h):
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", h or ""))).strip()
+
+def ats_avature(b):
+    """Avature career sites (Synopsys, Bloomberg, EA, Deloitte, Siemens): keyword search page, JobDetail links."""
+    base = f"https://{b['host']}/{b.get('path', 'careers')}"
+    seen = set()
+    for q in b.get("queries") or ["intern", "co-op"]:
+        for off in (0, 50, 100):
+            t = get_text(f"{base}/SearchJobs/{urllib.parse.quote(q)}?jobRecordsPerPage=50&jobOffset={off}")
+            n = 0
+            for m in re.finditer(r'<a[^>]+href="(https?://[^"]+/JobDetail/([^"/]+)/(\d+))"[^>]*>(.*?)</a>', t, re.S):
+                url, slug, jid, inner = m.groups()
+                if jid in seen:
+                    continue
+                title = _strip(inner) or slug.replace("-", " ")
+                if len(title) < 4:
+                    continue
+                seen.add(jid); n += 1
+                tail = t[m.end():m.end() + 1500]
+                loc = re.search(r'(?:location|Location)[^>]*>\s*(?:<[^>]+>\s*)*([^<]{3,80})<', tail)
+                yield {"title": title, "location": _strip(loc.group(1)) if loc else "", "url": url, "posted": None,
+                       "id": f"u:av:{b['host']}:{jid}"}
+            if n < 40:
+                break
+
+def ats_talentbrew(b):
+    """Radancy TalentBrew sites (jobs.intuit.com and others): /search-jobs/<q> result list."""
+    seen = set()
+    for q in b.get("queries") or ["intern"]:
+        for pg in (1, 2, 3):
+            t = get_text(f"https://{b['host']}/search-jobs/{urllib.parse.quote(q)}?p={pg}")
+            n = 0
+            for m in re.finditer(r'<a href="(/job/[^"]+/(\d{6,}))"[^>]*>(.*?)</a>', t, re.S):
+                path, jid, inner = m.groups()
+                if jid in seen:
+                    continue
+                seen.add(jid); n += 1
+                h = re.search(r"<h2[^>]*>(.*?)</h2>", inner, re.S)
+                loc = re.search(r'class="job-location"[^>]*>(.*?)<', inner, re.S)
+                dt = re.search(r'class="job-date-posted"[^>]*>(.*?)<', inner, re.S)
+                yield {"title": _strip(h.group(1) if h else inner), "location": _strip(loc.group(1)) if loc else "",
+                       "url": f"https://{b['host']}{path}", "posted": parse_posted(_strip(dt.group(1))) if dt else None,
+                       "id": f"u:tb:{b['host']}:{jid}"}
+            if n < 10:
+                break
+
+def ats_janestreet(b):
+    for j in get_json("https://www.janestreet.com/jobs/main.json"):
+        av = j.get("availability") or ""
+        if not re.search(r"intern", av + " " + (j.get("position") or ""), re.I):
+            continue
+        yield {"title": j.get("position", ""), "location": j.get("city", ""), "posted": None,
+               "url": f"https://www.janestreet.com/join-jane-street/position/{j['id']}/", "id": f"u:js:{j['id']}"}
+
+IBM_BODY = {"appId": "careers", "scopes": ["careers2"], "lang": "zz", "localeSelector": {}, "p": 1,
+            "_source": ["_id", "title", "url", "dcdate", "field_keyword_18", "field_keyword_19"],
+            "sort": [{"dcdate": "desc"}, {"_score": "desc"}]}
+def ats_ibm(b):
+    seen = set()
+    for q in ("intern", "co-op"):
+        body = dict(IBM_BODY, size=100, sm={"query": q, "lang": "zz"},
+                    query={"bool": {"must": [{"simple_query_string": {"query": q, "fields": ["title^3", "keywords^1", "body^1", "field_text_01"]}}]}})
+        for h in (post_json("https://www-api.ibm.com/search/api/v2", body).get("hits") or {}).get("hits") or []:
+            s = h.get("_source") or {}
+            url = s.get("url") or ""
+            jid = (re.search(r"jobId=(\d+)", url) or re.search(r"(.*)", url)).group(1)
+            if not url or jid in seen:
+                continue
+            seen.add(jid)
+            yield {"title": s.get("title", ""), "location": s.get("field_keyword_19", ""), "url": url,
+                   "posted": parse_posted(s.get("dcdate")), "id": f"u:ibm:{jid}"}
+
+def ats_tiktok(b):
+    """TikTok's careers API (lifeattiktok.com); b may set website_path for ByteDance-family sites."""
+    wp = b.get("website_path", "tiktok")
+    hdr = {"website-path": wp, "Origin": "https://lifeattiktok.com", "Referer": "https://lifeattiktok.com/"}
+    seen = set()
+    for q in ("intern", "co-op"):
+        for off in (0, 100, 200):
+            d = post_json("https://api.lifeattiktok.com/api/v1/public/supplier/search/job/posts",
+                          {"recruitment_id_list": [], "job_category_id_list": [], "subject_id_list": [], "location_code_list": [],
+                           "keyword": q, "limit": 100, "offset": off}, headers=hdr)
+            posts = ((d.get("data") or {}).get("job_post_list")) or []
+            for j in posts:
+                if j.get("id") in seen:
+                    continue
+                seen.add(j.get("id"))
+                c = j.get("city_info") or {}
+                parts, x = [], c
+                while x:
+                    parts.append(x.get("en_name") or x.get("i18n_name") or "")
+                    x = x.get("parent")
+                ts = j.get("publish_time") or j.get("create_time")
+                yield {"title": j.get("title", ""), "location": ", ".join(p for p in parts if p),
+                       "url": f"https://lifeattiktok.com/search/{j['id']}", "posted": parse_posted(int(ts)) if ts else None,
+                       "id": f"u:tt:{j['id']}"}
+            if len(posts) < 100:
+                break
+
+def ats_jobvite(b):
+    t = get_text(f"https://jobs.jobvite.com/{b['slug']}/search?q=intern")
+    for m in re.finditer(r'<a href="(/%s/job/([A-Za-z0-9]+))"[^>]*>(.*?)</a>(.{0,600})' % re.escape(b["slug"]), t, re.S):
+        path, jid, inner, tail = m.groups()
+        loc = re.search(r'jv-job-list-location[^>]*>(.*?)</', tail, re.S)
+        yield {"title": _strip(inner), "location": _strip(loc.group(1)) if loc else "", "url": "https://jobs.jobvite.com" + path,
+               "posted": None, "id": f"u:jv:{b['slug']}:{jid}"}
+
+def ats_deshaw(b):
+    seen = set()
+    for page in ("internships", "choose-your-path"):
+        t = get_text(f"https://www.deshaw.com/careers/{page}")
+        for m in re.finditer(r'href="(/careers/([a-z0-9-]+)-(\d{3,}))"[^>]*>(.*?)</a>', t, re.S):
+            path, slug, jid, inner = m.groups()
+            if jid in seen:
+                continue
+            seen.add(jid)
+            title = _strip(inner) or slug.replace("-", " ").title()
+            yield {"title": title, "location": "", "url": "https://www.deshaw.com" + path, "posted": None, "id": f"u:des:{jid}"}
+
 ATS = {"greenhouse": ats_greenhouse, "lever": ats_lever, "ashby": ats_ashby, "workday": ats_workday,
        "smartrecruiters": ats_smartrecruiters, "oracle": ats_oracle, "jibe": ats_jibe, "eightfold": ats_eightfold,
        "rippling": ats_rippling, "workable": ats_workable, "recruitee": ats_recruitee, "bamboohr": ats_bamboohr,
-       "successfactors": ats_successfactors, "icims": ats_icims, "amazon": ats_amazon, "apple": ats_apple, "google": ats_google}
+       "successfactors": ats_successfactors, "icims": ats_icims, "amazon": ats_amazon, "apple": ats_apple, "google": ats_google,
+       "avature": ats_avature, "talentbrew": ats_talentbrew, "janestreet": ats_janestreet, "ibm": ats_ibm,
+       "tiktok": ats_tiktok, "jobvite": ats_jobvite, "deshaw": ats_deshaw}
 
 PROBES = {  # one cheap request per ATS family to learn if this network can reach it at all
     "greenhouse": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs",
