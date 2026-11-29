@@ -41,6 +41,9 @@ def ts(s):
     except Exception:
         return 0
 
+GROUP_LABELS = {"top": "Top tier (B+ or above)", "1": "Group 1 (B to C tier)", "2": "Group 2 (C- tier)",
+                "3": "Group 3 (smaller company)", "4": "Group 4 (big non-tech company)"}
+
 def esc(s):
     return html.escape(str(s or ""), quote=True)
 
@@ -77,7 +80,7 @@ def row_html(r):
         note = '<span class="tag">check citizenship</span>'
     return ("<tr><td>%s</td><td>%s %s</td><td>%s</td><td>%s%s</td><td>%s</td><td>%s</td></tr>"
             % (comp, link, note, esc(r.get("location"))[:140], posted, "" if exact else ' <span class="muted">(date only)</span>',
-               found, esc(r.get("group_label"))))
+               found, esc(r.get("group_label") or GROUP_LABELS.get(str(r.get("group")), ""))))
 
 def table(rs):
     if not rs:
