@@ -49,6 +49,8 @@ jobs:
         run: |
           timeout 420 python3 scan.py --state-dir . --registry companies.json --workers 48 --max-seconds 300 > latest.json
           python3 make_recent.py
+          # one growing sheet of every posting found (never trimmed); a failure here never stops the scan
+          python3 make_sheet.py || echo "sheet build failed"
           echo "--- errors by family"; cut -d" " -f2 errors.log 2>/dev/null | sort | uniq -c || true
           echo "--- non-404 errors"; grep -v "404: Not Found" errors.log 2>/dev/null | tail -n 60 || true
       # public list page (GitHub Pages), rebuilt from recent.json every run; a Pages failure never stops the scan
@@ -93,6 +95,7 @@ jobs:
           git config user.name "scan-bot"
           git config user.email "scan-bot@users.noreply.github.com"
           git add latest.json recent.json new_log.jsonl board_health.json
+          git add postings.csv postings.xlsx 2>/dev/null || true
           # once a day, also commit the dedupe state as a backup in case the cache is evicted
           if [ "$(date -u +%H)" = "06" ] && [ "$(date -u +%M)" -lt 10 ]; then
             git add seen.json firstseen.json board_state.json sources_seen.json

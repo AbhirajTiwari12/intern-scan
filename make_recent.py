@@ -28,6 +28,15 @@ if os.path.exists(LOG):
             pass
 keep = [r for r in rows if now - ts(r.get("first_seen_utc", "")) < 30 * 86400]
 
+# jobright's posting dates are unreliable: rows known only from jobright carry no posting date
+# (scan.py no longer takes one from jobright; this clears rows logged before that change)
+for r in keep:
+    src = r.get("source") or []
+    if src and all(str(x).startswith("jobright") for x in src) and r.get("posted_utc"):
+        r["posted_utc"] = None
+        r["posted_hours_ago"] = None
+        r["posted_precision"] = "none"
+
 def is_backfill(r):
     # older postings the scanner only just started seeing (new board, looser filter): digest, not alert
     return bool(r.get("backfill")) or (r.get("posted_hours_ago") or 0) > 48

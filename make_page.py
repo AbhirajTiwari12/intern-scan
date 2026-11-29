@@ -2,7 +2,8 @@
 """Builds site/index.html (the GitHub Pages list) from recent.json after each scan.
 
 Lists every fresh posting (recent.json `items`, no backfill, no skip_reason) posted in the
-last 24 hours, newest first, with its apply link. Critical companies go in a section on top.
+last 24 hours with its apply link. Critical companies go in a section on top; both sections are
+sorted by group (Top tier, then Group 1 to 4), newest first within each group.
 """
 import html, json, os, re, time
 
@@ -40,7 +41,8 @@ for r in d.get("items", []):
         continue
     r["_posted"] = posted
     rows.append(r)
-rows.sort(key=lambda r: (r["_posted"], r.get("first_seen_utc", "")), reverse=True)
+GROUP_ORDER = {"top": 0, "1": 1, "2": 2, "3": 3, "4": 4}
+rows.sort(key=lambda r: (GROUP_ORDER.get(str(r.get("group")), 9), -r["_posted"], r.get("company") or ""))
 crit = [r for r in rows if is_critical(r)]
 other = [r for r in rows if not is_critical(r)]
 
@@ -49,9 +51,11 @@ def row_html(r):
     title = esc(r.get("title"))
     link = '<a href="%s" target="_blank" rel="noopener noreferrer">%s</a>' % (esc(url), title) if url.startswith("https://") else title
     exact = r.get("posted_precision") == "exact"
-    posted = '<time data-utc="%s" data-mode="%s">%s</time>' % (
-        esc(r.get("posted_utc") or r.get("first_seen_utc")), "time" if exact else "day",
-        esc((r.get("posted_utc") or r.get("first_seen_utc") or "")[:16].replace("T", " ") + " UTC"))
+    if r.get("posted_utc"):
+        posted = '<time data-utc="%s" data-mode="%s">%s</time>' % (
+            esc(r.get("posted_utc")), "time" if exact else "day", esc(r["posted_utc"][:16].replace("T", " ") + " UTC"))
+    else:
+        posted, exact = '<span class="muted">not given</span>', True
     found = '<time data-utc="%s" data-mode="time">%s</time>' % (esc(r.get("first_seen_utc")), esc((r.get("first_seen_utc") or "").replace("T", " ")))
     comp = esc(r.get("company"))
     if is_critical(r):
@@ -71,6 +75,15 @@ def table(rs):
     return ('<div class="wrap"><table><thead><tr><th>Company</th><th>Role</th><th>Location</th><th>Posted</th>'
             '<th>Found</th><th>Group</th></tr></thead><tbody>%s</tbody></table></div>' % "".join(row_html(r) for r in rs))
 
+def by_group(rs):
+    if not rs:
+        return '<p class="muted">None right now.</p>'
+    out = []
+    for g in sorted({str(r.get("group")) for r in rs}, key=lambda g: GROUP_ORDER.get(g, 9)):
+        part = [r for r in rs if str(r.get("group")) == g]
+        out.append("<h3>%s (%d)</h3>%s" % (esc(GROUP_LABELS.get(g, "Group " + g)), len(part), table(part)))
+    return "".join(out)
+
 lr = d.get("last_run", {})
 page = """<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
@@ -82,7 +95,7 @@ page = """<!doctype html>
 @media (prefers-color-scheme: dark) { :root { --bg:#141418; --fg:#ececf1; --muted:#9a9aa6; --line:#2c2c34; --accent:#8ab4f8; --tag:#24242c; } }
 body { margin:0; background:var(--bg); color:var(--fg); font:15px/1.45 system-ui, -apple-system, Segoe UI, Roboto, sans-serif; }
 main { max-width:1200px; margin:0 auto; padding:16px; }
-h1 { font-size:22px; margin:8px 0 4px; } h2 { font-size:17px; margin:24px 0 8px; }
+h1 { font-size:22px; margin:8px 0 4px; } h2 { font-size:17px; margin:24px 0 8px; } h3 { font-size:15px; margin:18px 0 6px; }
 .muted { color:var(--muted); } a { color:var(--accent); }
 .wrap { overflow-x:auto; } table { border-collapse:collapse; width:100%%; min-width:720px; }
 th, td { text-align:left; padding:7px 8px; border-bottom:1px solid var(--line); vertical-align:top; }
@@ -95,7 +108,7 @@ th { font-size:13px; color:var(--muted); font-weight:600; }
 %s
 <h2>Others (%d)</h2>
 %s
-<p class="muted">"Date only" means the source gives the posting day but not the hour. Roles that require U.S. citizenship or a clearance are left out.</p>
+<p class="muted">"Date only" means the source gives the posting day but not the hour; "not given" means the only source was Jobright, whose dates are not trusted. Roles that require U.S. citizenship or a clearance are left out. Every posting found so far is in <a href="https://github.com/AbhirajTiwari12/intern-scan/blob/claude/project-thread-21d1uf/postings.csv">postings.csv</a> (<a href="https://github.com/AbhirajTiwari12/intern-scan/raw/claude/project-thread-21d1uf/postings.xlsx">Excel</a>).</p>
 </main>
 <script>
 for (const t of document.querySelectorAll("time[data-utc]")) {
@@ -109,7 +122,7 @@ for (const t of document.querySelectorAll("time[data-utc]")) {
 </script>
 </body></html>
 """ % (esc(d.get("generated_utc")), esc(d.get("generated_utc")), esc(lr.get("direct_boards_ok", "?")),
-       len(crit), table(crit), len(other), table(other))
+       len(crit), table(crit), len(other), by_group(other))
 os.makedirs(OUT_DIR, exist_ok=True)
 open(os.path.join(OUT_DIR, "index.html"), "w").write(page)
 open(os.path.join(OUT_DIR, ".nojekyll"), "w").write("")

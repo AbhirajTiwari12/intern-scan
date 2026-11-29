@@ -960,16 +960,18 @@ def main():
                 keys.add(uk)
         if it.get("id"):
             keys.add(it["id"])
+        # jobright's posting dates are unreliable (often a day or more off): never use them
+        it_posted = None if it["source"].startswith("jobright") else it.get("posted")
         g = groups.get(kk)
         if not g:
             g = groups[kk] = {"company": company, "title": title.strip(), "location": it.get("location", ""), "url": it.get("url", ""),
-                              "posted": it.get("posted"), "terms": terms, "sources": {}, "keys": set(), "ats": it.get("ats"),
+                              "posted": it_posted, "terms": terms, "sources": {}, "keys": set(), "ats": it.get("ats"),
                               "text": it.get("text"), "detail": it.get("detail"), "sponsorship": it.get("sponsorship"),
                               "baseline": False, "item": it, "kk": kk}
         g["keys"] |= keys
         g["sources"].setdefault(it["source"], it.get("url"))
-        if it.get("posted") and (not g["posted"] or it["posted"] < g["posted"]):
-            g["posted"] = it["posted"]
+        if it_posted and (not g["posted"] or it_posted < g["posted"]):
+            g["posted"] = it_posted
         # prefer the company's own posting URL over tracker links (jobright, zapply, simplify...)
         for u in [it.get("url")] + (it.get("all_urls") or []):
             if better_url(u, g["url"]):
@@ -1036,7 +1038,7 @@ def main():
             "pursuing": cls["pursuing"], "url": g["url"],
             "posted_utc": time.strftime("%Y-%m-%dT%H:%MZ", time.gmtime(posted)) if posted else None,
             "posted_hours_ago": round((NOW - posted) / 3600, 1) if posted else None,
-            "posted_precision": "exact" if (g["item"].get("source") in ("simplify",) or str(g["item"].get("posted_raw") or "").endswith("m") or g.get("ats") in ("greenhouse", "ashby", "lever", "oracle", "smartrecruiters")) else "approx (day)",
+            "posted_precision": "none" if not posted else "exact" if (g["item"].get("source") in ("simplify",) or str(g["item"].get("posted_raw") or "").endswith("m") or g.get("ats") in ("greenhouse", "ashby", "lever", "oracle", "smartrecruiters")) else "approx (day)",
             "first_seen_utc": time.strftime("%Y-%m-%dT%H:%MZ", time.gmtime(firstseen[g["kk"]]["t"])),
             "terms": g["terms"], "source": sorted(g["sources"]),
             "eligibility": st, "eligibility_note": note[:240],
