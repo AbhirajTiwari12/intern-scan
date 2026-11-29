@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-11-29T04:56:00Z",
+ "generated_utc": "2026-11-29T05:06:24Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-11-29T04:51:34Z",
-  "elapsed_s": 266.4,
-  "new_count": 250,
-  "errors": 67,
+  "run_utc": "2026-11-29T05:01:54Z",
+  "elapsed_s": 270.3,
+  "new_count": 0,
+  "errors": 68,
   "blocked_families": [],
   "skipped_out_of_time": 0,
-  "direct_boards_ok": 2746,
-  "direct_boards_errors": 67,
+  "direct_boards_ok": 2745,
+  "direct_boards_errors": 68,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "Arm",
@@ -632,7 +632,7 @@
    "company": "GM",
    "ats": "workday",
    "ok": true,
-   "postings": 169,
+   "postings": 150,
    "err": ""
   }
  ],
