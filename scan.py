@@ -427,14 +427,13 @@ def fetch_simplify():
     return out
 
 # ----------------------------------------------------------------------------- sources: GitHub trackers
+# Jobright is not used at all (Nov 29): its posting dates are wrong and its links hide the employer's own page.
 TRACKERS = [
     # name, raw URL, format, approx refresh cadence (from the repo's own README)
     ("zapply", "https://raw.githubusercontent.com/zapplyjobs/Internships-2027/main/README.md", "md", "10 min"),
     ("zapply-ml", "https://raw.githubusercontent.com/zapplyjobs/awesome-ml-internships-2027/main/README.md", "md", "10 min"),
     ("applyguy", "https://raw.githubusercontent.com/ApplyGuy/2027-Internships/main/data/internships.json", "applyguy", "15 min"),
     ("swejoblists", "https://raw.githubusercontent.com/TheoXiong7/Summer-2027-SWE-Internships/main/ALL_ROLES.md", "md", "30 min"),
-    ("jobright-swe", "https://raw.githubusercontent.com/jobright-ai/2026-Software-Engineer-Internship/master/README.md", "md", "hourly"),
-    ("jobright-eng", "https://raw.githubusercontent.com/jobright-ai/2026-Engineer-Internship/master/README.md", "md", "hourly"),
     ("bigtech-apis", "https://raw.githubusercontent.com/Emjumaev/FAANG-2027-Internships-Tracker/main/README.md", "md", "2 h"),
     ("vanshb03", "https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/main/README.md", "md", "manual + bots"),
     ("speedyapply", "https://raw.githubusercontent.com/speedyapply/2027-SWE-College-Jobs/main/README.md", "md", "daily"),
@@ -960,8 +959,8 @@ def main():
                 keys.add(uk)
         if it.get("id"):
             keys.add(it["id"])
-        # jobright's posting dates are unreliable (often a day or more off): never use them
-        it_posted = None if it["source"].startswith("jobright") else it.get("posted")
+        # posting dates only from the company's own board or Simplify; other trackers' dates are often wrong
+        it_posted = it.get("posted") if (it["source"].startswith("direct:") or it["source"] == "simplify") else None
         g = groups.get(kk)
         if not g:
             g = groups[kk] = {"company": company, "title": title.strip(), "location": it.get("location", ""), "url": it.get("url", ""),

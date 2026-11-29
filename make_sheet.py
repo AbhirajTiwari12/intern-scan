@@ -6,7 +6,8 @@ file keeps growing after the log's 30-day trim. One row per posting: a posting a
 (same link, or same company + role + location) is not added again; only its link or posting date is
 filled in if a better one turns up. Sorted by group (Top tier, then Group 1 to 4), newest first within
 each group, where newest is the posting date when the source gives one and first seen otherwise.
-Postings that require U.S. citizenship or a clearance are left out, as on the alerts and the page.
+Postings that require U.S. citizenship or a clearance are left out, as on the alerts and the page, and so is
+anything only Jobright listed (Jobright is not a source: its posting dates are wrong).
 """
 import csv, json, os, re, sys, time, zipfile
 from datetime import datetime, timedelta, timezone
@@ -107,6 +108,14 @@ if os.path.exists(CSV_PATH):
     with open(CSV_PATH, newline="", encoding="utf-8") as f:
         for r in csv.DictReader(f):
             rows.append({c: r.get(c) or "" for c in COLS})
+# Jobright is not a source any more (its posting dates are wrong): drop rows only it found
+def strip_jr(src):
+    return ", ".join(x for x in (y.strip() for y in src.split(",")) if x and not x.startswith("jobright"))
+rows = [r for r in rows if strip_jr(r["Source"])]
+for r in rows:
+    r["Source"] = strip_jr(r["Source"])
+    if "jobright.ai" in r["Link"]:
+        r["Link"] = ""
 index = {}
 for row in rows:
     for k in keys(row):
@@ -134,10 +143,7 @@ if os.path.exists(LOG):
         ch = False
         if new["Link"] and (not old["Link"] or (is_tracker(old["Link"]) and not is_tracker(new["Link"]))):
             old["Link"] = new["Link"]; ch = True
-        jobright_only = all(s.strip().startswith("jobright") for s in old["Source"].split(",") if s.strip())
-        if jobright_only and old["Posted (ET)"] and new["Posted (ET)"] == "":
-            old["Posted (ET)"] = ""; ch = True  # jobright dates are not trusted
-        elif not old["Posted (ET)"] and new["Posted (ET)"]:
+        if not old["Posted (ET)"] and new["Posted (ET)"]:
             old["Posted (ET)"] = new["Posted (ET)"]; ch = True
         for s in new["Source"].split(", "):
             if s and s not in old["Source"].split(", "):

@@ -28,14 +28,23 @@ if os.path.exists(LOG):
             pass
 keep = [r for r in rows if now - ts(r.get("first_seen_utc", "")) < 30 * 86400]
 
-# jobright's posting dates are unreliable: rows known only from jobright carry no posting date
-# (scan.py no longer takes one from jobright; this clears rows logged before that change)
+# Jobright is not a source any more (wrong posting dates): drop rows known only from it, and its name
+# from rows another source also found
+def _jr(x):
+    return str(x).startswith("jobright")
+keep = [r for r in keep if not (r.get("source") and all(_jr(x) for x in r["source"]))]
 for r in keep:
-    src = r.get("source") or []
-    if src and all(str(x).startswith("jobright") for x in src) and r.get("posted_utc"):
-        r["posted_utc"] = None
-        r["posted_hours_ago"] = None
-        r["posted_precision"] = "none"
+    if any(_jr(x) for x in r.get("source") or []):
+        r["source"] = [x for x in r["source"] if not _jr(x)]
+
+sys.path.insert(0, HERE)
+from critical import is_critical_name
+SECTIONS = [("critical", "Critical companies"), ("top", "Top tier (B+ or above)"), ("1", "Group 1 (B to C tier)"),
+            ("2", "Group 2 (C- tier)"), ("3", "Group 3 (smaller company)"), ("4", "Group 4 (big non-tech company)")]
+for r in keep:
+    r["critical"] = bool(is_critical_name(r.get("company") or ""))
+    # report section: the user's critical list first, then by group
+    r["section"] = "critical" if r["critical"] else str(r.get("group"))
 
 def is_backfill(r):
     # older postings the scanner only just started seeing (new board, looser filter): digest, not alert
@@ -58,7 +67,10 @@ for r in keep:
     r["due_hour_utc"] = iso(ceil_to(p, 3600))
     r["due_half_hour_utc"] = iso(ceil_to(p, 1800))
     # crucial rows go out at the next :00 or :30, everything else at the next :00
-    r["send_slot_utc"] = r["due_half_hour_utc"] if r.get("crucial") else r["due_hour_utc"]
+    # set once: rows published before critical rows got the fast slot keep the slot they already had
+    if "fast" not in r:
+        r["fast"] = bool(r.get("crucial") or (r["critical"] and r["published_utc"] == NOW_MIN))
+    r["send_slot_utc"] = r["due_half_hour_utc"] if r["fast"] else r["due_hour_utc"]
 
 with open(LOG + ".tmp", "w") as f:
     for r in keep:
@@ -121,10 +133,20 @@ except Exception as e:
     health = [{"error": "health unavailable: %s" % e}]
 last["key_boards_failing"] = sorted({h["company"] for h in health if h.get("ok") is False})
 
+# critical.json: the user's critical companies only, for a frequent "instant" alert routine
+crit = [r for r in recent if r["critical"] and not is_backfill(r)]
+json.dump({"generated_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(now)), "window_hours": 72,
+           "rule": "Alert every row whose published_utc is after the last alert you sent (or, with no memory, in the 60 minutes "
+                   "before this run). published_utc is set once per posting, so a row never changes or comes back.",
+           "count": len(crit), "items": crit}, open(os.path.join(HERE, "critical.json"), "w"), indent=1)
+
 SEND_RULE = ("S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose "
              "send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).")
 json.dump({"generated_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(now)), "window_hours": 72, "send_rule": SEND_RULE,
-           "last_run": last, "key_boards": health, "count": len(fresh), "items": fresh,
+           "last_run": last, "key_boards": health,
+           "sections": [{"section": k, "label": v} for k, v in SECTIONS],
+           "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
+           "count": len(fresh), "items": fresh,
            "backfill_count": len(backfill), "backfill": backfill}, open(OUT, "w"), indent=1)
 print(json.dumps(last))
 print(json.dumps([h for h in health if not h.get('ok')], indent=0)[:3000])
