@@ -1103,8 +1103,13 @@ def main():
                 g["url"] = u
         if it.get("location") and it["location"] not in g["location"] and len(g["location"]) < 120:
             g["location"] = (g["location"] + "; " + it["location"]).strip("; ")
-        if it["source"] in new_sources or (it.get("board_key") in new_boards):
+        if it["source"] in new_sources:
             g["baseline"] = True
+        elif it.get("board_key") in new_boards:
+            g["baseline"] = True
+            g["new_board"] = True
+        if it.get("board_key"):
+            g.setdefault("boards", set()).add(it["board_key"])
         if it.get("inactive"):
             g["inactive_hit"] = True
         if it.get("text") and not g.get("text"):
@@ -1115,6 +1120,19 @@ def main():
     def groups_src_inactive(g):
         # True for every source when the only thing we know is a closed Simplify listing
         return [g.get("inactive_hit") and list(g["sources"]) == ["simplify"]]
+    # One-time recovery: boards added on Nov 29 were baselined silently, so their older postings were never
+    # reported. Report those once as backfill (posted in the last 14 days, or undated), then mark it done.
+    RECOVER_TAG, RECOVER_SINCE = "boards-2026-11-29", 1795982400   # 2026-11-29T20:00Z
+    recover_boards = set() if seen.get("rebackfill_done") == RECOVER_TAG else \
+        {bk for bk, st in board_state.items() if (st.get("first") or 0) >= RECOVER_SINCE}
+    reported = set()
+    if recover_boards:
+        rj = load_json(os.path.join(sd, "recent.json"), {})
+        for r in (rj.get("items") or []) + (rj.get("backfill") or []):
+            reported.add(r.get("url"))
+            reported.add(((r.get("company") or "").lower(), (r.get("title") or "").lower()))
+    def recent_or_undated(g):
+        return not g["posted"] or NOW - g["posted"] < 14 * 86400
     out_new = []
     for kk, g in groups.items():
         is_seen = bool(g["keys"] & seen_set)
@@ -1128,6 +1146,15 @@ def main():
             fs["src"].setdefault(s, NOW)
         fresh_posted = g["posted"] and NOW - g["posted"] < 6 * 3600
         report = (not is_seen) and (not g["baseline"] or fresh_posted)
+        if not report and not is_seen and g.get("new_board") and recent_or_undated(g):
+            # a board added to the registry: its older postings go out once, in the backfill digest
+            report = True
+            g["backfill"] = True
+        if (not report and is_seen and recover_boards and (g.get("boards") or set()) & recover_boards
+                and fs["t"] >= RECOVER_SINCE and recent_or_undated(g) and g["url"] not in reported
+                and (g["company"].lower(), g["title"].strip().lower()) not in reported):
+            report = True
+            g["backfill"] = True
         if report and filter_changed and not (g["posted"] and NOW - g["posted"] < 24 * 3600):
             # matches only because the filter got looser: posted in the last 24 h is a normal alert;
             # older, report once as backfill if posted in the last 14 days
@@ -1185,6 +1212,8 @@ def main():
             merged = merged[-120000:]
         cur["seen_ids"] = merged
         cur["filter_version"] = FILTER_VERSION
+        if recover_boards:
+            cur["rebackfill_done"] = RECOVER_TAG
         cur["last_check_utc"] = int(NOW)
         cur["schema"] = 2
         atomic_write(seen_path, cur)
