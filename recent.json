@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-11-29T04:05:22Z",
+ "generated_utc": "2026-11-29T04:15:04Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-11-29T04:00:34Z",
-  "elapsed_s": 287.8,
-  "new_count": 0,
+  "run_utc": "2026-11-29T04:10:43Z",
+  "elapsed_s": 260.6,
+  "new_count": 2,
   "errors": 69,
   "blocked_families": [],
   "skipped_out_of_time": 0,
@@ -636,8 +636,62 @@
    "err": ""
   }
  ],
- "count": 83,
+ "count": 85,
  "items": [
+  {
+   "company": "TikTok",
+   "title": "Data Engineering Project Intern (Ads Targeting) - 2027 Start",
+   "location": "San Jose, CA, United States",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://jobright.ai/jobs/info/6a72f43cadfe134034cca8ac?utm_campaign=1048&utm_source=git",
+   "posted_utc": "2026-11-28T12:00Z",
+   "posted_hours_ago": 16.2,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-11-29T04:10Z",
+   "terms": [],
+   "source": [
+    "jobright-eng"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "published_utc": "2026-11-29T04:15Z",
+   "due_hour_utc": "2026-11-29T05:00Z",
+   "due_half_hour_utc": "2026-11-29T04:30Z",
+   "send_slot_utc": "2026-11-29T04:30Z"
+  },
+  {
+   "company": "Kiewit",
+   "title": "Field/Office Engineer Internship - Southern California District (Summer 2027)",
+   "location": "San Diego, CA, United States",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobright.ai/jobs/info/6ad3927525289a0b3bf5ae33?utm_campaign=1048&utm_source=git",
+   "posted_utc": "2026-11-28T12:00Z",
+   "posted_hours_ago": 16.2,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-11-29T04:10Z",
+   "terms": [],
+   "source": [
+    "jobright-eng"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "published_utc": "2026-11-29T04:15Z",
+   "due_hour_utc": "2026-11-29T05:00Z",
+   "due_half_hour_utc": "2026-11-29T04:30Z",
+   "send_slot_utc": "2026-11-29T05:00Z"
+  },
   {
    "company": "Tesla",
    "title": "Internship, Human Factors & Ergonomics, Design Studio (Winter/Spring 2027)",
