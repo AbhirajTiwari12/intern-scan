@@ -1,0 +1,19 @@
+# Manual run: finds job boards for companies with none (tools/candidates.json) and tries custom career-site endpoints.
+name: discover
+on:
+  workflow_dispatch:
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Custom career sites
+        run: python3 tools/probe.py tools/probe_tests.json
+      - name: Boards
+        run: python3 tools/discover.py tools/candidates.json 2>&1 | grep -E "^(FOUND|NONE|MISS|done)" > discover_out.txt; wc -l discover_out.txt; grep -c FOUND discover_out.txt || true
+      - name: Results
+        run: cat discover_out.txt

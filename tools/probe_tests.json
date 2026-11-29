@@ -1,2 +1,21 @@
-[{"label": "pages site", "url": "https://abhirajtiwari12.github.io/intern-scan/", "headers": {"Accept": "text/html"}, "grep": "(Updated <time data-utc=\"[^\"]*\"|<h[23]>[^<]*</h[23]>|postings\\.csv)"},
- {"label": "csv raw", "url": "https://raw.githubusercontent.com/AbhirajTiwari12/intern-scan/claude/project-thread-21d1uf/postings.csv", "grep": "^Group,Company,Role[^\\n]*"}]
+[
+ {"label": "ibm", "url": "https://www-api.ibm.com/search/api/v2", "data": {"appId": "careers", "scopes": ["careers2"], "query": {"bool": {"must": [{"simple_query_string": {"query": "intern", "fields": ["keywords^1", "body^1", "url^2", "description^2", "h1s_content^2", "title^3", "field_text_01"]}}]}}, "size": 5, "sort": [{"dcdate": "desc"}, {"_score": "desc"}], "lang": "zz", "localeSelector": {}, "p": 1, "sm": {"query": "intern", "lang": "zz"}, "_source": ["_id", "title", "url", "description", "language", "entitled", "field_keyword_17", "field_keyword_08", "field_keyword_18", "field_keyword_19", "dcdate"]}},
+ {"label": "tiktok", "url": "https://api.lifeattiktok.com/api/v1/public/supplier/search/job/posts", "headers": {"website-path": "tiktok", "Origin": "https://lifeattiktok.com", "Referer": "https://lifeattiktok.com/"}, "data": {"recruitment_id_list": [], "job_category_id_list": [], "subject_id_list": [], "location_code_list": [], "keyword": "intern", "limit": 5, "offset": 0}},
+ {"label": "bytedance csrf", "url": "https://jobs.bytedance.com/api/v1/csrf/token", "data": {"portal_entrance": 1}, "headers": {"Origin": "https://jobs.bytedance.com", "Referer": "https://jobs.bytedance.com/en/position", "portal-channel": "office", "portal-platform": "pc", "website-path": "school"}},
+ {"label": "janestreet", "url": "https://www.janestreet.com/jobs/main.json"},
+ {"label": "meta", "url": "https://www.metacareers.com/jobs/?q=intern", "headers": {"Accept": "text/html"}, "grep": "(\"title\":\"[^\"]{5,80}\"|doc_id[^,]{0,60}|lsd[^,]{0,60})"},
+ {"label": "synopsys avature", "url": "https://synopsys.avature.net/en_US/careers/SearchJobs/?keywords=intern&jobRecordsPerPage=10", "headers": {"Accept": "text/html"}, "grep": "(JobDetail/[^\"]{5,120}|feed[^\"]{0,80})"},
+ {"label": "siemens avature", "url": "https://jobs.siemens.com/careers/SearchJobs/?keywords=intern", "headers": {"Accept": "text/html"}, "grep": "(JobDetail/[^\"]{5,120}|feed[^\"]{0,80}|myworkdayjobs[^\"]{0,80})"},
+ {"label": "bloomberg avature", "url": "https://bloomberg.avature.net/careers/SearchJobs/?keywords=intern", "headers": {"Accept": "text/html"}, "grep": "(JobDetail/[^\"]{5,120}|feed[^\"]{0,80})"},
+ {"label": "twosigma avature", "url": "https://twosigma.avature.net/careers/SearchJobs/?keywords=intern", "headers": {"Accept": "text/html"}, "grep": "(JobDetail/[^\"]{5,120}|feed[^\"]{0,80})"},
+ {"label": "citadel", "url": "https://www.citadel.com/careers/open-opportunities/students/internships/", "headers": {"Accept": "text/html"}, "grep": "(/careers/details/[^\"]{5,120}|wp-json[^\"]{0,80})"},
+ {"label": "deshaw", "url": "https://www.deshaw.com/careers/choose-your-path", "headers": {"Accept": "text/html"}, "grep": "(/careers/[a-z0-9-]{5,80}|api[^\"]{0,80})"},
+ {"label": "intuit", "url": "https://jobs.intuit.com/search-jobs/intern", "headers": {"Accept": "text/html"}, "grep": "(myworkdayjobs[^\"]{0,100}|/job/[^\"]{5,120})"},
+ {"label": "ea", "url": "https://jobs.ea.com/en_US/careers/SearchJobs/intern", "headers": {"Accept": "text/html"}, "grep": "(JobDetail/[^\"]{5,120}|myworkdayjobs[^\"]{0,100})"},
+ {"label": "tesla", "url": "https://www.tesla.com/cua-api/apps/careers/state", "headers": {"Accept": "application/json"}},
+ {"label": "nutanix jobvite", "url": "https://jobs.jobvite.com/nutanix/search?q=intern", "headers": {"Accept": "text/html"}, "grep": "(/nutanix/job/[A-Za-z0-9]+[^<]{0,120})"},
+ {"label": "textron taleo", "url": "https://textron.taleo.net/careersection/textron_external/jobsearch.ftl?keyword=intern", "headers": {"Accept": "text/html"}, "grep": "(ftl\\?job=[^\"]{3,40}|myworkdayjobs[^\"]{0,100})"},
+ {"label": "deloitte", "url": "https://apply.deloitte.com/careers/SearchJobs/intern", "headers": {"Accept": "text/html"}, "grep": "(JobDetail/[^\"]{5,120}|feed[^\"]{0,80})"},
+ {"label": "shopify", "url": "https://www.shopify.com/careers/search?keywords=intern", "headers": {"Accept": "text/html"}, "grep": "(ashbyhq[^\"]{0,80}|greenhouse[^\"]{0,80}|/careers/[a-z0-9-]{8,100})"},
+ {"label": "tsmc", "url": "https://careers.tsmc.com/en_US/careers/SearchJobs?keywords=intern", "headers": {"Accept": "text/html"}, "grep": "(JobDetail/[^\"]{5,120})"}
+]
