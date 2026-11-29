@@ -9,6 +9,8 @@ on:
 permissions:
   contents: write
   actions: write
+  pages: write
+  id-token: write
 concurrency:
   group: scan
   cancel-in-progress: false
@@ -16,6 +18,9 @@ jobs:
   scan:
     runs-on: ubuntu-latest
     timeout-minutes: 14
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
     steps:
       - run: echo "T0=$(date +%s)" >> "$GITHUB_ENV"
       - uses: actions/checkout@v4
@@ -46,6 +51,27 @@ jobs:
           python3 make_recent.py
           echo "--- errors by family"; cut -d" " -f2 errors.log 2>/dev/null | sort | uniq -c || true
           echo "--- non-404 errors"; grep -v "404: Not Found" errors.log 2>/dev/null | tail -n 60 || true
+      # public list page (GitHub Pages), rebuilt from recent.json every run; a Pages failure never stops the scan
+      - name: Build page
+        continue-on-error: true
+        run: python3 make_page.py
+      - name: Configure Pages
+        id: configure
+        continue-on-error: true
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+      - name: Upload page
+        if: steps.configure.outcome == 'success'
+        continue-on-error: true
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - name: Deploy page
+        id: pages
+        if: steps.configure.outcome == 'success'
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
       - name: Save dedupe state
         if: always()
         uses: actions/cache/save@v4
