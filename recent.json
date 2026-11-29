@@ -1,10 +1,10 @@
 {
- "generated_utc": "2026-11-29T03:14:11Z",
+ "generated_utc": "2026-11-29T03:24:23Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-11-29T03:09:40Z",
-  "elapsed_s": 270.7,
+  "run_utc": "2026-11-29T03:19:57Z",
+  "elapsed_s": 265.7,
   "new_count": 0,
   "errors": 70,
   "blocked_families": [],
@@ -373,7 +373,7 @@
    "company": "Figure",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 30,
+   "postings": 29,
    "err": ""
   },
   {
