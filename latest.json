@@ -1,8 +1,78 @@
 {
- "run_utc": "2026-11-30T13:30:17Z",
- "elapsed_s": 290.9,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-11-30T13:40:33Z",
+ "elapsed_s": 306.1,
+ "new_count": 3,
+ "new": [
+  {
+   "company": "Bosch",
+   "title": "Painter Intern",
+   "location": "Bethlehem, PA, us",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164302829",
+   "posted_utc": "2026-11-30T13:32Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-11-30T13:40Z",
+   "terms": [],
+   "source": [
+    "direct:smartrecruiters"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Bosch Home Comfort",
+   "title": "Painter Intern",
+   "location": "Bethlehem, PA, us",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164302829",
+   "posted_utc": "2026-11-30T13:32Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-11-30T13:40Z",
+   "terms": [],
+   "source": [
+    "direct:smartrecruiters"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Robert Bosch Venture Capital",
+   "title": "Painter Intern",
+   "location": "Bethlehem, PA, us",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164302829",
+   "posted_utc": "2026-11-30T13:32Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-11-30T13:40Z",
+   "terms": [],
+   "source": [
+    "direct:smartrecruiters"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -21,7 +91,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 340,
+   "items": 335,
    "errors": 0
   },
   "swejoblists": {
@@ -56,7 +126,7 @@
   },
   "direct:ashby": {
    "ok": 391,
-   "items": 17128,
+   "items": 17127,
    "errors": 13
   },
   "direct:apple": {
@@ -70,9 +140,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 1045,
-   "items": 24851,
-   "errors": 28
+   "ok": 1036,
+   "items": 24723,
+   "errors": 29
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +160,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 140,
-   "items": 7247,
-   "errors": 2
+   "ok": 136,
+   "items": 6974,
+   "errors": 6
   },
   "direct:workable": {
    "ok": 80,
@@ -100,9 +170,9 @@
    "errors": 4
   },
   "direct:eightfold": {
-   "ok": 8,
-   "items": 370,
-   "errors": 2
+   "ok": 10,
+   "items": 487,
+   "errors": 0
   },
   "direct:rippling": {
    "ok": 62,
@@ -161,32 +231,32 @@
   }
  },
  "blocked_families": [],
- "errors": 69,
+ "errors": 72,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 0,
+ "skipped_out_of_time": 8,
  "family_seconds": {
-  "workday": 1688,
-  "lever": 406,
-  "oracle": 125,
-  "eightfold": 70,
-  "greenhouse": 53,
-  "ashby": 49,
-  "icims": 39,
-  "successfactors": 36,
-  "jibe": 25,
-  "smartrecruiters": 22,
-  "avature": 20,
-  "bamboohr": 15,
-  "rippling": 12,
-  "workable": 7,
-  "tiktok": 6,
-  "google": 4,
-  "deshaw": 1,
-  "talentbrew": 1,
+  "workday": 1795,
+  "lever": 545,
+  "oracle": 139,
+  "icims": 68,
+  "ashby": 57,
+  "successfactors": 54,
+  "jibe": 53,
+  "greenhouse": 52,
+  "eightfold": 37,
+  "smartrecruiters": 26,
+  "bamboohr": 24,
+  "tiktok": 23,
+  "avature": 21,
+  "workable": 14,
+  "rippling": 8,
+  "google": 3,
+  "recruitee": 2,
+  "deshaw": 2,
   "amazon": 1,
+  "talentbrew": 1,
   "ibm": 1,
-  "recruitee": 1,
-  "apple": 1
+  "apple": 0
  }
 }
