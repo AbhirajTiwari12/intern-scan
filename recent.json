@@ -1,21 +1,22 @@
 {
- "generated_utc": "2026-11-30T17:40:51Z",
+ "generated_utc": "2026-11-30T17:50:59Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-11-30T17:35:44Z",
-  "elapsed_s": 306.1,
-  "new_count": 5,
-  "errors": 70,
+  "run_utc": "2026-11-30T17:45:54Z",
+  "elapsed_s": 305.2,
+  "new_count": 2,
+  "errors": 68,
   "blocked_families": [],
-  "skipped_out_of_time": 168,
-  "direct_boards_ok": 2630,
-  "direct_boards_errors": 70,
+  "skipped_out_of_time": 0,
+  "direct_boards_ok": 2800,
+  "direct_boards_errors": 68,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "Arm",
    "Google DeepMind",
-   "Groq"
+   "Groq",
+   "xAI"
   ]
  },
  "key_boards": [
@@ -51,7 +52,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 868,
+   "postings": 869,
    "err": ""
   },
   {
@@ -72,7 +73,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 889,
+   "postings": 888,
    "err": ""
   },
   {
@@ -107,22 +108,22 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2950,
+   "postings": 2951,
    "err": ""
   },
   {
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 769,
+   "postings": 768,
    "err": ""
   },
   {
    "company": "xAI",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 300,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"xai\"}: HTTPError HTTP Error 404: Not Found"
   },
   {
    "company": "XTX Markets",
@@ -135,7 +136,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2594,
+   "postings": 2596,
    "err": ""
   },
   {
@@ -198,7 +199,7 @@
    "company": "Google",
    "ats": "google",
    "ok": true,
-   "postings": 75,
+   "postings": 74,
    "err": ""
   },
   {
@@ -268,7 +269,7 @@
    "company": "Waymo",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 353,
+   "postings": 354,
    "err": ""
   },
   {
@@ -499,7 +500,7 @@
    "company": "Notion",
    "ats": "ashby",
    "ok": true,
-   "postings": 175,
+   "postings": 174,
    "err": ""
   },
   {
@@ -562,7 +563,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 738,
+   "postings": 739,
    "err": ""
   },
   {
@@ -674,7 +675,7 @@
    "company": "ASML",
    "ats": "workday",
    "ok": true,
-   "postings": 206,
+   "postings": 207,
    "err": ""
   },
   {
@@ -733,8 +734,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 144,
+ "count": 146,
  "items": [
+  {
+   "company": "Garmin",
+   "title": "Embedded Software Engineer Intern (Audio Products)",
+   "location": "Portland, Oregon, United States",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://careers-garmin.icims.com/jobs/19887/login",
+   "posted_utc": "2026-11-30T17:40Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-11-30T17:45Z",
+   "terms": [],
+   "source": [
+    "direct:jibe"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-11-30T17:50Z",
+   "due_hour_utc": "2026-11-30T18:00Z",
+   "due_half_hour_utc": "2026-11-30T18:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-11-30T18:00Z"
+  },
+  {
+   "company": "Jefferson Health",
+   "title": "Intern",
+   "location": "Camden County, NJ",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://jeffersonhealth.wd5.myworkdayjobs.com/ThomasJeffersonExternal/job/Camden-County-NJ/Intern_REQ-0040199-1",
+   "posted_utc": "2026-11-30T11:45Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-11-30T17:45Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-11-30T17:50Z",
+   "due_hour_utc": "2026-11-30T18:00Z",
+   "due_half_hour_utc": "2026-11-30T18:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-11-30T18:00Z"
+  },
   {
    "company": "IBM",
    "title": "Internship - Software Developer (f/m/x)",
