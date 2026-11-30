@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-11-30T22:47:18Z",
+ "generated_utc": "2026-11-30T22:57:51Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-11-30T22:42:32Z",
-  "elapsed_s": 285.9,
-  "new_count": 5,
-  "errors": 70,
+  "run_utc": "2026-11-30T22:52:45Z",
+  "elapsed_s": 305.8,
+  "new_count": 1,
+  "errors": 69,
   "blocked_families": [],
-  "skipped_out_of_time": 0,
-  "direct_boards_ok": 2798,
-  "direct_boards_errors": 70,
+  "skipped_out_of_time": 27,
+  "direct_boards_ok": 2772,
+  "direct_boards_errors": 69,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "Arm",
@@ -52,7 +52,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 869,
+   "postings": 868,
    "err": ""
   },
   {
@@ -115,7 +115,7 @@
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 766,
+   "postings": 767,
    "err": ""
   },
   {
@@ -262,14 +262,14 @@
    "company": "Tenstorrent",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 151,
+   "postings": 150,
    "err": ""
   },
   {
    "company": "Waymo",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 355,
+   "postings": 354,
    "err": ""
   },
   {
@@ -374,7 +374,7 @@
    "company": "Decagon",
    "ats": "ashby",
    "ok": true,
-   "postings": 97,
+   "postings": 94,
    "err": ""
   },
   {
@@ -563,7 +563,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 741,
+   "postings": 736,
    "err": ""
   },
   {
@@ -661,7 +661,7 @@
    "company": "Zipline",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 309,
+   "postings": 303,
    "err": ""
   },
   {
@@ -734,8 +734,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 232,
+ "count": 233,
  "items": [
+  {
+   "company": "University Corporation for Atmospheric Research",
+   "title": "Undergraduate Program for Engineering Research (SUPER) Intern, Benchmark Application Programming Interface (API) for Weather Radar Products",
+   "location": "Boulder, CO",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/1ML?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-11-30T22:52Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-11-30T22:57Z",
+   "due_hour_utc": "2026-11-30T23:00Z",
+   "due_half_hour_utc": "2026-11-30T23:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-11-30T23:00Z"
+  },
   {
    "company": "KLA",
    "title": "Software Quality Engineering Intern",
