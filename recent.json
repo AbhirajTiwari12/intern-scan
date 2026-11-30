@@ -1,21 +1,22 @@
 {
- "generated_utc": "2026-11-30T15:58:30Z",
+ "generated_utc": "2026-11-30T16:08:43Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-11-30T15:53:25Z",
-  "elapsed_s": 304.7,
-  "new_count": 9,
-  "errors": 67,
+  "run_utc": "2026-11-30T16:03:35Z",
+  "elapsed_s": 308.0,
+  "new_count": 1,
+  "errors": 78,
   "blocked_families": [],
-  "skipped_out_of_time": 183,
-  "direct_boards_ok": 2618,
-  "direct_boards_errors": 67,
+  "skipped_out_of_time": 85,
+  "direct_boards_ok": 2705,
+  "direct_boards_errors": 78,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "Arm",
    "Google DeepMind",
-   "Groq"
+   "Groq",
+   "Palantir"
   ]
  },
  "key_boards": [
@@ -23,7 +24,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 628,
+   "postings": 629,
    "err": ""
   },
   {
@@ -51,7 +52,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 872,
+   "postings": 873,
    "err": ""
   },
   {
@@ -93,7 +94,7 @@
    "company": "NVIDIA",
    "ats": "workday",
    "ok": true,
-   "postings": 250,
+   "postings": 251,
    "err": ""
   },
   {
@@ -107,14 +108,14 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2940,
+   "postings": 2948,
    "err": ""
   },
   {
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 771,
+   "postings": 772,
    "err": ""
   },
   {
@@ -135,7 +136,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2596,
+   "postings": 2597,
    "err": ""
   },
   {
@@ -519,9 +520,9 @@
   {
    "company": "Palantir",
    "ats": "lever",
-   "ok": true,
+   "ok": false,
    "postings": 299,
-   "err": ""
+   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"palantir\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Periodic Labs",
@@ -674,7 +675,7 @@
    "company": "ASML",
    "ats": "workday",
    "ok": true,
-   "postings": 210,
+   "postings": 241,
    "err": ""
   },
   {
@@ -733,8 +734,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 107,
+ "count": 108,
  "items": [
+  {
+   "company": "STV",
+   "title": "Mechanical Engineering  Intern - Summer 2027",
+   "location": "Empire State Building, New York, New York",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://stvinc.wd5.myworkdayjobs.com/stv/job/Empire-State-Building-New-York-New-York/Mechanical-Engineering--Intern---Summer-2027_JR6572",
+   "posted_utc": "2026-11-30T10:03Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-11-30T16:03Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-11-30T16:08Z",
+   "due_hour_utc": "2026-11-30T17:00Z",
+   "due_half_hour_utc": "2026-11-30T16:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-11-30T17:00Z"
+  },
   {
    "company": "Emerson",
    "title": "Advanced Manufacturing Engineering Co-op - Spring 2027",
