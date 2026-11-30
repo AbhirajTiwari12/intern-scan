@@ -1,21 +1,22 @@
 {
- "generated_utc": "2026-11-30T16:29:08Z",
+ "generated_utc": "2026-11-30T16:39:24Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-11-30T16:24:04Z",
-  "elapsed_s": 304.3,
-  "new_count": 5,
-  "errors": 62,
+  "run_utc": "2026-11-30T16:34:16Z",
+  "elapsed_s": 308.0,
+  "new_count": 6,
+  "errors": 83,
   "blocked_families": [],
-  "skipped_out_of_time": 245,
-  "direct_boards_ok": 2561,
-  "direct_boards_errors": 62,
+  "skipped_out_of_time": 9,
+  "direct_boards_ok": 2776,
+  "direct_boards_errors": 83,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "Arm",
    "Google DeepMind",
-   "Groq"
+   "Groq",
+   "Zoox"
   ]
  },
  "key_boards": [
@@ -51,7 +52,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 871,
+   "postings": 870,
    "err": ""
   },
   {
@@ -114,7 +115,7 @@
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 771,
+   "postings": 770,
    "err": ""
   },
   {
@@ -170,7 +171,7 @@
    "company": "DRW",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 146,
+   "postings": 145,
    "err": ""
   },
   {
@@ -289,7 +290,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 198,
+   "postings": 195,
    "err": ""
   },
   {
@@ -366,7 +367,7 @@
    "company": "Commonwealth Fusion",
    "ats": "lever",
    "ok": true,
-   "postings": 136,
+   "postings": 137,
    "err": ""
   },
   {
@@ -666,15 +667,15 @@
   {
    "company": "Zoox",
    "ats": "lever",
-   "ok": true,
+   "ok": false,
    "postings": 246,
-   "err": ""
+   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"zoox\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "ASML",
    "ats": "workday",
    "ok": true,
-   "postings": 241,
+   "postings": 207,
    "err": ""
   },
   {
@@ -733,8 +734,190 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 121,
+ "count": 127,
  "items": [
+  {
+   "company": "Bosch",
+   "title": "Digital Design Intern - AI + Automation - Summer 2027 - Diablo Tools",
+   "location": "Atlanta, GA, us",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164349935",
+   "posted_utc": "2026-11-30T16:29Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-11-30T16:34Z",
+   "terms": [],
+   "source": [
+    "direct:smartrecruiters"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-11-30T16:39Z",
+   "due_hour_utc": "2026-11-30T17:00Z",
+   "due_half_hour_utc": "2026-11-30T17:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-11-30T17:00Z"
+  },
+  {
+   "company": "Sallie Mae",
+   "title": "Analytics Intern",
+   "location": "Newark, DE",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Newark-DE/Analytics-Summer-Intern_R26_000738",
+   "posted_utc": "2026-11-30T00:00Z",
+   "posted_hours_ago": 16.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-11-30T16:34Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-11-30T16:39Z",
+   "due_hour_utc": "2026-11-30T17:00Z",
+   "due_half_hour_utc": "2026-11-30T17:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-11-30T17:00Z"
+  },
+  {
+   "company": "Persona AI",
+   "title": "Intern, Welding Applications",
+   "location": "Houston, TX",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.ashbyhq.com/persona.ai/c90ced37-6823-406b-9dc3-f255075d1661",
+   "posted_utc": "2026-11-30T16:27Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-11-30T16:34Z",
+   "terms": [],
+   "source": [
+    "direct:ashby"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-11-30T16:39Z",
+   "due_hour_utc": "2026-11-30T17:00Z",
+   "due_half_hour_utc": "2026-11-30T17:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-11-30T17:00Z"
+  },
+  {
+   "company": "Bosch Home Comfort",
+   "title": "Digital Design Intern - AI + Automation - Summer 2027 - Diablo Tools",
+   "location": "Atlanta, GA, us",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164349935",
+   "posted_utc": "2026-11-30T16:29Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-11-30T16:34Z",
+   "terms": [],
+   "source": [
+    "direct:smartrecruiters"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-11-30T16:39Z",
+   "due_hour_utc": "2026-11-30T17:00Z",
+   "due_half_hour_utc": "2026-11-30T17:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-11-30T17:00Z"
+  },
+  {
+   "company": "Robert Bosch Venture Capital",
+   "title": "Digital Design Intern - AI + Automation - Summer 2027 - Diablo Tools",
+   "location": "Atlanta, GA, us",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164349935",
+   "posted_utc": "2026-11-30T16:29Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-11-30T16:34Z",
+   "terms": [],
+   "source": [
+    "direct:smartrecruiters"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-11-30T16:39Z",
+   "due_hour_utc": "2026-11-30T17:00Z",
+   "due_half_hour_utc": "2026-11-30T17:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-11-30T17:00Z"
+  },
+  {
+   "company": "Westinghouse Electric Company",
+   "title": "Summer Intern - Configuration Management Engineering",
+   "location": "",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Configuration-Management-Engineering-NC/1454391400/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-11-30T16:34Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-11-30T16:39Z",
+   "due_hour_utc": "2026-11-30T17:00Z",
+   "due_half_hour_utc": "2026-11-30T17:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-11-30T17:00Z"
+  },
   {
    "company": "Dell",
    "title": "User Research Intern, Qualitative Insights",
