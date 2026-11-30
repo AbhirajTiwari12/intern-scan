@@ -1,8 +1,55 @@
 {
- "run_utc": "2026-11-30T18:37:05Z",
- "elapsed_s": 305.6,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-11-30T18:47:23Z",
+ "elapsed_s": 306.0,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "Texas Instruments",
+   "title": "Systems Engineering Intern - Edge AI",
+   "location": "Dallas, TX, United States",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016332",
+   "posted_utc": "2026-11-30T12:00Z",
+   "posted_hours_ago": 6.8,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-11-30T18:47Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "HPE",
+   "title": "Sales Operations Analyst Intern",
+   "location": "Spring, Texas, United States of America",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Spring-Texas-United-States-of-America/Sales-Operations-Analyst-Intern_1213073",
+   "posted_utc": "2026-11-30T12:47Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-11-30T18:47Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -21,7 +68,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 334,
+   "items": 332,
    "errors": 0
   },
   "swejoblists": {
@@ -50,13 +97,13 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 505,
-   "items": 37416,
-   "errors": 14
+   "ok": 506,
+   "items": 40391,
+   "errors": 13
   },
   "direct:ashby": {
    "ok": 391,
-   "items": 17086,
+   "items": 17079,
    "errors": 13
   },
   "direct:apple": {
@@ -70,9 +117,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 942,
-   "items": 23629,
-   "errors": 27
+   "ok": 1011,
+   "items": 24391,
+   "errors": 30
   },
   "direct:google": {
    "ok": 1,
@@ -86,13 +133,13 @@
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1741,
+   "items": 1743,
    "errors": 0
   },
   "direct:lever": {
-   "ok": 140,
-   "items": 7234,
-   "errors": 2
+   "ok": 138,
+   "items": 7110,
+   "errors": 4
   },
   "direct:workable": {
    "ok": 80,
@@ -116,7 +163,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4547,
+   "items": 4548,
    "errors": 0
   },
   "direct:avature": {
@@ -151,7 +198,7 @@
   },
   "direct:bamboohr": {
    "ok": 47,
-   "items": 856,
+   "items": 857,
    "errors": 0
   },
   "direct:recruitee": {
@@ -161,32 +208,32 @@
   }
  },
  "blocked_families": [],
- "errors": 66,
+ "errors": 70,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 104,
+ "skipped_out_of_time": 32,
  "family_seconds": {
-  "workday": 1800,
-  "oracle": 143,
-  "lever": 102,
-  "greenhouse": 78,
-  "icims": 71,
-  "successfactors": 69,
+  "workday": 1803,
+  "lever": 301,
+  "oracle": 144,
+  "icims": 73,
+  "greenhouse": 58,
+  "successfactors": 57,
+  "ashby": 55,
   "jibe": 54,
-  "ashby": 42,
-  "smartrecruiters": 29,
-  "eightfold": 24,
-  "bamboohr": 23,
-  "avature": 19,
+  "smartrecruiters": 28,
+  "bamboohr": 24,
+  "avature": 22,
+  "eightfold": 16,
   "workable": 14,
   "rippling": 9,
-  "tiktok": 7,
+  "tiktok": 6,
   "google": 3,
-  "talentbrew": 2,
   "deshaw": 2,
-  "ibm": 1,
+  "talentbrew": 2,
   "recruitee": 1,
   "amazon": 1,
+  "ibm": 1,
   "apple": 0
  }
 }
