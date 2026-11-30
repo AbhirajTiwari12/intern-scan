@@ -1,18 +1,19 @@
 {
- "generated_utc": "2026-11-30T15:17:39Z",
+ "generated_utc": "2026-11-30T15:27:47Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-11-30T15:12:31Z",
-  "elapsed_s": 308.4,
+  "run_utc": "2026-11-30T15:22:42Z",
+  "elapsed_s": 304.7,
   "new_count": 2,
-  "errors": 66,
+  "errors": 72,
   "blocked_families": [],
-  "skipped_out_of_time": 112,
-  "direct_boards_ok": 2690,
-  "direct_boards_errors": 66,
+  "skipped_out_of_time": 96,
+  "direct_boards_ok": 2700,
+  "direct_boards_errors": 72,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
+   "Anduril",
    "Arm",
    "Google DeepMind",
    "Groq"
@@ -23,7 +24,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 627,
+   "postings": 628,
    "err": ""
   },
   {
@@ -51,7 +52,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 872,
+   "postings": 871,
    "err": ""
   },
   {
@@ -114,7 +115,7 @@
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 770,
+   "postings": 771,
    "err": ""
   },
   {
@@ -134,9 +135,9 @@
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 2595,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"andurilindustries\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Applied Intuition",
@@ -499,7 +500,7 @@
    "company": "Notion",
    "ats": "ashby",
    "ok": true,
-   "postings": 174,
+   "postings": 175,
    "err": ""
   },
   {
@@ -520,7 +521,7 @@
    "company": "Palantir",
    "ats": "lever",
    "ok": true,
-   "postings": 301,
+   "postings": 299,
    "err": ""
   },
   {
@@ -674,7 +675,7 @@
    "company": "ASML",
    "ats": "workday",
    "ok": true,
-   "postings": 224,
+   "postings": 210,
    "err": ""
   },
   {
@@ -733,8 +734,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 92,
+ "count": 94,
  "items": [
+  {
+   "company": "Eaton",
+   "title": "Manufacturing Engineer Intern - Nitrogen",
+   "location": "Davenport, IA, US",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://eaton.eightfold.ai/careers/job/687240043977",
+   "posted_utc": "2026-11-30T14:27Z",
+   "posted_hours_ago": 0.9,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-11-30T15:22Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-11-30T15:27Z",
+   "due_hour_utc": "2026-11-30T16:00Z",
+   "due_half_hour_utc": "2026-11-30T15:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-11-30T16:00Z"
+  },
+  {
+   "company": "Highmark Health",
+   "title": "Radiology Tech Intern / Casual Wexford Hospital",
+   "location": "Wexford PA, 15090, 12351 Perry...",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-highmarkhealth-highmark-J292493?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-11-30T15:22Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-11-30T15:27Z",
+   "due_hour_utc": "2026-11-30T16:00Z",
+   "due_half_hour_utc": "2026-11-30T15:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-11-30T16:00Z"
+  },
   {
    "company": "Bank of Montreal",
    "title": "AI Intern, Summer 2027 (Internship) - 10 weeks",
