@@ -1,30 +1,53 @@
 {
- "run_utc": "2026-11-30T20:08:57Z",
- "elapsed_s": 306.3,
- "new_count": 1,
+ "run_utc": "2026-11-30T20:19:08Z",
+ "elapsed_s": 302.5,
+ "new_count": 2,
  "new": [
   {
-   "company": "Navy Federal",
-   "title": "Summer Associate Internship (Risk Analyst)",
-   "location": "Vienna, VA, United States",
+   "company": "Lattice",
+   "title": "Intern - Product Engineering",
+   "location": "Hillsboro, OR",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://latticesemi.wd5.myworkdayjobs.com/latticesemiconductorscareers/job/Hillsboro-OR/Intern---Product-Engineering_R-103602",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-11-30T20:19Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Wawa",
+   "title": "Customer Experience Design Internship",
+   "location": "WAWA - Wawa, Inc. - Corporate Office",
    "tier": "G4",
    "group": "4",
    "crucial": false,
    "group_label": "Group 4 (big non-tech company)",
    "pursuing": false,
-   "url": "https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32373",
-   "posted_utc": "2026-09-09T12:00Z",
-   "posted_hours_ago": 1976.1,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-11-30T20:08Z",
+   "url": "https://wawa.wd1.myworkdayjobs.com/careers/job/WAWA---Wawa-Inc---Corporate-Office/Customer-Experience-Design-Internship_JR122902",
+   "posted_utc": "2026-11-30T14:19Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-11-30T20:19Z",
    "terms": [],
    "source": [
-    "direct:oracle"
+    "direct:workday"
    ],
-   "eligibility": "unknown",
+   "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": true
+   "dc_area": false
   }
  ],
  "sources": {
@@ -45,7 +68,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 340,
+   "items": 344,
    "errors": 0
   },
   "swejoblists": {
@@ -75,12 +98,12 @@
   },
   "direct:greenhouse": {
    "ok": 505,
-   "items": 37375,
+   "items": 37377,
    "errors": 14
   },
   "direct:ashby": {
    "ok": 391,
-   "items": 17056,
+   "items": 17060,
    "errors": 13
   },
   "direct:apple": {
@@ -94,8 +117,8 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 898,
-   "items": 23186,
+   "ok": 1044,
+   "items": 24850,
    "errors": 29
   },
   "direct:google": {
@@ -110,13 +133,13 @@
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1741,
+   "items": 1742,
    "errors": 0
   },
   "direct:lever": {
-   "ok": 136,
-   "items": 6745,
-   "errors": 6
+   "ok": 140,
+   "items": 7227,
+   "errors": 2
   },
   "direct:workable": {
    "ok": 80,
@@ -130,7 +153,7 @@
   },
   "direct:rippling": {
    "ok": 62,
-   "items": 2014,
+   "items": 2013,
    "errors": 3
   },
   "direct:amazon": {
@@ -185,32 +208,32 @@
   }
  },
  "blocked_families": [],
- "errors": 72,
+ "errors": 68,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 146,
+ "skipped_out_of_time": 0,
  "family_seconds": {
-  "workday": 1790,
-  "lever": 385,
-  "oracle": 148,
-  "greenhouse": 78,
-  "icims": 73,
-  "ashby": 61,
-  "successfactors": 61,
-  "jibe": 51,
-  "smartrecruiters": 31,
-  "bamboohr": 24,
-  "avature": 20,
-  "eightfold": 20,
-  "workable": 15,
-  "rippling": 12,
-  "tiktok": 5,
-  "google": 4,
+  "workday": 1764,
+  "lever": 277,
+  "oracle": 132,
+  "eightfold": 84,
+  "greenhouse": 66,
+  "icims": 48,
+  "ashby": 43,
+  "successfactors": 34,
+  "jibe": 33,
+  "smartrecruiters": 22,
+  "avature": 16,
+  "bamboohr": 15,
+  "rippling": 13,
+  "workable": 8,
+  "tiktok": 4,
+  "google": 3,
   "deshaw": 2,
-  "recruitee": 2,
   "ibm": 1,
-  "amazon": 1,
   "talentbrew": 1,
+  "recruitee": 1,
+  "amazon": 1,
   "apple": 1
  }
 }
