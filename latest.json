@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-11-30T00:35:00Z",
- "elapsed_s": 286.2,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-11-30T00:45:11Z",
+ "elapsed_s": 272.4,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Micron",
+   "title": "Intern - Product Development AI",
+   "location": "Boise, ID - Main Site",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Product-Development-AI_JR116871",
+   "posted_utc": "2026-11-29T18:45Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-11-30T00:45Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -21,7 +45,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 318,
+   "items": 323,
    "errors": 0
   },
   "swejoblists": {
@@ -50,9 +74,9 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 505,
-   "items": 40517,
-   "errors": 14
+   "ok": 504,
+   "items": 37919,
+   "errors": 15
   },
   "direct:ashby": {
    "ok": 391,
@@ -71,7 +95,7 @@
   },
   "direct:workday": {
    "ok": 1045,
-   "items": 25111,
+   "items": 25226,
    "errors": 28
   },
   "direct:google": {
@@ -90,9 +114,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 140,
-   "items": 7257,
-   "errors": 2
+   "ok": 136,
+   "items": 6871,
+   "errors": 6
   },
   "direct:workable": {
    "ok": 80,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 67,
+ "errors": 72,
  "baseline_sources": [],
  "baseline_boards": 0,
  "skipped_out_of_time": 0,
  "family_seconds": {
-  "workday": 1682,
-  "lever": 158,
-  "oracle": 156,
-  "icims": 67,
-  "greenhouse": 55,
-  "jibe": 49,
-  "ashby": 47,
-  "successfactors": 46,
-  "smartrecruiters": 28,
-  "eightfold": 27,
-  "bamboohr": 22,
-  "avature": 16,
-  "workable": 14,
-  "rippling": 12,
-  "tiktok": 6,
-  "google": 2,
+  "workday": 1566,
+  "lever": 299,
+  "oracle": 127,
+  "greenhouse": 91,
+  "ashby": 44,
+  "successfactors": 38,
+  "icims": 35,
+  "jibe": 32,
+  "eightfold": 30,
+  "smartrecruiters": 23,
+  "bamboohr": 15,
+  "avature": 13,
+  "rippling": 13,
+  "workable": 10,
+  "tiktok": 4,
+  "google": 3,
   "deshaw": 2,
-  "recruitee": 2,
+  "recruitee": 1,
   "ibm": 1,
+  "talentbrew": 1,
   "amazon": 1,
-  "apple": 1,
-  "talentbrew": 0
+  "apple": 0
  }
 }
