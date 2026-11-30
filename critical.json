@@ -1,9 +1,39 @@
 {
- "generated_utc": "2026-11-30T17:10:02Z",
+ "generated_utc": "2026-11-30T17:20:22Z",
  "window_hours": 72,
  "rule": "Alert every row whose published_utc is after the last alert you sent (or, with no memory, in the 60 minutes before this run). published_utc is set once per posting, so a row never changes or comes back.",
- "count": 28,
+ "count": 29,
  "items": [
+  {
+   "company": "ASML",
+   "title": "Internship - DUV End to End",
+   "location": "Chandler, AZ, USA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": true,
+   "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Chandler-AZ-USA/Internship---DUV-End-to-End_J-00358898",
+   "posted_utc": "2026-11-30T11:15Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-11-30T17:15Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-11-30T17:20Z",
+   "due_hour_utc": "2026-11-30T18:00Z",
+   "due_half_hour_utc": "2026-11-30T17:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-11-30T17:30Z"
+  },
   {
    "company": "Lockheed Martin",
    "title": "Manufacturing Intern",

@@ -1,23 +1,23 @@
 {
- "generated_utc": "2026-11-30T17:10:02Z",
+ "generated_utc": "2026-11-30T17:20:22Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-11-30T17:04:57Z",
-  "elapsed_s": 304.3,
+  "run_utc": "2026-11-30T17:15:17Z",
+  "elapsed_s": 305.7,
   "new_count": 1,
-  "errors": 72,
+  "errors": 146,
   "blocked_families": [],
-  "skipped_out_of_time": 114,
-  "direct_boards_ok": 2682,
-  "direct_boards_errors": 72,
+  "skipped_out_of_time": 0,
+  "direct_boards_ok": 2722,
+  "direct_boards_errors": 146,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "Anduril",
    "Arm",
    "Google DeepMind",
    "Groq",
-   "SpaceX"
+   "Hugging Face"
   ]
  },
  "key_boards": [
@@ -53,7 +53,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 870,
+   "postings": 869,
    "err": ""
   },
   {
@@ -108,9 +108,9 @@
   {
    "company": "SpaceX",
    "ats": "greenhouse",
-   "ok": false,
-   "postings": 2947,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"spacex\"}: TimeoutError The read operation timed out"
+   "ok": true,
+   "postings": 2944,
+   "err": ""
   },
   {
    "company": "Stripe",
@@ -444,9 +444,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": true,
+   "ok": false,
    "postings": 2,
-   "err": ""
+   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Intrinsic",
@@ -480,7 +480,7 @@
    "company": "Mistral",
    "ats": "ashby",
    "ok": true,
-   "postings": 271,
+   "postings": 272,
    "err": ""
   },
   {
@@ -564,14 +564,14 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 735,
+   "postings": 736,
    "err": ""
   },
   {
    "company": "Roblox",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 256,
+   "postings": 257,
    "err": ""
   },
   {
@@ -735,8 +735,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 133,
+ "count": 134,
  "items": [
+  {
+   "company": "ASML",
+   "title": "Internship - DUV End to End",
+   "location": "Chandler, AZ, USA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": true,
+   "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Chandler-AZ-USA/Internship---DUV-End-to-End_J-00358898",
+   "posted_utc": "2026-11-30T11:15Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-11-30T17:15Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-11-30T17:20Z",
+   "due_hour_utc": "2026-11-30T18:00Z",
+   "due_half_hour_utc": "2026-11-30T17:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-11-30T17:30Z"
+  },
   {
    "company": "National Laboratory of the Rockies",
    "title": "Spring Semester Undergraduate Intern \u2013 Vehicle Infrastructure Analysis",
