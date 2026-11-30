@@ -1,21 +1,22 @@
 {
- "generated_utc": "2026-11-30T04:54:21Z",
+ "generated_utc": "2026-11-30T05:05:12Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-11-30T04:50:02Z",
-  "elapsed_s": 258.0,
-  "new_count": 0,
-  "errors": 68,
+  "run_utc": "2026-11-30T05:00:15Z",
+  "elapsed_s": 297.0,
+  "new_count": 1,
+  "errors": 69,
   "blocked_families": [],
   "skipped_out_of_time": 0,
-  "direct_boards_ok": 2800,
-  "direct_boards_errors": 68,
+  "direct_boards_ok": 2799,
+  "direct_boards_errors": 69,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "Arm",
    "Google DeepMind",
-   "Groq"
+   "Groq",
+   "SpaceX"
   ]
  },
  "key_boards": [
@@ -106,9 +107,9 @@
   {
    "company": "SpaceX",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 2926,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"spacex\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Stripe",
@@ -702,7 +703,7 @@
    "company": "GM",
    "ats": "workday",
    "ok": true,
-   "postings": 149,
+   "postings": 115,
    "err": ""
   }
  ],
@@ -733,8 +734,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 31,
+ "count": 32,
  "items": [
+  {
+   "company": "Travelers",
+   "title": "Data Science Leadership Development Program (DSLDP) Intern",
+   "location": "2 Locations",
+   "tier": "G4",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://travelers.wd5.myworkdayjobs.com/External/job/CT---Hartford/Data-Science-Leadership-Development-Program--DSLDP--Intern_R-53886-1",
+   "posted_utc": "2026-11-29T23:00Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-11-30T05:00Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-11-30T05:05Z",
+   "due_hour_utc": "2026-11-30T06:00Z",
+   "due_half_hour_utc": "2026-11-30T05:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-11-30T06:00Z"
+  },
   {
    "company": "Broadridge",
    "title": "Broadridge Summer 2027 Technology Internship Program",

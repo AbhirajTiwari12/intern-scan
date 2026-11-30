@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-11-30T04:50:02Z",
- "elapsed_s": 258.0,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-11-30T05:00:15Z",
+ "elapsed_s": 297.0,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Travelers",
+   "title": "Data Science Leadership Development Program (DSLDP) Intern",
+   "location": "2 Locations",
+   "tier": "G4",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://travelers.wd5.myworkdayjobs.com/External/job/CT---Hartford/Data-Science-Leadership-Development-Program--DSLDP--Intern_R-53886-1",
+   "posted_utc": "2026-11-29T23:00Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-11-30T05:00Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -50,9 +74,9 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 505,
-   "items": 40536,
-   "errors": 14
+   "ok": 504,
+   "items": 37596,
+   "errors": 15
   },
   "direct:ashby": {
    "ok": 391,
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 1044,
-   "items": 25031,
-   "errors": 29
+   "ok": 1045,
+   "items": 24916,
+   "errors": 28
   },
   "direct:google": {
    "ok": 1,
@@ -85,9 +109,9 @@
    "errors": 2
   },
   "direct:jibe": {
-   "ok": 81,
-   "items": 1752,
-   "errors": 0
+   "ok": 80,
+   "items": 1703,
+   "errors": 1
   },
   "direct:lever": {
    "ok": 140,
@@ -101,7 +125,7 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 488,
+   "items": 487,
    "errors": 0
   },
   "direct:rippling": {
@@ -116,7 +140,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4543,
+   "items": 4540,
    "errors": 0
   },
   "direct:avature": {
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 68,
+ "errors": 69,
  "baseline_sources": [],
  "baseline_boards": 0,
  "skipped_out_of_time": 0,
  "family_seconds": {
-  "workday": 1502,
-  "lever": 249,
-  "oracle": 124,
-  "greenhouse": 49,
-  "ashby": 42,
-  "successfactors": 31,
-  "icims": 31,
-  "jibe": 26,
-  "eightfold": 24,
-  "smartrecruiters": 23,
-  "avature": 22,
-  "bamboohr": 15,
+  "workday": 1732,
+  "lever": 153,
+  "oracle": 147,
+  "greenhouse": 79,
+  "icims": 67,
+  "ashby": 53,
+  "successfactors": 49,
+  "jibe": 47,
+  "smartrecruiters": 33,
+  "eightfold": 27,
+  "bamboohr": 24,
+  "avature": 18,
+  "workable": 15,
   "rippling": 12,
-  "workable": 8,
-  "tiktok": 4,
+  "tiktok": 5,
   "google": 3,
-  "ibm": 1,
+  "amazon": 2,
+  "recruitee": 2,
   "deshaw": 1,
-  "talentbrew": 1,
-  "recruitee": 1,
-  "amazon": 1,
-  "apple": 1
+  "ibm": 1,
+  "apple": 1,
+  "talentbrew": 1
  }
 }
