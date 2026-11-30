@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-11-30T16:49:37Z",
+ "generated_utc": "2026-11-30T16:59:51Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-11-30T16:44:31Z",
-  "elapsed_s": 306.6,
-  "new_count": 4,
-  "errors": 66,
+  "run_utc": "2026-11-30T16:54:45Z",
+  "elapsed_s": 305.9,
+  "new_count": 2,
+  "errors": 65,
   "blocked_families": [],
-  "skipped_out_of_time": 178,
-  "direct_boards_ok": 2624,
-  "direct_boards_errors": 66,
+  "skipped_out_of_time": 134,
+  "direct_boards_ok": 2669,
+  "direct_boards_errors": 65,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "Arm",
@@ -114,7 +114,7 @@
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 770,
+   "postings": 769,
    "err": ""
   },
   {
@@ -135,7 +135,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2597,
+   "postings": 2593,
    "err": ""
   },
   {
@@ -268,7 +268,7 @@
    "company": "Waymo",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 355,
+   "postings": 354,
    "err": ""
   },
   {
@@ -359,7 +359,7 @@
    "company": "Cohere",
    "ats": "ashby",
    "ok": true,
-   "postings": 123,
+   "postings": 122,
    "err": ""
   },
   {
@@ -548,7 +548,7 @@
    "company": "Reflection AI",
    "ats": "ashby",
    "ok": true,
-   "postings": 41,
+   "postings": 40,
    "err": ""
   },
   {
@@ -562,7 +562,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 732,
+   "postings": 729,
    "err": ""
   },
   {
@@ -733,8 +733,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 130,
+ "count": 132,
  "items": [
+  {
+   "company": "Lockheed Martin",
+   "title": "Manufacturing Intern",
+   "location": "Titusville, FL, US",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477911092",
+   "posted_utc": "2026-11-30T16:41Z",
+   "posted_hours_ago": 0.2,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-11-30T16:54Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-11-30T16:59Z",
+   "due_hour_utc": "2026-11-30T17:00Z",
+   "due_half_hour_utc": "2026-11-30T17:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-11-30T17:00Z"
+  },
+  {
+   "company": "Wex",
+   "title": "IT Undergraduate Student",
+   "location": "Georgia - Remote Office",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://wexinc.wd5.myworkdayjobs.com/WEXInc/job/Georgia---Remote-Office/IT-Undergraduate-Student_R22553",
+   "posted_utc": "2026-11-30T10:54Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-11-30T16:54Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-11-30T16:59Z",
+   "due_hour_utc": "2026-11-30T17:00Z",
+   "due_half_hour_utc": "2026-11-30T17:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-11-30T17:00Z"
+  },
   {
    "company": "Allstate",
    "title": "Allstate Foundation Intern",

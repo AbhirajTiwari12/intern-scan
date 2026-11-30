@@ -1,9 +1,39 @@
 {
- "generated_utc": "2026-11-30T16:49:37Z",
+ "generated_utc": "2026-11-30T16:59:51Z",
  "window_hours": 72,
  "rule": "Alert every row whose published_utc is after the last alert you sent (or, with no memory, in the 60 minutes before this run). published_utc is set once per posting, so a row never changes or comes back.",
- "count": 27,
+ "count": 28,
  "items": [
+  {
+   "company": "Lockheed Martin",
+   "title": "Manufacturing Intern",
+   "location": "Titusville, FL, US",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477911092",
+   "posted_utc": "2026-11-30T16:41Z",
+   "posted_hours_ago": 0.2,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-11-30T16:54Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-11-30T16:59Z",
+   "due_hour_utc": "2026-11-30T17:00Z",
+   "due_half_hour_utc": "2026-11-30T17:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-11-30T17:00Z"
+  },
   {
    "company": "Bosch",
    "title": "Digital Design Intern - AI + Automation - Summer 2027 - Diablo Tools",
