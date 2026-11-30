@@ -1,6 +1,6 @@
 {
- "run_utc": "2026-11-30T14:00:58Z",
- "elapsed_s": 306.3,
+ "run_utc": "2026-11-30T14:11:09Z",
+ "elapsed_s": 305.7,
  "new_count": 0,
  "new": [],
  "sources": {
@@ -51,7 +51,7 @@
   },
   "direct:greenhouse": {
    "ok": 505,
-   "items": 40455,
+   "items": 40452,
    "errors": 14
   },
   "direct:ashby": {
@@ -70,8 +70,8 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 895,
-   "items": 22934,
+   "ok": 1010,
+   "items": 24181,
    "errors": 29
   },
   "direct:google": {
@@ -80,9 +80,9 @@
    "errors": 0
   },
   "direct:icims": {
-   "ok": 166,
-   "items": 1227,
-   "errors": 3
+   "ok": 167,
+   "items": 1249,
+   "errors": 2
   },
   "direct:jibe": {
    "ok": 81,
@@ -90,9 +90,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 135,
-   "items": 6898,
-   "errors": 7
+   "ok": 137,
+   "items": 6211,
+   "errors": 5
   },
   "direct:workable": {
    "ok": 80,
@@ -100,9 +100,9 @@
    "errors": 4
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 486,
-   "errors": 0
+   "ok": 9,
+   "items": 429,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 62,
@@ -161,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 74,
+ "errors": 72,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 149,
+ "skipped_out_of_time": 34,
  "family_seconds": {
-  "workday": 1795,
-  "lever": 781,
-  "oracle": 140,
-  "icims": 56,
-  "greenhouse": 55,
-  "ashby": 52,
-  "successfactors": 38,
-  "jibe": 31,
-  "smartrecruiters": 29,
-  "eightfold": 26,
-  "bamboohr": 21,
-  "avature": 19,
-  "rippling": 14,
-  "workable": 9,
-  "tiktok": 5,
-  "google": 4,
+  "workday": 1799,
+  "lever": 468,
+  "oracle": 131,
+  "greenhouse": 47,
+  "ashby": 43,
+  "eightfold": 42,
+  "successfactors": 33,
+  "icims": 31,
+  "jibe": 28,
+  "smartrecruiters": 23,
+  "avature": 15,
+  "bamboohr": 14,
+  "rippling": 13,
+  "workable": 8,
+  "tiktok": 3,
+  "google": 3,
   "talentbrew": 2,
   "deshaw": 2,
-  "ibm": 2,
-  "amazon": 1,
+  "ibm": 1,
   "recruitee": 1,
+  "amazon": 1,
   "apple": 1
  }
 }
