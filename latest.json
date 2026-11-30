@@ -1,53 +1,30 @@
 {
- "run_utc": "2026-11-30T19:58:43Z",
- "elapsed_s": 301.8,
- "new_count": 2,
+ "run_utc": "2026-11-30T20:08:57Z",
+ "elapsed_s": 306.3,
+ "new_count": 1,
  "new": [
   {
-   "company": "Blacksmith",
-   "title": "Software Engineering Intern",
-   "location": "New York, NY",
-   "tier": "unrated",
-   "group": "3",
+   "company": "Navy Federal",
+   "title": "Summer Associate Internship (Risk Analyst)",
+   "location": "Vienna, VA, United States",
+   "tier": "G4",
+   "group": "4",
    "crucial": false,
-   "group_label": "Group 3 (smaller company)",
+   "group_label": "Group 4 (big non-tech company)",
    "pursuing": false,
-   "url": "https://go.vansh.nyc/1MB?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-11-30T19:58Z",
+   "url": "https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32373",
+   "posted_utc": "2026-09-09T12:00Z",
+   "posted_hours_ago": 1976.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-11-30T20:08Z",
    "terms": [],
    "source": [
-    "vanshb03"
+    "direct:oracle"
    ],
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "Dairyland Power Cooperative",
-   "title": "Software Engineering Intern",
-   "location": "La Crosse, WI",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/1MA?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-11-30T19:58Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": true
   }
  ],
  "sources": {
@@ -68,7 +45,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 339,
+   "items": 340,
    "errors": 0
   },
   "swejoblists": {
@@ -97,13 +74,13 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 506,
-   "items": 40393,
-   "errors": 13
+   "ok": 505,
+   "items": 37375,
+   "errors": 14
   },
   "direct:ashby": {
    "ok": 391,
-   "items": 17059,
+   "items": 17056,
    "errors": 13
   },
   "direct:apple": {
@@ -117,8 +94,8 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 1044,
-   "items": 24857,
+   "ok": 898,
+   "items": 23186,
    "errors": 29
   },
   "direct:google": {
@@ -128,18 +105,18 @@
   },
   "direct:icims": {
    "ok": 167,
-   "items": 1242,
+   "items": 1241,
    "errors": 2
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1740,
+   "items": 1741,
    "errors": 0
   },
   "direct:lever": {
-   "ok": 140,
-   "items": 7229,
-   "errors": 2
+   "ok": 136,
+   "items": 6745,
+   "errors": 6
   },
   "direct:workable": {
    "ok": 80,
@@ -173,7 +150,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4390,
+   "items": 4387,
    "errors": 0
   },
   "direct:tiktok": {
@@ -198,7 +175,7 @@
   },
   "direct:bamboohr": {
    "ok": 47,
-   "items": 858,
+   "items": 859,
    "errors": 0
   },
   "direct:recruitee": {
@@ -208,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 67,
+ "errors": 72,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 0,
+ "skipped_out_of_time": 146,
  "family_seconds": {
-  "workday": 1746,
-  "lever": 149,
-  "oracle": 122,
-  "ashby": 53,
-  "successfactors": 47,
-  "greenhouse": 45,
-  "icims": 32,
-  "eightfold": 31,
-  "jibe": 27,
-  "smartrecruiters": 24,
-  "avature": 15,
-  "bamboohr": 14,
+  "workday": 1790,
+  "lever": 385,
+  "oracle": 148,
+  "greenhouse": 78,
+  "icims": 73,
+  "ashby": 61,
+  "successfactors": 61,
+  "jibe": 51,
+  "smartrecruiters": 31,
+  "bamboohr": 24,
+  "avature": 20,
+  "eightfold": 20,
+  "workable": 15,
   "rippling": 12,
-  "workable": 8,
   "tiktok": 5,
   "google": 4,
   "deshaw": 2,
-  "talentbrew": 2,
-  "amazon": 1,
+  "recruitee": 2,
   "ibm": 1,
-  "recruitee": 1,
+  "amazon": 1,
+  "talentbrew": 1,
   "apple": 1
  }
 }

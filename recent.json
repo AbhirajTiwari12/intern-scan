@@ -1,21 +1,23 @@
 {
- "generated_utc": "2026-11-30T20:03:45Z",
+ "generated_utc": "2026-11-30T20:14:04Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-11-30T19:58:43Z",
-  "elapsed_s": 301.8,
-  "new_count": 2,
-  "errors": 67,
+  "run_utc": "2026-11-30T20:08:57Z",
+  "elapsed_s": 306.3,
+  "new_count": 1,
+  "errors": 72,
   "blocked_families": [],
-  "skipped_out_of_time": 0,
-  "direct_boards_ok": 2801,
-  "direct_boards_errors": 67,
+  "skipped_out_of_time": 146,
+  "direct_boards_ok": 2650,
+  "direct_boards_errors": 72,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "Arm",
    "Google DeepMind",
-   "Groq"
+   "Groq",
+   "SpaceX",
+   "Zoox"
   ]
  },
  "key_boards": [
@@ -106,9 +108,9 @@
   {
    "company": "SpaceX",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 3013,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"spacex\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Stripe",
@@ -135,7 +137,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2605,
+   "postings": 2604,
    "err": ""
   },
   {
@@ -219,7 +221,7 @@
    "company": "Neuralink",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 74,
+   "postings": 75,
    "err": ""
   },
   {
@@ -268,7 +270,7 @@
    "company": "Waymo",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 357,
+   "postings": 356,
    "err": ""
   },
   {
@@ -373,7 +375,7 @@
    "company": "Decagon",
    "ats": "ashby",
    "ok": true,
-   "postings": 100,
+   "postings": 97,
    "err": ""
   },
   {
@@ -394,7 +396,7 @@
    "company": "Figure",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 30,
+   "postings": 31,
    "err": ""
   },
   {
@@ -499,7 +501,7 @@
    "company": "Notion",
    "ats": "ashby",
    "ok": true,
-   "postings": 176,
+   "postings": 177,
    "err": ""
   },
   {
@@ -666,9 +668,9 @@
   {
    "company": "Zoox",
    "ats": "lever",
-   "ok": true,
+   "ok": false,
    "postings": 244,
-   "err": ""
+   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"zoox\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "ASML",
@@ -5888,8 +5890,38 @@
    "fast": false
   }
  ],
- "backfill_count": 644,
+ "backfill_count": 645,
  "backfill": [
+  {
+   "company": "Navy Federal",
+   "title": "Summer Associate Internship (Risk Analyst)",
+   "location": "Vienna, VA, United States",
+   "tier": "G4",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32373",
+   "posted_utc": "2026-09-09T12:00Z",
+   "posted_hours_ago": 1976.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-11-30T20:08Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": true,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-11-30T20:14Z",
+   "due_hour_utc": "2026-11-30T21:00Z",
+   "due_half_hour_utc": "2026-11-30T20:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-11-30T21:00Z"
+  },
   {
    "company": "Navy Federal",
    "title": "Summer Associate Internship (Security Standards Governance)",
