@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-11-30T19:53:37Z",
+ "generated_utc": "2026-11-30T20:03:45Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-11-30T19:48:33Z",
-  "elapsed_s": 304.0,
-  "new_count": 1,
+  "run_utc": "2026-11-30T19:58:43Z",
+  "elapsed_s": 301.8,
+  "new_count": 2,
   "errors": 67,
   "blocked_families": [],
   "skipped_out_of_time": 0,
@@ -359,7 +359,7 @@
    "company": "Cohere",
    "ats": "ashby",
    "ok": true,
-   "postings": 120,
+   "postings": 119,
    "err": ""
   },
   {
@@ -499,7 +499,7 @@
    "company": "Notion",
    "ats": "ashby",
    "ok": true,
-   "postings": 174,
+   "postings": 176,
    "err": ""
   },
   {
@@ -674,7 +674,7 @@
    "company": "ASML",
    "ats": "workday",
    "ok": true,
-   "postings": 208,
+   "postings": 240,
    "err": ""
   },
   {
@@ -733,8 +733,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 169,
+ "count": 171,
  "items": [
+  {
+   "company": "Blacksmith",
+   "title": "Software Engineering Intern",
+   "location": "New York, NY",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/1MB?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-11-30T19:58Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-11-30T20:03Z",
+   "due_hour_utc": "2026-11-30T21:00Z",
+   "due_half_hour_utc": "2026-11-30T20:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-11-30T21:00Z"
+  },
+  {
+   "company": "Dairyland Power Cooperative",
+   "title": "Software Engineering Intern",
+   "location": "La Crosse, WI",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/1MA?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-11-30T19:58Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-11-30T20:03Z",
+   "due_hour_utc": "2026-11-30T21:00Z",
+   "due_half_hour_utc": "2026-11-30T20:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-11-30T21:00Z"
+  },
   {
    "company": "Signet Jewelers",
    "title": "IT Analyst Intern- SAP Incentive Management (Akron/Hybrid)",
