@@ -1,21 +1,23 @@
 {
- "generated_utc": "2026-11-30T16:59:51Z",
+ "generated_utc": "2026-11-30T17:10:02Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-11-30T16:54:45Z",
-  "elapsed_s": 305.9,
-  "new_count": 2,
-  "errors": 65,
+  "run_utc": "2026-11-30T17:04:57Z",
+  "elapsed_s": 304.3,
+  "new_count": 1,
+  "errors": 72,
   "blocked_families": [],
-  "skipped_out_of_time": 134,
-  "direct_boards_ok": 2669,
-  "direct_boards_errors": 65,
+  "skipped_out_of_time": 114,
+  "direct_boards_ok": 2682,
+  "direct_boards_errors": 72,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
+   "Anduril",
    "Arm",
    "Google DeepMind",
-   "Groq"
+   "Groq",
+   "SpaceX"
   ]
  },
  "key_boards": [
@@ -106,9 +108,9 @@
   {
    "company": "SpaceX",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 2947,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"spacex\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Stripe",
@@ -134,9 +136,9 @@
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 2593,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"andurilindustries\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Applied Intuition",
@@ -233,7 +235,7 @@
    "company": "Perplexity",
    "ats": "ashby",
    "ok": true,
-   "postings": 150,
+   "postings": 149,
    "err": ""
   },
   {
@@ -268,7 +270,7 @@
    "company": "Waymo",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 354,
+   "postings": 353,
    "err": ""
   },
   {
@@ -478,7 +480,7 @@
    "company": "Mistral",
    "ats": "ashby",
    "ok": true,
-   "postings": 270,
+   "postings": 271,
    "err": ""
   },
   {
@@ -562,7 +564,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 729,
+   "postings": 735,
    "err": ""
   },
   {
@@ -733,8 +735,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 132,
+ "count": 133,
  "items": [
+  {
+   "company": "National Laboratory of the Rockies",
+   "title": "Spring Semester Undergraduate Intern \u2013 Vehicle Infrastructure Analysis",
+   "location": "Golden, CO",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Spring-Semester-Undergraduate-Intern---Vehicle-Infrastructure-Analysis_R14639",
+   "posted_utc": "2026-11-30T11:04Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-11-30T17:04Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-11-30T17:10Z",
+   "due_hour_utc": "2026-11-30T18:00Z",
+   "due_half_hour_utc": "2026-11-30T17:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-11-30T18:00Z"
+  },
   {
    "company": "Lockheed Martin",
    "title": "Manufacturing Intern",
