@@ -1,18 +1,19 @@
 {
- "generated_utc": "2026-11-30T19:02:38Z",
+ "generated_utc": "2026-11-30T19:12:47Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-11-30T18:57:32Z",
-  "elapsed_s": 306.0,
-  "new_count": 0,
-  "errors": 69,
+  "run_utc": "2026-11-30T19:07:42Z",
+  "elapsed_s": 304.8,
+  "new_count": 5,
+  "errors": 66,
   "blocked_families": [],
-  "skipped_out_of_time": 135,
-  "direct_boards_ok": 2664,
-  "direct_boards_errors": 69,
+  "skipped_out_of_time": 97,
+  "direct_boards_ok": 2705,
+  "direct_boards_errors": 66,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
+   "Anduril",
    "Arm",
    "Google DeepMind",
    "Groq"
@@ -107,7 +108,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2984,
+   "postings": 2989,
    "err": ""
   },
   {
@@ -134,9 +135,9 @@
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 2600,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"andurilindustries\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Applied Intuition",
@@ -268,7 +269,7 @@
    "company": "Waymo",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 356,
+   "postings": 357,
    "err": ""
   },
   {
@@ -324,7 +325,7 @@
    "company": "Astranis",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 163,
+   "postings": 164,
    "err": ""
   },
   {
@@ -667,7 +668,7 @@
    "company": "Zoox",
    "ats": "lever",
    "ok": true,
-   "postings": 245,
+   "postings": 244,
    "err": ""
   },
   {
@@ -733,8 +734,160 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 156,
+ "count": 161,
  "items": [
+  {
+   "company": "GM",
+   "title": "2027 Summer Intern - Research and Development - Driving Simulation, Automated Driving-Enabled...",
+   "location": "Warren, Michigan, United States...",
+   "tier": "C+",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": true,
+   "url": "https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202621733?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-11-30T19:07Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-11-30T19:12Z",
+   "due_hour_utc": "2026-11-30T20:00Z",
+   "due_half_hour_utc": "2026-11-30T19:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-11-30T19:30Z"
+  },
+  {
+   "company": "Arkbluecross",
+   "title": "Federal Employee Program Developer Intern",
+   "location": "Little Rock, AR",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Federal-Employee-Program-Developer-Intern_R0013890",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-11-30T19:07Z",
+   "terms": [
+    "Not specified"
+   ],
+   "source": [
+    "applyguy"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-11-30T19:12Z",
+   "due_hour_utc": "2026-11-30T20:00Z",
+   "due_half_hour_utc": "2026-11-30T19:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-11-30T20:00Z"
+  },
+  {
+   "company": "Signet Jewelers",
+   "title": "Developer Intern",
+   "location": "Support Center - Akron, OH",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/Developer-Intern_REQ_84731",
+   "posted_utc": "2026-11-30T13:07Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-11-30T19:07Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-11-30T19:12Z",
+   "due_hour_utc": "2026-11-30T20:00Z",
+   "due_half_hour_utc": "2026-11-30T19:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-11-30T20:00Z"
+  },
+  {
+   "company": "Signet Jewelers",
+   "title": "Information Security Intern",
+   "location": "Support Center - Akron, OH",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/Information-Security-Intern_REQ_84772",
+   "posted_utc": "2026-11-30T13:07Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-11-30T19:07Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-11-30T19:12Z",
+   "due_hour_utc": "2026-11-30T20:00Z",
+   "due_half_hour_utc": "2026-11-30T19:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-11-30T20:00Z"
+  },
+  {
+   "company": "Signet Jewelers",
+   "title": "AWS Developer Intern",
+   "location": "Support Center - Akron, OH",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/AWS-Developer-Intern_REQ_84730-1",
+   "posted_utc": "2026-11-30T13:07Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-11-30T19:07Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-11-30T19:12Z",
+   "due_hour_utc": "2026-11-30T20:00Z",
+   "due_half_hour_utc": "2026-11-30T19:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-11-30T20:00Z"
+  },
   {
    "company": "Texas Instruments",
    "title": "Systems Engineering Intern - Edge AI",
