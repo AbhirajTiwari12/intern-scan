@@ -1,22 +1,21 @@
 {
- "generated_utc": "2026-11-30T16:39:24Z",
+ "generated_utc": "2026-11-30T16:49:37Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-11-30T16:34:16Z",
-  "elapsed_s": 308.0,
-  "new_count": 6,
-  "errors": 83,
+  "run_utc": "2026-11-30T16:44:31Z",
+  "elapsed_s": 306.6,
+  "new_count": 4,
+  "errors": 66,
   "blocked_families": [],
-  "skipped_out_of_time": 9,
-  "direct_boards_ok": 2776,
-  "direct_boards_errors": 83,
+  "skipped_out_of_time": 178,
+  "direct_boards_ok": 2624,
+  "direct_boards_errors": 66,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "Arm",
    "Google DeepMind",
-   "Groq",
-   "Zoox"
+   "Groq"
   ]
  },
  "key_boards": [
@@ -108,7 +107,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2948,
+   "postings": 2947,
    "err": ""
   },
   {
@@ -241,7 +240,7 @@
    "company": "Ramp",
    "ats": "ashby",
    "ok": true,
-   "postings": 183,
+   "postings": 182,
    "err": ""
   },
   {
@@ -521,7 +520,7 @@
    "company": "Palantir",
    "ats": "lever",
    "ok": true,
-   "postings": 299,
+   "postings": 298,
    "err": ""
   },
   {
@@ -598,7 +597,7 @@
    "company": "Skydio",
    "ats": "ashby",
    "ok": true,
-   "postings": 186,
+   "postings": 185,
    "err": ""
   },
   {
@@ -661,15 +660,15 @@
    "company": "Zipline",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 314,
+   "postings": 313,
    "err": ""
   },
   {
    "company": "Zoox",
    "ats": "lever",
-   "ok": false,
-   "postings": 246,
-   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"zoox\"}: TimeoutError The read operation timed out"
+   "ok": true,
+   "postings": 245,
+   "err": ""
   },
   {
    "company": "ASML",
@@ -734,8 +733,98 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 127,
+ "count": 130,
  "items": [
+  {
+   "company": "Allstate",
+   "title": "Allstate Foundation Intern",
+   "location": "USA - IL (Remote)",
+   "tier": "G4",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/USA---IL-Remote/Allstate-Foundation-Intern_R37437",
+   "posted_utc": "2026-11-30T10:44Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-11-30T16:44Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-11-30T16:49Z",
+   "due_hour_utc": "2026-11-30T17:00Z",
+   "due_half_hour_utc": "2026-11-30T17:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-11-30T17:00Z"
+  },
+  {
+   "company": "Intermountain Healthcare",
+   "title": "Summer Data Analyst Intern",
+   "location": "Transformation Center",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Transformation-Center/Summer-Data-Analyst-Intern_R190445",
+   "posted_utc": "2026-11-30T10:44Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-11-30T16:44Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-11-30T16:49Z",
+   "due_hour_utc": "2026-11-30T17:00Z",
+   "due_half_hour_utc": "2026-11-30T17:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-11-30T17:00Z"
+  },
+  {
+   "company": "Staples",
+   "title": "Supply Chain Data & AI Intern",
+   "location": "Framingham, MA, United States",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/77704",
+   "posted_utc": "2026-11-30T12:00Z",
+   "posted_hours_ago": 4.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-11-30T16:44Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-11-30T16:49Z",
+   "due_hour_utc": "2026-11-30T17:00Z",
+   "due_half_hour_utc": "2026-11-30T17:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-11-30T17:00Z"
+  },
   {
    "company": "Bosch",
    "title": "Digital Design Intern - AI + Automation - Summer 2027 - Diablo Tools",
@@ -4563,8 +4652,38 @@
    "fast": false
   }
  ],
- "backfill_count": 640,
+ "backfill_count": 641,
  "backfill": [
+  {
+   "company": "Keysight",
+   "title": "RF Engineering Content Intern",
+   "location": "Santa Rosa, California, United States",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://careers-keysight.icims.com/jobs/54567/login",
+   "posted_utc": "2026-09-23T18:18Z",
+   "posted_hours_ago": 1630.4,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-11-30T16:44Z",
+   "terms": [],
+   "source": [
+    "direct:jibe"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-11-30T16:49Z",
+   "due_hour_utc": "2026-11-30T17:00Z",
+   "due_half_hour_utc": "2026-11-30T17:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-11-30T17:00Z"
+  },
   {
    "company": "Stryker",
    "title": "Summer 2027 Internship - RA/QA - Quality Assurance - California",
