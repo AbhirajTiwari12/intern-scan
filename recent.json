@@ -1,22 +1,22 @@
 {
- "generated_utc": "2026-11-30T20:55:12Z",
+ "generated_utc": "2026-11-30T21:05:23Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-11-30T20:50:12Z",
-  "elapsed_s": 299.9,
-  "new_count": 3,
-  "errors": 69,
+  "run_utc": "2026-11-30T21:00:23Z",
+  "elapsed_s": 299.3,
+  "new_count": 4,
+  "errors": 78,
   "blocked_families": [],
   "skipped_out_of_time": 0,
-  "direct_boards_ok": 2799,
-  "direct_boards_errors": 69,
+  "direct_boards_ok": 2790,
+  "direct_boards_errors": 78,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "Arm",
+   "Commonwealth Fusion",
    "Google DeepMind",
-   "Groq",
-   "Palantir"
+   "Groq"
   ]
  },
  "key_boards": [
@@ -52,7 +52,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 872,
+   "postings": 871,
    "err": ""
   },
   {
@@ -73,7 +73,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 887,
+   "postings": 886,
    "err": ""
   },
   {
@@ -94,7 +94,7 @@
    "company": "NVIDIA",
    "ats": "workday",
    "ok": true,
-   "postings": 250,
+   "postings": 270,
    "err": ""
   },
   {
@@ -108,7 +108,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3037,
+   "postings": 3045,
    "err": ""
   },
   {
@@ -366,9 +366,9 @@
   {
    "company": "Commonwealth Fusion",
    "ats": "lever",
-   "ok": true,
+   "ok": false,
    "postings": 136,
-   "err": ""
+   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"cfsenergy\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Decagon",
@@ -520,9 +520,9 @@
   {
    "company": "Palantir",
    "ats": "lever",
-   "ok": false,
+   "ok": true,
    "postings": 299,
-   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"palantir\"}: TimeoutError The read operation timed out"
+   "err": ""
   },
   {
    "company": "Periodic Labs",
@@ -668,14 +668,14 @@
    "company": "Zoox",
    "ats": "lever",
    "ok": true,
-   "postings": 244,
+   "postings": 245,
    "err": ""
   },
   {
    "company": "ASML",
    "ats": "workday",
    "ok": true,
-   "postings": 240,
+   "postings": 241,
    "err": ""
   },
   {
@@ -689,7 +689,7 @@
    "company": "Qualcomm",
    "ats": "eightfold",
    "ok": true,
-   "postings": 61,
+   "postings": 60,
    "err": ""
   },
   {
@@ -734,8 +734,128 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 184,
+ "count": 188,
  "items": [
+  {
+   "company": "T-Mobile",
+   "title": "Summer 2027 Unleashed Fellowship",
+   "location": "Bellevue, Washington",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Unleashed-Fellowship_REQ380868",
+   "posted_utc": "2026-11-30T15:00Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-11-30T21:00Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-11-30T21:05Z",
+   "due_hour_utc": "2026-11-30T22:00Z",
+   "due_half_hour_utc": "2026-11-30T21:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-11-30T22:00Z"
+  },
+  {
+   "company": "Lockheed Martin",
+   "title": "Sustainment Engineer Intern",
+   "location": "Jacksonville, FL, US",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996476935153",
+   "posted_utc": "2026-11-30T20:44Z",
+   "posted_hours_ago": 0.3,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-11-30T21:00Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-11-30T21:05Z",
+   "due_hour_utc": "2026-11-30T22:00Z",
+   "due_half_hour_utc": "2026-11-30T21:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-11-30T21:30Z"
+  },
+  {
+   "company": "National Information Solutions Cooperative",
+   "title": "Intern - Technical Application Analyst (Financials Software, SQL)",
+   "location": "Mandan, ND",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/nisc/jobs/8430969",
+   "posted_utc": "2026-11-30T20:57Z",
+   "posted_hours_ago": 0.0,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-11-30T21:00Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-11-30T21:05Z",
+   "due_hour_utc": "2026-11-30T22:00Z",
+   "due_half_hour_utc": "2026-11-30T21:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-11-30T22:00Z"
+  },
+  {
+   "company": "CareSource",
+   "title": "2027 Summer Internship Program - Data Monitoring",
+   "location": "Remote",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Data-Monitoring_R14607",
+   "posted_utc": "2026-11-30T15:00Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-11-30T21:00Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-11-30T21:05Z",
+   "due_hour_utc": "2026-11-30T22:00Z",
+   "due_half_hour_utc": "2026-11-30T21:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-11-30T22:00Z"
+  },
   {
    "company": "Symbotic",
    "title": "Co-op - Robot Perception",
