@@ -1,30 +1,53 @@
 {
- "run_utc": "2026-11-30T07:22:58Z",
+ "run_utc": "2026-11-30T07:33:08Z",
  "elapsed_s": 258.6,
- "new_count": 1,
+ "new_count": 2,
  "new": [
   {
-   "company": "MITRE",
-   "title": "TECH Futures Intern",
-   "location": "McLean, Virginia",
-   "tier": "C",
+   "company": "Microsoft",
+   "title": "Data Center Technicians INTERN",
+   "location": "Hebei,CN",
+   "tier": "B",
    "group": "1",
-   "crucial": false,
+   "crucial": true,
    "group_label": "Group 1 (B to C tier)",
    "pursuing": false,
-   "url": "https://zapply.jobs/l/d/phenom-mitre-R117376?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-11-30T07:22Z",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557079316",
+   "posted_utc": "2026-11-30T07:24Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-11-30T07:33Z",
    "terms": [],
    "source": [
-    "zapply"
+    "direct:eightfold"
    ],
    "eligibility": "unknown",
    "eligibility_note": "",
-   "citizen_heavy_company": true,
-   "dc_area": true
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Roche",
+   "title": "Internship  Biosensoric Interaction Analysis",
+   "location": "Penzberg",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Penzberg/Internship--Biosensoric-Interaction-Analysis_202608-121755-1",
+   "posted_utc": "2026-10-31T07:33Z",
+   "posted_hours_ago": 720.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-11-30T07:33Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
   }
  ],
  "sources": {
@@ -75,7 +98,7 @@
   },
   "direct:greenhouse": {
    "ok": 505,
-   "items": 40549,
+   "items": 40551,
    "errors": 14
   },
   "direct:ashby": {
@@ -95,7 +118,7 @@
   },
   "direct:workday": {
    "ok": 1045,
-   "items": 24783,
+   "items": 24753,
    "errors": 28
   },
   "direct:google": {
@@ -104,9 +127,9 @@
    "errors": 0
   },
   "direct:icims": {
-   "ok": 166,
-   "items": 1246,
-   "errors": 3
+   "ok": 167,
+   "items": 1250,
+   "errors": 2
   },
   "direct:jibe": {
    "ok": 81,
@@ -114,9 +137,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7197,
-   "errors": 3
+   "ok": 137,
+   "items": 6577,
+   "errors": 5
   },
   "direct:workable": {
    "ok": 80,
@@ -125,7 +148,7 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 487,
+   "items": 486,
    "errors": 0
   },
   "direct:rippling": {
@@ -185,31 +208,31 @@
   }
  },
  "blocked_families": [],
- "errors": 69,
+ "errors": 70,
  "baseline_sources": [],
  "baseline_boards": 0,
  "skipped_out_of_time": 0,
  "family_seconds": {
-  "workday": 1493,
-  "lever": 259,
-  "oracle": 127,
-  "ashby": 54,
-  "icims": 51,
-  "greenhouse": 42,
-  "successfactors": 35,
+  "workday": 1491,
+  "lever": 285,
+  "oracle": 124,
+  "ashby": 50,
+  "greenhouse": 39,
+  "icims": 35,
+  "successfactors": 31,
   "jibe": 26,
-  "eightfold": 24,
+  "eightfold": 26,
   "smartrecruiters": 24,
-  "bamboohr": 15,
-  "avature": 15,
-  "rippling": 13,
-  "workable": 7,
+  "avature": 14,
+  "bamboohr": 14,
+  "rippling": 12,
+  "workable": 6,
   "tiktok": 5,
   "google": 4,
   "deshaw": 2,
   "talentbrew": 1,
-  "recruitee": 1,
   "ibm": 1,
+  "recruitee": 1,
   "amazon": 1,
   "apple": 1
  }
