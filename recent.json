@@ -1,22 +1,24 @@
 {
- "generated_utc": "2026-11-30T23:38:31Z",
+ "generated_utc": "2026-11-30T23:48:43Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-11-30T23:33:42Z",
-  "elapsed_s": 289.2,
-  "new_count": 1,
-  "errors": 68,
+  "run_utc": "2026-11-30T23:43:54Z",
+  "elapsed_s": 289.4,
+  "new_count": 8,
+  "errors": 70,
   "blocked_families": [],
   "skipped_out_of_time": 0,
-  "direct_boards_ok": 2800,
-  "direct_boards_errors": 68,
+  "direct_boards_ok": 2798,
+  "direct_boards_errors": 70,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "Anduril",
    "Arm",
+   "Cursor",
    "Google DeepMind",
-   "Groq"
+   "Groq",
+   "SpaceX"
   ]
  },
  "key_boards": [
@@ -24,7 +26,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 627,
+   "postings": 628,
    "err": ""
   },
   {
@@ -73,7 +75,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 886,
+   "postings": 882,
    "err": ""
   },
   {
@@ -107,15 +109,15 @@
   {
    "company": "SpaceX",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 3117,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"spacex\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 767,
+   "postings": 768,
    "err": ""
   },
   {
@@ -163,9 +165,9 @@
   {
    "company": "Cursor",
    "ats": "ashby",
-   "ok": true,
+   "ok": false,
    "postings": 85,
-   "err": ""
+   "err": "direct:ashby {\"ats\": \"ashby\", \"slug\": \"cursor\"}: HTTPError HTTP Error 404: Not Found"
   },
   {
    "company": "DRW",
@@ -262,7 +264,7 @@
    "company": "Tenstorrent",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 150,
+   "postings": 148,
    "err": ""
   },
   {
@@ -325,7 +327,7 @@
    "company": "Astranis",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 164,
+   "postings": 163,
    "err": ""
   },
   {
@@ -437,7 +439,7 @@
    "company": "Helion",
    "ats": "ashby",
    "ok": true,
-   "postings": 64,
+   "postings": 63,
    "err": ""
   },
   {
@@ -556,7 +558,7 @@
    "company": "Replit",
    "ats": "ashby",
    "ok": true,
-   "postings": 38,
+   "postings": 39,
    "err": ""
   },
   {
@@ -734,8 +736,230 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 236,
+ "count": 243,
  "items": [
+  {
+   "company": "Meta",
+   "title": "Research Scientist Intern - Optical Metrology",
+   "location": "Redmond, WA",
+   "tier": "A-",
+   "group": "top",
+   "crucial": true,
+   "group_label": "Top tier (B+ or above)",
+   "pursuing": false,
+   "url": "https://www.metacareers.com/jobs/1454731929468335",
+   "posted_utc": "2026-11-30T23:10Z",
+   "posted_hours_ago": 0.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-11-30T23:43Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-11-30T23:48Z",
+   "due_hour_utc": "2026-12-01T00:00Z",
+   "due_half_hour_utc": "2026-12-01T00:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-01T00:00Z"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Developer Engineer Intern",
+   "location": "San Jose, CA; San Jos\u00e9 Province, San Jos\u00e9, Costa Rica",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://amazon.jobs/en/jobs/10617199/software-dev-engineer-intern",
+   "posted_utc": "2026-11-30T23:04Z",
+   "posted_hours_ago": 0.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-11-30T23:43Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-11-30T23:48Z",
+   "due_hour_utc": "2026-12-01T00:00Z",
+   "due_half_hour_utc": "2026-12-01T00:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-01T00:00Z"
+  },
+  {
+   "company": "Rambus",
+   "title": "System Validation Engineering Intern",
+   "location": "San Jose, CA",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://careers-rambus.icims.com/jobs/23431/job?mobile=true&needsRedirect=false",
+   "posted_utc": "2026-11-30T00:00Z",
+   "posted_hours_ago": 23.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-11-30T23:43Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-11-30T23:48Z",
+   "due_hour_utc": "2026-12-01T00:00Z",
+   "due_half_hour_utc": "2026-12-01T00:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-01T00:00Z"
+  },
+  {
+   "company": "Philips",
+   "title": "Co-op - Advanced Manufacturing Engineer - Plymouth, MN - Summer 2027",
+   "location": "Plymouth, Minnesota, United States",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Plymouth-Minnesota-United-States/Co-op---Advanced-Manufacturing-Engineer---Plymouth--MN---Summer-2027_596341",
+   "posted_utc": "2026-11-30T17:43Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-11-30T23:43Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-11-30T23:48Z",
+   "due_hour_utc": "2026-12-01T00:00Z",
+   "due_half_hour_utc": "2026-12-01T00:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-01T00:00Z"
+  },
+  {
+   "company": "RaceTrac",
+   "title": "Payment Analytics Intern",
+   "location": "Atlanta, GA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Payment-Analytics-Intern_R10021043",
+   "posted_utc": "2026-11-30T00:00Z",
+   "posted_hours_ago": 23.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-11-30T23:43Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-11-30T23:48Z",
+   "due_hour_utc": "2026-12-01T00:00Z",
+   "due_half_hour_utc": "2026-12-01T00:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-01T00:00Z"
+  },
+  {
+   "company": "BCM One",
+   "title": "AI Automation Intern",
+   "location": "Grand Rapids, MI; Alpharetta, GA; Blue Bell, PA; Herndon, VA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://bcmone.bamboohr.com/careers/628/",
+   "posted_utc": "2026-11-30T23:22Z",
+   "posted_hours_ago": 0.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-11-30T23:43Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": true,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-11-30T23:48Z",
+   "due_hour_utc": "2026-12-01T00:00Z",
+   "due_half_hour_utc": "2026-12-01T00:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-01T00:00Z"
+  },
+  {
+   "company": "Paccar",
+   "title": "Electrical Validation Engineering Intern",
+   "location": "Mount Vernon, WA",
+   "tier": "G4",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Electrical-Validation-Engineer-WA-98273-9671/1461904033/?ats=successfactors",
+   "posted_utc": "2026-11-30T23:08Z",
+   "posted_hours_ago": 0.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-11-30T23:43Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-11-30T23:48Z",
+   "due_hour_utc": "2026-12-01T00:00Z",
+   "due_half_hour_utc": "2026-12-01T00:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-01T00:00Z"
+  },
   {
    "company": "Philips",
    "title": "Trade Compliance Intern with German (all genders)",
@@ -7843,8 +8067,38 @@
    "fast": false
   }
  ],
- "backfill_count": 647,
+ "backfill_count": 648,
  "backfill": [
+  {
+   "company": "Nasdaq",
+   "title": "Intern Global Job Template - Non-Technical - Europe & Australia - External Posting",
+   "location": "Australia; Belgium; Czechia; Denmark; Estonia; Finland; France; Georgia; Germany; Iceland; Ireland; Italy; Latvia; Lithuania; Netherlands; Norway; Poland; Portu",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/nasdaq/jobs/4512866009",
+   "posted_utc": "2026-11-18T20:18Z",
+   "posted_hours_ago": 291.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-11-30T23:43Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-11-30T23:48Z",
+   "due_hour_utc": "2026-12-01T00:00Z",
+   "due_half_hour_utc": "2026-12-01T00:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-01T00:00Z"
+  },
   {
    "company": "Pacific Fusion",
    "title": "Summer 2027 Structures & Tooling Engineering Internship",
