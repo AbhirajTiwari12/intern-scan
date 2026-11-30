@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-11-30T12:23:53Z",
+ "generated_utc": "2026-11-30T12:34:03Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-11-30T12:18:50Z",
-  "elapsed_s": 302.8,
+  "run_utc": "2026-11-30T12:29:12Z",
+  "elapsed_s": 291.3,
   "new_count": 1,
-  "errors": 68,
+  "errors": 67,
   "blocked_families": [],
   "skipped_out_of_time": 0,
-  "direct_boards_ok": 2800,
-  "direct_boards_errors": 68,
+  "direct_boards_ok": 2801,
+  "direct_boards_errors": 67,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "Arm",
@@ -674,7 +674,7 @@
    "company": "ASML",
    "ats": "workday",
    "ok": true,
-   "postings": 246,
+   "postings": 245,
    "err": ""
   },
   {
@@ -733,8 +733,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 66,
+ "count": 67,
  "items": [
+  {
+   "company": "Caterpillar",
+   "title": "Students & Graduates Intern",
+   "location": "5 Locations",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Chennai-Tamil-Nadu/Students---Graduates-Intern_R0000400270",
+   "posted_utc": "2026-11-30T06:29Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-11-30T12:29Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-11-30T12:34Z",
+   "due_hour_utc": "2026-11-30T13:00Z",
+   "due_half_hour_utc": "2026-11-30T13:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-11-30T13:00Z"
+  },
   {
    "company": "HII",
    "title": "PROCESS IMPROVEMENT ANALYST SKILLBRDIGE INTERN",
