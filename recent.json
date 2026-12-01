@@ -1,19 +1,18 @@
 {
- "generated_utc": "2026-11-30T23:58:38Z",
+ "generated_utc": "2026-12-01T00:08:54Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-11-30T23:54:03Z",
-  "elapsed_s": 274.9,
-  "new_count": 3,
-  "errors": 72,
+  "run_utc": "2026-12-01T00:04:20Z",
+  "elapsed_s": 273.7,
+  "new_count": 6,
+  "errors": 69,
   "blocked_families": [],
   "skipped_out_of_time": 0,
-  "direct_boards_ok": 2796,
-  "direct_boards_errors": 72,
+  "direct_boards_ok": 2799,
+  "direct_boards_errors": 69,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
-   "Anduril",
    "Arm",
    "Cursor",
    "Google DeepMind",
@@ -109,14 +108,14 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3125,
+   "postings": 3129,
    "err": ""
   },
   {
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 768,
+   "postings": 767,
    "err": ""
   },
   {
@@ -136,9 +135,9 @@
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "ok": false,
-   "postings": 2601,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"andurilindustries\"}: TimeoutError The read operation timed out"
+   "ok": true,
+   "postings": 2604,
+   "err": ""
   },
   {
    "company": "Applied Intuition",
@@ -347,7 +346,7 @@
    "company": "Brex",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 268,
+   "postings": 271,
    "err": ""
   },
   {
@@ -735,8 +734,164 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 246,
+ "count": 251,
  "items": [
+  {
+   "company": "Rivian",
+   "title": "Engineering Intern - Design for Reliability (Spring 2027 Co-Op)",
+   "location": "Irvine, California, United States",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://us-careers-rivian.icims.com/jobs/33705/login",
+   "posted_utc": "2026-11-30T23:53Z",
+   "posted_hours_ago": 0.2,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-01T00:04Z",
+   "terms": [],
+   "source": [
+    "direct:jibe"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-01T00:08Z",
+   "due_hour_utc": "2026-12-01T01:00Z",
+   "due_half_hour_utc": "2026-12-01T00:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-01T00:30Z"
+  },
+  {
+   "company": "IBM",
+   "title": "Business Transformation Consultant\u202fIntern - Data Services 2027",
+   "location": "Dallas, US",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=128535",
+   "posted_utc": "2026-11-30T12:00Z",
+   "posted_hours_ago": 12.1,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-01T00:04Z",
+   "terms": [],
+   "source": [
+    "direct:ibm"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-01T00:08Z",
+   "due_hour_utc": "2026-12-01T01:00Z",
+   "due_half_hour_utc": "2026-12-01T00:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-01T00:30Z"
+  },
+  {
+   "company": "SPLC",
+   "title": "Development Intern - Systems & Data Integrity",
+   "location": "Atlanta, GA; Montgomery, AL",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8965539002",
+   "posted_utc": "2026-11-30T17:59Z",
+   "posted_hours_ago": 6.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-01T00:04Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-01T00:08Z",
+   "due_hour_utc": "2026-12-01T01:00Z",
+   "due_half_hour_utc": "2026-12-01T00:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-01T01:00Z"
+  },
+  {
+   "company": "University of Maine - Presque Isle",
+   "title": "Programmer Intern",
+   "location": "Maine",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://fa-ewca-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3420",
+   "posted_utc": "2026-11-30T23:40Z",
+   "posted_hours_ago": 0.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-01T00:04Z",
+   "terms": [
+    "Spring 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-01T00:08Z",
+   "due_hour_utc": "2026-12-01T01:00Z",
+   "due_half_hour_utc": "2026-12-01T00:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-01T01:00Z"
+  },
+  {
+   "company": "Space Dynamics Laboratory",
+   "title": "Quantum-Optical Technician Intern",
+   "location": "Albuquerque, NM",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://spacedynamicslaboratory.applytojob.com/apply/3yNqiitYDB/QuantumOptical-Technician-Intern",
+   "posted_utc": "2026-11-30T23:41Z",
+   "posted_hours_ago": 0.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-01T00:04Z",
+   "terms": [
+    "Spring 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-01T00:08Z",
+   "due_hour_utc": "2026-12-01T01:00Z",
+   "due_half_hour_utc": "2026-12-01T00:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-01T01:00Z"
+  },
   {
    "company": "Honeywell",
    "title": "Intern (Masters) Project Controls",
@@ -8156,8 +8311,40 @@
    "fast": false
   }
  ],
- "backfill_count": 648,
+ "backfill_count": 649,
  "backfill": [
+  {
+   "company": "Voya Financial",
+   "title": "Summer Student Intern - Risk Analytics and Reporting",
+   "location": "Atlanta, GA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://godirect.wd5.myworkdayjobs.com/voya_jobs/job/Atlanta-GA/Summer-Student---Risk-Analytics-and-Reporting_JR0033364",
+   "posted_utc": "2026-11-05T00:00Z",
+   "posted_hours_ago": 624.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-01T00:04Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-01T00:08Z",
+   "due_hour_utc": "2026-12-01T01:00Z",
+   "due_half_hour_utc": "2026-12-01T00:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-01T01:00Z"
+  },
   {
    "company": "Nasdaq",
    "title": "Intern Global Job Template - Non-Technical - Europe & Australia - External Posting",
