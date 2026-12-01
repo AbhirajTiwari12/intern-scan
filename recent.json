@@ -1,23 +1,23 @@
 {
- "generated_utc": "2026-12-01T22:39:11Z",
+ "generated_utc": "2026-12-01T22:49:34Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-01T22:34:07Z",
-  "elapsed_s": 304.4,
-  "new_count": 2,
-  "errors": 78,
+  "run_utc": "2026-12-01T22:44:29Z",
+  "elapsed_s": 305.8,
+  "new_count": 0,
+  "errors": 77,
   "blocked_families": [],
-  "skipped_out_of_time": 15,
-  "direct_boards_ok": 2775,
-  "direct_boards_errors": 78,
+  "skipped_out_of_time": 70,
+  "direct_boards_ok": 2721,
+  "direct_boards_errors": 77,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
+   "Anduril",
    "Arm",
    "Cursor",
    "Google DeepMind",
    "Groq",
-   "Palantir",
    "xAI"
   ]
  },
@@ -110,7 +110,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3258,
+   "postings": 3257,
    "err": ""
   },
   {
@@ -137,9 +137,9 @@
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 2628,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"andurilindustries\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Applied Intuition",
@@ -271,7 +271,7 @@
    "company": "Waymo",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 355,
+   "postings": 354,
    "err": ""
   },
   {
@@ -522,9 +522,9 @@
   {
    "company": "Palantir",
    "ats": "lever",
-   "ok": false,
+   "ok": true,
    "postings": 303,
-   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"palantir\"}: TimeoutError The read operation timed out"
+   "err": ""
   },
   {
    "company": "Periodic Labs",
@@ -572,7 +572,7 @@
    "company": "Roblox",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 261,
+   "postings": 262,
    "err": ""
   },
   {
@@ -663,7 +663,7 @@
    "company": "Zipline",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 311,
+   "postings": 310,
    "err": ""
   },
   {
