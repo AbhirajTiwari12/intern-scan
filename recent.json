@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-01T18:13:04Z",
+ "generated_utc": "2026-12-01T18:23:15Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-01T18:07:56Z",
-  "elapsed_s": 307.5,
-  "new_count": 0,
-  "errors": 77,
+  "run_utc": "2026-12-01T18:18:11Z",
+  "elapsed_s": 304.5,
+  "new_count": 1,
+  "errors": 80,
   "blocked_families": [],
-  "skipped_out_of_time": 200,
-  "direct_boards_ok": 2591,
-  "direct_boards_errors": 77,
+  "skipped_out_of_time": 236,
+  "direct_boards_ok": 2552,
+  "direct_boards_errors": 80,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "Anduril",
@@ -76,7 +76,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 884,
+   "postings": 887,
    "err": ""
   },
   {
@@ -97,7 +97,7 @@
    "company": "NVIDIA",
    "ats": "workday",
    "ok": true,
-   "postings": 288,
+   "postings": 287,
    "err": ""
   },
   {
@@ -398,7 +398,7 @@
    "company": "Figure",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 31,
+   "postings": 32,
    "err": ""
   },
   {
@@ -566,7 +566,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 736,
+   "postings": 737,
    "err": ""
   },
   {
@@ -692,7 +692,7 @@
    "company": "Qualcomm",
    "ats": "eightfold",
    "ok": true,
-   "postings": 60,
+   "postings": 61,
    "err": ""
   },
   {
@@ -737,8 +737,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 421,
+ "count": 422,
  "items": [
+  {
+   "company": "Haskell",
+   "title": "Summer 2027 AE Resource Development Intern",
+   "location": "Jacksonville, Florida, United States",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://careers-haskell.icims.com/jobs/7417/login",
+   "posted_utc": "2026-12-01T18:12Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-01T18:18Z",
+   "terms": [],
+   "source": [
+    "direct:jibe"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-01T18:23Z",
+   "due_hour_utc": "2026-12-01T19:00Z",
+   "due_half_hour_utc": "2026-12-01T18:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-01T19:00Z"
+  },
   {
    "company": "Ryder System",
    "title": "Industrial Engineering Intern - Ryder Last Mile (summer 2027)",
