@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-01T00:08:54Z",
+ "generated_utc": "2026-12-01T00:19:23Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-01T00:04:20Z",
-  "elapsed_s": 273.7,
-  "new_count": 6,
-  "errors": 69,
+  "run_utc": "2026-12-01T00:14:30Z",
+  "elapsed_s": 293.1,
+  "new_count": 0,
+  "errors": 72,
   "blocked_families": [],
   "skipped_out_of_time": 0,
-  "direct_boards_ok": 2799,
-  "direct_boards_errors": 69,
+  "direct_boards_ok": 2796,
+  "direct_boards_errors": 72,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "Arm",
@@ -108,7 +108,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3129,
+   "postings": 3132,
    "err": ""
   },
   {
@@ -563,7 +563,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 736,
+   "postings": 735,
    "err": ""
   },
   {
