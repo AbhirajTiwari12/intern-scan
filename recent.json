@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-01T13:46:54Z",
+ "generated_utc": "2026-12-01T13:57:13Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-01T13:41:48Z",
-  "elapsed_s": 305.4,
-  "new_count": 1,
-  "errors": 70,
+  "run_utc": "2026-12-01T13:52:09Z",
+  "elapsed_s": 304.8,
+  "new_count": 2,
+  "errors": 71,
   "blocked_families": [],
-  "skipped_out_of_time": 0,
-  "direct_boards_ok": 2798,
-  "direct_boards_errors": 70,
+  "skipped_out_of_time": 17,
+  "direct_boards_ok": 2780,
+  "direct_boards_errors": 71,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "Arm",
@@ -137,7 +137,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2593,
+   "postings": 2594,
    "err": ""
   },
   {
@@ -536,7 +536,7 @@
    "company": "Point72",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 202,
+   "postings": 203,
    "err": ""
   },
   {
@@ -564,7 +564,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 734,
+   "postings": 735,
    "err": ""
   },
   {
@@ -676,7 +676,7 @@
    "company": "ASML",
    "ats": "workday",
    "ok": true,
-   "postings": 235,
+   "postings": 233,
    "err": ""
   },
   {
@@ -735,8 +735,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 377,
+ "count": 379,
  "items": [
+  {
+   "company": "Qualcomm",
+   "title": "FY27 Summer Intern - Computer Vision Data Operations - June-Aug 2027, Link\u00f6ping, Sweden",
+   "location": "Link\u00f6ping, \u00d6sterg\u00f6tland County, SE",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": true,
+   "url": "https://qualcomm.eightfold.ai/careers/job/446722444291",
+   "posted_utc": "2026-12-01T00:00Z",
+   "posted_hours_ago": 13.9,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-01T13:52Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-01T13:57Z",
+   "due_hour_utc": "2026-12-01T14:00Z",
+   "due_half_hour_utc": "2026-12-01T14:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-01T14:00Z"
+  },
+  {
+   "company": "Bandwidth",
+   "title": "Data Platform Engineer Intern - Summer 2027",
+   "location": "Raleigh, NC",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/bandwidth/jobs/8432223",
+   "posted_utc": "2026-12-01T13:50Z",
+   "posted_hours_ago": 0.0,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-01T13:52Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-01T13:57Z",
+   "due_hour_utc": "2026-12-01T14:00Z",
+   "due_half_hour_utc": "2026-12-01T14:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-01T14:00Z"
+  },
   {
    "company": "WSP",
    "title": "Electrical Engineering (Substation) Intern - Spring 2027",

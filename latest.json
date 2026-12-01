@@ -1,27 +1,50 @@
 {
- "run_utc": "2026-12-01T13:41:48Z",
- "elapsed_s": 305.4,
- "new_count": 1,
+ "run_utc": "2026-12-01T13:52:09Z",
+ "elapsed_s": 304.8,
+ "new_count": 2,
  "new": [
   {
-   "company": "WSP",
-   "title": "Electrical Engineering (Substation) Intern - Spring 2027",
-   "location": "Fort Worth, TX, United States",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100052",
-   "posted_utc": "2026-12-01T12:00Z",
-   "posted_hours_ago": 1.7,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-01T13:41Z",
+   "company": "Qualcomm",
+   "title": "FY27 Summer Intern - Computer Vision Data Operations - June-Aug 2027, Link\u00f6ping, Sweden",
+   "location": "Link\u00f6ping, \u00d6sterg\u00f6tland County, SE",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": true,
+   "url": "https://qualcomm.eightfold.ai/careers/job/446722444291",
+   "posted_utc": "2026-12-01T00:00Z",
+   "posted_hours_ago": 13.9,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-01T13:52Z",
    "terms": [],
    "source": [
-    "direct:oracle"
+    "direct:eightfold"
    ],
    "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Bandwidth",
+   "title": "Data Platform Engineer Intern - Summer 2027",
+   "location": "Raleigh, NC",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/bandwidth/jobs/8432223",
+   "posted_utc": "2026-12-01T13:50Z",
+   "posted_hours_ago": 0.0,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-01T13:52Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
    "dc_area": false
@@ -60,7 +83,7 @@
   },
   "vanshb03": {
    "ok": 1,
-   "items": 2009,
+   "items": 2007,
    "errors": 0
   },
   "speedyapply": {
@@ -75,12 +98,12 @@
   },
   "direct:greenhouse": {
    "ok": 505,
-   "items": 40275,
+   "items": 40278,
    "errors": 14
   },
   "direct:ashby": {
    "ok": 390,
-   "items": 16941,
+   "items": 16945,
    "errors": 14
   },
   "direct:apple": {
@@ -94,9 +117,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 1044,
-   "items": 25068,
-   "errors": 29
+   "ok": 1026,
+   "items": 24749,
+   "errors": 30
   },
   "direct:google": {
    "ok": 1,
@@ -110,13 +133,13 @@
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1733,
+   "items": 1729,
    "errors": 0
   },
   "direct:lever": {
-   "ok": 140,
-   "items": 7236,
-   "errors": 2
+   "ok": 139,
+   "items": 7156,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 80,
@@ -124,13 +147,13 @@
    "errors": 4
   },
   "direct:eightfold": {
-   "ok": 9,
-   "items": 428,
-   "errors": 1
+   "ok": 10,
+   "items": 483,
+   "errors": 0
   },
   "direct:rippling": {
    "ok": 62,
-   "items": 2010,
+   "items": 2011,
    "errors": 3
   },
   "direct:amazon": {
@@ -140,17 +163,17 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4541,
+   "items": 4540,
    "errors": 0
   },
   "direct:avature": {
    "ok": 4,
-   "items": 77,
+   "items": 76,
    "errors": 0
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4373,
+   "items": 4371,
    "errors": 0
   },
   "direct:tiktok": {
@@ -175,7 +198,7 @@
   },
   "direct:bamboohr": {
    "ok": 47,
-   "items": 860,
+   "items": 859,
    "errors": 0
   },
   "direct:recruitee": {
@@ -185,32 +208,32 @@
   }
  },
  "blocked_families": [],
- "errors": 70,
+ "errors": 71,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 0,
+ "skipped_out_of_time": 17,
  "family_seconds": {
-  "workday": 1724,
-  "lever": 299,
-  "oracle": 123,
-  "successfactors": 59,
-  "ashby": 46,
+  "workday": 1794,
+  "lever": 195,
+  "oracle": 131,
+  "icims": 71,
+  "successfactors": 60,
+  "jibe": 47,
   "greenhouse": 45,
-  "eightfold": 38,
-  "icims": 31,
-  "jibe": 26,
-  "smartrecruiters": 23,
-  "avature": 17,
-  "bamboohr": 14,
-  "rippling": 13,
-  "workable": 8,
-  "google": 4,
-  "tiktok": 3,
-  "deshaw": 2,
-  "talentbrew": 2,
+  "ashby": 40,
+  "smartrecruiters": 27,
+  "bamboohr": 20,
+  "avature": 18,
+  "eightfold": 18,
+  "workable": 14,
+  "rippling": 8,
+  "tiktok": 5,
+  "google": 3,
+  "deshaw": 1,
+  "recruitee": 1,
+  "talentbrew": 1,
   "ibm": 1,
   "amazon": 1,
-  "recruitee": 1,
-  "apple": 1
+  "apple": 0
  }
 }
