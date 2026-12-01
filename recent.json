@@ -1,23 +1,23 @@
 {
- "generated_utc": "2026-12-01T20:46:43Z",
+ "generated_utc": "2026-12-01T20:56:53Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-01T20:41:37Z",
-  "elapsed_s": 305.6,
-  "new_count": 1,
-  "errors": 64,
+  "run_utc": "2026-12-01T20:51:48Z",
+  "elapsed_s": 304.5,
+  "new_count": 4,
+  "errors": 75,
   "blocked_families": [],
-  "skipped_out_of_time": 172,
-  "direct_boards_ok": 2632,
-  "direct_boards_errors": 64,
+  "skipped_out_of_time": 0,
+  "direct_boards_ok": 2793,
+  "direct_boards_errors": 75,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
+   "Anduril",
    "Arm",
    "Cursor",
    "Google DeepMind",
    "Groq",
-   "SpaceX",
    "xAI"
   ]
  },
@@ -47,7 +47,7 @@
    "company": "Jane Street",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 218,
+   "postings": 219,
    "err": ""
   },
   {
@@ -75,7 +75,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 886,
+   "postings": 885,
    "err": ""
   },
   {
@@ -109,9 +109,9 @@
   {
    "company": "SpaceX",
    "ats": "greenhouse",
-   "ok": false,
-   "postings": 3256,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"spacex\"}: TimeoutError The read operation timed out"
+   "ok": true,
+   "postings": 3259,
+   "err": ""
   },
   {
    "company": "Stripe",
@@ -137,9 +137,9 @@
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 2635,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"andurilindustries\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Applied Intuition",
@@ -579,7 +579,7 @@
    "company": "Saronic",
    "ats": "ashby",
    "ok": true,
-   "postings": 314,
+   "postings": 313,
    "err": ""
   },
   {
@@ -628,7 +628,7 @@
    "company": "Tower Research",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 92,
+   "postings": 93,
    "err": ""
   },
   {
@@ -736,8 +736,128 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 459,
+ "count": 463,
  "items": [
+  {
+   "company": "Intuitive Surgical",
+   "title": "Product Analytics & Data Science Intern",
+   "location": "Sunnyvale, CA, us",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://jobs.smartrecruiters.com/Intuitive/744000164650119",
+   "posted_utc": "2026-12-01T20:51Z",
+   "posted_hours_ago": 0.0,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-01T20:51Z",
+   "terms": [],
+   "source": [
+    "direct:smartrecruiters"
+   ],
+   "eligibility": "us_person",
+   "eligibility_note": "r status protected under federal, state, or local applicable laws. Mandatory Notices U.S. Export Controls Disclaimer: In accordance with the U.S. Export Administration Regulations (15 CFR \\u00a7",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-01T20:56Z",
+   "due_hour_utc": "2026-12-01T21:00Z",
+   "due_half_hour_utc": "2026-12-01T21:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-01T21:00Z"
+  },
+  {
+   "company": "Lockheed Martin",
+   "title": "Systems Engineer (Modeling & Simulation) - Intern",
+   "location": "Moorestown, NJ, US",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478257710",
+   "posted_utc": "2026-12-01T20:47Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-01T20:51Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-01T20:56Z",
+   "due_hour_utc": "2026-12-01T21:00Z",
+   "due_half_hour_utc": "2026-12-01T21:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-01T21:00Z"
+  },
+  {
+   "company": "Ralliant",
+   "title": "Software Architecture Intern (Summer 2027)",
+   "location": "Beaverton, OR, United States",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11150",
+   "posted_utc": "2026-12-01T12:00Z",
+   "posted_hours_ago": 8.9,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-01T20:51Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-01T20:56Z",
+   "due_hour_utc": "2026-12-01T21:00Z",
+   "due_half_hour_utc": "2026-12-01T21:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-01T21:00Z"
+  },
+  {
+   "company": "National Laboratory of the Rockies",
+   "title": "Undergraduate (Spring) Intern - Mechanical Engineering",
+   "location": "Golden, CO",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Undergraduate--Spring--Intern---Mechanical-Engineering_R14617",
+   "posted_utc": "2026-12-01T14:51Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-01T20:51Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-01T20:56Z",
+   "due_hour_utc": "2026-12-01T21:00Z",
+   "due_half_hour_utc": "2026-12-01T21:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-01T21:00Z"
+  },
   {
    "company": "W.W. Grainger",
    "title": "Data Science Intern (Summer 2027)",
