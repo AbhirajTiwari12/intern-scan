@@ -1,22 +1,23 @@
 {
- "generated_utc": "2026-12-01T10:12:07Z",
+ "generated_utc": "2026-12-01T10:22:24Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-01T10:07:17Z",
-  "elapsed_s": 290.2,
-  "new_count": 0,
-  "errors": 70,
+  "run_utc": "2026-12-01T10:17:30Z",
+  "elapsed_s": 293.2,
+  "new_count": 2,
+  "errors": 71,
   "blocked_families": [],
   "skipped_out_of_time": 0,
-  "direct_boards_ok": 2798,
-  "direct_boards_errors": 70,
+  "direct_boards_ok": 2797,
+  "direct_boards_errors": 71,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "Arm",
    "Cursor",
    "Google DeepMind",
    "Groq",
+   "SpaceX",
    "xAI"
   ]
  },
@@ -108,15 +109,15 @@
   {
    "company": "SpaceX",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 3243,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"spacex\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 767,
+   "postings": 766,
    "err": ""
   },
   {
@@ -735,8 +736,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 362,
+ "count": 364,
  "items": [
+  {
+   "company": "Baker Hughes",
+   "title": "Intern - Generative AI - 2027 (M/F/D)",
+   "location": "IT-FI-FLORENCE-VIA FELICE MATTEUCCI 2",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/IT-FI-FLORENCE-VIA-FELICE-MATTEUCCI-2/Intern---Generative-AI---2027--M-F-D-_R170543",
+   "posted_utc": "2026-12-01T04:17Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-01T10:17Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-01T10:22Z",
+   "due_hour_utc": "2026-12-01T11:00Z",
+   "due_half_hour_utc": "2026-12-01T10:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-01T11:00Z"
+  },
+  {
+   "company": "Baker Hughes",
+   "title": "Intern \u2013 Digital Technology \u2013 2027 (M/F/D)",
+   "location": "IT-FI-FLORENCE-VIA FELICE MATTEUCCI 2",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/IT-FI-FLORENCE-VIA-FELICE-MATTEUCCI-2/Intern---Digital-Technology---2027--M-F-D-_R170542",
+   "posted_utc": "2026-12-01T04:17Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-01T10:17Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-01T10:22Z",
+   "due_hour_utc": "2026-12-01T11:00Z",
+   "due_half_hour_utc": "2026-12-01T10:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-01T11:00Z"
+  },
   {
    "company": "TikTok",
    "title": "AI Agent Research Engineer Project Intern (TikTok Generalized Arch) - 2027 Start",
