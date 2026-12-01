@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-01T13:05:52Z",
+ "generated_utc": "2026-12-01T13:16:17Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-01T13:00:46Z",
-  "elapsed_s": 305.6,
-  "new_count": 0,
-  "errors": 71,
+  "run_utc": "2026-12-01T13:11:12Z",
+  "elapsed_s": 305.2,
+  "new_count": 1,
+  "errors": 70,
   "blocked_families": [],
-  "skipped_out_of_time": 176,
-  "direct_boards_ok": 2621,
-  "direct_boards_errors": 71,
+  "skipped_out_of_time": 18,
+  "direct_boards_ok": 2780,
+  "direct_boards_errors": 70,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "Arm",
@@ -207,7 +207,7 @@
    "company": "IMC",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 148,
+   "postings": 147,
    "err": ""
   },
   {
@@ -676,7 +676,7 @@
    "company": "ASML",
    "ats": "workday",
    "ok": true,
-   "postings": 213,
+   "postings": 238,
    "err": ""
   },
   {
@@ -735,8 +735,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 374,
+ "count": 375,
  "items": [
+  {
+   "company": "State Street",
+   "title": "Software Engineer Internship - Full-time (Jan - June 2027)",
+   "location": "Quincy, Massachusetts",
+   "tier": "C-",
+   "group": "2",
+   "crucial": false,
+   "group_label": "Group 2 (C- tier)",
+   "pursuing": false,
+   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineer-Internship---Full-time--Jan---June-2027-_R-801732",
+   "posted_utc": "2026-12-01T07:11Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-01T13:11Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "2",
+   "published_utc": "2026-12-01T13:16Z",
+   "due_hour_utc": "2026-12-01T14:00Z",
+   "due_half_hour_utc": "2026-12-01T13:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-01T14:00Z"
+  },
   {
    "company": "Daycos",
    "title": "Software Engineer Intern",

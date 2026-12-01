@@ -1,12 +1,36 @@
 {
- "run_utc": "2026-12-01T13:00:46Z",
- "elapsed_s": 305.6,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-01T13:11:12Z",
+ "elapsed_s": 305.2,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "State Street",
+   "title": "Software Engineer Internship - Full-time (Jan - June 2027)",
+   "location": "Quincy, Massachusetts",
+   "tier": "C-",
+   "group": "2",
+   "crucial": false,
+   "group_label": "Group 2 (C- tier)",
+   "pursuing": false,
+   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineer-Internship---Full-time--Jan---June-2027-_R-801732",
+   "posted_utc": "2026-12-01T07:11Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-01T13:11Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 17741,
+   "items": 17742,
    "errors": 0
   },
   "zapply": {
@@ -21,7 +45,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 358,
+   "items": 351,
    "errors": 0
   },
   "swejoblists": {
@@ -51,7 +75,7 @@
   },
   "direct:greenhouse": {
    "ok": 505,
-   "items": 40275,
+   "items": 40276,
    "errors": 14
   },
   "direct:ashby": {
@@ -70,8 +94,8 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 868,
-   "items": 22999,
+   "ok": 1026,
+   "items": 24897,
    "errors": 29
   },
   "direct:google": {
@@ -91,7 +115,7 @@
   },
   "direct:lever": {
    "ok": 139,
-   "items": 7232,
+   "items": 7030,
    "errors": 3
   },
   "direct:workable": {
@@ -100,9 +124,9 @@
    "errors": 4
   },
   "direct:eightfold": {
-   "ok": 9,
-   "items": 427,
-   "errors": 1
+   "ok": 10,
+   "items": 482,
+   "errors": 0
   },
   "direct:rippling": {
    "ok": 62,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 71,
+ "errors": 70,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 176,
+ "skipped_out_of_time": 18,
  "family_seconds": {
-  "workday": 1799,
-  "lever": 415,
-  "oracle": 157,
-  "icims": 74,
-  "greenhouse": 58,
-  "ashby": 54,
-  "jibe": 54,
-  "successfactors": 53,
-  "smartrecruiters": 32,
-  "eightfold": 31,
-  "bamboohr": 25,
-  "avature": 20,
-  "workable": 15,
-  "rippling": 11,
-  "tiktok": 5,
+  "workday": 1797,
+  "lever": 181,
+  "oracle": 132,
+  "icims": 60,
+  "successfactors": 57,
+  "ashby": 51,
+  "jibe": 47,
+  "greenhouse": 41,
+  "smartrecruiters": 27,
+  "bamboohr": 21,
+  "avature": 18,
+  "eightfold": 14,
+  "workable": 14,
+  "rippling": 8,
+  "tiktok": 4,
   "google": 3,
-  "deshaw": 2,
-  "amazon": 1,
+  "talentbrew": 2,
+  "ibm": 2,
+  "deshaw": 1,
   "recruitee": 1,
-  "talentbrew": 1,
-  "ibm": 1,
+  "amazon": 1,
   "apple": 1
  }
 }
