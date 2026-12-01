@@ -1,8 +1,55 @@
 {
- "run_utc": "2026-12-01T01:25:54Z",
- "elapsed_s": 289.8,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-01T01:36:13Z",
+ "elapsed_s": 270.8,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "Snorkel AI",
+   "title": "Research Internship \u2014 Open Benchmarks Red Team",
+   "location": "San Francisco, CA (Hybrid)",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6275128004",
+   "posted_utc": "2026-12-01T01:29Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-01T01:36Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Roche",
+   "title": "2027 Summer Intern - Computational Science",
+   "location": "Santa Clara",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---Computational-Science_202611-130266",
+   "posted_utc": "2026-11-30T19:36Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-01T01:36Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,12 +98,12 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 37589,
+   "items": 37046,
    "errors": 15
   },
   "direct:ashby": {
    "ok": 390,
-   "items": 16952,
+   "items": 16953,
    "errors": 14
   },
   "direct:apple": {
@@ -71,7 +118,7 @@
   },
   "direct:workday": {
    "ok": 1044,
-   "items": 25329,
+   "items": 25313,
    "errors": 29
   },
   "direct:google": {
@@ -106,7 +153,7 @@
   },
   "direct:rippling": {
    "ok": 62,
-   "items": 2014,
+   "items": 2015,
    "errors": 3
   },
   "direct:amazon": {
@@ -166,27 +213,27 @@
  "baseline_boards": 0,
  "skipped_out_of_time": 0,
  "family_seconds": {
-  "workday": 1692,
-  "oracle": 151,
-  "icims": 78,
-  "greenhouse": 78,
-  "successfactors": 73,
-  "lever": 64,
-  "jibe": 54,
-  "ashby": 54,
-  "eightfold": 32,
-  "smartrecruiters": 27,
-  "bamboohr": 22,
-  "avature": 17,
-  "workable": 13,
-  "rippling": 9,
+  "workday": 1582,
+  "lever": 166,
+  "oracle": 118,
+  "greenhouse": 48,
+  "successfactors": 32,
+  "ashby": 31,
+  "eightfold": 30,
+  "smartrecruiters": 20,
+  "icims": 20,
+  "jibe": 19,
+  "bamboohr": 12,
+  "avature": 12,
+  "rippling": 12,
+  "workable": 7,
   "tiktok": 5,
-  "google": 3,
+  "google": 2,
   "talentbrew": 2,
-  "ibm": 2,
+  "ibm": 1,
   "deshaw": 1,
   "recruitee": 1,
   "amazon": 1,
-  "apple": 1
+  "apple": 0
  }
 }
