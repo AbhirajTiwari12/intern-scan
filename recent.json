@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-01T20:05:40Z",
+ "generated_utc": "2026-12-01T20:16:03Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-01T20:00:41Z",
-  "elapsed_s": 298.7,
-  "new_count": 4,
-  "errors": 72,
+  "run_utc": "2026-12-01T20:10:56Z",
+  "elapsed_s": 307.5,
+  "new_count": 0,
+  "errors": 71,
   "blocked_families": [],
-  "skipped_out_of_time": 0,
-  "direct_boards_ok": 2796,
-  "direct_boards_errors": 72,
+  "skipped_out_of_time": 259,
+  "direct_boards_ok": 2538,
+  "direct_boards_errors": 71,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "Anduril",
@@ -292,7 +292,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 192,
+   "postings": 191,
    "err": ""
   },
   {
@@ -348,7 +348,7 @@
    "company": "Brex",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 260,
+   "postings": 261,
    "err": ""
   },
   {
@@ -523,7 +523,7 @@
    "company": "Palantir",
    "ats": "lever",
    "ok": true,
-   "postings": 301,
+   "postings": 302,
    "err": ""
   },
   {
@@ -579,7 +579,7 @@
    "company": "Saronic",
    "ats": "ashby",
    "ok": true,
-   "postings": 312,
+   "postings": 313,
    "err": ""
   },
   {
@@ -593,7 +593,7 @@
    "company": "Sierra",
    "ats": "ashby",
    "ok": true,
-   "postings": 202,
+   "postings": 201,
    "err": ""
   },
   {
