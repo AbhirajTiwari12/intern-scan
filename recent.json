@@ -1,23 +1,23 @@
 {
- "generated_utc": "2026-12-01T22:29:00Z",
+ "generated_utc": "2026-12-01T22:39:11Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-01T22:23:54Z",
-  "elapsed_s": 305.3,
-  "new_count": 3,
-  "errors": 75,
+  "run_utc": "2026-12-01T22:34:07Z",
+  "elapsed_s": 304.4,
+  "new_count": 2,
+  "errors": 78,
   "blocked_families": [],
-  "skipped_out_of_time": 93,
-  "direct_boards_ok": 2700,
-  "direct_boards_errors": 75,
+  "skipped_out_of_time": 15,
+  "direct_boards_ok": 2775,
+  "direct_boards_errors": 78,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "Arm",
    "Cursor",
    "Google DeepMind",
    "Groq",
-   "SpaceX",
+   "Palantir",
    "xAI"
   ]
  },
@@ -109,15 +109,15 @@
   {
    "company": "SpaceX",
    "ats": "greenhouse",
-   "ok": false,
-   "postings": 3259,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"spacex\"}: TimeoutError The read operation timed out"
+   "ok": true,
+   "postings": 3258,
+   "err": ""
   },
   {
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 765,
+   "postings": 764,
    "err": ""
   },
   {
@@ -138,7 +138,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2627,
+   "postings": 2628,
    "err": ""
   },
   {
@@ -236,7 +236,7 @@
    "company": "Perplexity",
    "ats": "ashby",
    "ok": true,
-   "postings": 148,
+   "postings": 146,
    "err": ""
   },
   {
@@ -292,7 +292,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 191,
+   "postings": 190,
    "err": ""
   },
   {
@@ -390,7 +390,7 @@
    "company": "Etched",
    "ats": "ashby",
    "ok": true,
-   "postings": 118,
+   "postings": 117,
    "err": ""
   },
   {
@@ -425,7 +425,7 @@
    "company": "Harvey",
    "ats": "ashby",
    "ok": true,
-   "postings": 378,
+   "postings": 377,
    "err": ""
   },
   {
@@ -522,9 +522,9 @@
   {
    "company": "Palantir",
    "ats": "lever",
-   "ok": true,
+   "ok": false,
    "postings": 303,
-   "err": ""
+   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"palantir\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Periodic Labs",
@@ -736,8 +736,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 493,
+ "count": 495,
  "items": [
+  {
+   "company": "Rocket Lab",
+   "title": "RF Design Intern",
+   "location": "Long Beach, CA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8217182003",
+   "posted_utc": "2026-12-01T22:33Z",
+   "posted_hours_ago": 0.0,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-01T22:34Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "us_person",
+   "eligibility_note": "ding the International Traffic in Arms Regulations (ITAR), Rocket Lab Employees must be a U.S. citizen, lawful U.S. permanent resident (i.e., current Green Card holder), or lawfully admitted i",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-01T22:39Z",
+   "due_hour_utc": "2026-12-01T23:00Z",
+   "due_half_hour_utc": "2026-12-01T23:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-01T23:00Z"
+  },
+  {
+   "company": "Clarios",
+   "title": "Engineering Intern - Red Oak, IA (Summer 2027)",
+   "location": "IA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-clarios-clarioscareers-WD51516?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-01T22:34Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-01T22:39Z",
+   "due_hour_utc": "2026-12-01T23:00Z",
+   "due_half_hour_utc": "2026-12-01T23:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-01T23:00Z"
+  },
   {
    "company": "Micron",
    "title": "Intern - ID1 ATE PH PROCESS",
