@@ -1,24 +1,23 @@
 {
- "generated_utc": "2026-12-01T20:26:15Z",
+ "generated_utc": "2026-12-01T20:36:30Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-01T20:21:09Z",
-  "elapsed_s": 305.5,
+  "run_utc": "2026-12-01T20:31:22Z",
+  "elapsed_s": 307.9,
   "new_count": 5,
-  "errors": 75,
+  "errors": 73,
   "blocked_families": [],
-  "skipped_out_of_time": 67,
-  "direct_boards_ok": 2726,
-  "direct_boards_errors": 75,
+  "skipped_out_of_time": 106,
+  "direct_boards_ok": 2689,
+  "direct_boards_errors": 73,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
-   "Anduril",
    "Arm",
    "Cursor",
    "Google DeepMind",
    "Groq",
-   "Zipline",
+   "SpaceX",
    "xAI"
   ]
  },
@@ -110,9 +109,9 @@
   {
    "company": "SpaceX",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 3256,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"spacex\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Stripe",
@@ -138,9 +137,9 @@
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "ok": false,
-   "postings": 2637,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"andurilindustries\"}: TimeoutError The read operation timed out"
+   "ok": true,
+   "postings": 2635,
+   "err": ""
   },
   {
    "company": "Applied Intuition",
@@ -153,7 +152,7 @@
    "company": "Cerebras",
    "ats": "ashby",
    "ok": true,
-   "postings": 104,
+   "postings": 105,
    "err": ""
   },
   {
@@ -524,7 +523,7 @@
    "company": "Palantir",
    "ats": "lever",
    "ok": true,
-   "postings": 304,
+   "postings": 303,
    "err": ""
   },
   {
@@ -663,15 +662,15 @@
   {
    "company": "Zipline",
    "ats": "greenhouse",
-   "ok": false,
-   "postings": 308,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"flyzipline\"}: TimeoutError The read operation timed out"
+   "ok": true,
+   "postings": 310,
+   "err": ""
   },
   {
    "company": "Zoox",
    "ats": "lever",
    "ok": true,
-   "postings": 247,
+   "postings": 245,
    "err": ""
   },
   {
@@ -737,8 +736,98 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 455,
+ "count": 458,
  "items": [
+  {
+   "company": "Synopsys",
+   "title": "Summer 2027: AI Engineering Intern",
+   "location": "",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://synopsys.avature.net/careers/JobDetail/Intern-Technical-Engineering-19905/19905",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-01T20:31Z",
+   "terms": [],
+   "source": [
+    "direct:avature"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-01T20:36Z",
+   "due_hour_utc": "2026-12-01T21:00Z",
+   "due_half_hour_utc": "2026-12-01T21:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-01T21:00Z"
+  },
+  {
+   "company": "Schneider Electric",
+   "title": "Systems Specialist Intern",
+   "location": "Seattle, Washington, United States",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://careers-se.icims.com/jobs/140625/login",
+   "posted_utc": "2026-12-01T12:00Z",
+   "posted_hours_ago": 8.5,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-01T20:31Z",
+   "terms": [],
+   "source": [
+    "direct:jibe"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-01T20:36Z",
+   "due_hour_utc": "2026-12-01T21:00Z",
+   "due_half_hour_utc": "2026-12-01T21:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-01T21:00Z"
+  },
+  {
+   "company": "Meijer",
+   "title": "Labor Industrial Engineering Intern- Summer 2027",
+   "location": "Grand Rapids, MI",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://meijer.wd5.myworkdayjobs.com/Meijer/job/Grand-Rapids-MI/Labor-Industrial-Engineering-Intern--Summer-2027_R000722458-1",
+   "posted_utc": "2026-12-01T14:31Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-01T20:31Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-01T20:36Z",
+   "due_hour_utc": "2026-12-01T21:00Z",
+   "due_half_hour_utc": "2026-12-01T21:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-01T21:00Z"
+  },
   {
    "company": "Anduril",
    "title": "2027 Optical Engineer Intern",
@@ -14464,8 +14553,68 @@
    "fast": false
   }
  ],
- "backfill_count": 409,
+ "backfill_count": 411,
  "backfill": [
+  {
+   "company": "Atom Computing",
+   "title": "Research Intern",
+   "location": "Berkeley, CA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://jobs.lever.co/atomcomputing/f17f16bc-d448-4a24-8449-281d660fdbfc",
+   "posted_utc": "2026-10-14T19:04Z",
+   "posted_hours_ago": 1153.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-01T20:31Z",
+   "terms": [],
+   "source": [
+    "direct:lever"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-01T20:36Z",
+   "due_hour_utc": "2026-12-01T21:00Z",
+   "due_half_hour_utc": "2026-12-01T21:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-01T21:00Z"
+  },
+  {
+   "company": "ZS",
+   "title": "Advanced Data Science Associate - Intern (North America - University\u00a0Students)",
+   "location": "Princeton, New Jersey, United States",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://careers-zs.icims.com/jobs/63368/login",
+   "posted_utc": "2026-09-01T13:00Z",
+   "posted_hours_ago": 2191.5,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-01T20:31Z",
+   "terms": [],
+   "source": [
+    "direct:jibe"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-01T20:36Z",
+   "due_hour_utc": "2026-12-01T21:00Z",
+   "due_half_hour_utc": "2026-12-01T21:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-01T21:00Z"
+  },
   {
    "company": "Labelbox",
    "title": "Cyber Security Intern (contract)",
