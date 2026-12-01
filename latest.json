@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-01T07:23:58Z",
- "elapsed_s": 301.2,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-01T07:34:16Z",
+ "elapsed_s": 268.4,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Airbus",
+   "title": "ACOLSL-intern",
+   "location": "Tianjin - FAL TJ WC",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Tianjin---FAL-TJ-WC/ACOLSL-intern_JR10455886",
+   "posted_utc": "2026-12-01T01:34Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-01T07:34Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,12 +75,12 @@
   },
   "direct:greenhouse": {
    "ok": 505,
-   "items": 40260,
+   "items": 40262,
    "errors": 14
   },
   "direct:ashby": {
    "ok": 390,
-   "items": 16957,
+   "items": 16960,
    "errors": 14
   },
   "direct:apple": {
@@ -71,7 +95,7 @@
   },
   "direct:workday": {
    "ok": 1044,
-   "items": 25076,
+   "items": 25098,
    "errors": 29
   },
   "direct:google": {
@@ -80,9 +104,9 @@
    "errors": 0
   },
   "direct:icims": {
-   "ok": 167,
+   "ok": 166,
    "items": 1194,
-   "errors": 2
+   "errors": 3
   },
   "direct:jibe": {
    "ok": 81,
@@ -116,7 +140,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4543,
+   "items": 4544,
    "errors": 0
   },
   "direct:avature": {
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 69,
+ "errors": 70,
  "baseline_sources": [],
  "baseline_boards": 0,
  "skipped_out_of_time": 0,
  "family_seconds": {
-  "workday": 1759,
-  "oracle": 146,
-  "lever": 137,
-  "icims": 69,
-  "ashby": 60,
-  "greenhouse": 56,
-  "jibe": 52,
-  "successfactors": 49,
-  "smartrecruiters": 30,
-  "bamboohr": 24,
-  "eightfold": 21,
-  "avature": 21,
-  "workable": 14,
-  "rippling": 11,
-  "tiktok": 6,
-  "google": 3,
+  "workday": 1568,
+  "lever": 197,
+  "oracle": 119,
+  "icims": 39,
+  "ashby": 31,
+  "successfactors": 31,
+  "eightfold": 28,
+  "greenhouse": 27,
+  "smartrecruiters": 21,
+  "jibe": 18,
+  "avature": 13,
+  "bamboohr": 12,
+  "rippling": 12,
+  "workable": 6,
+  "tiktok": 4,
+  "google": 2,
+  "talentbrew": 2,
   "deshaw": 2,
-  "amazon": 2,
-  "recruitee": 1,
-  "apple": 1,
   "ibm": 1,
-  "talentbrew": 1
+  "recruitee": 1,
+  "amazon": 1,
+  "apple": 0
  }
 }
