@@ -1,18 +1,19 @@
 {
- "generated_utc": "2026-12-01T16:40:59Z",
+ "generated_utc": "2026-12-01T16:51:14Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-01T16:35:55Z",
-  "elapsed_s": 304.3,
-  "new_count": 0,
-  "errors": 72,
+  "run_utc": "2026-12-01T16:46:08Z",
+  "elapsed_s": 305.6,
+  "new_count": 3,
+  "errors": 70,
   "blocked_families": [],
-  "skipped_out_of_time": 143,
-  "direct_boards_ok": 2653,
-  "direct_boards_errors": 72,
+  "skipped_out_of_time": 103,
+  "direct_boards_ok": 2695,
+  "direct_boards_errors": 70,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
+   "Anduril",
    "Arm",
    "Cursor",
    "Google DeepMind",
@@ -136,9 +137,9 @@
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 2596,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"andurilindustries\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Applied Intuition",
@@ -200,7 +201,7 @@
    "company": "Google",
    "ats": "google",
    "ok": true,
-   "postings": 76,
+   "postings": 72,
    "err": ""
   },
   {
@@ -291,7 +292,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 193,
+   "postings": 192,
    "err": ""
   },
   {
@@ -662,7 +663,7 @@
    "company": "Zipline",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 306,
+   "postings": 304,
    "err": ""
   },
   {
@@ -676,7 +677,7 @@
    "company": "ASML",
    "ats": "workday",
    "ok": true,
-   "postings": 216,
+   "postings": 215,
    "err": ""
   },
   {
@@ -735,8 +736,70 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 410,
+ "count": 412,
  "items": [
+  {
+   "company": "Micron",
+   "title": "Intern - ASIC Validation",
+   "location": "Minneapolis, MN",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://micron.wd1.myworkdayjobs.com/External/job/Minneapolis-MN/Intern---ASIC-Validation_JR111823",
+   "posted_utc": "2026-12-01T10:46Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-01T16:46Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-01T16:51Z",
+   "due_hour_utc": "2026-12-01T17:00Z",
+   "due_half_hour_utc": "2026-12-01T17:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-01T17:00Z"
+  },
+  {
+   "company": "University of Virginia",
+   "title": "Undergraduate / Graduate Research Assistant Intern - VR/AR Developer",
+   "location": "Charlottesville, VA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://uva.wd1.myworkdayjobs.com/uvastudentjobs/job/Charlottesville-VA/Undergraduate---Graduate-Research-Assistant---VR-AR-Developer--Staff-Wage-Student-Wage-_R0089451",
+   "posted_utc": "2026-12-01T00:00Z",
+   "posted_hours_ago": 16.8,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-01T16:46Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": true,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-01T16:51Z",
+   "due_hour_utc": "2026-12-01T17:00Z",
+   "due_half_hour_utc": "2026-12-01T17:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-01T17:00Z"
+  },
   {
    "company": "Boston Scientific",
    "title": "Rhythm Management Process & Programs Intern",
@@ -13103,8 +13166,38 @@
    "fast": false
   }
  ],
- "backfill_count": 659,
+ "backfill_count": 660,
  "backfill": [
+  {
+   "company": "Labelbox",
+   "title": "Cyber Security Intern (contract)",
+   "location": "San Francisco Bay Area",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/labelbox/jobs/5177341007",
+   "posted_utc": "2026-07-07T17:05Z",
+   "posted_hours_ago": 3527.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-01T16:46Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-01T16:51Z",
+   "due_hour_utc": "2026-12-01T17:00Z",
+   "due_half_hour_utc": "2026-12-01T17:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-01T17:00Z"
+  },
   {
    "company": "Tacit",
    "title": "Antenna Engineering Intern",
