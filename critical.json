@@ -1,9 +1,39 @@
 {
- "generated_utc": "2026-12-01T22:18:49Z",
+ "generated_utc": "2026-12-01T22:29:00Z",
  "window_hours": 72,
  "rule": "Alert every row whose published_utc is after the last alert you sent (or, with no memory, in the 60 minutes before this run). published_utc is set once per posting, so a row never changes or comes back.",
- "count": 96,
+ "count": 97,
  "items": [
+  {
+   "company": "Micron",
+   "title": "Intern - ID1 ATE PH PROCESS",
+   "location": "Boise, ID - Main Site",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---ID1-ATE-PH-PROCESS_JR117487",
+   "posted_utc": "2026-12-01T16:23Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-01T22:23Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-01T22:29Z",
+   "due_hour_utc": "2026-12-01T23:00Z",
+   "due_half_hour_utc": "2026-12-01T22:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-01T22:30Z"
+  },
   {
    "company": "Micron",
    "title": "INTERN - ATE PROCESS ENGINEER ID1",

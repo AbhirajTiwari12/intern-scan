@@ -1,19 +1,18 @@
 {
- "generated_utc": "2026-12-01T22:18:49Z",
+ "generated_utc": "2026-12-01T22:29:00Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-01T22:13:42Z",
-  "elapsed_s": 306.7,
-  "new_count": 5,
-  "errors": 76,
+  "run_utc": "2026-12-01T22:23:54Z",
+  "elapsed_s": 305.3,
+  "new_count": 3,
+  "errors": 75,
   "blocked_families": [],
-  "skipped_out_of_time": 37,
-  "direct_boards_ok": 2755,
-  "direct_boards_errors": 76,
+  "skipped_out_of_time": 93,
+  "direct_boards_ok": 2700,
+  "direct_boards_errors": 75,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
-   "Anduril",
    "Arm",
    "Cursor",
    "Google DeepMind",
@@ -138,9 +137,9 @@
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "ok": false,
-   "postings": 2626,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"andurilindustries\"}: TimeoutError The read operation timed out"
+   "ok": true,
+   "postings": 2627,
+   "err": ""
   },
   {
    "company": "Applied Intuition",
@@ -566,7 +565,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 742,
+   "postings": 741,
    "err": ""
   },
   {
@@ -737,8 +736,98 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 490,
+ "count": 493,
  "items": [
+  {
+   "company": "Micron",
+   "title": "Intern - ID1 ATE PH PROCESS",
+   "location": "Boise, ID - Main Site",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---ID1-ATE-PH-PROCESS_JR117487",
+   "posted_utc": "2026-12-01T16:23Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-01T22:23Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-01T22:29Z",
+   "due_hour_utc": "2026-12-01T23:00Z",
+   "due_half_hour_utc": "2026-12-01T22:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-01T22:30Z"
+  },
+  {
+   "company": "Emerson",
+   "title": "Engineering Co-op",
+   "location": "Louisville, KY, United States",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26012734",
+   "posted_utc": "2026-12-01T12:00Z",
+   "posted_hours_ago": 10.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-01T22:23Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-01T22:29Z",
+   "due_hour_utc": "2026-12-01T23:00Z",
+   "due_half_hour_utc": "2026-12-01T22:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-01T23:00Z"
+  },
+  {
+   "company": "SAIC",
+   "title": "Mechanical Engineer Intern",
+   "location": "Middletown, RI, United States",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619605",
+   "posted_utc": "2026-12-01T12:00Z",
+   "posted_hours_ago": 10.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-01T22:23Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-01T22:29Z",
+   "due_hour_utc": "2026-12-01T23:00Z",
+   "due_half_hour_utc": "2026-12-01T22:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-01T23:00Z"
+  },
   {
    "company": "Micron",
    "title": "INTERN - ATE PROCESS ENGINEER ID1",
@@ -15514,7 +15603,7 @@
    "fast": false
   }
  ],
- "backfill_count": 411,
+ "backfill_count": 410,
  "backfill": [
   {
    "company": "Atom Computing",
@@ -28221,36 +28310,6 @@
    "send_slot_utc": "2026-11-29T05:00Z",
    "critical": false,
    "section": "4",
-   "fast": false
-  },
-  {
-   "company": "Moderna",
-   "title": "2027 Intern, Data Management",
-   "location": "Cambridge, Massachusetts,...",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-modernatx-m-tx-R20100?s=gh-awesome-ml-internships-2027",
-   "posted_utc": "2026-11-07T22:15Z",
-   "posted_hours_ago": 504.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-11-28T22:15Z",
-   "terms": [],
-   "source": [
-    "zapply-ml"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "published_utc": "2026-11-28T22:20Z",
-   "due_hour_utc": "2026-11-28T23:00Z",
-   "due_half_hour_utc": "2026-11-28T22:30Z",
-   "send_slot_utc": "2026-11-28T23:00Z",
-   "critical": false,
-   "section": "3",
    "fast": false
   }
  ]
