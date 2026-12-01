@@ -1,23 +1,22 @@
 {
- "generated_utc": "2026-12-01T06:06:44Z",
+ "generated_utc": "2026-12-01T06:17:04Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-01T06:01:51Z",
-  "elapsed_s": 292.5,
-  "new_count": 24,
-  "errors": 153,
+  "run_utc": "2026-12-01T06:12:03Z",
+  "elapsed_s": 300.9,
+  "new_count": 2,
+  "errors": 70,
   "blocked_families": [],
   "skipped_out_of_time": 0,
-  "direct_boards_ok": 2715,
-  "direct_boards_errors": 153,
+  "direct_boards_ok": 2798,
+  "direct_boards_errors": 70,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "Arm",
    "Cursor",
    "Google DeepMind",
    "Groq",
-   "Hugging Face",
    "xAI"
   ]
  },
@@ -110,7 +109,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3219,
+   "postings": 3220,
    "err": ""
   },
   {
@@ -445,9 +444,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": false,
+   "ok": true,
    "postings": 2,
-   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Intrinsic",
@@ -736,8 +735,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 330,
+ "count": 332,
  "items": [
+  {
+   "company": "TikTok",
+   "title": "(General Hire) Machine Learning Engineer Intern (TikTok-Recommendation) - 2027 Summer",
+   "location": "San Jose, California, United States of America",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://lifeattiktok.com/search/7662653087863081221",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-01T06:12Z",
+   "terms": [],
+   "source": [
+    "direct:tiktok"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-01T06:17Z",
+   "due_hour_utc": "2026-12-01T07:00Z",
+   "due_half_hour_utc": "2026-12-01T06:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-01T06:30Z"
+  },
+  {
+   "company": "TikTok",
+   "title": "Solutions Engineer Intern (Advertisement Team) - 2027 Summer",
+   "location": "San Jose, California, United States of America",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://lifeattiktok.com/search/7673218580784367925",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-01T06:12Z",
+   "terms": [],
+   "source": [
+    "direct:tiktok"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-01T06:17Z",
+   "due_hour_utc": "2026-12-01T07:00Z",
+   "due_half_hour_utc": "2026-12-01T06:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-01T06:30Z"
+  },
   {
    "company": "TikTok",
    "title": "Creator Business Development & Incubation Intern (TikTok Shop - Operations) - 2027 Summer",
