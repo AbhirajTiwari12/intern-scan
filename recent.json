@@ -1,23 +1,22 @@
 {
- "generated_utc": "2026-12-01T14:27:55Z",
+ "generated_utc": "2026-12-01T14:38:11Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-01T14:22:49Z",
-  "elapsed_s": 306.4,
-  "new_count": 9,
-  "errors": 80,
+  "run_utc": "2026-12-01T14:33:03Z",
+  "elapsed_s": 307.9,
+  "new_count": 1,
+  "errors": 84,
   "blocked_families": [],
-  "skipped_out_of_time": 17,
-  "direct_boards_ok": 2771,
-  "direct_boards_errors": 80,
+  "skipped_out_of_time": 98,
+  "direct_boards_ok": 2686,
+  "direct_boards_errors": 84,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "Arm",
    "Cursor",
    "Google DeepMind",
    "Groq",
-   "SpaceX",
    "xAI"
   ]
  },
@@ -75,7 +74,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 883,
+   "postings": 884,
    "err": ""
   },
   {
@@ -109,9 +108,9 @@
   {
    "company": "SpaceX",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 3250,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"spacex\"}: TimeoutError The read operation timed out"
+   "err": ""
   },
   {
    "company": "Stripe",
@@ -736,8 +735,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 391,
+ "count": 392,
  "items": [
+  {
+   "company": "BlackRock",
+   "title": "2027 CUNY Sophomore Internship Program - Technology - Software Engineering - New York",
+   "location": "New York, NY",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Early_Careers_Program/job/New-York-NY/XMLNAME-2027-CUNY-Sophomore-Internship-Program---Technology---Software-Engineering---New-York_R267339",
+   "posted_utc": "2026-12-01T08:33Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-01T14:33Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-01T14:38Z",
+   "due_hour_utc": "2026-12-01T15:00Z",
+   "due_half_hour_utc": "2026-12-01T15:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-01T15:00Z"
+  },
   {
    "company": "Wayve",
    "title": "Intern, Spatial AI",
