@@ -1,23 +1,23 @@
 {
- "generated_utc": "2026-12-01T17:11:38Z",
+ "generated_utc": "2026-12-01T17:21:53Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-01T17:06:32Z",
-  "elapsed_s": 306.0,
-  "new_count": 0,
-  "errors": 71,
+  "run_utc": "2026-12-01T17:16:47Z",
+  "elapsed_s": 305.7,
+  "new_count": 2,
+  "errors": 76,
   "blocked_families": [],
-  "skipped_out_of_time": 27,
-  "direct_boards_ok": 2770,
-  "direct_boards_errors": 71,
+  "skipped_out_of_time": 139,
+  "direct_boards_ok": 2653,
+  "direct_boards_errors": 76,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
+   "Anduril",
    "Arm",
    "Cursor",
    "Google DeepMind",
    "Groq",
-   "SpaceX",
    "xAI"
   ]
  },
@@ -26,7 +26,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 636,
+   "postings": 638,
    "err": ""
   },
   {
@@ -109,9 +109,9 @@
   {
    "company": "SpaceX",
    "ats": "greenhouse",
-   "ok": false,
-   "postings": 3254,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"spacex\"}: TimeoutError The read operation timed out"
+   "ok": true,
+   "postings": 3253,
+   "err": ""
   },
   {
    "company": "Stripe",
@@ -137,9 +137,9 @@
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 2600,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"andurilindustries\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Applied Intuition",
@@ -292,7 +292,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 192,
+   "postings": 193,
    "err": ""
   },
   {
@@ -663,7 +663,7 @@
    "company": "Zipline",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 304,
+   "postings": 305,
    "err": ""
   },
   {
@@ -677,7 +677,7 @@
    "company": "ASML",
    "ats": "workday",
    "ok": true,
-   "postings": 215,
+   "postings": 214,
    "err": ""
   },
   {
@@ -691,7 +691,7 @@
    "company": "Qualcomm",
    "ats": "eightfold",
    "ok": true,
-   "postings": 61,
+   "postings": 60,
    "err": ""
   },
   {
@@ -705,7 +705,7 @@
    "company": "GM",
    "ats": "workday",
    "ok": true,
-   "postings": 114,
+   "postings": 113,
    "err": ""
   }
  ],
@@ -736,8 +736,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 414,
+ "count": 415,
  "items": [
+  {
+   "company": "Airbnb",
+   "title": "Legal Intern, General Counsel",
+   "location": "United States",
+   "tier": "B+",
+   "group": "top",
+   "crucial": true,
+   "group_label": "Top tier (B+ or above)",
+   "pursuing": false,
+   "url": "https://careers.airbnb.com/positions/8431597?gh_jid=8431597",
+   "posted_utc": "2026-12-01T17:12Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-01T17:16Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "top",
+   "published_utc": "2026-12-01T17:21Z",
+   "due_hour_utc": "2026-12-01T18:00Z",
+   "due_half_hour_utc": "2026-12-01T17:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-01T17:30Z"
+  },
+  {
+   "company": "Northrop Grumman",
+   "title": "2027 Environmental Health and Safety Engineer Intern - Charlottesville VA",
+   "location": "United...",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10262497?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-01T17:16Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-01T17:21Z",
+   "due_hour_utc": "2026-12-01T18:00Z",
+   "due_half_hour_utc": "2026-12-01T17:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-01T17:30Z"
+  },
   {
    "company": "Genworth",
    "title": "Software Engineering Intern",
@@ -13194,35 +13254,6 @@
    "send_slot_utc": "2026-11-28T18:00Z",
    "critical": false,
    "section": "4",
-   "fast": false
-  },
-  {
-   "company": "IBM",
-   "title": "Quantum Data Scientist Intern - 2027",
-   "location": "Yorktown Heights, United States",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "pursuing": false,
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=132776",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-11-28T17:21Z",
-   "terms": [],
-   "source": [
-    "bigtech-apis"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "published_utc": "2026-11-28T17:21Z",
-   "due_hour_utc": "2026-11-28T18:00Z",
-   "due_half_hour_utc": "2026-11-28T17:30Z",
-   "send_slot_utc": "2026-11-28T18:00Z",
-   "critical": true,
-   "section": "critical",
    "fast": false
   }
  ],
