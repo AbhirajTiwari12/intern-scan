@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-01T02:42:28Z",
+ "generated_utc": "2026-12-01T02:52:12Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-01T02:37:27Z",
-  "elapsed_s": 301.6,
-  "new_count": 0,
-  "errors": 69,
+  "run_utc": "2026-12-01T02:47:37Z",
+  "elapsed_s": 274.6,
+  "new_count": 1,
+  "errors": 70,
   "blocked_families": [],
   "skipped_out_of_time": 0,
-  "direct_boards_ok": 2799,
-  "direct_boards_errors": 69,
+  "direct_boards_ok": 2798,
+  "direct_boards_errors": 70,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "Arm",
@@ -109,7 +109,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3182,
+   "postings": 3183,
    "err": ""
   },
   {
@@ -735,8 +735,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 279,
+ "count": 280,
  "items": [
+  {
+   "company": "ByteDance",
+   "title": "Software Engineer - Intern (CIS) - 2027 Start",
+   "location": "San Jose, California",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/bytedance-7713877957139810613?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-01T02:47Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-01T02:52Z",
+   "due_hour_utc": "2026-12-01T03:00Z",
+   "due_half_hour_utc": "2026-12-01T03:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-01T03:00Z"
+  },
   {
    "company": "Meta",
    "title": "Business Analytics, Intern \ud83c\udd95",
