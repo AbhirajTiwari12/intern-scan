@@ -1,22 +1,23 @@
 {
- "generated_utc": "2026-12-01T15:49:56Z",
+ "generated_utc": "2026-12-01T16:00:08Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-01T15:44:48Z",
-  "elapsed_s": 308.1,
+  "run_utc": "2026-12-01T15:55:02Z",
+  "elapsed_s": 306.4,
   "new_count": 1,
-  "errors": 72,
+  "errors": 71,
   "blocked_families": [],
-  "skipped_out_of_time": 56,
-  "direct_boards_ok": 2740,
-  "direct_boards_errors": 72,
+  "skipped_out_of_time": 30,
+  "direct_boards_ok": 2767,
+  "direct_boards_errors": 71,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "Arm",
    "Cursor",
    "Google DeepMind",
    "Groq",
+   "Palantir",
    "xAI"
   ]
  },
@@ -74,7 +75,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 884,
+   "postings": 885,
    "err": ""
   },
   {
@@ -109,7 +110,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3252,
+   "postings": 3251,
    "err": ""
   },
   {
@@ -361,7 +362,7 @@
    "company": "Cohere",
    "ats": "ashby",
    "ok": true,
-   "postings": 120,
+   "postings": 121,
    "err": ""
   },
   {
@@ -375,7 +376,7 @@
    "company": "Decagon",
    "ats": "ashby",
    "ok": true,
-   "postings": 94,
+   "postings": 92,
    "err": ""
   },
   {
@@ -501,7 +502,7 @@
    "company": "Notion",
    "ats": "ashby",
    "ok": true,
-   "postings": 177,
+   "postings": 176,
    "err": ""
   },
   {
@@ -521,9 +522,9 @@
   {
    "company": "Palantir",
    "ats": "lever",
-   "ok": true,
+   "ok": false,
    "postings": 299,
-   "err": ""
+   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"palantir\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Periodic Labs",
@@ -676,7 +677,7 @@
    "company": "ASML",
    "ats": "workday",
    "ok": true,
-   "postings": 231,
+   "postings": 215,
    "err": ""
   },
   {
@@ -735,8 +736,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 402,
+ "count": 403,
  "items": [
+  {
+   "company": "ASML",
+   "title": "Internship - Test Bench Automation",
+   "location": "San Diego, CA, USA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": true,
+   "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Test-Bench-Automation_J-00359232",
+   "posted_utc": "2026-12-01T09:55Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-01T15:55Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-01T16:00Z",
+   "due_hour_utc": "2026-12-01T16:00Z",
+   "due_half_hour_utc": "2026-12-01T16:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-01T16:00Z"
+  },
   {
    "company": "Bloom Energy",
    "title": "Manufacturing Industrial Engineering Intern",
