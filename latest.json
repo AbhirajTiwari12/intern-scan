@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-01T03:59:00Z",
- "elapsed_s": 290.1,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-01T04:09:19Z",
+ "elapsed_s": 305.9,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "AutoNation",
+   "title": "Intern - Security Architecture, Engineering and Operations",
+   "location": "AutoNation Headquarters",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://autonation.wd5.myworkdayjobs.com/Careers/job/AutoNation-Headquarters/Intern---Security-Architecture--Engineering-and-Operations_JR2026153034",
+   "posted_utc": "2026-11-30T22:09Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-01T04:09Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,12 +75,12 @@
   },
   "direct:greenhouse": {
    "ok": 505,
-   "items": 40248,
+   "items": 40249,
    "errors": 14
   },
   "direct:ashby": {
    "ok": 390,
-   "items": 16951,
+   "items": 16949,
    "errors": 14
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 1044,
-   "items": 25395,
-   "errors": 29
+   "ok": 971,
+   "items": 24548,
+   "errors": 30
   },
   "direct:google": {
    "ok": 1,
@@ -80,9 +104,9 @@
    "errors": 0
   },
   "direct:icims": {
-   "ok": 167,
-   "items": 1241,
-   "errors": 2
+   "ok": 162,
+   "items": 1192,
+   "errors": 7
   },
   "direct:jibe": {
    "ok": 81,
@@ -90,9 +114,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 140,
-   "items": 7242,
-   "errors": 2
+   "ok": 138,
+   "items": 7216,
+   "errors": 4
   },
   "direct:workable": {
    "ok": 80,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 69,
+ "errors": 77,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 0,
+ "skipped_out_of_time": 72,
  "family_seconds": {
-  "workday": 1702,
-  "lever": 167,
-  "oracle": 152,
-  "greenhouse": 62,
-  "icims": 44,
-  "ashby": 43,
-  "successfactors": 41,
-  "jibe": 38,
-  "smartrecruiters": 23,
-  "eightfold": 22,
-  "bamboohr": 19,
-  "avature": 16,
+  "workday": 1730,
+  "icims": 289,
+  "lever": 214,
+  "oracle": 146,
+  "greenhouse": 54,
+  "ashby": 54,
+  "jibe": 48,
+  "successfactors": 43,
+  "smartrecruiters": 29,
+  "eightfold": 28,
+  "bamboohr": 24,
+  "avature": 18,
+  "workable": 14,
   "rippling": 12,
-  "workable": 11,
-  "tiktok": 8,
+  "tiktok": 6,
   "google": 3,
-  "amazon": 2,
-  "talentbrew": 2,
+  "talentbrew": 3,
+  "deshaw": 2,
   "recruitee": 2,
-  "deshaw": 1,
-  "apple": 1,
-  "ibm": 1
+  "ibm": 1,
+  "amazon": 1,
+  "apple": 1
  }
 }
