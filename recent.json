@@ -1,22 +1,23 @@
 {
- "generated_utc": "2026-12-01T12:35:14Z",
+ "generated_utc": "2026-12-01T12:45:05Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-01T12:30:09Z",
-  "elapsed_s": 304.3,
+  "run_utc": "2026-12-01T12:40:19Z",
+  "elapsed_s": 285.8,
   "new_count": 0,
-  "errors": 76,
+  "errors": 71,
   "blocked_families": [],
-  "skipped_out_of_time": 57,
-  "direct_boards_ok": 2735,
-  "direct_boards_errors": 76,
+  "skipped_out_of_time": 0,
+  "direct_boards_ok": 2797,
+  "direct_boards_errors": 71,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "Arm",
    "Cursor",
    "Google DeepMind",
    "Groq",
+   "SpaceX",
    "xAI"
   ]
  },
@@ -95,7 +96,7 @@
    "company": "NVIDIA",
    "ats": "workday",
    "ok": true,
-   "postings": 290,
+   "postings": 289,
    "err": ""
   },
   {
@@ -108,9 +109,9 @@
   {
    "company": "SpaceX",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 3250,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"spacex\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Stripe",
@@ -151,7 +152,7 @@
    "company": "Cerebras",
    "ats": "ashby",
    "ok": true,
-   "postings": 117,
+   "postings": 112,
    "err": ""
   },
   {
@@ -200,7 +201,7 @@
    "company": "Google",
    "ats": "google",
    "ok": true,
-   "postings": 75,
+   "postings": 76,
    "err": ""
   },
   {
