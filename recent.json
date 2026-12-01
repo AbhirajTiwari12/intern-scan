@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-01T18:43:53Z",
+ "generated_utc": "2026-12-01T18:54:06Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-01T18:38:45Z",
-  "elapsed_s": 308.0,
-  "new_count": 2,
-  "errors": 70,
+  "run_utc": "2026-12-01T18:49:01Z",
+  "elapsed_s": 305.2,
+  "new_count": 3,
+  "errors": 72,
   "blocked_families": [],
-  "skipped_out_of_time": 120,
-  "direct_boards_ok": 2678,
-  "direct_boards_errors": 70,
+  "skipped_out_of_time": 103,
+  "direct_boards_ok": 2693,
+  "direct_boards_errors": 72,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "Anduril",
@@ -18,7 +18,6 @@
    "Cursor",
    "Google DeepMind",
    "Groq",
-   "SpaceX",
    "xAI"
   ]
  },
@@ -110,15 +109,15 @@
   {
    "company": "SpaceX",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 3258,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"spacex\"}: TimeoutError The read operation timed out"
+   "err": ""
   },
   {
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 765,
+   "postings": 766,
    "err": ""
   },
   {
@@ -153,7 +152,7 @@
    "company": "Cerebras",
    "ats": "ashby",
    "ok": true,
-   "postings": 105,
+   "postings": 104,
    "err": ""
   },
   {
@@ -342,7 +341,7 @@
    "company": "Boston Dynamics",
    "ats": "workday",
    "ok": true,
-   "postings": 59,
+   "postings": 58,
    "err": ""
   },
   {
@@ -573,7 +572,7 @@
    "company": "Roblox",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 261,
+   "postings": 260,
    "err": ""
   },
   {
@@ -737,8 +736,98 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 427,
+ "count": 430,
  "items": [
+  {
+   "company": "Corning",
+   "title": "Controls Engineering Intern - Summer 2027",
+   "location": "",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://corningjobs.corning.com/job/Durham-Controls-Engineering-Intern-Summer-2027-NC-27712/1446924700/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-01T18:49Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-01T18:54Z",
+   "due_hour_utc": "2026-12-01T19:00Z",
+   "due_half_hour_utc": "2026-12-01T19:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-01T19:00Z"
+  },
+  {
+   "company": "Crane Co.",
+   "title": "Data Analytics Intern, IT Programs",
+   "location": "Lynnwood, WA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/1NJ?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-01T18:49Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-01T18:54Z",
+   "due_hour_utc": "2026-12-01T19:00Z",
+   "due_half_hour_utc": "2026-12-01T19:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-01T19:00Z"
+  },
+  {
+   "company": "Oceaneering",
+   "title": "Software Engineering Intern",
+   "location": "Hanover, MD",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/1NK?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-01T18:49Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": true,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-01T18:54Z",
+   "due_hour_utc": "2026-12-01T19:00Z",
+   "due_half_hour_utc": "2026-12-01T19:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-01T19:00Z"
+  },
   {
    "company": "LLNL",
    "title": "Atmospheric, Earth, & Energy Graduate Intern - Summer 2027",
