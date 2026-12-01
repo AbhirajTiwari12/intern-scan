@@ -1,22 +1,24 @@
 {
- "generated_utc": "2026-12-01T17:42:21Z",
+ "generated_utc": "2026-12-01T17:52:33Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-01T17:37:15Z",
-  "elapsed_s": 306.5,
-  "new_count": 6,
-  "errors": 78,
+  "run_utc": "2026-12-01T17:47:29Z",
+  "elapsed_s": 303.8,
+  "new_count": 2,
+  "errors": 69,
   "blocked_families": [],
-  "skipped_out_of_time": 67,
-  "direct_boards_ok": 2723,
-  "direct_boards_errors": 78,
+  "skipped_out_of_time": 181,
+  "direct_boards_ok": 2618,
+  "direct_boards_errors": 69,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
+   "Anduril",
    "Arm",
    "Cursor",
    "Google DeepMind",
    "Groq",
+   "SpaceX",
    "xAI"
   ]
  },
@@ -108,9 +110,9 @@
   {
    "company": "SpaceX",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 3254,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"spacex\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Stripe",
@@ -136,9 +138,9 @@
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 2598,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"andurilindustries\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Applied Intuition",
@@ -151,7 +153,7 @@
    "company": "Cerebras",
    "ats": "ashby",
    "ok": true,
-   "postings": 104,
+   "postings": 105,
    "err": ""
   },
   {
@@ -200,7 +202,7 @@
    "company": "Google",
    "ats": "google",
    "ok": true,
-   "postings": 72,
+   "postings": 71,
    "err": ""
   },
   {
@@ -361,7 +363,7 @@
    "company": "Cohere",
    "ats": "ashby",
    "ok": true,
-   "postings": 121,
+   "postings": 120,
    "err": ""
   },
   {
@@ -424,7 +426,7 @@
    "company": "Harvey",
    "ats": "ashby",
    "ok": true,
-   "postings": 377,
+   "postings": 380,
    "err": ""
   },
   {
@@ -676,7 +678,7 @@
    "company": "ASML",
    "ats": "workday",
    "ok": true,
-   "postings": 214,
+   "postings": 213,
    "err": ""
   },
   {
@@ -704,7 +706,7 @@
    "company": "GM",
    "ats": "workday",
    "ok": true,
-   "postings": 111,
+   "postings": 112,
    "err": ""
   }
  ],
@@ -735,8 +737,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 420,
+ "count": 422,
  "items": [
+  {
+   "company": "Rivian",
+   "title": "Technical Program Management Intern (Summer 2027)",
+   "location": "Palo Alto, California; Irvine, California",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://jobs.ashbyhq.com/rivianvw.tech/7dabfc30-b9b7-4227-a6f8-38f169f599aa",
+   "posted_utc": "2026-12-01T17:39Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-01T17:47Z",
+   "terms": [],
+   "source": [
+    "direct:ashby"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-01T17:52Z",
+   "due_hour_utc": "2026-12-01T18:00Z",
+   "due_half_hour_utc": "2026-12-01T18:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-01T18:00Z"
+  },
+  {
+   "company": "PricewaterhouseCoopers (PwC)",
+   "title": "Data Engineering Intern, State and Local Tax (SALT)",
+   "location": "6 locations Rosemont, IL Dallas, TX Chicago, IL Washington, DC New York, NY Houston, TX",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/1NH?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-01T17:47Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": true,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-01T17:52Z",
+   "due_hour_utc": "2026-12-01T18:00Z",
+   "due_half_hour_utc": "2026-12-01T18:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-01T18:00Z"
+  },
   {
    "company": "Microsoft",
    "title": "Senior Program Manager, Intern Program Innovation",
