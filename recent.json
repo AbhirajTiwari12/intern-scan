@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-01T05:25:54Z",
+ "generated_utc": "2026-12-01T05:35:53Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-01T05:20:50Z",
-  "elapsed_s": 303.5,
+  "run_utc": "2026-12-01T05:31:03Z",
+  "elapsed_s": 290.0,
   "new_count": 2,
-  "errors": 72,
+  "errors": 69,
   "blocked_families": [],
   "skipped_out_of_time": 0,
-  "direct_boards_ok": 2796,
-  "direct_boards_errors": 72,
+  "direct_boards_ok": 2799,
+  "direct_boards_errors": 69,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "Arm",
@@ -263,7 +263,7 @@
    "company": "Tenstorrent",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 147,
+   "postings": 146,
    "err": ""
   },
   {
@@ -676,7 +676,7 @@
    "company": "ASML",
    "ats": "workday",
    "ok": true,
-   "postings": 240,
+   "postings": 214,
    "err": ""
   },
   {
@@ -690,7 +690,7 @@
    "company": "Qualcomm",
    "ats": "eightfold",
    "ok": true,
-   "postings": 61,
+   "postings": 60,
    "err": ""
   },
   {
@@ -735,8 +735,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 288,
+ "count": 290,
  "items": [
+  {
+   "company": "NVIDIA",
+   "title": "Business Operations Innovation Intern, Software and Services Operations \u2013 2027",
+   "location": "US, CA, Santa Clara",
+   "tier": "A",
+   "group": "top",
+   "crucial": true,
+   "group_label": "Top tier (B+ or above)",
+   "pursuing": true,
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Business-Operations-Innovation-Intern--Software-and-Services-Operations---2027_JR2029794",
+   "posted_utc": "2026-11-30T23:31Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-01T05:31Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-01T05:35Z",
+   "due_hour_utc": "2026-12-01T06:00Z",
+   "due_half_hour_utc": "2026-12-01T06:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-01T06:00Z"
+  },
+  {
+   "company": "NVIDIA",
+   "title": "Developer Relationship Management Intern, NVIDIA DRIVE Automotive \u2013 Summer 2027",
+   "location": "US, CA, Santa Clara",
+   "tier": "A",
+   "group": "top",
+   "crucial": true,
+   "group_label": "Top tier (B+ or above)",
+   "pursuing": true,
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Relationship-Management-Intern--NVIDIA-DRIVE-Automotive---Summer-2027_JR2029332",
+   "posted_utc": "2026-11-30T23:31Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-01T05:31Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-01T05:35Z",
+   "due_hour_utc": "2026-12-01T06:00Z",
+   "due_half_hour_utc": "2026-12-01T06:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-01T06:00Z"
+  },
   {
    "company": "RaceTrac",
    "title": "Software Development Intern",
