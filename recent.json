@@ -1,18 +1,19 @@
 {
- "generated_utc": "2026-12-01T21:58:23Z",
+ "generated_utc": "2026-12-01T22:08:29Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-01T21:53:15Z",
-  "elapsed_s": 307.8,
-  "new_count": 3,
-  "errors": 70,
+  "run_utc": "2026-12-01T22:03:27Z",
+  "elapsed_s": 302.1,
+  "new_count": 2,
+  "errors": 79,
   "blocked_families": [],
-  "skipped_out_of_time": 147,
-  "direct_boards_ok": 2651,
-  "direct_boards_errors": 70,
+  "skipped_out_of_time": 0,
+  "direct_boards_ok": 2789,
+  "direct_boards_errors": 79,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
+   "Anduril",
    "Arm",
    "Cursor",
    "Google DeepMind",
@@ -25,7 +26,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 640,
+   "postings": 639,
    "err": ""
   },
   {
@@ -109,14 +110,14 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3260,
+   "postings": 3259,
    "err": ""
   },
   {
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 764,
+   "postings": 765,
    "err": ""
   },
   {
@@ -136,9 +137,9 @@
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 2626,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"andurilindustries\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Applied Intuition",
@@ -207,7 +208,7 @@
    "company": "IMC",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 147,
+   "postings": 149,
    "err": ""
   },
   {
@@ -438,7 +439,7 @@
    "company": "Helion",
    "ats": "ashby",
    "ok": true,
-   "postings": 63,
+   "postings": 64,
    "err": ""
   },
   {
@@ -564,7 +565,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 745,
+   "postings": 742,
    "err": ""
   },
   {
@@ -599,7 +600,7 @@
    "company": "Skydio",
    "ats": "ashby",
    "ok": true,
-   "postings": 188,
+   "postings": 187,
    "err": ""
   },
   {
@@ -669,7 +670,7 @@
    "company": "Zoox",
    "ats": "lever",
    "ok": true,
-   "postings": 245,
+   "postings": 244,
    "err": ""
   },
   {
@@ -735,8 +736,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 483,
+ "count": 485,
  "items": [
+  {
+   "company": "Rivian",
+   "title": "UIUC Research Park Intern - Thermal Analysis",
+   "location": "Champaign, Illinois, United States",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://us-careers-rivian.icims.com/jobs/38594/login",
+   "posted_utc": "2026-12-01T21:53Z",
+   "posted_hours_ago": 0.2,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-01T22:03Z",
+   "terms": [],
+   "source": [
+    "direct:jibe"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-01T22:08Z",
+   "due_hour_utc": "2026-12-01T23:00Z",
+   "due_half_hour_utc": "2026-12-01T22:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-01T22:30Z"
+  },
+  {
+   "company": "Rivian",
+   "title": "UIUC Research Park Intern - FPGA Design",
+   "location": "Champaign, Illinois, United States",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://us-careers-rivian.icims.com/jobs/38593/login",
+   "posted_utc": "2026-12-01T21:54Z",
+   "posted_hours_ago": 0.2,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-01T22:03Z",
+   "terms": [],
+   "source": [
+    "direct:jibe"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-01T22:08Z",
+   "due_hour_utc": "2026-12-01T23:00Z",
+   "due_half_hour_utc": "2026-12-01T22:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-01T22:30Z"
+  },
   {
    "company": "Samsung",
    "title": "2027 Summer Intern, AI Algorithm Design for 6G Wireless Communication",
