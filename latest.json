@@ -1,12 +1,38 @@
 {
- "run_utc": "2026-12-01T11:59:32Z",
- "elapsed_s": 305.3,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-01T12:09:44Z",
+ "elapsed_s": 296.4,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Daycos",
+   "title": "Software Engineer Intern",
+   "location": "Norfolk, NE",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://daycos.bamboohr.com/careers/32/",
+   "posted_utc": "2026-12-01T11:28Z",
+   "posted_hours_ago": 0.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-01T12:09Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 17737,
+   "items": 17740,
    "errors": 0
   },
   "zapply": {
@@ -21,7 +47,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 359,
+   "items": 352,
    "errors": 0
   },
   "swejoblists": {
@@ -50,13 +76,13 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 504,
-   "items": 37683,
-   "errors": 15
+   "ok": 505,
+   "items": 40284,
+   "errors": 14
   },
   "direct:ashby": {
    "ok": 390,
-   "items": 16957,
+   "items": 16952,
    "errors": 14
   },
   "direct:apple": {
@@ -71,7 +97,7 @@
   },
   "direct:workday": {
    "ok": 1044,
-   "items": 25308,
+   "items": 25297,
    "errors": 29
   },
   "direct:google": {
@@ -90,9 +116,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 6861,
-   "errors": 3
+   "ok": 137,
+   "items": 7171,
+   "errors": 5
   },
   "direct:workable": {
    "ok": 80,
@@ -161,32 +187,32 @@
   }
  },
  "blocked_families": [],
- "errors": 71,
+ "errors": 72,
  "baseline_sources": [],
  "baseline_boards": 0,
  "skipped_out_of_time": 0,
  "family_seconds": {
-  "workday": 1774,
-  "lever": 268,
-  "oracle": 121,
-  "greenhouse": 83,
-  "ashby": 52,
-  "icims": 37,
-  "successfactors": 36,
-  "jibe": 33,
-  "smartrecruiters": 22,
-  "eightfold": 20,
-  "bamboohr": 15,
+  "workday": 1719,
+  "lever": 254,
+  "oracle": 118,
+  "ashby": 51,
+  "greenhouse": 40,
+  "eightfold": 38,
+  "successfactors": 33,
+  "icims": 31,
+  "jibe": 27,
+  "smartrecruiters": 23,
   "avature": 14,
-  "rippling": 12,
-  "workable": 9,
+  "bamboohr": 14,
+  "rippling": 13,
+  "workable": 7,
   "tiktok": 6,
-  "google": 4,
+  "google": 3,
   "deshaw": 2,
   "talentbrew": 1,
   "amazon": 1,
-  "ibm": 1,
   "recruitee": 1,
+  "ibm": 1,
   "apple": 1
  }
 }
