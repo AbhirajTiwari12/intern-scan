@@ -1,22 +1,24 @@
 {
- "generated_utc": "2026-12-01T19:35:08Z",
+ "generated_utc": "2026-12-01T19:45:16Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-01T19:30:02Z",
-  "elapsed_s": 306.3,
-  "new_count": 3,
-  "errors": 71,
+  "run_utc": "2026-12-01T19:40:12Z",
+  "elapsed_s": 303.6,
+  "new_count": 6,
+  "errors": 74,
   "blocked_families": [],
-  "skipped_out_of_time": 187,
-  "direct_boards_ok": 2610,
-  "direct_boards_errors": 71,
+  "skipped_out_of_time": 0,
+  "direct_boards_ok": 2794,
+  "direct_boards_errors": 74,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
+   "Anduril",
    "Arm",
    "Cursor",
    "Google DeepMind",
    "Groq",
+   "SpaceX",
    "xAI"
   ]
  },
@@ -25,7 +27,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 639,
+   "postings": 638,
    "err": ""
   },
   {
@@ -74,7 +76,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 888,
+   "postings": 885,
    "err": ""
   },
   {
@@ -108,9 +110,9 @@
   {
    "company": "SpaceX",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 3263,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"spacex\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Stripe",
@@ -136,9 +138,9 @@
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 2637,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"andurilindustries\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Applied Intuition",
@@ -361,7 +363,7 @@
    "company": "Cohere",
    "ats": "ashby",
    "ok": true,
-   "postings": 120,
+   "postings": 119,
    "err": ""
   },
   {
@@ -564,7 +566,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 742,
+   "postings": 743,
    "err": ""
   },
   {
@@ -704,7 +706,7 @@
    "company": "GM",
    "ats": "workday",
    "ok": true,
-   "postings": 112,
+   "postings": 110,
    "err": ""
   }
  ],
@@ -735,8 +737,188 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 440,
+ "count": 446,
  "items": [
+  {
+   "company": "Texas Instruments",
+   "title": "Machine Learning Research Engineering Intern - Kilby Labs",
+   "location": "Dallas, TX, United States",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020328",
+   "posted_utc": "2026-12-01T12:00Z",
+   "posted_hours_ago": 7.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-01T19:40Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-01T19:45Z",
+   "due_hour_utc": "2026-12-01T20:00Z",
+   "due_half_hour_utc": "2026-12-01T20:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-01T20:00Z"
+  },
+  {
+   "company": "IBM",
+   "title": "IBM Internship - Mobile Developer with French/German \ud83c\udd95",
+   "location": "Multiple Cities",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=147273",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-01T19:40Z",
+   "terms": [],
+   "source": [
+    "bigtech-apis"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-01T19:45Z",
+   "due_hour_utc": "2026-12-01T20:00Z",
+   "due_half_hour_utc": "2026-12-01T20:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-01T20:00Z"
+  },
+  {
+   "company": "IBM",
+   "title": "IBM internship AI Engineer \ud83c\udd95",
+   "location": "Multiple Cities",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=146420",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-01T19:40Z",
+   "terms": [],
+   "source": [
+    "bigtech-apis"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-01T19:45Z",
+   "due_hour_utc": "2026-12-01T20:00Z",
+   "due_half_hour_utc": "2026-12-01T20:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-01T20:00Z"
+  },
+  {
+   "company": "IBM",
+   "title": "IBM Internship Fullstack Javascript with French or German language \ud83c\udd95",
+   "location": "Multiple Cities",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=146898",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-01T19:40Z",
+   "terms": [],
+   "source": [
+    "bigtech-apis"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-01T19:45Z",
+   "due_hour_utc": "2026-12-01T20:00Z",
+   "due_half_hour_utc": "2026-12-01T20:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-01T20:00Z"
+  },
+  {
+   "company": "Lockheed Martin",
+   "title": "Engineering Intern",
+   "location": "Mt Laurel Township, NJ, US",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477287212",
+   "posted_utc": "2026-12-01T19:25Z",
+   "posted_hours_ago": 0.3,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-01T19:40Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": true,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-01T19:45Z",
+   "due_hour_utc": "2026-12-01T20:00Z",
+   "due_half_hour_utc": "2026-12-01T20:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-01T20:00Z"
+  },
+  {
+   "company": "Takeda",
+   "title": "2027 Summer Internship Program: Quantitative DMPK & Machine Learning Intern",
+   "location": "Boston, MA",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://takeda.wd502.myworkdayjobs.com/external/job/Boston-MA/XMLNAME-2027-Summer-Internship-Program--Quantitative-DMPK---Machine-Learning-Intern_R0195250",
+   "posted_utc": "2026-12-01T13:40Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-01T19:40Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-01T19:45Z",
+   "due_hour_utc": "2026-12-01T20:00Z",
+   "due_half_hour_utc": "2026-12-01T20:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-01T20:00Z"
+  },
   {
    "company": "Rodriguez Services",
    "title": "Full-Stack Software Engineer Intern",
