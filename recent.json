@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-01T01:00:14Z",
+ "generated_utc": "2026-12-01T01:10:23Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-01T00:55:19Z",
-  "elapsed_s": 295.7,
-  "new_count": 3,
-  "errors": 68,
+  "run_utc": "2026-12-01T01:05:30Z",
+  "elapsed_s": 292.8,
+  "new_count": 0,
+  "errors": 69,
   "blocked_families": [],
   "skipped_out_of_time": 0,
-  "direct_boards_ok": 2800,
-  "direct_boards_errors": 68,
+  "direct_boards_ok": 2799,
+  "direct_boards_errors": 69,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "Arm",
@@ -52,7 +52,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 865,
+   "postings": 867,
    "err": ""
   },
   {
@@ -94,7 +94,7 @@
    "company": "NVIDIA",
    "ats": "workday",
    "ok": true,
-   "postings": 250,
+   "postings": 270,
    "err": ""
   },
   {
@@ -150,7 +150,7 @@
    "company": "Cerebras",
    "ats": "ashby",
    "ok": true,
-   "postings": 132,
+   "postings": 131,
    "err": ""
   },
   {
@@ -241,7 +241,7 @@
    "company": "Ramp",
    "ats": "ashby",
    "ok": true,
-   "postings": 182,
+   "postings": 181,
    "err": ""
   },
   {
@@ -360,7 +360,7 @@
    "company": "Cohere",
    "ats": "ashby",
    "ok": true,
-   "postings": 117,
+   "postings": 118,
    "err": ""
   },
   {
@@ -570,7 +570,7 @@
    "company": "Roblox",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 260,
+   "postings": 259,
    "err": ""
   },
   {
@@ -633,7 +633,7 @@
    "company": "Varda",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 135,
+   "postings": 134,
    "err": ""
   },
   {
@@ -661,7 +661,7 @@
    "company": "Zipline",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 303,
+   "postings": 308,
    "err": ""
   },
   {
