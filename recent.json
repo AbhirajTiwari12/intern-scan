@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-01T12:55:27Z",
+ "generated_utc": "2026-12-01T13:05:52Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-01T12:50:31Z",
-  "elapsed_s": 295.5,
+  "run_utc": "2026-12-01T13:00:46Z",
+  "elapsed_s": 305.6,
   "new_count": 0,
-  "errors": 69,
+  "errors": 71,
   "blocked_families": [],
-  "skipped_out_of_time": 0,
-  "direct_boards_ok": 2799,
-  "direct_boards_errors": 69,
+  "skipped_out_of_time": 176,
+  "direct_boards_ok": 2621,
+  "direct_boards_errors": 71,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "Arm",
@@ -95,7 +95,7 @@
    "company": "NVIDIA",
    "ats": "workday",
    "ok": true,
-   "postings": 288,
+   "postings": 287,
    "err": ""
   },
   {
@@ -137,7 +137,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2595,
+   "postings": 2594,
    "err": ""
   },
   {
@@ -151,7 +151,7 @@
    "company": "Cerebras",
    "ats": "ashby",
    "ok": true,
-   "postings": 107,
+   "postings": 105,
    "err": ""
   },
   {
