@@ -1,55 +1,8 @@
 {
- "run_utc": "2026-12-01T17:57:43Z",
- "elapsed_s": 308.3,
- "new_count": 2,
- "new": [
-  {
-   "company": "Ryder System",
-   "title": "Industrial Engineering Intern - Ryder Last Mile (summer 2027)",
-   "location": "USA - Columbus OH 43207",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://ryder.wd5.myworkdayjobs.com/RyderCareers/job/USA---Columbus-OH-43207/Engineering-Specialist---Ryder-Last-MIle_R190625",
-   "posted_utc": "2026-12-01T11:57Z",
-   "posted_hours_ago": 6.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-01T17:57Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "Dover",
-   "title": "Engineering Intern, New Product Development",
-   "location": "2 Locations",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://dover.wd103.myworkdayjobs.com/Dover/job/Conyers-Georgia-USA/Engineering-Intern--New-Product-Development_JR102721-1",
-   "posted_utc": "2026-12-01T11:57Z",
-   "posted_hours_ago": 6.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-01T17:57Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-01T18:07:56Z",
+ "elapsed_s": 307.5,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -97,13 +50,13 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 504,
-   "items": 37683,
-   "errors": 15
+   "ok": 503,
+   "items": 34426,
+   "errors": 16
   },
   "direct:ashby": {
    "ok": 390,
-   "items": 16977,
+   "items": 16974,
    "errors": 14
   },
   "direct:apple": {
@@ -117,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 802,
-   "items": 22027,
-   "errors": 23
+   "ok": 849,
+   "items": 22737,
+   "errors": 24
   },
   "direct:google": {
    "ok": 1,
@@ -137,9 +90,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 138,
-   "items": 7065,
-   "errors": 4
+   "ok": 129,
+   "items": 6668,
+   "errors": 13
   },
   "direct:workable": {
    "ok": 80,
@@ -148,7 +101,7 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 487,
+   "items": 486,
    "errors": 0
   },
   "direct:rippling": {
@@ -163,7 +116,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4544,
+   "items": 4545,
    "errors": 0
   },
   "direct:avature": {
@@ -173,7 +126,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4372,
+   "items": 4373,
    "errors": 0
   },
   "direct:tiktok": {
@@ -208,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 66,
+ "errors": 77,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 248,
+ "skipped_out_of_time": 200,
  "family_seconds": {
-  "workday": 1793,
-  "lever": 320,
-  "oracle": 137,
-  "greenhouse": 107,
-  "ashby": 84,
-  "successfactors": 69,
-  "icims": 47,
-  "jibe": 45,
-  "smartrecruiters": 32,
-  "eightfold": 31,
-  "bamboohr": 23,
+  "workday": 1800,
+  "lever": 560,
+  "oracle": 145,
+  "greenhouse": 112,
+  "ashby": 57,
+  "jibe": 43,
+  "icims": 42,
+  "successfactors": 41,
+  "eightfold": 35,
+  "smartrecruiters": 30,
+  "bamboohr": 22,
   "avature": 18,
-  "rippling": 15,
-  "workable": 15,
+  "rippling": 14,
+  "workable": 12,
   "tiktok": 5,
   "google": 4,
+  "talentbrew": 2,
   "deshaw": 2,
-  "amazon": 2,
-  "recruitee": 2,
-  "talentbrew": 1,
   "ibm": 1,
+  "recruitee": 1,
+  "amazon": 1,
   "apple": 1
  }
 }

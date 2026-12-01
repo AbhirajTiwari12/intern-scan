@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-01T18:02:52Z",
+ "generated_utc": "2026-12-01T18:13:04Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-01T17:57:43Z",
-  "elapsed_s": 308.3,
-  "new_count": 2,
-  "errors": 66,
+  "run_utc": "2026-12-01T18:07:56Z",
+  "elapsed_s": 307.5,
+  "new_count": 0,
+  "errors": 77,
   "blocked_families": [],
-  "skipped_out_of_time": 248,
-  "direct_boards_ok": 2554,
-  "direct_boards_errors": 66,
+  "skipped_out_of_time": 200,
+  "direct_boards_ok": 2591,
+  "direct_boards_errors": 77,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "Anduril",
@@ -18,6 +18,7 @@
    "Cursor",
    "Google DeepMind",
    "Groq",
+   "SpaceX",
    "xAI"
   ]
  },
@@ -109,9 +110,9 @@
   {
    "company": "SpaceX",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 3261,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"spacex\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Stripe",
@@ -292,7 +293,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 195,
+   "postings": 194,
    "err": ""
   },
   {
@@ -341,7 +342,7 @@
    "company": "Boston Dynamics",
    "ats": "workday",
    "ok": true,
-   "postings": 58,
+   "postings": 59,
    "err": ""
   },
   {
@@ -691,7 +692,7 @@
    "company": "Qualcomm",
    "ats": "eightfold",
    "ok": true,
-   "postings": 61,
+   "postings": 60,
    "err": ""
   },
   {
