@@ -1,8 +1,55 @@
 {
- "run_utc": "2026-12-01T05:00:21Z",
- "elapsed_s": 305.7,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-01T05:10:34Z",
+ "elapsed_s": 291.5,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "Navy Federal",
+   "title": "Summer Associate Internship (Product Strategist - Student Loans)",
+   "location": "Vienna, VA, United States",
+   "tier": "G4",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32361",
+   "posted_utc": "2026-09-09T12:00Z",
+   "posted_hours_ago": 1985.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-01T05:10Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": true
+  },
+  {
+   "company": "Northwell Health",
+   "title": "Strategic Planning and Analytics Intern",
+   "location": "Lake Success, Nassau, United States",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/201092",
+   "posted_utc": "2026-12-01T12:00Z",
+   "posted_hours_ago": -6.8,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-01T05:10Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -21,7 +68,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 359,
+   "items": 356,
    "errors": 0
   },
   "swejoblists": {
@@ -50,13 +97,13 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 505,
-   "items": 40265,
-   "errors": 14
+   "ok": 504,
+   "items": 37048,
+   "errors": 15
   },
   "direct:ashby": {
    "ok": 390,
-   "items": 16951,
+   "items": 16952,
    "errors": 14
   },
   "direct:apple": {
@@ -70,9 +117,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 999,
-   "items": 24656,
-   "errors": 30
+   "ok": 1044,
+   "items": 25298,
+   "errors": 29
   },
   "direct:google": {
    "ok": 1,
@@ -81,7 +128,7 @@
   },
   "direct:icims": {
    "ok": 167,
-   "items": 1241,
+   "items": 1242,
    "errors": 2
   },
   "direct:jibe": {
@@ -90,9 +137,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 138,
-   "items": 6409,
-   "errors": 4
+   "ok": 140,
+   "items": 7241,
+   "errors": 2
   },
   "direct:workable": {
    "ok": 80,
@@ -100,13 +147,13 @@
    "errors": 4
   },
   "direct:eightfold": {
-   "ok": 9,
-   "items": 474,
-   "errors": 1
+   "ok": 10,
+   "items": 484,
+   "errors": 0
   },
   "direct:rippling": {
    "ok": 62,
-   "items": 2012,
+   "items": 2013,
    "errors": 3
   },
   "direct:amazon": {
@@ -126,7 +173,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4380,
+   "items": 4374,
    "errors": 0
   },
   "direct:tiktok": {
@@ -141,7 +188,7 @@
   },
   "direct:successfactors": {
    "ok": 59,
-   "items": 1157,
+   "items": 1148,
    "errors": 1
   },
   "direct:ibm": {
@@ -161,32 +208,32 @@
   }
  },
  "blocked_families": [],
- "errors": 73,
+ "errors": 70,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 44,
+ "skipped_out_of_time": 0,
  "family_seconds": {
-  "workday": 1804,
-  "lever": 380,
-  "oracle": 156,
-  "icims": 67,
-  "greenhouse": 56,
-  "ashby": 54,
-  "jibe": 49,
-  "successfactors": 47,
-  "smartrecruiters": 31,
-  "eightfold": 30,
-  "bamboohr": 24,
-  "avature": 18,
-  "workable": 15,
+  "workday": 1686,
+  "lever": 191,
+  "oracle": 133,
+  "greenhouse": 85,
+  "successfactors": 45,
+  "ashby": 43,
+  "icims": 40,
+  "jibe": 38,
+  "smartrecruiters": 23,
+  "eightfold": 21,
+  "bamboohr": 18,
+  "avature": 16,
   "rippling": 11,
-  "tiktok": 6,
+  "workable": 11,
+  "tiktok": 4,
   "google": 3,
   "deshaw": 2,
-  "amazon": 1,
   "ibm": 1,
   "recruitee": 1,
-  "apple": 1,
-  "talentbrew": 1
+  "amazon": 1,
+  "talentbrew": 1,
+  "apple": 1
  }
 }
