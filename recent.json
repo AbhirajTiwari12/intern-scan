@@ -1,23 +1,24 @@
 {
- "generated_utc": "2026-12-01T18:33:39Z",
+ "generated_utc": "2026-12-01T18:43:53Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-01T18:28:34Z",
-  "elapsed_s": 305.4,
-  "new_count": 3,
-  "errors": 144,
+  "run_utc": "2026-12-01T18:38:45Z",
+  "elapsed_s": 308.0,
+  "new_count": 2,
+  "errors": 70,
   "blocked_families": [],
-  "skipped_out_of_time": 143,
-  "direct_boards_ok": 2581,
-  "direct_boards_errors": 144,
+  "skipped_out_of_time": 120,
+  "direct_boards_ok": 2678,
+  "direct_boards_errors": 70,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
+   "Anduril",
    "Arm",
    "Cursor",
    "Google DeepMind",
    "Groq",
-   "Hugging Face",
+   "SpaceX",
    "xAI"
   ]
  },
@@ -109,9 +110,9 @@
   {
    "company": "SpaceX",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 3258,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"spacex\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Stripe",
@@ -137,9 +138,9 @@
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 2629,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"andurilindustries\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Applied Intuition",
@@ -173,7 +174,7 @@
    "company": "DRW",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 147,
+   "postings": 146,
    "err": ""
   },
   {
@@ -271,7 +272,7 @@
    "company": "Waymo",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 353,
+   "postings": 354,
    "err": ""
   },
   {
@@ -445,9 +446,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": false,
+   "ok": true,
    "postings": 2,
-   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Intrinsic",
@@ -736,8 +737,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 425,
+ "count": 427,
  "items": [
+  {
+   "company": "LLNL",
+   "title": "Atmospheric, Earth, & Energy Graduate Intern - Summer 2027",
+   "location": "Livermore, CA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/sr-llnl-3743990017161647?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-01T18:38Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-01T18:43Z",
+   "due_hour_utc": "2026-12-01T19:00Z",
+   "due_half_hour_utc": "2026-12-01T19:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-01T19:00Z"
+  },
+  {
+   "company": "Gordon Food Service",
+   "title": "Network Administrator Associate Internship",
+   "location": "2 Locations",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://gfs.wd5.myworkdayjobs.com/usjobs-gen-gfs/job/Wyoming-Michigan/Network-Administrator-Associate-Internship_R-60406",
+   "posted_utc": "2026-12-01T12:38Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-01T18:38Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-01T18:43Z",
+   "due_hour_utc": "2026-12-01T19:00Z",
+   "due_half_hour_utc": "2026-12-01T19:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-01T19:00Z"
+  },
   {
    "company": "Intel",
    "title": "Product Development Engineering Graduate Intern",
