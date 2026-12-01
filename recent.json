@@ -1,20 +1,19 @@
 {
- "generated_utc": "2026-12-01T23:20:13Z",
+ "generated_utc": "2026-12-01T23:30:26Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-01T23:15:09Z",
-  "elapsed_s": 303.1,
-  "new_count": 0,
-  "errors": 153,
+  "run_utc": "2026-12-01T23:25:22Z",
+  "elapsed_s": 304.2,
+  "new_count": 4,
+  "errors": 132,
   "blocked_families": [],
-  "skipped_out_of_time": 960,
-  "direct_boards_ok": 1755,
-  "direct_boards_errors": 153,
+  "skipped_out_of_time": 976,
+  "direct_boards_ok": 1760,
+  "direct_boards_errors": 132,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
-   "Anduril",
    "Arm",
    "Boston Dynamics",
    "Cursor",
@@ -22,6 +21,7 @@
    "Google DeepMind",
    "Groq",
    "NVIDIA",
+   "SpaceX",
    "xAI"
   ]
  },
@@ -113,15 +113,15 @@
   {
    "company": "SpaceX",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 3258,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"spacex\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 763,
+   "postings": 764,
    "err": ""
   },
   {
@@ -141,9 +141,9 @@
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 2628,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"andurilindustries\"}: TimeoutError The read operation timed out"
+   "err": ""
   },
   {
    "company": "Applied Intuition",
@@ -275,7 +275,7 @@
    "company": "Waymo",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 354,
+   "postings": 353,
    "err": ""
   },
   {
@@ -325,7 +325,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -604,7 +604,7 @@
    "company": "Skydio",
    "ats": "ashby",
    "ok": true,
-   "postings": 187,
+   "postings": 188,
    "err": ""
   },
   {
@@ -674,7 +674,7 @@
    "company": "Zoox",
    "ats": "lever",
    "ok": true,
-   "postings": 243,
+   "postings": 244,
    "err": ""
   },
   {
@@ -15821,8 +15821,128 @@
    "fast": false
   }
  ],
- "backfill_count": 410,
+ "backfill_count": 414,
  "backfill": [
+  {
+   "company": "Shield AI",
+   "title": "2027 Summer Intern - Hardware Test, Mechanical Engineering - 6426",
+   "location": "Seattle, WA, US",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://jobs.ashbyhq.com/shield/ae99a34d-b5cc-44de-88ce-2aebe6874d0b",
+   "posted_utc": "2026-10-13T21:22Z",
+   "posted_hours_ago": 1178.0,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-01T23:25Z",
+   "terms": [],
+   "source": [
+    "direct:ashby"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-01T23:30Z",
+   "due_hour_utc": "2026-12-02T00:00Z",
+   "due_half_hour_utc": "2026-12-01T23:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-01T23:30Z"
+  },
+  {
+   "company": "Shield AI",
+   "title": "2027 Summer Intern - Hardware Test, Software Engineering #6342",
+   "location": "Seattle, WA, US",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://jobs.ashbyhq.com/shield/35c4e10c-ec77-46dd-b587-e847c9618a29",
+   "posted_utc": "2026-11-06T17:47Z",
+   "posted_hours_ago": 605.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-01T23:25Z",
+   "terms": [],
+   "source": [
+    "direct:ashby"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-01T23:30Z",
+   "due_hour_utc": "2026-12-02T00:00Z",
+   "due_half_hour_utc": "2026-12-01T23:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-01T23:30Z"
+  },
+  {
+   "company": "Shield",
+   "title": "2027 Summer Intern - Hardware Test, Mechanical Engineering - 6426",
+   "location": "Seattle, WA, US",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.ashbyhq.com/shield/ae99a34d-b5cc-44de-88ce-2aebe6874d0b",
+   "posted_utc": "2026-10-13T21:22Z",
+   "posted_hours_ago": 1178.0,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-01T23:25Z",
+   "terms": [],
+   "source": [
+    "direct:ashby"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-01T23:30Z",
+   "due_hour_utc": "2026-12-02T00:00Z",
+   "due_half_hour_utc": "2026-12-01T23:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-02T00:00Z"
+  },
+  {
+   "company": "Shield",
+   "title": "2027 Summer Intern - Hardware Test, Software Engineering #6342",
+   "location": "Seattle, WA, US",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.ashbyhq.com/shield/35c4e10c-ec77-46dd-b587-e847c9618a29",
+   "posted_utc": "2026-11-06T17:47Z",
+   "posted_hours_ago": 605.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-01T23:25Z",
+   "terms": [],
+   "source": [
+    "direct:ashby"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-01T23:30Z",
+   "due_hour_utc": "2026-12-02T00:00Z",
+   "due_half_hour_utc": "2026-12-01T23:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-02T00:00Z"
+  },
   {
    "company": "Atom Computing",
    "title": "Research Intern",
