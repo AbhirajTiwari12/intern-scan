@@ -1,18 +1,19 @@
 {
- "generated_utc": "2026-12-01T21:27:34Z",
+ "generated_utc": "2026-12-01T21:37:52Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-01T21:22:29Z",
-  "elapsed_s": 304.7,
-  "new_count": 7,
-  "errors": 68,
+  "run_utc": "2026-12-01T21:32:45Z",
+  "elapsed_s": 307.4,
+  "new_count": 1,
+  "errors": 72,
   "blocked_families": [],
-  "skipped_out_of_time": 187,
-  "direct_boards_ok": 2613,
-  "direct_boards_errors": 68,
+  "skipped_out_of_time": 244,
+  "direct_boards_ok": 2552,
+  "direct_boards_errors": 72,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
+   "Anduril",
    "Arm",
    "Cursor",
    "Google DeepMind",
@@ -53,7 +54,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 866,
+   "postings": 867,
    "err": ""
   },
   {
@@ -136,9 +137,9 @@
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 2635,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"andurilindustries\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Applied Intuition",
@@ -424,7 +425,7 @@
    "company": "Harvey",
    "ats": "ashby",
    "ok": true,
-   "postings": 380,
+   "postings": 378,
    "err": ""
   },
   {
@@ -735,8 +736,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 478,
+ "count": 479,
  "items": [
+  {
+   "company": "Crane Co.",
+   "title": "Engineering Intern - Part Time-2",
+   "location": "Bolingbrook, Illinois",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-cranecompany-careers-JR103016?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-01T21:32Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-01T21:37Z",
+   "due_hour_utc": "2026-12-01T22:00Z",
+   "due_half_hour_utc": "2026-12-01T22:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-01T22:00Z"
+  },
   {
    "company": "Formlabs",
    "title": "Business Systems Engineer Intern (Summer 2027)",
