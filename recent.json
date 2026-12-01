@@ -1,18 +1,19 @@
 {
- "generated_utc": "2026-12-01T15:29:26Z",
+ "generated_utc": "2026-12-01T15:39:42Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-01T15:24:21Z",
-  "elapsed_s": 305.2,
+  "run_utc": "2026-12-01T15:34:34Z",
+  "elapsed_s": 307.9,
   "new_count": 3,
   "errors": 72,
   "blocked_families": [],
-  "skipped_out_of_time": 16,
-  "direct_boards_ok": 2780,
+  "skipped_out_of_time": 48,
+  "direct_boards_ok": 2748,
   "direct_boards_errors": 72,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
+   "Anduril",
    "Arm",
    "Cursor",
    "Google DeepMind",
@@ -136,9 +137,9 @@
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 2597,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"andurilindustries\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Applied Intuition",
@@ -676,7 +677,7 @@
    "company": "ASML",
    "ats": "workday",
    "ok": true,
-   "postings": 233,
+   "postings": 231,
    "err": ""
   },
   {
@@ -735,8 +736,100 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 398,
+ "count": 401,
  "items": [
+  {
+   "company": "Curtiss-Wright",
+   "title": "Systems Engineering Intern",
+   "location": "ID-Idaho Falls",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-curtisswright-cw-external-career-site-JR13571?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-01T15:34Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-01T15:39Z",
+   "due_hour_utc": "2026-12-01T16:00Z",
+   "due_half_hour_utc": "2026-12-01T16:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-01T16:00Z"
+  },
+  {
+   "company": "West Bend Insurance",
+   "title": "IT Intern - IT Software Engineer",
+   "location": "Madison, WI; West Bend, WI",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://careers-thesilverlining.icims.com/jobs/3752/job?mobile=true&needsRedirect=false",
+   "posted_utc": "2026-12-01T00:00Z",
+   "posted_hours_ago": 15.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-01T15:34Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-01T15:39Z",
+   "due_hour_utc": "2026-12-01T16:00Z",
+   "due_half_hour_utc": "2026-12-01T16:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-01T16:00Z"
+  },
+  {
+   "company": "Plains All American Pipeline",
+   "title": "Mechanical Engineering Intern",
+   "location": "Sherwood Park, AB",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://plains.wd1.myworkdayjobs.com/plains/job/Sherwood-Park-AB/Mechanical-Engineering-Intern_R0015319-1",
+   "posted_utc": "2026-12-01T09:34Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-01T15:34Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-01T15:39Z",
+   "due_hour_utc": "2026-12-01T16:00Z",
+   "due_half_hour_utc": "2026-12-01T16:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-01T16:00Z"
+  },
   {
    "company": "Eversource Energy",
    "title": "2027 Summer Intern, IT Security - Artificial Intelligence",
