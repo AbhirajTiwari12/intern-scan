@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-01T19:55:29Z",
+ "generated_utc": "2026-12-01T20:05:40Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-01T19:50:25Z",
-  "elapsed_s": 304.2,
-  "new_count": 1,
-  "errors": 82,
+  "run_utc": "2026-12-01T20:00:41Z",
+  "elapsed_s": 298.7,
+  "new_count": 4,
+  "errors": 72,
   "blocked_families": [],
-  "skipped_out_of_time": 100,
-  "direct_boards_ok": 2686,
-  "direct_boards_errors": 82,
+  "skipped_out_of_time": 0,
+  "direct_boards_ok": 2796,
+  "direct_boards_errors": 72,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "Anduril",
@@ -18,7 +18,6 @@
    "Cursor",
    "Google DeepMind",
    "Groq",
-   "Zoox",
    "xAI"
   ]
  },
@@ -76,7 +75,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 885,
+   "postings": 886,
    "err": ""
   },
   {
@@ -111,7 +110,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3258,
+   "postings": 3256,
    "err": ""
   },
   {
@@ -272,7 +271,7 @@
    "company": "Waymo",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 354,
+   "postings": 355,
    "err": ""
   },
   {
@@ -293,7 +292,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 194,
+   "postings": 192,
    "err": ""
   },
   {
@@ -349,7 +348,7 @@
    "company": "Brex",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 265,
+   "postings": 260,
    "err": ""
   },
   {
@@ -664,15 +663,15 @@
    "company": "Zipline",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 309,
+   "postings": 308,
    "err": ""
   },
   {
    "company": "Zoox",
    "ats": "lever",
-   "ok": false,
+   "ok": true,
    "postings": 247,
-   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"zoox\"}: TimeoutError The read operation timed out"
+   "err": ""
   },
   {
    "company": "ASML",
@@ -706,7 +705,7 @@
    "company": "GM",
    "ats": "workday",
    "ok": true,
-   "postings": 113,
+   "postings": 112,
    "err": ""
   }
  ],
@@ -737,8 +736,129 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 447,
+ "count": 450,
  "items": [
+  {
+   "company": "TikTok",
+   "title": "Machine Learning Engineer Intern (TikTok-Data-Search-Local Service) - 2027 Summer",
+   "location": "San Jose, California, United States of America",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://lifeattiktok.com/search/7668379675467761925",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-01T20:00Z",
+   "terms": [],
+   "source": [
+    "direct:tiktok"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-01T20:05Z",
+   "due_hour_utc": "2026-12-01T21:00Z",
+   "due_half_hour_utc": "2026-12-01T20:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-01T20:30Z"
+  },
+  {
+   "company": "Toyota",
+   "title": "Seedling Foundry Intern, Human-Scale Mobility",
+   "location": "Los Altos, CA",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://jobs.lever.co/tri/ffaf099f-9456-44bb-aa0a-bbacc003e704",
+   "posted_utc": "2026-12-01T19:58Z",
+   "posted_hours_ago": 0.0,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-01T20:00Z",
+   "terms": [],
+   "source": [
+    "direct:lever"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-01T20:05Z",
+   "due_hour_utc": "2026-12-01T21:00Z",
+   "due_half_hour_utc": "2026-12-01T20:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-01T21:00Z"
+  },
+  {
+   "company": "Moloco",
+   "title": "Software Engineer Intern (2027 Summer U.S.)",
+   "location": "Menlo Park, California, United...",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/greenhouse-moloco-8220100003?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-01T20:00Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-01T20:05Z",
+   "due_hour_utc": "2026-12-01T21:00Z",
+   "due_half_hour_utc": "2026-12-01T20:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-01T21:00Z"
+  },
+  {
+   "company": "Moloco",
+   "title": "Machine Learning Engineer Intern (2027 Summer U.S.)",
+   "location": "Menlo Park, California, United...",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/greenhouse-moloco-8220103003?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-01T20:00Z",
+   "terms": [],
+   "source": [
+    "zapply",
+    "zapply-ml"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-01T20:05Z",
+   "due_hour_utc": "2026-12-01T21:00Z",
+   "due_half_hour_utc": "2026-12-01T20:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-01T21:00Z"
+  },
   {
    "company": "Sherwin-Williams",
    "title": "R&D GSC Architectural Paint Lab Internship- Brecksville, OH",
@@ -14190,36 +14310,6 @@
    "send_slot_utc": "2026-11-29T01:00Z",
    "critical": false,
    "section": "1",
-   "fast": false
-  },
-  {
-   "company": "BetaNXT",
-   "title": "Intern - Cloud &Technology Infrastructure",
-   "location": "Cary, NC",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=21b5e71b-5e64-4d33-b8de-26ea145e664a&jobId=624270",
-   "posted_utc": "2026-11-28T19:53Z",
-   "posted_hours_ago": 0.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-11-28T19:53Z",
-   "terms": [],
-   "source": [
-    "speedyapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "published_utc": "2026-11-28T19:58Z",
-   "due_hour_utc": "2026-11-28T20:00Z",
-   "due_half_hour_utc": "2026-11-28T20:00Z",
-   "send_slot_utc": "2026-11-28T20:00Z",
-   "critical": false,
-   "section": "3",
    "fast": false
   }
  ],
