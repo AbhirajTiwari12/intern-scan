@@ -1,12 +1,38 @@
 {
- "run_utc": "2026-12-01T10:58:20Z",
- "elapsed_s": 299.4,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-01T11:08:32Z",
+ "elapsed_s": 295.0,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "ByteDance",
+   "title": "Software Engineer Graduate Intern",
+   "location": "San Jose, CA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://jobs.bytedance.com/en/position/7714218114375764277/detail",
+   "posted_utc": "2026-12-01T10:25Z",
+   "posted_hours_ago": 0.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-01T11:08Z",
+   "terms": [
+    "Fall 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 17728,
+   "items": 17732,
    "errors": 0
   },
   "zapply": {
@@ -51,12 +77,12 @@
   },
   "direct:greenhouse": {
    "ok": 505,
-   "items": 40296,
+   "items": 40294,
    "errors": 14
   },
   "direct:ashby": {
    "ok": 390,
-   "items": 16963,
+   "items": 16962,
    "errors": 14
   },
   "direct:apple": {
@@ -70,9 +96,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 1044,
-   "items": 25371,
-   "errors": 29
+   "ok": 1043,
+   "items": 25370,
+   "errors": 30
   },
   "direct:google": {
    "ok": 1,
@@ -116,7 +142,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4540,
+   "items": 4541,
    "errors": 0
   },
   "direct:avature": {
@@ -126,7 +152,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4372,
+   "items": 4373,
    "errors": 0
   },
   "direct:tiktok": {
@@ -161,32 +187,32 @@
   }
  },
  "blocked_families": [],
- "errors": 69,
+ "errors": 70,
  "baseline_sources": [],
  "baseline_boards": 0,
  "skipped_out_of_time": 0,
  "family_seconds": {
-  "workday": 1752,
-  "lever": 179,
-  "oracle": 129,
-  "greenhouse": 67,
-  "ashby": 55,
-  "successfactors": 47,
-  "icims": 41,
+  "workday": 1731,
+  "lever": 311,
+  "oracle": 127,
+  "greenhouse": 64,
+  "eightfold": 50,
+  "successfactors": 46,
+  "ashby": 45,
+  "icims": 40,
   "jibe": 39,
-  "eightfold": 38,
-  "smartrecruiters": 23,
-  "bamboohr": 18,
+  "smartrecruiters": 24,
+  "bamboohr": 17,
   "avature": 16,
   "rippling": 12,
   "workable": 10,
-  "tiktok": 6,
+  "tiktok": 4,
   "google": 3,
-  "ibm": 2,
-  "recruitee": 1,
-  "deshaw": 1,
+  "deshaw": 2,
+  "talentbrew": 2,
   "amazon": 1,
-  "talentbrew": 1,
+  "ibm": 1,
+  "recruitee": 1,
   "apple": 1
  }
 }
