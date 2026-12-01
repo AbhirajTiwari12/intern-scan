@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-01T03:02:30Z",
+ "generated_utc": "2026-12-01T03:12:59Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-01T02:57:48Z",
-  "elapsed_s": 281.9,
-  "new_count": 0,
+  "run_utc": "2026-12-01T03:07:59Z",
+  "elapsed_s": 299.5,
+  "new_count": 1,
   "errors": 69,
   "blocked_families": [],
   "skipped_out_of_time": 0,
@@ -109,7 +109,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3185,
+   "postings": 3187,
    "err": ""
   },
   {
@@ -735,8 +735,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 280,
+ "count": 281,
  "items": [
+  {
+   "company": "Rocket Lab",
+   "title": "Composite Apprentice",
+   "location": "Auckland, NZ",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7900063003",
+   "posted_utc": "2026-12-01T03:05Z",
+   "posted_hours_ago": 0.0,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-01T03:07Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "us_person",
+   "eligibility_note": "ding the International Traffic in Arms Regulations (ITAR), Rocket Lab Employees must be a U.S. citizen, lawful U.S. permanent resident (i.e., current Green Card holder), or lawfully admitted i",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-01T03:12Z",
+   "due_hour_utc": "2026-12-01T04:00Z",
+   "due_half_hour_utc": "2026-12-01T03:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-01T03:30Z"
+  },
   {
    "company": "ByteDance",
    "title": "Software Engineer - Intern (CIS) - 2027 Start",
