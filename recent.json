@@ -1,21 +1,20 @@
 {
- "generated_utc": "2026-12-01T23:30:26Z",
+ "generated_utc": "2026-12-01T23:40:45Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-01T23:25:22Z",
-  "elapsed_s": 304.2,
-  "new_count": 4,
-  "errors": 132,
+  "run_utc": "2026-12-01T23:35:39Z",
+  "elapsed_s": 305.6,
+  "new_count": 8,
+  "errors": 121,
   "blocked_families": [],
-  "skipped_out_of_time": 976,
-  "direct_boards_ok": 1760,
-  "direct_boards_errors": 132,
+  "skipped_out_of_time": 978,
+  "direct_boards_ok": 1769,
+  "direct_boards_errors": 121,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -344,9 +343,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 58,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -604,7 +603,7 @@
    "company": "Skydio",
    "ats": "ashby",
    "ok": true,
-   "postings": 188,
+   "postings": 187,
    "err": ""
   },
   {
@@ -740,8 +739,264 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 500,
+ "count": 508,
  "items": [
+  {
+   "company": "ASML",
+   "title": "Virtual Training Simulation Engineering Intern - Virtual Training Development",
+   "location": "San Diego, CA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": true,
+   "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Virtual-Training-Development_J-00359208",
+   "posted_utc": "2026-12-01T00:00Z",
+   "posted_hours_ago": 23.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-01T23:35Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-01T23:40Z",
+   "due_hour_utc": "2026-12-02T00:00Z",
+   "due_half_hour_utc": "2026-12-02T00:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-02T00:00Z"
+  },
+  {
+   "company": "Garmin",
+   "title": "Technician Apprentice",
+   "location": "Olathe, KS",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://careers.garmin.com/jobs/23143?icims=1&lang=en-us",
+   "posted_utc": "2026-12-01T17:10Z",
+   "posted_hours_ago": 6.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-01T23:35Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-01T23:40Z",
+   "due_hour_utc": "2026-12-02T00:00Z",
+   "due_half_hour_utc": "2026-12-02T00:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-02T00:00Z"
+  },
+  {
+   "company": "By Light Professional IT Services",
+   "title": "AI Intern",
+   "location": "Orlando, FL",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs-vincir.icims.com/jobs/11365/job?mobile=true&needsRedirect=false",
+   "posted_utc": "2026-12-01T00:00Z",
+   "posted_hours_ago": 23.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-01T23:35Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-01T23:40Z",
+   "due_hour_utc": "2026-12-02T00:00Z",
+   "due_half_hour_utc": "2026-12-02T00:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-02T00:00Z"
+  },
+  {
+   "company": "Shamrock Foods Company",
+   "title": "Data Analytics Engineer Intern",
+   "location": "Phoenix, AZ",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=80459315-0532-4935-8ce0-7c056677e4ef",
+   "posted_utc": "2026-12-01T23:11Z",
+   "posted_hours_ago": 0.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-01T23:35Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-01T23:40Z",
+   "due_hour_utc": "2026-12-02T00:00Z",
+   "due_half_hour_utc": "2026-12-02T00:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-02T00:00Z"
+  },
+  {
+   "company": "Shamrock Foods Company",
+   "title": "Produce Analytics Intern",
+   "location": "Phoenix, AZ",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=478bcd6d-2767-41e9-8488-2169115664ea",
+   "posted_utc": "2026-12-01T23:11Z",
+   "posted_hours_ago": 0.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-01T23:35Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-01T23:40Z",
+   "due_hour_utc": "2026-12-02T00:00Z",
+   "due_half_hour_utc": "2026-12-02T00:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-02T00:00Z"
+  },
+  {
+   "company": "Waste Management",
+   "title": "Data Science Intern",
+   "location": "Franklin, TN",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356471",
+   "posted_utc": "2026-12-01T23:13Z",
+   "posted_hours_ago": 0.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-01T23:35Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-01T23:40Z",
+   "due_hour_utc": "2026-12-02T00:00Z",
+   "due_half_hour_utc": "2026-12-02T00:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-02T00:00Z"
+  },
+  {
+   "company": "Direct Agents",
+   "title": "AI Development Intern",
+   "location": "NYC",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://directagents.applytojob.com/apply/K9hKFnDITa/AI-Development-Intern",
+   "posted_utc": "2026-12-01T23:21Z",
+   "posted_hours_ago": 0.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-01T23:35Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-01T23:40Z",
+   "due_hour_utc": "2026-12-02T00:00Z",
+   "due_half_hour_utc": "2026-12-02T00:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-02T00:00Z"
+  },
+  {
+   "company": "W.W. Grainger",
+   "title": "Applied Machine Learning Intern - Applied Machine Learning",
+   "location": "Chicago, IL",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.grainger.com/job/CHICAGO-GTG-Intern-Applied-Machine-Learning,-Summer-2027-IL-60661-4555/1454927600/?ats=successfactors",
+   "posted_utc": "2026-12-01T23:24Z",
+   "posted_hours_ago": 0.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-01T23:35Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-01T23:40Z",
+   "due_hour_utc": "2026-12-02T00:00Z",
+   "due_half_hour_utc": "2026-12-02T00:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-02T00:00Z"
+  },
   {
    "company": "Lnw",
    "title": "Intern Software Engineering",
