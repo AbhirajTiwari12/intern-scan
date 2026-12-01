@@ -1,12 +1,38 @@
 {
- "run_utc": "2026-12-01T03:28:25Z",
- "elapsed_s": 282.9,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-01T03:38:36Z",
+ "elapsed_s": 278.6,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Meta",
+   "title": "Research Scientist Intern - Multimodal Agentic Post-Training",
+   "location": "Menlo Park, CA; NYC",
+   "tier": "A-",
+   "group": "top",
+   "crucial": true,
+   "group_label": "Top tier (B+ or above)",
+   "pursuing": false,
+   "url": "https://www.metacareers.com/jobs/4748097332169551",
+   "posted_utc": "2026-12-01T03:00Z",
+   "posted_hours_ago": 0.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-01T03:38Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 17720,
+   "items": 17723,
    "errors": 0
   },
   "zapply": {
@@ -21,7 +47,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 358,
+   "items": 353,
    "errors": 0
   },
   "swejoblists": {
@@ -50,13 +76,13 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 503,
-   "items": 34439,
-   "errors": 16
+   "ok": 505,
+   "items": 40247,
+   "errors": 14
   },
   "direct:ashby": {
    "ok": 390,
-   "items": 16953,
+   "items": 16952,
    "errors": 14
   },
   "direct:apple": {
@@ -71,7 +97,7 @@
   },
   "direct:workday": {
    "ok": 1044,
-   "items": 25432,
+   "items": 25414,
    "errors": 29
   },
   "direct:google": {
@@ -90,9 +116,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 140,
-   "items": 7241,
-   "errors": 2
+   "ok": 138,
+   "items": 7168,
+   "errors": 4
   },
   "direct:workable": {
    "ok": 80,
@@ -100,9 +126,9 @@
    "errors": 4
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 484,
-   "errors": 0
+   "ok": 9,
+   "items": 429,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 62,
@@ -161,32 +187,32 @@
   }
  },
  "blocked_families": [],
- "errors": 71,
+ "errors": 72,
  "baseline_sources": [],
  "baseline_boards": 0,
  "skipped_out_of_time": 0,
  "family_seconds": {
-  "workday": 1643,
-  "lever": 146,
-  "oracle": 128,
-  "greenhouse": 92,
-  "ashby": 43,
-  "successfactors": 39,
-  "jibe": 35,
-  "icims": 34,
-  "eightfold": 29,
-  "smartrecruiters": 22,
-  "bamboohr": 14,
-  "avature": 14,
-  "rippling": 11,
-  "workable": 9,
-  "tiktok": 7,
-  "google": 3,
+  "workday": 1614,
+  "lever": 241,
+  "oracle": 132,
+  "ashby": 62,
+  "greenhouse": 52,
+  "eightfold": 45,
+  "icims": 40,
+  "successfactors": 30,
+  "jibe": 28,
+  "smartrecruiters": 25,
+  "bamboohr": 16,
+  "rippling": 13,
+  "avature": 13,
+  "workable": 8,
+  "tiktok": 5,
+  "google": 4,
   "deshaw": 2,
-  "talentbrew": 1,
+  "talentbrew": 2,
+  "amazon": 2,
   "ibm": 1,
-  "amazon": 1,
-  "recruitee": 1,
-  "apple": 1
+  "apple": 1,
+  "recruitee": 1
  }
 }
