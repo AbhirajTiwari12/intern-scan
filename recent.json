@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-01T13:26:34Z",
+ "generated_utc": "2026-12-01T13:36:47Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-01T13:21:29Z",
-  "elapsed_s": 304.7,
-  "new_count": 0,
-  "errors": 74,
+  "run_utc": "2026-12-01T13:31:39Z",
+  "elapsed_s": 308.5,
+  "new_count": 1,
+  "errors": 72,
   "blocked_families": [],
-  "skipped_out_of_time": 0,
-  "direct_boards_ok": 2794,
-  "direct_boards_errors": 74,
+  "skipped_out_of_time": 25,
+  "direct_boards_ok": 2771,
+  "direct_boards_errors": 72,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "Arm",
@@ -74,7 +74,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 881,
+   "postings": 883,
    "err": ""
   },
   {
@@ -291,7 +291,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 191,
+   "postings": 192,
    "err": ""
   },
   {
@@ -735,8 +735,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 375,
+ "count": 376,
  "items": [
+  {
+   "company": "Havas",
+   "title": "Data Intern",
+   "location": "Lima",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://wd3.myworkdaysite.com/recruiting/havas/GroupExternalCareerSite/job/Lima/Data-Intern_JR0102036-1",
+   "posted_utc": "2026-12-01T07:31Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-01T13:31Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-01T13:36Z",
+   "due_hour_utc": "2026-12-01T14:00Z",
+   "due_half_hour_utc": "2026-12-01T14:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-01T14:00Z"
+  },
   {
    "company": "State Street",
    "title": "Software Engineer Internship - Full-time (Jan - June 2027)",
