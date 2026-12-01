@@ -1,24 +1,23 @@
 {
- "generated_utc": "2026-12-01T18:23:15Z",
+ "generated_utc": "2026-12-01T18:33:39Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-01T18:18:11Z",
-  "elapsed_s": 304.5,
-  "new_count": 1,
-  "errors": 80,
+  "run_utc": "2026-12-01T18:28:34Z",
+  "elapsed_s": 305.4,
+  "new_count": 3,
+  "errors": 144,
   "blocked_families": [],
-  "skipped_out_of_time": 236,
-  "direct_boards_ok": 2552,
-  "direct_boards_errors": 80,
+  "skipped_out_of_time": 143,
+  "direct_boards_ok": 2581,
+  "direct_boards_errors": 144,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
-   "Anduril",
    "Arm",
    "Cursor",
    "Google DeepMind",
    "Groq",
-   "SpaceX",
+   "Hugging Face",
    "xAI"
   ]
  },
@@ -97,7 +96,7 @@
    "company": "NVIDIA",
    "ats": "workday",
    "ok": true,
-   "postings": 287,
+   "postings": 288,
    "err": ""
   },
   {
@@ -110,15 +109,15 @@
   {
    "company": "SpaceX",
    "ats": "greenhouse",
-   "ok": false,
-   "postings": 3261,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"spacex\"}: TimeoutError The read operation timed out"
+   "ok": true,
+   "postings": 3258,
+   "err": ""
   },
   {
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 764,
+   "postings": 765,
    "err": ""
   },
   {
@@ -138,9 +137,9 @@
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "ok": false,
-   "postings": 2598,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"andurilindustries\"}: TimeoutError The read operation timed out"
+   "ok": true,
+   "postings": 2629,
+   "err": ""
   },
   {
    "company": "Applied Intuition",
@@ -195,7 +194,7 @@
    "company": "Figma",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 138,
+   "postings": 137,
    "err": ""
   },
   {
@@ -446,9 +445,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": true,
+   "ok": false,
    "postings": 2,
-   "err": ""
+   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Intrinsic",
@@ -566,7 +565,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 737,
+   "postings": 739,
    "err": ""
   },
   {
@@ -650,7 +649,7 @@
    "company": "Vercel",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 86,
+   "postings": 85,
    "err": ""
   },
   {
@@ -678,7 +677,7 @@
    "company": "ASML",
    "ats": "workday",
    "ok": true,
-   "postings": 214,
+   "postings": 227,
    "err": ""
   },
   {
@@ -737,8 +736,98 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 422,
+ "count": 425,
  "items": [
+  {
+   "company": "Intel",
+   "title": "Product Development Engineering Graduate Intern",
+   "location": "US, Oregon, Hillsboro",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://intel.wd1.myworkdayjobs.com/external/job/US-Oregon-Hillsboro/Product-Development-Engineering-Graduate-Intern_JR0287238",
+   "posted_utc": "2026-12-01T12:28Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-01T18:28Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-01T18:33Z",
+   "due_hour_utc": "2026-12-01T19:00Z",
+   "due_half_hour_utc": "2026-12-01T19:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-01T19:00Z"
+  },
+  {
+   "company": "Boston Scientific",
+   "title": "Finance Co-op",
+   "location": "US",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://bostonscientific.eightfold.ai/careers/job/563602813830828",
+   "posted_utc": "2026-12-01T18:18Z",
+   "posted_hours_ago": 0.2,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-01T18:28Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-01T18:33Z",
+   "due_hour_utc": "2026-12-01T19:00Z",
+   "due_half_hour_utc": "2026-12-01T19:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-01T19:00Z"
+  },
+  {
+   "company": "OLG",
+   "title": "Data & Analytics Student",
+   "location": "2 Locations",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://olg.wd3.myworkdayjobs.com/Careers-Students/job/Toronto-Ontario-Canada/Data---Analytics-Student_R26_00739",
+   "posted_utc": "2026-12-01T12:28Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-01T18:28Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-01T18:33Z",
+   "due_hour_utc": "2026-12-01T19:00Z",
+   "due_half_hour_utc": "2026-12-01T19:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-01T19:00Z"
+  },
   {
    "company": "Haskell",
    "title": "Summer 2027 AE Resource Development Intern",
