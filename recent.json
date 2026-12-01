@@ -1,22 +1,23 @@
 {
- "generated_utc": "2026-12-01T04:24:33Z",
+ "generated_utc": "2026-12-01T04:34:25Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-01T04:19:32Z",
-  "elapsed_s": 300.9,
-  "new_count": 1,
-  "errors": 75,
+  "run_utc": "2026-12-01T04:29:45Z",
+  "elapsed_s": 279.9,
+  "new_count": 0,
+  "errors": 72,
   "blocked_families": [],
   "skipped_out_of_time": 0,
-  "direct_boards_ok": 2793,
-  "direct_boards_errors": 75,
+  "direct_boards_ok": 2796,
+  "direct_boards_errors": 72,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "Arm",
    "Cursor",
    "Google DeepMind",
    "Groq",
+   "Qualcomm",
    "xAI"
   ]
  },
@@ -109,7 +110,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3213,
+   "postings": 3215,
    "err": ""
   },
   {
@@ -137,7 +138,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2601,
+   "postings": 2602,
    "err": ""
   },
   {
@@ -689,9 +690,9 @@
   {
    "company": "Qualcomm",
    "ats": "eightfold",
-   "ok": true,
+   "ok": false,
    "postings": 61,
-   "err": ""
+   "err": "direct:eightfold {\"ats\": \"eightfold\", \"slug\": \"qualcomm\"}: HTTPError HTTP Error 429: TOO MANY REQUESTS"
   },
   {
    "company": "Reliable Robotics",
