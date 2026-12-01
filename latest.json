@@ -1,12 +1,38 @@
 {
- "run_utc": "2026-12-01T11:28:56Z",
- "elapsed_s": 307.7,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-01T11:39:08Z",
+ "elapsed_s": 291.6,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Microsoft",
+   "title": "UX Engineer Intern",
+   "location": "Redmond, WA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557078228",
+   "posted_utc": "2026-12-01T11:01Z",
+   "posted_hours_ago": 0.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-01T11:39Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 17732,
+   "items": 17737,
    "errors": 0
   },
   "zapply": {
@@ -70,9 +96,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 1013,
-   "items": 24829,
-   "errors": 30
+   "ok": 1044,
+   "items": 25314,
+   "errors": 29
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +116,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 140,
-   "items": 7239,
-   "errors": 2
+   "ok": 139,
+   "items": 6991,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 80,
@@ -164,29 +190,29 @@
  "errors": 70,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 30,
+ "skipped_out_of_time": 0,
  "family_seconds": {
-  "workday": 1797,
-  "oracle": 145,
-  "lever": 103,
-  "greenhouse": 89,
-  "ashby": 85,
-  "icims": 48,
-  "jibe": 46,
-  "successfactors": 46,
-  "smartrecruiters": 31,
-  "eightfold": 30,
-  "bamboohr": 22,
-  "avature": 17,
-  "rippling": 14,
-  "workable": 14,
-  "tiktok": 8,
+  "workday": 1607,
+  "lever": 305,
+  "oracle": 116,
+  "ashby": 51,
+  "greenhouse": 44,
+  "successfactors": 35,
+  "icims": 31,
+  "jibe": 27,
+  "eightfold": 24,
+  "smartrecruiters": 22,
+  "avature": 14,
+  "rippling": 13,
+  "bamboohr": 12,
+  "workable": 7,
+  "tiktok": 6,
   "google": 4,
-  "talentbrew": 2,
   "deshaw": 2,
-  "amazon": 2,
-  "recruitee": 2,
+  "talentbrew": 1,
   "ibm": 1,
+  "amazon": 1,
+  "recruitee": 1,
   "apple": 1
  }
 }
