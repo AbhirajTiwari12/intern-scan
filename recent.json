@@ -1,24 +1,23 @@
 {
- "generated_utc": "2026-12-01T16:10:19Z",
+ "generated_utc": "2026-12-01T16:20:34Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-01T16:05:13Z",
-  "elapsed_s": 306.0,
-  "new_count": 2,
-  "errors": 78,
+  "run_utc": "2026-12-01T16:15:25Z",
+  "elapsed_s": 308.5,
+  "new_count": 3,
+  "errors": 71,
   "blocked_families": [],
-  "skipped_out_of_time": 166,
-  "direct_boards_ok": 2624,
-  "direct_boards_errors": 78,
+  "skipped_out_of_time": 188,
+  "direct_boards_ok": 2609,
+  "direct_boards_errors": 71,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
+   "Anduril",
    "Arm",
    "Cursor",
    "Google DeepMind",
    "Groq",
-   "Netflix",
-   "Qualcomm",
    "SpaceX",
    "xAI"
   ]
@@ -77,7 +76,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 885,
+   "postings": 883,
    "err": ""
   },
   {
@@ -139,9 +138,9 @@
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 2597,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"andurilindustries\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Applied Intuition",
@@ -496,9 +495,9 @@
   {
    "company": "Netflix",
    "ats": "eightfold",
-   "ok": false,
+   "ok": true,
    "postings": 10,
-   "err": "{\"ats\": \"eightfold\", \"host\": \"explore.jobs.netflix.net\", \"slug\": \"netflix\"}: HTTPError HTTP Error 429: TOO MANY REQUESTS"
+   "err": ""
   },
   {
    "company": "Notion",
@@ -679,7 +678,7 @@
    "company": "ASML",
    "ats": "workday",
    "ok": true,
-   "postings": 215,
+   "postings": 216,
    "err": ""
   },
   {
@@ -692,9 +691,9 @@
   {
    "company": "Qualcomm",
    "ats": "eightfold",
-   "ok": false,
-   "postings": 61,
-   "err": "direct:eightfold {\"ats\": \"eightfold\", \"slug\": \"qualcomm\"}: HTTPError HTTP Error 429: TOO MANY REQUESTS"
+   "ok": true,
+   "postings": 60,
+   "err": ""
   },
   {
    "company": "Reliable Robotics",
@@ -707,7 +706,7 @@
    "company": "GM",
    "ats": "workday",
    "ok": true,
-   "postings": 115,
+   "postings": 113,
    "err": ""
   }
  ],
@@ -738,8 +737,102 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 405,
+ "count": 408,
  "items": [
+  {
+   "company": "KLA",
+   "title": "Research Scientist Intern",
+   "location": "Milpitas, CA",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Research-Scientist-Intern_2643516",
+   "posted_utc": "2026-12-01T10:15Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-01T16:15Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-01T16:20Z",
+   "due_hour_utc": "2026-12-01T17:00Z",
+   "due_half_hour_utc": "2026-12-01T16:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-01T16:30Z"
+  },
+  {
+   "company": "Verizon",
+   "title": "Marketing Technology Engineering Intern",
+   "location": "Basking Ridge, Bernards, NJ",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Verizon-Consumer-Group--Marketing-Technology-Engineering-Summer-2027-Internship_R-1104284",
+   "posted_utc": "2026-12-01T00:00Z",
+   "posted_hours_ago": 16.3,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-01T16:15Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-01T16:20Z",
+   "due_hour_utc": "2026-12-01T17:00Z",
+   "due_half_hour_utc": "2026-12-01T16:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-01T17:00Z"
+  },
+  {
+   "company": "Tokio Marine North America Services",
+   "title": "Information Technology Intern",
+   "location": "Bala Cynwyd, PA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://tmnas.wd5.myworkdayjobs.com/externalcareerstmnas/job/Bala-Cynwyd-PA/Information-Technology-Internship--Summer--Full-Time---Hybrid--Bala-Cynwyd--PA_10001209",
+   "posted_utc": "2026-12-01T00:00Z",
+   "posted_hours_ago": 16.3,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-01T16:15Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-01T16:20Z",
+   "due_hour_utc": "2026-12-01T17:00Z",
+   "due_half_hour_utc": "2026-12-01T16:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-01T17:00Z"
+  },
   {
    "company": "GE",
    "title": "Systems Engineering Intern - Electrical Engineering & Computer Engineering/Science (Electric...",

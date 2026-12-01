@@ -1,9 +1,39 @@
 {
- "generated_utc": "2026-12-01T16:10:19Z",
+ "generated_utc": "2026-12-01T16:20:34Z",
  "window_hours": 72,
  "rule": "Alert every row whose published_utc is after the last alert you sent (or, with no memory, in the 60 minutes before this run). published_utc is set once per posting, so a row never changes or comes back.",
- "count": 76,
+ "count": 77,
  "items": [
+  {
+   "company": "KLA",
+   "title": "Research Scientist Intern",
+   "location": "Milpitas, CA",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Research-Scientist-Intern_2643516",
+   "posted_utc": "2026-12-01T10:15Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-01T16:15Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-01T16:20Z",
+   "due_hour_utc": "2026-12-01T17:00Z",
+   "due_half_hour_utc": "2026-12-01T16:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-01T16:30Z"
+  },
   {
    "company": "GE",
    "title": "Systems Engineering Intern - Electrical Engineering & Computer Engineering/Science (Electric...",
