@@ -1,10 +1,10 @@
 {
- "generated_utc": "2026-12-01T01:20:29Z",
+ "generated_utc": "2026-12-01T01:30:43Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-01T01:15:40Z",
-  "elapsed_s": 288.4,
+  "run_utc": "2026-12-01T01:25:54Z",
+  "elapsed_s": 289.8,
   "new_count": 0,
   "errors": 70,
   "blocked_families": [],
@@ -13,11 +13,11 @@
   "direct_boards_errors": 70,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
+   "Anduril",
    "Arm",
    "Cursor",
    "Google DeepMind",
    "Groq",
-   "SpaceX",
    "xAI"
   ]
  },
@@ -26,7 +26,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 629,
+   "postings": 630,
    "err": ""
   },
   {
@@ -109,9 +109,9 @@
   {
    "company": "SpaceX",
    "ats": "greenhouse",
-   "ok": false,
-   "postings": 3142,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"spacex\"}: TimeoutError The read operation timed out"
+   "ok": true,
+   "postings": 3153,
+   "err": ""
   },
   {
    "company": "Stripe",
@@ -137,9 +137,9 @@
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 2604,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"andurilindustries\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Applied Intuition",
@@ -481,7 +481,7 @@
    "company": "Mistral",
    "ats": "ashby",
    "ok": true,
-   "postings": 270,
+   "postings": 269,
    "err": ""
   },
   {
@@ -565,7 +565,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 738,
+   "postings": 740,
    "err": ""
   },
   {
@@ -635,7 +635,7 @@
    "company": "Varda",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 134,
+   "postings": 133,
    "err": ""
   },
   {
