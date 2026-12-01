@@ -1,23 +1,25 @@
 {
- "generated_utc": "2026-12-01T16:00:08Z",
+ "generated_utc": "2026-12-01T16:10:19Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-01T15:55:02Z",
-  "elapsed_s": 306.4,
-  "new_count": 1,
-  "errors": 71,
+  "run_utc": "2026-12-01T16:05:13Z",
+  "elapsed_s": 306.0,
+  "new_count": 2,
+  "errors": 78,
   "blocked_families": [],
-  "skipped_out_of_time": 30,
-  "direct_boards_ok": 2767,
-  "direct_boards_errors": 71,
+  "skipped_out_of_time": 166,
+  "direct_boards_ok": 2624,
+  "direct_boards_errors": 78,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "Arm",
    "Cursor",
    "Google DeepMind",
    "Groq",
-   "Palantir",
+   "Netflix",
+   "Qualcomm",
+   "SpaceX",
    "xAI"
   ]
  },
@@ -26,7 +28,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 630,
+   "postings": 631,
    "err": ""
   },
   {
@@ -109,9 +111,9 @@
   {
    "company": "SpaceX",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 3251,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"spacex\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Stripe",
@@ -138,7 +140,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2598,
+   "postings": 2597,
    "err": ""
   },
   {
@@ -494,9 +496,9 @@
   {
    "company": "Netflix",
    "ats": "eightfold",
-   "ok": true,
+   "ok": false,
    "postings": 10,
-   "err": ""
+   "err": "{\"ats\": \"eightfold\", \"host\": \"explore.jobs.netflix.net\", \"slug\": \"netflix\"}: HTTPError HTTP Error 429: TOO MANY REQUESTS"
   },
   {
    "company": "Notion",
@@ -522,9 +524,9 @@
   {
    "company": "Palantir",
    "ats": "lever",
-   "ok": false,
+   "ok": true,
    "postings": 299,
-   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"palantir\"}: TimeoutError The read operation timed out"
+   "err": ""
   },
   {
    "company": "Periodic Labs",
@@ -565,7 +567,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 739,
+   "postings": 742,
    "err": ""
   },
   {
@@ -579,7 +581,7 @@
    "company": "Saronic",
    "ats": "ashby",
    "ok": true,
-   "postings": 312,
+   "postings": 313,
    "err": ""
   },
   {
@@ -690,9 +692,9 @@
   {
    "company": "Qualcomm",
    "ats": "eightfold",
-   "ok": true,
+   "ok": false,
    "postings": 61,
-   "err": ""
+   "err": "direct:eightfold {\"ats\": \"eightfold\", \"slug\": \"qualcomm\"}: HTTPError HTTP Error 429: TOO MANY REQUESTS"
   },
   {
    "company": "Reliable Robotics",
@@ -736,8 +738,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 403,
+ "count": 405,
  "items": [
+  {
+   "company": "GE",
+   "title": "Systems Engineering Intern - Electrical Engineering & Computer Engineering/Science (Electric...",
+   "location": "Dayton",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-geaerospace-ge-externalsite-R5030137?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-01T16:05Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-01T16:10Z",
+   "due_hour_utc": "2026-12-01T17:00Z",
+   "due_half_hour_utc": "2026-12-01T16:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-01T16:30Z"
+  },
+  {
+   "company": "Baker Hughes",
+   "title": "Intern \u2013 Field Engineering \u2013 2027",
+   "location": "KE-Nairobi-Nairobi-The Address Building, off Waiyaki Way",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/KE-Nairobi-Nairobi-The-Address-Building-off-Waiyaki-Way/Intern---Field-Engineering---2027_R171501",
+   "posted_utc": "2026-12-01T10:05Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-01T16:05Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-01T16:10Z",
+   "due_hour_utc": "2026-12-01T17:00Z",
+   "due_half_hour_utc": "2026-12-01T16:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-01T17:00Z"
+  },
   {
    "company": "ASML",
    "title": "Internship - Test Bench Automation",
