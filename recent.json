@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-01T13:16:17Z",
+ "generated_utc": "2026-12-01T13:26:34Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-01T13:11:12Z",
-  "elapsed_s": 305.2,
-  "new_count": 1,
-  "errors": 70,
+  "run_utc": "2026-12-01T13:21:29Z",
+  "elapsed_s": 304.7,
+  "new_count": 0,
+  "errors": 74,
   "blocked_families": [],
-  "skipped_out_of_time": 18,
-  "direct_boards_ok": 2780,
-  "direct_boards_errors": 70,
+  "skipped_out_of_time": 0,
+  "direct_boards_ok": 2794,
+  "direct_boards_errors": 74,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "Arm",
@@ -137,7 +137,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2594,
+   "postings": 2593,
    "err": ""
   },
   {
@@ -676,7 +676,7 @@
    "company": "ASML",
    "ats": "workday",
    "ok": true,
-   "postings": 238,
+   "postings": 237,
    "err": ""
   },
   {
