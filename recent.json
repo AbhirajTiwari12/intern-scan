@@ -1,24 +1,22 @@
 {
- "generated_utc": "2026-12-01T16:20:34Z",
+ "generated_utc": "2026-12-01T16:30:44Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-01T16:15:25Z",
-  "elapsed_s": 308.5,
-  "new_count": 3,
-  "errors": 71,
+  "run_utc": "2026-12-01T16:25:40Z",
+  "elapsed_s": 304.1,
+  "new_count": 2,
+  "errors": 74,
   "blocked_families": [],
-  "skipped_out_of_time": 188,
-  "direct_boards_ok": 2609,
-  "direct_boards_errors": 71,
+  "skipped_out_of_time": 168,
+  "direct_boards_ok": 2626,
+  "direct_boards_errors": 74,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
-   "Anduril",
    "Arm",
    "Cursor",
    "Google DeepMind",
    "Groq",
-   "SpaceX",
    "xAI"
   ]
  },
@@ -27,7 +25,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 631,
+   "postings": 632,
    "err": ""
   },
   {
@@ -55,7 +53,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 858,
+   "postings": 860,
    "err": ""
   },
   {
@@ -110,15 +108,15 @@
   {
    "company": "SpaceX",
    "ats": "greenhouse",
-   "ok": false,
-   "postings": 3251,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"spacex\"}: TimeoutError The read operation timed out"
+   "ok": true,
+   "postings": 3254,
+   "err": ""
   },
   {
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 766,
+   "postings": 765,
    "err": ""
   },
   {
@@ -138,9 +136,9 @@
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 2597,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"andurilindustries\"}: TimeoutError The read operation timed out"
+   "err": ""
   },
   {
    "company": "Applied Intuition",
@@ -293,7 +291,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 191,
+   "postings": 194,
    "err": ""
   },
   {
@@ -370,7 +368,7 @@
    "company": "Commonwealth Fusion",
    "ats": "lever",
    "ok": true,
-   "postings": 136,
+   "postings": 135,
    "err": ""
   },
   {
@@ -573,7 +571,7 @@
    "company": "Roblox",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 260,
+   "postings": 261,
    "err": ""
   },
   {
@@ -678,7 +676,7 @@
    "company": "ASML",
    "ats": "workday",
    "ok": true,
-   "postings": 216,
+   "postings": 217,
    "err": ""
   },
   {
@@ -692,7 +690,7 @@
    "company": "Qualcomm",
    "ats": "eightfold",
    "ok": true,
-   "postings": 60,
+   "postings": 61,
    "err": ""
   },
   {
@@ -737,8 +735,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 408,
+ "count": 410,
  "items": [
+  {
+   "company": "Boston Scientific",
+   "title": "Rhythm Management Process & Programs Intern",
+   "location": "DE",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://bostonscientific.eightfold.ai/careers/job/563602813927085",
+   "posted_utc": "2026-12-01T16:17Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-01T16:25Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-01T16:30Z",
+   "due_hour_utc": "2026-12-01T17:00Z",
+   "due_half_hour_utc": "2026-12-01T16:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-01T17:00Z"
+  },
+  {
+   "company": "Thornton Tomasetti",
+   "title": "Bridge Engineer Intern",
+   "location": "New York, NY, USA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-tt-thorntontomasetti-R7468?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-01T16:25Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-01T16:30Z",
+   "due_hour_utc": "2026-12-01T17:00Z",
+   "due_half_hour_utc": "2026-12-01T16:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-01T17:00Z"
+  },
   {
    "company": "KLA",
    "title": "Research Scientist Intern",
