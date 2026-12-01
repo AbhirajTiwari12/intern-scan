@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-01T21:07:09Z",
+ "generated_utc": "2026-12-01T21:17:25Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-01T21:02:02Z",
-  "elapsed_s": 306.1,
-  "new_count": 6,
-  "errors": 69,
+  "run_utc": "2026-12-01T21:12:18Z",
+  "elapsed_s": 306.2,
+  "new_count": 2,
+  "errors": 70,
   "blocked_families": [],
-  "skipped_out_of_time": 200,
-  "direct_boards_ok": 2599,
-  "direct_boards_errors": 69,
+  "skipped_out_of_time": 28,
+  "direct_boards_ok": 2770,
+  "direct_boards_errors": 70,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "Anduril",
@@ -18,7 +18,6 @@
    "Cursor",
    "Google DeepMind",
    "Groq",
-   "Palantir",
    "xAI"
   ]
  },
@@ -349,7 +348,7 @@
    "company": "Brex",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 261,
+   "postings": 272,
    "err": ""
   },
   {
@@ -412,7 +411,7 @@
    "company": "Glean",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 118,
+   "postings": 115,
    "err": ""
   },
   {
@@ -426,7 +425,7 @@
    "company": "Harvey",
    "ats": "ashby",
    "ok": true,
-   "postings": 379,
+   "postings": 380,
    "err": ""
   },
   {
@@ -523,9 +522,9 @@
   {
    "company": "Palantir",
    "ats": "lever",
-   "ok": false,
+   "ok": true,
    "postings": 303,
-   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"palantir\"}: TimeoutError The read operation timed out"
+   "err": ""
   },
   {
    "company": "Periodic Labs",
@@ -678,7 +677,7 @@
    "company": "ASML",
    "ats": "workday",
    "ok": true,
-   "postings": 226,
+   "postings": 225,
    "err": ""
   },
   {
@@ -737,8 +736,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 469,
+ "count": 471,
  "items": [
+  {
+   "company": "Analog Devices",
+   "title": "Analytical Chemistry & Biomedical Optical Sensing Intern",
+   "location": "US, MA, Boston",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Boston/Analytical-Chemistry---Biomedical-Optical-Sensing-Intern_R269547",
+   "posted_utc": "2026-12-01T15:12Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-01T21:12Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "us_person",
+   "eligibility_note": "e - Directorate of Defense Trade Controls. As such, applicants for this position \u2013 except US Citizens, US Permanent Residents, and protected individuals as defined by 8 U.S.C. 1324b(a)(3) \u2013",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-01T21:17Z",
+   "due_hour_utc": "2026-12-01T22:00Z",
+   "due_half_hour_utc": "2026-12-01T21:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-01T21:30Z"
+  },
+  {
+   "company": "Intermountain Healthcare",
+   "title": "System Support Intern",
+   "location": "Intermountain Health Utah Valley Hospital",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Intermountain-Health-Utah-Valley-Hospital/System-Support-Intern_R190633",
+   "posted_utc": "2026-12-01T15:12Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-01T21:12Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-01T21:17Z",
+   "due_hour_utc": "2026-12-01T22:00Z",
+   "due_half_hour_utc": "2026-12-01T21:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-01T22:00Z"
+  },
   {
    "company": "onsemi",
    "title": "Summer 2027 - AI & Data Science Intern",
