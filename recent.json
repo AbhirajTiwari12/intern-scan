@@ -1,23 +1,27 @@
 {
- "generated_utc": "2026-12-01T23:10:03Z",
+ "generated_utc": "2026-12-01T23:20:13Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-01T23:04:58Z",
-  "elapsed_s": 304.9,
-  "new_count": 1,
-  "errors": 96,
+  "run_utc": "2026-12-01T23:15:09Z",
+  "elapsed_s": 303.1,
+  "new_count": 0,
+  "errors": 153,
   "blocked_families": [],
-  "skipped_out_of_time": 696,
-  "direct_boards_ok": 2076,
-  "direct_boards_errors": 96,
+  "skipped_out_of_time": 960,
+  "direct_boards_ok": 1755,
+  "direct_boards_errors": 153,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
+   "ASML",
+   "Anduril",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
+   "GM",
    "Google DeepMind",
    "Groq",
-   "SpaceX",
+   "NVIDIA",
    "xAI"
   ]
  },
@@ -26,7 +30,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 642,
+   "postings": 643,
    "err": ""
   },
   {
@@ -95,9 +99,9 @@
   {
    "company": "NVIDIA",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 268,
-   "err": ""
+   "err": "myworkdayjobs.com\", \"site\": \"NVIDIAExternalCareerSite\", \"tenant\": \"nvidia\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Physical Intelligence",
@@ -109,9 +113,9 @@
   {
    "company": "SpaceX",
    "ats": "greenhouse",
-   "ok": false,
-   "postings": 3257,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"spacex\"}: TimeoutError The read operation timed out"
+   "ok": true,
+   "postings": 3258,
+   "err": ""
   },
   {
    "company": "Stripe",
@@ -137,9 +141,9 @@
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 2628,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"andurilindustries\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Applied Intuition",
@@ -321,7 +325,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -340,9 +344,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 58,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -390,7 +394,7 @@
    "company": "Etched",
    "ats": "ashby",
    "ok": true,
-   "postings": 117,
+   "postings": 118,
    "err": ""
   },
   {
@@ -676,9 +680,9 @@
   {
    "company": "ASML",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 224,
-   "err": ""
+   "err": "\"host\": \"asml.wd3.myworkdayjobs.com\", \"site\": \"asmlext1\", \"tenant\": \"asml\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "d_model",
@@ -704,9 +708,9 @@
   {
    "company": "GM",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 112,
-   "err": ""
+   "err": "rs.wd5.myworkdayjobs.com\", \"site\": \"Careers_GM\", \"tenant\": \"generalmotors\"}: HTTPError HTTP Error 429: Too Many Requests"
   }
  ],
  "sections": [
