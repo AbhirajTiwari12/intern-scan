@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-01T01:46:19Z",
- "elapsed_s": 287.6,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-01T01:56:31Z",
+ "elapsed_s": 294.7,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Snorkel AI",
+   "title": "Research Internship \u2014 Human AI Systems",
+   "location": "San Francisco, CA (Hybrid)",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6275141004",
+   "posted_utc": "2026-12-01T01:55Z",
+   "posted_hours_ago": 0.0,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-01T01:56Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,12 +75,12 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 37603,
+   "items": 37048,
    "errors": 15
   },
   "direct:ashby": {
    "ok": 390,
-   "items": 16954,
+   "items": 16953,
    "errors": 14
   },
   "direct:apple": {
@@ -71,7 +95,7 @@
   },
   "direct:workday": {
    "ok": 1044,
-   "items": 25463,
+   "items": 25495,
    "errors": 29
   },
   "direct:google": {
@@ -166,27 +190,27 @@
  "baseline_boards": 0,
  "skipped_out_of_time": 0,
  "family_seconds": {
-  "workday": 1690,
-  "oracle": 141,
-  "lever": 123,
-  "greenhouse": 82,
-  "ashby": 49,
-  "successfactors": 42,
+  "workday": 1726,
+  "lever": 158,
+  "oracle": 148,
+  "greenhouse": 92,
+  "ashby": 58,
+  "successfactors": 44,
+  "jibe": 40,
   "icims": 40,
-  "jibe": 38,
-  "eightfold": 34,
-  "smartrecruiters": 24,
+  "eightfold": 30,
+  "smartrecruiters": 25,
   "bamboohr": 20,
   "avature": 14,
-  "rippling": 12,
-  "workable": 12,
-  "tiktok": 4,
-  "google": 2,
-  "recruitee": 1,
-  "deshaw": 1,
+  "rippling": 14,
+  "workable": 13,
+  "tiktok": 5,
+  "google": 3,
+  "talentbrew": 2,
+  "deshaw": 2,
   "ibm": 1,
+  "recruitee": 1,
   "amazon": 1,
-  "talentbrew": 1,
   "apple": 1
  }
 }
