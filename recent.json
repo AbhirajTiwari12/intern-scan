@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-01T10:52:55Z",
+ "generated_utc": "2026-12-01T11:03:19Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-01T10:48:06Z",
-  "elapsed_s": 288.9,
-  "new_count": 3,
+  "run_utc": "2026-12-01T10:58:20Z",
+  "elapsed_s": 299.4,
+  "new_count": 0,
   "errors": 69,
   "blocked_families": [],
   "skipped_out_of_time": 0,
@@ -95,7 +95,7 @@
    "company": "NVIDIA",
    "ats": "workday",
    "ok": true,
-   "postings": 290,
+   "postings": 287,
    "err": ""
   },
   {
@@ -109,7 +109,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3245,
+   "postings": 3246,
    "err": ""
   },
   {
@@ -585,7 +585,7 @@
    "company": "Scale AI",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 158,
+   "postings": 159,
    "err": ""
   },
   {
