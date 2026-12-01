@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-01T16:30:44Z",
+ "generated_utc": "2026-12-01T16:40:59Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-01T16:25:40Z",
-  "elapsed_s": 304.1,
-  "new_count": 2,
-  "errors": 74,
+  "run_utc": "2026-12-01T16:35:55Z",
+  "elapsed_s": 304.3,
+  "new_count": 0,
+  "errors": 72,
   "blocked_families": [],
-  "skipped_out_of_time": 168,
-  "direct_boards_ok": 2626,
-  "direct_boards_errors": 74,
+  "skipped_out_of_time": 143,
+  "direct_boards_ok": 2653,
+  "direct_boards_errors": 72,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "Arm",
@@ -137,14 +137,14 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2597,
+   "postings": 2596,
    "err": ""
   },
   {
    "company": "Applied Intuition",
    "ats": "ashby",
    "ok": true,
-   "postings": 328,
+   "postings": 329,
    "err": ""
   },
   {
@@ -207,7 +207,7 @@
    "company": "IMC",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 148,
+   "postings": 147,
    "err": ""
   },
   {
@@ -291,7 +291,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 194,
+   "postings": 193,
    "err": ""
   },
   {
@@ -501,7 +501,7 @@
    "company": "Notion",
    "ats": "ashby",
    "ok": true,
-   "postings": 176,
+   "postings": 177,
    "err": ""
   },
   {
@@ -585,7 +585,7 @@
    "company": "Scale AI",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 158,
+   "postings": 159,
    "err": ""
   },
   {
@@ -676,7 +676,7 @@
    "company": "ASML",
    "ats": "workday",
    "ok": true,
-   "postings": 217,
+   "postings": 216,
    "err": ""
   },
   {

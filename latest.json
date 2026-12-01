@@ -1,55 +1,8 @@
 {
- "run_utc": "2026-12-01T16:25:40Z",
- "elapsed_s": 304.1,
- "new_count": 2,
- "new": [
-  {
-   "company": "Boston Scientific",
-   "title": "Rhythm Management Process & Programs Intern",
-   "location": "DE",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://bostonscientific.eightfold.ai/careers/job/563602813927085",
-   "posted_utc": "2026-12-01T16:17Z",
-   "posted_hours_ago": 0.1,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-01T16:25Z",
-   "terms": [],
-   "source": [
-    "direct:eightfold"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "Thornton Tomasetti",
-   "title": "Bridge Engineer Intern",
-   "location": "New York, NY, USA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-tt-thorntontomasetti-R7468?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-01T16:25Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-01T16:35:55Z",
+ "elapsed_s": 304.3,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -98,12 +51,12 @@
   },
   "direct:greenhouse": {
    "ok": 505,
-   "items": 40288,
+   "items": 40290,
    "errors": 14
   },
   "direct:ashby": {
    "ok": 390,
-   "items": 16968,
+   "items": 16971,
    "errors": 14
   },
   "direct:apple": {
@@ -117,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 878,
-   "items": 22960,
-   "errors": 27
+   "ok": 902,
+   "items": 23071,
+   "errors": 28
   },
   "direct:google": {
    "ok": 1,
@@ -133,13 +86,13 @@
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1718,
+   "items": 1717,
    "errors": 0
   },
   "direct:lever": {
-   "ok": 134,
-   "items": 6815,
-   "errors": 8
+   "ok": 138,
+   "items": 7029,
+   "errors": 4
   },
   "direct:workable": {
    "ok": 80,
@@ -148,7 +101,7 @@
   },
   "direct:eightfold": {
    "ok": 9,
-   "items": 430,
+   "items": 432,
    "errors": 1
   },
   "direct:rippling": {
@@ -172,9 +125,9 @@
    "errors": 0
   },
   "direct:oracle": {
-   "ok": 103,
-   "items": 4373,
-   "errors": 0
+   "ok": 102,
+   "items": 4323,
+   "errors": 1
   },
   "direct:tiktok": {
    "ok": 1,
@@ -188,7 +141,7 @@
   },
   "direct:successfactors": {
    "ok": 59,
-   "items": 1144,
+   "items": 1141,
    "errors": 1
   },
   "direct:ibm": {
@@ -208,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 74,
+ "errors": 72,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 168,
+ "skipped_out_of_time": 143,
  "family_seconds": {
-  "workday": 1797,
-  "lever": 448,
-  "oracle": 139,
-  "greenhouse": 65,
-  "eightfold": 52,
-  "ashby": 47,
-  "successfactors": 46,
+  "workday": 1796,
+  "lever": 307,
+  "oracle": 160,
+  "greenhouse": 68,
+  "ashby": 48,
+  "successfactors": 44,
   "icims": 43,
-  "jibe": 40,
+  "jibe": 41,
+  "eightfold": 40,
   "smartrecruiters": 24,
   "bamboohr": 20,
-  "avature": 17,
-  "workable": 13,
-  "rippling": 13,
-  "tiktok": 5,
+  "avature": 18,
+  "rippling": 12,
+  "workable": 12,
+  "tiktok": 6,
   "google": 3,
-  "talentbrew": 3,
-  "ibm": 1,
+  "talentbrew": 2,
+  "ibm": 2,
+  "recruitee": 1,
   "deshaw": 1,
   "amazon": 1,
-  "recruitee": 1,
   "apple": 1
  }
 }
