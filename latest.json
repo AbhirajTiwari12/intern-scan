@@ -1,25 +1,25 @@
 {
- "run_utc": "2026-12-01T18:59:13Z",
- "elapsed_s": 308.0,
- "new_count": 3,
+ "run_utc": "2026-12-01T19:09:36Z",
+ "elapsed_s": 306.1,
+ "new_count": 2,
  "new": [
   {
-   "company": "ASML",
-   "title": "Internship-Firmware Engineer",
-   "location": "San Jose, CA, USA",
-   "tier": "B",
+   "company": "Lucid",
+   "title": "Intern, IT Infrastructure, Summer 2027",
+   "location": "Newark, CA",
+   "tier": "B-",
    "group": "1",
-   "crucial": true,
+   "crucial": false,
    "group_label": "Group 1 (B to C tier)",
-   "pursuing": true,
-   "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Firmware-Engineer_J-00357390",
-   "posted_utc": "2026-12-01T12:59Z",
-   "posted_hours_ago": 6.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-01T18:59Z",
+   "pursuing": false,
+   "url": "https://lucidmotors.com/careers/search/5290758007?gh_jid=5290758007",
+   "posted_utc": "2026-12-01T19:09Z",
+   "posted_hours_ago": 0.0,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-01T19:09Z",
    "terms": [],
    "source": [
-    "direct:workday"
+    "direct:greenhouse"
    ],
    "eligibility": "ok",
    "eligibility_note": "",
@@ -27,46 +27,22 @@
    "dc_area": false
   },
   {
-   "company": "Morgan Stanley",
-   "title": "Intern",
-   "location": "La Jolla, California, United...; San Diego, CA, US",
-   "tier": "C+",
-   "group": "1",
+   "company": "Dominion Energy",
+   "title": "Intern - Engineer (Surry Power Station)",
+   "location": "",
+   "tier": "G4",
+   "group": "4",
    "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
+   "group_label": "Group 4 (big non-tech company)",
    "pursuing": false,
-   "url": "https://morganstanley.eightfold.ai/careers/job/549801666591",
-   "posted_utc": "2026-12-01T00:00Z",
-   "posted_hours_ago": 19.0,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-01T18:59Z",
-   "terms": [],
-   "source": [
-    "direct:eightfold",
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "LLNL",
-   "title": "Atmospheric, Earth & Energy Undergraduate Intern - Summer 2027",
-   "location": "Livermore, CA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/sr-llnl-3743990017161656?s=gh-internships-2027",
+   "url": "https://careers.dominionenergy.com/job/SURRY-Intern-Engineer-%28Surry-Power-Station%29-VA-23883/1454886700/",
    "posted_utc": null,
    "posted_hours_ago": null,
    "posted_precision": "none",
-   "first_seen_utc": "2026-12-01T18:59Z",
+   "first_seen_utc": "2026-12-01T19:09Z",
    "terms": [],
    "source": [
-    "zapply"
+    "direct:successfactors"
    ],
    "eligibility": "unknown",
    "eligibility_note": "",
@@ -121,13 +97,13 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 503,
-   "items": 34426,
-   "errors": 16
+   "ok": 505,
+   "items": 40328,
+   "errors": 14
   },
   "direct:ashby": {
    "ok": 390,
-   "items": 16976,
+   "items": 16985,
    "errors": 14
   },
   "direct:apple": {
@@ -141,9 +117,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 1045,
-   "items": 25249,
-   "errors": 28
+   "ok": 676,
+   "items": 20933,
+   "errors": 20
   },
   "direct:google": {
    "ok": 1,
@@ -161,19 +137,19 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 140,
-   "items": 7227,
-   "errors": 2
+   "ok": 139,
+   "items": 6927,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 80,
-   "items": 324,
+   "items": 325,
    "errors": 4
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 487,
-   "errors": 0
+   "ok": 9,
+   "items": 432,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 62,
@@ -187,7 +163,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4549,
+   "items": 4545,
    "errors": 0
   },
   "direct:avature": {
@@ -232,32 +208,32 @@
   }
  },
  "blocked_families": [],
- "errors": 70,
+ "errors": 62,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 0,
+ "skipped_out_of_time": 377,
  "family_seconds": {
-  "workday": 1788,
-  "lever": 182,
-  "oracle": 123,
-  "greenhouse": 84,
-  "ashby": 47,
-  "successfactors": 33,
-  "icims": 30,
-  "jibe": 30,
-  "eightfold": 23,
-  "smartrecruiters": 22,
-  "bamboohr": 14,
-  "avature": 14,
-  "rippling": 13,
-  "workable": 7,
-  "tiktok": 4,
-  "google": 4,
-  "deshaw": 2,
+  "workday": 1734,
+  "lever": 355,
+  "oracle": 143,
+  "greenhouse": 95,
+  "ashby": 70,
+  "successfactors": 56,
+  "icims": 51,
+  "eightfold": 48,
+  "jibe": 48,
+  "smartrecruiters": 32,
+  "bamboohr": 24,
+  "avature": 17,
+  "workable": 16,
+  "rippling": 15,
+  "tiktok": 5,
+  "google": 3,
   "talentbrew": 2,
-  "amazon": 1,
+  "deshaw": 2,
+  "amazon": 2,
+  "recruitee": 2,
   "ibm": 1,
-  "recruitee": 1,
   "apple": 1
  }
 }
