@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-01T09:26:25Z",
- "elapsed_s": 288.2,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-01T09:36:37Z",
+ "elapsed_s": 290.3,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Eaton",
+   "title": "Product Design Engineer Intern - Air to Air Refueling",
+   "location": "Davenport, IA, US",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://eaton.eightfold.ai/careers/job/687240044729",
+   "posted_utc": "2026-11-30T14:32Z",
+   "posted_hours_ago": 19.1,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-01T09:36Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -16,7 +40,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 334,
+   "items": 332,
    "errors": 0
   },
   "applyguy": {
@@ -51,12 +75,12 @@
   },
   "direct:greenhouse": {
    "ok": 505,
-   "items": 40297,
+   "items": 40298,
    "errors": 14
   },
   "direct:ashby": {
    "ok": 390,
-   "items": 16963,
+   "items": 16965,
    "errors": 14
   },
   "direct:apple": {
@@ -71,7 +95,7 @@
   },
   "direct:workday": {
    "ok": 1044,
-   "items": 25108,
+   "items": 25177,
    "errors": 29
   },
   "direct:google": {
@@ -90,9 +114,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 140,
-   "items": 7240,
-   "errors": 2
+   "ok": 135,
+   "items": 6739,
+   "errors": 7
   },
   "direct:workable": {
    "ok": 80,
@@ -106,7 +130,7 @@
   },
   "direct:rippling": {
    "ok": 62,
-   "items": 2012,
+   "items": 2011,
    "errors": 3
   },
   "direct:amazon": {
@@ -116,7 +140,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4543,
+   "items": 4542,
    "errors": 0
   },
   "direct:avature": {
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 69,
+ "errors": 74,
  "baseline_sources": [],
  "baseline_boards": 0,
  "skipped_out_of_time": 0,
  "family_seconds": {
-  "workday": 1669,
-  "lever": 138,
-  "oracle": 119,
-  "greenhouse": 57,
-  "ashby": 52,
-  "successfactors": 37,
-  "icims": 35,
-  "jibe": 32,
-  "smartrecruiters": 23,
-  "eightfold": 22,
-  "avature": 15,
-  "bamboohr": 13,
-  "rippling": 12,
-  "workable": 9,
-  "tiktok": 5,
+  "workday": 1683,
+  "lever": 407,
+  "oracle": 137,
+  "icims": 64,
+  "ashby": 62,
+  "successfactors": 53,
+  "jibe": 51,
+  "greenhouse": 49,
+  "smartrecruiters": 27,
+  "eightfold": 25,
+  "bamboohr": 19,
+  "avature": 17,
+  "workable": 13,
+  "rippling": 9,
+  "tiktok": 7,
   "google": 4,
   "deshaw": 2,
-  "amazon": 1,
-  "recruitee": 1,
+  "talentbrew": 2,
+  "recruitee": 2,
   "ibm": 1,
-  "talentbrew": 1,
-  "apple": 1
+  "amazon": 1,
+  "apple": 0
  }
 }
