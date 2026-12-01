@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-01T18:54:06Z",
+ "generated_utc": "2026-12-01T19:04:21Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-01T18:49:01Z",
-  "elapsed_s": 305.2,
+  "run_utc": "2026-12-01T18:59:13Z",
+  "elapsed_s": 308.0,
   "new_count": 3,
-  "errors": 72,
+  "errors": 70,
   "blocked_families": [],
-  "skipped_out_of_time": 103,
-  "direct_boards_ok": 2693,
-  "direct_boards_errors": 72,
+  "skipped_out_of_time": 0,
+  "direct_boards_ok": 2798,
+  "direct_boards_errors": 70,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "Anduril",
@@ -18,6 +18,7 @@
    "Cursor",
    "Google DeepMind",
    "Groq",
+   "SpaceX",
    "xAI"
   ]
  },
@@ -109,9 +110,9 @@
   {
    "company": "SpaceX",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 3258,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"spacex\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Stripe",
@@ -425,7 +426,7 @@
    "company": "Harvey",
    "ats": "ashby",
    "ok": true,
-   "postings": 381,
+   "postings": 379,
    "err": ""
   },
   {
@@ -663,7 +664,7 @@
    "company": "Zipline",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 306,
+   "postings": 308,
    "err": ""
   },
   {
@@ -677,7 +678,7 @@
    "company": "ASML",
    "ats": "workday",
    "ok": true,
-   "postings": 227,
+   "postings": 226,
    "err": ""
   },
   {
@@ -736,8 +737,99 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 430,
+ "count": 433,
  "items": [
+  {
+   "company": "ASML",
+   "title": "Internship-Firmware Engineer",
+   "location": "San Jose, CA, USA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": true,
+   "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Firmware-Engineer_J-00357390",
+   "posted_utc": "2026-12-01T12:59Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-01T18:59Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-01T19:04Z",
+   "due_hour_utc": "2026-12-01T20:00Z",
+   "due_half_hour_utc": "2026-12-01T19:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-01T19:30Z"
+  },
+  {
+   "company": "Morgan Stanley",
+   "title": "Intern",
+   "location": "La Jolla, California, United...; San Diego, CA, US",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://morganstanley.eightfold.ai/careers/job/549801666591",
+   "posted_utc": "2026-12-01T00:00Z",
+   "posted_hours_ago": 19.0,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-01T18:59Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold",
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-01T19:04Z",
+   "due_hour_utc": "2026-12-01T20:00Z",
+   "due_half_hour_utc": "2026-12-01T19:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-01T20:00Z"
+  },
+  {
+   "company": "LLNL",
+   "title": "Atmospheric, Earth & Energy Undergraduate Intern - Summer 2027",
+   "location": "Livermore, CA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/sr-llnl-3743990017161656?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-01T18:59Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-01T19:04Z",
+   "due_hour_utc": "2026-12-01T20:00Z",
+   "due_half_hour_utc": "2026-12-01T19:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-01T20:00Z"
+  },
   {
    "company": "Corning",
    "title": "Controls Engineering Intern - Summer 2027",
