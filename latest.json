@@ -1,22 +1,45 @@
 {
- "run_utc": "2026-12-01T17:16:47Z",
+ "run_utc": "2026-12-01T17:27:02Z",
  "elapsed_s": 305.7,
- "new_count": 2,
+ "new_count": 3,
  "new": [
   {
-   "company": "Airbnb",
-   "title": "Legal Intern, General Counsel",
-   "location": "United States",
+   "company": "Skydio",
+   "title": "Autonomy Engineer Intern, Autonomy Infrastructure, Systems and Tools, 2027 (HQ)",
+   "location": "San Mateo, California, United States",
    "tier": "B+",
    "group": "top",
    "crucial": true,
    "group_label": "Top tier (B+ or above)",
    "pursuing": false,
-   "url": "https://careers.airbnb.com/positions/8431597?gh_jid=8431597",
-   "posted_utc": "2026-12-01T17:12Z",
+   "url": "https://jobs.ashbyhq.com/skydio/ec82eb16-a5b4-46e7-827a-326b33d7d2cb",
+   "posted_utc": "2026-12-01T17:18Z",
    "posted_hours_ago": 0.1,
    "posted_precision": "exact",
-   "first_seen_utc": "2026-12-01T17:16Z",
+   "first_seen_utc": "2026-12-01T17:27Z",
+   "terms": [],
+   "source": [
+    "direct:ashby"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Snorkel AI",
+   "title": "Research Internship \u2014  Frontier Benchmarks & Environments",
+   "location": "San Francisco, CA (Hybrid)",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6275583004",
+   "posted_utc": "2026-12-01T17:20Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-01T17:27Z",
    "terms": [],
    "source": [
     "direct:greenhouse"
@@ -27,27 +50,51 @@
    "dc_area": false
   },
   {
-   "company": "Northrop Grumman",
-   "title": "2027 Environmental Health and Safety Engineer Intern - Charlottesville VA",
-   "location": "United...",
+   "company": "AutoNation",
+   "title": "IT Intern Project Coordinator",
+   "location": "AutoNation Headquarters",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://autonation.wd5.myworkdayjobs.com/Careers/job/AutoNation-Headquarters/IT-Intern-Project-Coordinator_JR2026153055",
+   "posted_utc": "2026-12-01T11:27Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-01T17:27Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "CACI",
+   "title": "Digital Signal Processing Intern - Summer 2027",
+   "location": "Sterling, VA, US",
    "tier": "C",
    "group": "1",
    "crucial": false,
    "group_label": "Group 1 (B to C tier)",
    "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10262497?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-01T17:16Z",
+   "url": "https://caci.wd1.myworkdayjobs.com/external/job/Sterling-VA-US/Digital-Signal-Processing-Intern---Summer-2027_335610",
+   "posted_utc": "2026-12-01T11:27Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-01T17:27Z",
    "terms": [],
    "source": [
-    "zapply"
+    "direct:workday"
    ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
+   "eligibility": "citizen_or_clearance",
+   "eligibility_note": "l Processing Intern - Summer 2027 Job Category: Intern/Co-op Time Type: Part time Minimum Clearance Required to Start: None Employee Type: Part-Time On-Call Percentage of Travel Required: Up to 10%",
    "citizen_heavy_company": true,
-   "dc_area": false
+   "dc_area": true,
+   "skip_reason": "posting requires U.S. citizenship or a clearance"
   }
  ],
  "sources": {
@@ -97,13 +144,13 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 504,
-   "items": 37686,
-   "errors": 15
+   "ok": 505,
+   "items": 40271,
+   "errors": 14
   },
   "direct:ashby": {
    "ok": 390,
-   "items": 16974,
+   "items": 16981,
    "errors": 14
   },
   "direct:apple": {
@@ -117,9 +164,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 904,
-   "items": 22890,
-   "errors": 30
+   "ok": 915,
+   "items": 23270,
+   "errors": 25
   },
   "direct:google": {
    "ok": 1,
@@ -133,13 +180,13 @@
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1719,
+   "items": 1717,
    "errors": 0
   },
   "direct:lever": {
-   "ok": 135,
-   "items": 6983,
-   "errors": 7
+   "ok": 138,
+   "items": 7081,
+   "errors": 4
   },
   "direct:workable": {
    "ok": 80,
@@ -147,9 +194,9 @@
    "errors": 4
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 486,
-   "errors": 0
+   "ok": 8,
+   "items": 345,
+   "errors": 2
   },
   "direct:rippling": {
    "ok": 62,
@@ -172,9 +219,9 @@
    "errors": 0
   },
   "direct:oracle": {
-   "ok": 103,
-   "items": 4373,
-   "errors": 0
+   "ok": 102,
+   "items": 4322,
+   "errors": 1
   },
   "direct:tiktok": {
    "ok": 1,
@@ -188,7 +235,7 @@
   },
   "direct:successfactors": {
    "ok": 59,
-   "items": 1140,
+   "items": 1141,
    "errors": 1
   },
   "direct:ibm": {
@@ -208,31 +255,31 @@
   }
  },
  "blocked_families": [],
- "errors": 76,
+ "errors": 70,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 139,
+ "skipped_out_of_time": 133,
  "family_seconds": {
-  "workday": 1796,
-  "lever": 682,
-  "oracle": 137,
-  "successfactors": 87,
-  "greenhouse": 79,
-  "icims": 68,
-  "jibe": 54,
-  "ashby": 51,
-  "smartrecruiters": 26,
-  "bamboohr": 23,
-  "avature": 20,
-  "eightfold": 15,
-  "workable": 14,
-  "rippling": 9,
-  "tiktok": 4,
+  "workday": 1805,
+  "lever": 284,
+  "oracle": 161,
+  "successfactors": 88,
+  "greenhouse": 68,
+  "ashby": 63,
+  "eightfold": 49,
+  "icims": 43,
+  "jibe": 43,
+  "smartrecruiters": 25,
+  "bamboohr": 18,
+  "avature": 16,
+  "rippling": 14,
+  "workable": 12,
+  "tiktok": 5,
   "google": 3,
-  "talentbrew": 3,
-  "deshaw": 2,
-  "recruitee": 2,
   "amazon": 1,
+  "recruitee": 1,
+  "deshaw": 1,
+  "talentbrew": 1,
   "ibm": 1,
   "apple": 1
  }

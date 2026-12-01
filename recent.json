@@ -1,19 +1,18 @@
 {
- "generated_utc": "2026-12-01T17:21:53Z",
+ "generated_utc": "2026-12-01T17:32:08Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-01T17:16:47Z",
+  "run_utc": "2026-12-01T17:27:02Z",
   "elapsed_s": 305.7,
-  "new_count": 2,
-  "errors": 76,
+  "new_count": 3,
+  "errors": 70,
   "blocked_families": [],
-  "skipped_out_of_time": 139,
-  "direct_boards_ok": 2653,
-  "direct_boards_errors": 76,
+  "skipped_out_of_time": 133,
+  "direct_boards_ok": 2665,
+  "direct_boards_errors": 70,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
-   "Anduril",
    "Arm",
    "Cursor",
    "Google DeepMind",
@@ -26,7 +25,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 638,
+   "postings": 639,
    "err": ""
   },
   {
@@ -110,7 +109,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3253,
+   "postings": 3254,
    "err": ""
   },
   {
@@ -137,9 +136,9 @@
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "ok": false,
-   "postings": 2600,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"andurilindustries\"}: TimeoutError The read operation timed out"
+   "ok": true,
+   "postings": 2598,
+   "err": ""
   },
   {
    "company": "Applied Intuition",
@@ -292,7 +291,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 193,
+   "postings": 195,
    "err": ""
   },
   {
@@ -600,7 +599,7 @@
    "company": "Skydio",
    "ats": "ashby",
    "ok": true,
-   "postings": 187,
+   "postings": 188,
    "err": ""
   },
   {
@@ -614,14 +613,14 @@
    "company": "Thinking Machines",
    "ats": "ashby",
    "ok": true,
-   "postings": 59,
+   "postings": 58,
    "err": ""
   },
   {
    "company": "Together AI",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 81,
+   "postings": 82,
    "err": ""
   },
   {
@@ -642,7 +641,7 @@
    "company": "Vatic Labs",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 6,
+   "postings": 5,
    "err": ""
   },
   {
@@ -691,7 +690,7 @@
    "company": "Qualcomm",
    "ats": "eightfold",
    "ok": true,
-   "postings": 60,
+   "postings": 61,
    "err": ""
   },
   {
@@ -705,7 +704,7 @@
    "company": "GM",
    "ats": "workday",
    "ok": true,
-   "postings": 113,
+   "postings": 112,
    "err": ""
   }
  ],
@@ -736,8 +735,98 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 415,
+ "count": 414,
  "items": [
+  {
+   "company": "Skydio",
+   "title": "Autonomy Engineer Intern, Autonomy Infrastructure, Systems and Tools, 2027 (HQ)",
+   "location": "San Mateo, California, United States",
+   "tier": "B+",
+   "group": "top",
+   "crucial": true,
+   "group_label": "Top tier (B+ or above)",
+   "pursuing": false,
+   "url": "https://jobs.ashbyhq.com/skydio/ec82eb16-a5b4-46e7-827a-326b33d7d2cb",
+   "posted_utc": "2026-12-01T17:18Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-01T17:27Z",
+   "terms": [],
+   "source": [
+    "direct:ashby"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "top",
+   "published_utc": "2026-12-01T17:32Z",
+   "due_hour_utc": "2026-12-01T18:00Z",
+   "due_half_hour_utc": "2026-12-01T18:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-01T18:00Z"
+  },
+  {
+   "company": "Snorkel AI",
+   "title": "Research Internship \u2014  Frontier Benchmarks & Environments",
+   "location": "San Francisco, CA (Hybrid)",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6275583004",
+   "posted_utc": "2026-12-01T17:20Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-01T17:27Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-01T17:32Z",
+   "due_hour_utc": "2026-12-01T18:00Z",
+   "due_half_hour_utc": "2026-12-01T18:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-01T18:00Z"
+  },
+  {
+   "company": "AutoNation",
+   "title": "IT Intern Project Coordinator",
+   "location": "AutoNation Headquarters",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://autonation.wd5.myworkdayjobs.com/Careers/job/AutoNation-Headquarters/IT-Intern-Project-Coordinator_JR2026153055",
+   "posted_utc": "2026-12-01T11:27Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-01T17:27Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-01T17:32Z",
+   "due_hour_utc": "2026-12-01T18:00Z",
+   "due_half_hour_utc": "2026-12-01T18:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-01T18:00Z"
+  },
   {
    "company": "Airbnb",
    "title": "Legal Intern, General Counsel",
@@ -13136,122 +13225,6 @@
    "due_hour_utc": "2026-11-28T19:00Z",
    "due_half_hour_utc": "2026-11-28T18:30Z",
    "send_slot_utc": "2026-11-28T19:00Z",
-   "critical": false,
-   "section": "4",
-   "fast": false
-  },
-  {
-   "company": "SEL",
-   "title": "Power Engineer Intern",
-   "location": "Pennsylvania - King of Prussia; Washington - Pullman",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "pursuing": false,
-   "url": "https://selinc.wd1.myworkdayjobs.com/sel/job/Pennsylvania---King-of-Prussia/Power-Engineer-Intern_2026-21156",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-11-28T17:23Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "published_utc": "2026-11-28T17:23Z",
-   "due_hour_utc": "2026-11-28T18:00Z",
-   "due_half_hour_utc": "2026-11-28T17:30Z",
-   "send_slot_utc": "2026-11-28T18:00Z",
-   "critical": false,
-   "section": "4",
-   "fast": false
-  },
-  {
-   "company": "SEL",
-   "title": "Electrical Engineering Intern",
-   "location": "North Carolina - Charlotte; Colorado - Lakewood",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "pursuing": false,
-   "url": "https://selinc.wd1.myworkdayjobs.com/sel/job/North-Carolina---Charlotte/Electrical-Engineering-Intern_2026-25502",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-11-28T17:23Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "published_utc": "2026-11-28T17:23Z",
-   "due_hour_utc": "2026-11-28T18:00Z",
-   "due_half_hour_utc": "2026-11-28T17:30Z",
-   "send_slot_utc": "2026-11-28T18:00Z",
-   "critical": false,
-   "section": "4",
-   "fast": false
-  },
-  {
-   "company": "Techtronic Industries (TTI)",
-   "title": "Electrical Engineer Internship",
-   "location": "Anderson, SC",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "pursuing": false,
-   "url": "https://tti.wd1.myworkdayjobs.com/tti_pe/job/Anderson-SC/Electrical-Engineer-Internship_R76027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-11-28T17:23Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "published_utc": "2026-11-28T17:23Z",
-   "due_hour_utc": "2026-11-28T18:00Z",
-   "due_half_hour_utc": "2026-11-28T17:30Z",
-   "send_slot_utc": "2026-11-28T18:00Z",
-   "critical": false,
-   "section": "4",
-   "fast": false
-  },
-  {
-   "company": "Smith+Nephew",
-   "title": "Co-Op Electrical Engineering",
-   "location": "Andover, MA",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "pursuing": false,
-   "url": "https://smithnephew.wd5.myworkdayjobs.com/External/job/Andover-MA/Co-Op-Electrical-Engineering_R92956-1",
-   "posted_utc": "2026-11-27T11:23Z",
-   "posted_hours_ago": 30.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-11-28T17:23Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "published_utc": "2026-11-28T17:23Z",
-   "due_hour_utc": "2026-11-28T18:00Z",
-   "due_half_hour_utc": "2026-11-28T17:30Z",
-   "send_slot_utc": "2026-11-28T18:00Z",
    "critical": false,
    "section": "4",
    "fast": false
