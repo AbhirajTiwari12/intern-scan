@@ -1,8 +1,55 @@
 {
- "run_utc": "2026-12-02T21:25:40Z",
- "elapsed_s": 304.3,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-02T21:35:54Z",
+ "elapsed_s": 305.5,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "ASML",
+   "title": "Internship - Experimental Physics & Measurement Development, Droplet Generator",
+   "location": "San Diego, CA, USA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": true,
+   "url": "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00358235?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-02T21:35Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "CVS Health",
+   "title": "Innovation & Technology Internship - Software Engineering: Platform & Applications -Summer 2027 Grad",
+   "location": "AZ Scottsdale",
+   "tier": "G4",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1081216?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-02T21:35Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -50,9 +97,9 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 505,
-   "items": 40397,
-   "errors": 14
+   "ok": 503,
+   "items": 34491,
+   "errors": 16
   },
   "direct:ashby": {
    "ok": 390,
@@ -70,9 +117,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 9,
-   "items": 786,
-   "errors": 92
+   "ok": 14,
+   "items": 842,
+   "errors": 91
   },
   "direct:google": {
    "ok": 1,
@@ -86,22 +133,22 @@
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1726,
+   "items": 1727,
    "errors": 0
   },
   "direct:lever": {
-   "ok": 140,
-   "items": 7255,
-   "errors": 2
+   "ok": 139,
+   "items": 7209,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 80,
-   "items": 324,
+   "items": 323,
    "errors": 4
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 487,
+   "items": 486,
    "errors": 0
   },
   "direct:rippling": {
@@ -121,12 +168,12 @@
   },
   "direct:avature": {
    "ok": 4,
-   "items": 74,
+   "items": 73,
    "errors": 0
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4396,
+   "items": 4397,
    "errors": 0
   },
   "direct:tiktok": {
@@ -140,9 +187,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1145,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -151,7 +198,7 @@
   },
   "direct:bamboohr": {
    "ok": 47,
-   "items": 854,
+   "items": 855,
    "errors": 0
   },
   "direct:recruitee": {
@@ -161,32 +208,32 @@
   }
  },
  "blocked_families": [],
- "errors": 132,
+ "errors": 135,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 972,
+ "skipped_out_of_time": 968,
  "family_seconds": {
-  "workday": 1670,
-  "lever": 171,
-  "oracle": 151,
-  "successfactors": 77,
-  "icims": 69,
-  "ashby": 59,
-  "greenhouse": 57,
-  "jibe": 53,
-  "eightfold": 37,
-  "smartrecruiters": 26,
-  "bamboohr": 24,
-  "avature": 19,
-  "workable": 13,
-  "rippling": 9,
+  "workday": 1731,
+  "lever": 164,
+  "oracle": 145,
+  "greenhouse": 127,
+  "jibe": 104,
+  "ashby": 97,
+  "successfactors": 83,
+  "icims": 57,
+  "eightfold": 40,
+  "smartrecruiters": 31,
+  "bamboohr": 23,
+  "avature": 17,
+  "rippling": 15,
+  "workable": 15,
   "tiktok": 5,
+  "deshaw": 4,
   "google": 3,
-  "talentbrew": 3,
-  "deshaw": 2,
+  "amazon": 2,
   "recruitee": 1,
-  "amazon": 1,
   "ibm": 1,
-  "apple": 0
+  "talentbrew": 1,
+  "apple": 1
  }
 }
