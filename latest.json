@@ -1,12 +1,63 @@
 {
- "run_utc": "2026-12-02T02:59:54Z",
- "elapsed_s": 303.1,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-02T03:10:03Z",
+ "elapsed_s": 304.2,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "Tesla",
+   "title": "Hardware Validation Engineer Intern",
+   "location": "Palo Alto, CA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": true,
+   "url": "https://www.tesla.com/careers/search/job/291638",
+   "posted_utc": "2026-12-02T02:56Z",
+   "posted_hours_ago": 0.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-02T03:10Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Tesla",
+   "title": "Test Engineer Intern - Vehicle Engineering",
+   "location": "Palo Alto, CA; Fremont, CA; California",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": true,
+   "url": "https://www.tesla.com/careers/search/job/291555",
+   "posted_utc": "2026-12-02T02:56Z",
+   "posted_hours_ago": 0.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-02T03:10Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 17858,
+   "items": 17865,
    "errors": 0
   },
   "zapply": {
@@ -21,7 +72,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 357,
+   "items": 364,
    "errors": 0
   },
   "swejoblists": {
@@ -51,7 +102,7 @@
   },
   "direct:greenhouse": {
    "ok": 505,
-   "items": 40348,
+   "items": 40350,
    "errors": 14
   },
   "direct:ashby": {
@@ -70,9 +121,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 32,
-   "items": 1813,
-   "errors": 60
+   "ok": 3,
+   "items": 293,
+   "errors": 110
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +141,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 138,
-   "items": 7185,
-   "errors": 4
+   "ok": 139,
+   "items": 7231,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 80,
@@ -101,7 +152,7 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 490,
+   "items": 491,
    "errors": 0
   },
   "direct:rippling": {
@@ -161,32 +212,32 @@
   }
  },
  "blocked_families": [],
- "errors": 104,
+ "errors": 153,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 981,
+ "skipped_out_of_time": 960,
  "family_seconds": {
-  "workday": 1787,
-  "lever": 319,
-  "oracle": 147,
-  "greenhouse": 87,
-  "successfactors": 59,
-  "ashby": 50,
-  "jibe": 42,
-  "icims": 39,
-  "eightfold": 36,
-  "smartrecruiters": 27,
-  "bamboohr": 24,
-  "avature": 17,
+  "workday": 1786,
+  "lever": 317,
+  "oracle": 126,
+  "successfactors": 48,
+  "greenhouse": 46,
+  "ashby": 40,
+  "jibe": 31,
+  "icims": 30,
+  "eightfold": 30,
+  "smartrecruiters": 23,
+  "bamboohr": 15,
+  "avature": 14,
   "rippling": 13,
-  "workable": 12,
-  "tiktok": 5,
+  "workable": 8,
+  "tiktok": 6,
   "google": 3,
-  "deshaw": 2,
-  "ibm": 2,
-  "recruitee": 1,
+  "deshaw": 1,
+  "ibm": 1,
   "amazon": 1,
   "apple": 1,
+  "recruitee": 1,
   "talentbrew": 1
  }
 }

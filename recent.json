@@ -1,24 +1,26 @@
 {
- "generated_utc": "2026-12-02T03:04:57Z",
+ "generated_utc": "2026-12-02T03:15:07Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-02T02:59:54Z",
-  "elapsed_s": 303.1,
-  "new_count": 0,
-  "errors": 104,
+  "run_utc": "2026-12-02T03:10:03Z",
+  "elapsed_s": 304.2,
+  "new_count": 2,
+  "errors": 153,
   "blocked_families": [],
-  "skipped_out_of_time": 981,
-  "direct_boards_ok": 1783,
-  "direct_boards_errors": 104,
+  "skipped_out_of_time": 960,
+  "direct_boards_ok": 1755,
+  "direct_boards_errors": 153,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
    "Groq",
+   "NVIDIA",
    "xAI"
   ]
  },
@@ -27,7 +29,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 635,
+   "postings": 634,
    "err": ""
   },
   {
@@ -55,7 +57,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 864,
+   "postings": 863,
    "err": ""
   },
   {
@@ -96,9 +98,9 @@
   {
    "company": "NVIDIA",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 268,
-   "err": ""
+   "err": "myworkdayjobs.com\", \"site\": \"NVIDIAExternalCareerSite\", \"tenant\": \"nvidia\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Physical Intelligence",
@@ -139,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2624,
+   "postings": 2625,
    "err": ""
   },
   {
@@ -322,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -341,9 +343,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 58,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -737,8 +739,72 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 562,
+ "count": 564,
  "items": [
+  {
+   "company": "Tesla",
+   "title": "Hardware Validation Engineer Intern",
+   "location": "Palo Alto, CA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": true,
+   "url": "https://www.tesla.com/careers/search/job/291638",
+   "posted_utc": "2026-12-02T02:56Z",
+   "posted_hours_ago": 0.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-02T03:10Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-02T03:15Z",
+   "due_hour_utc": "2026-12-02T04:00Z",
+   "due_half_hour_utc": "2026-12-02T03:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-02T03:30Z"
+  },
+  {
+   "company": "Tesla",
+   "title": "Test Engineer Intern - Vehicle Engineering",
+   "location": "Palo Alto, CA; Fremont, CA; California",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": true,
+   "url": "https://www.tesla.com/careers/search/job/291555",
+   "posted_utc": "2026-12-02T02:56Z",
+   "posted_hours_ago": 0.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-02T03:10Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-02T03:15Z",
+   "due_hour_utc": "2026-12-02T04:00Z",
+   "due_half_hour_utc": "2026-12-02T03:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-02T03:30Z"
+  },
   {
    "company": "Salesforce",
    "title": "Summer 2027 Intern - Applied Scientist, Optimization",
