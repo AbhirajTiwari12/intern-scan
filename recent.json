@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-02T06:08:41Z",
+ "generated_utc": "2026-12-02T06:18:50Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-02T06:03:35Z",
-  "elapsed_s": 305.7,
-  "new_count": 1,
-  "errors": 129,
+  "run_utc": "2026-12-02T06:13:46Z",
+  "elapsed_s": 304.2,
+  "new_count": 0,
+  "errors": 139,
   "blocked_families": [],
-  "skipped_out_of_time": 973,
-  "direct_boards_ok": 1766,
-  "direct_boards_errors": 129,
+  "skipped_out_of_time": 967,
+  "direct_boards_ok": 1762,
+  "direct_boards_errors": 139,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -739,7 +739,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 574,
+ "count": 573,
  "items": [
   {
    "company": "Stryker",
@@ -18049,39 +18049,9 @@
    "critical": false,
    "section": "4",
    "fast": false
-  },
-  {
-   "company": "HII",
-   "title": "SAFETY TECH SKILLBRIDGE INTERN",
-   "location": "",
-   "tier": "C-",
-   "group": "2",
-   "crucial": false,
-   "group_label": "Group 2 (C- tier)",
-   "pursuing": false,
-   "url": "https://careers.huntingtoningalls.com/job/Newport-News-SAFETY-TECH-SKILLBRIDGE-INTERN-Virg/1350392800/",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-11-29T06:13Z",
-   "terms": [],
-   "source": [
-    "direct:successfactors"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": true,
-   "dc_area": false,
-   "published_utc": "2026-11-29T06:17Z",
-   "due_hour_utc": "2026-11-29T07:00Z",
-   "due_half_hour_utc": "2026-11-29T06:30Z",
-   "send_slot_utc": "2026-11-29T07:00Z",
-   "critical": false,
-   "section": "2",
-   "fast": false
   }
  ],
- "backfill_count": 172,
+ "backfill_count": 171,
  "backfill": [
   {
    "company": "PPL",
@@ -23347,36 +23317,6 @@
    "critical": false,
    "section": "1",
    "fast": true
-  },
-  {
-   "company": "GM financial",
-   "title": "Intern - Business Automation",
-   "location": "Fort Worth, TX, United States",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/260796",
-   "posted_utc": "2026-09-24T12:00Z",
-   "posted_hours_ago": 1578.2,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-11-29T06:13Z",
-   "terms": [],
-   "source": [
-    "direct:oracle"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "published_utc": "2026-11-29T06:17Z",
-   "due_hour_utc": "2026-11-29T07:00Z",
-   "due_half_hour_utc": "2026-11-29T06:30Z",
-   "send_slot_utc": "2026-11-29T07:00Z",
-   "critical": true,
-   "section": "critical",
-   "fast": false
   }
  ]
 }
