@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-02T11:30:54Z",
- "elapsed_s": 305.6,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-02T11:41:13Z",
+ "elapsed_s": 303.4,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Microsoft",
+   "title": "Critical Environment Technician Intern",
+   "location": "Middenmeer, NH, NL",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557053171",
+   "posted_utc": "2026-12-02T11:26Z",
+   "posted_hours_ago": 0.2,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-02T11:41Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,12 +75,12 @@
   },
   "direct:greenhouse": {
    "ok": 505,
-   "items": 40362,
+   "items": 40365,
    "errors": 14
   },
   "direct:ashby": {
    "ok": 390,
-   "items": 17020,
+   "items": 17019,
    "errors": 14
   },
   "direct:apple": {
@@ -71,8 +95,8 @@
   },
   "direct:workday": {
    "ok": 11,
-   "items": 588,
-   "errors": 96
+   "items": 704,
+   "errors": 90
   },
   "direct:google": {
    "ok": 1,
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1137,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 137,
+ "errors": 130,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 966,
+ "skipped_out_of_time": 972,
  "family_seconds": {
-  "workday": 1721,
-  "lever": 192,
-  "oracle": 123,
-  "successfactors": 64,
-  "greenhouse": 54,
-  "ashby": 50,
-  "icims": 37,
-  "jibe": 34,
-  "eightfold": 26,
-  "smartrecruiters": 23,
-  "avature": 15,
-  "bamboohr": 13,
-  "rippling": 11,
-  "workable": 9,
-  "tiktok": 6,
-  "google": 4,
-  "deshaw": 2,
-  "amazon": 1,
+  "workday": 1698,
+  "lever": 317,
+  "oracle": 114,
+  "successfactors": 43,
+  "eightfold": 43,
+  "ashby": 33,
+  "greenhouse": 27,
+  "smartrecruiters": 20,
+  "icims": 20,
+  "jibe": 18,
+  "avature": 13,
+  "rippling": 12,
+  "bamboohr": 11,
+  "workable": 6,
+  "tiktok": 5,
+  "deshaw": 3,
+  "google": 2,
   "talentbrew": 1,
   "ibm": 1,
   "recruitee": 1,
-  "apple": 1
+  "amazon": 1,
+  "apple": 0
  }
 }
