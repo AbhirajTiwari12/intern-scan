@@ -1,22 +1,22 @@
 {
- "run_utc": "2026-12-02T19:53:17Z",
- "elapsed_s": 305.6,
+ "run_utc": "2026-12-02T20:03:31Z",
+ "elapsed_s": 303.4,
  "new_count": 2,
  "new": [
   {
-   "company": "Boston Dynamics",
-   "title": "Actuation Mechanical Engineer Intern",
-   "location": "Waltham",
-   "tier": "B+",
-   "group": "top",
-   "crucial": true,
-   "group_label": "Top tier (B+ or above)",
+   "company": "AeroVironment",
+   "title": "Mechanical Engineering Intern -Titan",
+   "location": "San Diego, CA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
    "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-bostondynamics-boston-dynamics-R3446?s=gh-internships-2027",
+   "url": "https://zapply.jobs/l/d/workday-avav-avav-9201?s=gh-internships-2027",
    "posted_utc": null,
    "posted_hours_ago": null,
    "posted_precision": "none",
-   "first_seen_utc": "2026-12-02T19:53Z",
+   "first_seen_utc": "2026-12-02T20:03Z",
    "terms": [],
    "source": [
     "zapply"
@@ -27,27 +27,27 @@
    "dc_area": false
   },
   {
-   "company": "TikTok",
-   "title": "Talent Acquisition Intern (TikTok Shop) - 2027 Start",
-   "location": "Los Angeles, California, United States of America",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
+   "company": "AECOM",
+   "title": "Mechanical Engineering Intern",
+   "location": "Hunt Valley, MD, us",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
    "pursuing": false,
-   "url": "https://lifeattiktok.com/search/7667808988104476981",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-02T19:53Z",
+   "url": "https://jobs.smartrecruiters.com/AECOM2/744000164877759",
+   "posted_utc": "2026-12-02T19:56Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-02T20:03Z",
    "terms": [],
    "source": [
-    "direct:tiktok"
+    "direct:smartrecruiters"
    ],
-   "eligibility": "unknown",
+   "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": true
   }
  ],
  "sources": {
@@ -97,13 +97,13 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 503,
-   "items": 37520,
-   "errors": 16
+   "ok": 505,
+   "items": 40354,
+   "errors": 14
   },
   "direct:ashby": {
    "ok": 390,
-   "items": 16932,
+   "items": 16927,
    "errors": 14
   },
   "direct:apple": {
@@ -117,9 +117,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 17,
-   "items": 1021,
-   "errors": 85
+   "ok": 10,
+   "items": 680,
+   "errors": 87
   },
   "direct:google": {
    "ok": 1,
@@ -137,9 +137,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 140,
-   "items": 7249,
-   "errors": 2
+   "ok": 128,
+   "items": 6739,
+   "errors": 14
   },
   "direct:workable": {
    "ok": 80,
@@ -163,18 +163,18 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4533,
+   "items": 4535,
    "errors": 0
   },
   "direct:avature": {
    "ok": 4,
-   "items": 76,
+   "items": 74,
    "errors": 0
   },
   "direct:oracle": {
-   "ok": 103,
-   "items": 4392,
-   "errors": 0
+   "ok": 102,
+   "items": 4343,
+   "errors": 1
   },
   "direct:tiktok": {
    "ok": 1,
@@ -188,7 +188,7 @@
   },
   "direct:successfactors": {
    "ok": 58,
-   "items": 1145,
+   "items": 1146,
    "errors": 2
   },
   "direct:ibm": {
@@ -208,32 +208,32 @@
   }
  },
  "blocked_families": [],
- "errors": 128,
+ "errors": 141,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 971,
+ "skipped_out_of_time": 976,
  "family_seconds": {
-  "workday": 1712,
-  "lever": 221,
-  "oracle": 122,
-  "greenhouse": 111,
-  "successfactors": 47,
-  "ashby": 45,
-  "eightfold": 38,
-  "icims": 34,
-  "jibe": 27,
-  "smartrecruiters": 24,
-  "avature": 16,
-  "bamboohr": 14,
-  "rippling": 13,
-  "workable": 7,
-  "tiktok": 5,
-  "google": 4,
+  "workday": 1696,
+  "lever": 525,
+  "oracle": 166,
+  "icims": 67,
+  "successfactors": 66,
+  "greenhouse": 58,
+  "jibe": 51,
+  "ashby": 48,
+  "eightfold": 34,
+  "smartrecruiters": 28,
+  "bamboohr": 26,
+  "avature": 21,
+  "workable": 15,
+  "rippling": 11,
+  "tiktok": 3,
+  "google": 3,
   "deshaw": 2,
-  "talentbrew": 1,
+  "talentbrew": 2,
+  "recruitee": 1,
   "ibm": 1,
   "amazon": 1,
-  "recruitee": 1,
   "apple": 1
  }
 }
