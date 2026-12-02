@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-02T21:20:24Z",
+ "generated_utc": "2026-12-02T21:30:45Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-02T21:15:18Z",
-  "elapsed_s": 305.5,
-  "new_count": 2,
-  "errors": 140,
+  "run_utc": "2026-12-02T21:25:40Z",
+  "elapsed_s": 304.3,
+  "new_count": 0,
+  "errors": 132,
   "blocked_families": [],
-  "skipped_out_of_time": 973,
-  "direct_boards_ok": 1755,
-  "direct_boards_errors": 140,
+  "skipped_out_of_time": 972,
+  "direct_boards_ok": 1764,
+  "direct_boards_errors": 132,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -21,8 +21,6 @@
    "Google DeepMind",
    "Groq",
    "NVIDIA",
-   "Netflix",
-   "SpaceX",
    "xAI"
   ]
  },
@@ -31,7 +29,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 641,
+   "postings": 642,
    "err": ""
   },
   {
@@ -114,9 +112,9 @@
   {
    "company": "SpaceX",
    "ats": "greenhouse",
-   "ok": false,
-   "postings": 3280,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"spacex\"}: TimeoutError The read operation timed out"
+   "ok": true,
+   "postings": 3283,
+   "err": ""
   },
   {
    "company": "Stripe",
@@ -326,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -499,9 +497,9 @@
   {
    "company": "Netflix",
    "ats": "eightfold",
-   "ok": false,
+   "ok": true,
    "postings": 11,
-   "err": "{\"ats\": \"eightfold\", \"host\": \"explore.jobs.netflix.net\", \"slug\": \"netflix\"}: HTTPError HTTP Error 429: TOO MANY REQUESTS"
+   "err": ""
   },
   {
    "company": "Notion",
@@ -741,7 +739,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 670,
+ "count": 667,
  "items": [
   {
    "company": "Motorola Solutions",
@@ -20877,96 +20875,6 @@
    "due_half_hour_utc": "2026-11-29T22:30Z",
    "fast": false,
    "send_slot_utc": "2026-11-29T23:00Z"
-  },
-  {
-   "company": "Accenture",
-   "title": "Accenture Spring Internship 2027, Song",
-   "location": "",
-   "tier": "C-",
-   "group": "2",
-   "crucial": false,
-   "group_label": "Group 2 (C- tier)",
-   "pursuing": false,
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Helsinki/Accenture-Spring-Internship-2027--Song_R00374838",
-   "posted_utc": "2026-11-27T21:21Z",
-   "posted_hours_ago": 48.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-11-29T21:21Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "published_utc": "2026-11-29T21:25Z",
-   "due_hour_utc": "2026-11-29T22:00Z",
-   "due_half_hour_utc": "2026-11-29T21:30Z",
-   "send_slot_utc": "2026-11-29T22:00Z",
-   "critical": false,
-   "section": "2",
-   "fast": false
-  },
-  {
-   "company": "Accenture",
-   "title": "Accenture Spring Internship 2027, Industry & Enterprise",
-   "location": "",
-   "tier": "C-",
-   "group": "2",
-   "crucial": false,
-   "group_label": "Group 2 (C- tier)",
-   "pursuing": false,
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Helsinki/Accenture-Spring-Internship-2027--Industry---Enterprise_R00374229",
-   "posted_utc": "2026-11-27T21:21Z",
-   "posted_hours_ago": 48.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-11-29T21:21Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "published_utc": "2026-11-29T21:25Z",
-   "due_hour_utc": "2026-11-29T22:00Z",
-   "due_half_hour_utc": "2026-11-29T21:30Z",
-   "send_slot_utc": "2026-11-29T22:00Z",
-   "critical": false,
-   "section": "2",
-   "fast": false
-  },
-  {
-   "company": "Sandia National Laboratories",
-   "title": "Undergraduate Cyber Security Initiatives Intern",
-   "location": "Albuquerque, NM",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/1M9?s=y",
-   "posted_utc": "2026-11-29T12:00Z",
-   "posted_hours_ago": 9.4,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-11-29T21:21Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "published_utc": "2026-11-29T21:25Z",
-   "due_hour_utc": "2026-11-29T22:00Z",
-   "due_half_hour_utc": "2026-11-29T21:30Z",
-   "send_slot_utc": "2026-11-29T22:00Z",
-   "critical": false,
-   "section": "3",
-   "fast": false
   }
  ],
  "backfill_count": 167,
