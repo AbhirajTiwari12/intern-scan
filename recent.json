@@ -1,18 +1,19 @@
 {
- "generated_utc": "2026-12-02T07:51:01Z",
+ "generated_utc": "2026-12-02T08:01:12Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-02T07:45:55Z",
-  "elapsed_s": 305.5,
-  "new_count": 0,
-  "errors": 138,
+  "run_utc": "2026-12-02T07:56:06Z",
+  "elapsed_s": 305.8,
+  "new_count": 2,
+  "errors": 141,
   "blocked_families": [],
-  "skipped_out_of_time": 968,
-  "direct_boards_ok": 1762,
-  "direct_boards_errors": 138,
+  "skipped_out_of_time": 978,
+  "direct_boards_ok": 1749,
+  "direct_boards_errors": 141,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
+   "1X",
    "ASML",
    "Arm",
    "Boston Dynamics",
@@ -280,9 +281,9 @@
   {
    "company": "1X",
    "ats": "ashby",
-   "ok": true,
+   "ok": false,
    "postings": 120,
-   "err": ""
+   "err": "direct:ashby {\"ats\": \"ashby\", \"slug\": \"1x\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Agility Robotics",
@@ -324,13 +325,13 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 160,
+   "postings": 161,
    "err": ""
   },
   {
@@ -739,8 +740,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 579,
+ "count": 580,
  "items": [
+  {
+   "company": "Intel",
+   "title": "Ocotillo Technology Fabrication Process Engineering (Undergraduate - Intern)",
+   "location": "US, Arizona, Phoenix",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-intel-external-JR0286506?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-02T07:56Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-02T08:01Z",
+   "due_hour_utc": "2026-12-02T09:00Z",
+   "due_half_hour_utc": "2026-12-02T08:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-02T08:30Z"
+  },
   {
    "company": "AQR",
    "title": "Arbitrage Micro-Intern",
@@ -18231,8 +18262,38 @@
    "fast": false
   }
  ],
- "backfill_count": 171,
+ "backfill_count": 172,
  "backfill": [
+  {
+   "company": "Astranis",
+   "title": "Power Electronics Intern (Winter 2027)",
+   "location": "San Francisco",
+   "tier": "B+",
+   "group": "top",
+   "crucial": true,
+   "group_label": "Top tier (B+ or above)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/astranis/jobs/4706427006",
+   "posted_utc": "2026-09-23T03:29Z",
+   "posted_hours_ago": 1684.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-02T07:56Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "us_person",
+   "eligibility_note": "on The base pay for this position is $29.00 per hour. Base Hourly Pay $29 &mdash; $29 USD U.S. Citizenship, Lawful Permanent Residency, or Refugee/Asylee Status Required (To comply with U.S. Gover",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "top",
+   "published_utc": "2026-12-02T08:01Z",
+   "due_hour_utc": "2026-12-02T09:00Z",
+   "due_half_hour_utc": "2026-12-02T08:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-02T08:30Z"
+  },
   {
    "company": "PPL",
    "title": "AI Governance & Automation Intern",
