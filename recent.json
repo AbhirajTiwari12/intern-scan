@@ -1,23 +1,21 @@
 {
- "generated_utc": "2026-12-02T14:09:19Z",
+ "generated_utc": "2026-12-02T14:19:35Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-02T14:04:15Z",
-  "elapsed_s": 303.9,
-  "new_count": 1,
-  "errors": 137,
+  "run_utc": "2026-12-02T14:14:32Z",
+  "elapsed_s": 303.1,
+  "new_count": 0,
+  "errors": 109,
   "blocked_families": [],
-  "skipped_out_of_time": 970,
-  "direct_boards_ok": 1761,
-  "direct_boards_errors": 137,
+  "skipped_out_of_time": 977,
+  "direct_boards_ok": 1782,
+  "direct_boards_errors": 109,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
-   "GM",
    "Google DeepMind",
    "Groq",
    "NVIDIA",
@@ -120,7 +118,7 @@
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 763,
+   "postings": 764,
    "err": ""
   },
   {
@@ -343,9 +341,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 58,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -659,14 +657,14 @@
    "company": "Virtu",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 42,
+   "postings": 43,
    "err": ""
   },
   {
    "company": "Zipline",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 309,
+   "postings": 307,
    "err": ""
   },
   {
@@ -707,9 +705,9 @@
   {
    "company": "GM",
    "ats": "workday",
-   "ok": false,
-   "postings": 112,
-   "err": "rs.wd5.myworkdayjobs.com\", \"site\": \"Careers_GM\", \"tenant\": \"generalmotors\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "postings": 95,
+   "err": ""
   }
  ],
  "sections": [
