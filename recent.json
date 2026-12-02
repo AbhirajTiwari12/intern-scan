@@ -1,25 +1,27 @@
 {
- "generated_utc": "2026-12-02T05:27:51Z",
+ "generated_utc": "2026-12-02T05:38:05Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-02T05:22:47Z",
-  "elapsed_s": 304.2,
-  "new_count": 4,
-  "errors": 131,
+  "run_utc": "2026-12-02T05:33:01Z",
+  "elapsed_s": 304.1,
+  "new_count": 0,
+  "errors": 136,
   "blocked_families": [],
-  "skipped_out_of_time": 970,
-  "direct_boards_ok": 1767,
-  "direct_boards_errors": 131,
+  "skipped_out_of_time": 971,
+  "direct_boards_ok": 1761,
+  "direct_boards_errors": 136,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
    "Groq",
    "NVIDIA",
+   "SpaceX",
    "xAI"
   ]
  },
@@ -111,9 +113,9 @@
   {
    "company": "SpaceX",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 3271,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"spacex\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Stripe",
@@ -140,7 +142,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2623,
+   "postings": 2621,
    "err": ""
   },
   {
@@ -210,7 +212,7 @@
    "company": "IMC",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 147,
+   "postings": 146,
    "err": ""
   },
   {
@@ -342,9 +344,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 58,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -567,7 +569,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 745,
+   "postings": 746,
    "err": ""
   },
   {
