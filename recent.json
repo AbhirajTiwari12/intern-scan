@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-02T13:48:48Z",
+ "generated_utc": "2026-12-02T13:59:10Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-02T13:43:45Z",
-  "elapsed_s": 303.2,
-  "new_count": 0,
-  "errors": 126,
+  "run_utc": "2026-12-02T13:54:07Z",
+  "elapsed_s": 303.4,
+  "new_count": 1,
+  "errors": 139,
   "blocked_families": [],
-  "skipped_out_of_time": 983,
-  "direct_boards_ok": 1759,
-  "direct_boards_errors": 126,
+  "skipped_out_of_time": 969,
+  "direct_boards_ok": 1760,
+  "direct_boards_errors": 139,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -21,6 +21,7 @@
    "Google DeepMind",
    "Groq",
    "NVIDIA",
+   "SpaceX",
    "xAI"
   ]
  },
@@ -57,7 +58,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 864,
+   "postings": 863,
    "err": ""
   },
   {
@@ -112,9 +113,9 @@
   {
    "company": "SpaceX",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 3286,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"spacex\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Stripe",
@@ -141,7 +142,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2621,
+   "postings": 2622,
    "err": ""
   },
   {
@@ -739,8 +740,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 590,
+ "count": 591,
  "items": [
+  {
+   "company": "Wayve",
+   "title": "Intern, FORGE",
+   "location": "London, United Kingdom; Vancouver, Canada; Sunnyvale, California USA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://jobs.ashbyhq.com/wayve/cc8748b7-4391-4a04-a302-75413ccd0ee1",
+   "posted_utc": "2026-12-02T13:52Z",
+   "posted_hours_ago": 0.0,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-02T13:54Z",
+   "terms": [],
+   "source": [
+    "direct:ashby"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-02T13:59Z",
+   "due_hour_utc": "2026-12-02T14:00Z",
+   "due_half_hour_utc": "2026-12-02T14:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-02T14:00Z"
+  },
   {
    "company": "Eli Lilly and Company",
    "title": "Technology Intern",

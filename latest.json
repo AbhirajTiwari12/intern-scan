@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-02T13:43:45Z",
- "elapsed_s": 303.2,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-02T13:54:07Z",
+ "elapsed_s": 303.4,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Wayve",
+   "title": "Intern, FORGE",
+   "location": "London, United Kingdom; Vancouver, Canada; Sunnyvale, California USA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://jobs.ashbyhq.com/wayve/cc8748b7-4391-4a04-a302-75413ccd0ee1",
+   "posted_utc": "2026-12-02T13:52Z",
+   "posted_hours_ago": 0.0,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-02T13:54Z",
+   "terms": [],
+   "source": [
+    "direct:ashby"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -50,13 +74,13 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 505,
-   "items": 40360,
-   "errors": 14
+   "ok": 504,
+   "items": 37073,
+   "errors": 15
   },
   "direct:ashby": {
    "ok": 390,
-   "items": 17014,
+   "items": 17008,
    "errors": 14
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 5,
-   "items": 303,
-   "errors": 85
+   "ok": 7,
+   "items": 459,
+   "errors": 97
   },
   "direct:google": {
    "ok": 1,
@@ -91,7 +115,7 @@
   },
   "direct:lever": {
    "ok": 140,
-   "items": 7238,
+   "items": 7237,
    "errors": 2
   },
   "direct:workable": {
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 126,
+ "errors": 139,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 983,
+ "skipped_out_of_time": 969,
  "family_seconds": {
-  "workday": 1712,
-  "lever": 187,
-  "oracle": 137,
-  "successfactors": 50,
-  "greenhouse": 49,
-  "eightfold": 43,
-  "ashby": 40,
-  "jibe": 36,
-  "icims": 32,
-  "smartrecruiters": 23,
-  "avature": 16,
-  "bamboohr": 15,
-  "rippling": 13,
-  "workable": 8,
-  "tiktok": 5,
+  "workday": 1732,
+  "oracle": 143,
+  "lever": 124,
+  "successfactors": 74,
+  "greenhouse": 70,
+  "icims": 63,
+  "ashby": 48,
+  "jibe": 47,
+  "eightfold": 38,
+  "smartrecruiters": 30,
+  "bamboohr": 19,
+  "avature": 18,
+  "workable": 14,
+  "rippling": 8,
+  "tiktok": 4,
   "google": 3,
   "deshaw": 2,
-  "talentbrew": 2,
-  "ibm": 1,
   "recruitee": 1,
+  "ibm": 1,
+  "talentbrew": 1,
   "amazon": 1,
-  "apple": 1
+  "apple": 0
  }
 }
