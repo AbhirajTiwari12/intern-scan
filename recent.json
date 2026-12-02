@@ -1,20 +1,19 @@
 {
- "generated_utc": "2026-12-02T18:15:11Z",
+ "generated_utc": "2026-12-02T18:25:31Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-02T18:10:05Z",
-  "elapsed_s": 305.7,
+  "run_utc": "2026-12-02T18:20:26Z",
+  "elapsed_s": 304.7,
   "new_count": 2,
-  "errors": 146,
+  "errors": 129,
   "blocked_families": [],
-  "skipped_out_of_time": 965,
+  "skipped_out_of_time": 982,
   "direct_boards_ok": 1757,
-  "direct_boards_errors": 146,
+  "direct_boards_errors": 129,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
-   "Anduril",
    "Arm",
    "Boston Dynamics",
    "Cursor",
@@ -22,6 +21,7 @@
    "Google DeepMind",
    "Groq",
    "NVIDIA",
+   "SpaceX",
    "xAI"
   ]
  },
@@ -79,7 +79,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 881,
+   "postings": 880,
    "err": ""
   },
   {
@@ -113,9 +113,9 @@
   {
    "company": "SpaceX",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 3280,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"spacex\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Stripe",
@@ -141,9 +141,9 @@
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 2624,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"andurilindustries\"}: TimeoutError The read operation timed out"
+   "err": ""
   },
   {
    "company": "Applied Intuition",
@@ -296,7 +296,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 188,
+   "postings": 189,
    "err": ""
   },
   {
@@ -325,7 +325,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -569,14 +569,14 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 744,
+   "postings": 742,
    "err": ""
   },
   {
    "company": "Roblox",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 260,
+   "postings": 259,
    "err": ""
   },
   {
@@ -667,7 +667,7 @@
    "company": "Zipline",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 308,
+   "postings": 307,
    "err": ""
   },
   {
@@ -740,8 +740,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 632,
+ "count": 634,
  "items": [
+  {
+   "company": "Carlisle Companies",
+   "title": "R&D Analytical Intern (Spring Semester)",
+   "location": "Carlisle, Pennsylvania, us",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.smartrecruiters.com/Carlisle/3743990017193706",
+   "posted_utc": "2026-12-02T18:11Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-02T18:20Z",
+   "terms": [],
+   "source": [
+    "direct:smartrecruiters"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-02T18:25Z",
+   "due_hour_utc": "2026-12-02T19:00Z",
+   "due_half_hour_utc": "2026-12-02T18:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-02T19:00Z"
+  },
+  {
+   "company": "ExxonMobil",
+   "title": "Indigenous Internship Program - Temporary (Cold Lake, AB)",
+   "location": "",
+   "tier": "G4",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://jobs.exxonmobil.com/Imperial/job/Cold-Lake-Indigenous-Internship-Program-Temporary-%28Cold-Lake%2C-AB%29-AB-T0A-2E0/1455248800/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-02T18:20Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-02T18:25Z",
+   "due_hour_utc": "2026-12-02T19:00Z",
+   "due_half_hour_utc": "2026-12-02T18:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-02T19:00Z"
+  },
   {
    "company": "General Dynamics",
    "title": "Cybersecurity Defense and Resilience Intern",
