@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-02T13:07:58Z",
+ "generated_utc": "2026-12-02T13:18:06Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-02T13:02:53Z",
-  "elapsed_s": 304.3,
-  "new_count": 0,
-  "errors": 137,
+  "run_utc": "2026-12-02T13:13:03Z",
+  "elapsed_s": 303.1,
+  "new_count": 2,
+  "errors": 146,
   "blocked_families": [],
-  "skipped_out_of_time": 972,
-  "direct_boards_ok": 1759,
-  "direct_boards_errors": 137,
+  "skipped_out_of_time": 966,
+  "direct_boards_ok": 1756,
+  "direct_boards_errors": 146,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -21,6 +21,7 @@
    "Google DeepMind",
    "Groq",
    "NVIDIA",
+   "SpaceX",
    "xAI"
   ]
  },
@@ -112,9 +113,9 @@
   {
    "company": "SpaceX",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 3282,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"spacex\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Stripe",
@@ -505,7 +506,7 @@
    "company": "Notion",
    "ats": "ashby",
    "ok": true,
-   "postings": 180,
+   "postings": 179,
    "err": ""
   },
   {
@@ -739,8 +740,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 588,
+ "count": 590,
  "items": [
+  {
+   "company": "Eli Lilly and Company",
+   "title": "Technology Intern",
+   "location": "Indianapolis, IN Boston, MA Kenosha, WI",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/1Pf?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-02T13:13Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-02T13:18Z",
+   "due_hour_utc": "2026-12-02T14:00Z",
+   "due_half_hour_utc": "2026-12-02T13:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-02T14:00Z"
+  },
+  {
+   "company": "Eli Lilly and Company",
+   "title": "Customer Insights & Analytics Data Engineering Intern",
+   "location": "Indianapolis, IN",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/1Pg?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-02T13:13Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-02T13:18Z",
+   "due_hour_utc": "2026-12-02T14:00Z",
+   "due_half_hour_utc": "2026-12-02T13:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-02T14:00Z"
+  },
   {
    "company": "IBM",
    "title": "IBM Java Internship",
