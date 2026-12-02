@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-02T14:14:32Z",
- "elapsed_s": 303.1,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-02T14:24:54Z",
+ "elapsed_s": 303.4,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Nokia",
+   "title": "Engineering Support Co-op",
+   "location": "United States",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42004",
+   "posted_utc": "2026-12-02T12:00Z",
+   "posted_hours_ago": 2.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-02T14:24Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,12 +75,12 @@
   },
   "direct:greenhouse": {
    "ok": 505,
-   "items": 40350,
+   "items": 40351,
    "errors": 14
   },
   "direct:ashby": {
    "ok": 390,
-   "items": 17006,
+   "items": 17009,
    "errors": 14
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 28,
-   "items": 1666,
-   "errors": 68
+   "ok": 7,
+   "items": 410,
+   "errors": 100
   },
   "direct:google": {
    "ok": 1,
@@ -101,12 +125,12 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 485,
+   "items": 484,
    "errors": 0
   },
   "direct:rippling": {
    "ok": 62,
-   "items": 2026,
+   "items": 2024,
    "errors": 3
   },
   "direct:amazon": {
@@ -116,7 +140,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4542,
+   "items": 4540,
    "errors": 0
   },
   "direct:avature": {
@@ -126,7 +150,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4377,
+   "items": 4379,
    "errors": 0
   },
   "direct:tiktok": {
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1136,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 109,
+ "errors": 140,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 977,
+ "skipped_out_of_time": 966,
  "family_seconds": {
-  "workday": 1646,
-  "lever": 160,
-  "oracle": 143,
-  "icims": 83,
-  "successfactors": 62,
+  "workday": 1687,
+  "oracle": 126,
+  "lever": 87,
+  "icims": 61,
+  "jibe": 60,
   "ashby": 58,
-  "jibe": 52,
-  "greenhouse": 51,
+  "successfactors": 55,
+  "greenhouse": 44,
   "smartrecruiters": 28,
+  "eightfold": 24,
   "bamboohr": 23,
-  "avature": 20,
-  "eightfold": 20,
-  "workable": 16,
-  "rippling": 11,
-  "tiktok": 5,
-  "talentbrew": 3,
+  "avature": 18,
+  "workable": 13,
+  "rippling": 9,
+  "tiktok": 6,
   "google": 3,
-  "amazon": 2,
-  "recruitee": 2,
   "deshaw": 2,
   "ibm": 1,
+  "recruitee": 1,
+  "talentbrew": 1,
+  "amazon": 1,
   "apple": 1
  }
 }
