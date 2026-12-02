@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-02T05:02:27Z",
- "elapsed_s": 303.5,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-02T05:12:34Z",
+ "elapsed_s": 305.6,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Amazon.com Services LLC",
+   "title": "UX Researcher Intern \u2013 Summer 2027",
+   "location": "Seattle, WA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/amazon-3ee22c3f-d814-41d6-9e53-70ee2d5973c9?s=gh-awesome-ml-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-02T05:12Z",
+   "terms": [],
+   "source": [
+    "zapply-ml"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,7 +75,7 @@
   },
   "direct:greenhouse": {
    "ok": 505,
-   "items": 40345,
+   "items": 40346,
    "errors": 14
   },
   "direct:ashby": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 9,
-   "items": 542,
-   "errors": 95
+   "ok": 4,
+   "items": 303,
+   "errors": 92
   },
   "direct:google": {
    "ok": 1,
@@ -81,7 +105,7 @@
   },
   "direct:icims": {
    "ok": 167,
-   "items": 1184,
+   "items": 1183,
    "errors": 2
   },
   "direct:jibe": {
@@ -101,7 +125,7 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 491,
+   "items": 490,
    "errors": 0
   },
   "direct:rippling": {
@@ -121,12 +145,12 @@
   },
   "direct:avature": {
    "ok": 4,
-   "items": 77,
+   "items": 76,
    "errors": 0
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4379,
+   "items": 4375,
    "errors": 0
   },
   "direct:tiktok": {
@@ -141,7 +165,7 @@
   },
   "direct:successfactors": {
    "ok": 58,
-   "items": 1142,
+   "items": 1137,
    "errors": 2
   },
   "direct:ibm": {
@@ -151,7 +175,7 @@
   },
   "direct:bamboohr": {
    "ok": 47,
-   "items": 853,
+   "items": 852,
    "errors": 0
   },
   "direct:recruitee": {
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 136,
+ "errors": 133,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 969,
+ "skipped_out_of_time": 977,
  "family_seconds": {
-  "workday": 1716,
-  "oracle": 137,
-  "lever": 108,
-  "successfactors": 80,
-  "icims": 61,
-  "ashby": 52,
-  "jibe": 46,
-  "greenhouse": 44,
-  "eightfold": 31,
-  "smartrecruiters": 28,
-  "bamboohr": 22,
-  "avature": 16,
-  "workable": 15,
-  "rippling": 9,
-  "tiktok": 3,
-  "google": 3,
-  "talentbrew": 2,
+  "workday": 1714,
+  "lever": 148,
+  "oracle": 129,
+  "ashby": 54,
+  "successfactors": 51,
+  "greenhouse": 50,
+  "icims": 32,
+  "jibe": 31,
+  "eightfold": 24,
+  "smartrecruiters": 23,
+  "bamboohr": 15,
+  "avature": 13,
+  "rippling": 13,
+  "workable": 9,
+  "tiktok": 4,
+  "google": 4,
   "deshaw": 2,
-  "recruitee": 2,
-  "ibm": 1,
+  "ibm": 2,
+  "talentbrew": 1,
   "amazon": 1,
-  "apple": 0
+  "recruitee": 1,
+  "apple": 1
  }
 }
