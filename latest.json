@@ -1,79 +1,8 @@
 {
- "run_utc": "2026-12-02T15:16:03Z",
- "elapsed_s": 303.6,
- "new_count": 2,
- "new": [
-  {
-   "company": "Minitab",
-   "title": "DevOps Software Engineering Intern",
-   "location": "State College, Pennsylvania, United States",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://job-boards.greenhouse.io/minitab/jobs/8222281003",
-   "posted_utc": "2026-12-02T15:12Z",
-   "posted_hours_ago": 0.1,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-02T15:16Z",
-   "terms": [],
-   "source": [
-    "direct:greenhouse"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "Dominion Energy",
-   "title": "Nuclear Intern - Engineering Coordination Mechanical Engineer - Surry",
-   "location": "",
-   "tier": "G4",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://careers.dominionenergy.com/job/SURRY-Nuclear-Intern-Engineering-Coordination-Mechanical-Engineer-Surry-VA-23883/1455158400/",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-02T15:16Z",
-   "terms": [],
-   "source": [
-    "direct:successfactors"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "Rivet Industries",
-   "title": "Intern, Hardware Engineering (Summer 2027)",
-   "location": "San Jose, CA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jobs.ashbyhq.com/rivet/cf3e621b-a071-40d1-8956-cef7b500b735",
-   "posted_utc": "2026-12-02T15:07Z",
-   "posted_hours_ago": 0.1,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-02T15:16Z",
-   "terms": [],
-   "source": [
-    "direct:ashby"
-   ],
-   "eligibility": "citizen_or_clearance",
-   "eligibility_note": "characteristic protected by applicable law. Certain roles may require U.S. Person status, security clearance eligibility, or other requirements imposed by law or government contract.",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "skip_reason": "posting requires U.S. citizenship or a clearance"
-  }
- ],
+ "run_utc": "2026-12-02T15:26:14Z",
+ "elapsed_s": 304.1,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -92,7 +21,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 353,
+   "items": 352,
    "errors": 0
   },
   "swejoblists": {
@@ -122,12 +51,12 @@
   },
   "direct:greenhouse": {
    "ok": 505,
-   "items": 40348,
+   "items": 40346,
    "errors": 14
   },
   "direct:ashby": {
    "ok": 390,
-   "items": 17007,
+   "items": 17006,
    "errors": 14
   },
   "direct:apple": {
@@ -141,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 7,
-   "items": 478,
-   "errors": 91
+   "ok": 13,
+   "items": 845,
+   "errors": 81
   },
   "direct:google": {
    "ok": 1,
@@ -157,13 +86,13 @@
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1717,
+   "items": 1716,
    "errors": 0
   },
   "direct:lever": {
-   "ok": 138,
-   "items": 6819,
-   "errors": 4
+   "ok": 136,
+   "items": 6629,
+   "errors": 6
   },
   "direct:workable": {
    "ok": 80,
@@ -171,9 +100,9 @@
    "errors": 4
   },
   "direct:eightfold": {
-   "ok": 9,
-   "items": 428,
-   "errors": 1
+   "ok": 10,
+   "items": 484,
+   "errors": 0
   },
   "direct:rippling": {
    "ok": 62,
@@ -187,12 +116,12 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4540,
+   "items": 4539,
    "errors": 0
   },
   "direct:avature": {
    "ok": 4,
-   "items": 77,
+   "items": 76,
    "errors": 0
   },
   "direct:oracle": {
@@ -222,7 +151,7 @@
   },
   "direct:bamboohr": {
    "ok": 47,
-   "items": 851,
+   "items": 850,
    "errors": 0
   },
   "direct:recruitee": {
@@ -232,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 135,
+ "errors": 126,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 975,
+ "skipped_out_of_time": 979,
  "family_seconds": {
-  "workday": 1679,
-  "lever": 438,
-  "oracle": 144,
-  "greenhouse": 72,
-  "successfactors": 64,
-  "ashby": 54,
-  "eightfold": 47,
-  "jibe": 46,
-  "icims": 42,
-  "smartrecruiters": 26,
-  "bamboohr": 18,
-  "avature": 18,
-  "rippling": 12,
-  "workable": 12,
+  "workday": 1623,
+  "lever": 473,
+  "oracle": 122,
+  "successfactors": 84,
+  "greenhouse": 47,
+  "ashby": 43,
+  "eightfold": 31,
+  "icims": 30,
+  "jibe": 29,
+  "smartrecruiters": 23,
+  "avature": 16,
+  "bamboohr": 15,
+  "rippling": 13,
+  "workable": 9,
   "tiktok": 5,
   "google": 3,
-  "ibm": 2,
   "deshaw": 1,
-  "amazon": 1,
+  "ibm": 1,
   "talentbrew": 1,
   "recruitee": 1,
+  "amazon": 1,
   "apple": 1
  }
 }
