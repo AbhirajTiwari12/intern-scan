@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-02T22:21:51Z",
+ "generated_utc": "2026-12-02T22:32:09Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-02T22:16:45Z",
-  "elapsed_s": 305.7,
-  "new_count": 1,
-  "errors": 135,
+  "run_utc": "2026-12-02T22:27:06Z",
+  "elapsed_s": 303.4,
+  "new_count": 2,
+  "errors": 140,
   "blocked_families": [],
-  "skipped_out_of_time": 972,
-  "direct_boards_ok": 1761,
-  "direct_boards_errors": 135,
+  "skipped_out_of_time": 968,
+  "direct_boards_ok": 1760,
+  "direct_boards_errors": 140,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -21,6 +21,7 @@
    "Google DeepMind",
    "Groq",
    "NVIDIA",
+   "SpaceX",
    "xAI"
   ]
  },
@@ -112,15 +113,15 @@
   {
    "company": "SpaceX",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 3287,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"spacex\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 763,
+   "postings": 762,
    "err": ""
   },
   {
@@ -141,7 +142,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2623,
+   "postings": 2622,
    "err": ""
   },
   {
@@ -246,7 +247,7 @@
    "company": "Ramp",
    "ats": "ashby",
    "ok": true,
-   "postings": 176,
+   "postings": 175,
    "err": ""
   },
   {
@@ -561,7 +562,7 @@
    "company": "Replit",
    "ats": "ashby",
    "ok": true,
-   "postings": 38,
+   "postings": 39,
    "err": ""
   },
   {
@@ -673,7 +674,7 @@
    "company": "Zoox",
    "ats": "lever",
    "ok": true,
-   "postings": 245,
+   "postings": 244,
    "err": ""
   },
   {
@@ -739,8 +740,70 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 677,
+ "count": 679,
  "items": [
+  {
+   "company": "JM Family Enterprises",
+   "title": "Digital Content Writing Intern",
+   "location": "Florida - Deerfield Beach",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-jmfamily-jmfamily-external-JR105184?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-02T22:27Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-02T22:32Z",
+   "due_hour_utc": "2026-12-02T23:00Z",
+   "due_half_hour_utc": "2026-12-02T23:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-02T23:00Z"
+  },
+  {
+   "company": "Diamond Foundry",
+   "title": "Front End Engineering Team Intern",
+   "location": "Bay Area, CA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.lever.co/diamondfoundry/dbc873fa-215c-4eaf-b571-49eb34f47a85",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-02T22:27Z",
+   "terms": [
+    "Not specified"
+   ],
+   "source": [
+    "applyguy"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-02T22:32Z",
+   "due_hour_utc": "2026-12-02T23:00Z",
+   "due_half_hour_utc": "2026-12-02T23:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-02T23:00Z"
+  },
   {
    "company": "Lockheed Martin",
    "title": "Cyber Security Intern - Summer 2027",
