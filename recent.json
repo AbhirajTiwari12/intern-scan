@@ -1,19 +1,20 @@
 {
- "generated_utc": "2026-12-02T20:49:38Z",
+ "generated_utc": "2026-12-02T20:59:52Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-02T20:44:32Z",
-  "elapsed_s": 305.7,
+  "run_utc": "2026-12-02T20:54:47Z",
+  "elapsed_s": 304.2,
   "new_count": 2,
-  "errors": 113,
+  "errors": 141,
   "blocked_families": [],
-  "skipped_out_of_time": 989,
-  "direct_boards_ok": 1766,
-  "direct_boards_errors": 113,
+  "skipped_out_of_time": 959,
+  "direct_boards_ok": 1768,
+  "direct_boards_errors": 141,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
+   "Anduril",
    "Arm",
    "Boston Dynamics",
    "Cursor",
@@ -140,9 +141,9 @@
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 2623,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"andurilindustries\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Applied Intuition",
@@ -176,7 +177,7 @@
    "company": "DRW",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 147,
+   "postings": 148,
    "err": ""
   },
   {
@@ -246,7 +247,7 @@
    "company": "Ramp",
    "ats": "ashby",
    "ok": true,
-   "postings": 178,
+   "postings": 177,
    "err": ""
   },
   {
@@ -267,7 +268,7 @@
    "company": "Tenstorrent",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 143,
+   "postings": 141,
    "err": ""
   },
   {
@@ -324,7 +325,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -568,7 +569,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 746,
+   "postings": 745,
    "err": ""
   },
   {
@@ -739,8 +740,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 660,
+ "count": 662,
  "items": [
+  {
+   "company": "Micron",
+   "title": "Intern - DRAM PI",
+   "location": "Boise, Idaho, United States of...",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/eightfold-micron-43785486?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-02T20:54Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-02T20:59Z",
+   "due_hour_utc": "2026-12-02T21:00Z",
+   "due_half_hour_utc": "2026-12-02T21:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-02T21:00Z"
+  },
+  {
+   "company": "Nokia",
+   "title": "Opto-Electronic Subsystems Summer Intern",
+   "location": "United States",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42179",
+   "posted_utc": "2026-12-02T12:00Z",
+   "posted_hours_ago": 8.9,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-02T20:54Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-02T20:59Z",
+   "due_hour_utc": "2026-12-02T21:00Z",
+   "due_half_hour_utc": "2026-12-02T21:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-02T21:00Z"
+  },
   {
    "company": "Nokia",
    "title": "Opto-Electronic Subsystems Intl. Co-op",
