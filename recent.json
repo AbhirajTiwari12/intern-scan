@@ -1,21 +1,22 @@
 {
- "generated_utc": "2026-12-02T17:13:40Z",
+ "generated_utc": "2026-12-02T17:24:01Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-02T17:08:37Z",
-  "elapsed_s": 302.9,
-  "new_count": 0,
-  "errors": 149,
+  "run_utc": "2026-12-02T17:18:58Z",
+  "elapsed_s": 303.4,
+  "new_count": 2,
+  "errors": 136,
   "blocked_families": [],
-  "skipped_out_of_time": 962,
-  "direct_boards_ok": 1757,
-  "direct_boards_errors": 149,
+  "skipped_out_of_time": 971,
+  "direct_boards_ok": 1761,
+  "direct_boards_errors": 136,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Anduril",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -343,9 +344,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 58,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -414,7 +415,7 @@
    "company": "Glean",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 115,
+   "postings": 114,
    "err": ""
   },
   {
@@ -568,7 +569,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 740,
+   "postings": 743,
    "err": ""
   },
   {
@@ -673,7 +674,7 @@
    "company": "Zoox",
    "ats": "lever",
    "ok": true,
-   "postings": 245,
+   "postings": 244,
    "err": ""
   },
   {
@@ -739,8 +740,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 624,
+ "count": 626,
  "items": [
+  {
+   "company": "Northrop Grumman",
+   "title": "2027 Cyber Systems Engineer Intern-Tampa FL",
+   "location": "United States-Florida-Tampa",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10249196?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-02T17:18Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-02T17:24Z",
+   "due_hour_utc": "2026-12-02T18:00Z",
+   "due_half_hour_utc": "2026-12-02T17:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-02T17:30Z"
+  },
+  {
+   "company": "Northrop Grumman",
+   "title": "2027 Supply Chain Intern - Northridge CA",
+   "location": "United States-California-Northridge",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10262739?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-02T17:18Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-02T17:24Z",
+   "due_hour_utc": "2026-12-02T18:00Z",
+   "due_half_hour_utc": "2026-12-02T17:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-02T17:30Z"
+  },
   {
    "company": "Aurora",
    "title": "Fleet Operations Technician - Apprentice",
