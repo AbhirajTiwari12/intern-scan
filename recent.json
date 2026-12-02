@@ -1,25 +1,28 @@
 {
- "generated_utc": "2026-12-02T21:10:08Z",
+ "generated_utc": "2026-12-02T21:20:24Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-02T21:05:03Z",
-  "elapsed_s": 305.6,
-  "new_count": 6,
-  "errors": 144,
+  "run_utc": "2026-12-02T21:15:18Z",
+  "elapsed_s": 305.5,
+  "new_count": 2,
+  "errors": 140,
   "blocked_families": [],
-  "skipped_out_of_time": 955,
-  "direct_boards_ok": 1769,
-  "direct_boards_errors": 144,
+  "skipped_out_of_time": 973,
+  "direct_boards_ok": 1755,
+  "direct_boards_errors": 140,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
    "Groq",
    "NVIDIA",
+   "Netflix",
+   "SpaceX",
    "xAI"
   ]
  },
@@ -28,7 +31,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 644,
+   "postings": 641,
    "err": ""
   },
   {
@@ -111,9 +114,9 @@
   {
    "company": "SpaceX",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 3280,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"spacex\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Stripe",
@@ -203,7 +206,7 @@
    "company": "Google",
    "ats": "google",
    "ok": true,
-   "postings": 71,
+   "postings": 70,
    "err": ""
   },
   {
@@ -342,9 +345,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 76,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -496,9 +499,9 @@
   {
    "company": "Netflix",
    "ats": "eightfold",
-   "ok": true,
+   "ok": false,
    "postings": 11,
-   "err": ""
+   "err": "{\"ats\": \"eightfold\", \"host\": \"explore.jobs.netflix.net\", \"slug\": \"netflix\"}: HTTPError HTTP Error 429: TOO MANY REQUESTS"
   },
   {
    "company": "Notion",
@@ -511,7 +514,7 @@
    "company": "Nuro",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 104,
+   "postings": 105,
    "err": ""
   },
   {
@@ -588,7 +591,7 @@
    "company": "Scale AI",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 161,
+   "postings": 162,
    "err": ""
   },
   {
@@ -738,8 +741,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 668,
+ "count": 670,
  "items": [
+  {
+   "company": "Motorola Solutions",
+   "title": "Cyber Security - 2027 Summer Internship (Chicago Hybrid)",
+   "location": "Chicago, IL, More...",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-motorolasolutions-careers-R71344?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-02T21:15Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-02T21:20Z",
+   "due_hour_utc": "2026-12-02T22:00Z",
+   "due_half_hour_utc": "2026-12-02T21:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-02T22:00Z"
+  },
+  {
+   "company": "Democratic Governors Association",
+   "title": "Spring 2027 Digital Internship",
+   "location": "Washington, DC",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.lever.co/dga/c7264d81-a636-41a6-8822-2fdbf1738ecf",
+   "posted_utc": "2026-12-02T21:06Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-02T21:15Z",
+   "terms": [],
+   "source": [
+    "direct:lever"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": true,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-02T21:20Z",
+   "due_hour_utc": "2026-12-02T22:00Z",
+   "due_half_hour_utc": "2026-12-02T21:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-02T22:00Z"
+  },
   {
    "company": "Applied Materials",
    "title": "2027 Instructional Systems Designer Intern/Co-Op-Bachelor's (Austin, TX)",
