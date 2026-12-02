@@ -1,21 +1,22 @@
 {
- "generated_utc": "2026-12-02T04:06:09Z",
+ "generated_utc": "2026-12-02T04:16:22Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-02T04:01:04Z",
-  "elapsed_s": 305.6,
-  "new_count": 0,
-  "errors": 134,
+  "run_utc": "2026-12-02T04:11:16Z",
+  "elapsed_s": 305.8,
+  "new_count": 1,
+  "errors": 138,
   "blocked_families": [],
   "skipped_out_of_time": 975,
-  "direct_boards_ok": 1759,
-  "direct_boards_errors": 134,
+  "direct_boards_ok": 1755,
+  "direct_boards_errors": 138,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
    "Boston Dynamics",
+   "Cognition",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -78,7 +79,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 886,
+   "postings": 885,
    "err": ""
   },
   {
@@ -161,9 +162,9 @@
   {
    "company": "Cognition",
    "ats": "ashby",
-   "ok": true,
+   "ok": false,
    "postings": 118,
-   "err": ""
+   "err": "direct:ashby {\"ats\": \"ashby\", \"slug\": \"cognition\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Cursor",
@@ -400,7 +401,7 @@
    "company": "Figure",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 32,
+   "postings": 31,
    "err": ""
   },
   {
@@ -739,8 +740,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 566,
+ "count": 567,
  "items": [
+  {
+   "company": "Corning",
+   "title": "Process Engineering Intern - Summer 2027",
+   "location": "",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://corningjobs.corning.com/job/Durham-Process-Engineering-Intern-Summer-2027-NC-27712/1446802400/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-02T04:11Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-02T04:16Z",
+   "due_hour_utc": "2026-12-02T05:00Z",
+   "due_half_hour_utc": "2026-12-02T04:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-02T05:00Z"
+  },
   {
    "company": "Royal Electric Company",
    "title": "Cybersecurity Intern",

@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-02T04:01:04Z",
- "elapsed_s": 305.6,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-02T04:11:16Z",
+ "elapsed_s": 305.8,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Corning",
+   "title": "Process Engineering Intern - Summer 2027",
+   "location": "",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://corningjobs.corning.com/job/Durham-Process-Engineering-Intern-Summer-2027-NC-27712/1446802400/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-02T04:11Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,13 +75,13 @@
   },
   "direct:greenhouse": {
    "ok": 505,
-   "items": 40353,
+   "items": 40350,
    "errors": 14
   },
   "direct:ashby": {
-   "ok": 390,
-   "items": 17016,
-   "errors": 14
+   "ok": 387,
+   "items": 16814,
+   "errors": 17
   },
   "direct:apple": {
    "ok": 1,
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 6,
-   "items": 507,
-   "errors": 92
+   "ok": 8,
+   "items": 670,
+   "errors": 90
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +114,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7173,
-   "errors": 3
+   "ok": 140,
+   "items": 7242,
+   "errors": 2
   },
   "direct:workable": {
    "ok": 80,
@@ -105,9 +129,9 @@
    "errors": 0
   },
   "direct:rippling": {
-   "ok": 62,
-   "items": 2023,
-   "errors": 3
+   "ok": 61,
+   "items": 1976,
+   "errors": 4
   },
   "direct:amazon": {
    "ok": 1,
@@ -115,9 +139,9 @@
    "errors": 0
   },
   "direct:smartrecruiters": {
-   "ok": 99,
-   "items": 4545,
-   "errors": 0
+   "ok": 96,
+   "items": 4387,
+   "errors": 3
   },
   "direct:avature": {
    "ok": 4,
@@ -126,7 +150,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4380,
+   "items": 4379,
    "errors": 0
   },
   "direct:tiktok": {
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 134,
+ "errors": 138,
  "baseline_sources": [],
  "baseline_boards": 0,
  "skipped_out_of_time": 975,
  "family_seconds": {
-  "workday": 1725,
-  "lever": 242,
-  "oracle": 125,
-  "ashby": 47,
-  "successfactors": 45,
-  "greenhouse": 42,
-  "eightfold": 38,
-  "icims": 31,
-  "jibe": 28,
-  "smartrecruiters": 22,
-  "bamboohr": 16,
-  "avature": 13,
-  "rippling": 12,
-  "workable": 7,
-  "tiktok": 6,
-  "google": 3,
-  "deshaw": 2,
+  "workday": 1701,
+  "lever": 153,
+  "oracle": 145,
+  "ashby": 144,
+  "greenhouse": 91,
+  "smartrecruiters": 90,
+  "icims": 80,
+  "successfactors": 50,
+  "jibe": 48,
+  "eightfold": 37,
+  "rippling": 34,
+  "bamboohr": 22,
+  "avature": 17,
+  "workable": 14,
+  "tiktok": 4,
+  "google": 4,
+  "talentbrew": 2,
   "ibm": 2,
-  "apple": 1,
-  "talentbrew": 1,
+  "deshaw": 2,
+  "recruitee": 2,
   "amazon": 1,
-  "recruitee": 1
+  "apple": 1
  }
 }
