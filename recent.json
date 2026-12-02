@@ -1,22 +1,20 @@
 {
- "generated_utc": "2026-12-02T20:59:52Z",
+ "generated_utc": "2026-12-02T21:10:08Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-02T20:54:47Z",
-  "elapsed_s": 304.2,
-  "new_count": 2,
-  "errors": 141,
+  "run_utc": "2026-12-02T21:05:03Z",
+  "elapsed_s": 305.6,
+  "new_count": 6,
+  "errors": 144,
   "blocked_families": [],
-  "skipped_out_of_time": 959,
-  "direct_boards_ok": 1768,
-  "direct_boards_errors": 141,
+  "skipped_out_of_time": 955,
+  "direct_boards_ok": 1769,
+  "direct_boards_errors": 144,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
-   "Anduril",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -30,7 +28,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 642,
+   "postings": 644,
    "err": ""
   },
   {
@@ -58,7 +56,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 866,
+   "postings": 867,
    "err": ""
   },
   {
@@ -114,7 +112,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3281,
+   "postings": 3280,
    "err": ""
   },
   {
@@ -141,15 +139,15 @@
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 2623,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"andurilindustries\"}: TimeoutError The read operation timed out"
+   "err": ""
   },
   {
    "company": "Applied Intuition",
    "ats": "ashby",
    "ok": true,
-   "postings": 328,
+   "postings": 327,
    "err": ""
   },
   {
@@ -344,15 +342,15 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 76,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 274,
+   "postings": 273,
    "err": ""
   },
   {
@@ -415,7 +413,7 @@
    "company": "Glean",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 114,
+   "postings": 113,
    "err": ""
   },
   {
@@ -562,14 +560,14 @@
    "company": "Replit",
    "ats": "ashby",
    "ok": true,
-   "postings": 38,
+   "postings": 37,
    "err": ""
   },
   {
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 745,
+   "postings": 743,
    "err": ""
   },
   {
@@ -740,8 +738,188 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 662,
+ "count": 668,
  "items": [
+  {
+   "company": "Applied Materials",
+   "title": "2027 Instructional Systems Designer Intern/Co-Op-Bachelor's (Austin, TX)",
+   "location": "Austin,TX",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-amat-external-R2633963?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-02T21:05Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-02T21:10Z",
+   "due_hour_utc": "2026-12-02T22:00Z",
+   "due_half_hour_utc": "2026-12-02T21:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-02T21:30Z"
+  },
+  {
+   "company": "KLA",
+   "title": "Internship Field Service Engineer",
+   "location": "Boise, ID",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-kla-search-2643705?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-02T21:05Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-02T21:10Z",
+   "due_hour_utc": "2026-12-02T22:00Z",
+   "due_half_hour_utc": "2026-12-02T21:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-02T21:30Z"
+  },
+  {
+   "company": "BAE Systems",
+   "title": "Systems Engineer Intern (Mechanical Focus), Summer 2027",
+   "location": "Rockville, Maryland",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/phenom-bae-systems-130026BR?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-02T21:05Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": true,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-02T21:10Z",
+   "due_hour_utc": "2026-12-02T22:00Z",
+   "due_half_hour_utc": "2026-12-02T21:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-02T22:00Z"
+  },
+  {
+   "company": "GE",
+   "title": "GE Vernova Advanced Research Fellow Intern - Power Electronics - Summer 2027",
+   "location": "Niskayuna",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-gevernova-vernova-externalsite-R5059984?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-02T21:05Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-02T21:10Z",
+   "due_hour_utc": "2026-12-02T22:00Z",
+   "due_half_hour_utc": "2026-12-02T21:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-02T21:30Z"
+  },
+  {
+   "company": "Allison Transmission",
+   "title": "Product Engineering Intern - Summer 2027",
+   "location": "Indianapolis, IN",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-allisontransmission-ati-external-R008017?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-02T21:05Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-02T21:10Z",
+   "due_hour_utc": "2026-12-02T22:00Z",
+   "due_half_hour_utc": "2026-12-02T21:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-02T22:00Z"
+  },
+  {
+   "company": "Moog",
+   "title": "Intern, IT Computer Science - Data Analytics",
+   "location": "Buffalo, NY",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-moog-moog-external-career-site-R-26-21766?s=gh-awesome-ml-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-02T21:05Z",
+   "terms": [],
+   "source": [
+    "zapply-ml"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-02T21:10Z",
+   "due_hour_utc": "2026-12-02T22:00Z",
+   "due_half_hour_utc": "2026-12-02T21:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-02T22:00Z"
+  },
   {
    "company": "Micron",
    "title": "Intern - DRAM PI",
