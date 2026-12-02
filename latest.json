@@ -1,8 +1,55 @@
 {
- "run_utc": "2026-12-02T01:58:43Z",
- "elapsed_s": 304.2,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-02T02:08:55Z",
+ "elapsed_s": 305.6,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "M.C. Dean",
+   "title": "Engineering Internship Program - 2026 - 2027 (E&C - Riverdale, MD)",
+   "location": "Riverdale, Maryland, United States",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://careers-mcdean.icims.com/jobs/34270/login",
+   "posted_utc": "2026-12-02T02:06Z",
+   "posted_hours_ago": 0.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-02T02:08Z",
+   "terms": [],
+   "source": [
+    "direct:jibe"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": true
+  },
+  {
+   "company": "Howmet Aerospace",
+   "title": "Engineering Intern Summer 2027 - HSC",
+   "location": "Hampton, VA, United States",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120814",
+   "posted_utc": "2026-12-02T12:00Z",
+   "posted_hours_ago": -9.9,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-02T02:08Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": true
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,12 +98,12 @@
   },
   "direct:greenhouse": {
    "ok": 505,
-   "items": 40347,
+   "items": 40350,
    "errors": 14
   },
   "direct:ashby": {
    "ok": 390,
-   "items": 17015,
+   "items": 17016,
    "errors": 14
   },
   "direct:apple": {
@@ -70,9 +117,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 7,
-   "items": 361,
-   "errors": 94
+   "ok": 6,
+   "items": 387,
+   "errors": 103
   },
   "direct:google": {
    "ok": 1,
@@ -86,13 +133,13 @@
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1715,
+   "items": 1716,
    "errors": 0
   },
   "direct:lever": {
-   "ok": 138,
-   "items": 7166,
-   "errors": 4
+   "ok": 140,
+   "items": 7240,
+   "errors": 2
   },
   "direct:workable": {
    "ok": 80,
@@ -161,31 +208,31 @@
   }
  },
  "blocked_families": [],
- "errors": 137,
+ "errors": 144,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 972,
+ "skipped_out_of_time": 964,
  "family_seconds": {
-  "workday": 1760,
-  "lever": 180,
-  "oracle": 126,
-  "successfactors": 51,
-  "ashby": 46,
-  "greenhouse": 45,
-  "eightfold": 39,
-  "icims": 31,
-  "jibe": 27,
+  "workday": 1712,
+  "lever": 282,
+  "oracle": 125,
+  "greenhouse": 52,
+  "ashby": 51,
+  "successfactors": 41,
+  "icims": 37,
+  "jibe": 33,
   "smartrecruiters": 22,
+  "eightfold": 21,
+  "bamboohr": 15,
   "avature": 14,
-  "bamboohr": 14,
-  "rippling": 13,
-  "workable": 8,
-  "tiktok": 4,
+  "rippling": 11,
+  "workable": 9,
+  "tiktok": 3,
   "google": 3,
   "deshaw": 2,
-  "talentbrew": 2,
+  "amazon": 2,
   "ibm": 1,
-  "amazon": 1,
+  "talentbrew": 1,
   "recruitee": 1,
   "apple": 1
  }
