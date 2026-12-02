@@ -1,8 +1,55 @@
 {
- "run_utc": "2026-12-02T23:18:02Z",
- "elapsed_s": 304.2,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-02T23:28:21Z",
+ "elapsed_s": 303.5,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "Shield AI",
+   "title": "2027 June Co-op - Electrical Engineering, Hardware Test - 6382",
+   "location": "Seattle, WA, US",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://jobs.ashbyhq.com/shield/0f594320-1dba-406e-93c9-97c8396297ef",
+   "posted_utc": "2026-12-02T23:27Z",
+   "posted_hours_ago": 0.0,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-02T23:28Z",
+   "terms": [],
+   "source": [
+    "direct:ashby"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false
+  },
+  {
+   "company": "Shield",
+   "title": "2027 June Co-op - Electrical Engineering, Hardware Test - 6382",
+   "location": "Seattle, WA, US",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.ashbyhq.com/shield/0f594320-1dba-406e-93c9-97c8396297ef",
+   "posted_utc": "2026-12-02T23:27Z",
+   "posted_hours_ago": 0.0,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-02T23:28Z",
+   "terms": [],
+   "source": [
+    "direct:ashby"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,12 +98,12 @@
   },
   "direct:greenhouse": {
    "ok": 505,
-   "items": 40414,
+   "items": 40412,
    "errors": 14
   },
   "direct:ashby": {
    "ok": 390,
-   "items": 16922,
+   "items": 16926,
    "errors": 14
   },
   "direct:apple": {
@@ -70,9 +117,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 8,
-   "items": 647,
-   "errors": 100
+   "ok": 9,
+   "items": 726,
+   "errors": 92
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +137,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 6812,
-   "errors": 3
+   "ok": 140,
+   "items": 7267,
+   "errors": 2
   },
   "direct:workable": {
    "ok": 80,
@@ -116,7 +163,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4536,
+   "items": 4537,
    "errors": 0
   },
   "direct:avature": {
@@ -140,9 +187,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1145,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,30 +208,30 @@
   }
  },
  "blocked_families": [],
- "errors": 141,
+ "errors": 133,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 965,
+ "skipped_out_of_time": 972,
  "family_seconds": {
-  "workday": 1705,
-  "lever": 182,
-  "oracle": 143,
-  "icims": 80,
-  "successfactors": 77,
-  "greenhouse": 62,
-  "ashby": 54,
-  "jibe": 54,
-  "smartrecruiters": 26,
-  "bamboohr": 22,
-  "eightfold": 19,
+  "workday": 1678,
+  "oracle": 135,
+  "successfactors": 88,
+  "icims": 75,
+  "ashby": 61,
+  "jibe": 48,
+  "greenhouse": 43,
+  "lever": 33,
+  "smartrecruiters": 27,
+  "eightfold": 23,
+  "bamboohr": 20,
   "avature": 17,
   "workable": 13,
-  "rippling": 9,
-  "tiktok": 5,
+  "rippling": 8,
+  "tiktok": 4,
   "google": 3,
+  "ibm": 2,
   "talentbrew": 2,
   "deshaw": 2,
-  "ibm": 2,
   "recruitee": 1,
   "amazon": 1,
   "apple": 1
