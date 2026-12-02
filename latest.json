@@ -1,8 +1,55 @@
 {
- "run_utc": "2026-12-02T18:41:07Z",
- "elapsed_s": 304.2,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-02T18:51:31Z",
+ "elapsed_s": 303.7,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "Emerson",
+   "title": "Mechanical Engineering Intern",
+   "location": "Pittsburgh, PA, United States",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014893",
+   "posted_utc": "2026-12-02T12:00Z",
+   "posted_hours_ago": 6.9,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-02T18:51Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Lunar Outpost",
+   "title": "DevOps Intern - Summer 2027",
+   "location": "Golden, Colorado",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://lunaroutpost.bamboohr.com/careers/420",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-02T18:51Z",
+   "terms": [],
+   "source": [
+    "direct:bamboohr"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -50,13 +97,13 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 502,
-   "items": 37446,
-   "errors": 17
+   "ok": 504,
+   "items": 37086,
+   "errors": 15
   },
   "direct:ashby": {
    "ok": 390,
-   "items": 17011,
+   "items": 17004,
    "errors": 14
   },
   "direct:apple": {
@@ -70,9 +117,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 13,
-   "items": 870,
-   "errors": 86
+   "ok": 15,
+   "items": 976,
+   "errors": 83
   },
   "direct:google": {
    "ok": 1,
@@ -90,13 +137,13 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 140,
-   "items": 7240,
-   "errors": 2
+   "ok": 139,
+   "items": 6785,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 80,
-   "items": 327,
+   "items": 326,
    "errors": 4
   },
   "direct:eightfold": {
@@ -106,7 +153,7 @@
   },
   "direct:rippling": {
    "ok": 62,
-   "items": 2022,
+   "items": 2019,
    "errors": 3
   },
   "direct:amazon": {
@@ -116,12 +163,12 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4536,
+   "items": 4537,
    "errors": 0
   },
   "direct:avature": {
    "ok": 4,
-   "items": 76,
+   "items": 75,
    "errors": 0
   },
   "direct:oracle": {
@@ -161,32 +208,32 @@
   }
  },
  "blocked_families": [],
- "errors": 129,
+ "errors": 125,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 974,
+ "skipped_out_of_time": 975,
  "family_seconds": {
-  "workday": 1780,
-  "oracle": 147,
-  "lever": 138,
-  "greenhouse": 134,
-  "successfactors": 72,
-  "icims": 69,
-  "ashby": 62,
-  "jibe": 52,
-  "smartrecruiters": 29,
-  "eightfold": 24,
-  "bamboohr": 24,
-  "avature": 20,
-  "workable": 15,
-  "rippling": 12,
+  "workday": 1771,
+  "lever": 241,
+  "oracle": 143,
+  "greenhouse": 91,
+  "ashby": 57,
+  "successfactors": 48,
+  "icims": 43,
+  "jibe": 41,
+  "eightfold": 29,
+  "smartrecruiters": 27,
+  "bamboohr": 19,
+  "avature": 17,
+  "rippling": 13,
+  "workable": 11,
   "tiktok": 5,
   "google": 3,
+  "talentbrew": 3,
   "deshaw": 2,
-  "talentbrew": 2,
-  "amazon": 2,
-  "recruitee": 1,
   "ibm": 1,
+  "amazon": 1,
+  "recruitee": 1,
   "apple": 1
  }
 }
