@@ -1,27 +1,26 @@
 {
- "generated_utc": "2026-12-02T21:41:00Z",
+ "generated_utc": "2026-12-02T21:51:13Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-02T21:35:54Z",
-  "elapsed_s": 305.5,
-  "new_count": 2,
-  "errors": 135,
+  "run_utc": "2026-12-02T21:46:08Z",
+  "elapsed_s": 304.7,
+  "new_count": 4,
+  "errors": 139,
   "blocked_families": [],
-  "skipped_out_of_time": 968,
-  "direct_boards_ok": 1765,
-  "direct_boards_errors": 135,
+  "skipped_out_of_time": 965,
+  "direct_boards_ok": 1764,
+  "direct_boards_errors": 139,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
-   "Anduril",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
    "Groq",
    "NVIDIA",
-   "SpaceX",
    "xAI"
   ]
  },
@@ -113,9 +112,9 @@
   {
    "company": "SpaceX",
    "ats": "greenhouse",
-   "ok": false,
-   "postings": 3283,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"spacex\"}: TimeoutError The read operation timed out"
+   "ok": true,
+   "postings": 3284,
+   "err": ""
   },
   {
    "company": "Stripe",
@@ -141,9 +140,9 @@
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 2623,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"andurilindustries\"}: TimeoutError The read operation timed out"
+   "err": ""
   },
   {
    "company": "Applied Intuition",
@@ -344,9 +343,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 76,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -569,7 +568,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 743,
+   "postings": 742,
    "err": ""
   },
   {
@@ -674,7 +673,7 @@
    "company": "Zoox",
    "ats": "lever",
    "ok": true,
-   "postings": 246,
+   "postings": 245,
    "err": ""
   },
   {
@@ -740,8 +739,128 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 669,
+ "count": 673,
  "items": [
+  {
+   "company": "Rivian",
+   "title": "Data Engineering Intern - AI & Analytics (May/June - December 2027)",
+   "location": "Palo Alto, California; Irvine, California",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://jobs.ashbyhq.com/rivianvw.tech/bd4056f5-e391-4d27-9314-70122a4fa34c",
+   "posted_utc": "2026-12-02T21:37Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-02T21:46Z",
+   "terms": [],
+   "source": [
+    "direct:ashby"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-02T21:51Z",
+   "due_hour_utc": "2026-12-02T22:00Z",
+   "due_half_hour_utc": "2026-12-02T22:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-02T22:00Z"
+  },
+  {
+   "company": "Ericsson",
+   "title": "Cybersecurity Intern",
+   "location": "Plano, TX",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/1Pp?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-02T21:46Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-02T21:51Z",
+   "due_hour_utc": "2026-12-02T22:00Z",
+   "due_half_hour_utc": "2026-12-02T22:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-02T22:00Z"
+  },
+  {
+   "company": "Rivian and Volkswagen Group Technologies",
+   "title": "Data Engineering Intern - AI & Analytics (May/June - December 2027)",
+   "location": "Palo Alto, California; Irvine, California",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.ashbyhq.com/rivianvw.tech/bd4056f5-e391-4d27-9314-70122a4fa34c",
+   "posted_utc": "2026-12-02T21:37Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-02T21:46Z",
+   "terms": [],
+   "source": [
+    "direct:ashby"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-02T21:51Z",
+   "due_hour_utc": "2026-12-02T22:00Z",
+   "due_half_hour_utc": "2026-12-02T22:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-02T22:00Z"
+  },
+  {
+   "company": "Democratic Governors Association",
+   "title": "Spring 2027 Research Internship",
+   "location": "Washington, DC",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.lever.co/dga/66e687c3-3d1b-4164-bf48-0c6a69c80b98",
+   "posted_utc": "2026-12-02T21:40Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-02T21:46Z",
+   "terms": [],
+   "source": [
+    "direct:lever"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": true,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-02T21:51Z",
+   "due_hour_utc": "2026-12-02T22:00Z",
+   "due_half_hour_utc": "2026-12-02T22:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-02T22:00Z"
+  },
   {
    "company": "ASML",
    "title": "Internship - Experimental Physics & Measurement Development, Droplet Generator",
