@@ -1,19 +1,20 @@
 {
- "generated_utc": "2026-12-02T16:42:58Z",
+ "generated_utc": "2026-12-02T16:53:09Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-02T16:37:52Z",
-  "elapsed_s": 305.8,
+  "run_utc": "2026-12-02T16:48:04Z",
+  "elapsed_s": 304.2,
   "new_count": 2,
-  "errors": 136,
+  "errors": 134,
   "blocked_families": [],
-  "skipped_out_of_time": 973,
-  "direct_boards_ok": 1759,
-  "direct_boards_errors": 136,
+  "skipped_out_of_time": 974,
+  "direct_boards_ok": 1760,
+  "direct_boards_errors": 134,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
+   "Anduril",
    "Arm",
    "Boston Dynamics",
    "Cursor",
@@ -30,7 +31,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 636,
+   "postings": 635,
    "err": ""
   },
   {
@@ -51,14 +52,14 @@
    "company": "Jane Street",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 219,
+   "postings": 220,
    "err": ""
   },
   {
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 865,
+   "postings": 864,
    "err": ""
   },
   {
@@ -79,7 +80,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 884,
+   "postings": 882,
    "err": ""
   },
   {
@@ -141,9 +142,9 @@
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 2621,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"andurilindustries\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Applied Intuition",
@@ -534,7 +535,7 @@
    "company": "Periodic Labs",
    "ats": "ashby",
    "ok": true,
-   "postings": 29,
+   "postings": 28,
    "err": ""
   },
   {
@@ -740,8 +741,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 618,
+ "count": 620,
  "items": [
+  {
+   "company": "Micron",
+   "title": "Intern - Sales Operations AI",
+   "location": "Boise, ID - Main Site",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-micron-external-JR118889?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-02T16:48Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-02T16:53Z",
+   "due_hour_utc": "2026-12-02T17:00Z",
+   "due_half_hour_utc": "2026-12-02T17:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-02T17:00Z"
+  },
+  {
+   "company": "Chubb",
+   "title": "Insurance Specialist - Internship (Summer 2027)",
+   "location": "Johnston, IA, United States",
+   "tier": "G4",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/37382",
+   "posted_utc": "2026-12-02T12:00Z",
+   "posted_hours_ago": 4.8,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-02T16:48Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-02T16:53Z",
+   "due_hour_utc": "2026-12-02T17:00Z",
+   "due_half_hour_utc": "2026-12-02T17:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-02T17:00Z"
+  },
   {
    "company": "RTX",
    "title": "Mechanical Engineering Intern (Summer 2027) (Onsite)",
