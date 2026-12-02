@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-02T15:10:59Z",
+ "generated_utc": "2026-12-02T15:21:07Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-02T15:05:55Z",
-  "elapsed_s": 303.5,
-  "new_count": 0,
-  "errors": 140,
+  "run_utc": "2026-12-02T15:16:03Z",
+  "elapsed_s": 303.6,
+  "new_count": 2,
+  "errors": 135,
   "blocked_families": [],
-  "skipped_out_of_time": 969,
-  "direct_boards_ok": 1759,
-  "direct_boards_errors": 140,
+  "skipped_out_of_time": 975,
+  "direct_boards_ok": 1758,
+  "direct_boards_errors": 135,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -21,6 +21,7 @@
    "Google DeepMind",
    "Groq",
    "NVIDIA",
+   "Zoox",
    "xAI"
   ]
  },
@@ -29,7 +30,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 636,
+   "postings": 635,
    "err": ""
   },
   {
@@ -113,7 +114,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3283,
+   "postings": 3282,
    "err": ""
   },
   {
@@ -232,7 +233,7 @@
    "company": "Optiver",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 8,
+   "postings": 7,
    "err": ""
   },
   {
@@ -295,7 +296,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 189,
+   "postings": 188,
    "err": ""
   },
   {
@@ -470,7 +471,7 @@
    "company": "Lightmatter",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 89,
+   "postings": 88,
    "err": ""
   },
   {
@@ -672,9 +673,9 @@
   {
    "company": "Zoox",
    "ats": "lever",
-   "ok": true,
+   "ok": false,
    "postings": 245,
-   "err": ""
+   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"zoox\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "ASML",
@@ -739,8 +740,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 602,
+ "count": 604,
  "items": [
+  {
+   "company": "Minitab",
+   "title": "DevOps Software Engineering Intern",
+   "location": "State College, Pennsylvania, United States",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/minitab/jobs/8222281003",
+   "posted_utc": "2026-12-02T15:12Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-02T15:16Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-02T15:21Z",
+   "due_hour_utc": "2026-12-02T16:00Z",
+   "due_half_hour_utc": "2026-12-02T15:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-02T16:00Z"
+  },
+  {
+   "company": "Dominion Energy",
+   "title": "Nuclear Intern - Engineering Coordination Mechanical Engineer - Surry",
+   "location": "",
+   "tier": "G4",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://careers.dominionenergy.com/job/SURRY-Nuclear-Intern-Engineering-Coordination-Mechanical-Engineer-Surry-VA-23883/1455158400/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-02T15:16Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-02T15:21Z",
+   "due_hour_utc": "2026-12-02T16:00Z",
+   "due_half_hour_utc": "2026-12-02T15:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-02T16:00Z"
+  },
   {
    "company": "Avis Budget Group",
    "title": "Accelerate - Data Analytics Intern Summer 2027",
