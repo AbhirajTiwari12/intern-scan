@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-02T11:46:16Z",
+ "generated_utc": "2026-12-02T11:56:35Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-02T11:41:13Z",
-  "elapsed_s": 303.4,
+  "run_utc": "2026-12-02T11:51:29Z",
+  "elapsed_s": 305.7,
   "new_count": 1,
-  "errors": 130,
+  "errors": 141,
   "blocked_families": [],
-  "skipped_out_of_time": 972,
-  "direct_boards_ok": 1766,
-  "direct_boards_errors": 130,
+  "skipped_out_of_time": 966,
+  "direct_boards_ok": 1761,
+  "direct_boards_errors": 141,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -739,8 +739,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 587,
+ "count": 588,
  "items": [
+  {
+   "company": "IBM",
+   "title": "IBM Java Internship",
+   "location": "Multiple Cities",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=146719",
+   "posted_utc": "2026-12-02T12:00Z",
+   "posted_hours_ago": -0.1,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-02T11:51Z",
+   "terms": [],
+   "source": [
+    "direct:ibm"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-02T11:56Z",
+   "due_hour_utc": "2026-12-02T12:00Z",
+   "due_half_hour_utc": "2026-12-02T12:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-02T12:00Z"
+  },
   {
    "company": "Microsoft",
    "title": "Critical Environment Technician Intern",
