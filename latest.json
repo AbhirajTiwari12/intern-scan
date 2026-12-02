@@ -1,32 +1,8 @@
 {
- "run_utc": "2026-12-02T02:39:30Z",
+ "run_utc": "2026-12-02T02:49:40Z",
  "elapsed_s": 305.7,
- "new_count": 1,
- "new": [
-  {
-   "company": "Salesforce",
-   "title": "Summer 2027 Intern - Applied Scientist, Optimization",
-   "location": "California San Francisco",
-   "tier": "B-",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-salesforce-external-career-site-JR363005?s=gh-awesome-ml-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-02T02:39Z",
-   "terms": [],
-   "source": [
-    "zapply-ml"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -94,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 16,
-   "items": 900,
-   "errors": 102
+   "ok": 6,
+   "items": 323,
+   "errors": 85
   },
   "direct:google": {
    "ok": 1,
@@ -124,9 +100,9 @@
    "errors": 4
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 491,
-   "errors": 0
+   "ok": 9,
+   "items": 436,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 62,
@@ -145,7 +121,7 @@
   },
   "direct:avature": {
    "ok": 4,
-   "items": 74,
+   "items": 76,
    "errors": 0
   },
   "direct:oracle": {
@@ -185,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 144,
+ "errors": 128,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 955,
+ "skipped_out_of_time": 982,
  "family_seconds": {
-  "workday": 1724,
-  "lever": 132,
-  "oracle": 127,
-  "successfactors": 87,
-  "ashby": 61,
-  "greenhouse": 56,
-  "icims": 39,
-  "jibe": 35,
-  "eightfold": 25,
-  "smartrecruiters": 24,
-  "bamboohr": 14,
+  "workday": 1772,
+  "lever": 147,
+  "oracle": 128,
+  "ashby": 59,
+  "greenhouse": 53,
+  "successfactors": 50,
+  "eightfold": 49,
+  "icims": 32,
+  "jibe": 27,
+  "smartrecruiters": 23,
+  "bamboohr": 15,
   "avature": 14,
-  "rippling": 12,
-  "workable": 10,
+  "rippling": 13,
+  "workable": 8,
+  "tiktok": 5,
   "google": 4,
-  "tiktok": 4,
   "deshaw": 2,
-  "ibm": 1,
   "talentbrew": 1,
-  "amazon": 1,
+  "ibm": 1,
   "apple": 1,
+  "amazon": 1,
   "recruitee": 1
  }
 }
