@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-02T23:12:54Z",
+ "generated_utc": "2026-12-02T23:23:06Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-02T23:07:49Z",
-  "elapsed_s": 305.6,
+  "run_utc": "2026-12-02T23:18:02Z",
+  "elapsed_s": 304.2,
   "new_count": 0,
-  "errors": 131,
+  "errors": 141,
   "blocked_families": [],
-  "skipped_out_of_time": 976,
-  "direct_boards_ok": 1761,
-  "direct_boards_errors": 131,
+  "skipped_out_of_time": 965,
+  "direct_boards_ok": 1762,
+  "direct_boards_errors": 141,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -120,7 +120,7 @@
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 763,
+   "postings": 764,
    "err": ""
   },
   {
@@ -155,7 +155,7 @@
    "company": "Cerebras",
    "ats": "ashby",
    "ok": true,
-   "postings": 111,
+   "postings": 112,
    "err": ""
   },
   {
