@@ -1,8 +1,55 @@
 {
- "run_utc": "2026-12-02T17:59:53Z",
- "elapsed_s": 305.6,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-02T18:10:05Z",
+ "elapsed_s": 305.7,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "General Dynamics",
+   "title": "Cybersecurity Defense and Resilience Intern",
+   "location": "Scottsdale, AZ",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/1Pl?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-02T18:10Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false
+  },
+  {
+   "company": "Stantec",
+   "title": "Architectural Intern",
+   "location": "Chicago, IL, United States",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009149",
+   "posted_utc": "2026-12-02T12:00Z",
+   "posted_hours_ago": 6.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-02T18:10Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -50,13 +97,13 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 503,
-   "items": 37751,
-   "errors": 16
+   "ok": 504,
+   "items": 37764,
+   "errors": 15
   },
   "direct:ashby": {
    "ok": 390,
-   "items": 17006,
+   "items": 17010,
    "errors": 14
   },
   "direct:apple": {
@@ -70,9 +117,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 4,
-   "items": 488,
-   "errors": 97
+   "ok": 8,
+   "items": 654,
+   "errors": 100
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +137,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 132,
-   "items": 6516,
-   "errors": 10
+   "ok": 136,
+   "items": 6133,
+   "errors": 6
   },
   "direct:workable": {
    "ok": 80,
@@ -101,7 +148,7 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 485,
+   "items": 486,
    "errors": 0
   },
   "direct:rippling": {
@@ -116,7 +163,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4541,
+   "items": 4537,
    "errors": 0
   },
   "direct:avature": {
@@ -126,7 +173,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4386,
+   "items": 4387,
    "errors": 0
   },
   "direct:tiktok": {
@@ -151,7 +198,7 @@
   },
   "direct:bamboohr": {
    "ok": 47,
-   "items": 850,
+   "items": 851,
    "errors": 0
   },
   "direct:recruitee": {
@@ -161,32 +208,32 @@
   }
  },
  "blocked_families": [],
- "errors": 148,
+ "errors": 146,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 972,
+ "skipped_out_of_time": 965,
  "family_seconds": {
-  "workday": 1721,
-  "lever": 597,
-  "greenhouse": 166,
-  "oracle": 124,
-  "successfactors": 52,
-  "jibe": 36,
-  "eightfold": 34,
-  "ashby": 33,
-  "icims": 32,
-  "smartrecruiters": 25,
+  "workday": 1718,
+  "lever": 330,
+  "oracle": 137,
+  "successfactors": 70,
+  "greenhouse": 65,
+  "icims": 63,
+  "jibe": 53,
+  "ashby": 47,
+  "smartrecruiters": 28,
+  "eightfold": 23,
+  "avature": 19,
   "bamboohr": 18,
-  "avature": 16,
-  "rippling": 13,
-  "workable": 8,
-  "tiktok": 3,
-  "google": 3,
-  "deshaw": 1,
+  "workable": 14,
+  "rippling": 10,
+  "tiktok": 5,
+  "google": 4,
+  "deshaw": 2,
+  "recruitee": 2,
+  "talentbrew": 1,
   "amazon": 1,
   "ibm": 1,
-  "talentbrew": 1,
-  "recruitee": 1,
   "apple": 1
  }
 }
