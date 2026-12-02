@@ -1,20 +1,19 @@
 {
- "generated_utc": "2026-12-02T01:12:38Z",
+ "generated_utc": "2026-12-02T01:22:50Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-02T01:07:32Z",
-  "elapsed_s": 305.6,
-  "new_count": 0,
-  "errors": 147,
+  "run_utc": "2026-12-02T01:17:46Z",
+  "elapsed_s": 304.2,
+  "new_count": 3,
+  "errors": 132,
   "blocked_families": [],
-  "skipped_out_of_time": 966,
-  "direct_boards_ok": 1755,
-  "direct_boards_errors": 147,
+  "skipped_out_of_time": 976,
+  "direct_boards_ok": 1760,
+  "direct_boards_errors": 132,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
-   "Anduril",
    "Arm",
    "Boston Dynamics",
    "Cursor",
@@ -22,7 +21,6 @@
    "Google DeepMind",
    "Groq",
    "NVIDIA",
-   "SpaceX",
    "xAI"
   ]
  },
@@ -59,7 +57,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 864,
+   "postings": 865,
    "err": ""
   },
   {
@@ -114,9 +112,9 @@
   {
    "company": "SpaceX",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 3264,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"spacex\"}: TimeoutError The read operation timed out"
+   "err": ""
   },
   {
    "company": "Stripe",
@@ -142,9 +140,9 @@
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 2623,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"andurilindustries\"}: TimeoutError The read operation timed out"
+   "err": ""
   },
   {
    "company": "Applied Intuition",
@@ -164,7 +162,7 @@
    "company": "Cognition",
    "ats": "ashby",
    "ok": true,
-   "postings": 119,
+   "postings": 118,
    "err": ""
   },
   {
@@ -326,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -430,7 +428,7 @@
    "company": "Harvey",
    "ats": "ashby",
    "ok": true,
-   "postings": 377,
+   "postings": 379,
    "err": ""
   },
   {
@@ -741,8 +739,98 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 544,
+ "count": 547,
  "items": [
+  {
+   "company": "Rivian",
+   "title": "FPGA Design Intern",
+   "location": "Champaign, IL",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/1OF?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-02T01:17Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-02T01:22Z",
+   "due_hour_utc": "2026-12-02T02:00Z",
+   "due_half_hour_utc": "2026-12-02T01:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-02T01:30Z"
+  },
+  {
+   "company": "Honeywell",
+   "title": "Chemical Engineering Intern (Master's Level)",
+   "location": "Allentown, PA, United States",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158483",
+   "posted_utc": "2026-12-02T12:00Z",
+   "posted_hours_ago": -10.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-02T01:17Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-02T01:22Z",
+   "due_hour_utc": "2026-12-02T02:00Z",
+   "due_half_hour_utc": "2026-12-02T01:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-02T01:30Z"
+  },
+  {
+   "company": "Disney",
+   "title": "Software Engineering Intern",
+   "location": "Orlando, FL Glendale, CA",
+   "tier": "G4",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/1OE?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-02T01:17Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-02T01:22Z",
+   "due_hour_utc": "2026-12-02T02:00Z",
+   "due_half_hour_utc": "2026-12-02T01:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-02T02:00Z"
+  },
   {
    "company": "Grand Canyon Education",
    "title": "K12 Educational Development Intern - Data Analytics Student Worker",

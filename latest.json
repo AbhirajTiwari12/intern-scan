@@ -1,8 +1,78 @@
 {
- "run_utc": "2026-12-02T01:07:32Z",
- "elapsed_s": 305.6,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-02T01:17:46Z",
+ "elapsed_s": 304.2,
+ "new_count": 3,
+ "new": [
+  {
+   "company": "Rivian",
+   "title": "FPGA Design Intern",
+   "location": "Champaign, IL",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/1OF?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-02T01:17Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Honeywell",
+   "title": "Chemical Engineering Intern (Master's Level)",
+   "location": "Allentown, PA, United States",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158483",
+   "posted_utc": "2026-12-02T12:00Z",
+   "posted_hours_ago": -10.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-02T01:17Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Disney",
+   "title": "Software Engineering Intern",
+   "location": "Orlando, FL Glendale, CA",
+   "tier": "G4",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/1OE?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-02T01:17Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -21,7 +91,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 355,
+   "items": 357,
    "errors": 0
   },
   "swejoblists": {
@@ -36,7 +106,7 @@
   },
   "vanshb03": {
    "ok": 1,
-   "items": 2038,
+   "items": 2044,
    "errors": 0
   },
   "speedyapply": {
@@ -50,14 +120,14 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 503,
-   "items": 34455,
-   "errors": 16
+   "ok": 505,
+   "items": 40341,
+   "errors": 14
   },
   "direct:ashby": {
-   "ok": 390,
-   "items": 17015,
-   "errors": 14
+   "ok": 389,
+   "items": 17010,
+   "errors": 15
   },
   "direct:apple": {
    "ok": 1,
@@ -70,9 +140,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 4,
-   "items": 430,
-   "errors": 103
+   "ok": 10,
+   "items": 863,
+   "errors": 87
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +160,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 140,
-   "items": 7240,
-   "errors": 2
+   "ok": 138,
+   "items": 7161,
+   "errors": 4
   },
   "direct:workable": {
    "ok": 80,
@@ -106,7 +176,7 @@
   },
   "direct:rippling": {
    "ok": 62,
-   "items": 2022,
+   "items": 2023,
    "errors": 3
   },
   "direct:amazon": {
@@ -125,9 +195,9 @@
    "errors": 0
   },
   "direct:oracle": {
-   "ok": 103,
-   "items": 4330,
-   "errors": 0
+   "ok": 102,
+   "items": 4344,
+   "errors": 1
   },
   "direct:tiktok": {
    "ok": 1,
@@ -140,9 +210,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 57,
+   "ok": 58,
    "items": 1117,
-   "errors": 3
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +231,32 @@
   }
  },
  "blocked_families": [],
- "errors": 147,
+ "errors": 132,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 966,
+ "skipped_out_of_time": 976,
  "family_seconds": {
-  "workday": 1781,
-  "lever": 199,
-  "oracle": 126,
-  "greenhouse": 83,
-  "successfactors": 55,
-  "ashby": 43,
-  "eightfold": 32,
-  "icims": 31,
-  "jibe": 28,
-  "smartrecruiters": 22,
-  "bamboohr": 13,
-  "avature": 13,
-  "rippling": 12,
-  "workable": 8,
-  "tiktok": 5,
+  "workday": 1699,
+  "lever": 240,
+  "oracle": 165,
+  "ashby": 80,
+  "icims": 71,
+  "successfactors": 71,
+  "greenhouse": 61,
+  "jibe": 54,
+  "smartrecruiters": 27,
+  "bamboohr": 23,
+  "eightfold": 19,
+  "avature": 16,
+  "workable": 13,
+  "rippling": 9,
+  "tiktok": 6,
   "google": 3,
+  "talentbrew": 2,
+  "recruitee": 2,
   "deshaw": 2,
-  "talentbrew": 1,
-  "ibm": 1,
-  "recruitee": 1,
   "amazon": 1,
+  "ibm": 1,
   "apple": 1
  }
 }
