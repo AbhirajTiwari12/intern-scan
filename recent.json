@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-02T22:11:40Z",
+ "generated_utc": "2026-12-02T22:21:51Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-02T22:06:34Z",
+  "run_utc": "2026-12-02T22:16:45Z",
   "elapsed_s": 305.7,
   "new_count": 1,
-  "errors": 127,
+  "errors": 135,
   "blocked_families": [],
-  "skipped_out_of_time": 980,
+  "skipped_out_of_time": 972,
   "direct_boards_ok": 1761,
-  "direct_boards_errors": 127,
+  "direct_boards_errors": 135,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -113,7 +113,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3285,
+   "postings": 3287,
    "err": ""
   },
   {
@@ -246,7 +246,7 @@
    "company": "Ramp",
    "ats": "ashby",
    "ok": true,
-   "postings": 177,
+   "postings": 176,
    "err": ""
   },
   {
@@ -372,7 +372,7 @@
    "company": "Commonwealth Fusion",
    "ats": "lever",
    "ok": true,
-   "postings": 136,
+   "postings": 135,
    "err": ""
   },
   {
@@ -470,7 +470,7 @@
    "company": "Lightmatter",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 88,
+   "postings": 87,
    "err": ""
   },
   {
@@ -582,7 +582,7 @@
    "company": "Saronic",
    "ats": "ashby",
    "ok": true,
-   "postings": 316,
+   "postings": 318,
    "err": ""
   },
   {
@@ -739,8 +739,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 676,
+ "count": 677,
  "items": [
+  {
+   "company": "Lockheed Martin",
+   "title": "Cyber Security Intern - Summer 2027",
+   "location": "Longmont, CO, US; Boulder, CO, US",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478013947",
+   "posted_utc": "2026-12-02T21:47Z",
+   "posted_hours_ago": 0.5,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-02T22:16Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-02T22:21Z",
+   "due_hour_utc": "2026-12-02T23:00Z",
+   "due_half_hour_utc": "2026-12-02T22:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-02T22:30Z"
+  },
   {
    "company": "Crane Co.",
    "title": "Engineering Intern",
