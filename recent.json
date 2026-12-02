@@ -1,27 +1,25 @@
 {
- "generated_utc": "2026-12-02T01:43:28Z",
+ "generated_utc": "2026-12-02T01:53:38Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-02T01:38:24Z",
-  "elapsed_s": 303.4,
+  "run_utc": "2026-12-02T01:48:34Z",
+  "elapsed_s": 304.3,
   "new_count": 0,
-  "errors": 145,
+  "errors": 124,
   "blocked_families": [],
-  "skipped_out_of_time": 968,
-  "direct_boards_ok": 1755,
-  "direct_boards_errors": 145,
+  "skipped_out_of_time": 970,
+  "direct_boards_ok": 1774,
+  "direct_boards_errors": 124,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
    "Groq",
    "NVIDIA",
-   "SpaceX",
    "xAI"
   ]
  },
@@ -113,15 +111,15 @@
   {
    "company": "SpaceX",
    "ats": "greenhouse",
-   "ok": false,
-   "postings": 3264,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"spacex\"}: TimeoutError The read operation timed out"
+   "ok": true,
+   "postings": 3268,
+   "err": ""
   },
   {
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 764,
+   "postings": 765,
    "err": ""
   },
   {
@@ -142,7 +140,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2623,
+   "postings": 2625,
    "err": ""
   },
   {
@@ -344,9 +342,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 58,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -408,7 +406,7 @@
    "company": "Figure",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 101,
+   "postings": 100,
    "err": ""
   },
   {
