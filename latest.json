@@ -1,55 +1,8 @@
 {
- "run_utc": "2026-12-02T20:24:04Z",
- "elapsed_s": 303.1,
- "new_count": 2,
- "new": [
-  {
-   "company": "Lockheed Martin",
-   "title": "Aerospace or Industrial Engineer (Aviation Safety & Airworthiness) - Intern",
-   "location": "Marietta, GA, US",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477970297",
-   "posted_utc": "2026-12-02T20:09Z",
-   "posted_hours_ago": 0.2,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-02T20:24Z",
-   "terms": [],
-   "source": [
-    "direct:eightfold"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": true,
-   "dc_area": false
-  },
-  {
-   "company": "Johnson & Johnson",
-   "title": "J&J Manufacturing Co-op Spring 2027",
-   "location": "San Angelo, Texas, United...",
-   "tier": "C-",
-   "group": "2",
-   "crucial": false,
-   "group_label": "Group 2 (C- tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-jj-jj-R-098715?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-02T20:24Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-02T20:34:16Z",
+ "elapsed_s": 304.1,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -97,13 +50,13 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 505,
-   "items": 40364,
-   "errors": 14
+   "ok": 504,
+   "items": 37084,
+   "errors": 15
   },
   "direct:ashby": {
    "ok": 390,
-   "items": 16922,
+   "items": 16926,
    "errors": 14
   },
   "direct:apple": {
@@ -117,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 14,
-   "items": 827,
-   "errors": 79
+   "ok": 20,
+   "items": 956,
+   "errors": 78
   },
   "direct:google": {
    "ok": 1,
@@ -128,7 +81,7 @@
   },
   "direct:icims": {
    "ok": 167,
-   "items": 1178,
+   "items": 1176,
    "errors": 2
   },
   "direct:jibe": {
@@ -137,9 +90,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 140,
-   "items": 7252,
-   "errors": 2
+   "ok": 137,
+   "items": 6793,
+   "errors": 5
   },
   "direct:workable": {
    "ok": 80,
@@ -163,17 +116,17 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4534,
+   "items": 4533,
    "errors": 0
   },
   "direct:avature": {
    "ok": 4,
-   "items": 74,
+   "items": 75,
    "errors": 0
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4393,
+   "items": 4394,
    "errors": 0
   },
   "direct:tiktok": {
@@ -187,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1146,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -208,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 120,
+ "errors": 122,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 980,
+ "skipped_out_of_time": 975,
  "family_seconds": {
-  "workday": 1756,
-  "lever": 304,
-  "oracle": 144,
-  "successfactors": 69,
-  "icims": 67,
-  "ashby": 54,
-  "greenhouse": 53,
-  "jibe": 50,
-  "smartrecruiters": 28,
-  "eightfold": 27,
-  "bamboohr": 23,
-  "avature": 17,
-  "workable": 14,
-  "rippling": 12,
-  "tiktok": 4,
+  "workday": 1726,
+  "lever": 300,
+  "oracle": 130,
+  "greenhouse": 66,
+  "ashby": 38,
+  "icims": 32,
+  "successfactors": 32,
+  "jibe": 29,
+  "eightfold": 25,
+  "smartrecruiters": 23,
+  "bamboohr": 15,
+  "avature": 14,
+  "rippling": 13,
+  "workable": 8,
+  "tiktok": 3,
   "google": 3,
-  "deshaw": 1,
+  "talentbrew": 2,
   "ibm": 1,
-  "amazon": 1,
+  "deshaw": 1,
   "recruitee": 1,
-  "talentbrew": 1,
+  "amazon": 1,
   "apple": 1
  }
 }
