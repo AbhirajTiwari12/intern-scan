@@ -1,19 +1,20 @@
 {
- "generated_utc": "2026-12-02T20:08:35Z",
+ "generated_utc": "2026-12-02T20:18:53Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-02T20:03:31Z",
-  "elapsed_s": 303.4,
+  "run_utc": "2026-12-02T20:13:47Z",
+  "elapsed_s": 305.5,
   "new_count": 2,
-  "errors": 141,
+  "errors": 138,
   "blocked_families": [],
-  "skipped_out_of_time": 976,
-  "direct_boards_ok": 1751,
-  "direct_boards_errors": 141,
+  "skipped_out_of_time": 973,
+  "direct_boards_ok": 1757,
+  "direct_boards_errors": 138,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
+   "Anduril",
    "Arm",
    "Boston Dynamics",
    "Cursor",
@@ -29,7 +30,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 638,
+   "postings": 640,
    "err": ""
   },
   {
@@ -57,7 +58,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 867,
+   "postings": 866,
    "err": ""
   },
   {
@@ -113,14 +114,14 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3279,
+   "postings": 3281,
    "err": ""
   },
   {
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 761,
+   "postings": 762,
    "err": ""
   },
   {
@@ -140,9 +141,9 @@
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 2623,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"andurilindustries\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Applied Intuition",
@@ -568,7 +569,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 744,
+   "postings": 745,
    "err": ""
   },
   {
@@ -739,8 +740,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 654,
+ "count": 656,
  "items": [
+  {
+   "company": "Boston Properties",
+   "title": "IT Data Services Co-Op",
+   "location": "Boston, MA, United States",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://edxn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5001/job/26192",
+   "posted_utc": "2026-12-02T12:00Z",
+   "posted_hours_ago": 8.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-02T20:13Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-02T20:18Z",
+   "due_hour_utc": "2026-12-02T21:00Z",
+   "due_half_hour_utc": "2026-12-02T20:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-02T21:00Z"
+  },
+  {
+   "company": "Staples",
+   "title": "Software Engineer Intern -  Enterprise Product & Pricing Platforms",
+   "location": "Framingham, MA, United States",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78151",
+   "posted_utc": "2026-12-02T12:00Z",
+   "posted_hours_ago": 8.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-02T20:13Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-02T20:18Z",
+   "due_hour_utc": "2026-12-02T21:00Z",
+   "due_half_hour_utc": "2026-12-02T20:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-02T21:00Z"
+  },
   {
    "company": "AeroVironment",
    "title": "Mechanical Engineering Intern -Titan",
