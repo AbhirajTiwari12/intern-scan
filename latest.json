@@ -1,55 +1,8 @@
 {
- "run_utc": "2026-12-02T13:13:03Z",
- "elapsed_s": 303.1,
- "new_count": 2,
- "new": [
-  {
-   "company": "Eli Lilly and Company",
-   "title": "Technology Intern",
-   "location": "Indianapolis, IN Boston, MA Kenosha, WI",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/1Pf?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-02T13:13Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "Eli Lilly and Company",
-   "title": "Customer Insights & Analytics Data Engineering Intern",
-   "location": "Indianapolis, IN",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/1Pg?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-02T13:13Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-02T13:23:24Z",
+ "elapsed_s": 303.4,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -68,7 +21,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 355,
+   "items": 353,
    "errors": 0
   },
   "swejoblists": {
@@ -97,13 +50,13 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 504,
-   "items": 37083,
-   "errors": 15
+   "ok": 505,
+   "items": 40364,
+   "errors": 14
   },
   "direct:ashby": {
    "ok": 390,
-   "items": 17017,
+   "items": 17012,
    "errors": 14
   },
   "direct:apple": {
@@ -117,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 4,
-   "items": 407,
-   "errors": 103
+   "ok": 8,
+   "items": 505,
+   "errors": 97
   },
   "direct:google": {
    "ok": 1,
@@ -142,9 +95,9 @@
    "errors": 2
   },
   "direct:workable": {
-   "ok": 80,
-   "items": 329,
-   "errors": 4
+   "ok": 0,
+   "items": 0,
+   "errors": 84
   },
   "direct:eightfold": {
    "ok": 10,
@@ -163,7 +116,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4544,
+   "items": 4542,
    "errors": 0
   },
   "direct:avature": {
@@ -187,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 57,
-   "items": 1137,
-   "errors": 3
+   "ok": 47,
+   "items": 912,
+   "errors": 13
   },
   "direct:ibm": {
    "ok": 1,
@@ -208,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 146,
+ "errors": 229,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 966,
+ "skipped_out_of_time": 968,
  "family_seconds": {
+  "workable": 5048,
   "workday": 1691,
-  "lever": 270,
-  "oracle": 134,
-  "greenhouse": 86,
-  "successfactors": 73,
-  "ashby": 48,
-  "icims": 39,
-  "jibe": 38,
-  "eightfold": 25,
-  "smartrecruiters": 25,
-  "bamboohr": 18,
-  "avature": 17,
+  "successfactors": 264,
+  "lever": 177,
+  "oracle": 115,
+  "jibe": 48,
+  "eightfold": 45,
+  "ashby": 32,
+  "icims": 30,
+  "greenhouse": 29,
+  "smartrecruiters": 21,
+  "avature": 15,
   "rippling": 12,
-  "workable": 11,
-  "tiktok": 5,
-  "deshaw": 3,
+  "bamboohr": 11,
+  "tiktok": 3,
   "google": 3,
+  "ibm": 2,
   "talentbrew": 2,
-  "amazon": 2,
+  "deshaw": 2,
   "recruitee": 1,
-  "ibm": 1,
-  "apple": 1
+  "amazon": 1,
+  "apple": 0
  }
 }
