@@ -1,32 +1,8 @@
 {
- "run_utc": "2026-12-02T11:51:29Z",
- "elapsed_s": 305.7,
- "new_count": 1,
- "new": [
-  {
-   "company": "IBM",
-   "title": "IBM Java Internship",
-   "location": "Multiple Cities",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=146719",
-   "posted_utc": "2026-12-02T12:00Z",
-   "posted_hours_ago": -0.1,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-02T11:51Z",
-   "terms": [],
-   "source": [
-    "direct:ibm"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-02T12:01:34Z",
+ "elapsed_s": 304.1,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -75,12 +51,12 @@
   },
   "direct:greenhouse": {
    "ok": 505,
-   "items": 40364,
+   "items": 40363,
    "errors": 14
   },
   "direct:ashby": {
    "ok": 390,
-   "items": 17018,
+   "items": 17020,
    "errors": 14
   },
   "direct:apple": {
@@ -94,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 7,
-   "items": 519,
-   "errors": 100
+   "ok": 2,
+   "items": 190,
+   "errors": 89
   },
   "direct:google": {
    "ok": 1,
@@ -114,9 +90,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 140,
-   "items": 7240,
-   "errors": 2
+   "ok": 139,
+   "items": 6786,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 80,
@@ -124,9 +100,9 @@
    "errors": 4
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 486,
-   "errors": 0
+   "ok": 9,
+   "items": 431,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 62,
@@ -150,7 +126,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4373,
+   "items": 4374,
    "errors": 0
   },
   "direct:tiktok": {
@@ -164,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1137,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -185,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 141,
+ "errors": 131,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 966,
+ "skipped_out_of_time": 982,
  "family_seconds": {
-  "workday": 1722,
-  "oracle": 131,
-  "lever": 115,
-  "successfactors": 77,
-  "icims": 70,
-  "ashby": 65,
-  "jibe": 53,
-  "greenhouse": 48,
-  "eightfold": 46,
-  "smartrecruiters": 27,
-  "bamboohr": 19,
-  "avature": 18,
-  "workable": 13,
-  "rippling": 9,
+  "workday": 1685,
+  "lever": 231,
+  "oracle": 132,
+  "eightfold": 53,
+  "successfactors": 49,
+  "greenhouse": 40,
+  "ashby": 34,
+  "icims": 29,
+  "smartrecruiters": 26,
+  "jibe": 26,
+  "bamboohr": 14,
+  "avature": 14,
+  "rippling": 12,
+  "workable": 7,
   "tiktok": 4,
-  "google": 4,
-  "deshaw": 2,
-  "recruitee": 2,
-  "amazon": 2,
+  "google": 3,
   "talentbrew": 2,
-  "ibm": 1,
-  "apple": 1
+  "ibm": 2,
+  "deshaw": 2,
+  "recruitee": 1,
+  "amazon": 1,
+  "apple": 0
  }
 }
