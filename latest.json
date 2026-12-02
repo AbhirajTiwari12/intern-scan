@@ -1,12 +1,36 @@
 {
- "run_utc": "2026-12-02T02:29:19Z",
- "elapsed_s": 304.7,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-02T02:39:30Z",
+ "elapsed_s": 305.7,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Salesforce",
+   "title": "Summer 2027 Intern - Applied Scientist, Optimization",
+   "location": "California San Francisco",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-salesforce-external-career-site-JR363005?s=gh-awesome-ml-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-02T02:39Z",
+   "terms": [],
+   "source": [
+    "zapply-ml"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 17848,
+   "items": 17858,
    "errors": 0
   },
   "zapply": {
@@ -21,7 +45,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 364,
+   "items": 357,
    "errors": 0
   },
   "swejoblists": {
@@ -51,7 +75,7 @@
   },
   "direct:greenhouse": {
    "ok": 505,
-   "items": 40348,
+   "items": 40346,
    "errors": 14
   },
   "direct:ashby": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 8,
-   "items": 604,
-   "errors": 92
+   "ok": 16,
+   "items": 900,
+   "errors": 102
   },
   "direct:google": {
    "ok": 1,
@@ -101,7 +125,7 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 490,
+   "items": 491,
    "errors": 0
   },
   "direct:rippling": {
@@ -121,7 +145,7 @@
   },
   "direct:avature": {
    "ok": 4,
-   "items": 75,
+   "items": 74,
    "errors": 0
   },
   "direct:oracle": {
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 57,
    "items": 1117,
-   "errors": 2
+   "errors": 3
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 133,
+ "errors": 144,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 973,
+ "skipped_out_of_time": 955,
  "family_seconds": {
-  "workday": 1799,
-  "lever": 332,
-  "oracle": 141,
-  "greenhouse": 88,
-  "ashby": 79,
-  "successfactors": 54,
-  "icims": 47,
-  "jibe": 46,
-  "eightfold": 44,
-  "smartrecruiters": 30,
-  "bamboohr": 24,
-  "avature": 15,
-  "rippling": 15,
-  "workable": 14,
-  "tiktok": 6,
-  "google": 3,
+  "workday": 1724,
+  "lever": 132,
+  "oracle": 127,
+  "successfactors": 87,
+  "ashby": 61,
+  "greenhouse": 56,
+  "icims": 39,
+  "jibe": 35,
+  "eightfold": 25,
+  "smartrecruiters": 24,
+  "bamboohr": 14,
+  "avature": 14,
+  "rippling": 12,
+  "workable": 10,
+  "google": 4,
+  "tiktok": 4,
   "deshaw": 2,
-  "amazon": 2,
-  "recruitee": 1,
-  "talentbrew": 1,
   "ibm": 1,
-  "apple": 1
+  "talentbrew": 1,
+  "amazon": 1,
+  "apple": 1,
+  "recruitee": 1
  }
 }

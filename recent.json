@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-02T02:34:23Z",
+ "generated_utc": "2026-12-02T02:44:36Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-02T02:29:19Z",
-  "elapsed_s": 304.7,
-  "new_count": 0,
-  "errors": 133,
+  "run_utc": "2026-12-02T02:39:30Z",
+  "elapsed_s": 305.7,
+  "new_count": 1,
+  "errors": 144,
   "blocked_families": [],
-  "skipped_out_of_time": 973,
-  "direct_boards_ok": 1762,
-  "direct_boards_errors": 133,
+  "skipped_out_of_time": 955,
+  "direct_boards_ok": 1769,
+  "direct_boards_errors": 144,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -739,8 +739,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 561,
+ "count": 562,
  "items": [
+  {
+   "company": "Salesforce",
+   "title": "Summer 2027 Intern - Applied Scientist, Optimization",
+   "location": "California San Francisco",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-salesforce-external-career-site-JR363005?s=gh-awesome-ml-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-02T02:39Z",
+   "terms": [],
+   "source": [
+    "zapply-ml"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-02T02:44Z",
+   "due_hour_utc": "2026-12-02T03:00Z",
+   "due_half_hour_utc": "2026-12-02T03:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-02T03:00Z"
+  },
   {
    "company": "ZF",
    "title": "Quality & Warranty Intern",
