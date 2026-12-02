@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-02T08:21:40Z",
+ "generated_utc": "2026-12-02T08:31:51Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-02T08:16:35Z",
-  "elapsed_s": 305.7,
-  "new_count": 3,
-  "errors": 135,
+  "run_utc": "2026-12-02T08:26:48Z",
+  "elapsed_s": 303.0,
+  "new_count": 1,
+  "errors": 129,
   "blocked_families": [],
-  "skipped_out_of_time": 976,
-  "direct_boards_ok": 1757,
-  "direct_boards_errors": 135,
+  "skipped_out_of_time": 970,
+  "direct_boards_ok": 1769,
+  "direct_boards_errors": 129,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -309,7 +309,7 @@
    "company": "AMD",
    "ats": "jibe",
    "ok": true,
-   "postings": 16,
+   "postings": 17,
    "err": ""
   },
   {
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -739,8 +739,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 583,
+ "count": 584,
  "items": [
+  {
+   "company": "Intel",
+   "title": "Automation and ServiceNow - Intern",
+   "location": "Arizona Phoenix",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-intel-external-JR0286938?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-02T08:26Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-02T08:31Z",
+   "due_hour_utc": "2026-12-02T09:00Z",
+   "due_half_hour_utc": "2026-12-02T09:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-02T09:00Z"
+  },
   {
    "company": "ExxonMobil",
    "title": "KLGBC Information Technology Internship Program",
@@ -18351,7 +18381,7 @@
    "fast": false
   }
  ],
- "backfill_count": 172,
+ "backfill_count": 171,
  "backfill": [
   {
    "company": "Astranis",
@@ -23617,36 +23647,6 @@
    "critical": false,
    "section": "3",
    "fast": false
-  },
-  {
-   "company": "Riot Games",
-   "title": "Technical Game Design Intern - Summer 2027",
-   "location": "Los Angeles, USA",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/greenhouse-riotgames-8356525?s=gh-internships-2027",
-   "posted_utc": "2026-11-15T08:25Z",
-   "posted_hours_ago": 336.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-11-29T08:25Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "published_utc": "2026-11-29T08:30Z",
-   "due_hour_utc": "2026-11-29T09:00Z",
-   "due_half_hour_utc": "2026-11-29T08:30Z",
-   "send_slot_utc": "2026-11-29T08:30Z",
-   "critical": false,
-   "section": "1",
-   "fast": true
   }
  ]
 }
