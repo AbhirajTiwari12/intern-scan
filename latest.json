@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-02T05:53:23Z",
- "elapsed_s": 303.1,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-02T06:03:35Z",
+ "elapsed_s": 305.7,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Stryker",
+   "title": "Summer 2027 Internship - Data Analytics - Customer One - Illinois",
+   "location": "Cary, Illinois",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-stryker-strykercareers-R572734?s=gh-awesome-ml-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-02T06:03Z",
+   "terms": [],
+   "source": [
+    "zapply-ml"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -50,13 +74,13 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 504,
-   "items": 37070,
-   "errors": 15
+   "ok": 505,
+   "items": 40347,
+   "errors": 14
   },
   "direct:ashby": {
    "ok": 390,
-   "items": 17014,
+   "items": 17015,
    "errors": 14
   },
   "direct:apple": {
@@ -66,13 +90,13 @@
   },
   "direct:deshaw": {
    "ok": 1,
-   "items": 105,
+   "items": 104,
    "errors": 0
   },
   "direct:workday": {
-   "ok": 13,
-   "items": 772,
-   "errors": 72
+   "ok": 12,
+   "items": 683,
+   "errors": 88
   },
   "direct:google": {
    "ok": 1,
@@ -126,7 +150,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4375,
+   "items": 4373,
    "errors": 0
   },
   "direct:tiktok": {
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1137,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 113,
+ "errors": 129,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 988,
+ "skipped_out_of_time": 973,
  "family_seconds": {
-  "workday": 1657,
-  "oracle": 131,
-  "lever": 98,
-  "greenhouse": 87,
-  "ashby": 47,
-  "icims": 41,
-  "successfactors": 39,
-  "jibe": 39,
+  "workday": 1760,
+  "lever": 199,
+  "oracle": 129,
+  "successfactors": 56,
+  "ashby": 53,
+  "greenhouse": 52,
+  "icims": 37,
+  "jibe": 34,
   "eightfold": 29,
   "smartrecruiters": 23,
-  "bamboohr": 18,
   "avature": 16,
-  "rippling": 11,
-  "workable": 11,
-  "tiktok": 5,
-  "google": 3,
-  "talentbrew": 2,
-  "recruitee": 2,
+  "bamboohr": 14,
+  "rippling": 12,
+  "workable": 10,
+  "tiktok": 6,
+  "google": 4,
   "ibm": 2,
-  "deshaw": 1,
+  "talentbrew": 2,
+  "deshaw": 2,
   "amazon": 1,
+  "recruitee": 1,
   "apple": 1
  }
 }
