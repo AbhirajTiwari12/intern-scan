@@ -1,8 +1,55 @@
 {
- "run_utc": "2026-12-02T15:36:29Z",
- "elapsed_s": 304.1,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-02T15:46:42Z",
+ "elapsed_s": 303.3,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "Emerson",
+   "title": "Hardware Engineering Intern - Digital",
+   "location": "Austin, TX, United States",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008993",
+   "posted_utc": "2026-12-02T12:00Z",
+   "posted_hours_ago": 3.8,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-02T15:46Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "General Atomics",
+   "title": "Intern - Research & Development",
+   "location": "Poway, California",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/brassring-general-atomics-5238167?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-02T15:46Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -36,7 +83,7 @@
   },
   "vanshb03": {
    "ok": 1,
-   "items": 2063,
+   "items": 2064,
    "errors": 0
   },
   "speedyapply": {
@@ -51,13 +98,13 @@
   },
   "direct:greenhouse": {
    "ok": 505,
-   "items": 40347,
+   "items": 40338,
    "errors": 14
   },
   "direct:ashby": {
-   "ok": 390,
-   "items": 17007,
-   "errors": 14
+   "ok": 387,
+   "items": 16678,
+   "errors": 17
   },
   "direct:apple": {
    "ok": 1,
@@ -70,9 +117,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 10,
-   "items": 705,
-   "errors": 92
+   "ok": 16,
+   "items": 821,
+   "errors": 73
   },
   "direct:google": {
    "ok": 1,
@@ -85,13 +132,13 @@
    "errors": 2
   },
   "direct:jibe": {
-   "ok": 81,
-   "items": 1715,
-   "errors": 0
+   "ok": 80,
+   "items": 1675,
+   "errors": 1
   },
   "direct:lever": {
    "ok": 140,
-   "items": 7244,
+   "items": 7246,
    "errors": 2
   },
   "direct:workable": {
@@ -100,14 +147,14 @@
    "errors": 4
   },
   "direct:eightfold": {
-   "ok": 9,
-   "items": 429,
-   "errors": 1
+   "ok": 10,
+   "items": 484,
+   "errors": 0
   },
   "direct:rippling": {
-   "ok": 62,
-   "items": 2026,
-   "errors": 3
+   "ok": 60,
+   "items": 1971,
+   "errors": 5
   },
   "direct:amazon": {
    "ok": 1,
@@ -115,13 +162,13 @@
    "errors": 0
   },
   "direct:smartrecruiters": {
-   "ok": 99,
-   "items": 4539,
-   "errors": 0
+   "ok": 98,
+   "items": 4492,
+   "errors": 1
   },
   "direct:avature": {
    "ok": 4,
-   "items": 75,
+   "items": 76,
    "errors": 0
   },
   "direct:oracle": {
@@ -151,42 +198,42 @@
   },
   "direct:bamboohr": {
    "ok": 47,
-   "items": 849,
+   "items": 848,
    "errors": 0
   },
   "direct:recruitee": {
    "ok": 1,
-   "items": 184,
+   "items": 185,
    "errors": 0
   }
  },
  "blocked_families": [],
- "errors": 134,
+ "errors": 121,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 971,
+ "skipped_out_of_time": 984,
  "family_seconds": {
-  "workday": 1794,
-  "lever": 253,
-  "oracle": 122,
-  "successfactors": 94,
-  "eightfold": 54,
-  "greenhouse": 45,
-  "ashby": 42,
-  "icims": 36,
-  "jibe": 29,
-  "smartrecruiters": 25,
-  "avature": 18,
-  "bamboohr": 15,
-  "rippling": 13,
-  "workable": 8,
+  "workday": 1679,
+  "oracle": 145,
+  "lever": 133,
+  "ashby": 118,
+  "jibe": 99,
+  "successfactors": 89,
+  "greenhouse": 71,
+  "rippling": 69,
+  "smartrecruiters": 61,
+  "eightfold": 48,
+  "icims": 42,
+  "bamboohr": 23,
+  "avature": 21,
+  "workable": 17,
   "tiktok": 4,
   "google": 3,
-  "deshaw": 2,
   "talentbrew": 2,
-  "ibm": 1,
+  "amazon": 2,
+  "deshaw": 2,
   "recruitee": 1,
-  "amazon": 1,
+  "ibm": 1,
   "apple": 1
  }
 }
