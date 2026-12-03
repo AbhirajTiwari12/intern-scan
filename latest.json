@@ -1,55 +1,8 @@
 {
- "run_utc": "2026-12-03T23:20:51Z",
- "elapsed_s": 305.7,
- "new_count": 2,
- "new": [
-  {
-   "company": "Oracle",
-   "title": "OCI Undergrad Technical Intern - Return Internship, Summer 2027",
-   "location": "Nashville, TN, United States",
-   "tier": "B-",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352731",
-   "posted_utc": "2026-12-03T12:00Z",
-   "posted_hours_ago": 11.3,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-03T23:20Z",
-   "terms": [],
-   "source": [
-    "direct:oracle"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "4AG Robotics",
-   "title": "Multidisciplinary Data Analyst Co-op Student (Winter 2027)",
-   "location": "Remote (British Columbia, CA)",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://ats.rippling.com/4ag/jobs/c2c0e361-db18-452c-a7b2-d41f4ec0aacc",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-03T23:20Z",
-   "terms": [],
-   "source": [
-    "direct:rippling"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-03T23:30:57Z",
+ "elapsed_s": 304.1,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -98,12 +51,12 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40269,
+   "items": 40267,
    "errors": 15
   },
   "direct:ashby": {
    "ok": 390,
-   "items": 17001,
+   "items": 16996,
    "errors": 14
   },
   "direct:apple": {
@@ -117,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 5,
-   "items": 389,
-   "errors": 106
+   "ok": 7,
+   "items": 485,
+   "errors": 89
   },
   "direct:google": {
    "ok": 1,
@@ -137,9 +90,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7180,
-   "errors": 3
+   "ok": 140,
+   "items": 7256,
+   "errors": 2
   },
   "direct:workable": {
    "ok": 80,
@@ -163,7 +116,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4410,
+   "items": 4411,
    "errors": 0
   },
   "direct:avature": {
@@ -187,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1145,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -208,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 148,
+ "errors": 131,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 962,
+ "skipped_out_of_time": 977,
  "family_seconds": {
-  "workday": 1732,
-  "lever": 202,
-  "jibe": 149,
-  "oracle": 129,
-  "greenhouse": 65,
-  "successfactors": 63,
-  "eightfold": 60,
+  "workday": 1673,
+  "oracle": 131,
+  "lever": 128,
+  "greenhouse": 67,
+  "successfactors": 64,
   "ashby": 51,
-  "icims": 37,
-  "smartrecruiters": 22,
-  "bamboohr": 14,
-  "avature": 14,
-  "rippling": 11,
-  "workable": 9,
-  "tiktok": 4,
-  "google": 4,
-  "talentbrew": 2,
-  "deshaw": 2,
-  "ibm": 2,
-  "amazon": 1,
+  "jibe": 41,
+  "icims": 39,
+  "smartrecruiters": 24,
+  "eightfold": 23,
+  "bamboohr": 16,
+  "avature": 15,
+  "rippling": 13,
+  "workable": 11,
+  "tiktok": 5,
+  "google": 3,
   "recruitee": 1,
+  "talentbrew": 1,
+  "deshaw": 1,
+  "ibm": 1,
+  "amazon": 1,
   "apple": 1
  }
 }
