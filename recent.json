@@ -1,20 +1,21 @@
 {
- "generated_utc": "2026-12-03T14:43:24Z",
+ "generated_utc": "2026-12-03T14:53:36Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-03T14:38:20Z",
-  "elapsed_s": 304.2,
-  "new_count": 0,
-  "errors": 137,
+  "run_utc": "2026-12-03T14:48:33Z",
+  "elapsed_s": 303.1,
+  "new_count": 1,
+  "errors": 135,
   "blocked_families": [],
-  "skipped_out_of_time": 966,
-  "direct_boards_ok": 1765,
-  "direct_boards_errors": 137,
+  "skipped_out_of_time": 970,
+  "direct_boards_ok": 1763,
+  "direct_boards_errors": 135,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -140,14 +141,14 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2631,
+   "postings": 2630,
    "err": ""
   },
   {
    "company": "Applied Intuition",
    "ats": "ashby",
    "ok": true,
-   "postings": 325,
+   "postings": 326,
    "err": ""
   },
   {
@@ -342,9 +343,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 76,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -483,7 +484,7 @@
    "company": "Mistral",
    "ats": "ashby",
    "ok": true,
-   "postings": 276,
+   "postings": 277,
    "err": ""
   },
   {
@@ -738,8 +739,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 729,
+ "count": 728,
  "items": [
+  {
+   "company": "Voya Financial",
+   "title": "Technology Intern",
+   "location": "Remote United States",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/1Rh?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-03T14:48Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-03T14:53Z",
+   "due_hour_utc": "2026-12-03T15:00Z",
+   "due_half_hour_utc": "2026-12-03T15:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-03T15:00Z"
+  },
   {
    "company": "Rocket Companies",
    "title": "Philanthropy and Research Intern - Summer 2027",
@@ -22712,66 +22743,6 @@
    "due_hour_utc": "2026-11-30T15:00Z",
    "due_half_hour_utc": "2026-11-30T15:00Z",
    "fast": false,
-   "send_slot_utc": "2026-11-30T15:00Z"
-  },
-  {
-   "company": "IBM",
-   "title": "Application Developer Intern",
-   "location": "Vilnius, LT",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=146923",
-   "posted_utc": "2026-11-30T12:00Z",
-   "posted_hours_ago": 2.7,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-11-30T14:41Z",
-   "terms": [],
-   "source": [
-    "direct:ibm"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-11-30T14:46Z",
-   "due_hour_utc": "2026-11-30T15:00Z",
-   "due_half_hour_utc": "2026-11-30T15:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-11-30T15:00Z"
-  },
-  {
-   "company": "IBM",
-   "title": "Internship AI Quality Software Engineer  (f/m/x)",
-   "location": "Ehningen, DE",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=142013",
-   "posted_utc": "2026-11-30T12:00Z",
-   "posted_hours_ago": 2.7,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-11-30T14:41Z",
-   "terms": [],
-   "source": [
-    "direct:ibm"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-11-30T14:46Z",
-   "due_hour_utc": "2026-11-30T15:00Z",
-   "due_half_hour_utc": "2026-11-30T15:00Z",
-   "fast": true,
    "send_slot_utc": "2026-11-30T15:00Z"
   }
  ],

@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-03T14:38:20Z",
- "elapsed_s": 304.2,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-03T14:48:33Z",
+ "elapsed_s": 303.1,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Voya Financial",
+   "title": "Technology Intern",
+   "location": "Remote United States",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/1Rh?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-03T14:48Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -36,7 +60,7 @@
   },
   "vanshb03": {
    "ok": 1,
-   "items": 2133,
+   "items": 2134,
    "errors": 0
   },
   "speedyapply": {
@@ -56,7 +80,7 @@
   },
   "direct:ashby": {
    "ok": 390,
-   "items": 16956,
+   "items": 16990,
    "errors": 14
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 19,
-   "items": 1153,
-   "errors": 88
+   "ok": 11,
+   "items": 683,
+   "errors": 92
   },
   "direct:google": {
    "ok": 1,
@@ -81,18 +105,18 @@
   },
   "direct:icims": {
    "ok": 167,
-   "items": 1168,
+   "items": 1167,
    "errors": 2
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1714,
+   "items": 1713,
    "errors": 0
   },
   "direct:lever": {
-   "ok": 133,
-   "items": 6914,
-   "errors": 9
+   "ok": 139,
+   "items": 6384,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 80,
@@ -100,9 +124,9 @@
    "errors": 4
   },
   "direct:eightfold": {
-   "ok": 9,
-   "items": 430,
-   "errors": 1
+   "ok": 10,
+   "items": 485,
+   "errors": 0
   },
   "direct:rippling": {
    "ok": 62,
@@ -126,7 +150,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4393,
+   "items": 4394,
    "errors": 0
   },
   "direct:tiktok": {
@@ -140,13 +164,13 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1145,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
-   "items": 197,
+   "items": 198,
    "errors": 0
   },
   "direct:bamboohr": {
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 137,
+ "errors": 135,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 966,
+ "skipped_out_of_time": 970,
  "family_seconds": {
-  "workday": 1744,
-  "lever": 306,
-  "oracle": 153,
-  "icims": 71,
-  "successfactors": 59,
-  "ashby": 58,
-  "jibe": 54,
-  "greenhouse": 54,
-  "eightfold": 31,
-  "smartrecruiters": 30,
-  "bamboohr": 23,
-  "avature": 19,
+  "workday": 1692,
+  "lever": 569,
+  "oracle": 155,
+  "successfactors": 89,
+  "ashby": 78,
+  "greenhouse": 74,
+  "icims": 53,
+  "jibe": 41,
+  "eightfold": 40,
+  "smartrecruiters": 33,
+  "bamboohr": 22,
+  "avature": 18,
+  "rippling": 15,
   "workable": 14,
-  "rippling": 9,
   "tiktok": 6,
   "google": 3,
   "deshaw": 2,
-  "amazon": 2,
-  "ibm": 1,
+  "ibm": 2,
   "recruitee": 1,
   "talentbrew": 1,
-  "apple": 0
+  "amazon": 1,
+  "apple": 1
  }
 }
