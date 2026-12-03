@@ -1,32 +1,8 @@
 {
- "run_utc": "2026-12-03T09:21:30Z",
- "elapsed_s": 303.1,
- "new_count": 1,
- "new": [
-  {
-   "company": "Wells Fargo",
-   "title": "Technology Intern, Cybersecurity",
-   "location": "Charlotte, NC",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/1R1?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-03T09:21Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-03T09:31:42Z",
+ "elapsed_s": 304.5,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -75,7 +51,7 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40352,
+   "items": 40353,
    "errors": 15
   },
   "direct:ashby": {
@@ -94,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 15,
-   "items": 1027,
-   "errors": 93
+   "ok": 5,
+   "items": 539,
+   "errors": 104
   },
   "direct:google": {
    "ok": 1,
@@ -164,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1145,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -185,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 134,
+ "errors": 146,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 965,
+ "skipped_out_of_time": 964,
  "family_seconds": {
-  "workday": 1759,
-  "oracle": 141,
-  "lever": 92,
-  "successfactors": 87,
-  "icims": 68,
-  "greenhouse": 60,
-  "ashby": 54,
-  "jibe": 48,
-  "smartrecruiters": 30,
-  "eightfold": 24,
-  "bamboohr": 23,
-  "avature": 18,
-  "workable": 14,
-  "rippling": 11,
-  "tiktok": 5,
+  "workday": 1784,
+  "lever": 189,
+  "oracle": 131,
+  "successfactors": 55,
+  "eightfold": 50,
+  "greenhouse": 49,
+  "ashby": 48,
+  "icims": 32,
+  "jibe": 31,
+  "smartrecruiters": 25,
+  "bamboohr": 16,
+  "avature": 15,
+  "rippling": 13,
+  "workable": 11,
+  "tiktok": 8,
   "google": 3,
   "talentbrew": 2,
-  "amazon": 2,
   "deshaw": 2,
+  "ibm": 2,
   "recruitee": 1,
-  "ibm": 1,
+  "amazon": 1,
   "apple": 1
  }
 }
