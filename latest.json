@@ -1,32 +1,8 @@
 {
- "run_utc": "2026-12-03T08:50:51Z",
- "elapsed_s": 305.7,
- "new_count": 1,
- "new": [
-  {
-   "company": "IBM",
-   "title": "Internship Opportunity: Applied Quantum Optimization Research",
-   "location": "Rueschlikon, CH",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=137372",
-   "posted_utc": "2026-12-03T12:00Z",
-   "posted_hours_ago": -3.2,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-03T08:50Z",
-   "terms": [],
-   "source": [
-    "direct:ibm"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-03T09:01:01Z",
+ "elapsed_s": 305.6,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -75,7 +51,7 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40350,
+   "items": 40352,
    "errors": 15
   },
   "direct:ashby": {
@@ -95,8 +71,8 @@
   },
   "direct:workday": {
    "ok": 8,
-   "items": 632,
-   "errors": 102
+   "items": 660,
+   "errors": 90
   },
   "direct:google": {
    "ok": 1,
@@ -130,7 +106,7 @@
   },
   "direct:rippling": {
    "ok": 62,
-   "items": 2022,
+   "items": 2021,
    "errors": 3
   },
   "direct:amazon": {
@@ -185,31 +161,31 @@
   }
  },
  "blocked_families": [],
- "errors": 144,
+ "errors": 132,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 963,
+ "skipped_out_of_time": 975,
  "family_seconds": {
-  "workday": 1708,
-  "oracle": 145,
-  "lever": 126,
-  "greenhouse": 73,
-  "successfactors": 59,
-  "ashby": 53,
-  "eightfold": 47,
-  "icims": 44,
-  "jibe": 39,
-  "smartrecruiters": 25,
-  "bamboohr": 17,
+  "workday": 1715,
+  "lever": 209,
+  "oracle": 129,
+  "ashby": 51,
+  "successfactors": 49,
+  "greenhouse": 42,
+  "eightfold": 32,
+  "icims": 31,
+  "jibe": 27,
+  "smartrecruiters": 27,
   "avature": 15,
+  "bamboohr": 14,
   "rippling": 12,
-  "workable": 12,
-  "tiktok": 9,
+  "workable": 8,
+  "tiktok": 6,
   "google": 4,
   "talentbrew": 2,
   "deshaw": 2,
-  "ibm": 2,
   "amazon": 1,
+  "ibm": 1,
   "recruitee": 1,
   "apple": 1
  }
