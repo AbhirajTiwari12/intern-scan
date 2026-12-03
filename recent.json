@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-03T09:36:47Z",
+ "generated_utc": "2026-12-03T09:47:03Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-03T09:31:42Z",
-  "elapsed_s": 304.5,
+  "run_utc": "2026-12-03T09:41:58Z",
+  "elapsed_s": 304.2,
   "new_count": 0,
-  "errors": 146,
+  "errors": 131,
   "blocked_families": [],
-  "skipped_out_of_time": 964,
-  "direct_boards_ok": 1758,
-  "direct_boards_errors": 146,
+  "skipped_out_of_time": 972,
+  "direct_boards_ok": 1765,
+  "direct_boards_errors": 131,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -29,7 +29,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 645,
+   "postings": 646,
    "err": ""
   },
   {
@@ -78,7 +78,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 879,
+   "postings": 878,
    "err": ""
   },
   {
