@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-03T13:31:43Z",
+ "generated_utc": "2026-12-03T13:41:59Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-03T13:26:37Z",
+  "run_utc": "2026-12-03T13:36:53Z",
   "elapsed_s": 305.7,
-  "new_count": 0,
-  "errors": 133,
+  "new_count": 1,
+  "errors": 145,
   "blocked_families": [],
-  "skipped_out_of_time": 972,
-  "direct_boards_ok": 1763,
-  "direct_boards_errors": 133,
+  "skipped_out_of_time": 957,
+  "direct_boards_ok": 1766,
+  "direct_boards_errors": 145,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -582,7 +582,7 @@
    "company": "Saronic",
    "ats": "ashby",
    "ok": true,
-   "postings": 318,
+   "postings": 316,
    "err": ""
   },
   {
@@ -596,7 +596,7 @@
    "company": "Sierra",
    "ats": "ashby",
    "ok": true,
-   "postings": 199,
+   "postings": 200,
    "err": ""
   },
   {
@@ -739,8 +739,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 730,
+ "count": 731,
  "items": [
+  {
+   "company": "Northrop Grumman",
+   "title": "2027 Computer Systems Analyst Intern - Baltimore MD",
+   "location": "United States-Maryland-Linthicum",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10262887?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-03T13:36Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": true,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-03T13:41Z",
+   "due_hour_utc": "2026-12-03T14:00Z",
+   "due_half_hour_utc": "2026-12-03T14:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-03T14:00Z"
+  },
   {
    "company": "Microchip",
    "title": "Intern - FPGA RTL Design",
