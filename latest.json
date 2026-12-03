@@ -1,12 +1,82 @@
 {
- "run_utc": "2026-12-03T02:53:04Z",
- "elapsed_s": 303.4,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-03T03:03:21Z",
+ "elapsed_s": 303.5,
+ "new_count": 3,
+ "new": [
+  {
+   "company": "Northrop Grumman",
+   "title": "2027 Fall Co-op Tooling Engineer",
+   "location": "United States-Mississippi-Iuka",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10261559?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-03T03:03Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false
+  },
+  {
+   "company": "HPE",
+   "title": "HPC and AI Sales Specialist Intern",
+   "location": "Spring, Texas, United States of...",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-hpe-jobsathpe-1216636?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-03T03:03Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "HPE",
+   "title": "Project Management Intern",
+   "location": "Spring, Texas, United States of...",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-hpe-jobsathpe-1214153?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-03T03:03Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 17839,
+   "items": 17844,
    "errors": 0
   },
   "zapply": {
@@ -51,7 +121,7 @@
   },
   "direct:greenhouse": {
    "ok": 505,
-   "items": 40392,
+   "items": 40389,
    "errors": 14
   },
   "direct:ashby": {
@@ -70,9 +140,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 9,
-   "items": 560,
-   "errors": 92
+   "ok": 8,
+   "items": 750,
+   "errors": 93
   },
   "direct:google": {
    "ok": 1,
@@ -91,7 +161,7 @@
   },
   "direct:lever": {
    "ok": 140,
-   "items": 7272,
+   "items": 7271,
    "errors": 2
   },
   "direct:workable": {
@@ -116,12 +186,12 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4533,
+   "items": 4529,
    "errors": 0
   },
   "direct:avature": {
    "ok": 4,
-   "items": 75,
+   "items": 64,
    "errors": 0
   },
   "direct:oracle": {
@@ -161,31 +231,31 @@
   }
  },
  "blocked_families": [],
- "errors": 132,
+ "errors": 133,
  "baseline_sources": [],
  "baseline_boards": 0,
  "skipped_out_of_time": 972,
  "family_seconds": {
-  "workday": 1631,
-  "oracle": 138,
-  "ashby": 66,
-  "successfactors": 62,
-  "icims": 61,
-  "lever": 60,
+  "workday": 1690,
+  "lever": 260,
+  "oracle": 134,
+  "successfactors": 72,
+  "icims": 64,
+  "ashby": 62,
   "jibe": 46,
-  "greenhouse": 43,
-  "eightfold": 30,
-  "smartrecruiters": 28,
-  "bamboohr": 21,
-  "avature": 16,
-  "workable": 13,
+  "greenhouse": 42,
+  "smartrecruiters": 30,
+  "eightfold": 28,
+  "bamboohr": 23,
+  "avature": 17,
+  "workable": 15,
   "rippling": 8,
-  "tiktok": 7,
+  "tiktok": 6,
   "google": 3,
-  "ibm": 2,
   "talentbrew": 2,
+  "recruitee": 2,
   "deshaw": 1,
-  "recruitee": 1,
+  "ibm": 1,
   "amazon": 1,
   "apple": 0
  }
