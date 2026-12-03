@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-03T08:40:36Z",
- "elapsed_s": 305.4,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-03T08:50:51Z",
+ "elapsed_s": 305.7,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "IBM",
+   "title": "Internship Opportunity: Applied Quantum Optimization Research",
+   "location": "Rueschlikon, CH",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=137372",
+   "posted_utc": "2026-12-03T12:00Z",
+   "posted_hours_ago": -3.2,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-03T08:50Z",
+   "terms": [],
+   "source": [
+    "direct:ibm"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -21,7 +45,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 368,
+   "items": 367,
    "errors": 0
   },
   "swejoblists": {
@@ -51,7 +75,7 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40351,
+   "items": 40350,
    "errors": 15
   },
   "direct:ashby": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 6,
-   "items": 508,
-   "errors": 91
+   "ok": 8,
+   "items": 632,
+   "errors": 102
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +114,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 135,
-   "items": 7094,
-   "errors": 7
+   "ok": 140,
+   "items": 7272,
+   "errors": 2
   },
   "direct:workable": {
    "ok": 80,
@@ -116,7 +140,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4524,
+   "items": 4523,
    "errors": 0
   },
   "direct:avature": {
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 138,
+ "errors": 144,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 976,
+ "skipped_out_of_time": 963,
  "family_seconds": {
-  "workday": 1716,
-  "lever": 322,
-  "oracle": 130,
-  "greenhouse": 55,
-  "successfactors": 53,
-  "ashby": 50,
-  "icims": 36,
-  "jibe": 34,
-  "smartrecruiters": 24,
-  "eightfold": 22,
+  "workday": 1708,
+  "oracle": 145,
+  "lever": 126,
+  "greenhouse": 73,
+  "successfactors": 59,
+  "ashby": 53,
+  "eightfold": 47,
+  "icims": 44,
+  "jibe": 39,
+  "smartrecruiters": 25,
+  "bamboohr": 17,
   "avature": 15,
-  "bamboohr": 13,
-  "rippling": 11,
-  "workable": 9,
-  "tiktok": 7,
-  "google": 3,
+  "rippling": 12,
+  "workable": 12,
+  "tiktok": 9,
+  "google": 4,
   "talentbrew": 2,
   "deshaw": 2,
+  "ibm": 2,
   "amazon": 1,
   "recruitee": 1,
-  "ibm": 1,
-  "apple": 0
+  "apple": 1
  }
 }
