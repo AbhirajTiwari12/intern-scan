@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-03T02:06:56Z",
+ "generated_utc": "2026-12-03T02:17:08Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-03T02:01:53Z",
-  "elapsed_s": 303.5,
-  "new_count": 1,
-  "errors": 135,
+  "run_utc": "2026-12-03T02:12:03Z",
+  "elapsed_s": 305.5,
+  "new_count": 2,
+  "errors": 143,
   "blocked_families": [],
-  "skipped_out_of_time": 970,
-  "direct_boards_ok": 1763,
-  "direct_boards_errors": 135,
+  "skipped_out_of_time": 965,
+  "direct_boards_ok": 1760,
+  "direct_boards_errors": 143,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -92,7 +92,7 @@
    "company": "Jump Trading",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 81,
+   "postings": 82,
    "err": ""
   },
   {
@@ -113,7 +113,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3289,
+   "postings": 3277,
    "err": ""
   },
   {
@@ -218,7 +218,7 @@
    "company": "Jump",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 81,
+   "postings": 82,
    "err": ""
   },
   {
@@ -739,8 +739,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 723,
+ "count": 724,
  "items": [
+  {
+   "company": "Zurich Insurance",
+   "title": "Big Data Developer Intern",
+   "location": "",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://www.careers.zurich.com/job/Barcelona-Big-Data-Developer-Intern/1376640857/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-03T02:12Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-03T02:17Z",
+   "due_hour_utc": "2026-12-03T03:00Z",
+   "due_half_hour_utc": "2026-12-03T02:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-03T03:00Z"
+  },
+  {
+   "company": "Nokia",
+   "title": "Wi-Fi Research Co-op",
+   "location": "United States",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41022",
+   "posted_utc": "2026-12-03T12:00Z",
+   "posted_hours_ago": -9.8,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-03T02:12Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-03T02:17Z",
+   "due_hour_utc": "2026-12-03T03:00Z",
+   "due_half_hour_utc": "2026-12-03T02:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-03T03:00Z"
+  },
   {
    "company": "Honeywell",
    "title": "Intern Strategic Sourcing Specialist",
@@ -22564,38 +22624,6 @@
    "due_hour_utc": "2026-11-30T03:00Z",
    "due_half_hour_utc": "2026-11-30T03:00Z",
    "fast": true,
-   "send_slot_utc": "2026-11-30T03:00Z"
-  },
-  {
-   "company": "Arango",
-   "title": "Software Engineer Intern - Arango Cookbooks",
-   "location": "Remote, U.S.",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://arangodb.applytojob.com/apply/gzea0EizlE",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-11-30T02:06Z",
-   "terms": [
-    "Not specified"
-   ],
-   "source": [
-    "applyguy"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-11-30T02:11Z",
-   "due_hour_utc": "2026-11-30T03:00Z",
-   "due_half_hour_utc": "2026-11-30T02:30Z",
-   "fast": false,
    "send_slot_utc": "2026-11-30T03:00Z"
   }
  ],

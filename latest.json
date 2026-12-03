@@ -1,22 +1,45 @@
 {
- "run_utc": "2026-12-03T02:01:53Z",
- "elapsed_s": 303.5,
- "new_count": 1,
+ "run_utc": "2026-12-03T02:12:03Z",
+ "elapsed_s": 305.5,
+ "new_count": 2,
  "new": [
   {
-   "company": "Honeywell",
-   "title": "Intern Strategic Sourcing Specialist",
-   "location": "Charlotte, NC, United States",
-   "tier": "C",
-   "group": "1",
+   "company": "Zurich Insurance",
+   "title": "Big Data Developer Intern",
+   "location": "",
+   "tier": "unrated",
+   "group": "4",
    "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
+   "group_label": "Group 4 (big non-tech company)",
    "pursuing": false,
-   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/156774",
+   "url": "https://www.careers.zurich.com/job/Barcelona-Big-Data-Developer-Intern/1376640857/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-03T02:12Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Nokia",
+   "title": "Wi-Fi Research Co-op",
+   "location": "United States",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41022",
    "posted_utc": "2026-12-03T12:00Z",
-   "posted_hours_ago": -10.0,
+   "posted_hours_ago": -9.8,
    "posted_precision": "exact",
-   "first_seen_utc": "2026-12-03T02:01Z",
+   "first_seen_utc": "2026-12-03T02:12Z",
    "terms": [],
    "source": [
     "direct:oracle"
@@ -75,12 +98,12 @@
   },
   "direct:greenhouse": {
    "ok": 505,
-   "items": 40408,
+   "items": 40398,
    "errors": 14
   },
   "direct:ashby": {
    "ok": 390,
-   "items": 16933,
+   "items": 16934,
    "errors": 14
   },
   "direct:apple": {
@@ -94,9 +117,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 8,
-   "items": 585,
-   "errors": 95
+   "ok": 7,
+   "items": 648,
+   "errors": 101
   },
   "direct:google": {
    "ok": 1,
@@ -124,9 +147,9 @@
    "errors": 4
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 487,
-   "errors": 0
+   "ok": 9,
+   "items": 432,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 62,
@@ -145,7 +168,7 @@
   },
   "direct:avature": {
    "ok": 4,
-   "items": 74,
+   "items": 75,
    "errors": 0
   },
   "direct:oracle": {
@@ -164,9 +187,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1145,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -185,31 +208,31 @@
   }
  },
  "blocked_families": [],
- "errors": 135,
+ "errors": 143,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 970,
+ "skipped_out_of_time": 965,
  "family_seconds": {
-  "workday": 1689,
-  "lever": 168,
-  "oracle": 125,
-  "eightfold": 43,
-  "successfactors": 37,
-  "ashby": 31,
-  "greenhouse": 31,
-  "jibe": 24,
-  "smartrecruiters": 23,
-  "icims": 20,
-  "bamboohr": 13,
+  "workday": 1706,
+  "oracle": 129,
+  "lever": 126,
+  "successfactors": 60,
+  "greenhouse": 58,
+  "ashby": 56,
+  "icims": 38,
+  "eightfold": 36,
+  "jibe": 34,
+  "smartrecruiters": 24,
+  "bamboohr": 14,
   "avature": 13,
   "rippling": 12,
-  "workable": 7,
-  "tiktok": 5,
-  "google": 3,
+  "workable": 10,
+  "tiktok": 6,
+  "google": 4,
   "deshaw": 2,
-  "ibm": 1,
+  "talentbrew": 2,
+  "ibm": 2,
   "recruitee": 1,
-  "talentbrew": 1,
   "amazon": 1,
   "apple": 0
  }
