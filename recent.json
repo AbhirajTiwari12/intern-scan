@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-03T05:00:48Z",
+ "generated_utc": "2026-12-03T05:11:02Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-03T04:55:43Z",
-  "elapsed_s": 304.4,
-  "new_count": 0,
-  "errors": 111,
+  "run_utc": "2026-12-03T05:05:58Z",
+  "elapsed_s": 304.1,
+  "new_count": 1,
+  "errors": 138,
   "blocked_families": [],
-  "skipped_out_of_time": 984,
-  "direct_boards_ok": 1773,
-  "direct_boards_errors": 111,
+  "skipped_out_of_time": 967,
+  "direct_boards_ok": 1763,
+  "direct_boards_errors": 138,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -21,6 +21,7 @@
    "Google DeepMind",
    "Groq",
    "NVIDIA",
+   "SpaceX",
    "xAI"
   ]
  },
@@ -112,9 +113,9 @@
   {
    "company": "SpaceX",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 3276,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"spacex\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Stripe",
@@ -741,6 +742,36 @@
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
  "count": 738,
  "items": [
+  {
+   "company": "BAE Systems",
+   "title": "Manufacturing Engineering Intern II, Summer 2027",
+   "location": "Austin, Texas",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/phenom-bae-systems-131672BR?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-03T05:05Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-03T05:11Z",
+   "due_hour_utc": "2026-12-03T06:00Z",
+   "due_half_hour_utc": "2026-12-03T05:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-03T06:00Z"
+  },
   {
    "company": "Northrop Grumman",
    "title": "R10262860 2027 Global Supply Chain Intern - Redondo Beach CA",
@@ -23012,36 +23043,6 @@
    "critical": false,
    "section": "4",
    "published_utc": "2026-11-30T05:15Z",
-   "due_hour_utc": "2026-11-30T06:00Z",
-   "due_half_hour_utc": "2026-11-30T05:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-11-30T06:00Z"
-  },
-  {
-   "company": "Travelers",
-   "title": "Data Science Leadership Development Program (DSLDP) Intern",
-   "location": "2 Locations",
-   "tier": "G4",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://travelers.wd5.myworkdayjobs.com/External/job/CT---Hartford/Data-Science-Leadership-Development-Program--DSLDP--Intern_R-53886-1",
-   "posted_utc": "2026-11-29T23:00Z",
-   "posted_hours_ago": 6.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-11-30T05:00Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-11-30T05:05Z",
    "due_hour_utc": "2026-11-30T06:00Z",
    "due_half_hour_utc": "2026-11-30T05:30Z",
    "fast": false,

@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-03T04:55:43Z",
- "elapsed_s": 304.4,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-03T05:05:58Z",
+ "elapsed_s": 304.1,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "BAE Systems",
+   "title": "Manufacturing Engineering Intern II, Summer 2027",
+   "location": "Austin, Texas",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/phenom-bae-systems-131672BR?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-03T05:05Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -50,13 +74,13 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 505,
-   "items": 40385,
-   "errors": 14
+   "ok": 504,
+   "items": 37105,
+   "errors": 15
   },
   "direct:ashby": {
    "ok": 390,
-   "items": 16932,
+   "items": 16931,
    "errors": 14
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 18,
-   "items": 749,
-   "errors": 71
+   "ok": 10,
+   "items": 798,
+   "errors": 96
   },
   "direct:google": {
    "ok": 1,
@@ -101,7 +125,7 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 487,
+   "items": 486,
    "errors": 0
   },
   "direct:rippling": {
@@ -126,7 +150,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4398,
+   "items": 4395,
    "errors": 0
   },
   "direct:tiktok": {
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1147,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 111,
+ "errors": 138,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 984,
+ "skipped_out_of_time": 967,
  "family_seconds": {
-  "workday": 1780,
-  "lever": 301,
-  "oracle": 121,
-  "greenhouse": 43,
-  "successfactors": 41,
-  "ashby": 37,
-  "eightfold": 31,
-  "icims": 30,
-  "jibe": 27,
-  "smartrecruiters": 21,
+  "workday": 1787,
+  "lever": 149,
+  "oracle": 132,
+  "greenhouse": 86,
+  "successfactors": 59,
+  "ashby": 43,
+  "icims": 38,
+  "jibe": 37,
+  "eightfold": 32,
+  "smartrecruiters": 25,
   "avature": 16,
-  "bamboohr": 14,
+  "bamboohr": 16,
   "rippling": 12,
-  "workable": 7,
-  "tiktok": 4,
+  "workable": 11,
+  "tiktok": 5,
   "google": 3,
-  "deshaw": 2,
-  "amazon": 1,
+  "talentbrew": 2,
   "ibm": 1,
   "recruitee": 1,
-  "talentbrew": 1,
+  "deshaw": 1,
+  "amazon": 1,
   "apple": 1
  }
 }
