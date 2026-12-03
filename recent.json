@@ -1,25 +1,29 @@
 {
- "generated_utc": "2026-12-03T00:55:20Z",
+ "generated_utc": "2026-12-03T01:05:33Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-03T00:50:14Z",
-  "elapsed_s": 305.8,
+  "run_utc": "2026-12-03T01:00:27Z",
+  "elapsed_s": 305.7,
   "new_count": 1,
-  "errors": 103,
+  "errors": 136,
   "blocked_families": [],
-  "skipped_out_of_time": 978,
-  "direct_boards_ok": 1787,
-  "direct_boards_errors": 103,
+  "skipped_out_of_time": 969,
+  "direct_boards_ok": 1763,
+  "direct_boards_errors": 136,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
    "Boston Dynamics",
    "Cursor",
+   "GM",
    "Google DeepMind",
    "Groq",
    "NVIDIA",
+   "Netflix",
+   "SpaceX",
+   "Zoox",
    "xAI"
   ]
  },
@@ -28,7 +32,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 644,
+   "postings": 643,
    "err": ""
   },
   {
@@ -111,15 +115,15 @@
   {
    "company": "SpaceX",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 3283,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"spacex\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 763,
+   "postings": 761,
    "err": ""
   },
   {
@@ -140,7 +144,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2629,
+   "postings": 2628,
    "err": ""
   },
   {
@@ -266,7 +270,7 @@
    "company": "Tenstorrent",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 141,
+   "postings": 142,
    "err": ""
   },
   {
@@ -496,9 +500,9 @@
   {
    "company": "Netflix",
    "ats": "eightfold",
-   "ok": true,
+   "ok": false,
    "postings": 11,
-   "err": ""
+   "err": "{\"ats\": \"eightfold\", \"host\": \"explore.jobs.netflix.net\", \"slug\": \"netflix\"}: HTTPError HTTP Error 429: TOO MANY REQUESTS"
   },
   {
    "company": "Notion",
@@ -602,7 +606,7 @@
    "company": "Skydio",
    "ats": "ashby",
    "ok": true,
-   "postings": 185,
+   "postings": 184,
    "err": ""
   },
   {
@@ -671,9 +675,9 @@
   {
    "company": "Zoox",
    "ats": "lever",
-   "ok": true,
+   "ok": false,
    "postings": 246,
-   "err": ""
+   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"zoox\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "ASML",
@@ -706,9 +710,9 @@
   {
    "company": "GM",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 113,
-   "err": ""
+   "err": "rs.wd5.myworkdayjobs.com\", \"site\": \"Careers_GM\", \"tenant\": \"generalmotors\"}: HTTPError HTTP Error 429: Too Many Requests"
   }
  ],
  "sections": [
@@ -738,8 +742,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 715,
+ "count": 716,
  "items": [
+  {
+   "company": "SK hynix",
+   "title": "ECC Design Engineering Intern",
+   "location": "San Jose",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/skhynixmemorysolutionsamericainc/jobs/4531669009",
+   "posted_utc": "2026-12-03T00:52Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-03T01:00Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-03T01:05Z",
+   "due_hour_utc": "2026-12-03T02:00Z",
+   "due_half_hour_utc": "2026-12-03T01:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-03T02:00Z"
+  },
   {
    "company": "RFA Engineering Dubuque Office",
    "title": "Software Engineering Intern",
