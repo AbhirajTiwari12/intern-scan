@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-03T03:54:27Z",
- "elapsed_s": 304.2,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-03T04:04:42Z",
+ "elapsed_s": 305.6,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Genentech",
+   "title": "2027 Summer Intern - Bioanalytical Sciences",
+   "location": "South San Francisco",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202611-130707?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-03T04:04Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,7 +75,7 @@
   },
   "direct:greenhouse": {
    "ok": 505,
-   "items": 40384,
+   "items": 40385,
    "errors": 14
   },
   "direct:ashby": {
@@ -71,8 +95,8 @@
   },
   "direct:workday": {
    "ok": 10,
-   "items": 827,
-   "errors": 104
+   "items": 665,
+   "errors": 103
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +114,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 140,
-   "items": 7275,
-   "errors": 2
+   "ok": 136,
+   "items": 7074,
+   "errors": 6
   },
   "direct:workable": {
    "ok": 80,
@@ -106,7 +130,7 @@
   },
   "direct:rippling": {
    "ok": 62,
-   "items": 2021,
+   "items": 2022,
    "errors": 3
   },
   "direct:amazon": {
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 144,
+ "errors": 147,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 959,
+ "skipped_out_of_time": 960,
  "family_seconds": {
-  "workday": 1796,
-  "oracle": 144,
-  "lever": 116,
-  "icims": 71,
-  "successfactors": 60,
-  "greenhouse": 54,
-  "jibe": 53,
+  "workday": 1769,
+  "lever": 235,
+  "oracle": 137,
+  "icims": 62,
+  "successfactors": 53,
+  "jibe": 52,
   "ashby": 51,
-  "eightfold": 33,
-  "smartrecruiters": 27,
-  "bamboohr": 23,
-  "avature": 17,
+  "greenhouse": 50,
+  "eightfold": 32,
+  "smartrecruiters": 30,
+  "avature": 20,
+  "bamboohr": 19,
   "workable": 13,
   "rippling": 9,
-  "tiktok": 8,
-  "google": 3,
+  "tiktok": 5,
+  "google": 4,
   "deshaw": 2,
-  "talentbrew": 2,
-  "ibm": 1,
-  "recruitee": 1,
+  "recruitee": 2,
+  "talentbrew": 1,
   "amazon": 1,
-  "apple": 0
+  "ibm": 1,
+  "apple": 1
  }
 }
