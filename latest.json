@@ -1,30 +1,77 @@
 {
- "run_utc": "2026-12-03T16:51:26Z",
- "elapsed_s": 303.3,
- "new_count": 1,
+ "run_utc": "2026-12-03T17:01:41Z",
+ "elapsed_s": 304.7,
+ "new_count": 2,
  "new": [
   {
-   "company": "GenScript",
-   "title": "Quality Control (QC) Intern",
-   "location": "Seattle, Washington, United States",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://job-boards.greenhouse.io/genscript/jobs/5316104007",
-   "posted_utc": "2026-12-03T16:51Z",
-   "posted_hours_ago": -0.0,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-03T16:51Z",
+   "company": "NVIDIA",
+   "title": "Sales Operations Intern - 2027",
+   "location": "2 Locations",
+   "tier": "A",
+   "group": "top",
+   "crucial": true,
+   "group_label": "Top tier (B+ or above)",
+   "pursuing": true,
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Poland-Warsaw/Sales-Operations-Intern---2027_JR2030813",
+   "posted_utc": "2026-12-03T11:01Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-03T17:01Z",
    "terms": [],
    "source": [
-    "direct:greenhouse"
+    "direct:workday"
    ],
-   "eligibility": "ok",
+   "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
    "dc_area": false
+  },
+  {
+   "company": "Paccar",
+   "title": "Summer Internship 2027 - Control Systems Test Engineering",
+   "location": "",
+   "tier": "G4",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Control-Systems-Test-Engineering-WA-98273-9671/1463131333/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-03T17:01Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Astrion",
+   "title": "Phenomenology Modeling Internship 2027",
+   "location": "Columbia, Maryland, United States",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://astrioncareers-astrion.icims.com/jobs/26173/login",
+   "posted_utc": "2026-12-03T16:57Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-03T17:01Z",
+   "terms": [],
+   "source": [
+    "direct:jibe"
+   ],
+   "eligibility": "citizen_or_clearance",
+   "eligibility_note": "ment customers Required Qualifications and Skills Ability to obtain and maintain a US DoD security clearance. US citizenship is required for eligibility as per the cognizant security agency and requ",
+   "citizen_heavy_company": false,
+   "dc_area": true,
+   "skip_reason": "posting requires U.S. citizenship or a clearance"
   }
  ],
  "sources": {
@@ -45,7 +92,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 369,
+   "items": 362,
    "errors": 0
   },
   "swejoblists": {
@@ -74,13 +121,13 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 504,
-   "items": 40333,
-   "errors": 15
+   "ok": 502,
+   "items": 34435,
+   "errors": 17
   },
   "direct:ashby": {
    "ok": 390,
-   "items": 16991,
+   "items": 17005,
    "errors": 14
   },
   "direct:apple": {
@@ -94,9 +141,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 11,
-   "items": 707,
-   "errors": 95
+   "ok": 30,
+   "items": 1894,
+   "errors": 57
   },
   "direct:google": {
    "ok": 1,
@@ -110,13 +157,13 @@
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1718,
+   "items": 1719,
    "errors": 0
   },
   "direct:lever": {
-   "ok": 138,
-   "items": 6917,
-   "errors": 4
+   "ok": 137,
+   "items": 6374,
+   "errors": 5
   },
   "direct:workable": {
    "ok": 80,
@@ -130,7 +177,7 @@
   },
   "direct:rippling": {
    "ok": 62,
-   "items": 2016,
+   "items": 2019,
    "errors": 3
   },
   "direct:amazon": {
@@ -165,7 +212,7 @@
   },
   "direct:successfactors": {
    "ok": 58,
-   "items": 1145,
+   "items": 1144,
    "errors": 2
   },
   "direct:ibm": {
@@ -175,7 +222,7 @@
   },
   "direct:bamboohr": {
    "ok": 47,
-   "items": 847,
+   "items": 848,
    "errors": 0
   },
   "direct:recruitee": {
@@ -185,32 +232,32 @@
   }
  },
  "blocked_families": [],
- "errors": 140,
+ "errors": 105,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 967,
+ "skipped_out_of_time": 986,
  "family_seconds": {
-  "workday": 1715,
-  "lever": 289,
-  "oracle": 126,
-  "successfactors": 58,
-  "greenhouse": 49,
-  "icims": 48,
-  "eightfold": 35,
-  "ashby": 34,
-  "jibe": 33,
-  "smartrecruiters": 21,
+  "workday": 1729,
+  "lever": 457,
+  "oracle": 142,
+  "successfactors": 105,
+  "greenhouse": 84,
+  "ashby": 45,
+  "eightfold": 43,
+  "jibe": 37,
+  "icims": 34,
+  "smartrecruiters": 30,
   "bamboohr": 17,
   "avature": 17,
-  "rippling": 11,
-  "workable": 9,
+  "rippling": 16,
+  "workable": 10,
   "tiktok": 4,
   "google": 3,
   "ibm": 2,
   "talentbrew": 2,
-  "deshaw": 1,
-  "recruitee": 1,
+  "deshaw": 2,
   "amazon": 1,
+  "recruitee": 1,
   "apple": 1
  }
 }
