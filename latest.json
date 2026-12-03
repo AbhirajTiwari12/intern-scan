@@ -1,59 +1,12 @@
 {
- "run_utc": "2026-12-03T14:28:05Z",
- "elapsed_s": 304.4,
- "new_count": 2,
- "new": [
-  {
-   "company": "Rocket Companies",
-   "title": "Philanthropy and Research Intern - Summer 2027",
-   "location": "Detroit, MI",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-quickenloans-rocket-careers-R-084602?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-03T14:28Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "iCapital Network",
-   "title": "Pre-Investments Technology - Summer 2027 Intern",
-   "location": "New York, New York, United States",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958692002",
-   "posted_utc": "2026-12-03T14:21Z",
-   "posted_hours_ago": 0.1,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-03T14:28Z",
-   "terms": [],
-   "source": [
-    "direct:greenhouse"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-03T14:38:20Z",
+ "elapsed_s": 304.2,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 17850,
+   "items": 17826,
    "errors": 0
   },
   "zapply": {
@@ -98,12 +51,12 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40348,
+   "items": 40347,
    "errors": 15
   },
   "direct:ashby": {
    "ok": 390,
-   "items": 16928,
+   "items": 16956,
    "errors": 14
   },
   "direct:apple": {
@@ -117,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 5,
-   "items": 291,
-   "errors": 85
+   "ok": 19,
+   "items": 1153,
+   "errors": 88
   },
   "direct:google": {
    "ok": 1,
@@ -128,7 +81,7 @@
   },
   "direct:icims": {
    "ok": 167,
-   "items": 1167,
+   "items": 1168,
    "errors": 2
   },
   "direct:jibe": {
@@ -137,13 +90,13 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 140,
-   "items": 7263,
-   "errors": 2
+   "ok": 133,
+   "items": 6914,
+   "errors": 9
   },
   "direct:workable": {
    "ok": 80,
-   "items": 324,
+   "items": 322,
    "errors": 4
   },
   "direct:eightfold": {
@@ -163,7 +116,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4515,
+   "items": 4517,
    "errors": 0
   },
   "direct:avature": {
@@ -173,7 +126,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4394,
+   "items": 4393,
    "errors": 0
   },
   "direct:tiktok": {
@@ -198,7 +151,7 @@
   },
   "direct:bamboohr": {
    "ok": 47,
-   "items": 848,
+   "items": 847,
    "errors": 0
   },
   "direct:recruitee": {
@@ -208,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 127,
+ "errors": 137,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 983,
+ "skipped_out_of_time": 966,
  "family_seconds": {
-  "workday": 1698,
-  "lever": 178,
-  "oracle": 130,
-  "eightfold": 51,
-  "greenhouse": 49,
-  "ashby": 43,
-  "successfactors": 42,
-  "jibe": 34,
-  "icims": 31,
-  "smartrecruiters": 26,
-  "avature": 18,
-  "bamboohr": 14,
-  "rippling": 13,
-  "workable": 8,
-  "tiktok": 5,
+  "workday": 1744,
+  "lever": 306,
+  "oracle": 153,
+  "icims": 71,
+  "successfactors": 59,
+  "ashby": 58,
+  "jibe": 54,
+  "greenhouse": 54,
+  "eightfold": 31,
+  "smartrecruiters": 30,
+  "bamboohr": 23,
+  "avature": 19,
+  "workable": 14,
+  "rippling": 9,
+  "tiktok": 6,
   "google": 3,
   "deshaw": 2,
-  "ibm": 2,
-  "amazon": 1,
-  "talentbrew": 1,
+  "amazon": 2,
+  "ibm": 1,
   "recruitee": 1,
-  "apple": 1
+  "talentbrew": 1,
+  "apple": 0
  }
 }
