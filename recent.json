@@ -1,26 +1,26 @@
 {
- "generated_utc": "2026-12-03T18:49:13Z",
+ "generated_utc": "2026-12-03T18:59:35Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-03T18:44:10Z",
-  "elapsed_s": 303.5,
-  "new_count": 4,
-  "errors": 215,
+  "run_utc": "2026-12-03T18:54:31Z",
+  "elapsed_s": 303.4,
+  "new_count": 1,
+  "errors": 131,
   "blocked_families": [],
-  "skipped_out_of_time": 973,
-  "direct_boards_ok": 1680,
-  "direct_boards_errors": 215,
+  "skipped_out_of_time": 978,
+  "direct_boards_ok": 1759,
+  "direct_boards_errors": 131,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
+   "Anduril",
    "Arm",
    "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
    "Groq",
-   "Hugging Face",
    "NVIDIA",
    "xAI"
   ]
@@ -30,7 +30,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 645,
+   "postings": 647,
    "err": ""
   },
   {
@@ -79,7 +79,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 869,
+   "postings": 863,
    "err": ""
   },
   {
@@ -114,7 +114,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3289,
+   "postings": 3286,
    "err": ""
   },
   {
@@ -141,9 +141,9 @@
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 2606,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"andurilindustries\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Applied Intuition",
@@ -296,7 +296,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 189,
+   "postings": 190,
    "err": ""
   },
   {
@@ -325,7 +325,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -373,7 +373,7 @@
    "company": "Commonwealth Fusion",
    "ats": "lever",
    "ok": true,
-   "postings": 135,
+   "postings": 134,
    "err": ""
   },
   {
@@ -449,9 +449,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": false,
+   "ok": true,
    "postings": 2,
-   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Intrinsic",
@@ -660,7 +660,7 @@
    "company": "Virtu",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 43,
+   "postings": 44,
    "err": ""
   },
   {
@@ -740,8 +740,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 704,
+ "count": 703,
  "items": [
+  {
+   "company": "Lockheed Martin",
+   "title": "Reliability Engineer Intern",
+   "location": "Orlando, FL, US",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477244133",
+   "posted_utc": "2026-12-03T18:50Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-03T18:54Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-03T18:59Z",
+   "due_hour_utc": "2026-12-03T19:00Z",
+   "due_half_hour_utc": "2026-12-03T19:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-03T19:00Z"
+  },
   {
    "company": "Los Alamos National Laboratory",
    "title": "Earth System Modeling and Data Analyst Intern",
@@ -21955,66 +21985,6 @@
    "due_half_hour_utc": "2026-11-30T19:30Z",
    "fast": false,
    "send_slot_utc": "2026-11-30T20:00Z"
-  },
-  {
-   "company": "Texas Instruments",
-   "title": "Systems Engineering Intern - Edge AI",
-   "location": "Dallas, TX, United States",
-   "tier": "B-",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016332",
-   "posted_utc": "2026-11-30T12:00Z",
-   "posted_hours_ago": 6.8,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-11-30T18:47Z",
-   "terms": [],
-   "source": [
-    "direct:oracle"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-11-30T18:52Z",
-   "due_hour_utc": "2026-11-30T19:00Z",
-   "due_half_hour_utc": "2026-11-30T19:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-11-30T19:00Z"
-  },
-  {
-   "company": "HPE",
-   "title": "Sales Operations Analyst Intern",
-   "location": "Spring, Texas, United States of America",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Spring-Texas-United-States-of-America/Sales-Operations-Analyst-Intern_1213073",
-   "posted_utc": "2026-11-30T12:47Z",
-   "posted_hours_ago": 6.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-11-30T18:47Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-11-30T18:52Z",
-   "due_hour_utc": "2026-11-30T19:00Z",
-   "due_half_hour_utc": "2026-11-30T19:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-11-30T19:00Z"
   }
  ],
  "backfill_count": 30,
