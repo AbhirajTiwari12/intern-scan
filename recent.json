@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-03T16:15:29Z",
+ "generated_utc": "2026-12-03T16:25:44Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-03T16:10:24Z",
+  "run_utc": "2026-12-03T16:20:40Z",
   "elapsed_s": 304.1,
-  "new_count": 2,
-  "errors": 148,
+  "new_count": 1,
+  "errors": 139,
   "blocked_families": [],
-  "skipped_out_of_time": 970,
-  "direct_boards_ok": 1750,
-  "direct_boards_errors": 148,
+  "skipped_out_of_time": 967,
+  "direct_boards_ok": 1762,
+  "direct_boards_errors": 139,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -22,7 +22,6 @@
    "Google DeepMind",
    "Groq",
    "NVIDIA",
-   "SpaceX",
    "xAI"
   ]
  },
@@ -114,15 +113,15 @@
   {
    "company": "SpaceX",
    "ats": "greenhouse",
-   "ok": false,
-   "postings": 3276,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"spacex\"}: TimeoutError The read operation timed out"
+   "ok": true,
+   "postings": 3277,
+   "err": ""
   },
   {
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 758,
+   "postings": 757,
    "err": ""
   },
   {
@@ -290,7 +289,7 @@
    "company": "Agility Robotics",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 69,
+   "postings": 68,
    "err": ""
   },
   {
@@ -318,7 +317,7 @@
    "company": "Apptronik",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 86,
+   "postings": 85,
    "err": ""
   },
   {
@@ -507,7 +506,7 @@
    "company": "Notion",
    "ats": "ashby",
    "ok": true,
-   "postings": 177,
+   "postings": 176,
    "err": ""
   },
   {
@@ -741,8 +740,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 716,
+ "count": 709,
  "items": [
+  {
+   "company": "Toyota",
+   "title": "Robotics Intern, Tactile Sensing",
+   "location": "Cambridge, MA",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://jobs.lever.co/tri/11f5b186-4016-43b8-b180-12ec70f95149",
+   "posted_utc": "2026-12-03T16:16Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-03T16:20Z",
+   "terms": [],
+   "source": [
+    "direct:lever"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-03T16:25Z",
+   "due_hour_utc": "2026-12-03T17:00Z",
+   "due_half_hour_utc": "2026-12-03T16:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-03T17:00Z"
+  },
   {
    "company": "Podium Automation",
    "title": "Software Engineer Intern (Summer 2027)",
@@ -22140,254 +22169,6 @@
    "due_half_hour_utc": "2026-11-30T16:30Z",
    "fast": true,
    "send_slot_utc": "2026-11-30T16:30Z"
-  },
-  {
-   "company": "Bosch",
-   "title": "Creative Intern - AI + Automation - Summer 2027 - Diablo Tools",
-   "location": "Atlanta, GA, us",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164346496",
-   "posted_utc": "2026-11-30T16:10Z",
-   "posted_hours_ago": 0.1,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-11-30T16:13Z",
-   "terms": [],
-   "source": [
-    "direct:smartrecruiters"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-11-30T16:18Z",
-   "due_hour_utc": "2026-11-30T17:00Z",
-   "due_half_hour_utc": "2026-11-30T16:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-11-30T16:30Z"
-  },
-  {
-   "company": "S&T Bank",
-   "title": "Analytics Intern - Commercial Banking",
-   "location": "United States",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://stbancorp.wd5.myworkdayjobs.com/ST_Bank_Careers/job/Main-Office/Intern--Analytics--Commercial-Banking_R-1801",
-   "posted_utc": "2026-11-30T00:00Z",
-   "posted_hours_ago": 16.2,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-11-30T16:13Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-11-30T16:18Z",
-   "due_hour_utc": "2026-11-30T17:00Z",
-   "due_half_hour_utc": "2026-11-30T16:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-11-30T17:00Z"
-  },
-  {
-   "company": "S&T Bank",
-   "title": "Analytics Intern - Consumer Banking",
-   "location": "United States",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://stbancorp.wd5.myworkdayjobs.com/ST_Bank_Careers/job/Main-Office/Intern--Analytics--Consumer-Banking_R-1802",
-   "posted_utc": "2026-11-30T00:00Z",
-   "posted_hours_ago": 16.2,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-11-30T16:13Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-11-30T16:18Z",
-   "due_hour_utc": "2026-11-30T17:00Z",
-   "due_half_hour_utc": "2026-11-30T16:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-11-30T17:00Z"
-  },
-  {
-   "company": "Conning",
-   "title": "Investment Data Analyst Intern",
-   "location": "Hartford, CT",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://conning.wd503.myworkdayjobs.com/conningcareers/job/Hartford-CT/Investment-Data-Analyst-Intern--Summer-2027-_JR1136",
-   "posted_utc": "2026-11-30T00:00Z",
-   "posted_hours_ago": 16.2,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-11-30T16:13Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-11-30T16:18Z",
-   "due_hour_utc": "2026-11-30T17:00Z",
-   "due_half_hour_utc": "2026-11-30T16:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-11-30T17:00Z"
-  },
-  {
-   "company": "Kearney and Co.",
-   "title": "Technology Group Intern",
-   "location": "United States",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://careers.kearneyco.com/jobs/5214?icims=1&lang=en-us",
-   "posted_utc": "2026-11-30T14:50Z",
-   "posted_hours_ago": 1.4,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-11-30T16:13Z",
-   "terms": [
-    "Spring 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-11-30T16:18Z",
-   "due_hour_utc": "2026-11-30T17:00Z",
-   "due_half_hour_utc": "2026-11-30T16:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-11-30T17:00Z"
-  },
-  {
-   "company": "Bosch Home Comfort",
-   "title": "Creative Intern - AI + Automation - Summer 2027 - Diablo Tools",
-   "location": "Atlanta, GA, us",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164346496",
-   "posted_utc": "2026-11-30T16:10Z",
-   "posted_hours_ago": 0.1,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-11-30T16:13Z",
-   "terms": [],
-   "source": [
-    "direct:smartrecruiters"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-11-30T16:18Z",
-   "due_hour_utc": "2026-11-30T17:00Z",
-   "due_half_hour_utc": "2026-11-30T16:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-11-30T16:30Z"
-  },
-  {
-   "company": "Robert Bosch Venture Capital",
-   "title": "Creative Intern - AI + Automation - Summer 2027 - Diablo Tools",
-   "location": "Atlanta, GA, us",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164346496",
-   "posted_utc": "2026-11-30T16:10Z",
-   "posted_hours_ago": 0.1,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-11-30T16:13Z",
-   "terms": [],
-   "source": [
-    "direct:smartrecruiters"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-11-30T16:18Z",
-   "due_hour_utc": "2026-11-30T17:00Z",
-   "due_half_hour_utc": "2026-11-30T16:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-11-30T16:30Z"
-  },
-  {
-   "company": "Kimley-Horn",
-   "title": "Information Technology Intern",
-   "location": "Raleigh, North Carolina, United States; Charlotte, North Carolina, United States",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://careers-kimley-horn.icims.com/jobs/30067/login",
-   "posted_utc": "2026-11-30T16:06Z",
-   "posted_hours_ago": 0.1,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-11-30T16:13Z",
-   "terms": [],
-   "source": [
-    "direct:jibe"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-11-30T16:18Z",
-   "due_hour_utc": "2026-11-30T17:00Z",
-   "due_half_hour_utc": "2026-11-30T16:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-11-30T17:00Z"
   }
  ],
  "backfill_count": 34,
