@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-03T16:46:23Z",
+ "generated_utc": "2026-12-03T16:56:30Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-03T16:41:19Z",
-  "elapsed_s": 303.4,
-  "new_count": 4,
-  "errors": 136,
+  "run_utc": "2026-12-03T16:51:26Z",
+  "elapsed_s": 303.3,
+  "new_count": 1,
+  "errors": 140,
   "blocked_families": [],
-  "skipped_out_of_time": 972,
-  "direct_boards_ok": 1760,
-  "direct_boards_errors": 136,
+  "skipped_out_of_time": 967,
+  "direct_boards_ok": 1761,
+  "direct_boards_errors": 140,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -57,7 +57,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 877,
+   "postings": 875,
    "err": ""
   },
   {
@@ -78,7 +78,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 871,
+   "postings": 873,
    "err": ""
   },
   {
@@ -120,7 +120,7 @@
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 757,
+   "postings": 758,
    "err": ""
   },
   {
@@ -141,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2625,
+   "postings": 2617,
    "err": ""
   },
   {
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -568,7 +568,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 734,
+   "postings": 737,
    "err": ""
   },
   {
@@ -603,7 +603,7 @@
    "company": "Skydio",
    "ats": "ashby",
    "ok": true,
-   "postings": 183,
+   "postings": 184,
    "err": ""
   },
   {
@@ -673,7 +673,7 @@
    "company": "Zoox",
    "ats": "lever",
    "ok": true,
-   "postings": 245,
+   "postings": 246,
    "err": ""
   },
   {
@@ -739,8 +739,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 702,
+ "count": 700,
  "items": [
+  {
+   "company": "GenScript",
+   "title": "Quality Control (QC) Intern",
+   "location": "Seattle, Washington, United States",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/genscript/jobs/5316104007",
+   "posted_utc": "2026-12-03T16:51Z",
+   "posted_hours_ago": -0.0,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-03T16:51Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-03T16:56Z",
+   "due_hour_utc": "2026-12-03T17:00Z",
+   "due_half_hour_utc": "2026-12-03T17:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-03T17:00Z"
+  },
   {
    "company": "Marvell",
    "title": "Hardware & Design Verification Intern, BS - Summer 2027",
@@ -21866,99 +21896,9 @@
    "due_half_hour_utc": "2026-11-30T17:00Z",
    "fast": false,
    "send_slot_utc": "2026-11-30T17:00Z"
-  },
-  {
-   "company": "Allstate",
-   "title": "Allstate Foundation Intern",
-   "location": "USA - IL (Remote)",
-   "tier": "G4",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/USA---IL-Remote/Allstate-Foundation-Intern_R37437",
-   "posted_utc": "2026-11-30T10:44Z",
-   "posted_hours_ago": 6.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-11-30T16:44Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-11-30T16:49Z",
-   "due_hour_utc": "2026-11-30T17:00Z",
-   "due_half_hour_utc": "2026-11-30T17:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-11-30T17:00Z"
-  },
-  {
-   "company": "Intermountain Healthcare",
-   "title": "Summer Data Analyst Intern",
-   "location": "Transformation Center",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Transformation-Center/Summer-Data-Analyst-Intern_R190445",
-   "posted_utc": "2026-11-30T10:44Z",
-   "posted_hours_ago": 6.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-11-30T16:44Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-11-30T16:49Z",
-   "due_hour_utc": "2026-11-30T17:00Z",
-   "due_half_hour_utc": "2026-11-30T17:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-11-30T17:00Z"
-  },
-  {
-   "company": "Staples",
-   "title": "Supply Chain Data & AI Intern",
-   "location": "Framingham, MA, United States",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/77704",
-   "posted_utc": "2026-11-30T12:00Z",
-   "posted_hours_ago": 4.7,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-11-30T16:44Z",
-   "terms": [],
-   "source": [
-    "direct:oracle"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-11-30T16:49Z",
-   "due_hour_utc": "2026-11-30T17:00Z",
-   "due_half_hour_utc": "2026-11-30T17:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-11-30T17:00Z"
   }
  ],
- "backfill_count": 34,
+ "backfill_count": 33,
  "backfill": [
   {
    "company": "ServiceNow",
@@ -22959,36 +22899,6 @@
    "due_half_hour_utc": "2026-11-30T17:30Z",
    "fast": false,
    "send_slot_utc": "2026-11-30T18:00Z"
-  },
-  {
-   "company": "Keysight",
-   "title": "RF Engineering Content Intern",
-   "location": "Santa Rosa, California, United States",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://careers-keysight.icims.com/jobs/54567/login",
-   "posted_utc": "2026-09-23T18:18Z",
-   "posted_hours_ago": 1630.4,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-11-30T16:44Z",
-   "terms": [],
-   "source": [
-    "direct:jibe"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-11-30T16:49Z",
-   "due_hour_utc": "2026-11-30T17:00Z",
-   "due_half_hour_utc": "2026-11-30T17:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-11-30T17:00Z"
   }
  ]
 }
