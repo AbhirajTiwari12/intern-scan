@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-03T11:08:44Z",
+ "generated_utc": "2026-12-03T11:18:57Z",
  "window_hours": 72,
  "rule": "Alert every row whose published_utc is after the last alert you sent (or, with no memory, in the 60 minutes before this run). published_utc is set once per posting, so a row never changes or comes back.",
- "count": 166,
+ "count": 165,
  "items": [
   {
    "company": "IBM",
@@ -4983,36 +4983,6 @@
    "due_half_hour_utc": "2026-11-30T12:00Z",
    "fast": true,
    "send_slot_utc": "2026-11-30T12:00Z"
-  },
-  {
-   "company": "Qualcomm",
-   "title": "FY27 Intern - AI Platform & Rack Software Engineering - 3 months, Riyadh",
-   "location": "Riyadh, Riyadh Province, SA",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": true,
-   "url": "https://qualcomm.eightfold.ai/careers/job/446722155908",
-   "posted_utc": "2026-11-30T00:00Z",
-   "posted_hours_ago": 11.1,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-11-30T11:07Z",
-   "terms": [],
-   "source": [
-    "direct:eightfold"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-11-30T11:12Z",
-   "due_hour_utc": "2026-11-30T12:00Z",
-   "due_half_hour_utc": "2026-11-30T11:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-11-30T11:30Z"
   }
  ]
 }
