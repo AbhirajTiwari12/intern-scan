@@ -1,12 +1,84 @@
 {
- "run_utc": "2026-12-03T15:29:30Z",
- "elapsed_s": 305.7,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-03T15:39:42Z",
+ "elapsed_s": 305.9,
+ "new_count": 3,
+ "new": [
+  {
+   "company": "ServiceNow",
+   "title": "Experience Team \u2013 Associate Product Design Internships \u2013 Summer 2027",
+   "location": "San Diego, CALIFORNIA, us",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://jobs.smartrecruiters.com/ServiceNow/744000158130527",
+   "posted_utc": "2026-10-27T19:10Z",
+   "posted_hours_ago": 884.5,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-03T15:39Z",
+   "terms": [],
+   "source": [
+    "direct:smartrecruiters"
+   ],
+   "eligibility": "us_person",
+   "eligibility_note": "alternative method to apply, please contact globaltalentss@servicenow.com for assistance. Export Control Regulations For positions requiring access to controlled technology subject to export con",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Boston Scientific",
+   "title": "Intern EHS (Onsite) Cartago",
+   "location": "Cartago, Cartago Province, CR",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://bostonscientific.eightfold.ai/careers/job/563602813887749",
+   "posted_utc": "2026-12-03T15:28Z",
+   "posted_hours_ago": 0.2,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-03T15:39Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Cell Signaling Technology",
+   "title": "Automation Intern",
+   "location": "Danvers, MA; Beverly, MA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/cellsignalingtechnology79/jobs/4731465006",
+   "posted_utc": "2026-11-22T23:16Z",
+   "posted_hours_ago": 256.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-03T15:39Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 17827,
+   "items": 17829,
    "errors": 0
   },
   "zapply": {
@@ -21,7 +93,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 368,
+   "items": 361,
    "errors": 0
   },
   "swejoblists": {
@@ -50,13 +122,13 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 504,
-   "items": 40354,
-   "errors": 15
+   "ok": 503,
+   "items": 37731,
+   "errors": 16
   },
   "direct:ashby": {
    "ok": 390,
-   "items": 16988,
+   "items": 16987,
    "errors": 14
   },
   "direct:apple": {
@@ -70,9 +142,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 20,
-   "items": 988,
-   "errors": 91
+   "ok": 14,
+   "items": 703,
+   "errors": 71
   },
   "direct:google": {
    "ok": 1,
@@ -81,28 +153,28 @@
   },
   "direct:icims": {
    "ok": 167,
-   "items": 1167,
+   "items": 1169,
    "errors": 2
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1712,
+   "items": 1713,
    "errors": 0
   },
   "direct:lever": {
-   "ok": 140,
-   "items": 7269,
-   "errors": 2
+   "ok": 139,
+   "items": 7160,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 80,
-   "items": 322,
+   "items": 323,
    "errors": 4
   },
   "direct:eightfold": {
-   "ok": 9,
-   "items": 430,
-   "errors": 1
+   "ok": 10,
+   "items": 486,
+   "errors": 0
   },
   "direct:rippling": {
    "ok": 62,
@@ -116,7 +188,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4515,
+   "items": 4470,
    "errors": 0
   },
   "direct:avature": {
@@ -126,7 +198,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4395,
+   "items": 4394,
    "errors": 0
   },
   "direct:tiktok": {
@@ -161,32 +233,32 @@
   }
  },
  "blocked_families": [],
- "errors": 133,
+ "errors": 114,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 962,
+ "skipped_out_of_time": 988,
  "family_seconds": {
-  "workday": 1779,
-  "oracle": 151,
-  "lever": 122,
-  "icims": 74,
-  "ashby": 66,
-  "successfactors": 57,
-  "jibe": 51,
-  "greenhouse": 48,
-  "eightfold": 45,
-  "smartrecruiters": 28,
-  "avature": 19,
-  "bamboohr": 18,
-  "workable": 14,
-  "rippling": 10,
-  "google": 5,
-  "tiktok": 3,
+  "workday": 1692,
+  "lever": 281,
+  "oracle": 124,
+  "greenhouse": 65,
+  "successfactors": 50,
+  "ashby": 45,
+  "icims": 38,
+  "eightfold": 32,
+  "smartrecruiters": 29,
+  "jibe": 27,
+  "avature": 17,
+  "bamboohr": 15,
+  "rippling": 13,
+  "workable": 8,
+  "tiktok": 4,
+  "google": 3,
   "deshaw": 2,
-  "ibm": 2,
-  "recruitee": 2,
-  "amazon": 1,
   "talentbrew": 1,
+  "ibm": 1,
+  "amazon": 1,
+  "recruitee": 1,
   "apple": 1
  }
 }
