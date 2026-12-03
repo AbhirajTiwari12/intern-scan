@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-03T15:03:48Z",
+ "generated_utc": "2026-12-03T15:14:02Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-03T14:58:45Z",
-  "elapsed_s": 303.2,
-  "new_count": 5,
-  "errors": 138,
+  "run_utc": "2026-12-03T15:08:58Z",
+  "elapsed_s": 303.4,
+  "new_count": 0,
+  "errors": 141,
   "blocked_families": [],
-  "skipped_out_of_time": 965,
-  "direct_boards_ok": 1765,
-  "direct_boards_errors": 138,
+  "skipped_out_of_time": 970,
+  "direct_boards_ok": 1757,
+  "direct_boards_errors": 141,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -141,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2630,
+   "postings": 2628,
    "err": ""
   },
   {
@@ -337,7 +337,7 @@
    "company": "Aurora",
    "ats": "ashby",
    "ok": true,
-   "postings": 81,
+   "postings": 80,
    "err": ""
   },
   {
@@ -484,7 +484,7 @@
    "company": "Mistral",
    "ats": "ashby",
    "ok": true,
-   "postings": 277,
+   "postings": 278,
    "err": ""
   },
   {
@@ -505,7 +505,7 @@
    "company": "Notion",
    "ats": "ashby",
    "ok": true,
-   "postings": 178,
+   "postings": 177,
    "err": ""
   },
   {
@@ -739,7 +739,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 729,
+ "count": 726,
  "items": [
   {
    "company": "Synopsys",
@@ -22680,96 +22680,6 @@
    "critical": false,
    "section": "4",
    "published_utc": "2026-11-30T15:17Z",
-   "due_hour_utc": "2026-11-30T16:00Z",
-   "due_half_hour_utc": "2026-11-30T15:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-11-30T16:00Z"
-  },
-  {
-   "company": "Eaton",
-   "title": "Manufacturing Engineer Intern - Mechanical",
-   "location": "Davenport, IA, US",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://eaton.eightfold.ai/careers/job/687240043647",
-   "posted_utc": "2026-11-30T14:33Z",
-   "posted_hours_ago": 0.5,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-11-30T15:02Z",
-   "terms": [],
-   "source": [
-    "direct:eightfold"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-11-30T15:07Z",
-   "due_hour_utc": "2026-11-30T16:00Z",
-   "due_half_hour_utc": "2026-11-30T15:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-11-30T16:00Z"
-  },
-  {
-   "company": "Eaton",
-   "title": "Quality Chain Intern",
-   "location": "Davenport, IA, US",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://eaton.eightfold.ai/careers/job/687240042962",
-   "posted_utc": "2026-11-30T14:34Z",
-   "posted_hours_ago": 0.5,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-11-30T15:02Z",
-   "terms": [],
-   "source": [
-    "direct:eightfold"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-11-30T15:07Z",
-   "due_hour_utc": "2026-11-30T16:00Z",
-   "due_half_hour_utc": "2026-11-30T15:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-11-30T16:00Z"
-  },
-  {
-   "company": "AtkinsR\u00e9alis",
-   "title": "ITS Systems Engineering Intern - Summer 2027",
-   "location": "US.NC.Raleigh.1616 East Mill Brook Road",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://slihrms.wd3.myworkdayjobs.com/careers/job/USNCRaleigh1616-East-Mill-Brook-Road/Traffic-Transportation-Civil-Engineering-Intern---Summer-2027_R-163257",
-   "posted_utc": "2026-11-30T09:02Z",
-   "posted_hours_ago": 6.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-11-30T15:02Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-11-30T15:07Z",
    "due_hour_utc": "2026-11-30T16:00Z",
    "due_half_hour_utc": "2026-11-30T15:30Z",
    "fast": false,
