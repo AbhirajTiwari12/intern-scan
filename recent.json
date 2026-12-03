@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-03T23:36:01Z",
+ "generated_utc": "2026-12-03T23:46:13Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-03T23:30:57Z",
-  "elapsed_s": 304.1,
-  "new_count": 0,
-  "errors": 131,
+  "run_utc": "2026-12-03T23:41:10Z",
+  "elapsed_s": 303.1,
+  "new_count": 8,
+  "errors": 133,
   "blocked_families": [],
-  "skipped_out_of_time": 977,
-  "direct_boards_ok": 1760,
-  "direct_boards_errors": 131,
+  "skipped_out_of_time": 971,
+  "direct_boards_ok": 1764,
+  "direct_boards_errors": 133,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -141,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2598,
+   "postings": 2595,
    "err": ""
   },
   {
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -638,7 +638,7 @@
    "company": "Varda",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 124,
+   "postings": 122,
    "err": ""
   },
   {
@@ -739,8 +739,232 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 689,
+ "count": 696,
  "items": [
+  {
+   "company": "Meta",
+   "title": "Research Scientist Intern - Agentic Robot Policy",
+   "location": "Redmond, WA",
+   "tier": "A-",
+   "group": "top",
+   "crucial": true,
+   "group_label": "Top tier (B+ or above)",
+   "pursuing": false,
+   "url": "https://www.metacareers.com/jobs/2145755106044175",
+   "posted_utc": "2026-12-03T23:24Z",
+   "posted_hours_ago": 0.3,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-03T23:41Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-03T23:46Z",
+   "due_hour_utc": "2026-12-04T00:00Z",
+   "due_half_hour_utc": "2026-12-04T00:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-04T00:00Z"
+  },
+  {
+   "company": "Meta",
+   "title": "Research Scientist Intern - Robotics Sim-to-Real Learning",
+   "location": "Redmond, WA",
+   "tier": "A-",
+   "group": "top",
+   "crucial": true,
+   "group_label": "Top tier (B+ or above)",
+   "pursuing": false,
+   "url": "https://www.metacareers.com/jobs/2080894872740181",
+   "posted_utc": "2026-12-03T23:24Z",
+   "posted_hours_ago": 0.3,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-03T23:41Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-03T23:46Z",
+   "due_hour_utc": "2026-12-04T00:00Z",
+   "due_half_hour_utc": "2026-12-04T00:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-04T00:00Z"
+  },
+  {
+   "company": "KLA",
+   "title": "Scanning Electron Microscopy Digital Twin Intern",
+   "location": "Ann Arbor, MI",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://kla.wd1.myworkdayjobs.com/AnnArbor/job/Ann-Arbor-MI/Internship--Scanning-Electron-Microscopy-Digital-Twin_2642805-1",
+   "posted_utc": "2026-12-03T00:00Z",
+   "posted_hours_ago": 23.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-03T23:41Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-03T23:46Z",
+   "due_hour_utc": "2026-12-04T00:00Z",
+   "due_half_hour_utc": "2026-12-04T00:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-04T00:00Z"
+  },
+  {
+   "company": "KLA",
+   "title": "Machine Learning / AI Intern: Physics-Informed Modeling of Wafer Shape and",
+   "location": "Ann Arbor, MI",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://kla.wd1.myworkdayjobs.com/AnnArbor/job/Ann-Arbor-MI/Internship--Machine-Learning---AI-Intern--Physics-Informed-Modeling-of-Wafer-Shape-and-Bonding-Induced-Overlay_2642804-1",
+   "posted_utc": "2026-12-03T00:00Z",
+   "posted_hours_ago": 23.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-03T23:41Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-03T23:46Z",
+   "due_hour_utc": "2026-12-04T00:00Z",
+   "due_half_hour_utc": "2026-12-04T00:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-04T00:00Z"
+  },
+  {
+   "company": "Starfish Space",
+   "title": "Electrical Engineering Intern",
+   "location": "Tukwila, WA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.ashbyhq.com/starfish-space-inc/b7507c26-5153-4cb7-a754-683218178a4c/application?embed=true",
+   "posted_utc": "2026-12-03T00:00Z",
+   "posted_hours_ago": 23.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-03T23:41Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-03T23:46Z",
+   "due_hour_utc": "2026-12-04T00:00Z",
+   "due_half_hour_utc": "2026-12-04T00:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-04T00:00Z"
+  },
+  {
+   "company": "Reyes Coca-Cola",
+   "title": "Data Science Intern",
+   "location": "Niles, IL; Irvine, CA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobportal.reyescocacola.com/jobs/42962?icims=1&lang=en-us",
+   "posted_utc": "2026-12-03T22:11Z",
+   "posted_hours_ago": 1.5,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-03T23:41Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-03T23:46Z",
+   "due_hour_utc": "2026-12-04T00:00Z",
+   "due_half_hour_utc": "2026-12-04T00:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-04T00:00Z"
+  },
+  {
+   "company": "Hyundai Motor Company",
+   "title": "ADAS Software Engineer Intern",
+   "location": "Superior Township, MI",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-ADAS-Software-Engineering-Intern-(Internship-Summer-2027)-MI-48198/1455680500/?ats=successfactors",
+   "posted_utc": "2026-12-03T23:02Z",
+   "posted_hours_ago": 0.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-03T23:41Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-03T23:46Z",
+   "due_hour_utc": "2026-12-04T00:00Z",
+   "due_half_hour_utc": "2026-12-04T00:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-04T00:00Z"
+  },
   {
    "company": "Oracle",
    "title": "OCI Undergrad Technical Intern - Return Internship, Summer 2027",
@@ -21564,6 +21788,38 @@
  "backfill_count": 29,
  "backfill": [
   {
+   "company": "Roche",
+   "title": "Systems & Hardware Development Intern",
+   "location": "Tucson, AZ",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Tucson/XMLNAME-2027-Summer-Intern---Systems---Hardware-Development_202610-127280-2",
+   "posted_utc": "2026-11-11T00:00Z",
+   "posted_hours_ago": 551.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-03T23:41Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-03T23:46Z",
+   "due_hour_utc": "2026-12-04T00:00Z",
+   "due_half_hour_utc": "2026-12-04T00:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-04T00:00Z"
+  },
+  {
    "company": "GM financial",
    "title": "Intern - Corporate Communications",
    "location": "Fort Worth, TX, United States",
@@ -22408,36 +22664,6 @@
    "critical": false,
    "section": "1",
    "published_utc": "2026-11-30T23:48Z",
-   "due_hour_utc": "2026-12-01T00:00Z",
-   "due_half_hour_utc": "2026-12-01T00:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-01T00:00Z"
-  },
-  {
-   "company": "Pacific Fusion",
-   "title": "Summer 2027 Structures & Tooling Engineering Internship",
-   "location": "San Leandro, CA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://job-boards.greenhouse.io/pacificfusion/jobs/4505980009",
-   "posted_utc": "2026-11-16T19:42Z",
-   "posted_hours_ago": 339.8,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-11-30T23:33Z",
-   "terms": [],
-   "source": [
-    "direct:greenhouse"
-   ],
-   "eligibility": "us_person",
-   "eligibility_note": "is provided only to individuals who are classified as 'U.S. Persons.'This status includes U.S. citizens, U.S. nationals, lawful permanent residents (green card holders), and asylees and refuge",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-11-30T23:38Z",
    "due_hour_utc": "2026-12-01T00:00Z",
    "due_half_hour_utc": "2026-12-01T00:00Z",
    "fast": false,
