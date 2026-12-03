@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-03T02:37:43Z",
+ "generated_utc": "2026-12-03T02:47:51Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-03T02:32:37Z",
-  "elapsed_s": 305.8,
-  "new_count": 0,
-  "errors": 114,
+  "run_utc": "2026-12-03T02:42:45Z",
+  "elapsed_s": 305.6,
+  "new_count": 2,
+  "errors": 117,
   "blocked_families": [],
-  "skipped_out_of_time": 981,
-  "direct_boards_ok": 1773,
-  "direct_boards_errors": 114,
+  "skipped_out_of_time": 987,
+  "direct_boards_ok": 1764,
+  "direct_boards_errors": 117,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -20,6 +20,8 @@
    "GM",
    "Google DeepMind",
    "Groq",
+   "NVIDIA",
+   "SpaceX",
    "xAI"
   ]
  },
@@ -56,7 +58,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 870,
+   "postings": 871,
    "err": ""
   },
   {
@@ -97,9 +99,9 @@
   {
    "company": "NVIDIA",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 288,
-   "err": ""
+   "err": "myworkdayjobs.com\", \"site\": \"NVIDIAExternalCareerSite\", \"tenant\": \"nvidia\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Physical Intelligence",
@@ -111,9 +113,9 @@
   {
    "company": "SpaceX",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 3277,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"spacex\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Stripe",
@@ -294,7 +296,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 188,
+   "postings": 189,
    "err": ""
   },
   {
@@ -738,8 +740,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 728,
+ "count": 730,
  "items": [
+  {
+   "company": "Nestle",
+   "title": "2027 Packaging Internship",
+   "location": "",
+   "tier": "G4",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://jobdetails.nestle.com/job/Marysville-2027-Packaging-Internship-OH-43040/1454412433/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-03T02:42Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-03T02:47Z",
+   "due_hour_utc": "2026-12-03T03:00Z",
+   "due_half_hour_utc": "2026-12-03T03:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-03T03:00Z"
+  },
+  {
+   "company": "Nestle",
+   "title": "2027 Project Engineering Intern",
+   "location": "",
+   "tier": "G4",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://jobdetails.nestle.com/job/Marysville-2027-Project-Engineering-Intern-OH-43040/1454412033/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-03T02:42Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-03T02:47Z",
+   "due_hour_utc": "2026-12-03T03:00Z",
+   "due_half_hour_utc": "2026-12-03T03:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-03T03:00Z"
+  },
   {
    "company": "ZF",
    "title": "Quality Intern",

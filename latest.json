@@ -1,12 +1,59 @@
 {
- "run_utc": "2026-12-03T02:32:37Z",
- "elapsed_s": 305.8,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-03T02:42:45Z",
+ "elapsed_s": 305.6,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "Nestle",
+   "title": "2027 Packaging Internship",
+   "location": "",
+   "tier": "G4",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://jobdetails.nestle.com/job/Marysville-2027-Packaging-Internship-OH-43040/1454412433/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-03T02:42Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Nestle",
+   "title": "2027 Project Engineering Intern",
+   "location": "",
+   "tier": "G4",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://jobdetails.nestle.com/job/Marysville-2027-Project-Engineering-Intern-OH-43040/1454412033/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-03T02:42Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 17832,
+   "items": 17839,
    "errors": 0
   },
   "zapply": {
@@ -50,13 +97,13 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 505,
-   "items": 40394,
-   "errors": 14
+   "ok": 504,
+   "items": 37116,
+   "errors": 15
   },
   "direct:ashby": {
    "ok": 390,
-   "items": 16935,
+   "items": 16936,
    "errors": 14
   },
   "direct:apple": {
@@ -70,9 +117,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 20,
-   "items": 1365,
-   "errors": 72
+   "ok": 11,
+   "items": 581,
+   "errors": 75
   },
   "direct:google": {
    "ok": 1,
@@ -91,7 +138,7 @@
   },
   "direct:lever": {
    "ok": 139,
-   "items": 7204,
+   "items": 7268,
    "errors": 3
   },
   "direct:workable": {
@@ -116,7 +163,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4534,
+   "items": 4533,
    "errors": 0
   },
   "direct:avature": {
@@ -140,9 +187,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1145,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +208,32 @@
   }
  },
  "blocked_families": [],
- "errors": 114,
+ "errors": 117,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 981,
+ "skipped_out_of_time": 987,
  "family_seconds": {
-  "workday": 1726,
-  "lever": 305,
-  "oracle": 124,
-  "eightfold": 60,
-  "successfactors": 53,
-  "ashby": 52,
-  "greenhouse": 44,
-  "icims": 34,
-  "jibe": 28,
+  "workday": 1725,
+  "lever": 231,
+  "oracle": 125,
+  "greenhouse": 73,
+  "successfactors": 52,
+  "ashby": 48,
+  "icims": 31,
+  "jibe": 26,
+  "eightfold": 24,
   "smartrecruiters": 23,
-  "bamboohr": 15,
-  "avature": 14,
-  "rippling": 12,
-  "workable": 8,
+  "bamboohr": 16,
+  "avature": 13,
+  "rippling": 13,
+  "workable": 7,
   "tiktok": 7,
-  "google": 4,
-  "amazon": 2,
-  "deshaw": 2,
-  "talentbrew": 1,
+  "google": 3,
+  "deshaw": 1,
   "ibm": 1,
+  "talentbrew": 1,
+  "amazon": 1,
   "recruitee": 1,
-  "apple": 1
+  "apple": 0
  }
 }
