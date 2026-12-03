@@ -1,12 +1,105 @@
 {
- "run_utc": "2026-12-03T16:30:55Z",
- "elapsed_s": 305.7,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-03T16:41:19Z",
+ "elapsed_s": 303.4,
+ "new_count": 4,
+ "new": [
+  {
+   "company": "Marvell",
+   "title": "Hardware & Design Verification Intern, BS - Summer 2027",
+   "location": "Santa Clara, CA",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-marvell-marvellcareers-2603865?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-03T16:41Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "JPMorgan",
+   "title": "2027 Corporate Tax Internship - Emerging Talent Program",
+   "location": "Jersey City, NJ, United States",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812023",
+   "posted_utc": "2026-12-03T12:00Z",
+   "posted_hours_ago": 4.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-03T16:41Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Lockheed Martin",
+   "title": "Detail Asmb Trainee",
+   "location": "Marietta, GA, US",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478145603",
+   "posted_utc": "2026-12-03T16:24Z",
+   "posted_hours_ago": 0.3,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-03T16:41Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false
+  },
+  {
+   "company": "Panasonic Holdings",
+   "title": "Intern",
+   "location": "Tijuana, Baja California, Mexico",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://mxcareers-napanasonic.icims.com/jobs/54717/login",
+   "posted_utc": "2026-12-03T16:40Z",
+   "posted_hours_ago": 0.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-03T16:41Z",
+   "terms": [],
+   "source": [
+    "direct:jibe"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 17841,
+   "items": 17844,
    "errors": 0
   },
   "zapply": {
@@ -51,12 +144,12 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40343,
+   "items": 40331,
    "errors": 15
   },
   "direct:ashby": {
    "ok": 390,
-   "items": 16987,
+   "items": 16983,
    "errors": 14
   },
   "direct:apple": {
@@ -71,8 +164,8 @@
   },
   "direct:workday": {
    "ok": 8,
-   "items": 540,
-   "errors": 92
+   "items": 553,
+   "errors": 93
   },
   "direct:google": {
    "ok": 1,
@@ -86,13 +179,13 @@
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1714,
+   "items": 1717,
    "errors": 0
   },
   "direct:lever": {
-   "ok": 138,
-   "items": 6986,
-   "errors": 4
+   "ok": 140,
+   "items": 7258,
+   "errors": 2
   },
   "direct:workable": {
    "ok": 80,
@@ -100,9 +193,9 @@
    "errors": 4
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 487,
-   "errors": 0
+   "ok": 9,
+   "items": 431,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 62,
@@ -164,29 +257,29 @@
  "errors": 136,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 973,
+ "skipped_out_of_time": 972,
  "family_seconds": {
-  "workday": 1737,
-  "lever": 229,
-  "oracle": 147,
-  "icims": 78,
-  "successfactors": 77,
-  "ashby": 66,
-  "greenhouse": 58,
-  "jibe": 54,
-  "smartrecruiters": 35,
+  "workday": 1684,
+  "lever": 265,
+  "oracle": 136,
+  "successfactors": 78,
+  "icims": 70,
+  "ashby": 59,
+  "jibe": 55,
+  "greenhouse": 50,
+  "eightfold": 35,
+  "smartrecruiters": 28,
   "bamboohr": 24,
-  "eightfold": 24,
   "avature": 19,
   "workable": 15,
-  "rippling": 12,
-  "google": 4,
-  "tiktok": 3,
-  "ibm": 3,
-  "deshaw": 2,
-  "amazon": 2,
+  "rippling": 9,
+  "tiktok": 4,
+  "google": 3,
   "talentbrew": 2,
-  "recruitee": 1,
-  "apple": 1
+  "recruitee": 2,
+  "deshaw": 2,
+  "ibm": 1,
+  "amazon": 1,
+  "apple": 0
  }
 }
