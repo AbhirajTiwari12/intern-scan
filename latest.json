@@ -1,25 +1,25 @@
 {
- "run_utc": "2026-12-03T18:03:07Z",
- "elapsed_s": 305.6,
+ "run_utc": "2026-12-03T18:13:20Z",
+ "elapsed_s": 305.7,
  "new_count": 2,
  "new": [
   {
-   "company": "IBM",
-   "title": "Operations Integration Intern 2027",
-   "location": "New York, US",
-   "tier": "C",
+   "company": "Oracle",
+   "title": "OCI Intern Conversion - Undergrad Software Engineer Full-Time  - Nashville, TN - Summer 2027",
+   "location": "Nashville, TN, United States",
+   "tier": "B-",
    "group": "1",
    "crucial": false,
    "group_label": "Group 1 (B to C tier)",
    "pursuing": false,
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=133422",
+   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352642",
    "posted_utc": "2026-12-03T12:00Z",
-   "posted_hours_ago": 6.1,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-03T18:03Z",
+   "posted_hours_ago": 6.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-03T18:13Z",
    "terms": [],
    "source": [
-    "direct:ibm"
+    "direct:oracle"
    ],
    "eligibility": "unknown",
    "eligibility_note": "",
@@ -27,25 +27,25 @@
    "dc_area": false
   },
   {
-   "company": "Hyundai Motor Company",
-   "title": "HDC Design Engineering Intern (Internship - Summer 2027)",
-   "location": "",
+   "company": "CARIAD",
+   "title": "Contract - Intern Engineer, I VLA Triage &  Infrastructure Optimization",
+   "location": "Mountain View, CA",
    "tier": "unrated",
-   "group": "4",
+   "group": "3",
    "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
+   "group_label": "Group 3 (smaller company)",
    "pursuing": false,
-   "url": "https://careers-americas.hyundai.com/hatci/job/Irvine-HDC-Design-Engineering-Intern-%28Internship-Summer-2027%29-CA-92618/1455661000/",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-03T18:03Z",
+   "url": "https://job-boards.greenhouse.io/cariadinc/jobs/5500796008",
+   "posted_utc": "2026-12-03T18:04Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-03T18:13Z",
    "terms": [],
    "source": [
-    "direct:successfactors"
+    "direct:greenhouse"
    ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
+   "eligibility": "us_person",
+   "eligibility_note": "ion for screening. Employment may be contingent on the outcome, including verification of U.S. citizenship or lawful permanent resident status, or confirmation that a license, exemption, or except",
    "citizen_heavy_company": false,
    "dc_area": false
   }
@@ -53,7 +53,7 @@
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 17844,
+   "items": 17845,
    "errors": 0
   },
   "zapply": {
@@ -97,13 +97,13 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 504,
-   "items": 40330,
-   "errors": 15
+   "ok": 503,
+   "items": 37040,
+   "errors": 16
   },
   "direct:ashby": {
    "ok": 390,
-   "items": 16967,
+   "items": 16969,
    "errors": 14
   },
   "direct:apple": {
@@ -117,9 +117,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 10,
-   "items": 525,
-   "errors": 75
+   "ok": 9,
+   "items": 528,
+   "errors": 92
   },
   "direct:google": {
    "ok": 1,
@@ -128,18 +128,18 @@
   },
   "direct:icims": {
    "ok": 167,
-   "items": 1173,
+   "items": 1172,
    "errors": 2
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1719,
+   "items": 1717,
    "errors": 0
   },
   "direct:lever": {
-   "ok": 138,
-   "items": 7087,
-   "errors": 4
+   "ok": 140,
+   "items": 7250,
+   "errors": 2
   },
   "direct:workable": {
    "ok": 80,
@@ -163,12 +163,12 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4416,
+   "items": 4418,
    "errors": 0
   },
   "direct:avature": {
    "ok": 4,
-   "items": 75,
+   "items": 74,
    "errors": 0
   },
   "direct:oracle": {
@@ -198,7 +198,7 @@
   },
   "direct:bamboohr": {
    "ok": 47,
-   "items": 846,
+   "items": 845,
    "errors": 0
   },
   "direct:recruitee": {
@@ -208,32 +208,32 @@
   }
  },
  "blocked_families": [],
- "errors": 118,
+ "errors": 134,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 988,
+ "skipped_out_of_time": 972,
  "family_seconds": {
-  "workday": 1725,
-  "lever": 415,
-  "oracle": 132,
-  "ashby": 55,
-  "greenhouse": 55,
-  "successfactors": 42,
-  "icims": 38,
-  "eightfold": 35,
-  "jibe": 31,
-  "smartrecruiters": 27,
-  "avature": 16,
-  "bamboohr": 15,
-  "rippling": 13,
-  "workable": 9,
+  "workday": 1714,
+  "lever": 226,
+  "oracle": 130,
+  "successfactors": 124,
+  "greenhouse": 72,
+  "ashby": 56,
+  "jibe": 35,
+  "icims": 35,
+  "eightfold": 33,
+  "smartrecruiters": 23,
+  "avature": 15,
+  "bamboohr": 14,
+  "talentbrew": 13,
+  "rippling": 12,
+  "workable": 10,
+  "tiktok": 4,
   "google": 4,
-  "tiktok": 3,
   "deshaw": 2,
-  "amazon": 2,
   "ibm": 1,
-  "talentbrew": 1,
+  "amazon": 1,
   "recruitee": 1,
-  "apple": 1
+  "apple": 0
  }
 }
