@@ -1,32 +1,8 @@
 {
- "run_utc": "2026-12-03T11:13:53Z",
- "elapsed_s": 304.2,
- "new_count": 1,
- "new": [
-  {
-   "company": "Andersen",
-   "title": "IT Intern",
-   "location": "Oak Park Heights, MN",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/1R6?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-03T11:13Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-03T11:24:03Z",
+ "elapsed_s": 305.7,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -75,12 +51,12 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40341,
+   "items": 40344,
    "errors": 15
   },
   "direct:ashby": {
    "ok": 390,
-   "items": 16930,
+   "items": 16928,
    "errors": 14
   },
   "direct:apple": {
@@ -94,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 4,
-   "items": 433,
-   "errors": 103
+   "ok": 11,
+   "items": 600,
+   "errors": 83
   },
   "direct:google": {
    "ok": 1,
@@ -115,7 +91,7 @@
   },
   "direct:lever": {
    "ok": 140,
-   "items": 7273,
+   "items": 7274,
    "errors": 2
   },
   "direct:workable": {
@@ -124,9 +100,9 @@
    "errors": 4
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 485,
-   "errors": 0
+   "ok": 9,
+   "items": 430,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 62,
@@ -140,12 +116,12 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4522,
+   "items": 4521,
    "errors": 0
   },
   "direct:avature": {
    "ok": 4,
-   "items": 75,
+   "items": 74,
    "errors": 0
   },
   "direct:oracle": {
@@ -164,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1145,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -185,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 145,
+ "errors": 125,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 966,
+ "skipped_out_of_time": 979,
  "family_seconds": {
-  "workday": 1717,
-  "lever": 169,
-  "oracle": 123,
-  "successfactors": 50,
-  "ashby": 36,
-  "greenhouse": 36,
-  "eightfold": 30,
+  "workday": 1778,
+  "lever": 170,
+  "oracle": 122,
+  "greenhouse": 53,
+  "eightfold": 48,
+  "ashby": 46,
+  "successfactors": 36,
   "icims": 29,
-  "jibe": 26,
+  "jibe": 28,
   "smartrecruiters": 23,
-  "avature": 16,
+  "avature": 14,
   "bamboohr": 14,
   "rippling": 12,
-  "workable": 7,
-  "tiktok": 4,
+  "workable": 8,
+  "tiktok": 8,
   "google": 3,
-  "deshaw": 1,
+  "deshaw": 2,
+  "amazon": 1,
+  "talentbrew": 1,
   "ibm": 1,
   "recruitee": 1,
-  "talentbrew": 1,
-  "amazon": 1,
-  "apple": 0
+  "apple": 1
  }
 }
