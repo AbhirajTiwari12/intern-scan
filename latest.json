@@ -1,12 +1,63 @@
 {
- "run_utc": "2026-12-03T16:00:09Z",
+ "run_utc": "2026-12-03T16:10:24Z",
  "elapsed_s": 304.1,
- "new_count": 0,
- "new": [],
+ "new_count": 2,
+ "new": [
+  {
+   "company": "Podium Automation",
+   "title": "Software Engineer Intern (Summer 2027)",
+   "location": "New York City, NY",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.ashbyhq.com/podium-automation/6dc6b245-29ff-4ba5-97b9-c7c535426aa8",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-03T16:10Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "applyguy"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Space Dynamics Laboratory",
+   "title": "Applied Scientific AI and Machine Learning Intern",
+   "location": "Albuquerque, NM",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://spacedynamicslaboratory.applytojob.com/apply/12Ad71yAJ9/Applied-Scientific-AI-Machine-Learning-Internship",
+   "posted_utc": "2026-12-03T15:28Z",
+   "posted_hours_ago": 0.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-03T16:10Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 17829,
+   "items": 17841,
    "errors": 0
   },
   "zapply": {
@@ -21,7 +72,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 368,
+   "items": 369,
    "errors": 0
   },
   "swejoblists": {
@@ -50,13 +101,13 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 504,
-   "items": 40358,
-   "errors": 15
+   "ok": 502,
+   "items": 34448,
+   "errors": 17
   },
   "direct:ashby": {
    "ok": 390,
-   "items": 16982,
+   "items": 16987,
    "errors": 14
   },
   "direct:apple": {
@@ -70,9 +121,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 7,
-   "items": 662,
-   "errors": 86
+   "ok": 8,
+   "items": 616,
+   "errors": 95
   },
   "direct:google": {
    "ok": 1,
@@ -86,13 +137,13 @@
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1715,
+   "items": 1716,
    "errors": 0
   },
   "direct:lever": {
-   "ok": 131,
-   "items": 6592,
-   "errors": 11
+   "ok": 132,
+   "items": 5525,
+   "errors": 10
   },
   "direct:workable": {
    "ok": 80,
@@ -116,7 +167,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4418,
+   "items": 4416,
    "errors": 0
   },
   "direct:avature": {
@@ -140,9 +191,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1146,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +212,32 @@
   }
  },
  "blocked_families": [],
- "errors": 137,
+ "errors": 148,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 980,
+ "skipped_out_of_time": 970,
  "family_seconds": {
-  "workday": 1712,
-  "lever": 704,
-  "oracle": 133,
-  "greenhouse": 52,
-  "eightfold": 49,
-  "successfactors": 46,
-  "ashby": 42,
-  "icims": 39,
-  "jibe": 28,
+  "workday": 1706,
+  "lever": 458,
+  "oracle": 144,
+  "greenhouse": 114,
+  "successfactors": 67,
+  "ashby": 57,
+  "icims": 50,
+  "jibe": 47,
+  "eightfold": 41,
   "smartrecruiters": 28,
-  "avature": 19,
-  "bamboohr": 18,
-  "rippling": 14,
-  "workable": 9,
+  "bamboohr": 17,
+  "avature": 17,
+  "rippling": 12,
+  "workable": 12,
   "tiktok": 4,
   "google": 3,
-  "talentbrew": 2,
-  "ibm": 2,
-  "deshaw": 1,
-  "recruitee": 1,
+  "talentbrew": 3,
   "amazon": 1,
+  "deshaw": 1,
+  "ibm": 1,
+  "recruitee": 1,
   "apple": 1
  }
 }
