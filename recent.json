@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-03T17:47:43Z",
+ "generated_utc": "2026-12-03T17:57:58Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-03T17:42:39Z",
-  "elapsed_s": 304.2,
-  "new_count": 0,
-  "errors": 121,
+  "run_utc": "2026-12-03T17:52:54Z",
+  "elapsed_s": 303.5,
+  "new_count": 2,
+  "errors": 129,
   "blocked_families": [],
-  "skipped_out_of_time": 985,
-  "direct_boards_ok": 1762,
-  "direct_boards_errors": 121,
+  "skipped_out_of_time": 982,
+  "direct_boards_ok": 1757,
+  "direct_boards_errors": 129,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -29,7 +29,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 648,
+   "postings": 647,
    "err": ""
   },
   {
@@ -113,7 +113,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3286,
+   "postings": 3288,
    "err": ""
   },
   {
@@ -197,7 +197,7 @@
    "company": "Figma",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 135,
+   "postings": 134,
    "err": ""
   },
   {
@@ -330,7 +330,7 @@
    "company": "Astranis",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 163,
+   "postings": 162,
    "err": ""
   },
   {
@@ -428,7 +428,7 @@
    "company": "Harvey",
    "ats": "ashby",
    "ok": true,
-   "postings": 374,
+   "postings": 373,
    "err": ""
   },
   {
@@ -741,6 +741,66 @@
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
  "count": 696,
  "items": [
+  {
+   "company": "IBM",
+   "title": "Supply Chain Sustainability Intern 2027",
+   "location": "RESEARCH TRIANGLE PARK, US",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=130091",
+   "posted_utc": "2026-12-03T12:00Z",
+   "posted_hours_ago": 5.9,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-03T17:52Z",
+   "terms": [],
+   "source": [
+    "direct:ibm"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-03T17:57Z",
+   "due_hour_utc": "2026-12-03T18:00Z",
+   "due_half_hour_utc": "2026-12-03T18:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-03T18:00Z"
+  },
+  {
+   "company": "CARIAD",
+   "title": "Contract - Intern Engineer, I VLA Data",
+   "location": "Mountain View, CA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/cariadinc/jobs/5500380008",
+   "posted_utc": "2026-12-03T17:46Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-03T17:52Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "us_person",
+   "eligibility_note": "ion for screening. Employment may be contingent on the outcome, including verification of U.S. citizenship or lawful permanent resident status, or confirmation that a license, exemption, or except",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-03T17:57Z",
+   "due_hour_utc": "2026-12-03T18:00Z",
+   "due_half_hour_utc": "2026-12-03T18:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-03T18:00Z"
+  },
   {
    "company": "Lockheed Martin",
    "title": "AI/ Supply Chain Intelligence Intern",
@@ -21715,66 +21775,6 @@
    "due_half_hour_utc": "2026-11-30T18:30Z",
    "fast": false,
    "send_slot_utc": "2026-11-30T19:00Z"
-  },
-  {
-   "company": "Garmin",
-   "title": "Embedded Software Engineer Intern (Audio Products)",
-   "location": "Portland, Oregon, United States",
-   "tier": "C+",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://careers-garmin.icims.com/jobs/19887/login",
-   "posted_utc": "2026-11-30T17:40Z",
-   "posted_hours_ago": 0.1,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-11-30T17:45Z",
-   "terms": [],
-   "source": [
-    "direct:jibe"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-11-30T17:50Z",
-   "due_hour_utc": "2026-11-30T18:00Z",
-   "due_half_hour_utc": "2026-11-30T18:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-11-30T18:00Z"
-  },
-  {
-   "company": "Jefferson Health",
-   "title": "Intern",
-   "location": "Camden County, NJ",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://jeffersonhealth.wd5.myworkdayjobs.com/ThomasJeffersonExternal/job/Camden-County-NJ/Intern_REQ-0040199-1",
-   "posted_utc": "2026-11-30T11:45Z",
-   "posted_hours_ago": 6.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-11-30T17:45Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-11-30T17:50Z",
-   "due_hour_utc": "2026-11-30T18:00Z",
-   "due_half_hour_utc": "2026-11-30T18:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-11-30T18:00Z"
   }
  ],
  "backfill_count": 32,

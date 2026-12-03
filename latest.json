@@ -1,8 +1,55 @@
 {
- "run_utc": "2026-12-03T17:42:39Z",
- "elapsed_s": 304.2,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-03T17:52:54Z",
+ "elapsed_s": 303.5,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "IBM",
+   "title": "Supply Chain Sustainability Intern 2027",
+   "location": "RESEARCH TRIANGLE PARK, US",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=130091",
+   "posted_utc": "2026-12-03T12:00Z",
+   "posted_hours_ago": 5.9,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-03T17:52Z",
+   "terms": [],
+   "source": [
+    "direct:ibm"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "CARIAD",
+   "title": "Contract - Intern Engineer, I VLA Data",
+   "location": "Mountain View, CA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/cariadinc/jobs/5500380008",
+   "posted_utc": "2026-12-03T17:46Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-03T17:52Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "us_person",
+   "eligibility_note": "ion for screening. Employment may be contingent on the outcome, including verification of U.S. citizenship or lawful permanent resident status, or confirmation that a license, exemption, or except",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,12 +98,12 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40314,
+   "items": 40319,
    "errors": 15
   },
   "direct:ashby": {
    "ok": 390,
-   "items": 16977,
+   "items": 16970,
    "errors": 14
   },
   "direct:apple": {
@@ -70,9 +117,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 9,
-   "items": 458,
-   "errors": 79
+   "ok": 5,
+   "items": 238,
+   "errors": 86
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +137,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 140,
-   "items": 7254,
-   "errors": 2
+   "ok": 139,
+   "items": 7238,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 80,
@@ -121,12 +168,12 @@
   },
   "direct:avature": {
    "ok": 4,
-   "items": 75,
+   "items": 74,
    "errors": 0
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4391,
+   "items": 4390,
    "errors": 0
   },
   "direct:tiktok": {
@@ -146,7 +193,7 @@
   },
   "direct:ibm": {
    "ok": 1,
-   "items": 198,
+   "items": 197,
    "errors": 0
   },
   "direct:bamboohr": {
@@ -161,32 +208,32 @@
   }
  },
  "blocked_families": [],
- "errors": 121,
+ "errors": 129,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 985,
+ "skipped_out_of_time": 982,
  "family_seconds": {
-  "workday": 1681,
-  "lever": 147,
-  "oracle": 147,
-  "icims": 75,
-  "successfactors": 65,
-  "ashby": 59,
-  "greenhouse": 58,
-  "jibe": 50,
-  "smartrecruiters": 30,
-  "bamboohr": 24,
-  "eightfold": 22,
-  "avature": 19,
-  "workable": 15,
+  "workday": 1675,
+  "lever": 199,
+  "oracle": 116,
+  "successfactors": 49,
+  "ashby": 33,
+  "greenhouse": 32,
+  "eightfold": 28,
+  "icims": 21,
+  "smartrecruiters": 21,
+  "jibe": 19,
+  "avature": 13,
   "rippling": 12,
+  "bamboohr": 12,
+  "workable": 7,
   "tiktok": 4,
   "google": 3,
-  "amazon": 2,
-  "deshaw": 1,
-  "recruitee": 1,
-  "ibm": 1,
+  "deshaw": 2,
   "talentbrew": 1,
-  "apple": 1
+  "ibm": 1,
+  "recruitee": 1,
+  "amazon": 1,
+  "apple": 0
  }
 }
