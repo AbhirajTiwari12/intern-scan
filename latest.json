@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-03T01:41:16Z",
- "elapsed_s": 305.7,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-03T01:51:35Z",
+ "elapsed_s": 303.4,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Northrop Grumman",
+   "title": "2027 Process Engineering Intern - San Diego CA",
+   "location": "United States-California-San Diego",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10262873?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-03T01:51Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -50,13 +74,13 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 505,
-   "items": 40408,
-   "errors": 14
+   "ok": 504,
+   "items": 37780,
+   "errors": 15
   },
   "direct:ashby": {
    "ok": 390,
-   "items": 16931,
+   "items": 16930,
    "errors": 14
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 9,
-   "items": 468,
-   "errors": 75
+   "ok": 15,
+   "items": 1085,
+   "errors": 82
   },
   "direct:google": {
    "ok": 1,
@@ -81,7 +105,7 @@
   },
   "direct:icims": {
    "ok": 167,
-   "items": 1174,
+   "items": 1173,
    "errors": 2
   },
   "direct:jibe": {
@@ -116,7 +140,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4536,
+   "items": 4535,
    "errors": 0
   },
   "direct:avature": {
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1145,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 116,
+ "errors": 123,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 989,
+ "skipped_out_of_time": 976,
  "family_seconds": {
-  "workday": 1720,
-  "lever": 159,
-  "oracle": 135,
-  "ashby": 53,
-  "successfactors": 51,
-  "greenhouse": 44,
-  "eightfold": 40,
-  "icims": 32,
-  "jibe": 27,
-  "smartrecruiters": 23,
-  "bamboohr": 13,
-  "rippling": 13,
-  "avature": 13,
-  "workable": 7,
-  "tiktok": 5,
-  "google": 4,
-  "talentbrew": 3,
-  "deshaw": 2,
+  "workday": 1688,
+  "oracle": 130,
+  "lever": 127,
+  "greenhouse": 50,
+  "ashby": 29,
+  "successfactors": 28,
+  "eightfold": 22,
+  "smartrecruiters": 20,
+  "icims": 19,
+  "jibe": 19,
+  "rippling": 12,
+  "bamboohr": 12,
+  "avature": 12,
+  "workable": 6,
+  "tiktok": 6,
+  "google": 3,
   "ibm": 1,
-  "amazon": 1,
+  "talentbrew": 1,
+  "deshaw": 1,
   "recruitee": 1,
-  "apple": 1
+  "amazon": 1,
+  "apple": 0
  }
 }

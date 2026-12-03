@@ -1,19 +1,20 @@
 {
- "generated_utc": "2026-12-03T01:46:22Z",
+ "generated_utc": "2026-12-03T01:56:39Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-03T01:41:16Z",
-  "elapsed_s": 305.7,
-  "new_count": 0,
-  "errors": 116,
+  "run_utc": "2026-12-03T01:51:35Z",
+  "elapsed_s": 303.4,
+  "new_count": 1,
+  "errors": 123,
   "blocked_families": [],
-  "skipped_out_of_time": 989,
-  "direct_boards_ok": 1763,
-  "direct_boards_errors": 116,
+  "skipped_out_of_time": 976,
+  "direct_boards_ok": 1769,
+  "direct_boards_errors": 123,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
+   "Anduril",
    "Arm",
    "Boston Dynamics",
    "Cursor",
@@ -113,7 +114,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3288,
+   "postings": 3289,
    "err": ""
   },
   {
@@ -140,9 +141,9 @@
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 2630,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"andurilindustries\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Applied Intuition",
@@ -739,8 +740,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 721,
+ "count": 722,
  "items": [
+  {
+   "company": "Northrop Grumman",
+   "title": "2027 Process Engineering Intern - San Diego CA",
+   "location": "United States-California-San Diego",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10262873?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-03T01:51Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-03T01:56Z",
+   "due_hour_utc": "2026-12-03T02:00Z",
+   "due_half_hour_utc": "2026-12-03T02:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-03T02:00Z"
+  },
   {
    "company": "TikTok",
    "title": "Creator Campaign Project Intern (TikTok LIVE) - 2027 Start",
