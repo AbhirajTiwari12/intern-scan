@@ -1,29 +1,26 @@
 {
- "generated_utc": "2026-12-03T01:05:33Z",
+ "generated_utc": "2026-12-03T01:15:44Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-03T01:00:27Z",
+  "run_utc": "2026-12-03T01:10:38Z",
   "elapsed_s": 305.7,
   "new_count": 1,
-  "errors": 136,
+  "errors": 95,
   "blocked_families": [],
-  "skipped_out_of_time": 969,
-  "direct_boards_ok": 1763,
-  "direct_boards_errors": 136,
+  "skipped_out_of_time": 992,
+  "direct_boards_ok": 1781,
+  "direct_boards_errors": 95,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
+   "Anduril",
    "Arm",
    "Boston Dynamics",
    "Cursor",
-   "GM",
    "Google DeepMind",
    "Groq",
    "NVIDIA",
-   "Netflix",
-   "SpaceX",
-   "Zoox",
    "xAI"
   ]
  },
@@ -115,9 +112,9 @@
   {
    "company": "SpaceX",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 3283,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"spacex\"}: TimeoutError The read operation timed out"
+   "err": ""
   },
   {
    "company": "Stripe",
@@ -143,15 +140,15 @@
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 2628,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"andurilindustries\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Applied Intuition",
    "ats": "ashby",
    "ok": true,
-   "postings": 327,
+   "postings": 328,
    "err": ""
   },
   {
@@ -165,7 +162,7 @@
    "company": "Cognition",
    "ats": "ashby",
    "ok": true,
-   "postings": 117,
+   "postings": 118,
    "err": ""
   },
   {
@@ -333,7 +330,7 @@
    "company": "Astranis",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 164,
+   "postings": 163,
    "err": ""
   },
   {
@@ -500,9 +497,9 @@
   {
    "company": "Netflix",
    "ats": "eightfold",
-   "ok": false,
+   "ok": true,
    "postings": 11,
-   "err": "{\"ats\": \"eightfold\", \"host\": \"explore.jobs.netflix.net\", \"slug\": \"netflix\"}: HTTPError HTTP Error 429: TOO MANY REQUESTS"
+   "err": ""
   },
   {
    "company": "Notion",
@@ -571,7 +568,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 740,
+   "postings": 741,
    "err": ""
   },
   {
@@ -675,9 +672,9 @@
   {
    "company": "Zoox",
    "ats": "lever",
-   "ok": false,
+   "ok": true,
    "postings": 246,
-   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"zoox\"}: TimeoutError The read operation timed out"
+   "err": ""
   },
   {
    "company": "ASML",
@@ -710,9 +707,9 @@
   {
    "company": "GM",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 113,
-   "err": "rs.wd5.myworkdayjobs.com\", \"site\": \"Careers_GM\", \"tenant\": \"generalmotors\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   }
  ],
  "sections": [
@@ -742,8 +739,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 716,
+ "count": 717,
  "items": [
+  {
+   "company": "Honeywell",
+   "title": "HSE Engineering Intern (Bachelor's)",
+   "location": "Muncie, IN, United States",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/160507",
+   "posted_utc": "2026-12-03T12:00Z",
+   "posted_hours_ago": -10.8,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-03T01:10Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-03T01:15Z",
+   "due_hour_utc": "2026-12-03T02:00Z",
+   "due_half_hour_utc": "2026-12-03T01:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-03T01:30Z"
+  },
   {
    "company": "SK hynix",
    "title": "ECC Design Engineering Intern",

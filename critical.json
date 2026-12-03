@@ -1,9 +1,39 @@
 {
- "generated_utc": "2026-12-03T01:05:33Z",
+ "generated_utc": "2026-12-03T01:15:44Z",
  "window_hours": 72,
  "rule": "Alert every row whose published_utc is after the last alert you sent (or, with no memory, in the 60 minutes before this run). published_utc is set once per posting, so a row never changes or comes back.",
- "count": 155,
+ "count": 156,
  "items": [
+  {
+   "company": "Honeywell",
+   "title": "HSE Engineering Intern (Bachelor's)",
+   "location": "Muncie, IN, United States",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/160507",
+   "posted_utc": "2026-12-03T12:00Z",
+   "posted_hours_ago": -10.8,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-03T01:10Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-03T01:15Z",
+   "due_hour_utc": "2026-12-03T02:00Z",
+   "due_half_hour_utc": "2026-12-03T01:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-03T01:30Z"
+  },
   {
    "company": "Samsung Research America Internship",
    "title": "2027 Summer Intern, AI Wireless Research",
