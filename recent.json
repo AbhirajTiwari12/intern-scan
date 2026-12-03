@@ -1,19 +1,20 @@
 {
- "generated_utc": "2026-12-03T20:11:09Z",
+ "generated_utc": "2026-12-03T20:21:23Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-03T20:06:03Z",
-  "elapsed_s": 305.6,
-  "new_count": 3,
-  "errors": 122,
+  "run_utc": "2026-12-03T20:16:18Z",
+  "elapsed_s": 304.6,
+  "new_count": 0,
+  "errors": 135,
   "blocked_families": [],
-  "skipped_out_of_time": 982,
-  "direct_boards_ok": 1764,
-  "direct_boards_errors": 122,
+  "skipped_out_of_time": 974,
+  "direct_boards_ok": 1759,
+  "direct_boards_errors": 135,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
+   "Anduril",
    "Arm",
    "Boston Dynamics",
    "Cursor",
@@ -120,7 +121,7 @@
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 760,
+   "postings": 759,
    "err": ""
   },
   {
@@ -140,9 +141,9 @@
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 2601,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"andurilindustries\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Applied Intuition",
@@ -337,7 +338,7 @@
    "company": "Aurora",
    "ats": "ashby",
    "ok": true,
-   "postings": 76,
+   "postings": 77,
    "err": ""
   },
   {
@@ -351,7 +352,7 @@
    "company": "Brex",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 271,
+   "postings": 269,
    "err": ""
   },
   {
@@ -582,7 +583,7 @@
    "company": "Saronic",
    "ats": "ashby",
    "ok": true,
-   "postings": 321,
+   "postings": 323,
    "err": ""
   },
   {
@@ -22162,7 +22163,7 @@
    "send_slot_utc": "2026-11-30T21:00Z"
   }
  ],
- "backfill_count": 30,
+ "backfill_count": 29,
  "backfill": [
   {
    "company": "ServiceNow",
@@ -23043,36 +23044,6 @@
    "due_half_hour_utc": "2026-11-30T21:30Z",
    "fast": false,
    "send_slot_utc": "2026-11-30T22:00Z"
-  },
-  {
-   "company": "Navy Federal",
-   "title": "Summer Associate Internship (Risk Analyst)",
-   "location": "Vienna, VA, United States",
-   "tier": "G4",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32373",
-   "posted_utc": "2026-09-09T12:00Z",
-   "posted_hours_ago": 1976.1,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-11-30T20:08Z",
-   "terms": [],
-   "source": [
-    "direct:oracle"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": true,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-11-30T20:14Z",
-   "due_hour_utc": "2026-11-30T21:00Z",
-   "due_half_hour_utc": "2026-11-30T20:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-11-30T21:00Z"
   }
  ]
 }
