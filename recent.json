@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-03T19:20:05Z",
+ "generated_utc": "2026-12-03T19:30:13Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-03T19:14:59Z",
-  "elapsed_s": 305.8,
-  "new_count": 2,
-  "errors": 142,
+  "run_utc": "2026-12-03T19:25:09Z",
+  "elapsed_s": 304.4,
+  "new_count": 3,
+  "errors": 125,
   "blocked_families": [],
-  "skipped_out_of_time": 968,
-  "direct_boards_ok": 1758,
-  "direct_boards_errors": 142,
+  "skipped_out_of_time": 987,
+  "direct_boards_ok": 1756,
+  "direct_boards_errors": 125,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -113,7 +113,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3285,
+   "postings": 3282,
    "err": ""
   },
   {
@@ -141,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2607,
+   "postings": 2603,
    "err": ""
   },
   {
@@ -351,7 +351,7 @@
    "company": "Brex",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 276,
+   "postings": 274,
    "err": ""
   },
   {
@@ -428,7 +428,7 @@
    "company": "Harvey",
    "ats": "ashby",
    "ok": true,
-   "postings": 371,
+   "postings": 372,
    "err": ""
   },
   {
@@ -491,7 +491,7 @@
    "company": "Modal",
    "ats": "ashby",
    "ok": true,
-   "postings": 53,
+   "postings": 54,
    "err": ""
   },
   {
@@ -638,7 +638,7 @@
    "company": "Varda",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 129,
+   "postings": 126,
    "err": ""
   },
   {
@@ -659,7 +659,7 @@
    "company": "Virtu",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 44,
+   "postings": 45,
    "err": ""
   },
   {
@@ -694,7 +694,7 @@
    "company": "Qualcomm",
    "ats": "eightfold",
    "ok": true,
-   "postings": 60,
+   "postings": 61,
    "err": ""
   },
   {
@@ -739,8 +739,98 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 707,
+ "count": 708,
  "items": [
+  {
+   "company": "T-Mobile",
+   "title": "Summer 2027 Data Science Internship",
+   "location": "2 Locations",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Summer-2027-Data-Science-Internship_REQ384028",
+   "posted_utc": "2026-12-03T13:25Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-03T19:25Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-03T19:30Z",
+   "due_hour_utc": "2026-12-03T20:00Z",
+   "due_half_hour_utc": "2026-12-03T19:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-03T20:00Z"
+  },
+  {
+   "company": "Western Digital",
+   "title": "Summer 2027 Intern - Electroplating & Thin-Film Materials (HAMR)",
+   "location": "San Jose, CA, us",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://jobs.smartrecruiters.com/WesternDigital/744000165115080",
+   "posted_utc": "2026-12-03T19:19Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-03T19:25Z",
+   "terms": [],
+   "source": [
+    "direct:smartrecruiters"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-03T19:30Z",
+   "due_hour_utc": "2026-12-03T20:00Z",
+   "due_half_hour_utc": "2026-12-03T19:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-03T20:00Z"
+  },
+  {
+   "company": "National Interstate Insurance",
+   "title": "IT Asset Management Analyst Intern - Summer 2027",
+   "location": "Cincinnati, OH",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-gaig-gaig-external-R9906?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-03T19:25Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-03T19:30Z",
+   "due_hour_utc": "2026-12-03T20:00Z",
+   "due_half_hour_utc": "2026-12-03T19:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-03T20:00Z"
+  },
   {
    "company": "Honeywell",
    "title": "Product Management Intern (Richardson, TX)",
@@ -22040,66 +22130,6 @@
    "published_utc": "2026-11-30T19:33Z",
    "due_hour_utc": "2026-11-30T20:00Z",
    "due_half_hour_utc": "2026-11-30T20:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-11-30T20:00Z"
-  },
-  {
-   "company": "AT&T",
-   "title": "Cybersecurity Internship",
-   "location": "3 Locations",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://att.wd1.myworkdayjobs.com/attcollege/job/Middletown-New-Jersey/Cybersecurity-Internship_R-128917",
-   "posted_utc": "2026-11-30T13:17Z",
-   "posted_hours_ago": 6.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-11-30T19:17Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-11-30T19:23Z",
-   "due_hour_utc": "2026-11-30T20:00Z",
-   "due_half_hour_utc": "2026-11-30T19:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-11-30T20:00Z"
-  },
-  {
-   "company": "Paccar",
-   "title": "Material Handling Intern Spring 2027",
-   "location": "",
-   "tier": "G4",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://jobs.paccar.com/job/Columbus-Material-Handling-Intern-Spring-2027-MS-39701/1461925633/",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-11-30T19:17Z",
-   "terms": [],
-   "source": [
-    "direct:successfactors"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-11-30T19:23Z",
-   "due_hour_utc": "2026-11-30T20:00Z",
-   "due_half_hour_utc": "2026-11-30T19:30Z",
    "fast": false,
    "send_slot_utc": "2026-11-30T20:00Z"
   }
