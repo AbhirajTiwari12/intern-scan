@@ -1,21 +1,20 @@
 {
- "generated_utc": "2026-12-03T11:49:31Z",
+ "generated_utc": "2026-12-03T11:59:44Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-03T11:44:27Z",
-  "elapsed_s": 304.6,
-  "new_count": 1,
-  "errors": 141,
+  "run_utc": "2026-12-03T11:54:41Z",
+  "elapsed_s": 303.2,
+  "new_count": 0,
+  "errors": 129,
   "blocked_families": [],
-  "skipped_out_of_time": 972,
-  "direct_boards_ok": 1755,
-  "direct_boards_errors": 141,
+  "skipped_out_of_time": 976,
+  "direct_boards_ok": 1763,
+  "direct_boards_errors": 129,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -324,7 +323,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -343,9 +342,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 76,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -631,7 +630,7 @@
    "company": "Tower Research",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 92,
+   "postings": 93,
    "err": ""
   },
   {
@@ -739,7 +738,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 737,
+ "count": 735,
  "items": [
   {
    "company": "RTX",
@@ -22954,66 +22953,6 @@
    "due_half_hour_utc": "2026-11-30T12:30Z",
    "fast": false,
    "send_slot_utc": "2026-11-30T13:00Z"
-  },
-  {
-   "company": "IBM",
-   "title": "Software Developer Intern 2027 (12 month Placement)",
-   "location": "Hursley, GB",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=147282",
-   "posted_utc": "2026-11-30T12:00Z",
-   "posted_hours_ago": -0.2,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-11-30T11:48Z",
-   "terms": [],
-   "source": [
-    "direct:ibm"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-11-30T11:53Z",
-   "due_hour_utc": "2026-11-30T12:00Z",
-   "due_half_hour_utc": "2026-11-30T12:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-11-30T12:00Z"
-  },
-  {
-   "company": "IBM",
-   "title": "Quantum HW Vibration Intern - 2027 (f/m/x)",
-   "location": "Ehningen, DE",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=134699",
-   "posted_utc": "2026-11-30T12:00Z",
-   "posted_hours_ago": -0.2,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-11-30T11:48Z",
-   "terms": [],
-   "source": [
-    "direct:ibm"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-11-30T11:53Z",
-   "due_hour_utc": "2026-11-30T12:00Z",
-   "due_half_hour_utc": "2026-11-30T12:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-11-30T12:00Z"
   }
  ],
  "backfill_count": 34,
