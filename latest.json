@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-03T13:06:15Z",
- "elapsed_s": 303.6,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-03T13:16:27Z",
+ "elapsed_s": 306.0,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Microchip",
+   "title": "Intern - FPGA RTL Design",
+   "location": "Armenia - Yerevan",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/Armenia---Yerevan/Intern---FPGA-RTL-Design_R5161-26",
+   "posted_utc": "2026-12-03T07:16Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-03T13:16Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,7 +75,7 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40354,
+   "items": 40351,
    "errors": 15
   },
   "direct:ashby": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 4,
-   "items": 382,
-   "errors": 99
+   "ok": 9,
+   "items": 738,
+   "errors": 95
   },
   "direct:google": {
    "ok": 1,
@@ -91,7 +115,7 @@
   },
   "direct:lever": {
    "ok": 140,
-   "items": 7272,
+   "items": 7271,
    "errors": 2
   },
   "direct:workable": {
@@ -126,7 +150,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4396,
+   "items": 4395,
    "errors": 0
   },
   "direct:tiktok": {
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 142,
+ "errors": 138,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 970,
+ "skipped_out_of_time": 969,
  "family_seconds": {
-  "workday": 1720,
-  "lever": 264,
-  "oracle": 133,
-  "successfactors": 69,
-  "greenhouse": 69,
-  "ashby": 48,
-  "jibe": 43,
+  "workday": 1731,
+  "lever": 189,
+  "oracle": 121,
+  "greenhouse": 48,
+  "ashby": 47,
+  "successfactors": 46,
   "eightfold": 42,
-  "icims": 41,
-  "smartrecruiters": 28,
-  "bamboohr": 17,
-  "avature": 17,
-  "rippling": 13,
-  "workable": 11,
-  "tiktok": 5,
+  "icims": 32,
+  "jibe": 32,
+  "smartrecruiters": 27,
+  "avature": 23,
+  "bamboohr": 14,
+  "rippling": 12,
+  "workable": 8,
+  "tiktok": 7,
   "google": 3,
+  "talentbrew": 2,
   "deshaw": 2,
-  "ibm": 2,
   "amazon": 1,
+  "ibm": 1,
   "recruitee": 1,
-  "talentbrew": 1,
   "apple": 1
  }
 }
