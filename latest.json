@@ -1,12 +1,36 @@
 {
- "run_utc": "2026-12-03T03:34:02Z",
- "elapsed_s": 304.2,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-03T03:44:15Z",
+ "elapsed_s": 303.3,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Smiths Group",
+   "title": "Customer Reliability Engineer Intern (PT)",
+   "location": "Baton Rouge, LA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/sr-SmithsGroup2-744000164946949?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-03T03:44Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 17844,
+   "items": 17845,
    "errors": 0
   },
   "zapply": {
@@ -50,9 +74,9 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 505,
-   "items": 40387,
-   "errors": 14
+   "ok": 504,
+   "items": 37755,
+   "errors": 15
   },
   "direct:ashby": {
    "ok": 390,
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 19,
-   "items": 1369,
-   "errors": 83
+   "ok": 9,
+   "items": 843,
+   "errors": 88
   },
   "direct:google": {
    "ok": 1,
@@ -86,13 +110,13 @@
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1719,
+   "items": 1717,
    "errors": 0
   },
   "direct:lever": {
-   "ok": 140,
-   "items": 7273,
-   "errors": 2
+   "ok": 137,
+   "items": 7236,
+   "errors": 5
   },
   "direct:workable": {
    "ok": 80,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 123,
+ "errors": 132,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 971,
+ "skipped_out_of_time": 976,
  "family_seconds": {
-  "workday": 1778,
-  "oracle": 148,
-  "lever": 97,
-  "icims": 65,
-  "ashby": 63,
-  "greenhouse": 51,
-  "successfactors": 49,
-  "jibe": 48,
-  "smartrecruiters": 29,
-  "bamboohr": 23,
-  "avature": 17,
-  "eightfold": 16,
-  "workable": 14,
-  "rippling": 11,
-  "tiktok": 6,
-  "google": 3,
-  "ibm": 2,
-  "deshaw": 2,
-  "amazon": 1,
+  "workday": 1680,
+  "lever": 187,
+  "oracle": 136,
+  "greenhouse": 95,
+  "successfactors": 54,
+  "icims": 44,
+  "ashby": 43,
+  "eightfold": 42,
+  "jibe": 39,
+  "smartrecruiters": 23,
+  "bamboohr": 17,
+  "avature": 15,
+  "rippling": 12,
+  "workable": 10,
+  "tiktok": 8,
+  "google": 2,
+  "talentbrew": 2,
+  "ibm": 1,
+  "deshaw": 1,
   "recruitee": 1,
   "apple": 1,
-  "talentbrew": 1
+  "amazon": 1
  }
 }
