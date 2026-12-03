@@ -1,8 +1,55 @@
 {
- "run_utc": "2026-12-03T09:01:01Z",
- "elapsed_s": 305.6,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-03T09:11:16Z",
+ "elapsed_s": 304.1,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "NetApp",
+   "title": "Intern",
+   "location": "",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://jobs.netapp.com/job/Paris-Intern/1437150800/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-03T09:11Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Corning",
+   "title": "Optical Design Intern - Summer 2027",
+   "location": "",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://corningjobs.corning.com/job/Fairport-Optical-Design-Intern-Summer-2027-NY-14450/1437588500/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-03T09:11Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,7 +98,7 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40352,
+   "items": 40353,
    "errors": 15
   },
   "direct:ashby": {
@@ -70,9 +117,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 8,
-   "items": 660,
-   "errors": 90
+   "ok": 15,
+   "items": 826,
+   "errors": 88
   },
   "direct:google": {
    "ok": 1,
@@ -140,9 +187,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1145,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +208,32 @@
   }
  },
  "blocked_families": [],
- "errors": 132,
+ "errors": 129,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 975,
+ "skipped_out_of_time": 970,
  "family_seconds": {
-  "workday": 1715,
-  "lever": 209,
-  "oracle": 129,
-  "ashby": 51,
-  "successfactors": 49,
-  "greenhouse": 42,
-  "eightfold": 32,
-  "icims": 31,
-  "jibe": 27,
-  "smartrecruiters": 27,
-  "avature": 15,
-  "bamboohr": 14,
-  "rippling": 12,
-  "workable": 8,
-  "tiktok": 6,
-  "google": 4,
+  "workday": 1782,
+  "oracle": 152,
+  "lever": 125,
+  "icims": 71,
+  "successfactors": 61,
+  "ashby": 59,
+  "jibe": 54,
+  "greenhouse": 52,
+  "smartrecruiters": 30,
+  "eightfold": 26,
+  "bamboohr": 23,
+  "avature": 18,
+  "workable": 14,
+  "rippling": 8,
+  "tiktok": 7,
+  "google": 3,
   "talentbrew": 2,
   "deshaw": 2,
+  "recruitee": 2,
   "amazon": 1,
   "ibm": 1,
-  "recruitee": 1,
-  "apple": 1
+  "apple": 0
  }
 }
