@@ -1,101 +1,8 @@
 {
- "run_utc": "2026-12-03T02:22:16Z",
- "elapsed_s": 304.2,
- "new_count": 4,
- "new": [
-  {
-   "company": "ZF",
-   "title": "Quality Intern",
-   "location": "",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://jobs.zf.com/job/Quality-Intern/1454464833/",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-03T02:22Z",
-   "terms": [],
-   "source": [
-    "direct:successfactors"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "ZF",
-   "title": "Transmission Design Intern",
-   "location": "",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://jobs.zf.com/job/Shanghai-Transmission-Design-Intern-SH-201814/1434259233/",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-03T02:22Z",
-   "terms": [],
-   "source": [
-    "direct:successfactors"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "Nestle",
-   "title": "2027 Product Development (TAG) Internship",
-   "location": "",
-   "tier": "G4",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://jobdetails.nestle.com/job/Solon-2027-Product-Development-%28TAG%29-Internship-OH-44139/1454441533/",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-03T02:22Z",
-   "terms": [],
-   "source": [
-    "direct:successfactors"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "Paccar",
-   "title": "2027 Summer Internship: Industrial Designer",
-   "location": "",
-   "tier": "G4",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://jobs.paccar.com/job/Denton-2027-Summer-Internship-Industrial-Designer-TX-76205-7864/1454438233/",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-03T02:22Z",
-   "terms": [],
-   "source": [
-    "direct:successfactors"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-03T02:32:37Z",
+ "elapsed_s": 305.8,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -144,12 +51,12 @@
   },
   "direct:greenhouse": {
    "ok": 505,
-   "items": 40396,
+   "items": 40394,
    "errors": 14
   },
   "direct:ashby": {
    "ok": 390,
-   "items": 16934,
+   "items": 16935,
    "errors": 14
   },
   "direct:apple": {
@@ -163,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 11,
-   "items": 783,
-   "errors": 92
+   "ok": 20,
+   "items": 1365,
+   "errors": 72
   },
   "direct:google": {
    "ok": 1,
@@ -174,7 +81,7 @@
   },
   "direct:icims": {
    "ok": 167,
-   "items": 1173,
+   "items": 1172,
    "errors": 2
   },
   "direct:jibe": {
@@ -183,9 +90,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 140,
-   "items": 7272,
-   "errors": 2
+   "ok": 139,
+   "items": 7204,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 80,
@@ -254,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 133,
+ "errors": 114,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 970,
+ "skipped_out_of_time": 981,
  "family_seconds": {
-  "workday": 1781,
-  "oracle": 143,
-  "successfactors": 95,
-  "icims": 70,
-  "ashby": 63,
-  "greenhouse": 60,
-  "jibe": 54,
-  "lever": 37,
-  "smartrecruiters": 28,
-  "eightfold": 24,
-  "bamboohr": 22,
-  "avature": 17,
-  "workable": 14,
-  "rippling": 9,
+  "workday": 1726,
+  "lever": 305,
+  "oracle": 124,
+  "eightfold": 60,
+  "successfactors": 53,
+  "ashby": 52,
+  "greenhouse": 44,
+  "icims": 34,
+  "jibe": 28,
+  "smartrecruiters": 23,
+  "bamboohr": 15,
+  "avature": 14,
+  "rippling": 12,
+  "workable": 8,
   "tiktok": 7,
-  "google": 3,
-  "deshaw": 2,
-  "recruitee": 2,
+  "google": 4,
   "amazon": 2,
-  "ibm": 1,
+  "deshaw": 2,
   "talentbrew": 1,
-  "apple": 0
+  "ibm": 1,
+  "recruitee": 1,
+  "apple": 1
  }
 }
