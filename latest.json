@@ -1,32 +1,8 @@
 {
- "run_utc": "2026-12-03T04:35:16Z",
- "elapsed_s": 305.6,
- "new_count": 1,
- "new": [
-  {
-   "company": "Northrop Grumman",
-   "title": "R10262860 2027 Global Supply Chain Intern - Redondo Beach CA",
-   "location": "United...",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10262865?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-03T04:35Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": true,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-03T04:45:33Z",
+ "elapsed_s": 303.5,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -74,13 +50,13 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 503,
-   "items": 34475,
-   "errors": 16
+   "ok": 505,
+   "items": 40380,
+   "errors": 14
   },
   "direct:ashby": {
    "ok": 390,
-   "items": 16937,
+   "items": 16934,
    "errors": 14
   },
   "direct:apple": {
@@ -94,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 12,
-   "items": 848,
-   "errors": 84
+   "ok": 15,
+   "items": 922,
+   "errors": 82
   },
   "direct:google": {
    "ok": 1,
@@ -114,9 +90,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7231,
-   "errors": 3
+   "ok": 140,
+   "items": 7276,
+   "errors": 2
   },
   "direct:workable": {
    "ok": 80,
@@ -124,9 +100,9 @@
    "errors": 4
   },
   "direct:eightfold": {
-   "ok": 9,
-   "items": 476,
-   "errors": 1
+   "ok": 10,
+   "items": 487,
+   "errors": 0
   },
   "direct:rippling": {
    "ok": 62,
@@ -140,12 +116,12 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4529,
+   "items": 4528,
    "errors": 0
   },
   "direct:avature": {
    "ok": 4,
-   "items": 74,
+   "items": 75,
    "errors": 0
   },
   "direct:oracle": {
@@ -185,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 129,
+ "errors": 123,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 977,
+ "skipped_out_of_time": 976,
  "family_seconds": {
-  "workday": 1689,
-  "lever": 220,
-  "oracle": 123,
-  "greenhouse": 79,
-  "successfactors": 59,
-  "eightfold": 53,
-  "ashby": 43,
-  "icims": 31,
-  "jibe": 28,
-  "smartrecruiters": 22,
-  "bamboohr": 13,
+  "workday": 1773,
+  "lever": 167,
+  "oracle": 140,
+  "successfactors": 42,
+  "ashby": 32,
+  "greenhouse": 28,
+  "smartrecruiters": 21,
+  "icims": 20,
+  "eightfold": 20,
+  "jibe": 17,
   "avature": 13,
-  "rippling": 13,
-  "workable": 7,
-  "tiktok": 4,
+  "rippling": 12,
+  "bamboohr": 11,
+  "tiktok": 7,
+  "workable": 6,
   "google": 3,
-  "deshaw": 2,
   "ibm": 1,
-  "talentbrew": 1,
-  "amazon": 1,
+  "deshaw": 1,
   "recruitee": 1,
-  "apple": 1
+  "amazon": 1,
+  "talentbrew": 1,
+  "apple": 0
  }
 }
