@@ -1,8 +1,55 @@
 {
- "run_utc": "2026-12-03T06:07:19Z",
- "elapsed_s": 303.2,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-03T06:17:35Z",
+ "elapsed_s": 304.2,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "TikTok",
+   "title": "Methodology Project Intern (TikTok Shop - US Operation) - 2026 Start",
+   "location": "Los Angeles, California, United States of America",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://lifeattiktok.com/search/7709774116504815925",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-03T06:17Z",
+   "terms": [],
+   "source": [
+    "direct:tiktok"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "General Dynamics",
+   "title": "Data Engineering and Analytics Intern",
+   "location": "Scottsdale, AZ",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/1PP?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-03T06:17Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,7 +98,7 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40353,
+   "items": 40352,
    "errors": 15
   },
   "direct:ashby": {
@@ -70,9 +117,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 9,
-   "items": 675,
-   "errors": 95
+   "ok": 4,
+   "items": 531,
+   "errors": 94
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +137,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 140,
-   "items": 7277,
-   "errors": 2
+   "ok": 139,
+   "items": 7231,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 80,
@@ -121,7 +168,7 @@
   },
   "direct:avature": {
    "ok": 4,
-   "items": 75,
+   "items": 74,
    "errors": 0
   },
   "direct:oracle": {
@@ -164,29 +211,29 @@
  "errors": 137,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 969,
+ "skipped_out_of_time": 975,
  "family_seconds": {
-  "workday": 1744,
-  "lever": 187,
-  "oracle": 125,
-  "successfactors": 48,
-  "greenhouse": 48,
-  "ashby": 35,
-  "icims": 31,
-  "smartrecruiters": 27,
-  "jibe": 27,
-  "eightfold": 23,
-  "avature": 16,
-  "bamboohr": 14,
+  "workday": 1719,
+  "lever": 248,
+  "oracle": 148,
+  "successfactors": 70,
+  "icims": 65,
+  "ashby": 59,
+  "greenhouse": 55,
+  "jibe": 48,
+  "smartrecruiters": 31,
+  "eightfold": 26,
+  "bamboohr": 23,
+  "avature": 18,
+  "workable": 15,
   "rippling": 12,
-  "workable": 9,
   "tiktok": 5,
-  "google": 2,
-  "deshaw": 1,
-  "recruitee": 1,
-  "ibm": 1,
+  "google": 3,
+  "amazon": 2,
+  "deshaw": 2,
   "talentbrew": 1,
-  "amazon": 1,
+  "ibm": 1,
+  "recruitee": 1,
   "apple": 1
  }
 }
