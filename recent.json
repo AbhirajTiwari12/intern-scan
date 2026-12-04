@@ -1,25 +1,27 @@
 {
- "generated_utc": "2026-12-04T15:10:16Z",
+ "generated_utc": "2026-12-04T15:20:39Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-04T15:05:11Z",
-  "elapsed_s": 304.3,
-  "new_count": 1,
-  "errors": 124,
+  "run_utc": "2026-12-04T15:15:36Z",
+  "elapsed_s": 303.4,
+  "new_count": 0,
+  "errors": 125,
   "blocked_families": [],
-  "skipped_out_of_time": 977,
-  "direct_boards_ok": 1767,
-  "direct_boards_errors": 124,
+  "skipped_out_of_time": 982,
+  "direct_boards_ok": 1761,
+  "direct_boards_errors": 125,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
    "Groq",
    "NVIDIA",
+   "SpaceX",
    "xAI"
   ]
  },
@@ -111,9 +113,9 @@
   {
    "company": "SpaceX",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 3321,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"spacex\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Stripe",
@@ -323,7 +325,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -342,9 +344,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 76,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -483,7 +485,7 @@
    "company": "Mistral",
    "ats": "ashby",
    "ok": true,
-   "postings": 283,
+   "postings": 284,
    "err": ""
   },
   {
@@ -738,7 +740,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 612,
+ "count": 610,
  "items": [
   {
    "company": "Molina Healthcare",
@@ -19202,66 +19204,6 @@
    "critical": false,
    "section": "4",
    "published_utc": "2026-12-01T15:29Z",
-   "due_hour_utc": "2026-12-01T16:00Z",
-   "due_half_hour_utc": "2026-12-01T15:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-01T16:00Z"
-  },
-  {
-   "company": "Verizon",
-   "title": "Verizon Consumer Group: Next Gen Rep Experience Summer 2027 Internship",
-   "location": "Basking Ridge, New Jersey",
-   "tier": "C+",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Verizon-Consumer-Group--Next-Gen-Rep-Experience-Summer-2027-Internship_R-1104283",
-   "posted_utc": "2026-12-01T09:14Z",
-   "posted_hours_ago": 6.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-01T15:14Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-01T15:19Z",
-   "due_hour_utc": "2026-12-01T16:00Z",
-   "due_half_hour_utc": "2026-12-01T15:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-01T16:00Z"
-  },
-  {
-   "company": "Verizon",
-   "title": "Verizon Consumer Group: AI Transformation - Retail Ops & Customer Care Summer 2027 Internship",
-   "location": "Basking Ridge, New Jersey",
-   "tier": "C+",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Verizon-Consumer-Group--AI-Transformation---Retail-Ops---Customer-Care-Summer-2027-Internship_R-1104280",
-   "posted_utc": "2026-12-01T09:14Z",
-   "posted_hours_ago": 6.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-01T15:14Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-01T15:19Z",
    "due_hour_utc": "2026-12-01T16:00Z",
    "due_half_hour_utc": "2026-12-01T15:30Z",
    "fast": false,
