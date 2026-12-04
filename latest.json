@@ -1,12 +1,36 @@
 {
- "run_utc": "2026-12-04T11:30:36Z",
- "elapsed_s": 303.3,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-04T11:40:51Z",
+ "elapsed_s": 305.4,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Microsoft",
+   "title": "Account Management INTERN",
+   "location": "DE",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557025642",
+   "posted_utc": "2026-12-04T11:30Z",
+   "posted_hours_ago": 0.2,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-04T11:40Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 17864,
+   "items": 17861,
    "errors": 0
   },
   "zapply": {
@@ -51,12 +75,12 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40251,
+   "items": 40254,
    "errors": 15
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 16996,
+   "items": 16997,
    "errors": 15
   },
   "direct:apple": {
@@ -70,13 +94,13 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 6,
-   "items": 534,
-   "errors": 96
+   "ok": 8,
+   "items": 576,
+   "errors": 102
   },
   "direct:google": {
    "ok": 1,
-   "items": 71,
+   "items": 72,
    "errors": 0
   },
   "direct:icims": {
@@ -101,7 +125,7 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 484,
+   "items": 483,
    "errors": 0
   },
   "direct:rippling": {
@@ -116,7 +140,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4406,
+   "items": 4405,
    "errors": 0
   },
   "direct:avature": {
@@ -161,30 +185,30 @@
   }
  },
  "blocked_families": [],
- "errors": 140,
+ "errors": 146,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 971,
+ "skipped_out_of_time": 963,
  "family_seconds": {
-  "workday": 1666,
-  "lever": 150,
-  "oracle": 131,
-  "greenhouse": 63,
-  "successfactors": 59,
-  "jibe": 42,
-  "icims": 42,
-  "eightfold": 40,
-  "ashby": 39,
-  "smartrecruiters": 24,
-  "bamboohr": 16,
-  "avature": 16,
-  "workable": 12,
-  "rippling": 11,
-  "tiktok": 4,
-  "google": 3,
+  "workday": 1814,
+  "oracle": 144,
+  "lever": 105,
+  "greenhouse": 86,
+  "ashby": 77,
+  "successfactors": 68,
+  "icims": 65,
+  "jibe": 51,
+  "eightfold": 34,
+  "smartrecruiters": 30,
+  "bamboohr": 24,
+  "avature": 17,
+  "rippling": 15,
+  "workable": 14,
+  "tiktok": 5,
+  "google": 4,
   "ibm": 2,
-  "deshaw": 1,
-  "recruitee": 1,
+  "deshaw": 2,
+  "recruitee": 2,
   "amazon": 1,
   "talentbrew": 1,
   "apple": 1
