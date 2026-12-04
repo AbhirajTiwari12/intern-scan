@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-04T23:05:17Z",
- "elapsed_s": 303.1,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-04T23:15:28Z",
+ "elapsed_s": 304.6,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Boston Scientific",
+   "title": "Design Assurance Engineer Intern",
+   "location": "Maple Grove, MN, US",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://bostonscientific.eightfold.ai/careers/job/563602814053047",
+   "posted_utc": "2026-12-04T23:06Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-04T23:15Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,12 +75,12 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40255,
+   "items": 40253,
    "errors": 15
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 16983,
+   "items": 16984,
    "errors": 15
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 8,
-   "items": 644,
-   "errors": 90
+   "ok": 30,
+   "items": 2043,
+   "errors": 61
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +114,9 @@
    "errors": 1
   },
   "direct:lever": {
-   "ok": 137,
-   "items": 6698,
-   "errors": 5
+   "ok": 139,
+   "items": 7220,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 80,
@@ -100,13 +124,13 @@
    "errors": 4
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 480,
-   "errors": 0
+   "ok": 9,
+   "items": 427,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 62,
-   "items": 2036,
+   "items": 2034,
    "errors": 3
   },
   "direct:amazon": {
@@ -121,7 +145,7 @@
   },
   "direct:avature": {
    "ok": 4,
-   "items": 74,
+   "items": 75,
    "errors": 0
   },
   "direct:oracle": {
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 137,
+ "errors": 107,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 975,
+ "skipped_out_of_time": 982,
  "family_seconds": {
-  "workday": 1621,
-  "lever": 305,
-  "oracle": 142,
-  "greenhouse": 66,
-  "successfactors": 57,
-  "ashby": 42,
-  "icims": 40,
-  "jibe": 40,
+  "workday": 1792,
+  "lever": 241,
+  "oracle": 139,
+  "eightfold": 50,
+  "greenhouse": 47,
+  "successfactors": 45,
+  "ashby": 44,
+  "jibe": 39,
+  "icims": 36,
   "smartrecruiters": 24,
-  "eightfold": 23,
-  "bamboohr": 19,
+  "bamboohr": 16,
   "avature": 15,
   "rippling": 13,
-  "workable": 11,
-  "tiktok": 4,
+  "workable": 9,
+  "tiktok": 5,
   "google": 3,
   "talentbrew": 3,
-  "deshaw": 1,
-  "ibm": 1,
+  "deshaw": 2,
+  "ibm": 2,
   "amazon": 1,
-  "apple": 1,
-  "recruitee": 1
+  "recruitee": 1,
+  "apple": 1
  }
 }
