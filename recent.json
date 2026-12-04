@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-04T00:50:03Z",
+ "generated_utc": "2026-12-04T01:01:16Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-04T00:45:00Z",
-  "elapsed_s": 303.5,
-  "new_count": 3,
-  "errors": 198,
+  "run_utc": "2026-12-04T00:56:11Z",
+  "elapsed_s": 304.1,
+  "new_count": 0,
+  "errors": 142,
   "blocked_families": [],
-  "skipped_out_of_time": 985,
-  "direct_boards_ok": 1685,
-  "direct_boards_errors": 198,
+  "skipped_out_of_time": 961,
+  "direct_boards_ok": 1765,
+  "direct_boards_errors": 142,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -20,7 +20,6 @@
    "GM",
    "Google DeepMind",
    "Groq",
-   "Hugging Face",
    "NVIDIA",
    "xAI"
   ]
@@ -114,7 +113,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3309,
+   "postings": 3311,
    "err": ""
   },
   {
@@ -449,9 +448,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": false,
+   "ok": true,
    "postings": 2,
-   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Intrinsic",
@@ -740,7 +739,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 703,
+ "count": 700,
  "items": [
   {
    "company": "GlobalFoundries",
@@ -21912,96 +21911,6 @@
    "due_half_hour_utc": "2026-12-01T02:00Z",
    "fast": false,
    "send_slot_utc": "2026-12-01T02:00Z"
-  },
-  {
-   "company": "EY",
-   "title": "Industrial Trainee - Business Consulting Risk - AMI - CNS - Risk - Process & Controls - Gurgaon",
-   "location": "",
-   "tier": "C-",
-   "group": "2",
-   "crucial": false,
-   "group_label": "Group 2 (C- tier)",
-   "pursuing": false,
-   "url": "https://careers.ey.com/ey/job/Gurugram-Industrial-Trainee-Business-Consulting-Risk-AMI-CNS-Risk-Process-&amp;-Controls-Gurgaon-HR-122003/1461972033/",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-01T00:55Z",
-   "terms": [],
-   "source": [
-    "direct:successfactors"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "2",
-   "published_utc": "2026-12-01T01:00Z",
-   "due_hour_utc": "2026-12-01T01:00Z",
-   "due_half_hour_utc": "2026-12-01T01:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-01T01:00Z"
-  },
-  {
-   "company": "Uber Freight",
-   "title": "Software Engineer Intern - Summer 2027",
-   "location": "Chicago, IL 60607, United States",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://job-boards.greenhouse.io/uberfreight/jobs/5476043008",
-   "posted_utc": "2026-12-01T00:53Z",
-   "posted_hours_ago": 0.0,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-01T00:55Z",
-   "terms": [],
-   "source": [
-    "direct:greenhouse"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-01T01:00Z",
-   "due_hour_utc": "2026-12-01T01:00Z",
-   "due_half_hour_utc": "2026-12-01T01:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-01T01:00Z"
-  },
-  {
-   "company": "TruStage",
-   "title": "Information Technology - Technology Compliance Internship (Hybrid - Madison WI)",
-   "location": "Madison, WI",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://trustage.wd1.myworkdayjobs.com/TruStage/job/Madison-WI/Information-Technology---Technology-Compliance-Internship--Hybrid---Madison-WI-_R-012375",
-   "posted_utc": "2026-11-30T18:55Z",
-   "posted_hours_ago": 6.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-01T00:55Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-01T01:00Z",
-   "due_hour_utc": "2026-12-01T01:00Z",
-   "due_half_hour_utc": "2026-12-01T01:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-01T01:00Z"
   }
  ],
  "backfill_count": 23,
