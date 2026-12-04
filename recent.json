@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-04T15:51:11Z",
+ "generated_utc": "2026-12-04T16:01:31Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-04T15:46:07Z",
+  "run_utc": "2026-12-04T15:56:28Z",
   "elapsed_s": 303.6,
   "new_count": 3,
-  "errors": 118,
+  "errors": 221,
   "blocked_families": [],
-  "skipped_out_of_time": 987,
-  "direct_boards_ok": 1763,
-  "direct_boards_errors": 118,
+  "skipped_out_of_time": 972,
+  "direct_boards_ok": 1675,
+  "direct_boards_errors": 221,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -20,6 +20,7 @@
    "GM",
    "Google DeepMind",
    "Groq",
+   "Hugging Face",
    "NVIDIA",
    "xAI"
   ]
@@ -211,7 +212,7 @@
    "company": "IMC",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 143,
+   "postings": 142,
    "err": ""
   },
   {
@@ -448,9 +449,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": true,
+   "ok": false,
    "postings": 2,
-   "err": ""
+   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Intrinsic",
@@ -739,8 +740,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 608,
+ "count": 609,
  "items": [
+  {
+   "company": "Northrop Grumman",
+   "title": "2027 Test Engineer Intern - Rolling Meadows IL",
+   "location": "United States-Illinois-Rolling...",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10262872?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-04T15:56Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-04T16:01Z",
+   "due_hour_utc": "2026-12-04T17:00Z",
+   "due_half_hour_utc": "2026-12-04T16:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-04T16:30Z"
+  },
+  {
+   "company": "AbbVie",
+   "title": "2027 mRNA Process Development Intern",
+   "location": "North Chicago, IL, us",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017248506",
+   "posted_utc": "2026-12-04T15:54Z",
+   "posted_hours_ago": 0.0,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-04T15:56Z",
+   "terms": [],
+   "source": [
+    "direct:smartrecruiters"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-04T16:01Z",
+   "due_hour_utc": "2026-12-04T17:00Z",
+   "due_half_hour_utc": "2026-12-04T16:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-04T17:00Z"
+  },
   {
    "company": "T-Mobile",
    "title": "Summer 2027 Software Engineering, AI & Data Intelligence Internship",
@@ -19113,40 +19174,40 @@
    "due_half_hour_utc": "2026-12-01T16:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-01T17:00Z"
-  },
+  }
+ ],
+ "backfill_count": 19,
+ "backfill": [
   {
-   "company": "ASML",
-   "title": "Internship - Test Bench Automation",
-   "location": "San Diego, CA, USA",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": true,
-   "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Test-Bench-Automation_J-00359232",
-   "posted_utc": "2026-12-01T09:55Z",
-   "posted_hours_ago": 6.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-01T15:55Z",
+   "company": "IEM",
+   "title": "Manufacturing Engineer Co-Op (Spring 2027)",
+   "location": "Jacksonville, Florida, United States",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/industrialelectricmanufacturing/jobs/4411786009",
+   "posted_utc": "2026-10-21T23:27Z",
+   "posted_hours_ago": 1048.5,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-04T15:56Z",
    "terms": [],
    "source": [
-    "direct:workday"
+    "direct:greenhouse"
    ],
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
    "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-01T16:00Z",
-   "due_hour_utc": "2026-12-01T16:00Z",
-   "due_half_hour_utc": "2026-12-01T16:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-01T16:00Z"
-  }
- ],
- "backfill_count": 18,
- "backfill": [
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-04T16:01Z",
+   "due_hour_utc": "2026-12-04T17:00Z",
+   "due_half_hour_utc": "2026-12-04T16:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-04T17:00Z"
+  },
   {
    "company": "Nasdaq",
    "title": "Intern Global Job Template - Technical - Europe & Australia - External Posting",
