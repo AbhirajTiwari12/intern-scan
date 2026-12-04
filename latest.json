@@ -1,12 +1,36 @@
 {
- "run_utc": "2026-12-04T02:59:43Z",
+ "run_utc": "2026-12-04T03:09:54Z",
  "elapsed_s": 304.2,
- "new_count": 0,
- "new": [],
+ "new_count": 1,
+ "new": [
+  {
+   "company": "TikTok",
+   "title": "Creator Marketing Project Intern (TikTok Shop - US Operation) - 2027 Start",
+   "location": "Los Angeles, California, United States of America",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://lifeattiktok.com/search/7714962359157082421",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-04T03:09Z",
+   "terms": [],
+   "source": [
+    "direct:tiktok"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 17855,
+   "items": 17858,
    "errors": 0
   },
   "zapply": {
@@ -51,12 +75,12 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40251,
+   "items": 40250,
    "errors": 15
   },
   "direct:ashby": {
    "ok": 390,
-   "items": 17003,
+   "items": 17002,
    "errors": 14
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 17,
-   "items": 827,
-   "errors": 77
+   "ok": 6,
+   "items": 523,
+   "errors": 100
   },
   "direct:google": {
    "ok": 1,
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1146,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 120,
+ "errors": 142,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 979,
+ "skipped_out_of_time": 967,
  "family_seconds": {
-  "workday": 1809,
-  "oracle": 133,
-  "lever": 126,
-  "successfactors": 47,
-  "greenhouse": 47,
-  "ashby": 45,
-  "eightfold": 45,
-  "icims": 31,
-  "jibe": 31,
-  "smartrecruiters": 22,
-  "bamboohr": 15,
-  "avature": 13,
-  "rippling": 13,
-  "workable": 8,
-  "tiktok": 7,
+  "workday": 1718,
+  "oracle": 151,
+  "greenhouse": 93,
+  "icims": 83,
+  "successfactors": 77,
+  "lever": 62,
+  "jibe": 54,
+  "ashby": 53,
+  "eightfold": 29,
+  "smartrecruiters": 27,
+  "tiktok": 26,
+  "bamboohr": 22,
+  "avature": 17,
+  "workable": 14,
+  "rippling": 8,
   "google": 3,
-  "ibm": 2,
-  "talentbrew": 2,
+  "talentbrew": 1,
   "deshaw": 1,
   "recruitee": 1,
   "amazon": 1,
-  "apple": 1
+  "ibm": 1,
+  "apple": 0
  }
 }
