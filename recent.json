@@ -1,20 +1,19 @@
 {
- "generated_utc": "2026-12-04T17:02:56Z",
+ "generated_utc": "2026-12-04T17:13:05Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-04T16:57:52Z",
+  "run_utc": "2026-12-04T17:08:01Z",
   "elapsed_s": 304.2,
-  "new_count": 1,
-  "errors": 136,
+  "new_count": 3,
+  "errors": 140,
   "blocked_families": [],
   "skipped_out_of_time": 972,
-  "direct_boards_ok": 1760,
-  "direct_boards_errors": 136,
+  "direct_boards_ok": 1756,
+  "direct_boards_errors": 140,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
-   "Anduril",
    "Arm",
    "Boston Dynamics",
    "Cursor",
@@ -22,6 +21,7 @@
    "Google DeepMind",
    "Groq",
    "NVIDIA",
+   "Zoox",
    "xAI"
   ]
  },
@@ -121,7 +121,7 @@
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 750,
+   "postings": 749,
    "err": ""
   },
   {
@@ -141,9 +141,9 @@
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "ok": false,
-   "postings": 2602,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"andurilindustries\"}: TimeoutError The read operation timed out"
+   "ok": true,
+   "postings": 2601,
+   "err": ""
   },
   {
    "company": "Applied Intuition",
@@ -275,7 +275,7 @@
    "company": "Waymo",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 339,
+   "postings": 338,
    "err": ""
   },
   {
@@ -673,9 +673,9 @@
   {
    "company": "Zoox",
    "ats": "lever",
-   "ok": true,
+   "ok": false,
    "postings": 249,
-   "err": ""
+   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"zoox\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "ASML",
@@ -740,8 +740,98 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 601,
+ "count": 604,
  "items": [
+  {
+   "company": "Leidos",
+   "title": "Naval Architecture and Marine Engineering Intern",
+   "location": "Chesapeake, VA",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-leidos-external-R-00194266?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-04T17:08Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": true,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-04T17:13Z",
+   "due_hour_utc": "2026-12-04T18:00Z",
+   "due_half_hour_utc": "2026-12-04T17:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-04T18:00Z"
+  },
+  {
+   "company": "Leidos",
+   "title": "Power Generation Intern",
+   "location": "Wilmington, NC",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-leidos-external-R-00198355?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-04T17:08Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-04T17:13Z",
+   "due_hour_utc": "2026-12-04T18:00Z",
+   "due_half_hour_utc": "2026-12-04T17:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-04T18:00Z"
+  },
+  {
+   "company": "Leidos",
+   "title": "Gas Utilities Intern",
+   "location": "Denver, CO",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-leidos-external-R-00198340?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-04T17:08Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-04T17:13Z",
+   "due_hour_utc": "2026-12-04T18:00Z",
+   "due_half_hour_utc": "2026-12-04T17:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-04T18:00Z"
+  },
   {
    "company": "Trane",
    "title": "Trane Technical Co-op Student",
