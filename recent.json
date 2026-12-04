@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-04T20:27:01Z",
+ "generated_utc": "2026-12-04T20:37:14Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-04T20:21:58Z",
-  "elapsed_s": 303.1,
-  "new_count": 2,
-  "errors": 106,
+  "run_utc": "2026-12-04T20:32:10Z",
+  "elapsed_s": 303.2,
+  "new_count": 1,
+  "errors": 116,
   "blocked_families": [],
-  "skipped_out_of_time": 988,
-  "direct_boards_ok": 1774,
-  "direct_boards_errors": 106,
+  "skipped_out_of_time": 975,
+  "direct_boards_ok": 1777,
+  "direct_boards_errors": 116,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -140,7 +140,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2593,
+   "postings": 2595,
    "err": ""
   },
   {
@@ -315,7 +315,7 @@
    "company": "Apptronik",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 85,
+   "postings": 86,
    "err": ""
   },
   {
@@ -574,7 +574,7 @@
    "company": "Roblox",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 257,
+   "postings": 258,
    "err": ""
   },
   {
@@ -630,7 +630,7 @@
    "company": "Tower Research",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 91,
+   "postings": 90,
    "err": ""
   },
   {
@@ -658,7 +658,7 @@
    "company": "Virtu",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 45,
+   "postings": 46,
    "err": ""
   },
   {
@@ -738,8 +738,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 587,
+ "count": 585,
  "items": [
+  {
+   "company": "TikTok",
+   "title": "Product Operations Project Intern (Search Model Data) - 2027 Start - Project Intern (TikTok AI Data Service and Operations) - 2027 Start",
+   "location": "San Francisco, California, United States of America; San Jose, California, United States of America",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://lifeattiktok.com/search/7715247750312544517",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-04T20:32Z",
+   "terms": [],
+   "source": [
+    "direct:tiktok"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-04T20:37Z",
+   "due_hour_utc": "2026-12-04T21:00Z",
+   "due_half_hour_utc": "2026-12-04T21:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-04T21:00Z"
+  },
   {
    "company": "Bosch",
    "title": "Manufacturing Engineering/Operations Co-op - Spring 2027",
@@ -18416,99 +18446,9 @@
    "due_half_hour_utc": "2026-12-01T21:00Z",
    "fast": false,
    "send_slot_utc": "2026-12-01T21:00Z"
-  },
-  {
-   "company": "Synopsys",
-   "title": "Summer 2027: AI Engineering Intern",
-   "location": "",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://synopsys.avature.net/careers/JobDetail/Intern-Technical-Engineering-19905/19905",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-01T20:31Z",
-   "terms": [],
-   "source": [
-    "direct:avature"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-01T20:36Z",
-   "due_hour_utc": "2026-12-01T21:00Z",
-   "due_half_hour_utc": "2026-12-01T21:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-01T21:00Z"
-  },
-  {
-   "company": "Schneider Electric",
-   "title": "Systems Specialist Intern",
-   "location": "Seattle, Washington, United States",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://careers-se.icims.com/jobs/140625/login",
-   "posted_utc": "2026-12-01T12:00Z",
-   "posted_hours_ago": 8.5,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-01T20:31Z",
-   "terms": [],
-   "source": [
-    "direct:jibe"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-01T20:36Z",
-   "due_hour_utc": "2026-12-01T21:00Z",
-   "due_half_hour_utc": "2026-12-01T21:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-01T21:00Z"
-  },
-  {
-   "company": "Meijer",
-   "title": "Labor Industrial Engineering Intern- Summer 2027",
-   "location": "Grand Rapids, MI",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://meijer.wd5.myworkdayjobs.com/Meijer/job/Grand-Rapids-MI/Labor-Industrial-Engineering-Intern--Summer-2027_R000722458-1",
-   "posted_utc": "2026-12-01T14:31Z",
-   "posted_hours_ago": 6.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-01T20:31Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-01T20:36Z",
-   "due_hour_utc": "2026-12-01T21:00Z",
-   "due_half_hour_utc": "2026-12-01T21:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-01T21:00Z"
   }
  ],
- "backfill_count": 21,
+ "backfill_count": 19,
  "backfill": [
   {
    "company": "TRC Companies",
@@ -19085,66 +19025,6 @@
    "due_half_hour_utc": "2026-12-01T23:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-02T00:00Z"
-  },
-  {
-   "company": "Atom Computing",
-   "title": "Research Intern",
-   "location": "Berkeley, CA",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://jobs.lever.co/atomcomputing/f17f16bc-d448-4a24-8449-281d660fdbfc",
-   "posted_utc": "2026-10-14T19:04Z",
-   "posted_hours_ago": 1153.4,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-01T20:31Z",
-   "terms": [],
-   "source": [
-    "direct:lever"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-01T20:36Z",
-   "due_hour_utc": "2026-12-01T21:00Z",
-   "due_half_hour_utc": "2026-12-01T21:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-01T21:00Z"
-  },
-  {
-   "company": "ZS",
-   "title": "Advanced Data Science Associate - Intern (North America - University\u00a0Students)",
-   "location": "Princeton, New Jersey, United States",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://careers-zs.icims.com/jobs/63368/login",
-   "posted_utc": "2026-09-01T13:00Z",
-   "posted_hours_ago": 2191.5,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-01T20:31Z",
-   "terms": [],
-   "source": [
-    "direct:jibe"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-01T20:36Z",
-   "due_hour_utc": "2026-12-01T21:00Z",
-   "due_half_hour_utc": "2026-12-01T21:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-01T21:00Z"
   }
  ]
 }
