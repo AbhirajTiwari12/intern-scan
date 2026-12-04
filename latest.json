@@ -1,32 +1,8 @@
 {
- "run_utc": "2026-12-04T11:40:51Z",
- "elapsed_s": 305.4,
- "new_count": 1,
- "new": [
-  {
-   "company": "Microsoft",
-   "title": "Account Management INTERN",
-   "location": "DE",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557025642",
-   "posted_utc": "2026-12-04T11:30Z",
-   "posted_hours_ago": 0.2,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-04T11:40Z",
-   "terms": [],
-   "source": [
-    "direct:eightfold"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-04T11:51:06Z",
+ "elapsed_s": 304.2,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -80,7 +56,7 @@
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 16997,
+   "items": 16996,
    "errors": 15
   },
   "direct:apple": {
@@ -94,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 8,
-   "items": 576,
-   "errors": 102
+   "ok": 6,
+   "items": 598,
+   "errors": 96
   },
   "direct:google": {
    "ok": 1,
@@ -125,7 +101,7 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 483,
+   "items": 484,
    "errors": 0
   },
   "direct:rippling": {
@@ -185,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 146,
+ "errors": 140,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 963,
+ "skipped_out_of_time": 971,
  "family_seconds": {
-  "workday": 1814,
-  "oracle": 144,
-  "lever": 105,
-  "greenhouse": 86,
-  "ashby": 77,
-  "successfactors": 68,
-  "icims": 65,
-  "jibe": 51,
-  "eightfold": 34,
-  "smartrecruiters": 30,
+  "workday": 1707,
+  "oracle": 142,
+  "lever": 118,
+  "icims": 74,
+  "successfactors": 65,
+  "ashby": 58,
+  "greenhouse": 54,
+  "jibe": 52,
+  "eightfold": 33,
+  "smartrecruiters": 28,
   "bamboohr": 24,
-  "avature": 17,
-  "rippling": 15,
+  "avature": 19,
   "workable": 14,
-  "tiktok": 5,
-  "google": 4,
-  "ibm": 2,
+  "rippling": 11,
+  "tiktok": 4,
+  "google": 3,
+  "amazon": 2,
   "deshaw": 2,
-  "recruitee": 2,
-  "amazon": 1,
   "talentbrew": 1,
-  "apple": 1
+  "recruitee": 1,
+  "apple": 1,
+  "ibm": 1
  }
 }
