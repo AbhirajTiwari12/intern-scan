@@ -1,8 +1,55 @@
 {
- "run_utc": "2026-12-04T04:00:56Z",
- "elapsed_s": 305.5,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-04T04:11:06Z",
+ "elapsed_s": 304.2,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "NVIDIA",
+   "title": "Media and Entertainment Product Marketing Intern \u2013 Summer 2027",
+   "location": "CA Santa Clara",
+   "tier": "A",
+   "group": "top",
+   "crucial": true,
+   "group_label": "Top tier (B+ or above)",
+   "pursuing": true,
+   "url": "https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2029604?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-04T04:11Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Eversource Energy",
+   "title": "2027 Gas Project Engineering Co-op-January",
+   "location": "MA Westborough Technology Dr",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-eversource-externalsite-R-032515?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-04T04:11Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,12 +98,12 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40252,
+   "items": 40250,
    "errors": 15
   },
   "direct:ashby": {
    "ok": 390,
-   "items": 16997,
+   "items": 16995,
    "errors": 14
   },
   "direct:apple": {
@@ -71,8 +118,8 @@
   },
   "direct:workday": {
    "ok": 7,
-   "items": 627,
-   "errors": 90
+   "items": 552,
+   "errors": 91
   },
   "direct:google": {
    "ok": 1,
@@ -80,9 +127,9 @@
    "errors": 0
   },
   "direct:icims": {
-   "ok": 166,
-   "items": 1167,
-   "errors": 3
+   "ok": 167,
+   "items": 1175,
+   "errors": 2
   },
   "direct:jibe": {
    "ok": 80,
@@ -90,9 +137,9 @@
    "errors": 1
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7143,
-   "errors": 3
+   "ok": 140,
+   "items": 7263,
+   "errors": 2
   },
   "direct:workable": {
    "ok": 80,
@@ -140,9 +187,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1146,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +208,32 @@
   }
  },
  "blocked_families": [],
- "errors": 135,
+ "errors": 133,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 976,
+ "skipped_out_of_time": 975,
  "family_seconds": {
-  "workday": 1706,
-  "lever": 213,
-  "oracle": 140,
-  "successfactors": 70,
-  "greenhouse": 56,
-  "ashby": 54,
-  "icims": 52,
-  "jibe": 34,
-  "eightfold": 33,
-  "avature": 27,
-  "smartrecruiters": 26,
-  "bamboohr": 20,
+  "workday": 1692,
+  "oracle": 135,
+  "lever": 132,
+  "eightfold": 48,
+  "greenhouse": 48,
+  "successfactors": 48,
+  "ashby": 46,
+  "icims": 30,
+  "jibe": 26,
+  "smartrecruiters": 24,
+  "bamboohr": 16,
+  "avature": 15,
   "rippling": 13,
   "workable": 8,
-  "tiktok": 4,
+  "tiktok": 5,
   "google": 3,
   "talentbrew": 2,
   "deshaw": 2,
+  "ibm": 1,
   "amazon": 1,
   "recruitee": 1,
-  "ibm": 1,
   "apple": 1
  }
 }
