@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-04T03:14:58Z",
+ "generated_utc": "2026-12-04T03:25:11Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-04T03:09:54Z",
-  "elapsed_s": 304.2,
-  "new_count": 1,
-  "errors": 142,
+  "run_utc": "2026-12-04T03:20:06Z",
+  "elapsed_s": 305.6,
+  "new_count": 0,
+  "errors": 113,
   "blocked_families": [],
-  "skipped_out_of_time": 967,
-  "direct_boards_ok": 1759,
-  "direct_boards_errors": 142,
+  "skipped_out_of_time": 989,
+  "direct_boards_ok": 1766,
+  "direct_boards_errors": 113,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -739,7 +739,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 690,
+ "count": 689,
  "items": [
   {
    "company": "TikTok",
@@ -21587,36 +21587,6 @@
    "due_half_hour_utc": "2026-12-01T04:00Z",
    "fast": true,
    "send_slot_utc": "2026-12-01T04:00Z"
-  },
-  {
-   "company": "ByteDance",
-   "title": "Software Engineer Intern, CIS",
-   "location": "San Jose, CA",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/1Nj?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-01T03:18Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-01T03:23Z",
-   "due_hour_utc": "2026-12-01T04:00Z",
-   "due_half_hour_utc": "2026-12-01T03:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-01T03:30Z"
   }
  ],
  "backfill_count": 20,
