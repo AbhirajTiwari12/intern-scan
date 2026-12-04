@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-04T12:11:33Z",
- "elapsed_s": 304.2,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-04T12:21:43Z",
+ "elapsed_s": 305.6,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Relex Solutions",
+   "title": "Technical Analyst Intern",
+   "location": "Atlanta, GA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/1Sc?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-04T12:21Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -36,7 +60,7 @@
   },
   "vanshb03": {
    "ok": 1,
-   "items": 2141,
+   "items": 2142,
    "errors": 0
   },
   "speedyapply": {
@@ -56,7 +80,7 @@
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 16995,
+   "items": 16994,
    "errors": 15
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 9,
-   "items": 609,
-   "errors": 95
+   "ok": 6,
+   "items": 511,
+   "errors": 100
   },
   "direct:google": {
    "ok": 1,
@@ -116,7 +140,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4404,
+   "items": 4406,
    "errors": 0
   },
   "direct:avature": {
@@ -141,7 +165,7 @@
   },
   "direct:successfactors": {
    "ok": 58,
-   "items": 1143,
+   "items": 1142,
    "errors": 2
   },
   "direct:ibm": {
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 139,
+ "errors": 144,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 969,
+ "skipped_out_of_time": 967,
  "family_seconds": {
-  "workday": 1700,
-  "oracle": 144,
-  "successfactors": 133,
-  "icims": 71,
+  "workday": 1763,
+  "oracle": 121,
+  "lever": 115,
   "ashby": 59,
-  "greenhouse": 58,
-  "jibe": 54,
-  "lever": 54,
-  "eightfold": 33,
-  "smartrecruiters": 32,
-  "bamboohr": 22,
-  "avature": 19,
-  "workable": 16,
-  "rippling": 9,
-  "tiktok": 6,
+  "successfactors": 49,
+  "greenhouse": 48,
+  "eightfold": 46,
+  "icims": 32,
+  "jibe": 31,
+  "smartrecruiters": 25,
+  "bamboohr": 15,
+  "avature": 14,
+  "rippling": 13,
+  "workable": 8,
+  "tiktok": 5,
   "google": 4,
   "deshaw": 2,
-  "recruitee": 2,
-  "talentbrew": 1,
   "ibm": 1,
   "amazon": 1,
+  "talentbrew": 1,
+  "recruitee": 1,
   "apple": 1
  }
 }

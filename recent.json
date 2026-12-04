@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-04T12:16:37Z",
+ "generated_utc": "2026-12-04T12:26:48Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-04T12:11:33Z",
-  "elapsed_s": 304.2,
-  "new_count": 0,
-  "errors": 139,
+  "run_utc": "2026-12-04T12:21:43Z",
+  "elapsed_s": 305.6,
+  "new_count": 1,
+  "errors": 144,
   "blocked_families": [],
-  "skipped_out_of_time": 969,
-  "direct_boards_ok": 1760,
-  "direct_boards_errors": 139,
+  "skipped_out_of_time": 967,
+  "direct_boards_ok": 1757,
+  "direct_boards_errors": 144,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -141,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2600,
+   "postings": 2601,
    "err": ""
   },
   {
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -505,7 +505,7 @@
    "company": "Notion",
    "ats": "ashby",
    "ok": true,
-   "postings": 177,
+   "postings": 176,
    "err": ""
   },
   {
@@ -739,8 +739,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 621,
+ "count": 622,
  "items": [
+  {
+   "company": "Relex Solutions",
+   "title": "Technical Analyst Intern",
+   "location": "Atlanta, GA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/1Sc?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-04T12:21Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-04T12:26Z",
+   "due_hour_utc": "2026-12-04T13:00Z",
+   "due_half_hour_utc": "2026-12-04T12:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-04T13:00Z"
+  },
   {
    "company": "Microsoft",
    "title": "Account Management INTERN",
