@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-04T16:16:53Z",
+ "run_utc": "2026-12-04T16:27:05Z",
  "elapsed_s": 305.7,
- "new_count": 0,
- "new": [],
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Northrop Grumman",
+   "title": "2027 PC Network Support Tech Intern - Roy UT",
+   "location": "United States-Utah-Roy",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263069?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-04T16:27Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,12 +75,12 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40266,
+   "items": 40261,
    "errors": 15
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 17002,
+   "items": 17006,
    "errors": 15
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 10,
-   "items": 584,
-   "errors": 93
+   "ok": 30,
+   "items": 1369,
+   "errors": 55
   },
   "direct:google": {
    "ok": 1,
@@ -80,19 +104,19 @@
    "errors": 0
   },
   "direct:icims": {
-   "ok": 166,
-   "items": 1164,
-   "errors": 3
+   "ok": 167,
+   "items": 1171,
+   "errors": 2
   },
   "direct:jibe": {
-   "ok": 80,
-   "items": 1696,
-   "errors": 1
+   "ok": 79,
+   "items": 1694,
+   "errors": 2
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7128,
-   "errors": 3
+   "ok": 136,
+   "items": 6854,
+   "errors": 6
   },
   "direct:workable": {
    "ok": 80,
@@ -101,12 +125,12 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 483,
+   "items": 481,
    "errors": 0
   },
   "direct:rippling": {
    "ok": 62,
-   "items": 2039,
+   "items": 2040,
    "errors": 3
   },
   "direct:amazon": {
@@ -116,7 +140,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4406,
+   "items": 4405,
    "errors": 0
   },
   "direct:avature": {
@@ -126,7 +150,7 @@
   },
   "direct:oracle": {
    "ok": 102,
-   "items": 4349,
+   "items": 4333,
    "errors": 1
   },
   "direct:tiktok": {
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1144,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -151,7 +175,7 @@
   },
   "direct:bamboohr": {
    "ok": 47,
-   "items": 841,
+   "items": 840,
    "errors": 0
   },
   "direct:recruitee": {
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 140,
+ "errors": 104,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 970,
+ "skipped_out_of_time": 988,
  "family_seconds": {
-  "workday": 1717,
-  "oracle": 157,
-  "lever": 141,
-  "icims": 92,
-  "successfactors": 74,
-  "ashby": 65,
-  "jibe": 56,
-  "greenhouse": 54,
-  "smartrecruiters": 29,
-  "eightfold": 27,
-  "bamboohr": 21,
-  "avature": 18,
-  "workable": 15,
-  "rippling": 10,
+  "workday": 1797,
+  "lever": 632,
+  "oracle": 155,
+  "ashby": 82,
+  "greenhouse": 51,
+  "successfactors": 50,
+  "jibe": 36,
+  "icims": 36,
+  "eightfold": 35,
+  "smartrecruiters": 30,
+  "bamboohr": 15,
+  "avature": 15,
+  "rippling": 14,
+  "workable": 13,
   "tiktok": 4,
   "google": 4,
   "deshaw": 2,
-  "talentbrew": 2,
   "ibm": 2,
-  "recruitee": 2,
+  "talentbrew": 2,
   "amazon": 1,
-  "apple": 1
+  "apple": 1,
+  "recruitee": 1
  }
 }

@@ -1,21 +1,20 @@
 {
- "generated_utc": "2026-12-04T16:21:58Z",
+ "generated_utc": "2026-12-04T16:32:11Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-04T16:16:53Z",
+  "run_utc": "2026-12-04T16:27:05Z",
   "elapsed_s": 305.7,
-  "new_count": 0,
-  "errors": 140,
+  "new_count": 1,
+  "errors": 104,
   "blocked_families": [],
-  "skipped_out_of_time": 970,
-  "direct_boards_ok": 1758,
-  "direct_boards_errors": 140,
+  "skipped_out_of_time": 988,
+  "direct_boards_ok": 1776,
+  "direct_boards_errors": 104,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -92,7 +91,7 @@
    "company": "Jump Trading",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 83,
+   "postings": 82,
    "err": ""
   },
   {
@@ -218,7 +217,7 @@
    "company": "Jump",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 83,
+   "postings": 82,
    "err": ""
   },
   {
@@ -274,7 +273,7 @@
    "company": "Waymo",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 340,
+   "postings": 339,
    "err": ""
   },
   {
@@ -324,7 +323,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -343,9 +342,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 76,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -582,7 +581,7 @@
    "company": "Saronic",
    "ats": "ashby",
    "ok": true,
-   "postings": 324,
+   "postings": 325,
    "err": ""
   },
   {
@@ -739,8 +738,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 605,
+ "count": 604,
  "items": [
+  {
+   "company": "Northrop Grumman",
+   "title": "2027 PC Network Support Tech Intern - Roy UT",
+   "location": "United States-Utah-Roy",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263069?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-04T16:27Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-04T16:32Z",
+   "due_hour_utc": "2026-12-04T17:00Z",
+   "due_half_hour_utc": "2026-12-04T17:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-04T17:00Z"
+  },
   {
    "company": "ASML",
    "title": "Internship- Applications Engineer",
@@ -18987,66 +19016,6 @@
    "published_utc": "2026-12-01T16:51Z",
    "due_hour_utc": "2026-12-01T17:00Z",
    "due_half_hour_utc": "2026-12-01T17:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-01T17:00Z"
-  },
-  {
-   "company": "Boston Scientific",
-   "title": "Rhythm Management Process & Programs Intern",
-   "location": "DE",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://bostonscientific.eightfold.ai/careers/job/563602813927085",
-   "posted_utc": "2026-12-01T16:17Z",
-   "posted_hours_ago": 0.1,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-01T16:25Z",
-   "terms": [],
-   "source": [
-    "direct:eightfold"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-01T16:30Z",
-   "due_hour_utc": "2026-12-01T17:00Z",
-   "due_half_hour_utc": "2026-12-01T16:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-01T17:00Z"
-  },
-  {
-   "company": "Thornton Tomasetti",
-   "title": "Bridge Engineer Intern",
-   "location": "New York, NY, USA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-tt-thorntontomasetti-R7468?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-01T16:25Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-01T16:30Z",
-   "due_hour_utc": "2026-12-01T17:00Z",
-   "due_half_hour_utc": "2026-12-01T16:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-01T17:00Z"
   }
