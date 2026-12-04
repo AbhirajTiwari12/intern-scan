@@ -1,21 +1,21 @@
 {
- "generated_utc": "2026-12-04T05:07:25Z",
+ "generated_utc": "2026-12-04T05:17:40Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-04T05:02:19Z",
-  "elapsed_s": 305.8,
+  "run_utc": "2026-12-04T05:12:34Z",
+  "elapsed_s": 305.6,
   "new_count": 0,
-  "errors": 109,
+  "errors": 148,
   "blocked_families": [],
-  "skipped_out_of_time": 973,
-  "direct_boards_ok": 1786,
-  "direct_boards_errors": 109,
+  "skipped_out_of_time": 967,
+  "direct_boards_ok": 1753,
+  "direct_boards_errors": 148,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
-   "Anduril",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -29,7 +29,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 648,
+   "postings": 647,
    "err": ""
   },
   {
@@ -113,7 +113,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3325,
+   "postings": 3324,
    "err": ""
   },
   {
@@ -140,9 +140,9 @@
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 2599,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"andurilindustries\"}: TimeoutError The read operation timed out"
+   "err": ""
   },
   {
    "company": "Applied Intuition",
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -343,9 +343,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 76,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -739,7 +739,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 688,
+ "count": 687,
  "items": [
   {
    "company": "NVIDIA",
@@ -21525,39 +21525,9 @@
    "due_half_hour_utc": "2026-12-01T05:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-01T06:00Z"
-  },
-  {
-   "company": "Northwell Health",
-   "title": "Strategic Planning and Analytics Intern",
-   "location": "Lake Success, Nassau, United States",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/201092",
-   "posted_utc": "2026-12-01T12:00Z",
-   "posted_hours_ago": -6.8,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-01T05:10Z",
-   "terms": [],
-   "source": [
-    "direct:oracle"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-01T05:15Z",
-   "due_hour_utc": "2026-12-01T06:00Z",
-   "due_half_hour_utc": "2026-12-01T05:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-01T06:00Z"
   }
  ],
- "backfill_count": 20,
+ "backfill_count": 19,
  "backfill": [
   {
    "company": "Roche",
@@ -22132,36 +22102,6 @@
    "published_utc": "2026-12-01T05:56Z",
    "due_hour_utc": "2026-12-01T06:00Z",
    "due_half_hour_utc": "2026-12-01T06:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-01T06:00Z"
-  },
-  {
-   "company": "Navy Federal",
-   "title": "Summer Associate Internship (Product Strategist - Student Loans)",
-   "location": "Vienna, VA, United States",
-   "tier": "G4",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32361",
-   "posted_utc": "2026-09-09T12:00Z",
-   "posted_hours_ago": 1985.2,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-01T05:10Z",
-   "terms": [],
-   "source": [
-    "direct:oracle"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": true,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-01T05:15Z",
-   "due_hour_utc": "2026-12-01T06:00Z",
-   "due_half_hour_utc": "2026-12-01T05:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-01T06:00Z"
   }

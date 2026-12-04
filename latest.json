@@ -1,6 +1,6 @@
 {
- "run_utc": "2026-12-04T05:02:19Z",
- "elapsed_s": 305.8,
+ "run_utc": "2026-12-04T05:12:34Z",
+ "elapsed_s": 305.6,
  "new_count": 0,
  "new": [],
  "sources": {
@@ -50,9 +50,9 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 503,
-   "items": 37648,
-   "errors": 16
+   "ok": 504,
+   "items": 40242,
+   "errors": 15
   },
   "direct:ashby": {
    "ok": 390,
@@ -70,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 37,
-   "items": 2254,
-   "errors": 63
+   "ok": 6,
+   "items": 497,
+   "errors": 100
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +90,9 @@
    "errors": 1
   },
   "direct:lever": {
-   "ok": 140,
-   "items": 7262,
-   "errors": 2
+   "ok": 139,
+   "items": 7243,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 80,
@@ -100,9 +100,9 @@
    "errors": 4
   },
   "direct:eightfold": {
-   "ok": 9,
-   "items": 431,
-   "errors": 1
+   "ok": 10,
+   "items": 484,
+   "errors": 0
   },
   "direct:rippling": {
    "ok": 62,
@@ -115,19 +115,19 @@
    "errors": 0
   },
   "direct:smartrecruiters": {
-   "ok": 99,
-   "items": 4407,
-   "errors": 0
+   "ok": 95,
+   "items": 4153,
+   "errors": 4
   },
   "direct:avature": {
    "ok": 4,
-   "items": 75,
+   "items": 74,
    "errors": 0
   },
   "direct:oracle": {
-   "ok": 102,
-   "items": 4335,
-   "errors": 1
+   "ok": 103,
+   "items": 4385,
+   "errors": 0
   },
   "direct:tiktok": {
    "ok": 1,
@@ -141,7 +141,7 @@
   },
   "direct:successfactors": {
    "ok": 58,
-   "items": 1146,
+   "items": 1143,
    "errors": 2
   },
   "direct:ibm": {
@@ -161,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 109,
+ "errors": 148,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 973,
+ "skipped_out_of_time": 967,
  "family_seconds": {
-  "workday": 1800,
-  "oracle": 158,
-  "lever": 111,
-  "greenhouse": 106,
-  "ashby": 83,
-  "successfactors": 67,
-  "eightfold": 60,
-  "jibe": 53,
-  "icims": 46,
-  "smartrecruiters": 37,
-  "bamboohr": 22,
-  "avature": 17,
-  "rippling": 15,
+  "workday": 1698,
+  "oracle": 143,
+  "lever": 98,
+  "successfactors": 75,
+  "icims": 74,
+  "greenhouse": 70,
+  "ashby": 67,
+  "jibe": 60,
+  "smartrecruiters": 28,
+  "eightfold": 23,
+  "bamboohr": 23,
+  "avature": 19,
   "workable": 14,
-  "tiktok": 5,
+  "rippling": 9,
+  "tiktok": 6,
   "google": 4,
-  "talentbrew": 2,
-  "amazon": 2,
-  "deshaw": 2,
-  "recruitee": 2,
   "ibm": 2,
+  "deshaw": 2,
+  "recruitee": 1,
+  "talentbrew": 1,
+  "amazon": 1,
   "apple": 1
  }
 }
