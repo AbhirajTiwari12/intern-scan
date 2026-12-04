@@ -1,24 +1,26 @@
 {
- "generated_utc": "2026-12-04T23:20:32Z",
+ "generated_utc": "2026-12-04T23:30:53Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-04T23:15:28Z",
-  "elapsed_s": 304.6,
+  "run_utc": "2026-12-04T23:25:49Z",
+  "elapsed_s": 303.5,
   "new_count": 1,
-  "errors": 107,
+  "errors": 132,
   "blocked_families": [],
-  "skipped_out_of_time": 982,
-  "direct_boards_ok": 1779,
-  "direct_boards_errors": 107,
+  "skipped_out_of_time": 977,
+  "direct_boards_ok": 1759,
+  "direct_boards_errors": 132,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
    "Boston Dynamics",
    "Cursor",
+   "GM",
    "Google DeepMind",
    "Groq",
+   "NVIDIA",
    "xAI"
   ]
  },
@@ -55,7 +57,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 883,
+   "postings": 882,
    "err": ""
   },
   {
@@ -96,9 +98,9 @@
   {
    "company": "NVIDIA",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 245,
-   "err": ""
+   "err": "myworkdayjobs.com\", \"site\": \"NVIDIAExternalCareerSite\", \"tenant\": \"nvidia\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Physical Intelligence",
@@ -111,7 +113,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3373,
+   "postings": 3361,
    "err": ""
   },
   {
@@ -139,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2605,
+   "postings": 2604,
    "err": ""
   },
   {
@@ -322,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -705,9 +707,9 @@
   {
    "company": "GM",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 116,
-   "err": ""
+   "err": "rs.wd5.myworkdayjobs.com\", \"site\": \"Careers_GM\", \"tenant\": \"generalmotors\"}: HTTPError HTTP Error 429: Too Many Requests"
   }
  ],
  "sections": [
@@ -737,8 +739,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 568,
+ "count": 569,
  "items": [
+  {
+   "company": "HNTB",
+   "title": "Returning New Grad Field Engineer I- Central Division- For Current/Previous HNTB Interns Only",
+   "location": "Houston, TX",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-hntb-hntb-careers-R-32678?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-04T23:25Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-04T23:30Z",
+   "due_hour_utc": "2026-12-05T00:00Z",
+   "due_half_hour_utc": "2026-12-04T23:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-05T00:00Z"
+  },
   {
    "company": "Boston Scientific",
    "title": "Design Assurance Engineer Intern",
@@ -17939,7 +17971,7 @@
    "send_slot_utc": "2026-12-02T00:00Z"
   }
  ],
- "backfill_count": 22,
+ "backfill_count": 18,
  "backfill": [
   {
    "company": "Virtu",
@@ -18486,126 +18518,6 @@
    "due_half_hour_utc": "2026-12-02T01:00Z",
    "fast": false,
    "send_slot_utc": "2026-12-02T01:00Z"
-  },
-  {
-   "company": "Shield AI",
-   "title": "2027 Summer Intern - Hardware Test, Mechanical Engineering - 6426",
-   "location": "Seattle, WA, US",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://jobs.ashbyhq.com/shield/ae99a34d-b5cc-44de-88ce-2aebe6874d0b",
-   "posted_utc": "2026-10-13T21:22Z",
-   "posted_hours_ago": 1178.0,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-01T23:25Z",
-   "terms": [],
-   "source": [
-    "direct:ashby"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": true,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-01T23:30Z",
-   "due_hour_utc": "2026-12-02T00:00Z",
-   "due_half_hour_utc": "2026-12-01T23:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-01T23:30Z"
-  },
-  {
-   "company": "Shield AI",
-   "title": "2027 Summer Intern - Hardware Test, Software Engineering #6342",
-   "location": "Seattle, WA, US",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://jobs.ashbyhq.com/shield/35c4e10c-ec77-46dd-b587-e847c9618a29",
-   "posted_utc": "2026-11-06T17:47Z",
-   "posted_hours_ago": 605.6,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-01T23:25Z",
-   "terms": [],
-   "source": [
-    "direct:ashby"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": true,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-01T23:30Z",
-   "due_hour_utc": "2026-12-02T00:00Z",
-   "due_half_hour_utc": "2026-12-01T23:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-01T23:30Z"
-  },
-  {
-   "company": "Shield",
-   "title": "2027 Summer Intern - Hardware Test, Mechanical Engineering - 6426",
-   "location": "Seattle, WA, US",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jobs.ashbyhq.com/shield/ae99a34d-b5cc-44de-88ce-2aebe6874d0b",
-   "posted_utc": "2026-10-13T21:22Z",
-   "posted_hours_ago": 1178.0,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-01T23:25Z",
-   "terms": [],
-   "source": [
-    "direct:ashby"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-01T23:30Z",
-   "due_hour_utc": "2026-12-02T00:00Z",
-   "due_half_hour_utc": "2026-12-01T23:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-02T00:00Z"
-  },
-  {
-   "company": "Shield",
-   "title": "2027 Summer Intern - Hardware Test, Software Engineering #6342",
-   "location": "Seattle, WA, US",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jobs.ashbyhq.com/shield/35c4e10c-ec77-46dd-b587-e847c9618a29",
-   "posted_utc": "2026-11-06T17:47Z",
-   "posted_hours_ago": 605.6,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-01T23:25Z",
-   "terms": [],
-   "source": [
-    "direct:ashby"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-01T23:30Z",
-   "due_hour_utc": "2026-12-02T00:00Z",
-   "due_half_hour_utc": "2026-12-01T23:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-02T00:00Z"
   }
  ]
 }
