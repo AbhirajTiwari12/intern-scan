@@ -1,9 +1,39 @@
 {
- "generated_utc": "2026-12-04T23:40:57Z",
+ "generated_utc": "2026-12-04T23:51:20Z",
  "window_hours": 72,
  "rule": "Alert every row whose published_utc is after the last alert you sent (or, with no memory, in the 60 minutes before this run). published_utc is set once per posting, so a row never changes or comes back.",
- "count": 148,
+ "count": 147,
  "items": [
+  {
+   "company": "IBM",
+   "title": "Application Developer - STUDENT CONVERSION",
+   "location": "Bogota, CO",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=147411",
+   "posted_utc": "2026-12-04T12:00Z",
+   "posted_hours_ago": 11.8,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-04T23:46Z",
+   "terms": [],
+   "source": [
+    "direct:ibm"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-04T23:51Z",
+   "due_hour_utc": "2026-12-05T00:00Z",
+   "due_half_hour_utc": "2026-12-05T00:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-05T00:00Z"
+  },
   {
    "company": "Texas Instruments",
    "title": "Magnetics Systems Engineering Intern",
@@ -4414,66 +4444,6 @@
    "due_half_hour_utc": "2026-12-02T00:30Z",
    "fast": true,
    "send_slot_utc": "2026-12-02T00:30Z"
-  },
-  {
-   "company": "Dell",
-   "title": "Services Data Science Graduate Intern",
-   "location": "TX, United States",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/oracle-dell-technologies-301413?s=gh-awesome-ml-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-01T23:45Z",
-   "terms": [],
-   "source": [
-    "zapply-ml"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-01T23:50Z",
-   "due_hour_utc": "2026-12-02T00:00Z",
-   "due_half_hour_utc": "2026-12-02T00:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-02T00:00Z"
-  },
-  {
-   "company": "IBM",
-   "title": "Technology Lifecycle Services - Programmer (IBMi) Intern",
-   "location": "Heredia, CR",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=134965",
-   "posted_utc": "2026-12-01T12:00Z",
-   "posted_hours_ago": 11.8,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-01T23:45Z",
-   "terms": [],
-   "source": [
-    "direct:ibm"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-01T23:50Z",
-   "due_hour_utc": "2026-12-02T00:00Z",
-   "due_half_hour_utc": "2026-12-02T00:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-02T00:00Z"
   }
  ]
 }
