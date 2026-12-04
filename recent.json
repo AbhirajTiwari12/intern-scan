@@ -1,21 +1,20 @@
 {
- "generated_utc": "2026-12-04T10:44:27Z",
+ "generated_utc": "2026-12-04T10:54:38Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-04T10:39:21Z",
-  "elapsed_s": 305.7,
-  "new_count": 0,
-  "errors": 144,
+  "run_utc": "2026-12-04T10:49:34Z",
+  "elapsed_s": 304.3,
+  "new_count": 1,
+  "errors": 138,
   "blocked_families": [],
-  "skipped_out_of_time": 966,
+  "skipped_out_of_time": 972,
   "direct_boards_ok": 1758,
-  "direct_boards_errors": 144,
+  "direct_boards_errors": 138,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -324,7 +323,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -343,9 +342,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 76,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -694,7 +693,7 @@
    "company": "Qualcomm",
    "ats": "eightfold",
    "ok": true,
-   "postings": 60,
+   "postings": 61,
    "err": ""
   },
   {
@@ -739,8 +738,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 624,
+ "count": 622,
  "items": [
+  {
+   "company": "Qualcomm",
+   "title": "Edge AI Business Development Intern",
+   "location": "M\u00e9xico D.F., CDMX, MX",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": true,
+   "url": "https://qualcomm.eightfold.ai/careers/job/446722503728",
+   "posted_utc": "2026-12-04T00:00Z",
+   "posted_hours_ago": 10.8,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-04T10:49Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-04T10:54Z",
+   "due_hour_utc": "2026-12-04T11:00Z",
+   "due_half_hour_utc": "2026-12-04T11:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-04T11:00Z"
+  },
   {
    "company": "Cummins",
    "title": "Placement Student- Distribution Business Unit Finance, Darlington",
@@ -19543,96 +19572,6 @@
    "due_half_hour_utc": "2026-12-01T11:30Z",
    "fast": true,
    "send_slot_utc": "2026-12-01T11:30Z"
-  },
-  {
-   "company": "Eaton",
-   "title": "Manufacturing Engineer Intern - Oxygen",
-   "location": "Davenport, IA, US",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://eaton.eightfold.ai/careers/job/687240055622",
-   "posted_utc": "2026-11-30T14:28Z",
-   "posted_hours_ago": 20.3,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-01T10:48Z",
-   "terms": [],
-   "source": [
-    "direct:eightfold"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-01T10:52Z",
-   "due_hour_utc": "2026-12-01T11:00Z",
-   "due_half_hour_utc": "2026-12-01T11:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-01T11:00Z"
-  },
-  {
-   "company": "Caterpillar",
-   "title": "Engineering Intern",
-   "location": "Tianjin, Tianjin",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Tianjin-Tianjin/Engineering-Intern_R0000407240-1",
-   "posted_utc": "2026-12-01T04:48Z",
-   "posted_hours_ago": 6.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-01T10:48Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-01T10:52Z",
-   "due_hour_utc": "2026-12-01T11:00Z",
-   "due_half_hour_utc": "2026-12-01T11:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-01T11:00Z"
-  },
-  {
-   "company": "Exclusive Networks",
-   "title": "Data Quality & Business Data Analyst Intern",
-   "location": "Son",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://exclusivenetworks.wd103.myworkdayjobs.com/Exclusive-Networks-Career/job/Son/Data-Quality---Business-Data-Analyst-Intern_JR2841-1",
-   "posted_utc": "2026-12-01T04:48Z",
-   "posted_hours_ago": 6.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-01T10:48Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-01T10:52Z",
-   "due_hour_utc": "2026-12-01T11:00Z",
-   "due_half_hour_utc": "2026-12-01T11:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-01T11:00Z"
   }
  ],
  "backfill_count": 17,

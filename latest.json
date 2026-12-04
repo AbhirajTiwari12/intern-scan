@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-04T10:39:21Z",
- "elapsed_s": 305.7,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-04T10:49:34Z",
+ "elapsed_s": 304.3,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Qualcomm",
+   "title": "Edge AI Business Development Intern",
+   "location": "M\u00e9xico D.F., CDMX, MX",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": true,
+   "url": "https://qualcomm.eightfold.ai/careers/job/446722503728",
+   "posted_utc": "2026-12-04T00:00Z",
+   "posted_hours_ago": 10.8,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-04T10:49Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,7 +75,7 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40251,
+   "items": 40248,
    "errors": 15
   },
   "direct:ashby": {
@@ -71,8 +95,8 @@
   },
   "direct:workday": {
    "ok": 6,
-   "items": 401,
-   "errors": 101
+   "items": 604,
+   "errors": 95
   },
   "direct:google": {
    "ok": 1,
@@ -101,12 +125,12 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 483,
+   "items": 484,
    "errors": 0
   },
   "direct:rippling": {
    "ok": 62,
-   "items": 2027,
+   "items": 2026,
    "errors": 3
   },
   "direct:amazon": {
@@ -151,7 +175,7 @@
   },
   "direct:bamboohr": {
    "ok": 47,
-   "items": 836,
+   "items": 835,
    "errors": 0
   },
   "direct:recruitee": {
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 144,
+ "errors": 138,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 966,
+ "skipped_out_of_time": 972,
  "family_seconds": {
-  "workday": 1725,
-  "oracle": 134,
-  "lever": 74,
-  "icims": 70,
-  "ashby": 63,
-  "successfactors": 53,
-  "jibe": 53,
-  "greenhouse": 49,
-  "smartrecruiters": 28,
-  "bamboohr": 18,
-  "avature": 18,
+  "workday": 1699,
+  "oracle": 144,
+  "icims": 72,
+  "ashby": 65,
+  "successfactors": 65,
+  "greenhouse": 56,
+  "jibe": 55,
+  "lever": 34,
+  "smartrecruiters": 27,
+  "bamboohr": 22,
+  "avature": 17,
   "eightfold": 16,
   "workable": 14,
-  "rippling": 10,
-  "tiktok": 4,
-  "google": 4,
+  "rippling": 9,
+  "tiktok": 5,
+  "google": 3,
   "talentbrew": 2,
   "deshaw": 2,
-  "recruitee": 2,
+  "recruitee": 1,
   "amazon": 1,
   "ibm": 1,
-  "apple": 1
+  "apple": 0
  }
 }
