@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-04T07:40:32Z",
+ "generated_utc": "2026-12-04T07:50:42Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-04T07:35:28Z",
-  "elapsed_s": 303.4,
-  "new_count": 1,
-  "errors": 124,
+  "run_utc": "2026-12-04T07:45:39Z",
+  "elapsed_s": 302.9,
+  "new_count": 0,
+  "errors": 144,
   "blocked_families": [],
-  "skipped_out_of_time": 980,
-  "direct_boards_ok": 1764,
-  "direct_boards_errors": 124,
+  "skipped_out_of_time": 966,
+  "direct_boards_ok": 1758,
+  "direct_boards_errors": 144,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -484,7 +484,7 @@
    "company": "Mistral",
    "ats": "ashby",
    "ok": true,
-   "postings": 279,
+   "postings": 280,
    "err": ""
   },
   {
@@ -739,7 +739,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 641,
+ "count": 640,
  "items": [
   {
    "company": "Microchip",
@@ -20112,38 +20112,6 @@
    "due_hour_utc": "2026-12-01T08:00Z",
    "due_half_hour_utc": "2026-12-01T08:00Z",
    "fast": true,
-   "send_slot_utc": "2026-12-01T08:00Z"
-  },
-  {
-   "company": "Portland State University Foundation",
-   "title": "Data and Technology Assistant Intern",
-   "location": "Portland, OR",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://psuf.bamboohr.com/careers/46/",
-   "posted_utc": "2026-12-01T07:17Z",
-   "posted_hours_ago": 0.4,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-01T07:44Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-01T07:49Z",
-   "due_hour_utc": "2026-12-01T08:00Z",
-   "due_half_hour_utc": "2026-12-01T08:00Z",
-   "fast": false,
    "send_slot_utc": "2026-12-01T08:00Z"
   }
  ],
