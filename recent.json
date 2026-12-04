@@ -1,24 +1,26 @@
 {
- "generated_utc": "2026-12-04T03:45:37Z",
+ "generated_utc": "2026-12-04T03:55:55Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-04T03:40:32Z",
-  "elapsed_s": 304.2,
+  "run_utc": "2026-12-04T03:50:49Z",
+  "elapsed_s": 305.7,
   "new_count": 0,
-  "errors": 96,
+  "errors": 130,
   "blocked_families": [],
-  "skipped_out_of_time": 986,
-  "direct_boards_ok": 1786,
-  "direct_boards_errors": 96,
+  "skipped_out_of_time": 966,
+  "direct_boards_ok": 1772,
+  "direct_boards_errors": 130,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
    "Groq",
+   "NVIDIA",
    "xAI"
   ]
  },
@@ -96,9 +98,9 @@
   {
    "company": "NVIDIA",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 247,
-   "err": ""
+   "err": "myworkdayjobs.com\", \"site\": \"NVIDIAExternalCareerSite\", \"tenant\": \"nvidia\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Physical Intelligence",
@@ -118,7 +120,7 @@
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 760,
+   "postings": 761,
    "err": ""
   },
   {
@@ -341,9 +343,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 76,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -426,7 +428,7 @@
    "company": "Harvey",
    "ats": "ashby",
    "ok": true,
-   "postings": 372,
+   "postings": 370,
    "err": ""
   },
   {
