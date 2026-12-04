@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-04T05:27:54Z",
+ "generated_utc": "2026-12-04T05:38:00Z",
  "window_hours": 72,
  "rule": "Alert every row whose published_utc is after the last alert you sent (or, with no memory, in the 60 minutes before this run). published_utc is set once per posting, so a row never changes or comes back.",
- "count": 162,
+ "count": 160,
  "items": [
   {
    "company": "NVIDIA",
@@ -4838,66 +4838,6 @@
    "due_half_hour_utc": "2026-12-01T08:30Z",
    "fast": true,
    "send_slot_utc": "2026-12-01T08:30Z"
-  },
-  {
-   "company": "NVIDIA",
-   "title": "Business Operations Innovation Intern, Software and Services Operations \u2013 2027",
-   "location": "US, CA, Santa Clara",
-   "tier": "A",
-   "group": "top",
-   "crucial": true,
-   "group_label": "Top tier (B+ or above)",
-   "pursuing": true,
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Business-Operations-Innovation-Intern--Software-and-Services-Operations---2027_JR2029794",
-   "posted_utc": "2026-11-30T23:31Z",
-   "posted_hours_ago": 6.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-01T05:31Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-01T05:35Z",
-   "due_hour_utc": "2026-12-01T06:00Z",
-   "due_half_hour_utc": "2026-12-01T06:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-01T06:00Z"
-  },
-  {
-   "company": "NVIDIA",
-   "title": "Developer Relationship Management Intern, NVIDIA DRIVE Automotive \u2013 Summer 2027",
-   "location": "US, CA, Santa Clara",
-   "tier": "A",
-   "group": "top",
-   "crucial": true,
-   "group_label": "Top tier (B+ or above)",
-   "pursuing": true,
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Relationship-Management-Intern--NVIDIA-DRIVE-Automotive---Summer-2027_JR2029332",
-   "posted_utc": "2026-11-30T23:31Z",
-   "posted_hours_ago": 6.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-01T05:31Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-01T05:35Z",
-   "due_hour_utc": "2026-12-01T06:00Z",
-   "due_half_hour_utc": "2026-12-01T06:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-01T06:00Z"
   }
  ]
 }

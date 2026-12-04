@@ -1,21 +1,20 @@
 {
- "generated_utc": "2026-12-04T05:27:54Z",
+ "generated_utc": "2026-12-04T05:38:00Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-04T05:22:48Z",
-  "elapsed_s": 305.6,
+  "run_utc": "2026-12-04T05:32:57Z",
+  "elapsed_s": 303.0,
   "new_count": 0,
-  "errors": 135,
+  "errors": 118,
   "blocked_families": [],
-  "skipped_out_of_time": 971,
-  "direct_boards_ok": 1762,
-  "direct_boards_errors": 135,
+  "skipped_out_of_time": 983,
+  "direct_boards_ok": 1767,
+  "direct_boards_errors": 118,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -113,7 +112,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3324,
+   "postings": 3322,
    "err": ""
   },
   {
@@ -343,9 +342,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 76,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -540,7 +539,7 @@
    "company": "Point72",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 204,
+   "postings": 205,
    "err": ""
   },
   {
@@ -596,7 +595,7 @@
    "company": "Sierra",
    "ats": "ashby",
    "ok": true,
-   "postings": 200,
+   "postings": 201,
    "err": ""
   },
   {
@@ -694,7 +693,7 @@
    "company": "Qualcomm",
    "ats": "eightfold",
    "ok": true,
-   "postings": 61,
+   "postings": 60,
    "err": ""
   },
   {
@@ -739,7 +738,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 685,
+ "count": 683,
  "items": [
   {
    "company": "NVIDIA",
@@ -21401,66 +21400,6 @@
    "critical": false,
    "section": "1",
    "published_utc": "2026-12-01T05:46Z",
-   "due_hour_utc": "2026-12-01T06:00Z",
-   "due_half_hour_utc": "2026-12-01T06:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-01T06:00Z"
-  },
-  {
-   "company": "NVIDIA",
-   "title": "Business Operations Innovation Intern, Software and Services Operations \u2013 2027",
-   "location": "US, CA, Santa Clara",
-   "tier": "A",
-   "group": "top",
-   "crucial": true,
-   "group_label": "Top tier (B+ or above)",
-   "pursuing": true,
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Business-Operations-Innovation-Intern--Software-and-Services-Operations---2027_JR2029794",
-   "posted_utc": "2026-11-30T23:31Z",
-   "posted_hours_ago": 6.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-01T05:31Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-01T05:35Z",
-   "due_hour_utc": "2026-12-01T06:00Z",
-   "due_half_hour_utc": "2026-12-01T06:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-01T06:00Z"
-  },
-  {
-   "company": "NVIDIA",
-   "title": "Developer Relationship Management Intern, NVIDIA DRIVE Automotive \u2013 Summer 2027",
-   "location": "US, CA, Santa Clara",
-   "tier": "A",
-   "group": "top",
-   "crucial": true,
-   "group_label": "Top tier (B+ or above)",
-   "pursuing": true,
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Relationship-Management-Intern--NVIDIA-DRIVE-Automotive---Summer-2027_JR2029332",
-   "posted_utc": "2026-11-30T23:31Z",
-   "posted_hours_ago": 6.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-01T05:31Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-01T05:35Z",
    "due_hour_utc": "2026-12-01T06:00Z",
    "due_half_hour_utc": "2026-12-01T06:00Z",
    "fast": true,
