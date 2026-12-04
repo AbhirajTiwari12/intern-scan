@@ -1,71 +1,48 @@
 {
- "run_utc": "2026-12-04T20:01:34Z",
- "elapsed_s": 303.1,
- "new_count": 3,
+ "run_utc": "2026-12-04T20:11:46Z",
+ "elapsed_s": 303.3,
+ "new_count": 2,
  "new": [
   {
-   "company": "MITRE",
-   "title": "Systems Engineering Intern",
-   "location": "McLean, Virginia",
-   "tier": "C",
+   "company": "Texas Instruments",
+   "title": "Sales Engineering Intern (Austin, TX)",
+   "location": "Austin, TX, United States",
+   "tier": "B-",
    "group": "1",
    "crucial": false,
    "group_label": "Group 1 (B to C tier)",
    "pursuing": false,
-   "url": "https://zapply.jobs/l/d/phenom-mitre-R117634?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-04T20:01Z",
+   "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017588",
+   "posted_utc": "2026-12-04T12:00Z",
+   "posted_hours_ago": 8.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-04T20:11Z",
    "terms": [],
    "source": [
-    "zapply"
+    "direct:oracle"
    ],
    "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": true,
-   "dc_area": true
-  },
-  {
-   "company": "Gelber Group",
-   "title": "Infrastructure Internship (Part-Time School Year / 2027 Graduation)",
-   "location": "Chicago, IL",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://job-boards.greenhouse.io/gelbergroup/jobs/4734092006",
-   "posted_utc": "2026-12-04T19:58Z",
-   "posted_hours_ago": 0.0,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-04T20:01Z",
-   "terms": [],
-   "source": [
-    "direct:greenhouse"
-   ],
-   "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
    "dc_area": false
   },
   {
-   "company": "TRC Companies",
-   "title": "Engineering Intern",
-   "location": "Waltham, Massachusetts, USA; Lake Oswego, Oregon, USA; Oakland, California, USA; Pittsburgh, Pennsylvania, USA; Concord, California, USA",
+   "company": "USAFacts",
+   "title": "Graduate Research & Data Analyst Intern",
+   "location": "Bellevue, WA",
    "tier": "unrated",
-   "group": "4",
+   "group": "3",
    "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
+   "group_label": "Group 3 (smaller company)",
    "pursuing": false,
-   "url": "https://careers-trccompanies.icims.com/jobs/26932/login",
-   "posted_utc": "2026-09-22T19:57Z",
-   "posted_hours_ago": 1752.1,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-04T20:01Z",
+   "url": "https://job-boards.greenhouse.io/usafacts/jobs/4532708009",
+   "posted_utc": "2026-12-04T20:02Z",
+   "posted_hours_ago": 0.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-04T20:11Z",
    "terms": [],
    "source": [
-    "direct:jibe"
+    "direct:greenhouse"
    ],
    "eligibility": "ok",
    "eligibility_note": "",
@@ -121,12 +98,12 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40250,
+   "items": 40251,
    "errors": 15
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 16966,
+   "items": 16964,
    "errors": 15
   },
   "direct:apple": {
@@ -140,9 +117,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 5,
-   "items": 371,
-   "errors": 86
+   "ok": 15,
+   "items": 879,
+   "errors": 100
   },
   "direct:google": {
    "ok": 1,
@@ -156,13 +133,13 @@
   },
   "direct:jibe": {
    "ok": 80,
-   "items": 1692,
+   "items": 1693,
    "errors": 1
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7247,
-   "errors": 3
+   "ok": 135,
+   "items": 6628,
+   "errors": 7
   },
   "direct:workable": {
    "ok": 80,
@@ -170,9 +147,9 @@
    "errors": 4
   },
   "direct:eightfold": {
-   "ok": 9,
-   "items": 427,
-   "errors": 1
+   "ok": 10,
+   "items": 482,
+   "errors": 0
   },
   "direct:rippling": {
    "ok": 62,
@@ -186,7 +163,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4404,
+   "items": 4401,
    "errors": 0
   },
   "direct:avature": {
@@ -195,9 +172,9 @@
    "errors": 0
   },
   "direct:oracle": {
-   "ok": 103,
-   "items": 4385,
-   "errors": 0
+   "ok": 102,
+   "items": 4369,
+   "errors": 1
   },
   "direct:tiktok": {
    "ok": 1,
@@ -231,31 +208,31 @@
   }
  },
  "blocked_families": [],
- "errors": 132,
+ "errors": 150,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 982,
+ "skipped_out_of_time": 958,
  "family_seconds": {
-  "workday": 1626,
-  "lever": 186,
-  "oracle": 147,
-  "icims": 82,
-  "successfactors": 63,
-  "greenhouse": 52,
-  "jibe": 47,
-  "ashby": 45,
-  "smartrecruiters": 30,
-  "eightfold": 29,
-  "bamboohr": 23,
-  "avature": 18,
-  "workable": 15,
-  "rippling": 11,
-  "tiktok": 5,
-  "talentbrew": 3,
-  "google": 2,
-  "deshaw": 1,
-  "ibm": 1,
+  "workday": 1763,
+  "lever": 712,
+  "oracle": 146,
+  "greenhouse": 63,
+  "successfactors": 58,
+  "ashby": 51,
+  "icims": 42,
+  "jibe": 40,
+  "eightfold": 31,
+  "smartrecruiters": 24,
+  "bamboohr": 18,
+  "avature": 15,
+  "rippling": 13,
+  "workable": 11,
+  "tiktok": 4,
+  "google": 3,
+  "talentbrew": 2,
+  "ibm": 2,
   "amazon": 1,
+  "deshaw": 1,
   "recruitee": 1,
   "apple": 1
  }

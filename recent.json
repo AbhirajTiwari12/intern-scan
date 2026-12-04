@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-04T20:06:38Z",
+ "generated_utc": "2026-12-04T20:16:49Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-04T20:01:34Z",
-  "elapsed_s": 303.1,
-  "new_count": 3,
-  "errors": 132,
+  "run_utc": "2026-12-04T20:11:46Z",
+  "elapsed_s": 303.3,
+  "new_count": 2,
+  "errors": 150,
   "blocked_families": [],
-  "skipped_out_of_time": 982,
-  "direct_boards_ok": 1754,
-  "direct_boards_errors": 132,
+  "skipped_out_of_time": 958,
+  "direct_boards_ok": 1760,
+  "direct_boards_errors": 150,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -120,7 +120,7 @@
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 752,
+   "postings": 751,
    "err": ""
   },
   {
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -365,7 +365,7 @@
    "company": "Cohere",
    "ats": "ashby",
    "ok": true,
-   "postings": 113,
+   "postings": 114,
    "err": ""
   },
   {
@@ -575,7 +575,7 @@
    "company": "Roblox",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 256,
+   "postings": 257,
    "err": ""
   },
   {
@@ -589,7 +589,7 @@
    "company": "Scale AI",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 162,
+   "postings": 161,
    "err": ""
   },
   {
@@ -666,7 +666,7 @@
    "company": "Zipline",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 299,
+   "postings": 300,
    "err": ""
   },
   {
@@ -739,8 +739,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 588,
+ "count": 590,
  "items": [
+  {
+   "company": "Texas Instruments",
+   "title": "Sales Engineering Intern (Austin, TX)",
+   "location": "Austin, TX, United States",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017588",
+   "posted_utc": "2026-12-04T12:00Z",
+   "posted_hours_ago": 8.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-04T20:11Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-04T20:16Z",
+   "due_hour_utc": "2026-12-04T21:00Z",
+   "due_half_hour_utc": "2026-12-04T20:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-04T20:30Z"
+  },
+  {
+   "company": "USAFacts",
+   "title": "Graduate Research & Data Analyst Intern",
+   "location": "Bellevue, WA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/usafacts/jobs/4532708009",
+   "posted_utc": "2026-12-04T20:02Z",
+   "posted_hours_ago": 0.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-04T20:11Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-04T20:16Z",
+   "due_hour_utc": "2026-12-04T21:00Z",
+   "due_half_hour_utc": "2026-12-04T20:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-04T21:00Z"
+  },
   {
    "company": "MITRE",
    "title": "Systems Engineering Intern",
