@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-04T18:55:09Z",
+ "generated_utc": "2026-12-04T19:05:20Z",
  "window_hours": 72,
  "rule": "Alert every row whose published_utc is after the last alert you sent (or, with no memory, in the 60 minutes before this run). published_utc is set once per posting, so a row never changes or comes back.",
- "count": 162,
+ "count": 161,
  "items": [
   {
    "company": "Honeywell",
@@ -4862,36 +4862,6 @@
    "critical": true,
    "section": "critical",
    "published_utc": "2026-12-01T19:24Z",
-   "due_hour_utc": "2026-12-01T20:00Z",
-   "due_half_hour_utc": "2026-12-01T19:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-01T19:30Z"
-  },
-  {
-   "company": "ASML",
-   "title": "Internship-Firmware Engineer",
-   "location": "San Jose, CA, USA",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": true,
-   "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Firmware-Engineer_J-00357390",
-   "posted_utc": "2026-12-01T12:59Z",
-   "posted_hours_ago": 6.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-01T18:59Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-01T19:04Z",
    "due_hour_utc": "2026-12-01T20:00Z",
    "due_half_hour_utc": "2026-12-01T19:30Z",
    "fast": true,
