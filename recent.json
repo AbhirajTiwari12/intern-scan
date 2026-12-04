@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-04T15:20:39Z",
+ "generated_utc": "2026-12-04T15:30:48Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-04T15:15:36Z",
-  "elapsed_s": 303.4,
-  "new_count": 0,
-  "errors": 125,
+  "run_utc": "2026-12-04T15:25:43Z",
+  "elapsed_s": 304.8,
+  "new_count": 2,
+  "errors": 130,
   "blocked_families": [],
-  "skipped_out_of_time": 982,
-  "direct_boards_ok": 1761,
-  "direct_boards_errors": 125,
+  "skipped_out_of_time": 976,
+  "direct_boards_ok": 1762,
+  "direct_boards_errors": 130,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -21,7 +21,6 @@
    "Google DeepMind",
    "Groq",
    "NVIDIA",
-   "SpaceX",
    "xAI"
   ]
  },
@@ -113,15 +112,15 @@
   {
    "company": "SpaceX",
    "ats": "greenhouse",
-   "ok": false,
-   "postings": 3321,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"spacex\"}: TimeoutError The read operation timed out"
+   "ok": true,
+   "postings": 3363,
+   "err": ""
   },
   {
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 757,
+   "postings": 756,
    "err": ""
   },
   {
@@ -142,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2603,
+   "postings": 2602,
    "err": ""
   },
   {
@@ -325,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -401,7 +400,7 @@
    "company": "Figure",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 31,
+   "postings": 30,
    "err": ""
   },
   {
@@ -485,7 +484,7 @@
    "company": "Mistral",
    "ats": "ashby",
    "ok": true,
-   "postings": 284,
+   "postings": 285,
    "err": ""
   },
   {
@@ -740,8 +739,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 610,
+ "count": 609,
  "items": [
+  {
+   "company": "Bloomberg Industry Group",
+   "title": "Engineering Intern - News Automation",
+   "location": "Arlington, VA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-bloomberg-bloombergindustrygroup-externa-146017?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-04T15:25Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": true,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-04T15:30Z",
+   "due_hour_utc": "2026-12-04T16:00Z",
+   "due_half_hour_utc": "2026-12-04T15:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-04T16:00Z"
+  },
+  {
+   "company": "Elevance",
+   "title": "Engineering Graduate Intern - Summer 2027",
+   "location": "4 Locations",
+   "tier": "G4",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-elevancehealth-ant-JR209082?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-04T15:25Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-04T15:30Z",
+   "due_hour_utc": "2026-12-04T16:00Z",
+   "due_half_hour_utc": "2026-12-04T15:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-04T16:00Z"
+  },
   {
    "company": "Molina Healthcare",
    "title": "Healthcare Quality Analytics Internship (Massachusetts)  \u2013 Summer 2027 (Undergraduate)",
@@ -19114,98 +19173,6 @@
    "published_utc": "2026-12-01T15:39Z",
    "due_hour_utc": "2026-12-01T16:00Z",
    "due_half_hour_utc": "2026-12-01T16:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-01T16:00Z"
-  },
-  {
-   "company": "Eversource Energy",
-   "title": "2027 Summer Intern, IT Security - Artificial Intelligence",
-   "location": "Westwood, MA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/1Ny?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-01T15:24Z",
-   "terms": [],
-   "source": [
-    "vanshb03",
-    "zapply",
-    "zapply-ml"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-01T15:29Z",
-   "due_hour_utc": "2026-12-01T16:00Z",
-   "due_half_hour_utc": "2026-12-01T15:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-01T16:00Z"
-  },
-  {
-   "company": "Disney",
-   "title": "ABC News Production Internships, New York, Spring 2027",
-   "location": "New York, NY, USA",
-   "tier": "G4",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://disney.wd5.myworkdayjobs.com/disneycareerdc/job/New-York-NY-USA/ABC-News-Production-Internships--New-York--Spring-2027_10162621-1",
-   "posted_utc": "2026-12-01T09:24Z",
-   "posted_hours_ago": 6.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-01T15:24Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-01T15:29Z",
-   "due_hour_utc": "2026-12-01T16:00Z",
-   "due_half_hour_utc": "2026-12-01T15:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-01T16:00Z"
-  },
-  {
-   "company": "Unum",
-   "title": "STD Benefits Specialist Trainee",
-   "location": "Chattanooga, Tennessee, USA",
-   "tier": "G4",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://unum.wd1.myworkdayjobs.com/External/job/Chattanooga-Tennessee-USA/STD-Benefits-Specialist-Trainee_836585-1",
-   "posted_utc": "2026-12-01T09:24Z",
-   "posted_hours_ago": 6.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-01T15:24Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-01T15:29Z",
-   "due_hour_utc": "2026-12-01T16:00Z",
-   "due_half_hour_utc": "2026-12-01T15:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-01T16:00Z"
   }

@@ -1,8 +1,55 @@
 {
- "run_utc": "2026-12-04T15:15:36Z",
- "elapsed_s": 303.4,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-04T15:25:43Z",
+ "elapsed_s": 304.8,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "Bloomberg Industry Group",
+   "title": "Engineering Intern - News Automation",
+   "location": "Arlington, VA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-bloomberg-bloombergindustrygroup-externa-146017?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-04T15:25Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": true
+  },
+  {
+   "company": "Elevance",
+   "title": "Engineering Graduate Intern - Summer 2027",
+   "location": "4 Locations",
+   "tier": "G4",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-elevancehealth-ant-JR209082?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-04T15:25Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -50,13 +97,13 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 503,
-   "items": 36913,
-   "errors": 16
+   "ok": 504,
+   "items": 40277,
+   "errors": 15
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 17002,
+   "items": 17005,
    "errors": 15
   },
   "direct:apple": {
@@ -70,9 +117,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 13,
-   "items": 746,
-   "errors": 78
+   "ok": 15,
+   "items": 1026,
+   "errors": 82
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +137,9 @@
    "errors": 1
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 6993,
-   "errors": 3
+   "ok": 136,
+   "items": 6991,
+   "errors": 6
   },
   "direct:workable": {
    "ok": 80,
@@ -106,7 +153,7 @@
   },
   "direct:rippling": {
    "ok": 62,
-   "items": 2038,
+   "items": 2039,
    "errors": 3
   },
   "direct:amazon": {
@@ -126,12 +173,12 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4383,
+   "items": 4384,
    "errors": 0
   },
   "direct:tiktok": {
    "ok": 1,
-   "items": 300,
+   "items": 309,
    "errors": 0
   },
   "direct:talentbrew": {
@@ -140,9 +187,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1142,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +208,32 @@
   }
  },
  "blocked_families": [],
- "errors": 125,
+ "errors": 130,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 982,
+ "skipped_out_of_time": 976,
  "family_seconds": {
-  "workday": 1731,
-  "lever": 162,
-  "oracle": 136,
-  "successfactors": 100,
-  "icims": 73,
-  "greenhouse": 61,
-  "jibe": 48,
-  "ashby": 42,
-  "smartrecruiters": 31,
-  "eightfold": 29,
-  "bamboohr": 20,
+  "workday": 1810,
+  "lever": 280,
+  "oracle": 149,
+  "icims": 77,
+  "ashby": 70,
+  "successfactors": 69,
+  "greenhouse": 62,
+  "jibe": 49,
+  "eightfold": 30,
+  "smartrecruiters": 30,
+  "bamboohr": 24,
   "avature": 19,
-  "tiktok": 16,
-  "workable": 15,
-  "rippling": 8,
-  "google": 3,
+  "workable": 14,
+  "rippling": 12,
+  "tiktok": 6,
+  "google": 4,
+  "deshaw": 2,
+  "amazon": 1,
   "ibm": 1,
-  "deshaw": 1,
   "recruitee": 1,
   "talentbrew": 1,
-  "amazon": 1,
-  "apple": 0
+  "apple": 1
  }
 }
