@@ -1,21 +1,20 @@
 {
- "generated_utc": "2026-12-04T10:23:56Z",
+ "generated_utc": "2026-12-04T10:34:08Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-04T10:18:50Z",
+  "run_utc": "2026-12-04T10:29:03Z",
   "elapsed_s": 305.6,
-  "new_count": 0,
-  "errors": 141,
+  "new_count": 1,
+  "errors": 133,
   "blocked_families": [],
-  "skipped_out_of_time": 967,
-  "direct_boards_ok": 1760,
-  "direct_boards_errors": 141,
+  "skipped_out_of_time": 973,
+  "direct_boards_ok": 1762,
+  "direct_boards_errors": 133,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -113,7 +112,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3322,
+   "postings": 3321,
    "err": ""
   },
   {
@@ -141,7 +140,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2599,
+   "postings": 2600,
    "err": ""
   },
   {
@@ -343,9 +342,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 76,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -741,6 +740,36 @@
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
  "count": 627,
  "items": [
+  {
+   "company": "Cummins",
+   "title": "Placement Student- Distribution Business Unit Finance, Darlington",
+   "location": "Darlington, County Durham, United Kingdom",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2437836",
+   "posted_utc": "2026-12-04T12:00Z",
+   "posted_hours_ago": -1.5,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-04T10:29Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": true,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-04T10:34Z",
+   "due_hour_utc": "2026-12-04T11:00Z",
+   "due_half_hour_utc": "2026-12-04T11:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-04T11:00Z"
+  },
   {
    "company": "Nike",
    "title": "NIKE, Inc. AI & Machine Learning, Innovation Graduate Internship",
@@ -19689,36 +19718,6 @@
    "critical": false,
    "section": "3",
    "published_utc": "2026-12-01T10:42Z",
-   "due_hour_utc": "2026-12-01T11:00Z",
-   "due_half_hour_utc": "2026-12-01T11:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-01T11:00Z"
-  },
-  {
-   "company": "Accenture",
-   "title": "BI Internship Program (She/He/They)",
-   "location": "",
-   "tier": "C-",
-   "group": "2",
-   "crucial": false,
-   "group_label": "Group 2 (C- tier)",
-   "pursuing": false,
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/BI-Internship-Program--She-He-They-_R00376342",
-   "posted_utc": "2026-12-01T04:27Z",
-   "posted_hours_ago": 6.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-01T10:27Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "2",
-   "published_utc": "2026-12-01T10:32Z",
    "due_hour_utc": "2026-12-01T11:00Z",
    "due_half_hour_utc": "2026-12-01T11:00Z",
    "fast": false,
