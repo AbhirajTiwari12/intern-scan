@@ -1,78 +1,8 @@
 {
- "run_utc": "2026-12-04T17:08:01Z",
- "elapsed_s": 304.2,
- "new_count": 3,
- "new": [
-  {
-   "company": "Leidos",
-   "title": "Naval Architecture and Marine Engineering Intern",
-   "location": "Chesapeake, VA",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-leidos-external-R-00194266?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-04T17:08Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": true,
-   "dc_area": true
-  },
-  {
-   "company": "Leidos",
-   "title": "Power Generation Intern",
-   "location": "Wilmington, NC",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-leidos-external-R-00198355?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-04T17:08Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": true,
-   "dc_area": false
-  },
-  {
-   "company": "Leidos",
-   "title": "Gas Utilities Intern",
-   "location": "Denver, CO",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-leidos-external-R-00198340?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-04T17:08Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": true,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-04T17:18:12Z",
+ "elapsed_s": 304.6,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -121,7 +51,7 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40262,
+   "items": 40260,
    "errors": 15
   },
   "direct:ashby": {
@@ -140,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 5,
-   "items": 501,
-   "errors": 96
+   "ok": 3,
+   "items": 274,
+   "errors": 89
   },
   "direct:google": {
    "ok": 1,
@@ -151,7 +81,7 @@
   },
   "direct:icims": {
    "ok": 167,
-   "items": 1171,
+   "items": 1174,
    "errors": 2
   },
   "direct:jibe": {
@@ -160,9 +90,9 @@
    "errors": 1
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 6995,
-   "errors": 3
+   "ok": 138,
+   "items": 7123,
+   "errors": 4
   },
   "direct:workable": {
    "ok": 80,
@@ -176,7 +106,7 @@
   },
   "direct:rippling": {
    "ok": 62,
-   "items": 2041,
+   "items": 2042,
    "errors": 3
   },
   "direct:amazon": {
@@ -196,7 +126,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4385,
+   "items": 4384,
    "errors": 0
   },
   "direct:tiktok": {
@@ -231,31 +161,31 @@
   }
  },
  "blocked_families": [],
- "errors": 140,
+ "errors": 134,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 972,
+ "skipped_out_of_time": 981,
  "family_seconds": {
-  "workday": 1715,
-  "lever": 264,
-  "oracle": 127,
-  "icims": 51,
+  "workday": 1711,
+  "lever": 257,
+  "oracle": 119,
+  "successfactors": 81,
   "greenhouse": 47,
-  "ashby": 44,
-  "successfactors": 35,
-  "jibe": 30,
-  "smartrecruiters": 24,
-  "eightfold": 24,
-  "bamboohr": 15,
-  "avature": 14,
-  "rippling": 14,
+  "eightfold": 42,
+  "ashby": 37,
+  "icims": 30,
+  "jibe": 29,
+  "smartrecruiters": 22,
+  "bamboohr": 17,
+  "avature": 13,
+  "rippling": 13,
   "workable": 8,
   "tiktok": 4,
   "google": 3,
-  "talentbrew": 1,
   "deshaw": 1,
   "ibm": 1,
   "amazon": 1,
+  "talentbrew": 1,
   "recruitee": 1,
   "apple": 1
  }
