@@ -1,8 +1,103 @@
 {
- "run_utc": "2026-12-04T17:18:12Z",
- "elapsed_s": 304.6,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-04T17:28:25Z",
+ "elapsed_s": 304.7,
+ "new_count": 4,
+ "new": [
+  {
+   "company": "GM",
+   "title": "2027 Summer Intern - AI Acceleration Engineering",
+   "location": "Warren, Michigan, United States...",
+   "tier": "C+",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": true,
+   "url": "https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202625048?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-04T17:28Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "JLL",
+   "title": "Data Analytics Summer 2027 Internship - Atlanta, GA",
+   "location": "Atlanta, GA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-jll-jllcareers-REQ549413?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-04T17:28Z",
+   "terms": [],
+   "source": [
+    "zapply",
+    "zapply-ml"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Baxter International",
+   "title": "Associate Data Scientist Co-op",
+   "location": "Skaneateles, NY",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-baxter-baxter-JR-207560?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-04T17:28Z",
+   "terms": [],
+   "source": [
+    "zapply",
+    "zapply-ml"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Howmet Aerospace",
+   "title": "Product Engineer Co-Op",
+   "location": "LaPorte, IN, United States",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120875",
+   "posted_utc": "2026-12-04T12:00Z",
+   "posted_hours_ago": 5.5,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-04T17:28Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -21,7 +116,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 349,
+   "items": 356,
    "errors": 0
   },
   "swejoblists": {
@@ -51,12 +146,12 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40260,
+   "items": 40263,
    "errors": 15
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 16973,
+   "items": 16968,
    "errors": 15
   },
   "direct:apple": {
@@ -70,9 +165,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 3,
-   "items": 274,
-   "errors": 89
+   "ok": 5,
+   "items": 431,
+   "errors": 93
   },
   "direct:google": {
    "ok": 1,
@@ -91,18 +186,18 @@
   },
   "direct:lever": {
    "ok": 138,
-   "items": 7123,
+   "items": 7157,
    "errors": 4
   },
   "direct:workable": {
    "ok": 80,
-   "items": 323,
+   "items": 324,
    "errors": 4
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 483,
-   "errors": 0
+   "ok": 9,
+   "items": 428,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 62,
@@ -126,7 +221,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4384,
+   "items": 4383,
    "errors": 0
   },
   "direct:tiktok": {
@@ -161,31 +256,31 @@
   }
  },
  "blocked_families": [],
- "errors": 134,
+ "errors": 139,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 981,
+ "skipped_out_of_time": 975,
  "family_seconds": {
-  "workday": 1711,
-  "lever": 257,
-  "oracle": 119,
-  "successfactors": 81,
-  "greenhouse": 47,
-  "eightfold": 42,
-  "ashby": 37,
-  "icims": 30,
-  "jibe": 29,
-  "smartrecruiters": 22,
-  "bamboohr": 17,
-  "avature": 13,
+  "workday": 1703,
+  "lever": 408,
+  "oracle": 140,
+  "successfactors": 79,
+  "greenhouse": 69,
+  "ashby": 63,
+  "eightfold": 45,
+  "icims": 41,
+  "jibe": 39,
+  "smartrecruiters": 25,
+  "bamboohr": 18,
+  "avature": 17,
   "rippling": 13,
-  "workable": 8,
-  "tiktok": 4,
+  "workable": 13,
+  "tiktok": 6,
   "google": 3,
-  "deshaw": 1,
-  "ibm": 1,
+  "talentbrew": 2,
+  "ibm": 2,
+  "deshaw": 2,
   "amazon": 1,
-  "talentbrew": 1,
   "recruitee": 1,
   "apple": 1
  }
