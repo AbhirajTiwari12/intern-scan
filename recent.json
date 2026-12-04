@@ -1,21 +1,20 @@
 {
- "generated_utc": "2026-12-04T15:00:11Z",
+ "generated_utc": "2026-12-04T15:10:16Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-04T14:55:06Z",
-  "elapsed_s": 304.7,
-  "new_count": 3,
-  "errors": 127,
+  "run_utc": "2026-12-04T15:05:11Z",
+  "elapsed_s": 304.3,
+  "new_count": 1,
+  "errors": 124,
   "blocked_families": [],
-  "skipped_out_of_time": 983,
-  "direct_boards_ok": 1758,
-  "direct_boards_errors": 127,
+  "skipped_out_of_time": 977,
+  "direct_boards_ok": 1767,
+  "direct_boards_errors": 124,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -57,7 +56,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 886,
+   "postings": 884,
    "err": ""
   },
   {
@@ -92,7 +91,7 @@
    "company": "Jump Trading",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 82,
+   "postings": 83,
    "err": ""
   },
   {
@@ -141,7 +140,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2602,
+   "postings": 2603,
    "err": ""
   },
   {
@@ -218,7 +217,7 @@
    "company": "Jump",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 82,
+   "postings": 83,
    "err": ""
   },
   {
@@ -324,7 +323,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -343,9 +342,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 76,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -739,8 +738,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 611,
+ "count": 612,
  "items": [
+  {
+   "company": "Molina Healthcare",
+   "title": "Healthcare Quality Analytics Internship (Massachusetts)  \u2013 Summer 2027 (Undergraduate)",
+   "location": "United States",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040154",
+   "posted_utc": "2026-12-04T12:00Z",
+   "posted_hours_ago": 3.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-04T15:05Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-04T15:10Z",
+   "due_hour_utc": "2026-12-04T16:00Z",
+   "due_half_hour_utc": "2026-12-04T15:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-04T16:00Z"
+  },
   {
    "company": "ASML",
    "title": "Internship - Electronics Development",
