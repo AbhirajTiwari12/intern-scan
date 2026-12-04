@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-04T18:14:19Z",
+ "generated_utc": "2026-12-04T18:24:29Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-04T18:09:14Z",
-  "elapsed_s": 304.4,
-  "new_count": 7,
-  "errors": 150,
+  "run_utc": "2026-12-04T18:19:26Z",
+  "elapsed_s": 303.1,
+  "new_count": 2,
+  "errors": 116,
   "blocked_families": [],
-  "skipped_out_of_time": 966,
-  "direct_boards_ok": 1752,
-  "direct_boards_errors": 150,
+  "skipped_out_of_time": 987,
+  "direct_boards_ok": 1765,
+  "direct_boards_errors": 116,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -29,7 +29,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 655,
+   "postings": 656,
    "err": ""
   },
   {
@@ -78,7 +78,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 858,
+   "postings": 845,
    "err": ""
   },
   {
@@ -295,7 +295,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 189,
+   "postings": 188,
    "err": ""
   },
   {
@@ -414,7 +414,7 @@
    "company": "Glean",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 116,
+   "postings": 117,
    "err": ""
   },
   {
@@ -596,7 +596,7 @@
    "company": "Sierra",
    "ats": "ashby",
    "ok": true,
-   "postings": 202,
+   "postings": 203,
    "err": ""
   },
   {
@@ -739,8 +739,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 603,
+ "count": 604,
  "items": [
+  {
+   "company": "Honeywell",
+   "title": "Full Stack Data Engineer (Masters Coop)",
+   "location": "Atlanta, GA, United States",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159301",
+   "posted_utc": "2026-12-04T12:00Z",
+   "posted_hours_ago": 6.3,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-04T18:19Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-04T18:24Z",
+   "due_hour_utc": "2026-12-04T19:00Z",
+   "due_half_hour_utc": "2026-12-04T18:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-04T18:30Z"
+  },
+  {
+   "company": "Schneider Electric",
+   "title": "Industrialization Process Automation & IT Intern (Tijuana, B.C.)",
+   "location": "Tijuana, Baja California Norte, Mexico",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://careers-se.icims.com/jobs/152007/login",
+   "posted_utc": "2026-12-04T12:00Z",
+   "posted_hours_ago": 6.3,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-04T18:19Z",
+   "terms": [],
+   "source": [
+    "direct:jibe"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-04T18:24Z",
+   "due_hour_utc": "2026-12-04T19:00Z",
+   "due_half_hour_utc": "2026-12-04T18:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-04T19:00Z"
+  },
   {
    "company": "ASML",
    "title": "Internship- Repair & Reuse Database",
@@ -18957,36 +19017,6 @@
    "published_utc": "2026-12-01T18:33Z",
    "due_hour_utc": "2026-12-01T19:00Z",
    "due_half_hour_utc": "2026-12-01T19:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-01T19:00Z"
-  },
-  {
-   "company": "Haskell",
-   "title": "Summer 2027 AE Resource Development Intern",
-   "location": "Jacksonville, Florida, United States",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://careers-haskell.icims.com/jobs/7417/login",
-   "posted_utc": "2026-12-01T18:12Z",
-   "posted_hours_ago": 0.1,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-01T18:18Z",
-   "terms": [],
-   "source": [
-    "direct:jibe"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-01T18:23Z",
-   "due_hour_utc": "2026-12-01T19:00Z",
-   "due_half_hour_utc": "2026-12-01T18:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-01T19:00Z"
   }
