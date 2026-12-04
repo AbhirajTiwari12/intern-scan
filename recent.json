@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-04T16:11:41Z",
+ "generated_utc": "2026-12-04T16:21:58Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-04T16:06:37Z",
-  "elapsed_s": 304.1,
-  "new_count": 1,
-  "errors": 133,
+  "run_utc": "2026-12-04T16:16:53Z",
+  "elapsed_s": 305.7,
+  "new_count": 0,
+  "errors": 140,
   "blocked_families": [],
-  "skipped_out_of_time": 976,
-  "direct_boards_ok": 1759,
-  "direct_boards_errors": 133,
+  "skipped_out_of_time": 970,
+  "direct_boards_ok": 1758,
+  "direct_boards_errors": 140,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -50,7 +50,7 @@
    "company": "Jane Street",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 222,
+   "postings": 223,
    "err": ""
   },
   {
@@ -176,7 +176,7 @@
    "company": "DRW",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 149,
+   "postings": 148,
    "err": ""
   },
   {
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -456,7 +456,7 @@
    "company": "Intrinsic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 17,
+   "postings": 18,
    "err": ""
   },
   {
@@ -739,7 +739,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 608,
+ "count": 605,
  "items": [
   {
    "company": "ASML",
@@ -19045,100 +19045,6 @@
    "critical": false,
    "section": "3",
    "published_utc": "2026-12-01T16:30Z",
-   "due_hour_utc": "2026-12-01T17:00Z",
-   "due_half_hour_utc": "2026-12-01T16:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-01T17:00Z"
-  },
-  {
-   "company": "KLA",
-   "title": "Research Scientist Intern",
-   "location": "Milpitas, CA",
-   "tier": "B-",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Research-Scientist-Intern_2643516",
-   "posted_utc": "2026-12-01T10:15Z",
-   "posted_hours_ago": 6.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-01T16:15Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-01T16:20Z",
-   "due_hour_utc": "2026-12-01T17:00Z",
-   "due_half_hour_utc": "2026-12-01T16:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-01T16:30Z"
-  },
-  {
-   "company": "Verizon",
-   "title": "Marketing Technology Engineering Intern",
-   "location": "Basking Ridge, Bernards, NJ",
-   "tier": "C+",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Verizon-Consumer-Group--Marketing-Technology-Engineering-Summer-2027-Internship_R-1104284",
-   "posted_utc": "2026-12-01T00:00Z",
-   "posted_hours_ago": 16.3,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-01T16:15Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-01T16:20Z",
-   "due_hour_utc": "2026-12-01T17:00Z",
-   "due_half_hour_utc": "2026-12-01T16:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-01T17:00Z"
-  },
-  {
-   "company": "Tokio Marine North America Services",
-   "title": "Information Technology Intern",
-   "location": "Bala Cynwyd, PA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://tmnas.wd5.myworkdayjobs.com/externalcareerstmnas/job/Bala-Cynwyd-PA/Information-Technology-Internship--Summer--Full-Time---Hybrid--Bala-Cynwyd--PA_10001209",
-   "posted_utc": "2026-12-01T00:00Z",
-   "posted_hours_ago": 16.3,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-01T16:15Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-01T16:20Z",
    "due_hour_utc": "2026-12-01T17:00Z",
    "due_half_hour_utc": "2026-12-01T16:30Z",
    "fast": false,
