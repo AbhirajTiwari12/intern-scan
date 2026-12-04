@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-04T22:19:19Z",
+ "generated_utc": "2026-12-04T22:29:42Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-04T22:14:16Z",
-  "elapsed_s": 303.1,
-  "new_count": 5,
-  "errors": 137,
+  "run_utc": "2026-12-04T22:24:39Z",
+  "elapsed_s": 303.4,
+  "new_count": 0,
+  "errors": 135,
   "blocked_families": [],
-  "skipped_out_of_time": 977,
-  "direct_boards_ok": 1754,
-  "direct_boards_errors": 137,
+  "skipped_out_of_time": 973,
+  "direct_boards_ok": 1760,
+  "direct_boards_errors": 135,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -29,7 +29,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 659,
+   "postings": 662,
    "err": ""
   },
   {
@@ -78,7 +78,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 848,
+   "postings": 849,
    "err": ""
   },
   {
@@ -113,7 +113,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3372,
+   "postings": 3375,
    "err": ""
   },
   {
@@ -246,7 +246,7 @@
    "company": "Ramp",
    "ats": "ashby",
    "ok": true,
-   "postings": 178,
+   "postings": 179,
    "err": ""
   },
   {
@@ -739,7 +739,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 573,
+ "count": 570,
  "items": [
   {
    "company": "Rivian",
@@ -18001,96 +18001,6 @@
    "published_utc": "2026-12-01T22:39Z",
    "due_hour_utc": "2026-12-01T23:00Z",
    "due_half_hour_utc": "2026-12-01T23:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-01T23:00Z"
-  },
-  {
-   "company": "Micron",
-   "title": "Intern - ID1 ATE PH PROCESS",
-   "location": "Boise, ID - Main Site",
-   "tier": "C+",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---ID1-ATE-PH-PROCESS_JR117487",
-   "posted_utc": "2026-12-01T16:23Z",
-   "posted_hours_ago": 6.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-01T22:23Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-01T22:29Z",
-   "due_hour_utc": "2026-12-01T23:00Z",
-   "due_half_hour_utc": "2026-12-01T22:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-01T22:30Z"
-  },
-  {
-   "company": "Emerson",
-   "title": "Engineering Co-op",
-   "location": "Louisville, KY, United States",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26012734",
-   "posted_utc": "2026-12-01T12:00Z",
-   "posted_hours_ago": 10.4,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-01T22:23Z",
-   "terms": [],
-   "source": [
-    "direct:oracle"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-01T22:29Z",
-   "due_hour_utc": "2026-12-01T23:00Z",
-   "due_half_hour_utc": "2026-12-01T22:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-01T23:00Z"
-  },
-  {
-   "company": "SAIC",
-   "title": "Mechanical Engineer Intern",
-   "location": "Middletown, RI, United States",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619605",
-   "posted_utc": "2026-12-01T12:00Z",
-   "posted_hours_ago": 10.4,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-01T22:23Z",
-   "terms": [],
-   "source": [
-    "direct:oracle"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": true,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-01T22:29Z",
-   "due_hour_utc": "2026-12-01T23:00Z",
-   "due_half_hour_utc": "2026-12-01T22:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-01T23:00Z"
   }
