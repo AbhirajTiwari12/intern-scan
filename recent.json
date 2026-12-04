@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-04T23:00:12Z",
+ "generated_utc": "2026-12-04T23:10:20Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-04T22:55:07Z",
-  "elapsed_s": 304.7,
+  "run_utc": "2026-12-04T23:05:17Z",
+  "elapsed_s": 303.1,
   "new_count": 0,
-  "errors": 144,
+  "errors": 137,
   "blocked_families": [],
-  "skipped_out_of_time": 965,
-  "direct_boards_ok": 1759,
-  "direct_boards_errors": 144,
+  "skipped_out_of_time": 975,
+  "direct_boards_ok": 1756,
+  "direct_boards_errors": 137,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -57,7 +57,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 882,
+   "postings": 883,
    "err": ""
   },
   {
@@ -113,7 +113,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3374,
+   "postings": 3373,
    "err": ""
   },
   {
@@ -148,7 +148,7 @@
    "company": "Applied Intuition",
    "ats": "ashby",
    "ok": true,
-   "postings": 322,
+   "postings": 321,
    "err": ""
   },
   {
@@ -288,14 +288,14 @@
    "company": "Agility Robotics",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 66,
+   "postings": 65,
    "err": ""
   },
   {
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 190,
+   "postings": 191,
    "err": ""
   },
   {
@@ -428,7 +428,7 @@
    "company": "Harvey",
    "ats": "ashby",
    "ok": true,
-   "postings": 366,
+   "postings": 367,
    "err": ""
   },
   {
@@ -739,7 +739,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 568,
+ "count": 567,
  "items": [
   {
    "company": "NCR Voyix",
@@ -17907,38 +17907,6 @@
    "published_utc": "2026-12-01T23:40Z",
    "due_hour_utc": "2026-12-02T00:00Z",
    "due_half_hour_utc": "2026-12-02T00:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-02T00:00Z"
-  },
-  {
-   "company": "Lnw",
-   "title": "Intern Software Engineering",
-   "location": "Las Vegas, NV",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://lnw.wd5.myworkdayjobs.com/lightwonderexternalcareers/job/Las-Vegas-NV/Intern-Software-Engineering_R322982",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-01T23:04Z",
-   "terms": [
-    "Not specified"
-   ],
-   "source": [
-    "applyguy"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-01T23:10Z",
-   "due_hour_utc": "2026-12-02T00:00Z",
-   "due_half_hour_utc": "2026-12-01T23:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-02T00:00Z"
   }
