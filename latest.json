@@ -1,27 +1,73 @@
 {
- "run_utc": "2026-12-04T19:51:19Z",
- "elapsed_s": 305.6,
- "new_count": 1,
+ "run_utc": "2026-12-04T20:01:34Z",
+ "elapsed_s": 303.1,
+ "new_count": 3,
  "new": [
   {
-   "company": "Arkansas Blue Cross",
-   "title": "Enterprise System Team Developer Intern",
-   "location": "Little Rock, AR",
+   "company": "MITRE",
+   "title": "Systems Engineering Intern",
+   "location": "McLean, Virginia",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/phenom-mitre-R117634?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-04T20:01Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": true
+  },
+  {
+   "company": "Gelber Group",
+   "title": "Infrastructure Internship (Part-Time School Year / 2027 Graduation)",
+   "location": "Chicago, IL",
    "tier": "unrated",
    "group": "3",
    "crucial": false,
    "group_label": "Group 3 (smaller company)",
    "pursuing": false,
-   "url": "https://go.vansh.nyc/1Sm?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-04T19:51Z",
+   "url": "https://job-boards.greenhouse.io/gelbergroup/jobs/4734092006",
+   "posted_utc": "2026-12-04T19:58Z",
+   "posted_hours_ago": 0.0,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-04T20:01Z",
    "terms": [],
    "source": [
-    "vanshb03"
+    "direct:greenhouse"
    ],
-   "eligibility": "unknown",
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "TRC Companies",
+   "title": "Engineering Intern",
+   "location": "Waltham, Massachusetts, USA; Lake Oswego, Oregon, USA; Oakland, California, USA; Pittsburgh, Pennsylvania, USA; Concord, California, USA",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://careers-trccompanies.icims.com/jobs/26932/login",
+   "posted_utc": "2026-09-22T19:57Z",
+   "posted_hours_ago": 1752.1,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-04T20:01Z",
+   "terms": [],
+   "source": [
+    "direct:jibe"
+   ],
+   "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
    "dc_area": false
@@ -75,12 +121,12 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40245,
+   "items": 40250,
    "errors": 15
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 16962,
+   "items": 16966,
    "errors": 15
   },
   "direct:apple": {
@@ -94,9 +140,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 6,
-   "items": 417,
-   "errors": 97
+   "ok": 5,
+   "items": 371,
+   "errors": 86
   },
   "direct:google": {
    "ok": 1,
@@ -105,7 +151,7 @@
   },
   "direct:icims": {
    "ok": 167,
-   "items": 1172,
+   "items": 1170,
    "errors": 2
   },
   "direct:jibe": {
@@ -114,9 +160,9 @@
    "errors": 1
   },
   "direct:lever": {
-   "ok": 140,
-   "items": 7250,
-   "errors": 2
+   "ok": 139,
+   "items": 7247,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 80,
@@ -140,7 +186,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4406,
+   "items": 4404,
    "errors": 0
   },
   "direct:avature": {
@@ -165,7 +211,7 @@
   },
   "direct:successfactors": {
    "ok": 58,
-   "items": 1146,
+   "items": 1145,
    "errors": 2
   },
   "direct:ibm": {
@@ -185,31 +231,31 @@
   }
  },
  "blocked_families": [],
- "errors": 142,
+ "errors": 132,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 970,
+ "skipped_out_of_time": 982,
  "family_seconds": {
-  "workday": 1713,
-  "lever": 249,
-  "oracle": 136,
-  "ashby": 57,
-  "greenhouse": 56,
-  "successfactors": 52,
-  "eightfold": 39,
-  "icims": 38,
-  "jibe": 34,
-  "smartrecruiters": 23,
-  "avature": 16,
-  "bamboohr": 15,
-  "rippling": 12,
-  "workable": 11,
-  "tiktok": 4,
-  "google": 4,
-  "deshaw": 2,
-  "talentbrew": 2,
-  "ibm": 2,
-  "amazon": 2,
+  "workday": 1626,
+  "lever": 186,
+  "oracle": 147,
+  "icims": 82,
+  "successfactors": 63,
+  "greenhouse": 52,
+  "jibe": 47,
+  "ashby": 45,
+  "smartrecruiters": 30,
+  "eightfold": 29,
+  "bamboohr": 23,
+  "avature": 18,
+  "workable": 15,
+  "rippling": 11,
+  "tiktok": 5,
+  "talentbrew": 3,
+  "google": 2,
+  "deshaw": 1,
+  "ibm": 1,
+  "amazon": 1,
   "recruitee": 1,
   "apple": 1
  }
