@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-04T09:32:53Z",
+ "generated_utc": "2026-12-04T09:43:03Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-04T09:27:48Z",
-  "elapsed_s": 304.6,
-  "new_count": 0,
-  "errors": 125,
+  "run_utc": "2026-12-04T09:37:59Z",
+  "elapsed_s": 303.3,
+  "new_count": 1,
+  "errors": 137,
   "blocked_families": [],
-  "skipped_out_of_time": 977,
-  "direct_boards_ok": 1766,
-  "direct_boards_errors": 125,
+  "skipped_out_of_time": 975,
+  "direct_boards_ok": 1756,
+  "direct_boards_errors": 137,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -29,7 +29,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 648,
+   "postings": 649,
    "err": ""
   },
   {
@@ -295,7 +295,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 189,
+   "postings": 191,
    "err": ""
   },
   {
@@ -309,7 +309,7 @@
    "company": "AMD",
    "ats": "jibe",
    "ok": true,
-   "postings": 13,
+   "postings": 12,
    "err": ""
   },
   {
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -741,6 +741,36 @@
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
  "count": 630,
  "items": [
+  {
+   "company": "Nike",
+   "title": "NIKE, Inc. AI & Machine Learning, Innovation Graduate Internship",
+   "location": "Beaverton, Oregon",
+   "tier": "G4",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-nike-nke-R-94412?s=gh-awesome-ml-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-04T09:37Z",
+   "terms": [],
+   "source": [
+    "zapply-ml"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-04T09:43Z",
+   "due_hour_utc": "2026-12-04T10:00Z",
+   "due_half_hour_utc": "2026-12-04T10:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-04T10:00Z"
+  },
   {
    "company": "Synopsys",
    "title": "Software Engineering Intern - Year in Industry",
@@ -19783,36 +19813,6 @@
    "due_half_hour_utc": "2026-12-01T10:30Z",
    "fast": true,
    "send_slot_utc": "2026-12-01T10:30Z"
-  },
-  {
-   "company": "Eaton",
-   "title": "Product Design Engineer Intern - Air to Air Refueling",
-   "location": "Davenport, IA, US",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://eaton.eightfold.ai/careers/job/687240044729",
-   "posted_utc": "2026-11-30T14:32Z",
-   "posted_hours_ago": 19.1,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-01T09:36Z",
-   "terms": [],
-   "source": [
-    "direct:eightfold"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-01T09:41Z",
-   "due_hour_utc": "2026-12-01T10:00Z",
-   "due_half_hour_utc": "2026-12-01T10:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-01T10:00Z"
   }
  ],
  "backfill_count": 17,

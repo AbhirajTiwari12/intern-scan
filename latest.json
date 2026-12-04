@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-04T09:27:48Z",
- "elapsed_s": 304.6,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-04T09:37:59Z",
+ "elapsed_s": 303.3,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Nike",
+   "title": "NIKE, Inc. AI & Machine Learning, Innovation Graduate Internship",
+   "location": "Beaverton, Oregon",
+   "tier": "G4",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-nike-nke-R-94412?s=gh-awesome-ml-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-04T09:37Z",
+   "terms": [],
+   "source": [
+    "zapply-ml"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,7 +75,7 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40241,
+   "items": 40244,
    "errors": 15
   },
   "direct:ashby": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 14,
-   "items": 1016,
-   "errors": 82
+   "ok": 5,
+   "items": 393,
+   "errors": 93
   },
   "direct:google": {
    "ok": 1,
@@ -86,7 +110,7 @@
   },
   "direct:jibe": {
    "ok": 80,
-   "items": 1698,
+   "items": 1697,
    "errors": 1
   },
   "direct:lever": {
@@ -116,12 +140,12 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4405,
+   "items": 4404,
    "errors": 0
   },
   "direct:avature": {
    "ok": 4,
-   "items": 74,
+   "items": 75,
    "errors": 0
   },
   "direct:oracle": {
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1143,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,29 +185,29 @@
   }
  },
  "blocked_families": [],
- "errors": 125,
+ "errors": 137,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 977,
+ "skipped_out_of_time": 975,
  "family_seconds": {
-  "workday": 1726,
-  "lever": 223,
-  "oracle": 139,
-  "successfactors": 52,
-  "greenhouse": 47,
-  "ashby": 43,
-  "jibe": 36,
-  "eightfold": 32,
-  "icims": 31,
-  "smartrecruiters": 24,
-  "bamboohr": 15,
-  "rippling": 15,
-  "avature": 14,
-  "workable": 8,
+  "workday": 1705,
+  "lever": 162,
+  "oracle": 127,
+  "greenhouse": 65,
+  "successfactors": 61,
+  "ashby": 50,
+  "icims": 40,
+  "jibe": 40,
+  "eightfold": 29,
+  "smartrecruiters": 26,
+  "bamboohr": 17,
+  "avature": 16,
+  "rippling": 11,
+  "workable": 11,
   "tiktok": 4,
   "google": 3,
   "talentbrew": 2,
-  "deshaw": 1,
+  "deshaw": 2,
   "ibm": 1,
   "recruitee": 1,
   "amazon": 1,
