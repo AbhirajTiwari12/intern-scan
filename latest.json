@@ -1,27 +1,102 @@
 {
- "run_utc": "2026-12-04T02:29:01Z",
- "elapsed_s": 303.5,
- "new_count": 1,
+ "run_utc": "2026-12-04T02:39:14Z",
+ "elapsed_s": 305.6,
+ "new_count": 4,
  "new": [
   {
-   "company": "KLA",
-   "title": "Internship: Uncertainty Quantification and Risk Analysis for CFD Models",
-   "location": "Ann Arbor, MI",
-   "tier": "B-",
+   "company": "Tesla",
+   "title": "Software Engineer Intern - Robotaxi",
+   "location": "Austin, TX",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": true,
+   "url": "https://www.tesla.com/careers/search/job/291830",
+   "posted_utc": "2026-12-04T02:26Z",
+   "posted_hours_ago": 0.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-04T02:39Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "HPE",
+   "title": "HPE Labs Research Associate Intern",
+   "location": "Milpitas, California, United...",
+   "tier": "C",
    "group": "1",
    "crucial": false,
    "group_label": "Group 1 (B to C tier)",
    "pursuing": false,
-   "url": "https://kla.wd1.myworkdayjobs.com/AnnArbor/job/Ann-Arbor-MI/Internship--Uncertainty-Quantification-and-Risk-Analysis-for-CFD-Models_2642806-3",
-   "posted_utc": "2026-12-03T20:29Z",
-   "posted_hours_ago": 6.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-04T02:29Z",
+   "url": "https://zapply.jobs/l/d/workday-hpe-jobsathpe-1219930?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-04T02:39Z",
    "terms": [],
    "source": [
-    "direct:workday"
+    "zapply"
    ],
-   "eligibility": "ok",
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Sunday Robotics",
+   "title": "Robotics Systems Engineer Intern",
+   "location": "Redwood City, CA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.ashbyhq.com/sunday/438e399c-2976-4897-b796-1f1daba2be50/application?embed=true",
+   "posted_utc": "2026-12-04T00:00Z",
+   "posted_hours_ago": 2.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-04T02:39Z",
+   "terms": [
+    "Spring 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "CHIRP Robotics",
+   "title": "Hardware Intern - Electrical - Embedded Systems",
+   "location": "Torrance, CA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.lever.co/chirprobotics/28bb278a-a1f9-4a90-899c-d46c13feff09/apply",
+   "posted_utc": "2026-12-04T02:23Z",
+   "posted_hours_ago": 0.3,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-04T02:39Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
    "dc_area": false
@@ -30,7 +105,7 @@
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 17849,
+   "items": 17855,
    "errors": 0
   },
   "zapply": {
@@ -75,12 +150,12 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40262,
+   "items": 40261,
    "errors": 15
   },
   "direct:ashby": {
    "ok": 390,
-   "items": 16997,
+   "items": 17001,
    "errors": 14
   },
   "direct:apple": {
@@ -94,9 +169,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 28,
-   "items": 1506,
-   "errors": 60
+   "ok": 7,
+   "items": 482,
+   "errors": 93
   },
   "direct:google": {
    "ok": 1,
@@ -149,9 +224,9 @@
    "errors": 0
   },
   "direct:oracle": {
-   "ok": 103,
-   "items": 4387,
-   "errors": 0
+   "ok": 102,
+   "items": 4337,
+   "errors": 1
   },
   "direct:tiktok": {
    "ok": 1,
@@ -185,32 +260,32 @@
   }
  },
  "blocked_families": [],
- "errors": 102,
+ "errors": 136,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 985,
+ "skipped_out_of_time": 973,
  "family_seconds": {
-  "workday": 1759,
-  "lever": 272,
-  "oracle": 144,
-  "greenhouse": 73,
-  "ashby": 58,
-  "icims": 43,
-  "successfactors": 43,
+  "workday": 1784,
+  "oracle": 154,
+  "lever": 96,
+  "greenhouse": 78,
+  "ashby": 65,
+  "successfactors": 55,
+  "icims": 51,
   "jibe": 40,
-  "eightfold": 39,
-  "smartrecruiters": 27,
-  "bamboohr": 22,
+  "eightfold": 36,
+  "smartrecruiters": 25,
+  "bamboohr": 17,
   "avature": 16,
-  "rippling": 14,
-  "workable": 13,
-  "tiktok": 7,
-  "google": 3,
+  "rippling": 12,
+  "workable": 11,
+  "tiktok": 6,
+  "google": 4,
   "deshaw": 2,
-  "ibm": 1,
+  "talentbrew": 1,
   "amazon": 1,
   "recruitee": 1,
-  "talentbrew": 1,
+  "ibm": 1,
   "apple": 1
  }
 }
