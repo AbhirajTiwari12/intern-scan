@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-04T19:46:12Z",
+ "generated_utc": "2026-12-04T19:56:25Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-04T19:41:06Z",
+  "run_utc": "2026-12-04T19:51:19Z",
   "elapsed_s": 305.6,
   "new_count": 1,
-  "errors": 143,
+  "errors": 142,
   "blocked_families": [],
-  "skipped_out_of_time": 968,
-  "direct_boards_ok": 1757,
-  "direct_boards_errors": 143,
+  "skipped_out_of_time": 970,
+  "direct_boards_ok": 1756,
+  "direct_boards_errors": 142,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -113,14 +113,14 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3371,
+   "postings": 3372,
    "err": ""
   },
   {
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 751,
+   "postings": 752,
    "err": ""
   },
   {
@@ -148,7 +148,7 @@
    "company": "Applied Intuition",
    "ats": "ashby",
    "ok": true,
-   "postings": 324,
+   "postings": 323,
    "err": ""
   },
   {
@@ -162,7 +162,7 @@
    "company": "Cognition",
    "ats": "ashby",
    "ok": true,
-   "postings": 126,
+   "postings": 127,
    "err": ""
   },
   {
@@ -288,7 +288,7 @@
    "company": "Agility Robotics",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 66,
+   "postings": 67,
    "err": ""
   },
   {
@@ -316,7 +316,7 @@
    "company": "Apptronik",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 87,
+   "postings": 86,
    "err": ""
   },
   {
@@ -400,7 +400,7 @@
    "company": "Figure",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 30,
+   "postings": 29,
    "err": ""
   },
   {
@@ -428,7 +428,7 @@
    "company": "Harvey",
    "ats": "ashby",
    "ok": true,
-   "postings": 370,
+   "postings": 366,
    "err": ""
   },
   {
@@ -568,7 +568,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 733,
+   "postings": 731,
    "err": ""
   },
   {
@@ -666,7 +666,7 @@
    "company": "Zipline",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 298,
+   "postings": 299,
    "err": ""
   },
   {
@@ -741,6 +741,36 @@
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
  "count": 590,
  "items": [
+  {
+   "company": "Arkansas Blue Cross",
+   "title": "Enterprise System Team Developer Intern",
+   "location": "Little Rock, AR",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/1Sm?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-04T19:51Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-04T19:56Z",
+   "due_hour_utc": "2026-12-04T20:00Z",
+   "due_half_hour_utc": "2026-12-04T20:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-04T20:00Z"
+  },
   {
    "company": "Bloom Energy",
    "title": "Electrical Engineering Intern, Inverters",
@@ -18568,36 +18598,6 @@
    "due_half_hour_utc": "2026-12-01T20:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-01T21:00Z"
-  },
-  {
-   "company": "Sherwin-Williams",
-   "title": "R&D GSC Architectural Paint Lab Internship- Brecksville, OH",
-   "location": "Brecksville, OH, United States",
-   "tier": "G4",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2627563",
-   "posted_utc": "2026-12-01T12:00Z",
-   "posted_hours_ago": 7.8,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-01T19:50Z",
-   "terms": [],
-   "source": [
-    "direct:oracle"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-01T19:55Z",
-   "due_hour_utc": "2026-12-01T20:00Z",
-   "due_half_hour_utc": "2026-12-01T20:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-01T20:00Z"
   }
  ],
  "backfill_count": 20,
