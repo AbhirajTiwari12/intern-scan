@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-04T14:24:16Z",
- "elapsed_s": 305.7,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-04T14:34:31Z",
+ "elapsed_s": 304.3,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Honeywell",
+   "title": "High School Intern (AZ) - Engineering (US Persons)",
+   "location": "Phoenix, AZ, United States",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/121350",
+   "posted_utc": "2026-12-04T12:00Z",
+   "posted_hours_ago": 2.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-04T14:34Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,12 +75,12 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40230,
+   "items": 40228,
    "errors": 15
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 16995,
+   "items": 16998,
    "errors": 15
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 14,
-   "items": 826,
-   "errors": 74
+   "ok": 13,
+   "items": 664,
+   "errors": 81
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +114,9 @@
    "errors": 1
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7070,
-   "errors": 3
+   "ok": 140,
+   "items": 7248,
+   "errors": 2
   },
   "direct:workable": {
    "ok": 80,
@@ -116,7 +140,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4406,
+   "items": 4405,
    "errors": 0
   },
   "direct:avature": {
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1142,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 119,
+ "errors": 124,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 985,
+ "skipped_out_of_time": 979,
  "family_seconds": {
-  "workday": 1718,
-  "lever": 403,
-  "oracle": 122,
-  "ashby": 50,
-  "greenhouse": 47,
-  "successfactors": 46,
-  "icims": 38,
-  "eightfold": 33,
-  "jibe": 30,
-  "smartrecruiters": 26,
-  "avature": 15,
-  "bamboohr": 14,
-  "rippling": 12,
-  "workable": 9,
-  "google": 4,
+  "workday": 1704,
+  "oracle": 137,
+  "lever": 115,
+  "successfactors": 74,
+  "icims": 71,
+  "ashby": 62,
+  "greenhouse": 56,
+  "jibe": 54,
+  "smartrecruiters": 28,
+  "bamboohr": 24,
+  "eightfold": 19,
+  "avature": 19,
+  "workable": 13,
+  "rippling": 9,
   "tiktok": 4,
-  "deshaw": 1,
+  "google": 3,
+  "recruitee": 2,
+  "deshaw": 2,
   "ibm": 1,
-  "talentbrew": 1,
-  "recruitee": 1,
   "amazon": 1,
+  "talentbrew": 1,
   "apple": 1
  }
 }
