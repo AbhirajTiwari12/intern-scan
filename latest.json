@@ -1,73 +1,27 @@
 {
- "run_utc": "2026-12-04T15:56:28Z",
- "elapsed_s": 303.6,
- "new_count": 3,
+ "run_utc": "2026-12-04T16:06:37Z",
+ "elapsed_s": 304.1,
+ "new_count": 1,
  "new": [
   {
-   "company": "Northrop Grumman",
-   "title": "2027 Test Engineer Intern - Rolling Meadows IL",
-   "location": "United States-Illinois-Rolling...",
-   "tier": "C",
+   "company": "ASML",
+   "title": "Internship- Applications Engineer",
+   "location": "Dallas, TX, USA",
+   "tier": "B",
    "group": "1",
-   "crucial": false,
+   "crucial": true,
    "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10262872?s=gh-internships-2027",
+   "pursuing": true,
+   "url": "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00359627?s=gh-internships-2027",
    "posted_utc": null,
    "posted_hours_ago": null,
    "posted_precision": "none",
-   "first_seen_utc": "2026-12-04T15:56Z",
+   "first_seen_utc": "2026-12-04T16:06Z",
    "terms": [],
    "source": [
     "zapply"
    ],
    "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": true,
-   "dc_area": false
-  },
-  {
-   "company": "IEM",
-   "title": "Manufacturing Engineer Co-Op (Spring 2027)",
-   "location": "Jacksonville, Florida, United States",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://job-boards.greenhouse.io/industrialelectricmanufacturing/jobs/4411786009",
-   "posted_utc": "2026-10-21T23:27Z",
-   "posted_hours_ago": 1048.5,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-04T15:56Z",
-   "terms": [],
-   "source": [
-    "direct:greenhouse"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "AbbVie",
-   "title": "2027 mRNA Process Development Intern",
-   "location": "North Chicago, IL, us",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017248506",
-   "posted_utc": "2026-12-04T15:54Z",
-   "posted_hours_ago": 0.0,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-04T15:56Z",
-   "terms": [],
-   "source": [
-    "direct:smartrecruiters"
-   ],
-   "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
    "dc_area": false
@@ -76,7 +30,7 @@
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 17856,
+   "items": 17859,
    "errors": 0
   },
   "zapply": {
@@ -121,12 +75,12 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40266,
+   "items": 40267,
    "errors": 15
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 17003,
+   "items": 17002,
    "errors": 15
   },
   "direct:apple": {
@@ -140,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 6,
-   "items": 397,
-   "errors": 95
+   "ok": 10,
+   "items": 656,
+   "errors": 87
   },
   "direct:google": {
    "ok": 1,
@@ -161,18 +115,18 @@
   },
   "direct:lever": {
    "ok": 139,
-   "items": 7249,
+   "items": 7174,
    "errors": 3
   },
   "direct:workable": {
-   "ok": 0,
-   "items": 0,
-   "errors": 84
+   "ok": 80,
+   "items": 322,
+   "errors": 4
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 483,
-   "errors": 0
+   "ok": 9,
+   "items": 428,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 62,
@@ -186,7 +140,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4407,
+   "items": 4406,
    "errors": 0
   },
   "direct:avature": {
@@ -195,9 +149,9 @@
    "errors": 0
   },
   "direct:oracle": {
-   "ok": 102,
-   "items": 4333,
-   "errors": 1
+   "ok": 103,
+   "items": 4383,
+   "errors": 0
   },
   "direct:tiktok": {
    "ok": 1,
@@ -231,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 221,
+ "errors": 133,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 972,
+ "skipped_out_of_time": 976,
  "family_seconds": {
-  "workable": 5050,
-  "workday": 1719,
-  "oracle": 159,
-  "lever": 110,
-  "successfactors": 75,
-  "icims": 65,
-  "jibe": 52,
-  "ashby": 51,
-  "greenhouse": 44,
-  "smartrecruiters": 28,
-  "bamboohr": 20,
-  "avature": 18,
-  "eightfold": 13,
-  "rippling": 8,
-  "talentbrew": 5,
+  "workday": 1686,
+  "lever": 279,
+  "oracle": 131,
+  "successfactors": 64,
+  "greenhouse": 48,
+  "eightfold": 45,
+  "ashby": 40,
+  "jibe": 33,
+  "icims": 33,
+  "smartrecruiters": 24,
+  "bamboohr": 15,
+  "avature": 15,
+  "rippling": 13,
+  "workable": 8,
   "tiktok": 4,
   "google": 3,
-  "deshaw": 1,
-  "recruitee": 1,
-  "ibm": 1,
+  "deshaw": 2,
+  "talentbrew": 2,
   "amazon": 1,
+  "ibm": 1,
+  "recruitee": 1,
   "apple": 1
  }
 }
