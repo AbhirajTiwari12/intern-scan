@@ -1,29 +1,75 @@
 {
- "run_utc": "2026-12-04T14:44:49Z",
- "elapsed_s": 303.5,
- "new_count": 1,
+ "run_utc": "2026-12-04T14:55:06Z",
+ "elapsed_s": 304.7,
+ "new_count": 3,
  "new": [
   {
-   "company": "RTX",
-   "title": "Supplier Account Manager Co-Op (Spring/Summer 2027)",
-   "location": "CT-WINDSOR LOCKS-B2",
-   "tier": "C",
+   "company": "ASML",
+   "title": "Internship - Electronics Development",
+   "location": "Wilton, CT, USA",
+   "tier": "B",
    "group": "1",
-   "crucial": false,
+   "crucial": true,
    "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01880833?s=gh-internships-2027",
+   "pursuing": true,
+   "url": "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00356209?s=gh-internships-2027",
    "posted_utc": null,
    "posted_hours_ago": null,
    "posted_precision": "none",
-   "first_seen_utc": "2026-12-04T14:44Z",
+   "first_seen_utc": "2026-12-04T14:55Z",
    "terms": [],
    "source": [
     "zapply"
    ],
    "eligibility": "unknown",
    "eligibility_note": "",
-   "citizen_heavy_company": true,
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Synopsys",
+   "title": "Technical Writer Intern",
+   "location": "",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://synopsys.avature.net/careers/JobDetail/Technical-Writer-Intern-19350/19350",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-04T14:55Z",
+   "terms": [],
+   "source": [
+    "direct:avature"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Clean Harbors",
+   "title": "Chemical Engineer Intern - Summer 2027",
+   "location": "East Chicago, IN, United States",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/166915",
+   "posted_utc": "2026-12-04T12:00Z",
+   "posted_hours_ago": 2.9,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-04T14:55Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
    "dc_area": false
   }
  ],
@@ -45,7 +91,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 351,
+   "items": 350,
    "errors": 0
   },
   "swejoblists": {
@@ -75,12 +121,12 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40239,
+   "items": 40234,
    "errors": 15
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 17001,
+   "items": 17003,
    "errors": 15
   },
   "direct:apple": {
@@ -94,9 +140,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 18,
-   "items": 1162,
-   "errors": 78
+   "ok": 10,
+   "items": 734,
+   "errors": 80
   },
   "direct:google": {
    "ok": 1,
@@ -105,7 +151,7 @@
   },
   "direct:icims": {
    "ok": 167,
-   "items": 1168,
+   "items": 1167,
    "errors": 2
   },
   "direct:jibe": {
@@ -114,9 +160,9 @@
    "errors": 1
   },
   "direct:lever": {
-   "ok": 140,
-   "items": 7247,
-   "errors": 2
+   "ok": 137,
+   "items": 7090,
+   "errors": 5
   },
   "direct:workable": {
    "ok": 80,
@@ -140,7 +186,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4405,
+   "items": 4406,
    "errors": 0
   },
   "direct:avature": {
@@ -150,7 +196,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4382,
+   "items": 4384,
    "errors": 0
   },
   "direct:tiktok": {
@@ -175,7 +221,7 @@
   },
   "direct:bamboohr": {
    "ok": 47,
-   "items": 833,
+   "items": 835,
    "errors": 0
   },
   "direct:recruitee": {
@@ -185,32 +231,32 @@
   }
  },
  "blocked_families": [],
- "errors": 122,
+ "errors": 127,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 977,
+ "skipped_out_of_time": 983,
  "family_seconds": {
-  "workday": 1655,
-  "oracle": 124,
-  "lever": 120,
-  "successfactors": 63,
-  "eightfold": 40,
-  "ashby": 34,
-  "greenhouse": 30,
-  "smartrecruiters": 23,
-  "icims": 21,
-  "jibe": 19,
+  "workday": 1695,
+  "lever": 364,
+  "oracle": 136,
+  "successfactors": 74,
+  "ashby": 51,
+  "greenhouse": 50,
+  "eightfold": 44,
+  "icims": 42,
+  "jibe": 28,
+  "smartrecruiters": 24,
+  "bamboohr": 16,
   "avature": 14,
   "rippling": 13,
-  "bamboohr": 13,
-  "workable": 7,
-  "tiktok": 3,
+  "workable": 9,
+  "tiktok": 5,
   "google": 3,
-  "ibm": 1,
+  "deshaw": 2,
   "talentbrew": 1,
-  "deshaw": 1,
+  "ibm": 1,
   "recruitee": 1,
   "amazon": 1,
-  "apple": 0
+  "apple": 1
  }
 }
