@@ -1,32 +1,8 @@
 {
- "run_utc": "2026-12-04T13:43:21Z",
- "elapsed_s": 304.3,
- "new_count": 1,
- "new": [
-  {
-   "company": "Nasdaq",
-   "title": "Intern Global Job Template - Technical - Europe & Australia - External Posting",
-   "location": "Australia; Belgium; Czechia; Denmark; Estonia; Finland; France; Georgia; Germany; Iceland; Ireland; Italy; Latvia; Lithuania; Netherlands; Norway; Poland; Portu",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://job-boards.greenhouse.io/nasdaq/jobs/4513607009",
-   "posted_utc": "2026-11-18T21:00Z",
-   "posted_hours_ago": 376.7,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-04T13:43Z",
-   "terms": [],
-   "source": [
-    "direct:greenhouse"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-04T13:53:37Z",
+ "elapsed_s": 305.7,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -75,12 +51,12 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40260,
+   "items": 40235,
    "errors": 15
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 16995,
+   "items": 16998,
    "errors": 15
   },
   "direct:apple": {
@@ -94,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 6,
-   "items": 532,
-   "errors": 96
+   "ok": 7,
+   "items": 560,
+   "errors": 93
   },
   "direct:google": {
    "ok": 1,
@@ -105,7 +81,7 @@
   },
   "direct:icims": {
    "ok": 167,
-   "items": 1171,
+   "items": 1169,
    "errors": 2
   },
   "direct:jibe": {
@@ -120,13 +96,13 @@
   },
   "direct:workable": {
    "ok": 80,
-   "items": 324,
+   "items": 323,
    "errors": 4
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 483,
-   "errors": 0
+   "ok": 9,
+   "items": 428,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 62,
@@ -145,7 +121,7 @@
   },
   "direct:avature": {
    "ok": 4,
-   "items": 74,
+   "items": 75,
    "errors": 0
   },
   "direct:oracle": {
@@ -164,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1142,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -185,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 140,
+ "errors": 137,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 971,
+ "skipped_out_of_time": 973,
  "family_seconds": {
-  "workday": 1722,
+  "workday": 1732,
   "oracle": 144,
-  "lever": 77,
+  "lever": 109,
+  "ashby": 77,
   "icims": 75,
-  "ashby": 65,
-  "successfactors": 64,
-  "greenhouse": 55,
-  "jibe": 46,
+  "greenhouse": 58,
+  "successfactors": 55,
+  "jibe": 48,
+  "eightfold": 32,
   "smartrecruiters": 31,
-  "bamboohr": 24,
-  "avature": 18,
-  "eightfold": 17,
+  "bamboohr": 22,
+  "avature": 19,
   "workable": 14,
-  "rippling": 11,
+  "rippling": 12,
   "tiktok": 5,
-  "google": 3,
+  "google": 4,
   "deshaw": 2,
-  "recruitee": 2,
   "amazon": 2,
-  "talentbrew": 1,
+  "recruitee": 2,
   "ibm": 1,
+  "talentbrew": 1,
   "apple": 1
  }
 }
