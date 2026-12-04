@@ -1,19 +1,20 @@
 {
- "generated_utc": "2026-12-04T16:52:46Z",
+ "generated_utc": "2026-12-04T17:02:56Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-04T16:47:43Z",
-  "elapsed_s": 303.4,
-  "new_count": 0,
-  "errors": 140,
+  "run_utc": "2026-12-04T16:57:52Z",
+  "elapsed_s": 304.2,
+  "new_count": 1,
+  "errors": 136,
   "blocked_families": [],
-  "skipped_out_of_time": 969,
-  "direct_boards_ok": 1759,
-  "direct_boards_errors": 140,
+  "skipped_out_of_time": 972,
+  "direct_boards_ok": 1760,
+  "direct_boards_errors": 136,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
+   "Anduril",
    "Arm",
    "Boston Dynamics",
    "Cursor",
@@ -120,7 +121,7 @@
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 749,
+   "postings": 750,
    "err": ""
   },
   {
@@ -140,9 +141,9 @@
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 2602,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"andurilindustries\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Applied Intuition",
@@ -246,7 +247,7 @@
    "company": "Ramp",
    "ats": "ashby",
    "ok": true,
-   "postings": 179,
+   "postings": 178,
    "err": ""
   },
   {
@@ -386,7 +387,7 @@
    "company": "Discord",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 32,
+   "postings": 31,
    "err": ""
   },
   {
@@ -428,7 +429,7 @@
    "company": "Harvey",
    "ats": "ashby",
    "ok": true,
-   "postings": 372,
+   "postings": 370,
    "err": ""
   },
   {
@@ -582,7 +583,7 @@
    "company": "Saronic",
    "ats": "ashby",
    "ok": true,
-   "postings": 325,
+   "postings": 326,
    "err": ""
   },
   {
@@ -739,7 +740,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 603,
+ "count": 601,
  "items": [
   {
    "company": "Trane",
@@ -18927,70 +18928,40 @@
    "due_half_hour_utc": "2026-12-01T17:30Z",
    "fast": true,
    "send_slot_utc": "2026-12-01T17:30Z"
-  },
+  }
+ ],
+ "backfill_count": 19,
+ "backfill": [
   {
-   "company": "Genworth",
-   "title": "Software Engineering Intern",
-   "location": "Raleigh, NC",
+   "company": "Nanopath",
+   "title": "Diagnostics R&D Engineering Co-op (Jan '27 Start)",
+   "location": "Cambridge, MA",
    "tier": "unrated",
    "group": "3",
    "crucial": false,
    "group_label": "Group 3 (smaller company)",
    "pursuing": false,
-   "url": "https://go.vansh.nyc/1NF?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-01T16:56Z",
+   "url": "https://nanopath.com/careers?gh_jid=4605529005",
+   "posted_utc": "2025-09-04T20:28Z",
+   "posted_hours_ago": 10940.5,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-04T16:57Z",
    "terms": [],
    "source": [
-    "vanshb03"
+    "direct:greenhouse"
    ],
-   "eligibility": "unknown",
+   "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
    "dc_area": false,
    "critical": false,
    "section": "3",
-   "published_utc": "2026-12-01T17:01Z",
-   "due_hour_utc": "2026-12-01T18:00Z",
-   "due_half_hour_utc": "2026-12-01T17:30Z",
+   "published_utc": "2026-12-04T17:02Z",
+   "due_hour_utc": "2026-12-04T18:00Z",
+   "due_half_hour_utc": "2026-12-04T17:30Z",
    "fast": false,
-   "send_slot_utc": "2026-12-01T18:00Z"
+   "send_slot_utc": "2026-12-04T18:00Z"
   },
-  {
-   "company": "NOV",
-   "title": "Engineering Intern (Oil & Gas Industry)",
-   "location": "Midland, TX, United States",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/45917",
-   "posted_utc": "2026-12-01T12:00Z",
-   "posted_hours_ago": 4.9,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-01T16:56Z",
-   "terms": [],
-   "source": [
-    "direct:oracle"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-01T17:01Z",
-   "due_hour_utc": "2026-12-01T18:00Z",
-   "due_half_hour_utc": "2026-12-01T17:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-01T18:00Z"
-  }
- ],
- "backfill_count": 18,
- "backfill": [
   {
    "company": "IEM",
    "title": "Manufacturing Engineer Co-Op (Spring 2027)",
