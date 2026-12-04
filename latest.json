@@ -1,107 +1,8 @@
 {
- "run_utc": "2026-12-04T02:39:14Z",
- "elapsed_s": 305.6,
- "new_count": 4,
- "new": [
-  {
-   "company": "Tesla",
-   "title": "Software Engineer Intern - Robotaxi",
-   "location": "Austin, TX",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": true,
-   "url": "https://www.tesla.com/careers/search/job/291830",
-   "posted_utc": "2026-12-04T02:26Z",
-   "posted_hours_ago": 0.2,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-04T02:39Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "HPE",
-   "title": "HPE Labs Research Associate Intern",
-   "location": "Milpitas, California, United...",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-hpe-jobsathpe-1219930?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-04T02:39Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "Sunday Robotics",
-   "title": "Robotics Systems Engineer Intern",
-   "location": "Redwood City, CA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jobs.ashbyhq.com/sunday/438e399c-2976-4897-b796-1f1daba2be50/application?embed=true",
-   "posted_utc": "2026-12-04T00:00Z",
-   "posted_hours_ago": 2.7,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-04T02:39Z",
-   "terms": [
-    "Spring 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "CHIRP Robotics",
-   "title": "Hardware Intern - Electrical - Embedded Systems",
-   "location": "Torrance, CA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jobs.lever.co/chirprobotics/28bb278a-a1f9-4a90-899c-d46c13feff09/apply",
-   "posted_utc": "2026-12-04T02:23Z",
-   "posted_hours_ago": 0.3,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-04T02:39Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-04T02:49:26Z",
+ "elapsed_s": 303.2,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -120,7 +21,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 357,
+   "items": 359,
    "errors": 0
   },
   "swejoblists": {
@@ -150,12 +51,12 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40261,
+   "items": 40251,
    "errors": 15
   },
   "direct:ashby": {
    "ok": 390,
-   "items": 17001,
+   "items": 17002,
    "errors": 14
   },
   "direct:apple": {
@@ -169,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 7,
-   "items": 482,
-   "errors": 93
+   "ok": 28,
+   "items": 1752,
+   "errors": 64
   },
   "direct:google": {
    "ok": 1,
@@ -190,7 +91,7 @@
   },
   "direct:lever": {
    "ok": 140,
-   "items": 7264,
+   "items": 7263,
    "errors": 2
   },
   "direct:workable": {
@@ -224,9 +125,9 @@
    "errors": 0
   },
   "direct:oracle": {
-   "ok": 102,
-   "items": 4337,
-   "errors": 1
+   "ok": 103,
+   "items": 4387,
+   "errors": 0
   },
   "direct:tiktok": {
    "ok": 1,
@@ -239,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1146,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -260,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 136,
+ "errors": 107,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 973,
+ "skipped_out_of_time": 981,
  "family_seconds": {
-  "workday": 1784,
-  "oracle": 154,
-  "lever": 96,
-  "greenhouse": 78,
-  "ashby": 65,
-  "successfactors": 55,
-  "icims": 51,
-  "jibe": 40,
-  "eightfold": 36,
-  "smartrecruiters": 25,
-  "bamboohr": 17,
-  "avature": 16,
-  "rippling": 12,
-  "workable": 11,
-  "tiktok": 6,
-  "google": 4,
-  "deshaw": 2,
-  "talentbrew": 1,
-  "amazon": 1,
-  "recruitee": 1,
+  "workday": 1759,
+  "oracle": 144,
+  "lever": 87,
+  "greenhouse": 76,
+  "successfactors": 60,
+  "ashby": 52,
+  "icims": 42,
+  "jibe": 41,
+  "smartrecruiters": 28,
+  "eightfold": 24,
+  "bamboohr": 23,
+  "avature": 15,
+  "rippling": 13,
+  "workable": 12,
+  "tiktok": 5,
+  "google": 2,
+  "amazon": 2,
+  "deshaw": 1,
   "ibm": 1,
-  "apple": 1
+  "talentbrew": 1,
+  "apple": 1,
+  "recruitee": 1
  }
 }
