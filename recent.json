@@ -1,25 +1,27 @@
 {
- "generated_utc": "2026-12-04T18:34:40Z",
+ "generated_utc": "2026-12-04T18:44:51Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-04T18:29:36Z",
-  "elapsed_s": 303.9,
-  "new_count": 0,
-  "errors": 123,
+  "run_utc": "2026-12-04T18:39:47Z",
+  "elapsed_s": 304.3,
+  "new_count": 1,
+  "errors": 125,
   "blocked_families": [],
-  "skipped_out_of_time": 975,
-  "direct_boards_ok": 1770,
-  "direct_boards_errors": 123,
+  "skipped_out_of_time": 982,
+  "direct_boards_ok": 1761,
+  "direct_boards_errors": 125,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
    "Groq",
    "NVIDIA",
+   "Netflix",
    "xAI"
   ]
  },
@@ -56,7 +58,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 882,
+   "postings": 881,
    "err": ""
   },
   {
@@ -112,7 +114,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3369,
+   "postings": 3367,
    "err": ""
   },
   {
@@ -224,7 +226,7 @@
    "company": "Neuralink",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 78,
+   "postings": 76,
    "err": ""
   },
   {
@@ -323,7 +325,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -342,9 +344,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 76,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -413,7 +415,7 @@
    "company": "Glean",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 117,
+   "postings": 118,
    "err": ""
   },
   {
@@ -496,9 +498,9 @@
   {
    "company": "Netflix",
    "ats": "eightfold",
-   "ok": true,
+   "ok": false,
    "postings": 11,
-   "err": ""
+   "err": "{\"ats\": \"eightfold\", \"host\": \"explore.jobs.netflix.net\", \"slug\": \"netflix\"}: HTTPError HTTP Error 429: TOO MANY REQUESTS"
   },
   {
    "company": "Notion",
@@ -665,7 +667,7 @@
    "company": "Zipline",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 299,
+   "postings": 298,
    "err": ""
   },
   {
@@ -738,8 +740,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 601,
+ "count": 600,
  "items": [
+  {
+   "company": "Honeywell",
+   "title": "Intern (Master's) Data Eng",
+   "location": "Atlanta, GA, United States",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159289",
+   "posted_utc": "2026-12-04T12:00Z",
+   "posted_hours_ago": 6.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-04T18:39Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-04T18:44Z",
+   "due_hour_utc": "2026-12-04T19:00Z",
+   "due_half_hour_utc": "2026-12-04T19:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-04T19:00Z"
+  },
   {
    "company": "Honeywell",
    "title": "Full Stack Data Engineer (Masters Coop)",
@@ -18864,66 +18896,6 @@
    "critical": false,
    "section": "3",
    "published_utc": "2026-12-01T18:54Z",
-   "due_hour_utc": "2026-12-01T19:00Z",
-   "due_half_hour_utc": "2026-12-01T19:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-01T19:00Z"
-  },
-  {
-   "company": "LLNL",
-   "title": "Atmospheric, Earth, & Energy Graduate Intern - Summer 2027",
-   "location": "Livermore, CA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/sr-llnl-3743990017161647?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-01T18:38Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-01T18:43Z",
-   "due_hour_utc": "2026-12-01T19:00Z",
-   "due_half_hour_utc": "2026-12-01T19:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-01T19:00Z"
-  },
-  {
-   "company": "Gordon Food Service",
-   "title": "Network Administrator Associate Internship",
-   "location": "2 Locations",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://gfs.wd5.myworkdayjobs.com/usjobs-gen-gfs/job/Wyoming-Michigan/Network-Administrator-Associate-Internship_R-60406",
-   "posted_utc": "2026-12-01T12:38Z",
-   "posted_hours_ago": 6.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-01T18:38Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-01T18:43Z",
    "due_hour_utc": "2026-12-01T19:00Z",
    "due_half_hour_utc": "2026-12-01T19:00Z",
    "fast": false,

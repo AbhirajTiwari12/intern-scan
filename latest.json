@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-04T18:29:36Z",
- "elapsed_s": 303.9,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-04T18:39:47Z",
+ "elapsed_s": 304.3,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Honeywell",
+   "title": "Intern (Master's) Data Eng",
+   "location": "Atlanta, GA, United States",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159289",
+   "posted_utc": "2026-12-04T12:00Z",
+   "posted_hours_ago": 6.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-04T18:39Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,12 +75,12 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40226,
+   "items": 40225,
    "errors": 15
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 16960,
+   "items": 16961,
    "errors": 15
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 18,
-   "items": 806,
-   "errors": 80
+   "ok": 10,
+   "items": 605,
+   "errors": 81
   },
   "direct:google": {
    "ok": 1,
@@ -86,12 +110,12 @@
   },
   "direct:jibe": {
    "ok": 80,
-   "items": 1695,
+   "items": 1697,
    "errors": 1
   },
   "direct:lever": {
    "ok": 140,
-   "items": 7244,
+   "items": 7248,
    "errors": 2
   },
   "direct:workable": {
@@ -100,13 +124,13 @@
    "errors": 4
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 483,
-   "errors": 0
+   "ok": 9,
+   "items": 472,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 62,
-   "items": 2040,
+   "items": 2037,
    "errors": 3
   },
   "direct:amazon": {
@@ -116,7 +140,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4407,
+   "items": 4406,
    "errors": 0
   },
   "direct:avature": {
@@ -136,7 +160,7 @@
   },
   "direct:talentbrew": {
    "ok": 1,
-   "items": 45,
+   "items": 44,
    "errors": 0
   },
   "direct:successfactors": {
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 123,
+ "errors": 125,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 975,
+ "skipped_out_of_time": 982,
  "family_seconds": {
-  "workday": 1634,
-  "oracle": 142,
-  "lever": 117,
-  "greenhouse": 64,
-  "ashby": 58,
-  "icims": 49,
-  "successfactors": 48,
-  "eightfold": 41,
-  "jibe": 39,
+  "workday": 1671,
+  "lever": 156,
+  "oracle": 132,
+  "greenhouse": 53,
+  "ashby": 50,
+  "eightfold": 37,
+  "successfactors": 33,
+  "icims": 32,
+  "jibe": 31,
   "smartrecruiters": 25,
-  "bamboohr": 19,
-  "avature": 16,
+  "avature": 15,
+  "bamboohr": 15,
   "rippling": 13,
-  "workable": 12,
-  "tiktok": 4,
+  "workable": 9,
+  "tiktok": 6,
   "google": 3,
-  "talentbrew": 2,
-  "ibm": 2,
   "deshaw": 2,
-  "recruitee": 1,
+  "talentbrew": 2,
+  "ibm": 1,
   "amazon": 1,
+  "recruitee": 1,
   "apple": 1
  }
 }
