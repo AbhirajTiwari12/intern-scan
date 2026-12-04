@@ -1,21 +1,20 @@
 {
- "generated_utc": "2026-12-04T18:24:29Z",
+ "generated_utc": "2026-12-04T18:34:40Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-04T18:19:26Z",
-  "elapsed_s": 303.1,
-  "new_count": 2,
-  "errors": 116,
+  "run_utc": "2026-12-04T18:29:36Z",
+  "elapsed_s": 303.9,
+  "new_count": 0,
+  "errors": 123,
   "blocked_families": [],
-  "skipped_out_of_time": 987,
-  "direct_boards_ok": 1765,
-  "direct_boards_errors": 116,
+  "skipped_out_of_time": 975,
+  "direct_boards_ok": 1770,
+  "direct_boards_errors": 123,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -113,7 +112,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3364,
+   "postings": 3369,
    "err": ""
   },
   {
@@ -141,7 +140,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2591,
+   "postings": 2593,
    "err": ""
   },
   {
@@ -239,7 +238,7 @@
    "company": "Perplexity",
    "ats": "ashby",
    "ok": true,
-   "postings": 144,
+   "postings": 143,
    "err": ""
   },
   {
@@ -343,9 +342,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 76,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -456,7 +455,7 @@
    "company": "Intrinsic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 18,
+   "postings": 17,
    "err": ""
   },
   {
@@ -484,7 +483,7 @@
    "company": "Mistral",
    "ats": "ashby",
    "ok": true,
-   "postings": 287,
+   "postings": 288,
    "err": ""
   },
   {
@@ -540,7 +539,7 @@
    "company": "Point72",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 205,
+   "postings": 206,
    "err": ""
   },
   {
@@ -666,14 +665,14 @@
    "company": "Zipline",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 300,
+   "postings": 299,
    "err": ""
   },
   {
    "company": "Zoox",
    "ats": "lever",
    "ok": true,
-   "postings": 248,
+   "postings": 247,
    "err": ""
   },
   {
@@ -739,7 +738,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 604,
+ "count": 601,
  "items": [
   {
    "company": "Honeywell",
@@ -18925,96 +18924,6 @@
    "critical": false,
    "section": "4",
    "published_utc": "2026-12-01T18:43Z",
-   "due_hour_utc": "2026-12-01T19:00Z",
-   "due_half_hour_utc": "2026-12-01T19:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-01T19:00Z"
-  },
-  {
-   "company": "Intel",
-   "title": "Product Development Engineering Graduate Intern",
-   "location": "US, Oregon, Hillsboro",
-   "tier": "B-",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://intel.wd1.myworkdayjobs.com/external/job/US-Oregon-Hillsboro/Product-Development-Engineering-Graduate-Intern_JR0287238",
-   "posted_utc": "2026-12-01T12:28Z",
-   "posted_hours_ago": 6.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-01T18:28Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-01T18:33Z",
-   "due_hour_utc": "2026-12-01T19:00Z",
-   "due_half_hour_utc": "2026-12-01T19:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-01T19:00Z"
-  },
-  {
-   "company": "Boston Scientific",
-   "title": "Finance Co-op",
-   "location": "US",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://bostonscientific.eightfold.ai/careers/job/563602813830828",
-   "posted_utc": "2026-12-01T18:18Z",
-   "posted_hours_ago": 0.2,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-01T18:28Z",
-   "terms": [],
-   "source": [
-    "direct:eightfold"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-01T18:33Z",
-   "due_hour_utc": "2026-12-01T19:00Z",
-   "due_half_hour_utc": "2026-12-01T19:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-01T19:00Z"
-  },
-  {
-   "company": "OLG",
-   "title": "Data & Analytics Student",
-   "location": "2 Locations",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://olg.wd3.myworkdayjobs.com/Careers-Students/job/Toronto-Ontario-Canada/Data---Analytics-Student_R26_00739",
-   "posted_utc": "2026-12-01T12:28Z",
-   "posted_hours_ago": 6.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-01T18:28Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-01T18:33Z",
    "due_hour_utc": "2026-12-01T19:00Z",
    "due_half_hour_utc": "2026-12-01T19:00Z",
    "fast": false,

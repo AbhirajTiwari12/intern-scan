@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-04T18:24:29Z",
+ "generated_utc": "2026-12-04T18:34:40Z",
  "window_hours": 72,
  "rule": "Alert every row whose published_utc is after the last alert you sent (or, with no memory, in the 60 minutes before this run). published_utc is set once per posting, so a row never changes or comes back.",
- "count": 162,
+ "count": 161,
  "items": [
   {
    "company": "Honeywell",
@@ -4866,36 +4866,6 @@
    "due_half_hour_utc": "2026-12-01T19:30Z",
    "fast": true,
    "send_slot_utc": "2026-12-01T19:30Z"
-  },
-  {
-   "company": "Intel",
-   "title": "Product Development Engineering Graduate Intern",
-   "location": "US, Oregon, Hillsboro",
-   "tier": "B-",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://intel.wd1.myworkdayjobs.com/external/job/US-Oregon-Hillsboro/Product-Development-Engineering-Graduate-Intern_JR0287238",
-   "posted_utc": "2026-12-01T12:28Z",
-   "posted_hours_ago": 6.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-01T18:28Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-01T18:33Z",
-   "due_hour_utc": "2026-12-01T19:00Z",
-   "due_half_hour_utc": "2026-12-01T19:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-01T19:00Z"
   }
  ]
 }
