@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-04T07:04:49Z",
- "elapsed_s": 303.0,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-04T07:15:02Z",
+ "elapsed_s": 305.6,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Amazon",
+   "title": "Software Engineering Intern",
+   "location": "San Francisco, California, USA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://www.amazon.jobs/en/jobs/10619681/software-engineering-intern",
+   "posted_utc": "2026-12-04T12:00Z",
+   "posted_hours_ago": -4.7,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-04T07:15Z",
+   "terms": [],
+   "source": [
+    "direct:amazon"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -36,7 +60,7 @@
   },
   "vanshb03": {
    "ok": 1,
-   "items": 2139,
+   "items": 2138,
    "errors": 0
   },
   "speedyapply": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 19,
-   "items": 1114,
-   "errors": 84
+   "ok": 3,
+   "items": 321,
+   "errors": 107
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +114,9 @@
    "errors": 1
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7117,
-   "errors": 3
+   "ok": 140,
+   "items": 7258,
+   "errors": 2
   },
   "direct:workable": {
    "ok": 80,
@@ -101,7 +125,7 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 484,
+   "items": 483,
    "errors": 0
   },
   "direct:rippling": {
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1143,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 128,
+ "errors": 151,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 970,
+ "skipped_out_of_time": 963,
  "family_seconds": {
-  "workday": 1704,
-  "lever": 234,
-  "oracle": 141,
-  "greenhouse": 73,
-  "ashby": 53,
-  "successfactors": 48,
-  "eightfold": 47,
-  "icims": 42,
-  "jibe": 39,
-  "smartrecruiters": 28,
-  "bamboohr": 22,
-  "avature": 20,
-  "rippling": 13,
-  "workable": 13,
-  "tiktok": 6,
-  "google": 3,
-  "talentbrew": 2,
+  "workday": 1803,
+  "oracle": 145,
+  "lever": 130,
+  "ashby": 75,
+  "successfactors": 74,
+  "icims": 73,
+  "greenhouse": 66,
+  "jibe": 56,
+  "smartrecruiters": 33,
+  "eightfold": 23,
+  "bamboohr": 21,
+  "avature": 19,
+  "workable": 14,
+  "tiktok": 10,
+  "rippling": 9,
+  "google": 4,
+  "talentbrew": 3,
+  "deshaw": 2,
   "ibm": 2,
   "amazon": 1,
-  "deshaw": 1,
-  "apple": 1,
-  "recruitee": 1
+  "recruitee": 1,
+  "apple": 0
  }
 }

@@ -1,9 +1,39 @@
 {
- "generated_utc": "2026-12-04T07:09:52Z",
+ "generated_utc": "2026-12-04T07:20:08Z",
  "window_hours": 72,
  "rule": "Alert every row whose published_utc is after the last alert you sent (or, with no memory, in the 60 minutes before this run). published_utc is set once per posting, so a row never changes or comes back.",
- "count": 160,
+ "count": 161,
  "items": [
+  {
+   "company": "Amazon",
+   "title": "Software Engineering Intern",
+   "location": "San Francisco, California, USA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://www.amazon.jobs/en/jobs/10619681/software-engineering-intern",
+   "posted_utc": "2026-12-04T12:00Z",
+   "posted_hours_ago": -4.7,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-04T07:15Z",
+   "terms": [],
+   "source": [
+    "direct:amazon"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-04T07:20Z",
+   "due_hour_utc": "2026-12-04T08:00Z",
+   "due_half_hour_utc": "2026-12-04T07:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-04T07:30Z"
+  },
   {
    "company": "NVIDIA",
    "title": "Media and Entertainment Product Marketing Intern \u2013 Summer 2027",
