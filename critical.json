@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-04T19:15:43Z",
+ "generated_utc": "2026-12-04T19:25:51Z",
  "window_hours": 72,
  "rule": "Alert every row whose published_utc is after the last alert you sent (or, with no memory, in the 60 minutes before this run). published_utc is set once per posting, so a row never changes or comes back.",
- "count": 161,
+ "count": 159,
  "items": [
   {
    "company": "Honeywell",
@@ -4806,66 +4806,6 @@
    "due_half_hour_utc": "2026-12-01T20:00Z",
    "fast": true,
    "send_slot_utc": "2026-12-01T20:00Z"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Research Intern - Mind Gliders",
-   "location": "Redmond, WA, US; Cambridge, MA, US",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557109739",
-   "posted_utc": "2026-12-01T19:01Z",
-   "posted_hours_ago": 0.3,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-01T19:19Z",
-   "terms": [],
-   "source": [
-    "direct:eightfold"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-01T19:24Z",
-   "due_hour_utc": "2026-12-01T20:00Z",
-   "due_half_hour_utc": "2026-12-01T19:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-01T19:30Z"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "Information System Security Officer- Intern",
-   "location": "Liverpool, NY, US",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478092398",
-   "posted_utc": "2026-12-01T19:05Z",
-   "posted_hours_ago": 0.2,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-01T19:19Z",
-   "terms": [],
-   "source": [
-    "direct:eightfold"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": true,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-01T19:24Z",
-   "due_hour_utc": "2026-12-01T20:00Z",
-   "due_half_hour_utc": "2026-12-01T19:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-01T19:30Z"
   }
  ]
 }
