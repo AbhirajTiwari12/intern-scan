@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-04T13:07:34Z",
+ "generated_utc": "2026-12-04T13:17:49Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-04T13:02:30Z",
-  "elapsed_s": 303.1,
+  "run_utc": "2026-12-04T13:12:44Z",
+  "elapsed_s": 305.6,
   "new_count": 0,
-  "errors": 124,
+  "errors": 148,
   "blocked_families": [],
-  "skipped_out_of_time": 983,
-  "direct_boards_ok": 1761,
-  "direct_boards_errors": 124,
+  "skipped_out_of_time": 965,
+  "direct_boards_ok": 1755,
+  "direct_boards_errors": 148,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -739,7 +739,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 622,
+ "count": 621,
  "items": [
   {
    "company": "Relex Solutions",
@@ -19535,36 +19535,6 @@
    "published_utc": "2026-12-01T13:36Z",
    "due_hour_utc": "2026-12-01T14:00Z",
    "due_half_hour_utc": "2026-12-01T14:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-01T14:00Z"
-  },
-  {
-   "company": "State Street",
-   "title": "Software Engineer Internship - Full-time (Jan - June 2027)",
-   "location": "Quincy, Massachusetts",
-   "tier": "C-",
-   "group": "2",
-   "crucial": false,
-   "group_label": "Group 2 (C- tier)",
-   "pursuing": false,
-   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineer-Internship---Full-time--Jan---June-2027-_R-801732",
-   "posted_utc": "2026-12-01T07:11Z",
-   "posted_hours_ago": 6.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-01T13:11Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "2",
-   "published_utc": "2026-12-01T13:16Z",
-   "due_hour_utc": "2026-12-01T14:00Z",
-   "due_half_hour_utc": "2026-12-01T13:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-01T14:00Z"
   }
