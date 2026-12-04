@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-04T11:10:18Z",
- "elapsed_s": 303.4,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-04T11:20:23Z",
+ "elapsed_s": 303.2,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Qualcomm",
+   "title": "Enterprise & Data Center AI Business Development Intern",
+   "location": "M\u00e9xico D.F., CDMX, MX",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": true,
+   "url": "https://qualcomm.eightfold.ai/careers/job/446722504016",
+   "posted_utc": "2026-12-04T00:00Z",
+   "posted_hours_ago": 11.3,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-04T11:20Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,7 +75,7 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40249,
+   "items": 40250,
    "errors": 15
   },
   "direct:ashby": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 5,
-   "items": 413,
-   "errors": 103
+   "ok": 7,
+   "items": 453,
+   "errors": 95
   },
   "direct:google": {
    "ok": 1,
@@ -80,19 +104,19 @@
    "errors": 0
   },
   "direct:icims": {
-   "ok": 167,
+   "ok": 166,
    "items": 1173,
-   "errors": 2
+   "errors": 3
   },
   "direct:jibe": {
    "ok": 80,
-   "items": 1697,
+   "items": 1696,
    "errors": 1
   },
   "direct:lever": {
-   "ok": 140,
-   "items": 7255,
-   "errors": 2
+   "ok": 139,
+   "items": 7178,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 80,
@@ -100,9 +124,9 @@
    "errors": 4
   },
   "direct:eightfold": {
-   "ok": 9,
-   "items": 423,
-   "errors": 1
+   "ok": 10,
+   "items": 484,
+   "errors": 0
   },
   "direct:rippling": {
    "ok": 62,
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1143,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 147,
+ "errors": 141,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 965,
+ "skipped_out_of_time": 971,
  "family_seconds": {
-  "workday": 1724,
-  "oracle": 131,
-  "lever": 101,
-  "successfactors": 68,
-  "ashby": 63,
-  "icims": 62,
-  "jibe": 48,
-  "greenhouse": 44,
-  "eightfold": 37,
-  "smartrecruiters": 29,
-  "bamboohr": 22,
-  "avature": 18,
-  "workable": 14,
-  "rippling": 9,
+  "workday": 1732,
+  "lever": 277,
+  "oracle": 126,
+  "icims": 53,
+  "successfactors": 49,
+  "greenhouse": 49,
+  "eightfold": 47,
+  "ashby": 36,
+  "jibe": 29,
+  "smartrecruiters": 24,
+  "avature": 16,
+  "bamboohr": 15,
+  "rippling": 12,
+  "workable": 7,
   "tiktok": 4,
   "google": 3,
-  "deshaw": 1,
-  "ibm": 1,
+  "ibm": 2,
   "recruitee": 1,
-  "apple": 1,
+  "deshaw": 1,
   "talentbrew": 1,
-  "amazon": 1
+  "amazon": 1,
+  "apple": 1
  }
 }
