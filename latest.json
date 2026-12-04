@@ -1,12 +1,36 @@
 {
- "run_utc": "2026-12-04T07:25:15Z",
- "elapsed_s": 304.2,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-04T07:35:28Z",
+ "elapsed_s": 303.4,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Microchip",
+   "title": "Intern - Verification Engineer",
+   "location": "Armenia - Gyumri",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/Armenia---Gyumri/Intern---Verification-Engineer_R5163-26",
+   "posted_utc": "2026-12-04T01:35Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-04T07:35Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 17858,
+   "items": 17859,
    "errors": 0
   },
   "zapply": {
@@ -21,7 +45,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 368,
+   "items": 361,
    "errors": 0
   },
   "swejoblists": {
@@ -51,12 +75,12 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40240,
+   "items": 40242,
    "errors": 15
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 16992,
+   "items": 16991,
    "errors": 15
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 19,
-   "items": 848,
-   "errors": 74
+   "ok": 14,
+   "items": 945,
+   "errors": 79
   },
   "direct:google": {
    "ok": 1,
@@ -116,7 +140,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4408,
+   "items": 4407,
    "errors": 0
   },
   "direct:avature": {
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
-   "items": 1143,
-   "errors": 1
+   "ok": 57,
+   "items": 1133,
+   "errors": 3
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,26 +185,26 @@
   }
  },
  "blocked_families": [],
- "errors": 117,
+ "errors": 124,
  "baseline_sources": [],
  "baseline_boards": 0,
  "skipped_out_of_time": 980,
  "family_seconds": {
-  "workday": 1703,
-  "oracle": 149,
-  "lever": 76,
-  "icims": 73,
-  "greenhouse": 57,
-  "jibe": 53,
+  "workday": 1655,
+  "oracle": 140,
+  "lever": 110,
+  "greenhouse": 73,
+  "successfactors": 66,
   "ashby": 52,
-  "successfactors": 48,
-  "eightfold": 38,
-  "smartrecruiters": 29,
-  "bamboohr": 23,
-  "avature": 17,
-  "workable": 13,
-  "rippling": 11,
-  "tiktok": 3,
+  "icims": 49,
+  "jibe": 43,
+  "eightfold": 34,
+  "smartrecruiters": 28,
+  "bamboohr": 22,
+  "avature": 16,
+  "rippling": 13,
+  "workable": 12,
+  "tiktok": 7,
   "google": 3,
   "talentbrew": 2,
   "deshaw": 2,
