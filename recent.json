@@ -1,22 +1,21 @@
 {
- "generated_utc": "2026-12-04T14:08:55Z",
+ "generated_utc": "2026-12-04T14:19:07Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-04T14:03:51Z",
-  "elapsed_s": 304.7,
-  "new_count": 3,
-  "errors": 145,
+  "run_utc": "2026-12-04T14:14:04Z",
+  "elapsed_s": 303.2,
+  "new_count": 0,
+  "errors": 137,
   "blocked_families": [],
-  "skipped_out_of_time": 970,
-  "direct_boards_ok": 1753,
-  "direct_boards_errors": 145,
+  "skipped_out_of_time": 975,
+  "direct_boards_ok": 1756,
+  "direct_boards_errors": 137,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
    "Boston Dynamics",
-   "Commonwealth Fusion",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -205,7 +204,7 @@
    "company": "Google",
    "ats": "google",
    "ok": true,
-   "postings": 72,
+   "postings": 73,
    "err": ""
   },
   {
@@ -325,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -372,9 +371,9 @@
   {
    "company": "Commonwealth Fusion",
    "ats": "lever",
-   "ok": false,
+   "ok": true,
    "postings": 140,
-   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"cfsenergy\"}: TimeoutError The read operation timed out"
+   "err": ""
   },
   {
    "company": "Decagon",
@@ -740,7 +739,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 619,
+ "count": 617,
  "items": [
   {
    "company": "Analog Devices",
@@ -19414,66 +19413,6 @@
    "critical": false,
    "section": "4",
    "published_utc": "2026-12-01T14:27Z",
-   "due_hour_utc": "2026-12-01T15:00Z",
-   "due_half_hour_utc": "2026-12-01T14:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-01T15:00Z"
-  },
-  {
-   "company": "Synopsys",
-   "title": "Technical Engineering Intern - AI Research and Development Internship",
-   "location": "",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://synopsys.avature.net/careers/JobDetail/Intern-Technical-Engineering-19334/19334",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-01T14:12Z",
-   "terms": [],
-   "source": [
-    "direct:avature"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-01T14:17Z",
-   "due_hour_utc": "2026-12-01T15:00Z",
-   "due_half_hour_utc": "2026-12-01T14:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-01T14:30Z"
-  },
-  {
-   "company": "State Street",
-   "title": "State Street Enterprise Risk Management - Interest Rate Risk Internship - Summer 2027",
-   "location": "Boston, Massachusetts",
-   "tier": "C-",
-   "group": "2",
-   "crucial": false,
-   "group_label": "Group 2 (C- tier)",
-   "pursuing": false,
-   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Enterprise-Risk-Management---Interest-Rate-Risk-Internship---Summer-2027_R-801738",
-   "posted_utc": "2026-12-01T08:12Z",
-   "posted_hours_ago": 6.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-01T14:12Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "2",
-   "published_utc": "2026-12-01T14:17Z",
    "due_hour_utc": "2026-12-01T15:00Z",
    "due_half_hour_utc": "2026-12-01T14:30Z",
    "fast": false,
