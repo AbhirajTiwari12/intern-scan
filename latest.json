@@ -1,8 +1,78 @@
 {
- "run_utc": "2026-12-04T21:33:27Z",
- "elapsed_s": 303.1,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-04T21:43:36Z",
+ "elapsed_s": 305.4,
+ "new_count": 3,
+ "new": [
+  {
+   "company": "ATSG",
+   "title": "Cybersecurity Intern, ATG",
+   "location": "Wilmington, OH",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/1Sw?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-04T21:43Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Tolmar",
+   "title": "MF Data Analytics and Digital Transformation Intern",
+   "location": "Windsor, CO",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/1Su?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-04T21:43Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Cryptic Vector",
+   "title": "Cyber Engineering Intern",
+   "location": "5 locations Atlanta, GA Boston, MA Cincinnati, OH Dayton, OH Fredericksburg, VA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/1Ss?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-04T21:43Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": true
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -36,7 +106,7 @@
   },
   "vanshb03": {
    "ok": 1,
-   "items": 2137,
+   "items": 2140,
    "errors": 0
   },
   "speedyapply": {
@@ -51,12 +121,12 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40247,
+   "items": 40250,
    "errors": 15
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 16979,
+   "items": 16986,
    "errors": 15
   },
   "direct:apple": {
@@ -70,9 +140,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 5,
-   "items": 429,
-   "errors": 95
+   "ok": 11,
+   "items": 636,
+   "errors": 94
   },
   "direct:google": {
    "ok": 1,
@@ -86,13 +156,13 @@
   },
   "direct:jibe": {
    "ok": 80,
-   "items": 1692,
+   "items": 1693,
    "errors": 1
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7070,
-   "errors": 3
+   "ok": 135,
+   "items": 7016,
+   "errors": 7
   },
   "direct:workable": {
    "ok": 80,
@@ -100,13 +170,13 @@
    "errors": 4
   },
   "direct:eightfold": {
-   "ok": 9,
-   "items": 427,
-   "errors": 1
+   "ok": 10,
+   "items": 482,
+   "errors": 0
   },
   "direct:rippling": {
    "ok": 62,
-   "items": 2041,
+   "items": 2039,
    "errors": 3
   },
   "direct:amazon": {
@@ -121,12 +191,12 @@
   },
   "direct:avature": {
    "ok": 4,
-   "items": 75,
+   "items": 76,
    "errors": 0
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4384,
+   "items": 4385,
    "errors": 0
   },
   "direct:tiktok": {
@@ -161,31 +231,31 @@
   }
  },
  "blocked_families": [],
- "errors": 141,
+ "errors": 143,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 973,
+ "skipped_out_of_time": 968,
  "family_seconds": {
-  "workday": 1675,
-  "lever": 190,
-  "oracle": 144,
-  "greenhouse": 65,
-  "successfactors": 56,
-  "eightfold": 49,
-  "ashby": 43,
-  "jibe": 41,
-  "icims": 38,
-  "smartrecruiters": 23,
-  "bamboohr": 18,
-  "avature": 15,
-  "rippling": 13,
-  "workable": 11,
-  "tiktok": 4,
+  "workday": 1714,
+  "lever": 520,
+  "oracle": 132,
+  "greenhouse": 56,
+  "successfactors": 55,
+  "icims": 52,
+  "ashby": 50,
+  "jibe": 33,
+  "smartrecruiters": 22,
+  "eightfold": 21,
+  "avature": 14,
+  "bamboohr": 14,
+  "rippling": 12,
+  "workable": 9,
+  "tiktok": 7,
   "google": 3,
-  "ibm": 2,
+  "deshaw": 2,
   "amazon": 2,
+  "ibm": 2,
   "recruitee": 1,
-  "deshaw": 1,
   "talentbrew": 1,
   "apple": 1
  }
