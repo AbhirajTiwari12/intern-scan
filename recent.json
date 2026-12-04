@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-04T09:43:03Z",
+ "generated_utc": "2026-12-04T09:53:14Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-04T09:37:59Z",
+  "run_utc": "2026-12-04T09:48:11Z",
   "elapsed_s": 303.3,
-  "new_count": 1,
-  "errors": 137,
+  "new_count": 0,
+  "errors": 133,
   "blocked_families": [],
-  "skipped_out_of_time": 975,
-  "direct_boards_ok": 1756,
-  "direct_boards_errors": 137,
+  "skipped_out_of_time": 974,
+  "direct_boards_ok": 1761,
+  "direct_boards_errors": 133,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -29,7 +29,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 649,
+   "postings": 648,
    "err": ""
   },
   {
@@ -120,7 +120,7 @@
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 761,
+   "postings": 760,
    "err": ""
   },
   {
@@ -204,7 +204,7 @@
    "company": "Google",
    "ats": "google",
    "ok": true,
-   "postings": 71,
+   "postings": 70,
    "err": ""
   },
   {
@@ -309,7 +309,7 @@
    "company": "AMD",
    "ats": "jibe",
    "ok": true,
-   "postings": 12,
+   "postings": 13,
    "err": ""
   },
   {
