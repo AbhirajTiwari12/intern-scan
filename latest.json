@@ -1,32 +1,8 @@
 {
- "run_utc": "2026-12-04T07:15:02Z",
- "elapsed_s": 305.6,
- "new_count": 1,
- "new": [
-  {
-   "company": "Amazon",
-   "title": "Software Engineering Intern",
-   "location": "San Francisco, California, USA",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://www.amazon.jobs/en/jobs/10619681/software-engineering-intern",
-   "posted_utc": "2026-12-04T12:00Z",
-   "posted_hours_ago": -4.7,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-04T07:15Z",
-   "terms": [],
-   "source": [
-    "direct:amazon"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-04T07:25:15Z",
+ "elapsed_s": 304.2,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -45,7 +21,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 360,
+   "items": 368,
    "errors": 0
   },
   "swejoblists": {
@@ -75,12 +51,12 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40243,
+   "items": 40240,
    "errors": 15
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 16991,
+   "items": 16992,
    "errors": 15
   },
   "direct:apple": {
@@ -94,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 3,
-   "items": 321,
-   "errors": 107
+   "ok": 19,
+   "items": 848,
+   "errors": 74
   },
   "direct:google": {
    "ok": 1,
@@ -115,7 +91,7 @@
   },
   "direct:lever": {
    "ok": 140,
-   "items": 7258,
+   "items": 7257,
    "errors": 2
   },
   "direct:workable": {
@@ -140,7 +116,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4407,
+   "items": 4408,
    "errors": 0
   },
   "direct:avature": {
@@ -164,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1143,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -185,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 151,
+ "errors": 117,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 963,
+ "skipped_out_of_time": 980,
  "family_seconds": {
-  "workday": 1803,
-  "oracle": 145,
-  "lever": 130,
-  "ashby": 75,
-  "successfactors": 74,
+  "workday": 1703,
+  "oracle": 149,
+  "lever": 76,
   "icims": 73,
-  "greenhouse": 66,
-  "jibe": 56,
-  "smartrecruiters": 33,
-  "eightfold": 23,
-  "bamboohr": 21,
-  "avature": 19,
-  "workable": 14,
-  "tiktok": 10,
-  "rippling": 9,
-  "google": 4,
-  "talentbrew": 3,
+  "greenhouse": 57,
+  "jibe": 53,
+  "ashby": 52,
+  "successfactors": 48,
+  "eightfold": 38,
+  "smartrecruiters": 29,
+  "bamboohr": 23,
+  "avature": 17,
+  "workable": 13,
+  "rippling": 11,
+  "tiktok": 3,
+  "google": 3,
+  "talentbrew": 2,
   "deshaw": 2,
-  "ibm": 2,
+  "ibm": 1,
   "amazon": 1,
   "recruitee": 1,
-  "apple": 0
+  "apple": 1
  }
 }
