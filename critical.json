@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-04T23:30:53Z",
+ "generated_utc": "2026-12-04T23:40:57Z",
  "window_hours": 72,
  "rule": "Alert every row whose published_utc is after the last alert you sent (or, with no memory, in the 60 minutes before this run). published_utc is set once per posting, so a row never changes or comes back.",
- "count": 149,
+ "count": 148,
  "items": [
   {
    "company": "Texas Instruments",
@@ -4470,38 +4470,6 @@
    "critical": true,
    "section": "critical",
    "published_utc": "2026-12-01T23:50Z",
-   "due_hour_utc": "2026-12-02T00:00Z",
-   "due_half_hour_utc": "2026-12-02T00:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-02T00:00Z"
-  },
-  {
-   "company": "ASML",
-   "title": "Virtual Training Simulation Engineering Intern - Virtual Training Development",
-   "location": "San Diego, CA",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": true,
-   "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Virtual-Training-Development_J-00359208",
-   "posted_utc": "2026-12-01T00:00Z",
-   "posted_hours_ago": 23.6,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-01T23:35Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-01T23:40Z",
    "due_hour_utc": "2026-12-02T00:00Z",
    "due_half_hour_utc": "2026-12-02T00:00Z",
    "fast": true,
