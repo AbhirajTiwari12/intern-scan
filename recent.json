@@ -1,20 +1,21 @@
 {
- "generated_utc": "2026-12-04T20:37:14Z",
+ "generated_utc": "2026-12-04T20:47:29Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-04T20:32:10Z",
-  "elapsed_s": 303.2,
-  "new_count": 1,
-  "errors": 116,
+  "run_utc": "2026-12-04T20:42:23Z",
+  "elapsed_s": 305.6,
+  "new_count": 3,
+  "errors": 148,
   "blocked_families": [],
-  "skipped_out_of_time": 975,
-  "direct_boards_ok": 1777,
-  "direct_boards_errors": 116,
+  "skipped_out_of_time": 962,
+  "direct_boards_ok": 1758,
+  "direct_boards_errors": 148,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -91,7 +92,7 @@
    "company": "Jump Trading",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 82,
+   "postings": 81,
    "err": ""
   },
   {
@@ -140,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2595,
+   "postings": 2597,
    "err": ""
   },
   {
@@ -217,7 +218,7 @@
    "company": "Jump",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 82,
+   "postings": 81,
    "err": ""
   },
   {
@@ -245,7 +246,7 @@
    "company": "Ramp",
    "ats": "ashby",
    "ok": true,
-   "postings": 177,
+   "postings": 178,
    "err": ""
   },
   {
@@ -342,15 +343,15 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 77,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 259,
+   "postings": 262,
    "err": ""
   },
   {
@@ -413,7 +414,7 @@
    "company": "Glean",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 118,
+   "postings": 116,
    "err": ""
   },
   {
@@ -738,8 +739,98 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 585,
+ "count": 587,
  "items": [
+  {
+   "company": "TikTok",
+   "title": "BD Project Intern (TikTok Shop - Health Growth Accounts) - 2027 Start",
+   "location": "Seattle, Washington, United States of America",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://lifeattiktok.com/search/7715249071558084869",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-04T20:42Z",
+   "terms": [],
+   "source": [
+    "direct:tiktok"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-04T20:47Z",
+   "due_hour_utc": "2026-12-04T21:00Z",
+   "due_half_hour_utc": "2026-12-04T21:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-04T21:00Z"
+  },
+  {
+   "company": "Charles Schwab",
+   "title": "2027 Model Risk Software Engineering Intern - Southlake Only",
+   "location": "Southlake, TX",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://career-schwab.icims.com/jobs/126262/2027-model-risk-software-engineering-intern-%28southlake-only%29/job",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-04T20:42Z",
+   "terms": [],
+   "source": [
+    "speedyapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-04T20:47Z",
+   "due_hour_utc": "2026-12-04T21:00Z",
+   "due_half_hour_utc": "2026-12-04T21:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-04T21:00Z"
+  },
+  {
+   "company": "Xometry",
+   "title": "Corporate Development Intern",
+   "location": "North Bethesda, MD",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/greenhouse-xometry-5317293007?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-04T20:42Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": true,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-04T20:47Z",
+   "due_hour_utc": "2026-12-04T21:00Z",
+   "due_half_hour_utc": "2026-12-04T21:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-04T21:00Z"
+  },
   {
    "company": "TikTok",
    "title": "Product Operations Project Intern (Search Model Data) - 2027 Start - Project Intern (TikTok AI Data Service and Operations) - 2027 Start",
@@ -18412,36 +18503,6 @@
    "critical": false,
    "section": "4",
    "published_utc": "2026-12-01T20:56Z",
-   "due_hour_utc": "2026-12-01T21:00Z",
-   "due_half_hour_utc": "2026-12-01T21:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-01T21:00Z"
-  },
-  {
-   "company": "W.W. Grainger",
-   "title": "Data Science Intern (Summer 2027)",
-   "location": "",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://jobs.grainger.com/job/LAKE-FOREST-Data-Science-Intern-%28Summer-2027%29-IL-60045-5202/1454939400/",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-01T20:41Z",
-   "terms": [],
-   "source": [
-    "direct:successfactors"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-01T20:46Z",
    "due_hour_utc": "2026-12-01T21:00Z",
    "due_half_hour_utc": "2026-12-01T21:00Z",
    "fast": false,
