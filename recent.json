@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-04T11:05:01Z",
+ "generated_utc": "2026-12-04T11:15:22Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-04T10:59:57Z",
-  "elapsed_s": 303.5,
+  "run_utc": "2026-12-04T11:10:18Z",
+  "elapsed_s": 303.4,
   "new_count": 0,
-  "errors": 148,
+  "errors": 147,
   "blocked_families": [],
-  "skipped_out_of_time": 962,
-  "direct_boards_ok": 1758,
-  "direct_boards_errors": 148,
+  "skipped_out_of_time": 965,
+  "direct_boards_ok": 1756,
+  "direct_boards_errors": 147,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -21,6 +21,7 @@
    "Google DeepMind",
    "Groq",
    "NVIDIA",
+   "Qualcomm",
    "xAI"
   ]
  },
@@ -693,9 +694,9 @@
   {
    "company": "Qualcomm",
    "ats": "eightfold",
-   "ok": true,
+   "ok": false,
    "postings": 61,
-   "err": ""
+   "err": "direct:eightfold {\"ats\": \"eightfold\", \"slug\": \"qualcomm\"}: HTTPError HTTP Error 429: TOO MANY REQUESTS"
   },
   {
    "company": "Reliable Robotics",
@@ -739,7 +740,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 622,
+ "count": 621,
  "items": [
   {
    "company": "Qualcomm",
@@ -19541,38 +19542,6 @@
    "due_half_hour_utc": "2026-12-01T12:00Z",
    "fast": true,
    "send_slot_utc": "2026-12-01T12:00Z"
-  },
-  {
-   "company": "ByteDance",
-   "title": "Software Engineer Graduate Intern",
-   "location": "San Jose, CA",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://jobs.bytedance.com/en/position/7714218114375764277/detail",
-   "posted_utc": "2026-12-01T10:25Z",
-   "posted_hours_ago": 0.7,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-01T11:08Z",
-   "terms": [
-    "Fall 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-01T11:13Z",
-   "due_hour_utc": "2026-12-01T12:00Z",
-   "due_half_hour_utc": "2026-12-01T11:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-01T11:30Z"
   }
  ],
  "backfill_count": 17,
