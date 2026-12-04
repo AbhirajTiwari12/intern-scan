@@ -1,21 +1,21 @@
 {
- "generated_utc": "2026-12-04T04:57:14Z",
+ "generated_utc": "2026-12-04T05:07:25Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-04T04:52:11Z",
-  "elapsed_s": 303.5,
+  "run_utc": "2026-12-04T05:02:19Z",
+  "elapsed_s": 305.8,
   "new_count": 0,
-  "errors": 144,
+  "errors": 109,
   "blocked_families": [],
-  "skipped_out_of_time": 961,
-  "direct_boards_ok": 1763,
-  "direct_boards_errors": 144,
+  "skipped_out_of_time": 973,
+  "direct_boards_ok": 1786,
+  "direct_boards_errors": 109,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
+   "Anduril",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -140,9 +140,9 @@
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 2599,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"andurilindustries\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Applied Intuition",
@@ -343,9 +343,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 76,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
