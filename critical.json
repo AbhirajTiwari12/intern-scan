@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-05T11:55:25Z",
+ "generated_utc": "2026-12-05T12:05:37Z",
  "window_hours": 72,
  "rule": "Alert every row whose published_utc is after the last alert you sent (or, with no memory, in the 60 minutes before this run). published_utc is set once per posting, so a row never changes or comes back.",
- "count": 126,
+ "count": 125,
  "items": [
   {
    "company": "IBM",
@@ -3777,36 +3777,6 @@
    "due_half_hour_utc": "2026-12-02T15:00Z",
    "fast": true,
    "send_slot_utc": "2026-12-02T15:00Z"
-  },
-  {
-   "company": "IBM",
-   "title": "IBM Java Internship",
-   "location": "Multiple Cities",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=146719",
-   "posted_utc": "2026-12-02T12:00Z",
-   "posted_hours_ago": -0.1,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-02T11:51Z",
-   "terms": [],
-   "source": [
-    "direct:ibm"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-02T11:56Z",
-   "due_hour_utc": "2026-12-02T12:00Z",
-   "due_half_hour_utc": "2026-12-02T12:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-02T12:00Z"
   }
  ]
 }
