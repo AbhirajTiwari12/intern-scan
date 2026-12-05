@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-05T18:17:52Z",
- "elapsed_s": 304.8,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-05T18:28:02Z",
+ "elapsed_s": 303.2,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "GE",
+   "title": "Operations Management Leadership Program - Internship",
+   "location": "Waukesha",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-gehc-gehc-externalsite-R4046211?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-05T18:28Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -56,7 +80,7 @@
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 16969,
+   "items": 16968,
    "errors": 15
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 30,
-   "items": 1597,
-   "errors": 70
+   "ok": 22,
+   "items": 1308,
+   "errors": 80
   },
   "direct:google": {
    "ok": 1,
@@ -101,7 +125,7 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 479,
+   "items": 478,
    "errors": 0
   },
   "direct:rippling": {
@@ -121,7 +145,7 @@
   },
   "direct:avature": {
    "ok": 4,
-   "items": 75,
+   "items": 74,
    "errors": 0
   },
   "direct:oracle": {
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 114,
+ "errors": 124,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 973,
+ "skipped_out_of_time": 971,
  "family_seconds": {
-  "workday": 1803,
-  "oracle": 142,
-  "lever": 116,
-  "greenhouse": 84,
-  "ashby": 75,
-  "successfactors": 62,
-  "eightfold": 62,
-  "icims": 61,
-  "jibe": 45,
-  "smartrecruiters": 33,
-  "bamboohr": 23,
-  "avature": 16,
-  "workable": 14,
-  "rippling": 14,
-  "tiktok": 6,
+  "workday": 1777,
+  "oracle": 146,
+  "lever": 110,
+  "greenhouse": 69,
+  "successfactors": 56,
+  "ashby": 48,
+  "icims": 40,
+  "jibe": 38,
+  "smartrecruiters": 24,
+  "eightfold": 23,
+  "bamboohr": 18,
+  "avature": 15,
+  "rippling": 12,
+  "workable": 11,
+  "tiktok": 5,
   "google": 3,
-  "amazon": 2,
-  "deshaw": 2,
-  "recruitee": 1,
+  "talentbrew": 2,
   "ibm": 1,
-  "talentbrew": 1,
+  "deshaw": 1,
+  "recruitee": 1,
+  "amazon": 1,
   "apple": 1
  }
 }
