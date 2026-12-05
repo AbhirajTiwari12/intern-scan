@@ -1,21 +1,20 @@
 {
- "generated_utc": "2026-12-05T18:53:27Z",
+ "generated_utc": "2026-12-05T19:03:40Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-05T18:48:21Z",
-  "elapsed_s": 305.6,
-  "new_count": 0,
-  "errors": 149,
+  "run_utc": "2026-12-05T18:58:35Z",
+  "elapsed_s": 304.6,
+  "new_count": 3,
+  "errors": 132,
   "blocked_families": [],
-  "skipped_out_of_time": 956,
-  "direct_boards_ok": 1763,
-  "direct_boards_errors": 149,
+  "skipped_out_of_time": 955,
+  "direct_boards_ok": 1781,
+  "direct_boards_errors": 132,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -343,9 +342,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 77,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -739,7 +738,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 496,
+ "count": 494,
  "items": [
   {
    "company": "GE",
@@ -15722,24 +15721,27 @@
    "due_half_hour_utc": "2026-12-02T19:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-02T20:00Z"
-  },
+  }
+ ],
+ "backfill_count": 19,
+ "backfill": [
   {
-   "company": "Emerson",
-   "title": "Mechanical Engineering Intern",
-   "location": "Pittsburgh, PA, United States",
-   "tier": "C",
+   "company": "Palo Alto Networks",
+   "title": "Cortex GTM Intern",
+   "location": "2 Locations; Remote - USA - PA",
+   "tier": "B-",
    "group": "1",
    "crucial": false,
    "group_label": "Group 1 (B to C tier)",
    "pursuing": false,
-   "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014893",
-   "posted_utc": "2026-12-02T12:00Z",
-   "posted_hours_ago": 6.9,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-02T18:51Z",
+   "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/hidden-private-pawn-temp-gateway-147258369/job/Remote---USA---PA/Cortex-GTM-Intern_JR-021267",
+   "posted_utc": "2026-11-05T18:58Z",
+   "posted_hours_ago": 720.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-05T18:58Z",
    "terms": [],
    "source": [
-    "direct:oracle"
+    "direct:workday"
    ],
    "eligibility": "unknown",
    "eligibility_note": "",
@@ -15747,45 +15749,72 @@
    "dc_area": false,
    "critical": false,
    "section": "1",
-   "published_utc": "2026-12-02T18:56Z",
-   "due_hour_utc": "2026-12-02T19:00Z",
-   "due_half_hour_utc": "2026-12-02T19:00Z",
+   "published_utc": "2026-12-05T19:03Z",
+   "due_hour_utc": "2026-12-05T20:00Z",
+   "due_half_hour_utc": "2026-12-05T19:30Z",
    "fast": false,
-   "send_slot_utc": "2026-12-02T19:00Z"
+   "send_slot_utc": "2026-12-05T20:00Z"
   },
   {
-   "company": "Lunar Outpost",
-   "title": "DevOps Intern - Summer 2027",
-   "location": "Golden, Colorado",
-   "tier": "unrated",
-   "group": "3",
+   "company": "Palo Alto Networks",
+   "title": "GTM Extern",
+   "location": "New York City, United States of America",
+   "tier": "B-",
+   "group": "1",
    "crucial": false,
-   "group_label": "Group 3 (smaller company)",
+   "group_label": "Group 1 (B to C tier)",
    "pursuing": false,
-   "url": "https://lunaroutpost.bamboohr.com/careers/420",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-02T18:51Z",
+   "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/hidden-private-pawn-temp-gateway-147258369/job/New-York-City-United-States-of-America/GTM-Extern_JR-012730-1",
+   "posted_utc": "2026-11-05T18:58Z",
+   "posted_hours_ago": 720.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-05T18:58Z",
    "terms": [],
    "source": [
-    "direct:bamboohr"
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-05T19:03Z",
+   "due_hour_utc": "2026-12-05T20:00Z",
+   "due_half_hour_utc": "2026-12-05T19:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-05T20:00Z"
+  },
+  {
+   "company": "Palo Alto Networks",
+   "title": "Intern - Incident Response, Unit 42",
+   "location": "Office - USA - CA - Headquarters",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/hidden-private-pawn-temp-gateway-147258369/job/Office---USA---CA---Headquarters/Intern---Incident-Response--Unit-42_JR-014343",
+   "posted_utc": "2026-11-05T18:58Z",
+   "posted_hours_ago": 720.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-05T18:58Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
    ],
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
    "dc_area": false,
    "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-02T18:56Z",
-   "due_hour_utc": "2026-12-02T19:00Z",
-   "due_half_hour_utc": "2026-12-02T19:00Z",
+   "section": "1",
+   "published_utc": "2026-12-05T19:03Z",
+   "due_hour_utc": "2026-12-05T20:00Z",
+   "due_half_hour_utc": "2026-12-05T19:30Z",
    "fast": false,
-   "send_slot_utc": "2026-12-02T19:00Z"
-  }
- ],
- "backfill_count": 16,
- "backfill": [
+   "send_slot_utc": "2026-12-05T20:00Z"
+  },
   {
    "company": "Virtu",
    "title": "Internship - Trading Operations Analyst",
