@@ -1,21 +1,20 @@
 {
- "generated_utc": "2026-12-05T22:47:44Z",
+ "generated_utc": "2026-12-05T22:57:55Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-05T22:42:38Z",
-  "elapsed_s": 305.6,
+  "run_utc": "2026-12-05T22:52:50Z",
+  "elapsed_s": 304.4,
   "new_count": 0,
-  "errors": 134,
+  "errors": 95,
   "blocked_families": [],
-  "skipped_out_of_time": 971,
-  "direct_boards_ok": 1763,
-  "direct_boards_errors": 134,
+  "skipped_out_of_time": 978,
+  "direct_boards_ok": 1795,
+  "direct_boards_errors": 95,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -343,9 +342,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 77,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -739,7 +738,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 455,
+ "count": 452,
  "items": [
   {
    "company": "Rescale",
@@ -14460,99 +14459,9 @@
    "due_half_hour_utc": "2026-12-02T23:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-03T00:00Z"
-  },
-  {
-   "company": "Rivian",
-   "title": "Software Engineering Intern - Applications (May/June - December 2027)",
-   "location": "Irvine, California; Palo Alto, California",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://jobs.ashbyhq.com/rivianvw.tech/046d2458-3f89-4745-ab71-1f9936788fd4",
-   "posted_utc": "2026-12-02T22:40Z",
-   "posted_hours_ago": 0.1,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-02T22:47Z",
-   "terms": [],
-   "source": [
-    "direct:ashby"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-02T22:52Z",
-   "due_hour_utc": "2026-12-02T23:00Z",
-   "due_half_hour_utc": "2026-12-02T23:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-02T23:00Z"
-  },
-  {
-   "company": "Rivian and Volkswagen Group Technologies",
-   "title": "Software Engineering Intern - Applications (May/June - December 2027)",
-   "location": "Irvine, California; Palo Alto, California",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jobs.ashbyhq.com/rivianvw.tech/046d2458-3f89-4745-ab71-1f9936788fd4",
-   "posted_utc": "2026-12-02T22:40Z",
-   "posted_hours_ago": 0.1,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-02T22:47Z",
-   "terms": [],
-   "source": [
-    "direct:ashby"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-02T22:52Z",
-   "due_hour_utc": "2026-12-02T23:00Z",
-   "due_half_hour_utc": "2026-12-02T23:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-02T23:00Z"
-  },
-  {
-   "company": "Podium",
-   "title": "Software Engineering Intern",
-   "location": "Lehi, Utah",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://job-boards.greenhouse.io/podium81/jobs/8396524",
-   "posted_utc": "2026-12-02T22:47Z",
-   "posted_hours_ago": 0.0,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-02T22:47Z",
-   "terms": [],
-   "source": [
-    "direct:greenhouse"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-02T22:52Z",
-   "due_hour_utc": "2026-12-02T23:00Z",
-   "due_half_hour_utc": "2026-12-02T23:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-02T23:00Z"
   }
  ],
- "backfill_count": 19,
+ "backfill_count": 18,
  "backfill": [
   {
    "company": "Palo Alto Networks",
@@ -15097,36 +15006,6 @@
    "due_half_hour_utc": "2026-12-02T23:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-03T00:00Z"
-  },
-  {
-   "company": "Nasdaq",
-   "title": "Intern US Job Template - Non-Technical",
-   "location": "Atlanta",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://job-boards.greenhouse.io/nasdaq/jobs/4478774009",
-   "posted_utc": "2026-11-07T12:28Z",
-   "posted_hours_ago": 610.3,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-02T22:47Z",
-   "terms": [],
-   "source": [
-    "direct:greenhouse"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-02T22:52Z",
-   "due_hour_utc": "2026-12-02T23:00Z",
-   "due_half_hour_utc": "2026-12-02T23:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-02T23:00Z"
   }
  ]
 }
