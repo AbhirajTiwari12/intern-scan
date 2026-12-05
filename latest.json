@@ -1,32 +1,8 @@
 {
- "run_utc": "2026-12-05T02:49:58Z",
- "elapsed_s": 303.5,
- "new_count": 1,
- "new": [
-  {
-   "company": "IBM",
-   "title": "Intern Application Consultant 2027 \u2013 DPE",
-   "location": "Dallas, US",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=128742",
-   "posted_utc": "2026-12-04T12:00Z",
-   "posted_hours_ago": 14.8,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-05T02:49Z",
-   "terms": [],
-   "source": [
-    "direct:ibm"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-05T03:00:04Z",
+ "elapsed_s": 303.0,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -45,7 +21,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 358,
+   "items": 359,
    "errors": 0
   },
   "swejoblists": {
@@ -75,12 +51,12 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40232,
+   "items": 40233,
    "errors": 15
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 16981,
+   "items": 16982,
    "errors": 15
   },
   "direct:apple": {
@@ -94,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 7,
-   "items": 540,
-   "errors": 94
+   "ok": 14,
+   "items": 866,
+   "errors": 93
   },
   "direct:google": {
    "ok": 1,
@@ -104,9 +80,9 @@
    "errors": 0
   },
   "direct:icims": {
-   "ok": 167,
-   "items": 1166,
-   "errors": 2
+   "ok": 165,
+   "items": 1138,
+   "errors": 4
   },
   "direct:jibe": {
    "ok": 80,
@@ -125,7 +101,7 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 482,
+   "items": 483,
    "errors": 0
   },
   "direct:rippling": {
@@ -164,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1141,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -185,31 +161,31 @@
   }
  },
  "blocked_families": [],
- "errors": 137,
+ "errors": 139,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 972,
+ "skipped_out_of_time": 966,
  "family_seconds": {
-  "workday": 1695,
-  "oracle": 135,
-  "lever": 69,
-  "successfactors": 62,
-  "icims": 62,
-  "ashby": 57,
-  "jibe": 46,
-  "greenhouse": 43,
-  "smartrecruiters": 28,
-  "bamboohr": 21,
-  "avature": 16,
-  "eightfold": 15,
-  "workable": 13,
-  "rippling": 8,
-  "tiktok": 4,
+  "workday": 1683,
+  "lever": 179,
+  "oracle": 155,
+  "icims": 153,
+  "successfactors": 74,
+  "greenhouse": 60,
+  "jibe": 56,
+  "ashby": 41,
+  "smartrecruiters": 36,
+  "bamboohr": 24,
+  "eightfold": 22,
+  "avature": 17,
+  "workable": 14,
+  "rippling": 9,
+  "tiktok": 5,
   "google": 3,
-  "talentbrew": 2,
-  "deshaw": 2,
+  "recruitee": 2,
   "ibm": 1,
-  "recruitee": 1,
+  "deshaw": 1,
+  "talentbrew": 1,
   "amazon": 1,
   "apple": 0
  }
