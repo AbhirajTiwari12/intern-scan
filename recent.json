@@ -1,20 +1,21 @@
 {
- "generated_utc": "2026-12-05T17:32:05Z",
+ "generated_utc": "2026-12-05T17:42:12Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-05T17:27:01Z",
-  "elapsed_s": 304.7,
+  "run_utc": "2026-12-05T17:37:07Z",
+  "elapsed_s": 304.2,
   "new_count": 0,
-  "errors": 124,
+  "errors": 132,
   "blocked_families": [],
-  "skipped_out_of_time": 971,
-  "direct_boards_ok": 1773,
-  "direct_boards_errors": 124,
+  "skipped_out_of_time": 973,
+  "direct_boards_ok": 1763,
+  "direct_boards_errors": 132,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -342,9 +343,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 77,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -738,7 +739,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 504,
+ "count": 502,
  "items": [
   {
    "company": "Airbus",
@@ -15960,66 +15961,6 @@
    "due_hour_utc": "2026-12-02T18:00Z",
    "due_half_hour_utc": "2026-12-02T18:00Z",
    "fast": true,
-   "send_slot_utc": "2026-12-02T18:00Z"
-  },
-  {
-   "company": "Sierra Nevada",
-   "title": "Financial Planning Analyst Intern",
-   "location": "Sparks, NV",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-snc-snc-external-career-site-R0031493?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-02T17:29Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": true,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-02T17:34Z",
-   "due_hour_utc": "2026-12-02T18:00Z",
-   "due_half_hour_utc": "2026-12-02T18:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-02T18:00Z"
-  },
-  {
-   "company": "Nasdaq",
-   "title": "Presales Coordination & Business Support - 2027 Summer Internship",
-   "location": "USA - New York City - New York",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-nasdaq-global-external-site-R0027218?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-02T17:29Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-02T17:34Z",
-   "due_hour_utc": "2026-12-02T18:00Z",
-   "due_half_hour_utc": "2026-12-02T18:00Z",
-   "fast": false,
    "send_slot_utc": "2026-12-02T18:00Z"
   }
  ],
