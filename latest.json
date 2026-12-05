@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-05T19:59:43Z",
- "elapsed_s": 304.2,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-05T20:10:00Z",
+ "elapsed_s": 303.4,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Moog",
+   "title": "Intern, Quality Engineering",
+   "location": "Torrance, CA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-moog-moog-external-career-site-R-26-19822?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-05T20:10Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -71,8 +95,8 @@
   },
   "direct:workday": {
    "ok": 11,
-   "items": 677,
-   "errors": 104
+   "items": 633,
+   "errors": 86
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +114,9 @@
    "errors": 1
   },
   "direct:lever": {
-   "ok": 140,
-   "items": 7264,
-   "errors": 2
+   "ok": 139,
+   "items": 7090,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 80,
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1138,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 147,
+ "errors": 131,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 958,
+ "skipped_out_of_time": 976,
  "family_seconds": {
-  "workday": 1700,
-  "oracle": 151,
-  "lever": 139,
-  "icims": 71,
-  "greenhouse": 65,
-  "ashby": 65,
-  "jibe": 56,
-  "successfactors": 54,
-  "smartrecruiters": 29,
+  "workday": 1706,
+  "lever": 246,
+  "oracle": 121,
+  "successfactors": 41,
+  "ashby": 35,
+  "greenhouse": 29,
   "eightfold": 23,
-  "bamboohr": 23,
-  "avature": 19,
-  "workable": 14,
-  "rippling": 9,
-  "tiktok": 7,
-  "google": 4,
+  "smartrecruiters": 21,
+  "icims": 20,
+  "jibe": 18,
+  "avature": 12,
+  "rippling": 12,
+  "bamboohr": 12,
+  "workable": 7,
+  "tiktok": 4,
+  "google": 3,
   "deshaw": 2,
-  "recruitee": 2,
+  "recruitee": 1,
   "amazon": 1,
-  "talentbrew": 1,
   "ibm": 1,
+  "talentbrew": 1,
   "apple": 1
  }
 }
