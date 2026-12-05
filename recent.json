@@ -1,20 +1,21 @@
 {
- "generated_utc": "2026-12-05T16:10:33Z",
+ "generated_utc": "2026-12-05T16:20:42Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-05T16:05:28Z",
-  "elapsed_s": 304.6,
+  "run_utc": "2026-12-05T16:15:39Z",
+  "elapsed_s": 303.2,
   "new_count": 0,
-  "errors": 119,
+  "errors": 140,
   "blocked_families": [],
-  "skipped_out_of_time": 969,
-  "direct_boards_ok": 1780,
-  "direct_boards_errors": 119,
+  "skipped_out_of_time": 961,
+  "direct_boards_ok": 1767,
+  "direct_boards_errors": 140,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -323,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -342,9 +343,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 77,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -738,7 +739,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 515,
+ "count": 510,
  "items": [
   {
    "company": "TerraPower",
@@ -16201,160 +16202,6 @@
    "published_utc": "2026-12-02T16:32Z",
    "due_hour_utc": "2026-12-02T17:00Z",
    "due_half_hour_utc": "2026-12-02T17:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-02T17:00Z"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Business Program Management INTERN",
-   "location": "Schiphol, NH, NL",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557111282",
-   "posted_utc": "2026-12-01T16:29Z",
-   "posted_hours_ago": 23.6,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-02T16:07Z",
-   "terms": [],
-   "source": [
-    "direct:eightfold"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-02T16:12Z",
-   "due_hour_utc": "2026-12-02T17:00Z",
-   "due_half_hour_utc": "2026-12-02T16:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-02T16:30Z"
-  },
-  {
-   "company": "General Dynamics",
-   "title": "Enterprise Software Asset Management Data Quality Intern",
-   "location": "McLeansville, NC; Chantilly, VA; Pittsfield, MA; Scottsdale, AZ",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://careers-gdms.icims.com/jobs/76212/job?mobile=true&needsRedirect=false",
-   "posted_utc": "2026-12-02T00:00Z",
-   "posted_hours_ago": 16.1,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-02T16:07Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": true,
-   "dc_area": true,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-02T16:12Z",
-   "due_hour_utc": "2026-12-02T17:00Z",
-   "due_half_hour_utc": "2026-12-02T16:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-02T17:00Z"
-  },
-  {
-   "company": "Penn State University",
-   "title": "Navigation, Estimation, and Controls Co-Op",
-   "location": "Warminster, PA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-psu-student-REQ_0000066565?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-02T16:07Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-02T16:12Z",
-   "due_hour_utc": "2026-12-02T17:00Z",
-   "due_half_hour_utc": "2026-12-02T16:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-02T17:00Z"
-  },
-  {
-   "company": "RaceTrac",
-   "title": "Operation Data and Analytics Intern",
-   "location": "Atlanta, GA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Operation-Data-and-Analytics-Intern_R10021034",
-   "posted_utc": "2026-12-02T00:00Z",
-   "posted_hours_ago": 16.1,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-02T16:07Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-02T16:12Z",
-   "due_hour_utc": "2026-12-02T17:00Z",
-   "due_half_hour_utc": "2026-12-02T16:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-02T17:00Z"
-  },
-  {
-   "company": "Trane",
-   "title": "Engineering Co-op",
-   "location": "Clarksville, Tennessee",
-   "tier": "G4",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-tranetechnologies-trane-technologies-car-JR-8542?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-02T16:07Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-02T16:12Z",
-   "due_hour_utc": "2026-12-02T17:00Z",
-   "due_half_hour_utc": "2026-12-02T16:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-02T17:00Z"
   }
