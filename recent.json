@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-05T07:40:36Z",
+ "generated_utc": "2026-12-05T07:50:49Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-05T07:35:31Z",
-  "elapsed_s": 304.2,
+  "run_utc": "2026-12-05T07:45:42Z",
+  "elapsed_s": 306.3,
   "new_count": 0,
-  "errors": 212,
+  "errors": 174,
   "blocked_families": [],
-  "skipped_out_of_time": 892,
-  "direct_boards_ok": 1764,
-  "direct_boards_errors": 212,
+  "skipped_out_of_time": 934,
+  "direct_boards_ok": 1760,
+  "direct_boards_errors": 174,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -100,7 +100,7 @@
    "ats": "workday",
    "ok": false,
    "postings": 245,
-   "err": "com\", \"site\": \"NVIDIAExternalCareerSite\", \"tenant\": \"nvidia\"}: JSONDecodeError Expecting value: line 1 column 1 (char 0)"
+   "err": "myworkdayjobs.com\", \"site\": \"NVIDIAExternalCareerSite\", \"tenant\": \"nvidia\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Physical Intelligence",
@@ -345,7 +345,7 @@
    "ats": "workday",
    "ok": false,
    "postings": 77,
-   "err": ".com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: JSONDecodeError Expecting value: line 1 column 1 (char 0)"
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -681,7 +681,7 @@
    "ats": "workday",
    "ok": false,
    "postings": 224,
-   "err": "wd3.myworkdayjobs.com\", \"site\": \"asmlext1\", \"tenant\": \"asml\"}: JSONDecodeError Expecting value: line 1 column 1 (char 0)"
+   "err": "\"host\": \"asml.wd3.myworkdayjobs.com\", \"site\": \"asmlext1\", \"tenant\": \"asml\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "d_model",
