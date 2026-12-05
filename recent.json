@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-05T08:21:26Z",
+ "generated_utc": "2026-12-05T08:31:39Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-05T08:16:20Z",
-  "elapsed_s": 305.8,
+  "run_utc": "2026-12-05T08:26:33Z",
+  "elapsed_s": 305.7,
   "new_count": 0,
-  "errors": 208,
+  "errors": 186,
   "blocked_families": [],
-  "skipped_out_of_time": 897,
-  "direct_boards_ok": 1763,
-  "direct_boards_errors": 208,
+  "skipped_out_of_time": 920,
+  "direct_boards_ok": 1762,
+  "direct_boards_errors": 186,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -100,7 +100,7 @@
    "ats": "workday",
    "ok": false,
    "postings": 245,
-   "err": "com\", \"site\": \"NVIDIAExternalCareerSite\", \"tenant\": \"nvidia\"}: JSONDecodeError Expecting value: line 1 column 1 (char 0)"
+   "err": "myworkdayjobs.com\", \"site\": \"NVIDIAExternalCareerSite\", \"tenant\": \"nvidia\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Physical Intelligence",
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -681,7 +681,7 @@
    "ats": "workday",
    "ok": false,
    "postings": 224,
-   "err": "\"host\": \"asml.wd3.myworkdayjobs.com\", \"site\": \"asmlext1\", \"tenant\": \"asml\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "wd3.myworkdayjobs.com\", \"site\": \"asmlext1\", \"tenant\": \"asml\"}: JSONDecodeError Expecting value: line 1 column 1 (char 0)"
   },
   {
    "company": "d_model",
@@ -739,7 +739,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 535,
+ "count": 534,
  "items": [
   {
    "company": "University Corporation for Atmospheric Research",
@@ -16928,36 +16928,6 @@
    "due_half_hour_utc": "2026-12-02T09:30Z",
    "fast": true,
    "send_slot_utc": "2026-12-02T09:30Z"
-  },
-  {
-   "company": "Intel",
-   "title": "Automation and ServiceNow - Intern",
-   "location": "Arizona Phoenix",
-   "tier": "B-",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-intel-external-JR0286938?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-02T08:26Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-02T08:31Z",
-   "due_hour_utc": "2026-12-02T09:00Z",
-   "due_half_hour_utc": "2026-12-02T09:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-02T09:00Z"
   }
  ],
  "backfill_count": 16,
