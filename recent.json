@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-05T00:31:59Z",
+ "generated_utc": "2026-12-05T00:42:11Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-05T00:26:55Z",
-  "elapsed_s": 304.3,
-  "new_count": 1,
-  "errors": 130,
+  "run_utc": "2026-12-05T00:37:05Z",
+  "elapsed_s": 305.6,
+  "new_count": 5,
+  "errors": 116,
   "blocked_families": [],
-  "skipped_out_of_time": 973,
-  "direct_boards_ok": 1765,
-  "direct_boards_errors": 130,
+  "skipped_out_of_time": 990,
+  "direct_boards_ok": 1762,
+  "direct_boards_errors": 116,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -21,6 +21,8 @@
    "Google DeepMind",
    "Groq",
    "NVIDIA",
+   "SpaceX",
+   "Zoox",
    "xAI"
   ]
  },
@@ -112,9 +114,9 @@
   {
    "company": "SpaceX",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 3358,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"spacex\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Stripe",
@@ -324,7 +326,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -672,9 +674,9 @@
   {
    "company": "Zoox",
    "ats": "lever",
-   "ok": true,
+   "ok": false,
    "postings": 247,
-   "err": ""
+   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"zoox\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "ASML",
@@ -739,8 +741,166 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 546,
+ "count": 550,
  "items": [
+  {
+   "company": "Skanska",
+   "title": "Data Intern",
+   "location": "Charlotte, NC",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://careers-skanska.icims.com/jobs/10788/job?mobile=true&needsRedirect=false",
+   "posted_utc": "2026-12-04T00:00Z",
+   "posted_hours_ago": 24.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-05T00:37Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-05T00:42Z",
+   "due_hour_utc": "2026-12-05T01:00Z",
+   "due_half_hour_utc": "2026-12-05T01:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-05T01:00Z"
+  },
+  {
+   "company": "TerraPower",
+   "title": "AI Developer Intern - HR Technology & Workforce Intelligence",
+   "location": "Bellevue, WA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535157009",
+   "posted_utc": "2026-12-04T21:21Z",
+   "posted_hours_ago": 3.3,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-05T00:37Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-05T00:42Z",
+   "due_hour_utc": "2026-12-05T01:00Z",
+   "due_half_hour_utc": "2026-12-05T01:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-05T01:00Z"
+  },
+  {
+   "company": "TerraPower",
+   "title": "AI Developer Intern - Finance",
+   "location": "Bellevue, WA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009",
+   "posted_utc": "2026-12-04T21:49Z",
+   "posted_hours_ago": 2.8,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-05T00:37Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-05T00:42Z",
+   "due_hour_utc": "2026-12-05T01:00Z",
+   "due_half_hour_utc": "2026-12-05T01:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-05T01:00Z"
+  },
+  {
+   "company": "TerraPower",
+   "title": "Digital Twin Developer Intern",
+   "location": "Bellevue, WA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535321009",
+   "posted_utc": "2026-12-04T21:59Z",
+   "posted_hours_ago": 2.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-05T00:37Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-05T00:42Z",
+   "due_hour_utc": "2026-12-05T01:00Z",
+   "due_half_hour_utc": "2026-12-05T01:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-05T01:00Z"
+  },
+  {
+   "company": "Digital Control",
+   "title": "Manufacturing Engineering Intern",
+   "location": "Kent, Washington, United States",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://apply.workable.com/digital-control/j/2A497E0393/",
+   "posted_utc": "2026-12-05T00:00Z",
+   "posted_hours_ago": 0.6,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-05T00:37Z",
+   "terms": [],
+   "source": [
+    "direct:workable"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-05T00:42Z",
+   "due_hour_utc": "2026-12-05T01:00Z",
+   "due_half_hour_utc": "2026-12-05T01:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-05T01:00Z"
+  },
   {
    "company": "Relativity",
    "title": "NDE Trainee",
@@ -17244,41 +17404,9 @@
    "due_half_hour_utc": "2026-12-02T01:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-02T02:00Z"
-  },
-  {
-   "company": "Grand Canyon Education",
-   "title": "K12 Educational Development Intern - Data Analytics Student Worker",
-   "location": "Phoenix, AZ",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://gcu.wd1.myworkdayjobs.com/GCEC/job/AZ-Phoenix/K12-Educational-Development---Data-Analytics-Student-Worker--NFWS-_R000069921-1",
-   "posted_utc": "2026-12-01T00:00Z",
-   "posted_hours_ago": 24.6,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-02T00:36Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-02T00:42Z",
-   "due_hour_utc": "2026-12-02T01:00Z",
-   "due_half_hour_utc": "2026-12-02T01:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-02T01:00Z"
   }
  ],
- "backfill_count": 18,
+ "backfill_count": 17,
  "backfill": [
   {
    "company": "Virtu",
@@ -17793,38 +17921,6 @@
    "due_half_hour_utc": "2026-12-02T08:30Z",
    "fast": true,
    "send_slot_utc": "2026-12-02T08:30Z"
-  },
-  {
-   "company": "PPL",
-   "title": "AI Governance & Automation Intern",
-   "location": "Louisville, KY; Providence, RI; Allentown, PA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://careers.pplweb.com/jobs/15403?icims=1&lang=en-us",
-   "posted_utc": "2026-11-05T14:16Z",
-   "posted_hours_ago": 634.3,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-02T00:36Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-02T00:42Z",
-   "due_hour_utc": "2026-12-02T01:00Z",
-   "due_half_hour_utc": "2026-12-02T01:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-02T01:00Z"
   }
  ]
 }
