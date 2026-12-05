@@ -1,22 +1,21 @@
 {
- "generated_utc": "2026-12-05T20:25:13Z",
+ "generated_utc": "2026-12-05T20:35:24Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-05T20:20:09Z",
-  "elapsed_s": 304.3,
-  "new_count": 1,
-  "errors": 152,
+  "run_utc": "2026-12-05T20:30:19Z",
+  "elapsed_s": 304.5,
+  "new_count": 0,
+  "errors": 134,
   "blocked_families": [],
-  "skipped_out_of_time": 959,
-  "direct_boards_ok": 1757,
-  "direct_boards_errors": 152,
+  "skipped_out_of_time": 970,
+  "direct_boards_ok": 1764,
+  "direct_boards_errors": 134,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
    "Boston Dynamics",
-   "Commonwealth Fusion",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -372,9 +371,9 @@
   {
    "company": "Commonwealth Fusion",
    "ats": "lever",
-   "ok": false,
+   "ok": true,
    "postings": 141,
-   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"cfsenergy\"}: HTTPError HTTP Error 502: Bad Gateway"
+   "err": ""
   },
   {
    "company": "Decagon",
@@ -740,7 +739,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 478,
+ "count": 476,
  "items": [
   {
    "company": "Dairyland Power Cooperative",
@@ -15181,66 +15180,6 @@
    "published_utc": "2026-12-02T20:49Z",
    "due_hour_utc": "2026-12-02T21:00Z",
    "due_half_hour_utc": "2026-12-02T21:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-02T21:00Z"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "Aerospace or Industrial Engineer (Aviation Safety & Airworthiness) - Intern",
-   "location": "Marietta, GA, US",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477970297",
-   "posted_utc": "2026-12-02T20:09Z",
-   "posted_hours_ago": 0.2,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-02T20:24Z",
-   "terms": [],
-   "source": [
-    "direct:eightfold"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": true,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-02T20:29Z",
-   "due_hour_utc": "2026-12-02T21:00Z",
-   "due_half_hour_utc": "2026-12-02T20:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-02T20:30Z"
-  },
-  {
-   "company": "Johnson & Johnson",
-   "title": "J&J Manufacturing Co-op Spring 2027",
-   "location": "San Angelo, Texas, United...",
-   "tier": "C-",
-   "group": "2",
-   "crucial": false,
-   "group_label": "Group 2 (C- tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-jj-jj-R-098715?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-02T20:24Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "2",
-   "published_utc": "2026-12-02T20:29Z",
-   "due_hour_utc": "2026-12-02T21:00Z",
-   "due_half_hour_utc": "2026-12-02T20:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-02T21:00Z"
   }
