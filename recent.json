@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-05T06:59:48Z",
+ "generated_utc": "2026-12-05T07:10:02Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-05T06:54:44Z",
-  "elapsed_s": 303.2,
+  "run_utc": "2026-12-05T07:04:57Z",
+  "elapsed_s": 305.4,
   "new_count": 0,
-  "errors": 140,
+  "errors": 166,
   "blocked_families": [],
-  "skipped_out_of_time": 961,
-  "direct_boards_ok": 1767,
-  "direct_boards_errors": 140,
+  "skipped_out_of_time": 936,
+  "direct_boards_ok": 1766,
+  "direct_boards_errors": 166,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -99,7 +99,7 @@
    "ats": "workday",
    "ok": false,
    "postings": 245,
-   "err": "myworkdayjobs.com\", \"site\": \"NVIDIAExternalCareerSite\", \"tenant\": \"nvidia\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "rkdayjobs.com\", \"site\": \"NVIDIAExternalCareerSite\", \"tenant\": \"nvidia\"}: HTTPError HTTP Error 500: Internal Server Error"
   },
   {
    "company": "Physical Intelligence",
@@ -323,7 +323,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -708,7 +708,7 @@
    "ats": "workday",
    "ok": false,
    "postings": 116,
-   "err": "rs.wd5.myworkdayjobs.com\", \"site\": \"Careers_GM\", \"tenant\": \"generalmotors\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "tors.wd5.myworkdayjobs.com\", \"site\": \"Careers_GM\", \"tenant\": \"generalmotors\"}: TimeoutError The read operation timed out"
   }
  ],
  "sections": [
