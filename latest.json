@@ -1,8 +1,55 @@
 {
- "run_utc": "2026-12-05T21:31:22Z",
- "elapsed_s": 304.3,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-05T21:41:34Z",
+ "elapsed_s": 304.4,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "KLA",
+   "title": "Systems Engineering Intern",
+   "location": "Milpitas, CA",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-kla-search-2643782?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-05T21:41Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "KLA",
+   "title": "Supply Chain Planning Intern",
+   "location": "Ann Arbor, MI",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-kla-search-2643686?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-05T21:41Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,12 +98,12 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40207,
+   "items": 40206,
    "errors": 15
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 16973,
+   "items": 16984,
    "errors": 15
   },
   "direct:apple": {
@@ -70,9 +117,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 13,
-   "items": 732,
-   "errors": 98
+   "ok": 22,
+   "items": 1179,
+   "errors": 96
   },
   "direct:google": {
    "ok": 1,
@@ -100,9 +147,9 @@
    "errors": 4
   },
   "direct:eightfold": {
-   "ok": 9,
-   "items": 418,
-   "errors": 1
+   "ok": 10,
+   "items": 479,
+   "errors": 0
   },
   "direct:rippling": {
    "ok": 62,
@@ -140,9 +187,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1138,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +208,32 @@
   }
  },
  "blocked_families": [],
- "errors": 143,
+ "errors": 139,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 962,
+ "skipped_out_of_time": 955,
  "family_seconds": {
-  "workday": 1660,
-  "oracle": 144,
-  "successfactors": 72,
-  "icims": 71,
-  "greenhouse": 56,
-  "jibe": 54,
-  "lever": 53,
-  "ashby": 51,
-  "eightfold": 30,
-  "smartrecruiters": 27,
+  "workday": 1786,
+  "oracle": 154,
+  "lever": 128,
+  "icims": 67,
+  "successfactors": 64,
+  "ashby": 63,
+  "greenhouse": 57,
+  "jibe": 47,
+  "smartrecruiters": 29,
   "bamboohr": 22,
-  "avature": 17,
+  "eightfold": 17,
+  "avature": 16,
   "workable": 13,
-  "rippling": 8,
+  "rippling": 11,
   "tiktok": 5,
   "google": 3,
   "deshaw": 2,
-  "recruitee": 2,
   "ibm": 2,
-  "talentbrew": 1,
   "amazon": 1,
-  "apple": 0
+  "recruitee": 1,
+  "apple": 1,
+  "talentbrew": 1
  }
 }
