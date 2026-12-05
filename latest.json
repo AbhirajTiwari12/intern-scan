@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-05T21:11:03Z",
- "elapsed_s": 303.4,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-05T21:21:10Z",
+ "elapsed_s": 304.2,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Reyes Coca-Cola Bottling",
+   "title": "Data Science Intern",
+   "location": "Niles, IL; Irvine, CA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/1Te?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-05T21:21Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -36,7 +60,7 @@
   },
   "vanshb03": {
    "ok": 1,
-   "items": 2161,
+   "items": 2163,
    "errors": 0
   },
   "speedyapply": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 13,
-   "items": 855,
-   "errors": 94
+   "ok": 18,
+   "items": 1033,
+   "errors": 92
   },
   "direct:google": {
    "ok": 1,
@@ -101,7 +125,7 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 479,
+   "items": 478,
    "errors": 0
   },
   "direct:rippling": {
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 47,
-   "items": 913,
-   "errors": 13
+   "ok": 58,
+   "items": 1138,
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 149,
+ "errors": 136,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 966,
+ "skipped_out_of_time": 963,
  "family_seconds": {
-  "workday": 1775,
-  "successfactors": 251,
-  "lever": 147,
-  "oracle": 117,
-  "eightfold": 33,
-  "ashby": 33,
-  "greenhouse": 30,
-  "smartrecruiters": 20,
-  "icims": 20,
-  "jibe": 18,
-  "avature": 13,
-  "rippling": 12,
-  "bamboohr": 12,
-  "workable": 6,
+  "workday": 1719,
+  "oracle": 148,
+  "lever": 96,
+  "ashby": 66,
+  "icims": 66,
+  "successfactors": 61,
+  "greenhouse": 57,
+  "jibe": 48,
+  "smartrecruiters": 28,
+  "bamboohr": 23,
+  "eightfold": 17,
+  "avature": 17,
+  "workable": 14,
+  "rippling": 11,
   "tiktok": 6,
   "google": 3,
-  "ibm": 2,
-  "deshaw": 1,
-  "talentbrew": 1,
+  "amazon": 2,
+  "deshaw": 2,
   "recruitee": 1,
-  "amazon": 1,
-  "apple": 0
+  "ibm": 1,
+  "apple": 1,
+  "talentbrew": 1
  }
 }
