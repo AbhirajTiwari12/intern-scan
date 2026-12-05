@@ -1,25 +1,27 @@
 {
- "generated_utc": "2026-12-05T07:10:02Z",
+ "generated_utc": "2026-12-05T07:20:14Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-05T07:04:57Z",
-  "elapsed_s": 305.4,
+  "run_utc": "2026-12-05T07:15:08Z",
+  "elapsed_s": 305.6,
   "new_count": 0,
-  "errors": 166,
+  "errors": 183,
   "blocked_families": [],
-  "skipped_out_of_time": 936,
-  "direct_boards_ok": 1766,
-  "direct_boards_errors": 166,
+  "skipped_out_of_time": 923,
+  "direct_boards_ok": 1762,
+  "direct_boards_errors": 183,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
    "Groq",
    "NVIDIA",
+   "Qualcomm",
    "xAI"
   ]
  },
@@ -99,7 +101,7 @@
    "ats": "workday",
    "ok": false,
    "postings": 245,
-   "err": "rkdayjobs.com\", \"site\": \"NVIDIAExternalCareerSite\", \"tenant\": \"nvidia\"}: HTTPError HTTP Error 500: Internal Server Error"
+   "err": "myworkdayjobs.com\", \"site\": \"NVIDIAExternalCareerSite\", \"tenant\": \"nvidia\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Physical Intelligence",
@@ -342,9 +344,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 77,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -680,7 +682,7 @@
    "ats": "workday",
    "ok": false,
    "postings": 224,
-   "err": "\"host\": \"asml.wd3.myworkdayjobs.com\", \"site\": \"asmlext1\", \"tenant\": \"asml\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "wd3.myworkdayjobs.com\", \"site\": \"asmlext1\", \"tenant\": \"asml\"}: JSONDecodeError Expecting value: line 1 column 1 (char 0)"
   },
   {
    "company": "d_model",
@@ -692,9 +694,9 @@
   {
    "company": "Qualcomm",
    "ats": "eightfold",
-   "ok": true,
+   "ok": false,
    "postings": 61,
-   "err": ""
+   "err": "direct:eightfold {\"ats\": \"eightfold\", \"slug\": \"qualcomm\"}: HTTPError HTTP Error 429: TOO MANY REQUESTS"
   },
   {
    "company": "Reliable Robotics",
@@ -708,7 +710,7 @@
    "ats": "workday",
    "ok": false,
    "postings": 116,
-   "err": "tors.wd5.myworkdayjobs.com\", \"site\": \"Careers_GM\", \"tenant\": \"generalmotors\"}: TimeoutError The read operation timed out"
+   "err": "ayjobs.com\", \"site\": \"Careers_GM\", \"tenant\": \"generalmotors\"}: JSONDecodeError Expecting value: line 1 column 1 (char 0)"
   }
  ],
  "sections": [
@@ -738,7 +740,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 544,
+ "count": 539,
  "items": [
   {
    "company": "University Corporation for Atmospheric Research",
@@ -17077,156 +17079,6 @@
    "due_half_hour_utc": "2026-12-02T08:30Z",
    "fast": true,
    "send_slot_utc": "2026-12-02T08:30Z"
-  },
-  {
-   "company": "AQR",
-   "title": "Arbitrage Micro-Intern",
-   "location": "Greenwich, CT",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/1OU?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-02T07:15Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-02T07:20Z",
-   "due_hour_utc": "2026-12-02T08:00Z",
-   "due_half_hour_utc": "2026-12-02T07:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-02T07:30Z"
-  },
-  {
-   "company": "Verition Group",
-   "title": "Technology Intern",
-   "location": "Chicago, CT",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/1OY?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-02T07:15Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-02T07:20Z",
-   "due_hour_utc": "2026-12-02T08:00Z",
-   "due_half_hour_utc": "2026-12-02T07:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-02T08:00Z"
-  },
-  {
-   "company": "Publicis Groupe",
-   "title": "Software Engineering Intern",
-   "location": "Irving, TX; Chicago, IL",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/1P2?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-02T07:15Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-02T07:20Z",
-   "due_hour_utc": "2026-12-02T08:00Z",
-   "due_half_hour_utc": "2026-12-02T07:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-02T08:00Z"
-  },
-  {
-   "company": "IPConfigure",
-   "title": "Quality Assurance Intern, Browser-based Video Surveillance System",
-   "location": "Norfolk, VA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/1OT?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-02T07:15Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": true,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-02T07:20Z",
-   "due_hour_utc": "2026-12-02T08:00Z",
-   "due_half_hour_utc": "2026-12-02T07:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-02T08:00Z"
-  },
-  {
-   "company": "Hook Music",
-   "title": "AI Music Research Intern",
-   "location": "Remote United States",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/1OQ?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-02T07:15Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-02T07:20Z",
-   "due_hour_utc": "2026-12-02T08:00Z",
-   "due_half_hour_utc": "2026-12-02T07:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-02T08:00Z"
   }
  ],
  "backfill_count": 17,
