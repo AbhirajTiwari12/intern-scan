@@ -1,12 +1,12 @@
 {
- "run_utc": "2026-12-05T01:27:56Z",
- "elapsed_s": 302.9,
+ "run_utc": "2026-12-05T01:38:09Z",
+ "elapsed_s": 305.6,
  "new_count": 0,
  "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 17871,
+   "items": 17869,
    "errors": 0
   },
   "zapply": {
@@ -21,7 +21,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 357,
+   "items": 351,
    "errors": 0
   },
   "swejoblists": {
@@ -51,7 +51,7 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40240,
+   "items": 40238,
    "errors": 15
   },
   "direct:ashby": {
@@ -70,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 3,
-   "items": 321,
-   "errors": 103
+   "ok": 10,
+   "items": 709,
+   "errors": 94
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +90,9 @@
    "errors": 1
   },
   "direct:lever": {
-   "ok": 140,
-   "items": 7253,
-   "errors": 2
+   "ok": 138,
+   "items": 7240,
+   "errors": 4
   },
   "direct:workable": {
    "ok": 80,
@@ -121,7 +121,7 @@
   },
   "direct:avature": {
    "ok": 4,
-   "items": 75,
+   "items": 76,
    "errors": 0
   },
   "direct:oracle": {
@@ -161,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 147,
+ "errors": 140,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 967,
+ "skipped_out_of_time": 969,
  "family_seconds": {
-  "workday": 1686,
-  "lever": 138,
-  "oracle": 121,
-  "greenhouse": 70,
-  "successfactors": 49,
-  "jibe": 34,
-  "icims": 34,
-  "ashby": 32,
-  "eightfold": 22,
-  "smartrecruiters": 21,
-  "bamboohr": 15,
-  "avature": 13,
-  "rippling": 12,
-  "workable": 9,
-  "tiktok": 5,
-  "google": 2,
+  "workday": 1713,
+  "lever": 247,
+  "oracle": 135,
+  "icims": 71,
+  "successfactors": 63,
+  "ashby": 54,
+  "greenhouse": 53,
+  "jibe": 52,
+  "smartrecruiters": 29,
+  "eightfold": 26,
+  "bamboohr": 20,
+  "avature": 16,
+  "workable": 14,
+  "rippling": 10,
+  "google": 4,
+  "tiktok": 4,
+  "ibm": 2,
+  "deshaw": 2,
   "talentbrew": 2,
-  "deshaw": 1,
-  "ibm": 1,
+  "recruitee": 2,
   "amazon": 1,
-  "recruitee": 1,
   "apple": 1
  }
 }
