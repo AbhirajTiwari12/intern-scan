@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-05T17:57:29Z",
- "elapsed_s": 304.2,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-05T18:07:46Z",
+ "elapsed_s": 303.5,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "BAE Systems",
+   "title": "Electrical Engineering Internship Summer 2027",
+   "location": "Wayne, New Jersey",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/phenom-bae-systems-132094BR?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-05T18:07Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,7 +75,7 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40208,
+   "items": 40207,
    "errors": 15
   },
   "direct:ashby": {
@@ -71,8 +95,8 @@
   },
   "direct:workday": {
    "ok": 13,
-   "items": 818,
-   "errors": 95
+   "items": 842,
+   "errors": 91
   },
   "direct:google": {
    "ok": 1,
@@ -90,18 +114,18 @@
    "errors": 1
   },
   "direct:lever": {
-   "ok": 140,
-   "items": 7264,
-   "errors": 2
+   "ok": 138,
+   "items": 7243,
+   "errors": 4
   },
   "direct:workable": {
-   "ok": 80,
-   "items": 325,
-   "errors": 4
+   "ok": 0,
+   "items": 0,
+   "errors": 84
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 479,
+   "items": 478,
    "errors": 0
   },
   "direct:rippling": {
@@ -121,7 +145,7 @@
   },
   "direct:avature": {
    "ok": 4,
-   "items": 74,
+   "items": 75,
    "errors": 0
   },
   "direct:oracle": {
@@ -150,9 +174,9 @@
    "errors": 0
   },
   "direct:bamboohr": {
-   "ok": 41,
-   "items": 753,
-   "errors": 6
+   "ok": 46,
+   "items": 827,
+   "errors": 1
   },
   "direct:recruitee": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 145,
+ "errors": 218,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 965,
+ "skipped_out_of_time": 969,
  "family_seconds": {
-  "workday": 1708,
-  "lever": 128,
-  "oracle": 122,
-  "successfactors": 49,
-  "greenhouse": 48,
-  "ashby": 44,
-  "eightfold": 31,
-  "icims": 29,
-  "jibe": 27,
+  "workable": 5048,
+  "workday": 1716,
+  "lever": 264,
+  "oracle": 119,
+  "successfactors": 41,
+  "ashby": 32,
+  "greenhouse": 28,
   "smartrecruiters": 23,
-  "bamboohr": 14,
-  "rippling": 13,
-  "avature": 13,
-  "workable": 7,
-  "tiktok": 6,
+  "eightfold": 21,
+  "icims": 21,
+  "jibe": 19,
+  "avature": 12,
+  "rippling": 12,
+  "bamboohr": 11,
+  "tiktok": 3,
   "google": 3,
-  "deshaw": 2,
-  "recruitee": 1,
   "ibm": 1,
-  "amazon": 1,
+  "deshaw": 1,
+  "recruitee": 1,
   "talentbrew": 1,
-  "apple": 1
+  "amazon": 1,
+  "apple": 0
  }
 }
