@@ -1,9 +1,39 @@
 {
- "generated_utc": "2026-12-05T02:44:43Z",
+ "generated_utc": "2026-12-05T02:55:01Z",
  "window_hours": 72,
  "rule": "Alert every row whose published_utc is after the last alert you sent (or, with no memory, in the 60 minutes before this run). published_utc is set once per posting, so a row never changes or comes back.",
- "count": 136,
+ "count": 137,
  "items": [
+  {
+   "company": "IBM",
+   "title": "Intern Application Consultant 2027 \u2013 DPE",
+   "location": "Dallas, US",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=128742",
+   "posted_utc": "2026-12-04T12:00Z",
+   "posted_hours_ago": 14.8,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-05T02:49Z",
+   "terms": [],
+   "source": [
+    "direct:ibm"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-05T02:55Z",
+   "due_hour_utc": "2026-12-05T03:00Z",
+   "due_half_hour_utc": "2026-12-05T03:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-05T03:00Z"
+  },
   {
    "company": "Applied Materials",
    "title": "Product Line Management Intern",
