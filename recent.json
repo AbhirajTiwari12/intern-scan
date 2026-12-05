@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-05T18:12:50Z",
+ "generated_utc": "2026-12-05T18:22:57Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-05T18:07:46Z",
-  "elapsed_s": 303.5,
-  "new_count": 1,
-  "errors": 218,
+  "run_utc": "2026-12-05T18:17:52Z",
+  "elapsed_s": 304.8,
+  "new_count": 0,
+  "errors": 114,
   "blocked_families": [],
-  "skipped_out_of_time": 969,
-  "direct_boards_ok": 1681,
-  "direct_boards_errors": 218,
+  "skipped_out_of_time": 973,
+  "direct_boards_ok": 1781,
+  "direct_boards_errors": 114,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -20,7 +20,6 @@
    "GM",
    "Google DeepMind",
    "Groq",
-   "Hugging Face",
    "NVIDIA",
    "xAI"
   ]
@@ -449,9 +448,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": false,
+   "ok": true,
    "postings": 2,
-   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Intrinsic",
@@ -695,7 +694,7 @@
    "company": "Qualcomm",
    "ats": "eightfold",
    "ok": true,
-   "postings": 60,
+   "postings": 61,
    "err": ""
   },
   {
@@ -740,7 +739,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 501,
+ "count": 499,
  "items": [
   {
    "company": "BAE Systems",
@@ -15869,66 +15868,6 @@
    "critical": false,
    "section": "4",
    "published_utc": "2026-12-02T18:25Z",
-   "due_hour_utc": "2026-12-02T19:00Z",
-   "due_half_hour_utc": "2026-12-02T18:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-02T19:00Z"
-  },
-  {
-   "company": "General Dynamics",
-   "title": "Cybersecurity Defense and Resilience Intern",
-   "location": "Scottsdale, AZ",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/1Pl?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-02T18:10Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": true,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-02T18:15Z",
-   "due_hour_utc": "2026-12-02T19:00Z",
-   "due_half_hour_utc": "2026-12-02T18:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-02T19:00Z"
-  },
-  {
-   "company": "Stantec",
-   "title": "Architectural Intern",
-   "location": "Chicago, IL, United States",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009149",
-   "posted_utc": "2026-12-02T12:00Z",
-   "posted_hours_ago": 6.2,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-02T18:10Z",
-   "terms": [],
-   "source": [
-    "direct:oracle"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-02T18:15Z",
    "due_hour_utc": "2026-12-02T19:00Z",
    "due_half_hour_utc": "2026-12-02T18:30Z",
    "fast": false,
