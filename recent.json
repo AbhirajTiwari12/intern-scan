@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-05T16:41:07Z",
+ "generated_utc": "2026-12-05T16:51:20Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-05T16:36:02Z",
-  "elapsed_s": 304.2,
+  "run_utc": "2026-12-05T16:46:15Z",
+  "elapsed_s": 304.1,
   "new_count": 0,
-  "errors": 133,
+  "errors": 147,
   "blocked_families": [],
-  "skipped_out_of_time": 970,
-  "direct_boards_ok": 1765,
-  "direct_boards_errors": 133,
+  "skipped_out_of_time": 958,
+  "direct_boards_ok": 1763,
+  "direct_boards_errors": 147,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -204,7 +204,7 @@
    "company": "Google",
    "ats": "google",
    "ok": true,
-   "postings": 72,
+   "postings": 73,
    "err": ""
   },
   {
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -739,7 +739,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 507,
+ "count": 505,
  "items": [
   {
    "company": "TerraPower",
@@ -16048,66 +16048,6 @@
    "critical": false,
    "section": "4",
    "published_utc": "2026-12-02T16:53Z",
-   "due_hour_utc": "2026-12-02T17:00Z",
-   "due_half_hour_utc": "2026-12-02T17:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-02T17:00Z"
-  },
-  {
-   "company": "RTX",
-   "title": "Mechanical Engineering Intern (Summer 2027) (Onsite)",
-   "location": "RI-PORTSMOUTH-PS3",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01892549?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-02T16:37Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": true,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-02T16:42Z",
-   "due_hour_utc": "2026-12-02T17:00Z",
-   "due_half_hour_utc": "2026-12-02T17:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-02T17:00Z"
-  },
-  {
-   "company": "AbbVie",
-   "title": "2027 Biologics Analytical R&D Intern - Data Science (AI/ML) Applications",
-   "location": "North Chicago, IL, us",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017189496",
-   "posted_utc": "2026-12-02T16:30Z",
-   "posted_hours_ago": 0.1,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-02T16:37Z",
-   "terms": [],
-   "source": [
-    "direct:smartrecruiters"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-02T16:42Z",
    "due_hour_utc": "2026-12-02T17:00Z",
    "due_half_hour_utc": "2026-12-02T17:00Z",
    "fast": false,
