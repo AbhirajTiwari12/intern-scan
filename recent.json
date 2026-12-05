@@ -1,22 +1,23 @@
 {
- "generated_utc": "2026-12-05T04:57:23Z",
+ "generated_utc": "2026-12-05T05:07:33Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-05T04:52:17Z",
+  "run_utc": "2026-12-05T05:02:27Z",
   "elapsed_s": 305.6,
   "new_count": 0,
-  "errors": 121,
+  "errors": 139,
   "blocked_families": [],
   "skipped_out_of_time": 977,
-  "direct_boards_ok": 1770,
-  "direct_boards_errors": 121,
+  "direct_boards_ok": 1752,
+  "direct_boards_errors": 139,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
    "Boston Dynamics",
    "Cursor",
+   "GM",
    "Google DeepMind",
    "Groq",
    "NVIDIA",
@@ -140,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2599,
+   "postings": 2600,
    "err": ""
   },
   {
@@ -706,9 +707,9 @@
   {
    "company": "GM",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 116,
-   "err": ""
+   "err": "rs.wd5.myworkdayjobs.com\", \"site\": \"Careers_GM\", \"tenant\": \"generalmotors\"}: HTTPError HTTP Error 429: Too Many Requests"
   }
  ],
  "sections": [
