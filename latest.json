@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-05T04:21:45Z",
- "elapsed_s": 304.5,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-05T04:31:55Z",
+ "elapsed_s": 304.6,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "AMETEK",
+   "title": "Westerly Engineering Intern RI 02891",
+   "location": "Westerly, US",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/successfactors-ametek-1455744200?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-05T04:31Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,12 +75,12 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40235,
+   "items": 40234,
    "errors": 15
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 16991,
+   "items": 16992,
    "errors": 15
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 21,
-   "items": 1253,
-   "errors": 76
+   "ok": 18,
+   "items": 1051,
+   "errors": 73
   },
   "direct:google": {
    "ok": 1,
@@ -100,9 +124,9 @@
    "errors": 4
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 483,
-   "errors": 0
+   "ok": 9,
+   "items": 428,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 62,
@@ -125,9 +149,9 @@
    "errors": 0
   },
   "direct:oracle": {
-   "ok": 101,
+   "ok": 102,
    "items": 4330,
-   "errors": 2
+   "errors": 1
   },
   "direct:tiktok": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 122,
+ "errors": 119,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 976,
+ "skipped_out_of_time": 982,
  "family_seconds": {
-  "workday": 1807,
-  "lever": 219,
-  "oracle": 165,
-  "greenhouse": 49,
-  "successfactors": 48,
-  "ashby": 42,
+  "workday": 1770,
+  "oracle": 154,
+  "lever": 114,
+  "successfactors": 56,
+  "greenhouse": 48,
+  "ashby": 44,
+  "eightfold": 36,
   "jibe": 34,
-  "eightfold": 31,
-  "icims": 29,
-  "smartrecruiters": 24,
+  "icims": 31,
+  "smartrecruiters": 23,
   "bamboohr": 17,
   "avature": 14,
   "rippling": 13,
   "workable": 8,
   "tiktok": 6,
   "google": 3,
-  "talentbrew": 2,
   "deshaw": 2,
   "ibm": 1,
-  "recruitee": 1,
+  "talentbrew": 1,
   "amazon": 1,
+  "recruitee": 1,
   "apple": 1
  }
 }
