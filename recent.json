@@ -1,27 +1,25 @@
 {
- "generated_utc": "2026-12-05T11:35:02Z",
+ "generated_utc": "2026-12-05T11:45:14Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-05T11:29:58Z",
-  "elapsed_s": 304.3,
+  "run_utc": "2026-12-05T11:40:08Z",
+  "elapsed_s": 305.6,
   "new_count": 0,
-  "errors": 201,
+  "errors": 147,
   "blocked_families": [],
-  "skipped_out_of_time": 972,
-  "direct_boards_ok": 1695,
-  "direct_boards_errors": 201,
+  "skipped_out_of_time": 956,
+  "direct_boards_ok": 1765,
+  "direct_boards_errors": 147,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
    "Groq",
    "NVIDIA",
-   "SIG",
    "xAI"
   ]
  },
@@ -253,9 +251,9 @@
   {
    "company": "SIG",
    "ats": "icims",
-   "ok": false,
+   "ok": true,
    "postings": 20,
-   "err": "direct:icims {\"ats\": \"icims\", \"host\": \"careers-sig.icims.com\"}: HTTPError HTTP Error 521: Unknown"
+   "err": ""
   },
   {
    "company": "Tenstorrent",
@@ -344,9 +342,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 77,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
