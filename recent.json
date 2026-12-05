@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-05T13:57:59Z",
+ "generated_utc": "2026-12-05T14:08:06Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-05T13:52:53Z",
-  "elapsed_s": 305.6,
+  "run_utc": "2026-12-05T14:03:03Z",
+  "elapsed_s": 302.9,
   "new_count": 0,
-  "errors": 117,
+  "errors": 141,
   "blocked_families": [],
-  "skipped_out_of_time": 978,
-  "direct_boards_ok": 1773,
-  "direct_boards_errors": 117,
+  "skipped_out_of_time": 960,
+  "direct_boards_ok": 1767,
+  "direct_boards_errors": 141,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -739,7 +739,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 533,
+ "count": 532,
  "items": [
   {
    "company": "TerraPower",
@@ -16868,36 +16868,6 @@
    "due_half_hour_utc": "2026-12-02T14:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-02T15:00Z"
-  },
-  {
-   "company": "Wayve",
-   "title": "Intern, FORGE",
-   "location": "London, United Kingdom; Vancouver, Canada; Sunnyvale, California USA",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://jobs.ashbyhq.com/wayve/cc8748b7-4391-4a04-a302-75413ccd0ee1",
-   "posted_utc": "2026-12-02T13:52Z",
-   "posted_hours_ago": 0.0,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-02T13:54Z",
-   "terms": [],
-   "source": [
-    "direct:ashby"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-02T13:59Z",
-   "due_hour_utc": "2026-12-02T14:00Z",
-   "due_half_hour_utc": "2026-12-02T14:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-02T14:00Z"
   }
  ],
  "backfill_count": 16,
