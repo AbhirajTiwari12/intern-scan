@@ -1,6 +1,6 @@
 {
- "run_utc": "2026-12-05T11:40:08Z",
- "elapsed_s": 305.6,
+ "run_utc": "2026-12-05T11:50:21Z",
+ "elapsed_s": 304.4,
  "new_count": 0,
  "new": [],
  "sources": {
@@ -70,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 20,
-   "items": 1353,
-   "errors": 97
+   "ok": 23,
+   "items": 1177,
+   "errors": 75
   },
   "direct:google": {
    "ok": 1,
@@ -80,9 +80,9 @@
    "errors": 0
   },
   "direct:icims": {
-   "ok": 167,
-   "items": 1161,
-   "errors": 2
+   "ok": 162,
+   "items": 1105,
+   "errors": 7
   },
   "direct:jibe": {
    "ok": 80,
@@ -90,9 +90,9 @@
    "errors": 1
   },
   "direct:lever": {
-   "ok": 134,
-   "items": 7002,
-   "errors": 8
+   "ok": 140,
+   "items": 7255,
+   "errors": 2
   },
   "direct:workable": {
    "ok": 80,
@@ -100,9 +100,9 @@
    "errors": 4
   },
   "direct:eightfold": {
-   "ok": 9,
-   "items": 424,
-   "errors": 1
+   "ok": 10,
+   "items": 479,
+   "errors": 0
   },
   "direct:rippling": {
    "ok": 62,
@@ -140,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1138,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 147,
+ "errors": 124,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 956,
+ "skipped_out_of_time": 975,
  "family_seconds": {
-  "workday": 1719,
-  "lever": 451,
-  "oracle": 122,
-  "ashby": 54,
-  "greenhouse": 51,
-  "eightfold": 42,
-  "successfactors": 34,
-  "icims": 34,
-  "jibe": 28,
-  "smartrecruiters": 24,
-  "bamboohr": 14,
-  "avature": 13,
-  "rippling": 13,
-  "workable": 7,
-  "tiktok": 4,
+  "workday": 1788,
+  "oracle": 142,
+  "icims": 74,
+  "successfactors": 71,
+  "greenhouse": 59,
+  "lever": 57,
+  "jibe": 56,
+  "ashby": 51,
+  "eightfold": 32,
+  "smartrecruiters": 28,
+  "bamboohr": 23,
+  "avature": 17,
+  "workable": 13,
+  "rippling": 9,
+  "tiktok": 5,
   "google": 4,
   "deshaw": 2,
-  "ibm": 1,
-  "amazon": 1,
-  "talentbrew": 1,
+  "ibm": 2,
   "recruitee": 1,
+  "talentbrew": 1,
+  "amazon": 1,
   "apple": 1
  }
 }
