@@ -1,52 +1,29 @@
 {
- "run_utc": "2026-12-05T00:16:45Z",
- "elapsed_s": 304.1,
- "new_count": 2,
+ "run_utc": "2026-12-05T00:26:55Z",
+ "elapsed_s": 304.3,
+ "new_count": 1,
  "new": [
   {
-   "company": "Altera",
-   "title": "Embedded Solutions-Intern",
-   "location": "San Jose, California, United States",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
+   "company": "Relativity",
+   "title": "NDE Trainee",
+   "location": "Long Beach, California, United States",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
    "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-altera-altera-R03581?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-05T00:16Z",
+   "url": "https://boards.greenhouse.io/relativity/jobs/8950745002?gh_jid=8950745002",
+   "posted_utc": "2026-12-05T00:22Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-05T00:26Z",
    "terms": [],
    "source": [
-    "zapply"
+    "direct:greenhouse"
    ],
-   "eligibility": "unknown",
+   "eligibility": "ok",
    "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "North Carolina's Electric Cooperatives",
-   "title": "Cybersecurity Intern",
-   "location": "Raleigh, NC",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/1SR?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-05T00:16Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
+   "citizen_heavy_company": true,
    "dc_area": false
   }
  ],
@@ -98,12 +75,12 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40232,
+   "items": 40236,
    "errors": 15
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 16979,
+   "items": 16980,
    "errors": 15
   },
   "direct:apple": {
@@ -117,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 9,
-   "items": 670,
-   "errors": 74
+   "ok": 13,
+   "items": 929,
+   "errors": 87
   },
   "direct:google": {
    "ok": 1,
@@ -153,7 +130,7 @@
   },
   "direct:rippling": {
    "ok": 62,
-   "items": 2035,
+   "items": 2036,
    "errors": 3
   },
   "direct:amazon": {
@@ -168,7 +145,7 @@
   },
   "direct:avature": {
    "ok": 4,
-   "items": 75,
+   "items": 74,
    "errors": 0
   },
   "direct:oracle": {
@@ -187,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1141,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -208,21 +185,21 @@
   }
  },
  "blocked_families": [],
- "errors": 118,
+ "errors": 130,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 990,
+ "skipped_out_of_time": 973,
  "family_seconds": {
-  "workday": 1698,
-  "lever": 129,
-  "oracle": 128,
+  "workday": 1772,
+  "lever": 134,
+  "oracle": 126,
   "greenhouse": 47,
-  "ashby": 43,
-  "successfactors": 43,
-  "eightfold": 37,
-  "icims": 29,
-  "jibe": 28,
-  "smartrecruiters": 26,
+  "successfactors": 47,
+  "ashby": 44,
+  "jibe": 30,
+  "icims": 30,
+  "eightfold": 29,
+  "smartrecruiters": 23,
   "bamboohr": 14,
   "avature": 14,
   "rippling": 13,
@@ -230,10 +207,10 @@
   "tiktok": 5,
   "google": 3,
   "deshaw": 2,
-  "ibm": 2,
-  "recruitee": 1,
-  "talentbrew": 1,
+  "ibm": 1,
   "amazon": 1,
+  "talentbrew": 1,
+  "recruitee": 1,
   "apple": 1
  }
 }
