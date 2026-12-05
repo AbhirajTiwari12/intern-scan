@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-05T00:42:11Z",
+ "generated_utc": "2026-12-05T00:52:19Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-05T00:37:05Z",
-  "elapsed_s": 305.6,
+  "run_utc": "2026-12-05T00:47:16Z",
+  "elapsed_s": 302.9,
   "new_count": 5,
-  "errors": 116,
+  "errors": 142,
   "blocked_families": [],
-  "skipped_out_of_time": 990,
-  "direct_boards_ok": 1762,
-  "direct_boards_errors": 116,
+  "skipped_out_of_time": 972,
+  "direct_boards_ok": 1754,
+  "direct_boards_errors": 142,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -21,8 +21,6 @@
    "Google DeepMind",
    "Groq",
    "NVIDIA",
-   "SpaceX",
-   "Zoox",
    "xAI"
   ]
  },
@@ -31,7 +29,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 663,
+   "postings": 662,
    "err": ""
   },
   {
@@ -114,9 +112,9 @@
   {
    "company": "SpaceX",
    "ats": "greenhouse",
-   "ok": false,
-   "postings": 3358,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"spacex\"}: TimeoutError The read operation timed out"
+   "ok": true,
+   "postings": 3359,
+   "err": ""
   },
   {
    "company": "Stripe",
@@ -143,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2604,
+   "postings": 2603,
    "err": ""
   },
   {
@@ -199,7 +197,7 @@
    "company": "Figma",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 134,
+   "postings": 133,
    "err": ""
   },
   {
@@ -674,9 +672,9 @@
   {
    "company": "Zoox",
    "ats": "lever",
-   "ok": false,
+   "ok": true,
    "postings": 247,
-   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"zoox\"}: TimeoutError The read operation timed out"
+   "err": ""
   },
   {
    "company": "ASML",
@@ -741,8 +739,159 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 550,
+ "count": 555,
  "items": [
+  {
+   "company": "Parsons",
+   "title": "Missile Guidance & Control Systems Intern (Summer 2027)",
+   "location": "AL, Huntsville, R189305",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-parsons-search-R189305?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-05T00:47Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-05T00:52Z",
+   "due_hour_utc": "2026-12-05T01:00Z",
+   "due_half_hour_utc": "2026-12-05T01:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-05T01:00Z"
+  },
+  {
+   "company": "Tencent",
+   "title": "Large Model Algorithm Researcher Intern",
+   "location": "California-Palo Alto",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-tencent-tencent-careers-R108458?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-05T00:47Z",
+   "terms": [],
+   "source": [
+    "zapply",
+    "zapply-ml"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-05T00:52Z",
+   "due_hour_utc": "2026-12-05T01:00Z",
+   "due_half_hour_utc": "2026-12-05T01:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-05T01:00Z"
+  },
+  {
+   "company": "DLH Corporation",
+   "title": "AI & Technology Support Intern",
+   "location": "Remote United States",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/1ST?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-05T00:47Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-05T00:52Z",
+   "due_hour_utc": "2026-12-05T01:00Z",
+   "due_half_hour_utc": "2026-12-05T01:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-05T01:00Z"
+  },
+  {
+   "company": "W J Deutsch & Sons",
+   "title": "Cybersecurity Intern",
+   "location": "Stamford, CT",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/1SV?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-05T00:47Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-05T00:52Z",
+   "due_hour_utc": "2026-12-05T01:00Z",
+   "due_half_hour_utc": "2026-12-05T01:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-05T01:00Z"
+  },
+  {
+   "company": "Teradyne",
+   "title": "Software Engineering Intern",
+   "location": "Tualatin, OR",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/1SU?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-05T00:47Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-05T00:52Z",
+   "due_hour_utc": "2026-12-05T01:00Z",
+   "due_half_hour_utc": "2026-12-05T01:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-05T01:00Z"
+  },
   {
    "company": "Skanska",
    "title": "Data Intern",
