@@ -1,21 +1,20 @@
 {
- "generated_utc": "2026-12-05T15:50:10Z",
+ "generated_utc": "2026-12-05T16:00:23Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-05T15:45:05Z",
-  "elapsed_s": 304.7,
+  "run_utc": "2026-12-05T15:55:17Z",
+  "elapsed_s": 305.6,
   "new_count": 0,
-  "errors": 132,
+  "errors": 140,
   "blocked_families": [],
-  "skipped_out_of_time": 969,
-  "direct_boards_ok": 1767,
-  "direct_boards_errors": 132,
+  "skipped_out_of_time": 959,
+  "direct_boards_ok": 1769,
+  "direct_boards_errors": 140,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -343,9 +342,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 77,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -739,7 +738,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 519,
+ "count": 517,
  "items": [
   {
    "company": "TerraPower",
@@ -16418,66 +16417,6 @@
    "due_half_hour_utc": "2026-12-02T16:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-02T17:00Z"
-  },
-  {
-   "company": "Emerson",
-   "title": "Hardware Engineering Intern - Digital",
-   "location": "Austin, TX, United States",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008993",
-   "posted_utc": "2026-12-02T12:00Z",
-   "posted_hours_ago": 3.8,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-02T15:46Z",
-   "terms": [],
-   "source": [
-    "direct:oracle"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-02T15:51Z",
-   "due_hour_utc": "2026-12-02T16:00Z",
-   "due_half_hour_utc": "2026-12-02T16:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-02T16:00Z"
-  },
-  {
-   "company": "General Atomics",
-   "title": "Intern - Research & Development",
-   "location": "Poway, California",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/brassring-general-atomics-5238167?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-02T15:46Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-02T15:51Z",
-   "due_hour_utc": "2026-12-02T16:00Z",
-   "due_half_hour_utc": "2026-12-02T16:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-02T16:00Z"
   }
  ],
  "backfill_count": 16,
