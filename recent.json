@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-05T08:01:00Z",
+ "generated_utc": "2026-12-05T08:11:13Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-05T07:55:56Z",
-  "elapsed_s": 304.2,
+  "run_utc": "2026-12-05T08:06:10Z",
+  "elapsed_s": 303.0,
   "new_count": 0,
-  "errors": 249,
+  "errors": 181,
   "blocked_families": [],
-  "skipped_out_of_time": 845,
-  "direct_boards_ok": 1774,
-  "direct_boards_errors": 249,
+  "skipped_out_of_time": 926,
+  "direct_boards_ok": 1761,
+  "direct_boards_errors": 181,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -21,6 +21,7 @@
    "Google DeepMind",
    "Groq",
    "NVIDIA",
+   "Netflix",
    "xAI"
   ]
  },
@@ -100,7 +101,7 @@
    "ats": "workday",
    "ok": false,
    "postings": 245,
-   "err": "com\", \"site\": \"NVIDIAExternalCareerSite\", \"tenant\": \"nvidia\"}: JSONDecodeError Expecting value: line 1 column 1 (char 0)"
+   "err": "myworkdayjobs.com\", \"site\": \"NVIDIAExternalCareerSite\", \"tenant\": \"nvidia\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Physical Intelligence",
@@ -204,7 +205,7 @@
    "company": "Google",
    "ats": "google",
    "ok": true,
-   "postings": 73,
+   "postings": 72,
    "err": ""
   },
   {
@@ -345,7 +346,7 @@
    "ats": "workday",
    "ok": false,
    "postings": 77,
-   "err": ".com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: JSONDecodeError Expecting value: line 1 column 1 (char 0)"
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -497,9 +498,9 @@
   {
    "company": "Netflix",
    "ats": "eightfold",
-   "ok": true,
+   "ok": false,
    "postings": 11,
-   "err": ""
+   "err": "{\"ats\": \"eightfold\", \"host\": \"explore.jobs.netflix.net\", \"slug\": \"netflix\"}: HTTPError HTTP Error 429: TOO MANY REQUESTS"
   },
   {
    "company": "Notion",
@@ -681,7 +682,7 @@
    "ats": "workday",
    "ok": false,
    "postings": 224,
-   "err": "wd3.myworkdayjobs.com\", \"site\": \"asmlext1\", \"tenant\": \"asml\"}: JSONDecodeError Expecting value: line 1 column 1 (char 0)"
+   "err": "\"host\": \"asml.wd3.myworkdayjobs.com\", \"site\": \"asmlext1\", \"tenant\": \"asml\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "d_model",
@@ -709,7 +710,7 @@
    "ats": "workday",
    "ok": false,
    "postings": 116,
-   "err": "ayjobs.com\", \"site\": \"Careers_GM\", \"tenant\": \"generalmotors\"}: JSONDecodeError Expecting value: line 1 column 1 (char 0)"
+   "err": "rs.wd5.myworkdayjobs.com\", \"site\": \"Careers_GM\", \"tenant\": \"generalmotors\"}: HTTPError HTTP Error 429: Too Many Requests"
   }
  ],
  "sections": [
