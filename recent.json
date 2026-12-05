@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-05T08:11:13Z",
+ "generated_utc": "2026-12-05T08:21:26Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-05T08:06:10Z",
-  "elapsed_s": 303.0,
+  "run_utc": "2026-12-05T08:16:20Z",
+  "elapsed_s": 305.8,
   "new_count": 0,
-  "errors": 181,
+  "errors": 208,
   "blocked_families": [],
-  "skipped_out_of_time": 926,
-  "direct_boards_ok": 1761,
-  "direct_boards_errors": 181,
+  "skipped_out_of_time": 897,
+  "direct_boards_ok": 1763,
+  "direct_boards_errors": 208,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -21,7 +21,6 @@
    "Google DeepMind",
    "Groq",
    "NVIDIA",
-   "Netflix",
    "xAI"
   ]
  },
@@ -101,7 +100,7 @@
    "ats": "workday",
    "ok": false,
    "postings": 245,
-   "err": "myworkdayjobs.com\", \"site\": \"NVIDIAExternalCareerSite\", \"tenant\": \"nvidia\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "com\", \"site\": \"NVIDIAExternalCareerSite\", \"tenant\": \"nvidia\"}: JSONDecodeError Expecting value: line 1 column 1 (char 0)"
   },
   {
    "company": "Physical Intelligence",
@@ -205,7 +204,7 @@
    "company": "Google",
    "ats": "google",
    "ok": true,
-   "postings": 72,
+   "postings": 73,
    "err": ""
   },
   {
@@ -325,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -498,9 +497,9 @@
   {
    "company": "Netflix",
    "ats": "eightfold",
-   "ok": false,
+   "ok": true,
    "postings": 11,
-   "err": "{\"ats\": \"eightfold\", \"host\": \"explore.jobs.netflix.net\", \"slug\": \"netflix\"}: HTTPError HTTP Error 429: TOO MANY REQUESTS"
+   "err": ""
   },
   {
    "company": "Notion",
@@ -710,7 +709,7 @@
    "ats": "workday",
    "ok": false,
    "postings": 116,
-   "err": "rs.wd5.myworkdayjobs.com\", \"site\": \"Careers_GM\", \"tenant\": \"generalmotors\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "ayjobs.com\", \"site\": \"Careers_GM\", \"tenant\": \"generalmotors\"}: JSONDecodeError Expecting value: line 1 column 1 (char 0)"
   }
  ],
  "sections": [
@@ -740,7 +739,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 538,
+ "count": 535,
  "items": [
   {
    "company": "University Corporation for Atmospheric Research",
@@ -16958,96 +16957,6 @@
    "due_hour_utc": "2026-12-02T09:00Z",
    "due_half_hour_utc": "2026-12-02T09:00Z",
    "fast": true,
-   "send_slot_utc": "2026-12-02T09:00Z"
-  },
-  {
-   "company": "ExxonMobil",
-   "title": "KLGBC Information Technology Internship Program",
-   "location": "",
-   "tier": "G4",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-KLGBC-Information-Technology-Internship-Program-Fede-50088/1407531400/",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-02T08:16Z",
-   "terms": [],
-   "source": [
-    "direct:successfactors"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-02T08:21Z",
-   "due_hour_utc": "2026-12-02T09:00Z",
-   "due_half_hour_utc": "2026-12-02T08:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-02T09:00Z"
-  },
-  {
-   "company": "Westinghouse Electric Company",
-   "title": "Summer Intern - Delivery Stream Engineering",
-   "location": "",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Delivery-Stream-Engineering-PA-16006/1436990700/",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-02T08:16Z",
-   "terms": [],
-   "source": [
-    "direct:successfactors"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-02T08:21Z",
-   "due_hour_utc": "2026-12-02T09:00Z",
-   "due_half_hour_utc": "2026-12-02T08:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-02T09:00Z"
-  },
-  {
-   "company": "Westinghouse Electric Company",
-   "title": "Summer Intern - Computer Aided Engineering",
-   "location": "",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Computer-Aided-Engineering-PA-16006/1447267500/",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-02T08:16Z",
-   "terms": [],
-   "source": [
-    "direct:successfactors"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-02T08:21Z",
-   "due_hour_utc": "2026-12-02T09:00Z",
-   "due_half_hour_utc": "2026-12-02T08:30Z",
-   "fast": false,
    "send_slot_utc": "2026-12-02T09:00Z"
   }
  ],
