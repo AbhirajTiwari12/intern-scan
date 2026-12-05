@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-04T23:51:20Z",
+ "generated_utc": "2026-12-05T00:01:29Z",
  "window_hours": 72,
  "rule": "Alert every row whose published_utc is after the last alert you sent (or, with no memory, in the 60 minutes before this run). published_utc is set once per posting, so a row never changes or comes back.",
- "count": 147,
+ "count": 146,
  "items": [
   {
    "company": "IBM",
@@ -4410,36 +4410,6 @@
    "critical": true,
    "section": "critical",
    "published_utc": "2026-12-02T00:11Z",
-   "due_hour_utc": "2026-12-02T01:00Z",
-   "due_half_hour_utc": "2026-12-02T00:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-02T00:30Z"
-  },
-  {
-   "company": "RTX",
-   "title": "Data Science Engineering Co-Op (January 2027) (Hybrid)",
-   "location": "PR-AGUADILLA",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01883759?s=gh-awesome-ml-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-01T23:56Z",
-   "terms": [],
-   "source": [
-    "zapply-ml"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": true,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-02T00:01Z",
    "due_hour_utc": "2026-12-02T01:00Z",
    "due_half_hour_utc": "2026-12-02T00:30Z",
    "fast": true,
