@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-05T05:02:27Z",
- "elapsed_s": 305.6,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-05T05:12:46Z",
+ "elapsed_s": 303.4,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "University Corporation for Atmospheric Research",
+   "title": "NSF Unidata Student Intern",
+   "location": "Boulder, CO",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/1T9?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-05T05:12Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -16,7 +40,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 334,
+   "items": 335,
    "errors": 0
   },
   "applyguy": {
@@ -36,7 +60,7 @@
   },
   "vanshb03": {
    "ok": 1,
-   "items": 2167,
+   "items": 2170,
    "errors": 0
   },
   "speedyapply": {
@@ -51,12 +75,12 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40217,
+   "items": 40218,
    "errors": 15
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 16993,
+   "items": 16992,
    "errors": 15
   },
   "direct:apple": {
@@ -71,8 +95,8 @@
   },
   "direct:workday": {
    "ok": 6,
-   "items": 496,
-   "errors": 90
+   "items": 454,
+   "errors": 105
   },
   "direct:google": {
    "ok": 1,
@@ -81,7 +105,7 @@
   },
   "direct:icims": {
    "ok": 167,
-   "items": 1165,
+   "items": 1161,
    "errors": 2
   },
   "direct:jibe": {
@@ -90,9 +114,9 @@
    "errors": 1
   },
   "direct:lever": {
-   "ok": 138,
-   "items": 7185,
-   "errors": 4
+   "ok": 140,
+   "items": 7253,
+   "errors": 2
   },
   "direct:workable": {
    "ok": 80,
@@ -100,9 +124,9 @@
    "errors": 4
   },
   "direct:eightfold": {
-   "ok": 9,
-   "items": 427,
-   "errors": 1
+   "ok": 10,
+   "items": 480,
+   "errors": 0
   },
   "direct:rippling": {
    "ok": 62,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 139,
+ "errors": 151,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 977,
+ "skipped_out_of_time": 962,
  "family_seconds": {
-  "workday": 1721,
-  "lever": 456,
-  "oracle": 151,
-  "eightfold": 63,
-  "ashby": 50,
-  "successfactors": 44,
-  "greenhouse": 44,
-  "icims": 33,
-  "jibe": 28,
-  "smartrecruiters": 25,
-  "bamboohr": 14,
-  "avature": 14,
-  "rippling": 12,
-  "workable": 7,
-  "tiktok": 5,
-  "google": 4,
+  "workday": 1785,
+  "oracle": 164,
+  "successfactors": 69,
+  "ashby": 66,
+  "icims": 62,
+  "greenhouse": 50,
+  "jibe": 46,
+  "lever": 45,
+  "smartrecruiters": 28,
+  "bamboohr": 18,
+  "avature": 16,
+  "eightfold": 14,
+  "workable": 13,
+  "rippling": 8,
+  "tiktok": 4,
+  "google": 3,
+  "recruitee": 2,
   "deshaw": 2,
+  "talentbrew": 2,
   "ibm": 1,
   "amazon": 1,
-  "talentbrew": 1,
-  "recruitee": 1,
-  "apple": 1
+  "apple": 0
  }
 }

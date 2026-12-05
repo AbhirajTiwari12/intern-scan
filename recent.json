@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-05T05:07:33Z",
+ "generated_utc": "2026-12-05T05:17:49Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-05T05:02:27Z",
-  "elapsed_s": 305.6,
-  "new_count": 0,
-  "errors": 139,
+  "run_utc": "2026-12-05T05:12:46Z",
+  "elapsed_s": 303.4,
+  "new_count": 1,
+  "errors": 151,
   "blocked_families": [],
-  "skipped_out_of_time": 977,
-  "direct_boards_ok": 1752,
-  "direct_boards_errors": 139,
+  "skipped_out_of_time": 962,
+  "direct_boards_ok": 1755,
+  "direct_boards_errors": 151,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -29,7 +29,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 667,
+   "postings": 668,
    "err": ""
   },
   {
@@ -741,6 +741,36 @@
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
  "count": 550,
  "items": [
+  {
+   "company": "University Corporation for Atmospheric Research",
+   "title": "NSF Unidata Student Intern",
+   "location": "Boulder, CO",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/1T9?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-05T05:12Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-05T05:17Z",
+   "due_hour_utc": "2026-12-05T06:00Z",
+   "due_half_hour_utc": "2026-12-05T05:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-05T06:00Z"
+  },
   {
    "company": "AMETEK",
    "title": "Westerly Engineering Intern RI 02891",
@@ -17378,36 +17408,6 @@
    "due_half_hour_utc": "2026-12-02T05:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-02T06:00Z"
-  },
-  {
-   "company": "Amazon.com Services LLC",
-   "title": "UX Researcher Intern \u2013 Summer 2027",
-   "location": "Seattle, WA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/amazon-3ee22c3f-d814-41d6-9e53-70ee2d5973c9?s=gh-awesome-ml-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-02T05:12Z",
-   "terms": [],
-   "source": [
-    "zapply-ml"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-02T05:17Z",
-   "due_hour_utc": "2026-12-02T06:00Z",
-   "due_half_hour_utc": "2026-12-02T05:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-02T05:30Z"
   }
  ],
  "backfill_count": 17,
