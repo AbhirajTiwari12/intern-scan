@@ -1,6 +1,6 @@
 {
- "run_utc": "2026-12-05T03:51:18Z",
- "elapsed_s": 303.4,
+ "run_utc": "2026-12-05T04:01:24Z",
+ "elapsed_s": 305.6,
  "new_count": 0,
  "new": [],
  "sources": {
@@ -51,7 +51,7 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40234,
+   "items": 40233,
    "errors": 15
   },
   "direct:ashby": {
@@ -70,8 +70,8 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 8,
-   "items": 690,
+   "ok": 9,
+   "items": 803,
    "errors": 88
   },
   "direct:google": {
@@ -95,9 +95,9 @@
    "errors": 2
   },
   "direct:workable": {
-   "ok": 0,
-   "items": 0,
-   "errors": 84
+   "ok": 80,
+   "items": 325,
+   "errors": 4
   },
   "direct:eightfold": {
    "ok": 10,
@@ -125,9 +125,9 @@
    "errors": 0
   },
   "direct:oracle": {
-   "ok": 102,
+   "ok": 101,
    "items": 4330,
-   "errors": 1
+   "errors": 2
   },
   "direct:tiktok": {
    "ok": 1,
@@ -140,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 47,
-   "items": 916,
-   "errors": 13
+   "ok": 58,
+   "items": 1141,
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 224,
+ "errors": 134,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 977,
+ "skipped_out_of_time": 976,
  "family_seconds": {
-  "workable": 5047,
-  "workday": 1668,
-  "successfactors": 254,
-  "oracle": 135,
-  "lever": 109,
-  "ashby": 31,
-  "greenhouse": 25,
-  "eightfold": 24,
-  "smartrecruiters": 20,
-  "icims": 19,
-  "jibe": 18,
+  "workday": 1742,
+  "lever": 219,
+  "oracle": 158,
+  "ashby": 48,
+  "successfactors": 44,
+  "greenhouse": 42,
+  "icims": 32,
+  "jibe": 30,
+  "eightfold": 27,
+  "smartrecruiters": 24,
+  "bamboohr": 15,
   "avature": 14,
-  "rippling": 12,
-  "bamboohr": 11,
-  "tiktok": 3,
-  "google": 2,
-  "talentbrew": 2,
-  "ibm": 1,
-  "deshaw": 1,
+  "rippling": 13,
+  "workable": 8,
+  "tiktok": 5,
+  "google": 4,
+  "deshaw": 2,
+  "amazon": 2,
+  "ibm": 2,
+  "talentbrew": 1,
   "recruitee": 1,
-  "amazon": 1,
-  "apple": 0
+  "apple": 1
  }
 }
