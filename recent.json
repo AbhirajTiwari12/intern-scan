@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-06T15:55:36Z",
+ "generated_utc": "2026-12-06T16:05:46Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-06T15:50:33Z",
-  "elapsed_s": 303.4,
+  "run_utc": "2026-12-06T16:00:42Z",
+  "elapsed_s": 304.2,
   "new_count": 0,
-  "errors": 136,
+  "errors": 119,
   "blocked_families": [],
-  "skipped_out_of_time": 968,
-  "direct_boards_ok": 1764,
-  "direct_boards_errors": 136,
+  "skipped_out_of_time": 983,
+  "direct_boards_ok": 1766,
+  "direct_boards_errors": 119,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -21,7 +21,7 @@
    "Google DeepMind",
    "Groq",
    "NVIDIA",
-   "Netflix",
+   "Zoox",
    "xAI"
   ]
  },
@@ -498,9 +498,9 @@
   {
    "company": "Netflix",
    "ats": "eightfold",
-   "ok": false,
+   "ok": true,
    "postings": 11,
-   "err": "{\"ats\": \"eightfold\", \"host\": \"explore.jobs.netflix.net\", \"slug\": \"netflix\"}: HTTPError HTTP Error 429: TOO MANY REQUESTS"
+   "err": ""
   },
   {
    "company": "Notion",
@@ -673,9 +673,9 @@
   {
    "company": "Zoox",
    "ats": "lever",
-   "ok": true,
+   "ok": false,
    "postings": 247,
-   "err": ""
+   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"zoox\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "ASML",
