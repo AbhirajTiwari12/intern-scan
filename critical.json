@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-06T17:27:21Z",
+ "generated_utc": "2026-12-06T17:37:31Z",
  "window_hours": 72,
  "rule": "Alert every row whose published_utc is after the last alert you sent (or, with no memory, in the 60 minutes before this run). published_utc is set once per posting, so a row never changes or comes back.",
- "count": 98,
+ "count": 97,
  "items": [
   {
    "company": "Honeywell",
@@ -2930,36 +2930,6 @@
    "critical": true,
    "section": "critical",
    "published_utc": "2026-12-03T17:57Z",
-   "due_hour_utc": "2026-12-03T18:00Z",
-   "due_half_hour_utc": "2026-12-03T18:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-03T18:00Z"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "AI/ Supply Chain Intelligence Intern",
-   "location": "MI,US",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477452684",
-   "posted_utc": "2026-12-03T17:16Z",
-   "posted_hours_ago": 0.3,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-03T17:32Z",
-   "terms": [],
-   "source": [
-    "direct:eightfold"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": true,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-03T17:37Z",
    "due_hour_utc": "2026-12-03T18:00Z",
    "due_half_hour_utc": "2026-12-03T18:00Z",
    "fast": true,

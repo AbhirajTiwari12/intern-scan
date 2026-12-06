@@ -1,20 +1,21 @@
 {
- "generated_utc": "2026-12-06T17:27:21Z",
+ "generated_utc": "2026-12-06T17:37:31Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-06T17:22:15Z",
+  "run_utc": "2026-12-06T17:32:25Z",
   "elapsed_s": 305.7,
   "new_count": 0,
-  "errors": 131,
+  "errors": 148,
   "blocked_families": [],
-  "skipped_out_of_time": 968,
-  "direct_boards_ok": 1769,
-  "direct_boards_errors": 131,
+  "skipped_out_of_time": 956,
+  "direct_boards_ok": 1764,
+  "direct_boards_errors": 148,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -342,9 +343,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 77,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -738,7 +739,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 388,
+ "count": 387,
  "items": [
   {
    "company": "Capital Blue Cross",
@@ -12464,36 +12465,6 @@
    "due_hour_utc": "2026-12-03T18:00Z",
    "due_half_hour_utc": "2026-12-03T18:00Z",
    "fast": false,
-   "send_slot_utc": "2026-12-03T18:00Z"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "AI/ Supply Chain Intelligence Intern",
-   "location": "MI,US",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477452684",
-   "posted_utc": "2026-12-03T17:16Z",
-   "posted_hours_ago": 0.3,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-03T17:32Z",
-   "terms": [],
-   "source": [
-    "direct:eightfold"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": true,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-03T17:37Z",
-   "due_hour_utc": "2026-12-03T18:00Z",
-   "due_half_hour_utc": "2026-12-03T18:00Z",
-   "fast": true,
    "send_slot_utc": "2026-12-03T18:00Z"
   }
  ],
