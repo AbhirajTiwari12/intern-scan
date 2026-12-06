@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-06T00:09:07Z",
+ "generated_utc": "2026-12-06T00:19:15Z",
  "window_hours": 72,
  "rule": "Alert every row whose published_utc is after the last alert you sent (or, with no memory, in the 60 minutes before this run). published_utc is set once per posting, so a row never changes or comes back.",
- "count": 102,
+ "count": 101,
  "items": [
   {
    "company": "KLA",
@@ -3055,36 +3055,6 @@
    "due_half_hour_utc": "2026-12-03T01:30Z",
    "fast": true,
    "send_slot_utc": "2026-12-03T01:30Z"
-  },
-  {
-   "company": "Samsung Research America Internship",
-   "title": "2027 Summer Intern, AI Wireless Research",
-   "location": "Berkeley Heights, New Jersey,...",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/greenhouse-samsungresearchamericainternship-8969975002?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-03T00:09Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-03T00:14Z",
-   "due_hour_utc": "2026-12-03T01:00Z",
-   "due_half_hour_utc": "2026-12-03T00:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-03T00:30Z"
   }
  ]
 }
