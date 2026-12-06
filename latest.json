@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-06T12:26:49Z",
- "elapsed_s": 303.9,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-06T12:37:03Z",
+ "elapsed_s": 304.3,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Trane",
+   "title": "Electrical Engineering Intern",
+   "location": "Minneapolis, Minnesota",
+   "tier": "G4",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-tranetechnologies-trane-technologies-car-JR-20044?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-06T12:37Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -16,7 +40,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 325,
+   "items": 323,
    "errors": 0
   },
   "applyguy": {
@@ -51,7 +75,7 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40221,
+   "items": 40223,
    "errors": 15
   },
   "direct:ashby": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 13,
-   "items": 786,
-   "errors": 97
+   "ok": 24,
+   "items": 1458,
+   "errors": 79
   },
   "direct:google": {
    "ok": 1,
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1138,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 139,
+ "errors": 122,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 963,
+ "skipped_out_of_time": 970,
  "family_seconds": {
-  "workday": 1705,
-  "oracle": 131,
-  "lever": 121,
-  "greenhouse": 66,
-  "successfactors": 55,
-  "ashby": 55,
-  "icims": 42,
-  "jibe": 39,
-  "eightfold": 32,
-  "smartrecruiters": 24,
-  "bamboohr": 15,
-  "avature": 15,
-  "rippling": 13,
-  "workable": 10,
+  "workday": 1795,
+  "oracle": 146,
+  "lever": 102,
+  "successfactors": 67,
+  "icims": 67,
+  "ashby": 64,
+  "greenhouse": 53,
+  "jibe": 50,
+  "smartrecruiters": 29,
+  "eightfold": 26,
+  "bamboohr": 24,
+  "avature": 18,
+  "workable": 13,
+  "rippling": 11,
   "tiktok": 4,
   "google": 3,
-  "ibm": 2,
+  "amazon": 2,
   "deshaw": 2,
-  "recruitee": 1,
-  "talentbrew": 1,
-  "amazon": 1,
-  "apple": 1
+  "recruitee": 2,
+  "ibm": 1,
+  "apple": 1,
+  "talentbrew": 1
  }
 }
