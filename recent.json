@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-06T20:00:11Z",
+ "generated_utc": "2026-12-06T20:10:20Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-06T19:55:07Z",
-  "elapsed_s": 303.5,
+  "run_utc": "2026-12-06T20:05:16Z",
+  "elapsed_s": 304.6,
   "new_count": 0,
-  "errors": 144,
+  "errors": 137,
   "blocked_families": [],
-  "skipped_out_of_time": 959,
+  "skipped_out_of_time": 966,
   "direct_boards_ok": 1765,
-  "direct_boards_errors": 144,
+  "direct_boards_errors": 137,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
