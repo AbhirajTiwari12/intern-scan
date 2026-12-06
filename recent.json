@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-06T10:29:41Z",
+ "generated_utc": "2026-12-06T10:39:51Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-06T10:24:38Z",
-  "elapsed_s": 303.4,
-  "new_count": 1,
-  "errors": 206,
+  "run_utc": "2026-12-06T10:34:45Z",
+  "elapsed_s": 305.7,
+  "new_count": 2,
+  "errors": 125,
   "blocked_families": [],
-  "skipped_out_of_time": 967,
-  "direct_boards_ok": 1695,
-  "direct_boards_errors": 206,
+  "skipped_out_of_time": 974,
+  "direct_boards_ok": 1769,
+  "direct_boards_errors": 125,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -20,7 +20,6 @@
    "GM",
    "Google DeepMind",
    "Groq",
-   "Hugging Face",
    "NVIDIA",
    "xAI"
   ]
@@ -325,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -449,9 +448,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": false,
+   "ok": true,
    "postings": 2,
-   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Intrinsic",
@@ -740,8 +739,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 426,
+ "count": 428,
  "items": [
+  {
+   "company": "Nissan",
+   "title": "Pricing and Cross Car Line Analytics Intern - Franklin, TN - Summer 2027",
+   "location": "Franklin, Tennessee - United...",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-alliance-nissanjobs-R00214245?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-06T10:34Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-06T10:39Z",
+   "due_hour_utc": "2026-12-06T11:00Z",
+   "due_half_hour_utc": "2026-12-06T11:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-06T11:00Z"
+  },
+  {
+   "company": "HNTB",
+   "title": "Co-op Engineer: Track Design/Rail - Spring/Summer 2027",
+   "location": "Philadelphia PA Pennsylvania",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-hntb-hntb-careers-R-31880?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-06T10:34Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-06T10:39Z",
+   "due_hour_utc": "2026-12-06T11:00Z",
+   "due_half_hour_utc": "2026-12-06T11:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-06T11:00Z"
+  },
   {
    "company": "Graco",
    "title": "Mechanical Engineering Intern",
