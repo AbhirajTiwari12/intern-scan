@@ -1,23 +1,22 @@
 {
- "generated_utc": "2026-12-06T23:03:40Z",
+ "generated_utc": "2026-12-06T23:13:51Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-06T22:58:36Z",
-  "elapsed_s": 304.2,
+  "run_utc": "2026-12-06T23:08:48Z",
+  "elapsed_s": 303.2,
   "new_count": 0,
-  "errors": 128,
+  "errors": 123,
   "blocked_families": [],
   "skipped_out_of_time": 976,
-  "direct_boards_ok": 1764,
-  "direct_boards_errors": 128,
+  "direct_boards_ok": 1769,
+  "direct_boards_errors": 123,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
    "Boston Dynamics",
    "Cursor",
-   "GM",
    "Google DeepMind",
    "Groq",
    "NVIDIA",
@@ -707,9 +706,9 @@
   {
    "company": "GM",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 115,
-   "err": "rs.wd5.myworkdayjobs.com\", \"site\": \"Careers_GM\", \"tenant\": \"generalmotors\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   }
  ],
  "sections": [
@@ -739,7 +738,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 314,
+ "count": 313,
  "items": [
   {
    "company": "Amgen",
@@ -10243,36 +10242,6 @@
    "due_half_hour_utc": "2026-12-03T23:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-04T00:00Z"
-  },
-  {
-   "company": "Amazon.com Services LLC",
-   "title": "Robotics - System Admin Engineer Intern 2027",
-   "location": "Austin, TX",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/amazon-711be6eb-d795-4ab7-b6a7-c6ac0082ff03?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-03T23:00Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-03T23:05Z",
-   "due_hour_utc": "2026-12-04T00:00Z",
-   "due_half_hour_utc": "2026-12-03T23:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-03T23:30Z"
   }
  ],
  "backfill_count": 48,
