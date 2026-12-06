@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-06T17:06:56Z",
+ "generated_utc": "2026-12-06T17:17:13Z",
  "window_hours": 72,
  "rule": "Alert every row whose published_utc is after the last alert you sent (or, with no memory, in the 60 minutes before this run). published_utc is set once per posting, so a row never changes or comes back.",
- "count": 100,
+ "count": 98,
  "items": [
   {
    "company": "Honeywell",
@@ -2964,66 +2964,6 @@
    "due_half_hour_utc": "2026-12-03T18:00Z",
    "fast": true,
    "send_slot_utc": "2026-12-03T18:00Z"
-  },
-  {
-   "company": "ASML",
-   "title": "Internship/Co-Op: Legal and Compliance",
-   "location": "Chandler, AZ, USA",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": true,
-   "url": "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00360235?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-03T17:11Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-03T17:16Z",
-   "due_hour_utc": "2026-12-03T18:00Z",
-   "due_half_hour_utc": "2026-12-03T17:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-03T17:30Z"
-  },
-  {
-   "company": "JPMorgan",
-   "title": "2027 Business Transformation Internship - Emerging Talent Summer Experience Program",
-   "location": "Columbus, OH, United States",
-   "tier": "C+",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812061",
-   "posted_utc": "2026-12-03T12:00Z",
-   "posted_hours_ago": 5.2,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-03T17:11Z",
-   "terms": [],
-   "source": [
-    "direct:oracle"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-03T17:16Z",
-   "due_hour_utc": "2026-12-03T18:00Z",
-   "due_half_hour_utc": "2026-12-03T17:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-03T17:30Z"
   }
  ]
 }
