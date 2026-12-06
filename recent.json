@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-06T15:45:25Z",
+ "generated_utc": "2026-12-06T15:55:36Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-06T15:40:21Z",
-  "elapsed_s": 303.5,
+  "run_utc": "2026-12-06T15:50:33Z",
+  "elapsed_s": 303.4,
   "new_count": 0,
-  "errors": 213,
+  "errors": 136,
   "blocked_families": [],
-  "skipped_out_of_time": 971,
-  "direct_boards_ok": 1684,
-  "direct_boards_errors": 213,
+  "skipped_out_of_time": 968,
+  "direct_boards_ok": 1764,
+  "direct_boards_errors": 136,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -20,8 +20,8 @@
    "GM",
    "Google DeepMind",
    "Groq",
-   "Hugging Face",
    "NVIDIA",
+   "Netflix",
    "xAI"
   ]
  },
@@ -325,7 +325,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -449,9 +449,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": false,
+   "ok": true,
    "postings": 2,
-   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Intrinsic",
@@ -498,9 +498,9 @@
   {
    "company": "Netflix",
    "ats": "eightfold",
-   "ok": true,
+   "ok": false,
    "postings": 11,
-   "err": ""
+   "err": "{\"ats\": \"eightfold\", \"host\": \"explore.jobs.netflix.net\", \"slug\": \"netflix\"}: HTTPError HTTP Error 429: TOO MANY REQUESTS"
   },
   {
    "company": "Notion",
@@ -740,7 +740,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 407,
+ "count": 405,
  "items": [
   {
    "company": "Capital Blue Cross",
@@ -13011,66 +13011,6 @@
    "due_half_hour_utc": "2026-12-03T16:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-03T17:00Z"
-  },
-  {
-   "company": "Intel",
-   "title": "SOC Design Verification Intern (2026 intern)",
-   "location": "US, California, Santa Clara",
-   "tier": "B-",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-intel-external-JR0287640?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-03T15:49Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-03T15:55Z",
-   "due_hour_utc": "2026-12-03T16:00Z",
-   "due_half_hour_utc": "2026-12-03T16:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-03T16:00Z"
-  },
-  {
-   "company": "Johnson Controls",
-   "title": "Digital Engineering Intern",
-   "location": "New Freedom-Pennsylvania-United...",
-   "tier": "G4",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-jci-jci-WD30286512?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-03T15:49Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-03T15:55Z",
-   "due_hour_utc": "2026-12-03T16:00Z",
-   "due_half_hour_utc": "2026-12-03T16:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-03T16:00Z"
   }
  ],
  "backfill_count": 44,
