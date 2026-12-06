@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-06T11:10:21Z",
+ "generated_utc": "2026-12-06T11:20:34Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-06T11:05:18Z",
-  "elapsed_s": 303.5,
-  "new_count": 25,
-  "errors": 157,
+  "run_utc": "2026-12-06T11:15:29Z",
+  "elapsed_s": 304.7,
+  "new_count": 0,
+  "errors": 136,
   "blocked_families": [],
-  "skipped_out_of_time": 961,
-  "direct_boards_ok": 1750,
-  "direct_boards_errors": 157,
+  "skipped_out_of_time": 967,
+  "direct_boards_ok": 1765,
+  "direct_boards_errors": 136,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -21,7 +21,6 @@
    "Google DeepMind",
    "Groq",
    "NVIDIA",
-   "Palantir",
    "xAI"
   ]
  },
@@ -325,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -526,9 +525,9 @@
   {
    "company": "Palantir",
    "ats": "lever",
-   "ok": false,
+   "ok": true,
    "postings": 302,
-   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"palantir\"}: TimeoutError The read operation timed out"
+   "err": ""
   },
   {
    "company": "Periodic Labs",
@@ -740,7 +739,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 430,
+ "count": 429,
  "items": [
   {
    "company": "GE",
@@ -13729,36 +13728,6 @@
    "published_utc": "2026-12-03T11:39Z",
    "due_hour_utc": "2026-12-03T12:00Z",
    "due_half_hour_utc": "2026-12-03T12:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-03T12:00Z"
-  },
-  {
-   "company": "Andersen",
-   "title": "IT Intern",
-   "location": "Oak Park Heights, MN",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/1R6?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-03T11:13Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-03T11:18Z",
-   "due_hour_utc": "2026-12-03T12:00Z",
-   "due_half_hour_utc": "2026-12-03T11:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-03T12:00Z"
   }
