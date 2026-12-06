@@ -1,15 +1,15 @@
 {
- "generated_utc": "2026-12-06T14:23:55Z",
+ "generated_utc": "2026-12-06T14:34:04Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-06T14:18:49Z",
-  "elapsed_s": 305.6,
+  "run_utc": "2026-12-06T14:29:00Z",
+  "elapsed_s": 304.1,
   "new_count": 0,
   "errors": 137,
   "blocked_families": [],
-  "skipped_out_of_time": 968,
-  "direct_boards_ok": 1763,
+  "skipped_out_of_time": 967,
+  "direct_boards_ok": 1764,
   "direct_boards_errors": 137,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -694,7 +694,7 @@
    "company": "Qualcomm",
    "ats": "eightfold",
    "ok": true,
-   "postings": 60,
+   "postings": 61,
    "err": ""
   },
   {
@@ -739,7 +739,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 419,
+ "count": 417,
  "items": [
   {
    "company": "Capital Blue Cross",
@@ -13366,66 +13366,6 @@
    "critical": false,
    "section": "3",
    "published_utc": "2026-12-03T14:53Z",
-   "due_hour_utc": "2026-12-03T15:00Z",
-   "due_half_hour_utc": "2026-12-03T15:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-03T15:00Z"
-  },
-  {
-   "company": "Rocket Companies",
-   "title": "Philanthropy and Research Intern - Summer 2027",
-   "location": "Detroit, MI",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-quickenloans-rocket-careers-R-084602?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-03T14:28Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-03T14:33Z",
-   "due_hour_utc": "2026-12-03T15:00Z",
-   "due_half_hour_utc": "2026-12-03T15:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-03T15:00Z"
-  },
-  {
-   "company": "iCapital Network",
-   "title": "Pre-Investments Technology - Summer 2027 Intern",
-   "location": "New York, New York, United States",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958692002",
-   "posted_utc": "2026-12-03T14:21Z",
-   "posted_hours_ago": 0.1,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-03T14:28Z",
-   "terms": [],
-   "source": [
-    "direct:greenhouse"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-03T14:33Z",
    "due_hour_utc": "2026-12-03T15:00Z",
    "due_half_hour_utc": "2026-12-03T15:00Z",
    "fast": false,
