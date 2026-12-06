@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-06T00:29:25Z",
+ "generated_utc": "2026-12-06T00:39:37Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-06T00:24:20Z",
-  "elapsed_s": 305.6,
+  "run_utc": "2026-12-06T00:34:33Z",
+  "elapsed_s": 304.1,
   "new_count": 0,
-  "errors": 144,
+  "errors": 139,
   "blocked_families": [],
-  "skipped_out_of_time": 961,
-  "direct_boards_ok": 1763,
-  "direct_boards_errors": 144,
+  "skipped_out_of_time": 965,
+  "direct_boards_ok": 1764,
+  "direct_boards_errors": 139,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -694,7 +694,7 @@
    "company": "Qualcomm",
    "ats": "eightfold",
    "ok": true,
-   "postings": 60,
+   "postings": 61,
    "err": ""
   },
   {
@@ -739,7 +739,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 424,
+ "count": 422,
  "items": [
   {
    "company": "KLA",
@@ -13523,66 +13523,6 @@
    "critical": false,
    "section": "3",
    "published_utc": "2026-12-03T00:45Z",
-   "due_hour_utc": "2026-12-03T01:00Z",
-   "due_half_hour_utc": "2026-12-03T01:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-03T01:00Z"
-  },
-  {
-   "company": "Rivian",
-   "title": "Software Engineering Intern - Connected Systems (May/June - December 2027)",
-   "location": "Irvine, California; Palo Alto, California",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://jobs.ashbyhq.com/rivianvw.tech/220a440e-5298-4450-a00d-a4fb6391c1d6",
-   "posted_utc": "2026-12-03T00:21Z",
-   "posted_hours_ago": 0.1,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-03T00:29Z",
-   "terms": [],
-   "source": [
-    "direct:ashby"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-03T00:34Z",
-   "due_hour_utc": "2026-12-03T01:00Z",
-   "due_half_hour_utc": "2026-12-03T01:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-03T01:00Z"
-  },
-  {
-   "company": "Rivian and Volkswagen Group Technologies",
-   "title": "Software Engineering Intern - Connected Systems (May/June - December 2027)",
-   "location": "Irvine, California; Palo Alto, California",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jobs.ashbyhq.com/rivianvw.tech/220a440e-5298-4450-a00d-a4fb6391c1d6",
-   "posted_utc": "2026-12-03T00:21Z",
-   "posted_hours_ago": 0.1,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-03T00:29Z",
-   "terms": [],
-   "source": [
-    "direct:ashby"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-03T00:34Z",
    "due_hour_utc": "2026-12-03T01:00Z",
    "due_half_hour_utc": "2026-12-03T01:00Z",
    "fast": false,
