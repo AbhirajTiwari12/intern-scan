@@ -1,21 +1,20 @@
 {
- "generated_utc": "2026-12-06T21:21:45Z",
+ "generated_utc": "2026-12-06T21:31:56Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-06T21:16:40Z",
+  "run_utc": "2026-12-06T21:26:52Z",
   "elapsed_s": 304.7,
-  "new_count": 3,
-  "errors": 135,
+  "new_count": 0,
+  "errors": 144,
   "blocked_families": [],
-  "skipped_out_of_time": 961,
-  "direct_boards_ok": 1772,
-  "direct_boards_errors": 135,
+  "skipped_out_of_time": 953,
+  "direct_boards_ok": 1771,
+  "direct_boards_errors": 144,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -343,9 +342,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 77,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -739,7 +738,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 342,
+ "count": 340,
  "items": [
   {
    "company": "SemiAnalysis",
@@ -11054,66 +11053,6 @@
    "published_utc": "2026-12-03T21:32Z",
    "due_hour_utc": "2026-12-03T22:00Z",
    "due_half_hour_utc": "2026-12-03T22:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-03T22:00Z"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Research Intern - AI for Digital Fabrication: Models, Materials and Machines",
-   "location": "Redmond, WA, US",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114605",
-   "posted_utc": "2026-12-03T21:09Z",
-   "posted_hours_ago": 0.1,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-03T21:17Z",
-   "terms": [],
-   "source": [
-    "direct:eightfold"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-03T21:22Z",
-   "due_hour_utc": "2026-12-03T22:00Z",
-   "due_half_hour_utc": "2026-12-03T21:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-03T21:30Z"
-  },
-  {
-   "company": "STARKEY DE M\u00c9XICO S.A. DE C.V.",
-   "title": "Systems Engineering Intern",
-   "location": "Eden Prairie, MN",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/1RF?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-03T21:17Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-03T21:22Z",
-   "due_hour_utc": "2026-12-03T22:00Z",
-   "due_half_hour_utc": "2026-12-03T21:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-03T22:00Z"
   }
