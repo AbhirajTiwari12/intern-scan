@@ -1,20 +1,21 @@
 {
- "generated_utc": "2026-12-06T22:23:00Z",
+ "generated_utc": "2026-12-06T22:33:10Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-06T22:17:54Z",
-  "elapsed_s": 305.4,
+  "run_utc": "2026-12-06T22:28:04Z",
+  "elapsed_s": 305.6,
   "new_count": 0,
-  "errors": 152,
+  "errors": 124,
   "blocked_families": [],
-  "skipped_out_of_time": 950,
-  "direct_boards_ok": 1766,
-  "direct_boards_errors": 152,
+  "skipped_out_of_time": 977,
+  "direct_boards_ok": 1767,
+  "direct_boards_errors": 124,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -112,7 +113,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3361,
+   "postings": 3362,
    "err": ""
   },
   {
@@ -323,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -342,9 +343,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 77,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -427,7 +428,7 @@
    "company": "Harvey",
    "ats": "ashby",
    "ok": true,
-   "postings": 367,
+   "postings": 368,
    "err": ""
   },
   {
@@ -738,7 +739,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 321,
+ "count": 320,
  "items": [
   {
    "company": "BAE Systems",
@@ -10450,36 +10451,6 @@
    "published_utc": "2026-12-03T22:34Z",
    "due_hour_utc": "2026-12-03T23:00Z",
    "due_half_hour_utc": "2026-12-03T23:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-03T23:00Z"
-  },
-  {
-   "company": "Reyes Beverage Group",
-   "title": "Data Science Internship",
-   "location": "Niles, Illinois, United States; IRVINE, California, United States",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://careers-reyescocacola.icims.com/jobs/42962/login",
-   "posted_utc": "2026-12-03T22:11Z",
-   "posted_hours_ago": 0.1,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-03T22:19Z",
-   "terms": [],
-   "source": [
-    "direct:jibe"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-03T22:24Z",
-   "due_hour_utc": "2026-12-03T23:00Z",
-   "due_half_hour_utc": "2026-12-03T22:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-03T23:00Z"
   }
