@@ -1,6 +1,6 @@
 {
- "run_utc": "2026-12-06T23:39:27Z",
- "elapsed_s": 304.5,
+ "run_utc": "2026-12-06T23:49:36Z",
+ "elapsed_s": 303.2,
  "new_count": 0,
  "new": [],
  "sources": {
@@ -16,7 +16,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 329,
+   "items": 324,
    "errors": 0
   },
   "applyguy": {
@@ -51,12 +51,12 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40271,
+   "items": 40273,
    "errors": 15
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 17077,
+   "items": 17079,
    "errors": 15
   },
   "direct:apple": {
@@ -70,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 12,
-   "items": 686,
-   "errors": 91
+   "ok": 15,
+   "items": 827,
+   "errors": 100
   },
   "direct:google": {
    "ok": 1,
@@ -100,9 +100,9 @@
    "errors": 5
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 477,
-   "errors": 0
+   "ok": 9,
+   "items": 423,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 62,
@@ -140,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1138,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 134,
+ "errors": 145,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 970,
+ "skipped_out_of_time": 958,
  "family_seconds": {
-  "workday": 1700,
-  "oracle": 138,
-  "lever": 99,
-  "greenhouse": 68,
-  "ashby": 56,
-  "icims": 42,
-  "jibe": 41,
-  "successfactors": 40,
-  "eightfold": 32,
-  "smartrecruiters": 25,
-  "bamboohr": 18,
-  "avature": 15,
+  "workday": 1780,
+  "lever": 147,
+  "oracle": 135,
+  "greenhouse": 85,
+  "successfactors": 55,
+  "ashby": 43,
+  "jibe": 39,
+  "icims": 38,
+  "eightfold": 38,
+  "smartrecruiters": 23,
+  "bamboohr": 17,
+  "avature": 14,
   "rippling": 12,
-  "workable": 11,
+  "workable": 10,
   "tiktok": 5,
-  "google": 3,
+  "google": 2,
   "ibm": 2,
-  "deshaw": 2,
+  "deshaw": 1,
   "talentbrew": 1,
-  "amazon": 1,
   "recruitee": 1,
+  "amazon": 1,
   "apple": 1
  }
 }
