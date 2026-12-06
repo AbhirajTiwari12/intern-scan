@@ -1,32 +1,8 @@
 {
- "run_utc": "2026-12-06T23:19:05Z",
- "elapsed_s": 303.4,
- "new_count": 1,
- "new": [
-  {
-   "company": "Philips",
-   "title": "Intern - Service Operations \u2013 Bedford, MA \u2013 Summer 2027",
-   "location": "Bedford, Massachusetts, United...",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-philips-jobs-and-careers-596710?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-06T23:19Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-06T23:29:15Z",
+ "elapsed_s": 304.7,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -40,7 +16,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 330,
+   "items": 329,
    "errors": 0
   },
   "applyguy": {
@@ -75,12 +51,12 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40272,
+   "items": 40271,
    "errors": 15
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 17075,
+   "items": 17076,
    "errors": 15
   },
   "direct:apple": {
@@ -94,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 15,
-   "items": 887,
-   "errors": 90
+   "ok": 18,
+   "items": 1129,
+   "errors": 91
   },
   "direct:google": {
    "ok": 1,
@@ -119,13 +95,13 @@
    "errors": 2
   },
   "direct:workable": {
-   "ok": 0,
-   "items": 0,
-   "errors": 84
+   "ok": 79,
+   "items": 316,
+   "errors": 5
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 477,
+   "items": 478,
    "errors": 0
   },
   "direct:rippling": {
@@ -154,9 +130,9 @@
    "errors": 0
   },
   "direct:tiktok": {
-   "ok": 0,
-   "items": 0,
-   "errors": 1
+   "ok": 1,
+   "items": 309,
+   "errors": 0
   },
   "direct:talentbrew": {
    "ok": 1,
@@ -164,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1138,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -185,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 213,
+ "errors": 135,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 968,
+ "skipped_out_of_time": 964,
  "family_seconds": {
-  "workable": 5050,
-  "workday": 1674,
-  "oracle": 137,
-  "lever": 62,
-  "successfactors": 62,
-  "icims": 61,
-  "jibe": 47,
-  "ashby": 43,
-  "greenhouse": 42,
+  "workday": 1729,
+  "oracle": 145,
+  "lever": 80,
+  "successfactors": 72,
+  "icims": 72,
+  "ashby": 69,
+  "greenhouse": 61,
+  "jibe": 54,
   "smartrecruiters": 28,
-  "tiktok": 22,
-  "bamboohr": 21,
+  "bamboohr": 23,
+  "eightfold": 20,
   "avature": 16,
-  "eightfold": 15,
-  "rippling": 8,
+  "workable": 13,
+  "rippling": 9,
+  "tiktok": 5,
   "google": 3,
+  "deshaw": 2,
+  "recruitee": 2,
+  "ibm": 2,
   "talentbrew": 1,
-  "deshaw": 1,
-  "recruitee": 1,
-  "ibm": 1,
   "amazon": 1,
-  "apple": 1
+  "apple": 0
  }
 }
