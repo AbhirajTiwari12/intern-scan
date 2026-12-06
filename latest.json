@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-06T18:53:59Z",
- "elapsed_s": 305.3,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-06T19:04:07Z",
+ "elapsed_s": 304.2,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "ABB",
+   "title": "Finance Systems Intern- Summer 2027",
+   "location": "Fort Smith, Arkansas, United...",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-abb-external-career-page-JR00054095?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-06T19:04Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -16,7 +40,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 319,
+   "items": 327,
    "errors": 0
   },
   "applyguy": {
@@ -51,7 +75,7 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40264,
+   "items": 40268,
    "errors": 15
   },
   "direct:ashby": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 14,
-   "items": 842,
-   "errors": 79
+   "ok": 13,
+   "items": 874,
+   "errors": 84
   },
   "direct:google": {
    "ok": 1,
@@ -91,7 +115,7 @@
   },
   "direct:lever": {
    "ok": 139,
-   "items": 7217,
+   "items": 7135,
    "errors": 3
   },
   "direct:workable": {
@@ -100,9 +124,9 @@
    "errors": 5
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 477,
-   "errors": 0
+   "ok": 9,
+   "items": 423,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 62,
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1138,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 123,
+ "errors": 130,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 980,
+ "skipped_out_of_time": 976,
  "family_seconds": {
-  "workday": 1778,
-  "lever": 248,
-  "oracle": 140,
-  "greenhouse": 93,
-  "ashby": 80,
-  "successfactors": 62,
-  "icims": 57,
-  "eightfold": 51,
-  "jibe": 46,
-  "smartrecruiters": 30,
-  "bamboohr": 22,
-  "avature": 15,
-  "workable": 14,
-  "rippling": 14,
-  "tiktok": 7,
-  "google": 4,
+  "workday": 1739,
+  "lever": 220,
+  "oracle": 132,
+  "eightfold": 49,
+  "greenhouse": 45,
+  "successfactors": 44,
+  "ashby": 43,
+  "icims": 30,
+  "jibe": 28,
+  "smartrecruiters": 24,
+  "avature": 14,
+  "bamboohr": 13,
+  "rippling": 13,
+  "workable": 7,
+  "tiktok": 3,
+  "google": 3,
   "deshaw": 2,
-  "recruitee": 1,
+  "ibm": 1,
   "amazon": 1,
   "talentbrew": 1,
-  "ibm": 1,
+  "recruitee": 1,
   "apple": 1
  }
 }
