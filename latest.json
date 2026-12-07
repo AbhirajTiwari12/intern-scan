@@ -1,6 +1,6 @@
 {
- "run_utc": "2026-12-07T11:02:39Z",
- "elapsed_s": 302.9,
+ "run_utc": "2026-12-07T11:12:53Z",
+ "elapsed_s": 303.3,
  "new_count": 0,
  "new": [],
  "sources": {
@@ -51,18 +51,18 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40227,
+   "items": 40229,
    "errors": 15
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 17080,
+   "items": 17081,
    "errors": 15
   },
   "direct:apple": {
-   "ok": 0,
-   "items": 0,
-   "errors": 1
+   "ok": 1,
+   "items": 24,
+   "errors": 0
   },
   "direct:deshaw": {
    "ok": 1,
@@ -70,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 18,
-   "items": 1009,
-   "errors": 90
+   "ok": 35,
+   "items": 2170,
+   "errors": 58
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +90,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 138,
-   "items": 7041,
-   "errors": 4
+   "ok": 140,
+   "items": 7255,
+   "errors": 2
   },
   "direct:workable": {
    "ok": 79,
@@ -116,7 +116,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4383,
+   "items": 4381,
    "errors": 0
   },
   "direct:avature": {
@@ -161,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 137,
+ "errors": 102,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 965,
+ "skipped_out_of_time": 980,
  "family_seconds": {
-  "workday": 1669,
-  "lever": 225,
+  "workday": 1729,
+  "lever": 165,
   "oracle": 140,
-  "greenhouse": 68,
-  "successfactors": 58,
-  "ashby": 48,
-  "eightfold": 46,
-  "icims": 44,
-  "jibe": 43,
-  "smartrecruiters": 35,
-  "bamboohr": 23,
-  "apple": 20,
-  "avature": 16,
-  "rippling": 13,
-  "workable": 12,
-  "tiktok": 5,
+  "icims": 65,
+  "successfactors": 60,
+  "ashby": 57,
+  "greenhouse": 51,
+  "jibe": 49,
+  "eightfold": 43,
+  "smartrecruiters": 28,
+  "bamboohr": 24,
+  "avature": 19,
+  "workable": 13,
+  "rippling": 11,
+  "tiktok": 6,
   "google": 2,
   "deshaw": 2,
   "ibm": 1,
-  "amazon": 1,
   "recruitee": 1,
-  "talentbrew": 1
+  "amazon": 1,
+  "apple": 1,
+  "talentbrew": 0
  }
 }
