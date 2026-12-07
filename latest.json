@@ -1,8 +1,78 @@
 {
- "run_utc": "2026-12-07T17:21:06Z",
- "elapsed_s": 304.7,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-07T17:31:19Z",
+ "elapsed_s": 305.6,
+ "new_count": 3,
+ "new": [
+  {
+   "company": "Firefly",
+   "title": "Internship - Assembly, Integration, & Test (Spacecraft) - Summer 2027",
+   "location": "Cedar Park, TX",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Cedar-Park-TX/Internship---Assembly--Integration----Test--Spacecraft----Summer-2027_JR100503",
+   "posted_utc": "2026-12-07T11:31Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-07T17:31Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "us_person",
+   "eligibility_note": "regulations, including the International Traffic in Arms Regulations (ITAR) you must be a U.S. citizen, lawful permanent resident of the U.S., protected individual as defined by 8 U.S.C. 1324b",
+   "citizen_heavy_company": true,
+   "dc_area": false
+  },
+  {
+   "company": "Micron",
+   "title": "Intern - Advanced Packaging TD, Package Health",
+   "location": "Boise, Idaho, United States of...",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/eightfold-micron-45919032?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-07T17:31Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "RAVE Aerospace",
+   "title": "Intern - Qualification Engineering",
+   "location": "Brea, California, United States",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://apply.workable.com/raveaerospace/j/919DDDFFFC/",
+   "posted_utc": "2026-12-07T00:00Z",
+   "posted_hours_ago": 17.5,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-07T17:31Z",
+   "terms": [],
+   "source": [
+    "direct:workable"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -16,7 +86,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 333,
+   "items": 328,
    "errors": 0
   },
   "applyguy": {
@@ -51,12 +121,12 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40274,
+   "items": 40285,
    "errors": 15
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 16999,
+   "items": 17005,
    "errors": 15
   },
   "direct:apple": {
@@ -70,9 +140,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 32,
-   "items": 1645,
-   "errors": 62
+   "ok": 25,
+   "items": 1105,
+   "errors": 68
   },
   "direct:google": {
    "ok": 1,
@@ -86,22 +156,22 @@
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1730,
+   "items": 1729,
    "errors": 0
   },
   "direct:lever": {
-   "ok": 135,
-   "items": 6464,
-   "errors": 7
+   "ok": 139,
+   "items": 7118,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 79,
-   "items": 314,
+   "items": 315,
    "errors": 5
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 467,
+   "items": 470,
    "errors": 0
   },
   "direct:rippling": {
@@ -116,12 +186,12 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4386,
+   "items": 4384,
    "errors": 0
   },
   "direct:avature": {
    "ok": 4,
-   "items": 76,
+   "items": 77,
    "errors": 0
   },
   "direct:oracle": {
@@ -151,7 +221,7 @@
   },
   "direct:bamboohr": {
    "ok": 47,
-   "items": 829,
+   "items": 830,
    "errors": 0
   },
   "direct:recruitee": {
@@ -161,32 +231,32 @@
   }
  },
  "blocked_families": [],
- "errors": 111,
+ "errors": 113,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 979,
+ "skipped_out_of_time": 980,
  "family_seconds": {
-  "workday": 1790,
-  "lever": 374,
-  "oracle": 147,
-  "greenhouse": 77,
-  "ashby": 63,
-  "successfactors": 61,
-  "jibe": 43,
-  "icims": 42,
-  "eightfold": 31,
-  "smartrecruiters": 29,
-  "bamboohr": 23,
-  "avature": 16,
-  "workable": 15,
-  "rippling": 13,
+  "workday": 1765,
+  "lever": 197,
+  "oracle": 158,
+  "greenhouse": 98,
+  "ashby": 81,
+  "icims": 64,
+  "successfactors": 62,
+  "jibe": 49,
+  "smartrecruiters": 34,
+  "eightfold": 25,
+  "bamboohr": 24,
+  "avature": 17,
+  "workable": 16,
+  "rippling": 16,
   "tiktok": 5,
   "google": 4,
+  "amazon": 3,
   "deshaw": 2,
   "recruitee": 2,
-  "ibm": 2,
+  "ibm": 1,
   "talentbrew": 1,
-  "amazon": 1,
   "apple": 1
  }
 }
