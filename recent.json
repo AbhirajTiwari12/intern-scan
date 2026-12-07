@@ -1,21 +1,20 @@
 {
- "generated_utc": "2026-12-07T12:19:05Z",
+ "generated_utc": "2026-12-07T12:29:19Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-07T12:14:01Z",
-  "elapsed_s": 304.2,
+  "run_utc": "2026-12-07T12:24:14Z",
+  "elapsed_s": 305.6,
   "new_count": 0,
-  "errors": 141,
+  "errors": 106,
   "blocked_families": [],
-  "skipped_out_of_time": 968,
-  "direct_boards_ok": 1759,
-  "direct_boards_errors": 141,
+  "skipped_out_of_time": 983,
+  "direct_boards_ok": 1779,
+  "direct_boards_errors": 106,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -324,7 +323,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -343,9 +342,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 77,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -568,7 +567,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 731,
+   "postings": 735,
    "err": ""
   },
   {
@@ -739,7 +738,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 255,
+ "count": 254,
  "items": [
   {
    "company": "ExxonMobil",
@@ -8427,36 +8426,6 @@
    "due_half_hour_utc": "2026-12-04T14:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-04T15:00Z"
-  },
-  {
-   "company": "Relex Solutions",
-   "title": "Technical Analyst Intern",
-   "location": "Atlanta, GA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/1Sc?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-04T12:21Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-04T12:26Z",
-   "due_hour_utc": "2026-12-04T13:00Z",
-   "due_half_hour_utc": "2026-12-04T12:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-04T13:00Z"
   }
  ],
  "backfill_count": 49,
