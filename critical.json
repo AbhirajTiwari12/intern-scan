@@ -1,9 +1,39 @@
 {
- "generated_utc": "2026-12-07T16:03:54Z",
+ "generated_utc": "2026-12-07T16:14:39Z",
  "window_hours": 72,
  "rule": "Alert every row whose published_utc is after the last alert you sent (or, with no memory, in the 60 minutes before this run). published_utc is set once per posting, so a row never changes or comes back.",
  "count": 71,
  "items": [
+  {
+   "company": "ASML",
+   "title": "Internship - Thermal design",
+   "location": "San Jose, CA, USA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": true,
+   "url": "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00360184?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-07T16:09Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-07T16:14Z",
+   "due_hour_utc": "2026-12-07T17:00Z",
+   "due_half_hour_utc": "2026-12-07T16:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-07T16:30Z"
+  },
   {
    "company": "Intel",
    "title": "AI and GPU Research Undergraduate Intern",
@@ -2112,36 +2142,6 @@
    "due_half_hour_utc": "2026-12-04T17:00Z",
    "fast": true,
    "send_slot_utc": "2026-12-04T17:00Z"
-  },
-  {
-   "company": "ASML",
-   "title": "Internship- Applications Engineer",
-   "location": "Dallas, TX, USA",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": true,
-   "url": "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00359627?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-04T16:06Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-04T16:11Z",
-   "due_hour_utc": "2026-12-04T17:00Z",
-   "due_half_hour_utc": "2026-12-04T16:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-04T16:30Z"
   }
  ]
 }
