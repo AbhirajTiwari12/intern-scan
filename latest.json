@@ -1,32 +1,8 @@
 {
- "run_utc": "2026-12-07T07:08:02Z",
- "elapsed_s": 304.3,
- "new_count": 1,
- "new": [
-  {
-   "company": "Microsoft",
-   "title": "Research Intern",
-   "location": "SG",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393556978904",
-   "posted_utc": "2026-12-07T06:39Z",
-   "posted_hours_ago": 0.5,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-07T07:08Z",
-   "terms": [],
-   "source": [
-    "direct:eightfold"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-07T07:18:15Z",
+ "elapsed_s": 304.2,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -40,7 +16,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 326,
+   "items": 330,
    "errors": 0
   },
   "applyguy": {
@@ -75,7 +51,7 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40261,
+   "items": 40260,
    "errors": 15
   },
   "direct:ashby": {
@@ -94,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 12,
-   "items": 814,
-   "errors": 98
+   "ok": 17,
+   "items": 956,
+   "errors": 91
   },
   "direct:google": {
    "ok": 1,
@@ -114,9 +90,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 133,
-   "items": 6942,
-   "errors": 9
+   "ok": 137,
+   "items": 6290,
+   "errors": 5
   },
   "direct:workable": {
    "ok": 79,
@@ -125,7 +101,7 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 471,
+   "items": 470,
    "errors": 0
   },
   "direct:rippling": {
@@ -150,7 +126,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4368,
+   "items": 4367,
    "errors": 0
   },
   "direct:tiktok": {
@@ -164,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1137,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -185,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 149,
+ "errors": 137,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 963,
+ "skipped_out_of_time": 965,
  "family_seconds": {
-  "workday": 1722,
-  "lever": 370,
-  "oracle": 145,
-  "icims": 71,
-  "successfactors": 69,
-  "ashby": 59,
+  "workday": 1704,
+  "lever": 164,
+  "oracle": 150,
+  "icims": 67,
+  "ashby": 62,
   "greenhouse": 58,
-  "jibe": 53,
-  "smartrecruiters": 28,
-  "eightfold": 24,
-  "bamboohr": 22,
+  "successfactors": 51,
+  "jibe": 50,
+  "eightfold": 39,
+  "smartrecruiters": 29,
+  "bamboohr": 24,
   "avature": 18,
-  "workable": 14,
-  "rippling": 9,
-  "tiktok": 7,
+  "workable": 13,
+  "rippling": 11,
+  "tiktok": 4,
   "google": 3,
   "deshaw": 2,
-  "ibm": 2,
-  "talentbrew": 2,
-  "recruitee": 1,
+  "recruitee": 2,
   "amazon": 1,
-  "apple": 0
+  "ibm": 1,
+  "apple": 1,
+  "talentbrew": 1
  }
 }
