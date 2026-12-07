@@ -1,70 +1,26 @@
 {
- "generated_utc": "2026-12-07T02:58:10Z",
+ "generated_utc": "2026-12-07T03:08:22Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-07T02:53:07Z",
-  "elapsed_s": 303.2,
-  "new_count": 2,
-  "errors": 303,
+  "run_utc": "2026-12-07T03:03:17Z",
+  "elapsed_s": 304.7,
+  "new_count": 0,
+  "errors": 127,
   "blocked_families": [],
-  "skipped_out_of_time": 970,
-  "direct_boards_ok": 1595,
-  "direct_boards_errors": 303,
+  "skipped_out_of_time": 974,
+  "direct_boards_ok": 1767,
+  "direct_boards_errors": 127,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
-   "Agility Robotics",
-   "Airbnb",
-   "Akuna",
-   "Anduril",
-   "Anthropic",
-   "Apptronik",
    "Arm",
-   "Astranis",
    "Boston Dynamics",
-   "Brex",
    "Cursor",
-   "DRW",
-   "Databricks",
-   "Discord",
-   "Figma",
-   "Figure",
-   "Five Rings",
    "GM",
-   "Glean",
    "Google DeepMind",
    "Groq",
-   "Hudson River Trading",
-   "Hugging Face",
-   "IMC",
-   "Intrinsic",
-   "Isomorphic Labs",
-   "Jane Street",
-   "Jump",
-   "Jump Trading",
-   "Lightmatter",
    "NVIDIA",
-   "Neuralink",
-   "Nuro",
-   "Optiver",
-   "Point72",
-   "Radix",
-   "Roblox",
-   "Scale AI",
-   "SpaceX",
-   "Squarepoint",
-   "Stripe",
-   "Tenstorrent",
-   "Together AI",
-   "Tower Research",
-   "Varda",
-   "Vatic Labs",
-   "Vercel",
-   "Virtu",
-   "Waymo",
-   "XTX Markets",
-   "Zipline",
    "xAI"
   ]
  },
@@ -72,30 +28,30 @@
   {
    "company": "Anthropic",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 666,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"anthropic\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Google DeepMind",
    "ats": "greenhouse",
    "ok": false,
    "postings": null,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"deepmind\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"deepmind\"}: HTTPError HTTP Error 404: Not Found"
   },
   {
    "company": "Hudson River Trading",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 86,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"wehrtyou\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Jane Street",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 223,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"janestreet\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "OpenAI",
@@ -121,23 +77,23 @@
   {
    "company": "Databricks",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 846,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"databricks\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Five Rings",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 22,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"fiveringsllc\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Jump Trading",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 80,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"jumptrading\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "NVIDIA",
@@ -156,37 +112,37 @@
   {
    "company": "SpaceX",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 3364,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"spacex\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Stripe",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 751,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"stripe\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "xAI",
    "ats": "greenhouse",
    "ok": false,
    "postings": 298,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"xai\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"xai\"}: HTTPError HTTP Error 404: Not Found"
   },
   {
    "company": "XTX Markets",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 7,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"xtxmarketstechnologies\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 2599,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"andurilindustries\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Applied Intuition",
@@ -219,30 +175,30 @@
   {
    "company": "DRW",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 148,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"drweng\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "DRW",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 1,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"drwuniversityjobs\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "DRW",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 6,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"drwfr\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Figma",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 132,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"figma\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Google",
@@ -254,30 +210,30 @@
   {
    "company": "IMC",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 142,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"imc\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Jump",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 80,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"jumptrading\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Neuralink",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 76,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"neuralink\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Optiver",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 7,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"optiverprivate\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Perplexity",
@@ -303,23 +259,23 @@
   {
    "company": "Tenstorrent",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 12,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"tenstorrentuniversity\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Tenstorrent",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 140,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"tenstorrent\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Waymo",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 333,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"waymo\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "1X",
@@ -331,23 +287,23 @@
   {
    "company": "Agility Robotics",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 65,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"agilityrobotics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Airbnb",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 191,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"airbnb\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Akuna",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 15,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"akunacapitaloci\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "AMD",
@@ -359,9 +315,9 @@
   {
    "company": "Apptronik",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 81,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"apptronik\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Arm",
@@ -373,9 +329,9 @@
   {
    "company": "Astranis",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 164,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"astranis\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Aurora",
@@ -394,9 +350,9 @@
   {
    "company": "Brex",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 260,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"brex\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Character.AI",
@@ -429,9 +385,9 @@
   {
    "company": "Discord",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 32,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"discord\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Etched",
@@ -443,9 +399,9 @@
   {
    "company": "Figure",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 29,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"figure\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Figure",
@@ -457,16 +413,16 @@
   {
    "company": "Glean",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 116,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"gleanwork\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Groq",
    "ats": "greenhouse",
    "ok": false,
    "postings": null,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"groq\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"groq\"}: HTTPError HTTP Error 404: Not Found"
   },
   {
    "company": "Harvey",
@@ -492,30 +448,30 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": false,
+   "ok": true,
    "postings": 2,
-   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Intrinsic",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 17,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"intrinsicrobotics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Isomorphic Labs",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 39,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"isomorphiclabs\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Lightmatter",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 83,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"lightmatter\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Linear",
@@ -555,9 +511,9 @@
   {
    "company": "Nuro",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 99,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"nuro\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Old Mission",
@@ -583,16 +539,16 @@
   {
    "company": "Point72",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 206,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"point72\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Radix",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 6,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"radixuniversity\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Reflection AI",
@@ -618,9 +574,9 @@
   {
    "company": "Roblox",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 259,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"roblox\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Saronic",
@@ -632,9 +588,9 @@
   {
    "company": "Scale AI",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 160,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"scaleai\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Sierra",
@@ -653,9 +609,9 @@
   {
    "company": "Squarepoint",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 87,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"squarepointcapital\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Thinking Machines",
@@ -667,51 +623,51 @@
   {
    "company": "Together AI",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 82,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"togetherai\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Tower Research",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 90,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"towerresearchcapital\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Varda",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 116,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"vardaspace\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Vatic Labs",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 4,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"vaticlabs\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Vercel",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 81,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"vercel\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Virtu",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 47,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"virtu\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Zipline",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 299,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"flyzipline\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Zoox",
