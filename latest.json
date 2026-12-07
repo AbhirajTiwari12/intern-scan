@@ -1,55 +1,8 @@
 {
- "run_utc": "2026-12-07T18:12:17Z",
- "elapsed_s": 304.5,
- "new_count": 2,
- "new": [
-  {
-   "company": "Samsung",
-   "title": "2027 Spring/Summer Intern, Memory and Personalization",
-   "location": "665 Clyde Avenue, Mountain View,  CA, USA",
-   "tier": "C+",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8973021002",
-   "posted_utc": "2026-12-07T18:06Z",
-   "posted_hours_ago": 0.1,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-07T18:12Z",
-   "terms": [],
-   "source": [
-    "direct:greenhouse"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "Veolia",
-   "title": "Quality Engineering Intern",
-   "location": "Boulder, CO, us",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165815269",
-   "posted_utc": "2026-12-07T18:08Z",
-   "posted_hours_ago": 0.1,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-07T18:12Z",
-   "terms": [],
-   "source": [
-    "direct:smartrecruiters"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-07T18:22:31Z",
+ "elapsed_s": 304.2,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -98,12 +51,12 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40280,
+   "items": 40289,
    "errors": 15
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 16995,
+   "items": 16991,
    "errors": 15
   },
   "direct:apple": {
@@ -118,8 +71,8 @@
   },
   "direct:workday": {
    "ok": 14,
-   "items": 903,
-   "errors": 93
+   "items": 852,
+   "errors": 78
   },
   "direct:google": {
    "ok": 1,
@@ -133,17 +86,17 @@
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1729,
+   "items": 1728,
    "errors": 0
   },
   "direct:lever": {
    "ok": 140,
-   "items": 7228,
+   "items": 7230,
    "errors": 2
   },
   "direct:workable": {
    "ok": 79,
-   "items": 315,
+   "items": 314,
    "errors": 5
   },
   "direct:eightfold": {
@@ -163,7 +116,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4385,
+   "items": 4393,
    "errors": 0
   },
   "direct:avature": {
@@ -208,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 136,
+ "errors": 121,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 966,
+ "skipped_out_of_time": 981,
  "family_seconds": {
-  "workday": 1752,
-  "lever": 186,
-  "oracle": 149,
-  "icims": 66,
-  "greenhouse": 59,
-  "ashby": 58,
+  "workday": 1716,
+  "lever": 176,
+  "oracle": 146,
+  "icims": 75,
+  "ashby": 63,
+  "greenhouse": 61,
   "jibe": 53,
-  "successfactors": 47,
-  "smartrecruiters": 32,
-  "eightfold": 27,
+  "successfactors": 49,
+  "smartrecruiters": 31,
   "bamboohr": 24,
-  "avature": 19,
-  "workable": 16,
-  "rippling": 13,
+  "avature": 18,
+  "eightfold": 17,
+  "workable": 15,
+  "rippling": 12,
   "tiktok": 5,
-  "ibm": 3,
+  "ibm": 4,
   "google": 3,
-  "talentbrew": 2,
   "deshaw": 2,
-  "recruitee": 2,
-  "amazon": 1,
+  "amazon": 2,
+  "recruitee": 1,
+  "talentbrew": 1,
   "apple": 1
  }
 }
