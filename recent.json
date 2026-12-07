@@ -1,21 +1,20 @@
 {
- "generated_utc": "2026-12-07T06:01:48Z",
+ "generated_utc": "2026-12-07T06:11:57Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-07T05:56:43Z",
-  "elapsed_s": 304.8,
+  "run_utc": "2026-12-07T06:06:54Z",
+  "elapsed_s": 303.1,
   "new_count": 0,
-  "errors": 97,
+  "errors": 107,
   "blocked_families": [],
-  "skipped_out_of_time": 987,
-  "direct_boards_ok": 1784,
-  "direct_boards_errors": 97,
+  "skipped_out_of_time": 968,
+  "direct_boards_ok": 1793,
+  "direct_boards_errors": 107,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -343,9 +342,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 77,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -568,7 +567,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 735,
+   "postings": 734,
    "err": ""
   },
   {
@@ -739,7 +738,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 267,
+ "count": 265,
  "items": [
   {
    "company": "Qualcomm",
@@ -8755,66 +8754,6 @@
    "due_half_hour_utc": "2026-12-04T07:30Z",
    "fast": true,
    "send_slot_utc": "2026-12-04T07:30Z"
-  },
-  {
-   "company": "Proofpoint",
-   "title": "Technical Account Manager Co-op",
-   "location": "Pittsburgh, PA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-proofpoint-proofpointcareers-R15077?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-04T06:03Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-04T06:08Z",
-   "due_hour_utc": "2026-12-04T07:00Z",
-   "due_half_hour_utc": "2026-12-04T06:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-04T07:00Z"
-  },
-  {
-   "company": "Proofpoint",
-   "title": "AI GTM Engineer Intern - Marketing Intelligence",
-   "location": "Sunnyvale, CA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-proofpoint-proofpointcareers-R15080?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-04T06:03Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-04T06:08Z",
-   "due_hour_utc": "2026-12-04T07:00Z",
-   "due_half_hour_utc": "2026-12-04T06:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-04T07:00Z"
   }
  ],
  "backfill_count": 47,
