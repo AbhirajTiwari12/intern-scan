@@ -1,20 +1,21 @@
 {
- "generated_utc": "2026-12-07T00:45:39Z",
+ "generated_utc": "2026-12-07T00:55:52Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-07T00:40:34Z",
-  "elapsed_s": 304.7,
+  "run_utc": "2026-12-07T00:50:48Z",
+  "elapsed_s": 304.3,
   "new_count": 0,
-  "errors": 110,
+  "errors": 90,
   "blocked_families": [],
-  "skipped_out_of_time": 984,
-  "direct_boards_ok": 1774,
-  "direct_boards_errors": 110,
+  "skipped_out_of_time": 986,
+  "direct_boards_ok": 1792,
+  "direct_boards_errors": 90,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -323,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -342,9 +343,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 77,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -427,7 +428,7 @@
    "company": "Harvey",
    "ats": "ashby",
    "ok": true,
-   "postings": 369,
+   "postings": 368,
    "err": ""
   },
   {
@@ -738,7 +739,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 282,
+ "count": 279,
  "items": [
   {
    "company": "Philips",
@@ -9180,96 +9181,6 @@
    "due_half_hour_utc": "2026-12-04T02:00Z",
    "fast": true,
    "send_slot_utc": "2026-12-04T02:00Z"
-  },
-  {
-   "company": "GlobalFoundries",
-   "title": "Commercial Systems & Automation Intern (Summer 2027)",
-   "location": "USA - Texas - Austin",
-   "tier": "C+",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-globalfoundries-external-JR-2604231?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-04T00:45Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-04T00:50Z",
-   "due_hour_utc": "2026-12-04T01:00Z",
-   "due_half_hour_utc": "2026-12-04T01:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-04T01:00Z"
-  },
-  {
-   "company": "GlobalFoundries",
-   "title": "Commercial Onboarding & Enablement Intern (Summer 2027)",
-   "location": "USA - Texas - Austin",
-   "tier": "C+",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-globalfoundries-external-JR-2604229?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-04T00:45Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-04T00:50Z",
-   "due_hour_utc": "2026-12-04T01:00Z",
-   "due_half_hour_utc": "2026-12-04T01:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-04T01:00Z"
-  },
-  {
-   "company": "Toyota",
-   "title": "Automated Driving Advanced Development Intern, Pre-training and Interpretability",
-   "location": "Los Altos, CA",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://jobs.lever.co/tri/435ea809-bafe-4fa8-99ae-f8b9668f3374",
-   "posted_utc": "2026-12-04T00:38Z",
-   "posted_hours_ago": 0.1,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-04T00:45Z",
-   "terms": [],
-   "source": [
-    "direct:lever"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-04T00:50Z",
-   "due_hour_utc": "2026-12-04T01:00Z",
-   "due_half_hour_utc": "2026-12-04T01:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-04T01:00Z"
   }
  ],
  "backfill_count": 47,
