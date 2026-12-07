@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-07T13:25:32Z",
- "elapsed_s": 305.4,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-07T13:35:42Z",
+ "elapsed_s": 303.3,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Lockheed Martin",
+   "title": "Architecture or Engineering Intern",
+   "location": "King of Prussia, PA, US",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477640857",
+   "posted_utc": "2026-12-07T13:27Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-07T13:35Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,12 +75,12 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40234,
+   "items": 40227,
    "errors": 15
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 17073,
+   "items": 17074,
    "errors": 15
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 32,
-   "items": 1964,
-   "errors": 61
+   "ok": 16,
+   "items": 869,
+   "errors": 82
   },
   "direct:google": {
    "ok": 1,
@@ -91,7 +115,7 @@
   },
   "direct:lever": {
    "ok": 139,
-   "items": 7237,
+   "items": 7230,
    "errors": 3
   },
   "direct:workable": {
@@ -100,9 +124,9 @@
    "errors": 5
   },
   "direct:eightfold": {
-   "ok": 9,
-   "items": 418,
-   "errors": 1
+   "ok": 10,
+   "items": 473,
+   "errors": 0
   },
   "direct:rippling": {
    "ok": 62,
@@ -116,7 +140,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4377,
+   "items": 4376,
    "errors": 0
   },
   "direct:avature": {
@@ -141,7 +165,7 @@
   },
   "direct:successfactors": {
    "ok": 58,
-   "items": 1138,
+   "items": 1139,
    "errors": 2
   },
   "direct:ibm": {
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 107,
+ "errors": 127,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 980,
+ "skipped_out_of_time": 975,
  "family_seconds": {
-  "workday": 1791,
-  "lever": 209,
-  "oracle": 143,
-  "greenhouse": 93,
-  "ashby": 79,
-  "successfactors": 65,
-  "icims": 59,
-  "jibe": 46,
-  "eightfold": 40,
-  "smartrecruiters": 34,
-  "bamboohr": 23,
-  "avature": 17,
-  "rippling": 15,
-  "workable": 14,
-  "tiktok": 4,
-  "google": 4,
+  "workday": 1688,
+  "lever": 309,
+  "oracle": 127,
+  "greenhouse": 68,
+  "successfactors": 54,
+  "eightfold": 52,
+  "ashby": 45,
+  "icims": 40,
+  "jibe": 39,
+  "smartrecruiters": 26,
+  "bamboohr": 20,
+  "avature": 15,
+  "rippling": 13,
+  "workable": 12,
+  "tiktok": 5,
+  "google": 3,
   "deshaw": 2,
-  "amazon": 1,
   "recruitee": 1,
-  "talentbrew": 1,
+  "amazon": 1,
   "ibm": 1,
+  "talentbrew": 1,
   "apple": 1
  }
 }
