@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-07T02:37:38Z",
+ "generated_utc": "2026-12-07T02:47:49Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-07T02:32:34Z",
-  "elapsed_s": 304.6,
+  "run_utc": "2026-12-07T02:42:43Z",
+  "elapsed_s": 305.7,
   "new_count": 0,
-  "errors": 115,
+  "errors": 133,
   "blocked_families": [],
-  "skipped_out_of_time": 972,
-  "direct_boards_ok": 1781,
-  "direct_boards_errors": 115,
+  "skipped_out_of_time": 962,
+  "direct_boards_ok": 1773,
+  "direct_boards_errors": 133,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -21,7 +21,6 @@
    "Google DeepMind",
    "Groq",
    "NVIDIA",
-   "Qualcomm",
    "xAI"
   ]
  },
@@ -325,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -694,9 +693,9 @@
   {
    "company": "Qualcomm",
    "ats": "eightfold",
-   "ok": false,
+   "ok": true,
    "postings": 61,
-   "err": "direct:eightfold {\"ats\": \"eightfold\", \"slug\": \"qualcomm\"}: HTTPError HTTP Error 429: TOO MANY REQUESTS"
+   "err": ""
   },
   {
    "company": "Reliable Robotics",
@@ -740,7 +739,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 271,
+ "count": 267,
  "items": [
   {
    "company": "Zurich Insurance",
@@ -8816,132 +8815,6 @@
    "due_half_hour_utc": "2026-12-04T03:30Z",
    "fast": true,
    "send_slot_utc": "2026-12-04T03:30Z"
-  },
-  {
-   "company": "Tesla",
-   "title": "Software Engineer Intern - Robotaxi",
-   "location": "Austin, TX",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": true,
-   "url": "https://www.tesla.com/careers/search/job/291830",
-   "posted_utc": "2026-12-04T02:26Z",
-   "posted_hours_ago": 0.2,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-04T02:39Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-04T02:44Z",
-   "due_hour_utc": "2026-12-04T03:00Z",
-   "due_half_hour_utc": "2026-12-04T03:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-04T03:00Z"
-  },
-  {
-   "company": "HPE",
-   "title": "HPE Labs Research Associate Intern",
-   "location": "Milpitas, California, United...",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-hpe-jobsathpe-1219930?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-04T02:39Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-04T02:44Z",
-   "due_hour_utc": "2026-12-04T03:00Z",
-   "due_half_hour_utc": "2026-12-04T03:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-04T03:00Z"
-  },
-  {
-   "company": "Sunday Robotics",
-   "title": "Robotics Systems Engineer Intern",
-   "location": "Redwood City, CA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jobs.ashbyhq.com/sunday/438e399c-2976-4897-b796-1f1daba2be50/application?embed=true",
-   "posted_utc": "2026-12-04T00:00Z",
-   "posted_hours_ago": 2.7,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-04T02:39Z",
-   "terms": [
-    "Spring 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-04T02:44Z",
-   "due_hour_utc": "2026-12-04T03:00Z",
-   "due_half_hour_utc": "2026-12-04T03:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-04T03:00Z"
-  },
-  {
-   "company": "CHIRP Robotics",
-   "title": "Hardware Intern - Electrical - Embedded Systems",
-   "location": "Torrance, CA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jobs.lever.co/chirprobotics/28bb278a-a1f9-4a90-899c-d46c13feff09/apply",
-   "posted_utc": "2026-12-04T02:23Z",
-   "posted_hours_ago": 0.3,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-04T02:39Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-04T02:44Z",
-   "due_hour_utc": "2026-12-04T03:00Z",
-   "due_half_hour_utc": "2026-12-04T03:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-04T03:00Z"
   }
  ],
  "backfill_count": 47,

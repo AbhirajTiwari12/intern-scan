@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-07T02:37:38Z",
+ "generated_utc": "2026-12-07T02:47:49Z",
  "window_hours": 72,
  "rule": "Alert every row whose published_utc is after the last alert you sent (or, with no memory, in the 60 minutes before this run). published_utc is set once per posting, so a row never changes or comes back.",
- "count": 64,
+ "count": 62,
  "items": [
   {
    "company": "Amazon.com Services LLC",
@@ -1872,68 +1872,6 @@
    "due_half_hour_utc": "2026-12-04T04:30Z",
    "fast": true,
    "send_slot_utc": "2026-12-04T04:30Z"
-  },
-  {
-   "company": "Tesla",
-   "title": "Software Engineer Intern - Robotaxi",
-   "location": "Austin, TX",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": true,
-   "url": "https://www.tesla.com/careers/search/job/291830",
-   "posted_utc": "2026-12-04T02:26Z",
-   "posted_hours_ago": 0.2,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-04T02:39Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-04T02:44Z",
-   "due_hour_utc": "2026-12-04T03:00Z",
-   "due_half_hour_utc": "2026-12-04T03:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-04T03:00Z"
-  },
-  {
-   "company": "HPE",
-   "title": "HPE Labs Research Associate Intern",
-   "location": "Milpitas, California, United...",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-hpe-jobsathpe-1219930?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-04T02:39Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-04T02:44Z",
-   "due_hour_utc": "2026-12-04T03:00Z",
-   "due_half_hour_utc": "2026-12-04T03:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-04T03:00Z"
   }
  ]
 }
