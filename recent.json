@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-07T14:52:16Z",
+ "generated_utc": "2026-12-07T15:02:38Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-07T14:47:12Z",
-  "elapsed_s": 304.2,
-  "new_count": 0,
-  "errors": 128,
+  "run_utc": "2026-12-07T14:57:34Z",
+  "elapsed_s": 303.9,
+  "new_count": 2,
+  "errors": 141,
   "blocked_families": [],
-  "skipped_out_of_time": 968,
-  "direct_boards_ok": 1772,
-  "direct_boards_errors": 128,
+  "skipped_out_of_time": 958,
+  "direct_boards_ok": 1769,
+  "direct_boards_errors": 141,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -29,7 +29,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 672,
+   "postings": 673,
    "err": ""
   },
   {
@@ -113,7 +113,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3349,
+   "postings": 3391,
    "err": ""
   },
   {
@@ -141,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2602,
+   "postings": 2603,
    "err": ""
   },
   {
@@ -197,7 +197,7 @@
    "company": "Figma",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 131,
+   "postings": 132,
    "err": ""
   },
   {
@@ -316,7 +316,7 @@
    "company": "Apptronik",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 80,
+   "postings": 79,
    "err": ""
   },
   {
@@ -540,7 +540,7 @@
    "company": "Point72",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 206,
+   "postings": 205,
    "err": ""
   },
   {
@@ -659,14 +659,14 @@
    "company": "Virtu",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 47,
+   "postings": 46,
    "err": ""
   },
   {
    "company": "Zipline",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 298,
+   "postings": 296,
    "err": ""
   },
   {
@@ -739,8 +739,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 260,
+ "count": 259,
  "items": [
+  {
+   "company": "GE",
+   "title": "Power Conversion and Storage Engineering Intern - Summer 2027-1",
+   "location": "Findlay Township",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-gevernova-vernova-externalsite-R5061100?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-07T14:57Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-07T15:02Z",
+   "due_hour_utc": "2026-12-07T16:00Z",
+   "due_half_hour_utc": "2026-12-07T15:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-07T15:30Z"
+  },
+  {
+   "company": "Wells Fargo",
+   "title": "2027 COO Chief Administrative Office Summer Internship - Early Careers",
+   "location": "CHARLOTTE, NC",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/CHARLOTTE-NC/XMLNAME-2027-COO-Chief-Administrative-Office-Summer-Internship---Early-Careers_R-556474",
+   "posted_utc": "2026-12-07T08:57Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-07T14:57Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-07T15:02Z",
+   "due_hour_utc": "2026-12-07T16:00Z",
+   "due_half_hour_utc": "2026-12-07T15:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-07T16:00Z"
+  },
   {
    "company": "RTX",
    "title": "Contracts Intern (Summer 2027)",
@@ -8517,96 +8577,6 @@
    "due_half_hour_utc": "2026-12-04T15:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-04T16:00Z"
-  },
-  {
-   "company": "ASML",
-   "title": "Internship - Electronics Development",
-   "location": "Wilton, CT, USA",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": true,
-   "url": "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00356209?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-04T14:55Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-04T15:00Z",
-   "due_hour_utc": "2026-12-04T15:00Z",
-   "due_half_hour_utc": "2026-12-04T15:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-04T15:00Z"
-  },
-  {
-   "company": "Synopsys",
-   "title": "Technical Writer Intern",
-   "location": "",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://synopsys.avature.net/careers/JobDetail/Technical-Writer-Intern-19350/19350",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-04T14:55Z",
-   "terms": [],
-   "source": [
-    "direct:avature"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-04T15:00Z",
-   "due_hour_utc": "2026-12-04T15:00Z",
-   "due_half_hour_utc": "2026-12-04T15:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-04T15:00Z"
-  },
-  {
-   "company": "Clean Harbors",
-   "title": "Chemical Engineer Intern - Summer 2027",
-   "location": "East Chicago, IN, United States",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/166915",
-   "posted_utc": "2026-12-04T12:00Z",
-   "posted_hours_ago": 2.9,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-04T14:55Z",
-   "terms": [],
-   "source": [
-    "direct:oracle"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-04T15:00Z",
-   "due_hour_utc": "2026-12-04T15:00Z",
-   "due_half_hour_utc": "2026-12-04T15:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-04T15:00Z"
   }
  ],
  "backfill_count": 48,

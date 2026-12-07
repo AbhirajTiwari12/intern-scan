@@ -1,8 +1,55 @@
 {
- "run_utc": "2026-12-07T14:47:12Z",
- "elapsed_s": 304.2,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-07T14:57:34Z",
+ "elapsed_s": 303.9,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "GE",
+   "title": "Power Conversion and Storage Engineering Intern - Summer 2027-1",
+   "location": "Findlay Township",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-gevernova-vernova-externalsite-R5061100?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-07T14:57Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Wells Fargo",
+   "title": "2027 COO Chief Administrative Office Summer Internship - Early Careers",
+   "location": "CHARLOTTE, NC",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/CHARLOTTE-NC/XMLNAME-2027-COO-Chief-Administrative-Office-Summer-Internship---Early-Careers_R-556474",
+   "posted_utc": "2026-12-07T08:57Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-07T14:57Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,12 +98,12 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40223,
+   "items": 40251,
    "errors": 15
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 17023,
+   "items": 17021,
    "errors": 15
   },
   "direct:apple": {
@@ -70,9 +117,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 21,
-   "items": 994,
-   "errors": 84
+   "ok": 19,
+   "items": 1220,
+   "errors": 96
   },
   "direct:google": {
    "ok": 1,
@@ -81,7 +128,7 @@
   },
   "direct:icims": {
    "ok": 167,
-   "items": 1149,
+   "items": 1147,
    "errors": 2
   },
   "direct:jibe": {
@@ -90,9 +137,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 140,
-   "items": 7248,
-   "errors": 2
+   "ok": 138,
+   "items": 7114,
+   "errors": 4
   },
   "direct:workable": {
    "ok": 79,
@@ -106,7 +153,7 @@
   },
   "direct:rippling": {
    "ok": 62,
-   "items": 2039,
+   "items": 2038,
    "errors": 3
   },
   "direct:amazon": {
@@ -116,17 +163,17 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4375,
+   "items": 4374,
    "errors": 0
   },
   "direct:avature": {
    "ok": 4,
-   "items": 75,
+   "items": 76,
    "errors": 0
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4369,
+   "items": 4368,
    "errors": 0
   },
   "direct:tiktok": {
@@ -140,9 +187,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1140,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +208,32 @@
   }
  },
  "blocked_families": [],
- "errors": 128,
+ "errors": 141,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 968,
+ "skipped_out_of_time": 958,
  "family_seconds": {
-  "workday": 1797,
-  "oracle": 150,
-  "lever": 124,
-  "successfactors": 67,
-  "icims": 67,
-  "ashby": 65,
-  "greenhouse": 57,
-  "jibe": 54,
-  "smartrecruiters": 33,
-  "bamboohr": 24,
-  "avature": 19,
-  "eightfold": 18,
+  "workday": 1804,
+  "lever": 132,
+  "oracle": 130,
+  "icims": 74,
+  "ashby": 63,
+  "successfactors": 55,
+  "jibe": 49,
+  "greenhouse": 43,
+  "smartrecruiters": 32,
+  "bamboohr": 20,
+  "avature": 18,
+  "eightfold": 14,
   "workable": 14,
-  "rippling": 11,
-  "tiktok": 5,
+  "rippling": 8,
+  "tiktok": 4,
   "google": 3,
-  "deshaw": 2,
-  "amazon": 1,
+  "deshaw": 1,
   "ibm": 1,
   "talentbrew": 1,
-  "apple": 1,
-  "recruitee": 1
+  "amazon": 1,
+  "recruitee": 1,
+  "apple": 0
  }
 }
