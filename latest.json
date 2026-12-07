@@ -1,36 +1,59 @@
 {
- "run_utc": "2026-12-07T15:28:03Z",
+ "run_utc": "2026-12-07T15:38:18Z",
  "elapsed_s": 303.0,
- "new_count": 1,
+ "new_count": 2,
  "new": [
   {
-   "company": "RTX",
-   "title": "Materials & Processes and Mechanical Disciplines Engineering Intern (Summer 2027) (Onsite)",
-   "location": "CT-EAST HARTFORD-ETC",
+   "company": "Lockheed Martin",
+   "title": "Software Engineer (Cyber/Information Systems) - Intern",
+   "location": "Huntsville, AL, US",
    "tier": "C",
    "group": "1",
    "crucial": false,
    "group_label": "Group 1 (B to C tier)",
    "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01871669?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-07T15:28Z",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478226301",
+   "posted_utc": "2026-12-07T15:12Z",
+   "posted_hours_ago": 0.4,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-07T15:38Z",
    "terms": [],
    "source": [
-    "zapply"
+    "direct:eightfold"
    ],
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": true,
    "dc_area": false
+  },
+  {
+   "company": "Navy Federal",
+   "title": "Intern - Year Round (Desktop Request Management)",
+   "location": "Winchester, VA, United States",
+   "tier": "G4",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/34272",
+   "posted_utc": "2026-12-07T12:00Z",
+   "posted_hours_ago": 3.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-07T15:38Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": true
   }
  ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 17783,
+   "items": 17784,
    "errors": 0
   },
   "zapply": {
@@ -75,7 +98,7 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40256,
+   "items": 40251,
    "errors": 15
   },
   "direct:ashby": {
@@ -94,9 +117,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 27,
-   "items": 1250,
-   "errors": 59
+   "ok": 17,
+   "items": 1032,
+   "errors": 103
   },
   "direct:google": {
    "ok": 1,
@@ -105,7 +128,7 @@
   },
   "direct:icims": {
    "ok": 167,
-   "items": 1148,
+   "items": 1147,
    "errors": 2
   },
   "direct:jibe": {
@@ -114,9 +137,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7166,
-   "errors": 3
+   "ok": 140,
+   "items": 7244,
+   "errors": 2
   },
   "direct:workable": {
    "ok": 79,
@@ -125,12 +148,12 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 471,
+   "items": 472,
    "errors": 0
   },
   "direct:rippling": {
    "ok": 62,
-   "items": 2035,
+   "items": 2033,
    "errors": 3
   },
   "direct:amazon": {
@@ -150,7 +173,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4366,
+   "items": 4367,
    "errors": 0
   },
   "direct:tiktok": {
@@ -185,32 +208,32 @@
   }
  },
  "blocked_families": [],
- "errors": 104,
+ "errors": 147,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 987,
+ "skipped_out_of_time": 953,
  "family_seconds": {
-  "workday": 1785,
-  "lever": 177,
-  "jibe": 157,
-  "oracle": 146,
-  "greenhouse": 69,
-  "successfactors": 55,
-  "ashby": 46,
-  "icims": 43,
-  "eightfold": 35,
-  "smartrecruiters": 30,
-  "bamboohr": 23,
-  "avature": 19,
+  "workday": 1753,
+  "lever": 222,
+  "oracle": 134,
+  "greenhouse": 66,
+  "successfactors": 60,
+  "ashby": 54,
+  "icims": 41,
+  "jibe": 39,
+  "smartrecruiters": 29,
+  "eightfold": 27,
+  "bamboohr": 18,
+  "avature": 16,
   "rippling": 13,
-  "workable": 13,
+  "workable": 12,
   "tiktok": 6,
+  "ibm": 3,
   "google": 2,
+  "talentbrew": 2,
   "deshaw": 2,
   "amazon": 1,
   "recruitee": 1,
-  "ibm": 1,
-  "talentbrew": 1,
   "apple": 1
  }
 }
