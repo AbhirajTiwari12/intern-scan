@@ -1,52 +1,52 @@
 {
- "run_utc": "2026-12-07T18:53:14Z",
- "elapsed_s": 303.4,
+ "run_utc": "2026-12-07T19:03:25Z",
+ "elapsed_s": 304.2,
  "new_count": 2,
  "new": [
   {
-   "company": "Northrop Grumman",
-   "title": "SkillBridge Internships (Active Duty or EOS Applicants Only) - Engineering Technician \u2013 4",
-   "location": "United States-Arizona-Chandler",
-   "tier": "C",
-   "group": "1",
+   "company": "Draper",
+   "title": "Systems Integration & Test Intern (Summer 2027)",
+   "location": "Cambridge, MA",
+   "tier": "unrated",
+   "group": "3",
    "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
+   "group_label": "Group 3 (smaller company)",
    "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263181?s=gh-internships-2027",
+   "url": "https://zapply.jobs/l/d/workday-draper-draper-careers-JR003156?s=gh-internships-2027",
    "posted_utc": null,
    "posted_hours_ago": null,
    "posted_precision": "none",
-   "first_seen_utc": "2026-12-07T18:53Z",
+   "first_seen_utc": "2026-12-07T19:03Z",
    "terms": [],
    "source": [
     "zapply"
    ],
    "eligibility": "unknown",
    "eligibility_note": "",
-   "citizen_heavy_company": true,
+   "citizen_heavy_company": false,
    "dc_area": false
   },
   {
-   "company": "Lockheed Martin",
-   "title": "Flight Test Discipline Engineer Intern",
-   "location": "MD,US",
-   "tier": "C",
-   "group": "1",
+   "company": "Bristol Myers Squibb",
+   "title": "Undergraduate Intern, Computational Sciences: Antibody-Antigen Structure Modeling",
+   "location": "Cambridge Crossing - MA - US",
+   "tier": "unrated",
+   "group": "3",
    "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
+   "group_label": "Group 3 (smaller company)",
    "pursuing": false,
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478358290",
-   "posted_utc": "2026-12-07T18:34Z",
-   "posted_hours_ago": 0.3,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-07T18:53Z",
+   "url": "https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1609301?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-07T19:03Z",
    "terms": [],
    "source": [
-    "direct:eightfold"
+    "zapply"
    ],
    "eligibility": "unknown",
    "eligibility_note": "",
-   "citizen_heavy_company": true,
+   "citizen_heavy_company": false,
    "dc_area": false
   }
  ],
@@ -63,7 +63,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 333,
+   "items": 332,
    "errors": 0
   },
   "applyguy": {
@@ -98,12 +98,12 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40294,
+   "items": 40300,
    "errors": 15
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 16987,
+   "items": 16984,
    "errors": 15
   },
   "direct:apple": {
@@ -117,9 +117,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 14,
-   "items": 1023,
-   "errors": 93
+   "ok": 15,
+   "items": 903,
+   "errors": 101
   },
   "direct:google": {
    "ok": 1,
@@ -128,23 +128,23 @@
   },
   "direct:icims": {
    "ok": 167,
-   "items": 1139,
+   "items": 1140,
    "errors": 2
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1729,
+   "items": 1727,
    "errors": 0
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7157,
-   "errors": 3
+   "ok": 138,
+   "items": 6037,
+   "errors": 4
   },
   "direct:workable": {
-   "ok": 0,
-   "items": 0,
-   "errors": 84
+   "ok": 79,
+   "items": 314,
+   "errors": 5
   },
   "direct:eightfold": {
    "ok": 10,
@@ -173,7 +173,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4372,
+   "items": 4371,
    "errors": 0
   },
   "direct:tiktok": {
@@ -187,9 +187,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1140,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -198,7 +198,7 @@
   },
   "direct:bamboohr": {
    "ok": 47,
-   "items": 829,
+   "items": 828,
    "errors": 0
   },
   "direct:recruitee": {
@@ -208,32 +208,32 @@
   }
  },
  "blocked_families": [],
- "errors": 216,
+ "errors": 147,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 966,
+ "skipped_out_of_time": 957,
  "family_seconds": {
-  "workable": 5051,
-  "workday": 1754,
-  "lever": 155,
-  "oracle": 137,
-  "successfactors": 74,
-  "icims": 65,
-  "ashby": 59,
-  "jibe": 47,
-  "greenhouse": 42,
-  "smartrecruiters": 28,
-  "eightfold": 23,
-  "bamboohr": 20,
+  "workday": 1764,
+  "lever": 234,
+  "oracle": 145,
+  "successfactors": 78,
+  "icims": 75,
+  "greenhouse": 59,
+  "jibe": 55,
+  "ashby": 44,
+  "smartrecruiters": 32,
+  "eightfold": 31,
+  "bamboohr": 24,
   "avature": 18,
-  "rippling": 8,
+  "workable": 15,
+  "rippling": 9,
   "tiktok": 4,
   "google": 3,
-  "talentbrew": 2,
   "deshaw": 2,
+  "talentbrew": 2,
+  "recruitee": 2,
   "ibm": 1,
-  "recruitee": 1,
   "amazon": 1,
-  "apple": 0
+  "apple": 1
  }
 }

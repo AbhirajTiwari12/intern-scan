@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-07T18:58:18Z",
+ "generated_utc": "2026-12-07T19:08:30Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-07T18:53:14Z",
-  "elapsed_s": 303.4,
+  "run_utc": "2026-12-07T19:03:25Z",
+  "elapsed_s": 304.2,
   "new_count": 2,
-  "errors": 216,
+  "errors": 147,
   "blocked_families": [],
-  "skipped_out_of_time": 966,
-  "direct_boards_ok": 1686,
-  "direct_boards_errors": 216,
+  "skipped_out_of_time": 957,
+  "direct_boards_ok": 1764,
+  "direct_boards_errors": 147,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -20,8 +20,8 @@
    "GM",
    "Google DeepMind",
    "Groq",
-   "Hugging Face",
    "NVIDIA",
+   "Palantir",
    "xAI"
   ]
  },
@@ -30,7 +30,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 669,
+   "postings": 670,
    "err": ""
   },
   {
@@ -79,7 +79,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 838,
+   "postings": 839,
    "err": ""
   },
   {
@@ -142,7 +142,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2603,
+   "postings": 2605,
    "err": ""
   },
   {
@@ -240,7 +240,7 @@
    "company": "Perplexity",
    "ats": "ashby",
    "ok": true,
-   "postings": 143,
+   "postings": 142,
    "err": ""
   },
   {
@@ -296,7 +296,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 192,
+   "postings": 191,
    "err": ""
   },
   {
@@ -325,7 +325,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -429,7 +429,7 @@
    "company": "Harvey",
    "ats": "ashby",
    "ok": true,
-   "postings": 365,
+   "postings": 364,
    "err": ""
   },
   {
@@ -449,9 +449,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": false,
+   "ok": true,
    "postings": 2,
-   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Intrinsic",
@@ -485,7 +485,7 @@
    "company": "Mistral",
    "ats": "ashby",
    "ok": true,
-   "postings": 288,
+   "postings": 287,
    "err": ""
   },
   {
@@ -526,9 +526,9 @@
   {
    "company": "Palantir",
    "ats": "lever",
-   "ok": true,
+   "ok": false,
    "postings": 302,
-   "err": ""
+   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"palantir\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Periodic Labs",
@@ -576,7 +576,7 @@
    "company": "Roblox",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 258,
+   "postings": 259,
    "err": ""
   },
   {
@@ -740,8 +740,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 285,
+ "count": 283,
  "items": [
+  {
+   "company": "Draper",
+   "title": "Systems Integration & Test Intern (Summer 2027)",
+   "location": "Cambridge, MA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-draper-draper-careers-JR003156?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-07T19:03Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-07T19:08Z",
+   "due_hour_utc": "2026-12-07T20:00Z",
+   "due_half_hour_utc": "2026-12-07T19:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-07T20:00Z"
+  },
+  {
+   "company": "Bristol Myers Squibb",
+   "title": "Undergraduate Intern, Computational Sciences: Antibody-Antigen Structure Modeling",
+   "location": "Cambridge Crossing - MA - US",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1609301?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-07T19:03Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-07T19:08Z",
+   "due_hour_utc": "2026-12-07T20:00Z",
+   "due_half_hour_utc": "2026-12-07T19:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-07T20:00Z"
+  },
   {
    "company": "Northrop Grumman",
    "title": "SkillBridge Internships (Active Duty or EOS Applicants Only) - Engineering Technician \u2013 4",
@@ -9242,126 +9302,6 @@
    "critical": false,
    "section": "3",
    "published_utc": "2026-12-04T19:25Z",
-   "due_hour_utc": "2026-12-04T20:00Z",
-   "due_half_hour_utc": "2026-12-04T19:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-04T20:00Z"
-  },
-  {
-   "company": "Crane Co.",
-   "title": "Electrical Engineering Intern- Power Electronics",
-   "location": "Fort Walton Beach, Florida",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-cranecompany-careers-JR103034?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-04T19:00Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-04T19:05Z",
-   "due_hour_utc": "2026-12-04T20:00Z",
-   "due_half_hour_utc": "2026-12-04T19:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-04T20:00Z"
-  },
-  {
-   "company": "CareBridge",
-   "title": "Engineering Graduate Intern",
-   "location": "5 locations\u200bIndianapolis",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://swejoblists.com/jobs/engineering-graduate-intern-carebridge-52134?utm_source=github&utm_medium=readme&utm_campaign=internships",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-04T19:00Z",
-   "terms": [],
-   "source": [
-    "swejoblists"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-04T19:05Z",
-   "due_hour_utc": "2026-12-04T20:00Z",
-   "due_half_hour_utc": "2026-12-04T19:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-04T20:00Z"
-  },
-  {
-   "company": "Starfish Space",
-   "title": "Guidance, Navigation and Control (GNC) Engineering Intern",
-   "location": "Tukwila, Washington",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://swejoblists.com/jobs/guidance-navigation-and-control-gnc-engineering-intern-starfish-space-52146?utm_source=github&utm_medium=readme&utm_campaign=internships",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-04T19:00Z",
-   "terms": [],
-   "source": [
-    "swejoblists"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-04T19:05Z",
-   "due_hour_utc": "2026-12-04T20:00Z",
-   "due_half_hour_utc": "2026-12-04T19:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-04T20:00Z"
-  },
-  {
-   "company": "Starfish Space",
-   "title": "Satellite Systems Engineering Intern",
-   "location": "Tukwila, Washington",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://swejoblists.com/jobs/satellite-systems-engineering-intern-starfish-space-52145?utm_source=github&utm_medium=readme&utm_campaign=internships",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-04T19:00Z",
-   "terms": [],
-   "source": [
-    "swejoblists"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-04T19:05Z",
    "due_hour_utc": "2026-12-04T20:00Z",
    "due_half_hour_utc": "2026-12-04T19:30Z",
    "fast": false,
