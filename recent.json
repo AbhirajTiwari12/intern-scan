@@ -1,21 +1,20 @@
 {
- "generated_utc": "2026-12-07T00:35:25Z",
+ "generated_utc": "2026-12-07T00:45:39Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-07T00:30:21Z",
-  "elapsed_s": 304.1,
+  "run_utc": "2026-12-07T00:40:34Z",
+  "elapsed_s": 304.7,
   "new_count": 0,
-  "errors": 141,
+  "errors": 110,
   "blocked_families": [],
-  "skipped_out_of_time": 972,
-  "direct_boards_ok": 1755,
-  "direct_boards_errors": 141,
+  "skipped_out_of_time": 984,
+  "direct_boards_ok": 1774,
+  "direct_boards_errors": 110,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -343,9 +342,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 77,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -498,7 +497,7 @@
    "company": "Netflix",
    "ats": "eightfold",
    "ok": true,
-   "postings": 11,
+   "postings": 10,
    "err": ""
   },
   {
@@ -739,7 +738,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 287,
+ "count": 282,
  "items": [
   {
    "company": "Philips",
@@ -9267,166 +9266,6 @@
    "critical": false,
    "section": "1",
    "published_utc": "2026-12-04T00:50Z",
-   "due_hour_utc": "2026-12-04T01:00Z",
-   "due_half_hour_utc": "2026-12-04T01:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-04T01:00Z"
-  },
-  {
-   "company": "Synopsys",
-   "title": "Research and Development Intern",
-   "location": "Marlborough, MA",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://synopsys.avature.net/careers/JobDetail/19962",
-   "posted_utc": "2026-12-03T23:57Z",
-   "posted_hours_ago": 0.6,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-04T00:34Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-04T00:39Z",
-   "due_hour_utc": "2026-12-04T01:00Z",
-   "due_half_hour_utc": "2026-12-04T01:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-04T01:00Z"
-  },
-  {
-   "company": "Pacific Defense",
-   "title": "Software Engineering Intern- Mukilteo, WA",
-   "location": "Mukilteo, WA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jobs.workable.com/view/wLuzrh1KyPJ2DTPhcbeb8Y/software-engineering-intern--mukilteo%2C-wa-in-mukilteo-at-pacific-defense",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-04T00:34Z",
-   "terms": [
-    "Not specified"
-   ],
-   "source": [
-    "applyguy"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-04T00:39Z",
-   "due_hour_utc": "2026-12-04T01:00Z",
-   "due_half_hour_utc": "2026-12-04T01:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-04T01:00Z"
-  },
-  {
-   "company": "The Andersons",
-   "title": "Application Development Intern - Information Services",
-   "location": "Maumee, OH",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://andersonsinc.wd1.myworkdayjobs.com/TheAndersonsCareers/job/Maumee-OH/Application-Development-Intern---Information-Services--Summer-2027-_R12469",
-   "posted_utc": "2026-12-03T00:00Z",
-   "posted_hours_ago": 24.6,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-04T00:34Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-04T00:39Z",
-   "due_hour_utc": "2026-12-04T01:00Z",
-   "due_half_hour_utc": "2026-12-04T01:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-04T01:00Z"
-  },
-  {
-   "company": "The Andersons",
-   "title": "Data Analytics Intern - Information Services",
-   "location": "Maumee, OH",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://andersonsinc.wd1.myworkdayjobs.com/TheAndersonsCareers/job/Maumee-OH/Data-Analytics-Intern---Information-Services--Summer-2027-_R12474",
-   "posted_utc": "2026-12-03T00:00Z",
-   "posted_hours_ago": 24.6,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-04T00:34Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-04T00:39Z",
-   "due_hour_utc": "2026-12-04T01:00Z",
-   "due_half_hour_utc": "2026-12-04T01:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-04T01:00Z"
-  },
-  {
-   "company": "The Andersons",
-   "title": "AI Development Intern - Information Services",
-   "location": "Maumee, OH",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://andersonsinc.wd1.myworkdayjobs.com/TheAndersonsCareers/job/Maumee-OH/AI-Development-Intern---Information-Services--Summer-2027-_R12472",
-   "posted_utc": "2026-12-03T00:00Z",
-   "posted_hours_ago": 24.6,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-04T00:34Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-04T00:39Z",
    "due_hour_utc": "2026-12-04T01:00Z",
    "due_half_hour_utc": "2026-12-04T01:00Z",
    "fast": false,
