@@ -1,27 +1,27 @@
 {
- "run_utc": "2026-12-07T10:32:06Z",
- "elapsed_s": 305.5,
+ "run_utc": "2026-12-07T10:42:19Z",
+ "elapsed_s": 304.9,
  "new_count": 1,
  "new": [
   {
-   "company": "Together AI",
-   "title": "Research Intern, Frontier Agents (Summer 2027)",
-   "location": "San Francisco",
-   "tier": "B+",
-   "group": "top",
-   "crucial": true,
-   "group_label": "Top tier (B+ or above)",
+   "company": "Medtronic",
+   "title": "Trainee Medizintechnik-Vertrieb (m/w/d) \u2013 CST Graduate Program  Medtronic",
+   "location": "5 Locations",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
    "pursuing": false,
-   "url": "https://job-boards.greenhouse.io/togetherai/jobs/5238468007",
-   "posted_utc": "2026-09-18T18:40Z",
-   "posted_hours_ago": 1911.9,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-07T10:32Z",
+   "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Mollsfeld-Meerbusch-Germany/Trainee-Medizintechnik-Vertrieb--m-w-d----CST-Graduate-Program--Medtronic_R81661-1",
+   "posted_utc": "2026-12-04T10:42Z",
+   "posted_hours_ago": 72.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-07T10:42Z",
    "terms": [],
    "source": [
-    "direct:greenhouse"
+    "direct:workday"
    ],
-   "eligibility": "ok",
+   "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
    "dc_area": false
@@ -30,7 +30,7 @@
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 17785,
+   "items": 17784,
    "errors": 0
   },
   "zapply": {
@@ -40,12 +40,12 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 330,
+   "items": 331,
    "errors": 0
   },
   "applyguy": {
    "ok": 1,
-   "items": 338,
+   "items": 330,
    "errors": 0
   },
   "swejoblists": {
@@ -75,12 +75,12 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40233,
+   "items": 40228,
    "errors": 15
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 17080,
+   "items": 17081,
    "errors": 15
   },
   "direct:apple": {
@@ -94,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 14,
-   "items": 794,
-   "errors": 96
+   "ok": 29,
+   "items": 1709,
+   "errors": 73
   },
   "direct:google": {
    "ok": 1,
@@ -125,7 +125,7 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 470,
+   "items": 473,
    "errors": 0
   },
   "direct:rippling": {
@@ -140,7 +140,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4391,
+   "items": 4384,
    "errors": 0
   },
   "direct:avature": {
@@ -185,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 140,
+ "errors": 117,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 963,
+ "skipped_out_of_time": 971,
  "family_seconds": {
-  "workday": 1710,
-  "lever": 435,
-  "oracle": 127,
-  "greenhouse": 57,
-  "successfactors": 53,
-  "ashby": 50,
-  "icims": 37,
-  "smartrecruiters": 34,
-  "jibe": 34,
-  "eightfold": 19,
-  "avature": 15,
-  "bamboohr": 15,
+  "workday": 1804,
+  "oracle": 140,
+  "lever": 140,
+  "successfactors": 70,
+  "icims": 66,
+  "ashby": 64,
+  "greenhouse": 61,
+  "jibe": 49,
+  "smartrecruiters": 35,
+  "bamboohr": 24,
+  "eightfold": 23,
+  "avature": 17,
+  "workable": 14,
   "rippling": 11,
-  "workable": 8,
-  "tiktok": 6,
+  "tiktok": 5,
   "google": 3,
   "deshaw": 2,
+  "amazon": 2,
   "ibm": 1,
-  "talentbrew": 1,
   "recruitee": 1,
-  "amazon": 1,
-  "apple": 0
+  "talentbrew": 1,
+  "apple": 1
  }
 }
