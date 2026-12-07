@@ -1,55 +1,8 @@
 {
- "run_utc": "2026-12-07T17:10:52Z",
- "elapsed_s": 305.8,
- "new_count": 2,
- "new": [
-  {
-   "company": "Pinterest",
-   "title": "Software Engineer Intern, AI Enablement (USA)",
-   "location": "San Francisco, CA, US; Seattle, WA, US",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8443043",
-   "posted_utc": "2026-12-07T17:07Z",
-   "posted_hours_ago": 0.1,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-07T17:10Z",
-   "terms": [],
-   "source": [
-    "direct:greenhouse"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "HeartFlow",
-   "title": "Information Security Analyst Intern",
-   "location": "San Francisco, CA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/1U4?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-07T17:10Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-07T17:21:06Z",
+ "elapsed_s": 304.7,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -68,7 +21,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 329,
+   "items": 327,
    "errors": 0
   },
   "swejoblists": {
@@ -98,12 +51,12 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40263,
+   "items": 40274,
    "errors": 15
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 16996,
+   "items": 16999,
    "errors": 15
   },
   "direct:apple": {
@@ -117,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 15,
-   "items": 871,
-   "errors": 85
+   "ok": 32,
+   "items": 1645,
+   "errors": 62
   },
   "direct:google": {
    "ok": 1,
@@ -128,18 +81,18 @@
   },
   "direct:icims": {
    "ok": 167,
-   "items": 1145,
+   "items": 1141,
    "errors": 2
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1734,
+   "items": 1730,
    "errors": 0
   },
   "direct:lever": {
-   "ok": 130,
-   "items": 6601,
-   "errors": 12
+   "ok": 135,
+   "items": 6464,
+   "errors": 7
   },
   "direct:workable": {
    "ok": 79,
@@ -148,7 +101,7 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 469,
+   "items": 467,
    "errors": 0
   },
   "direct:rippling": {
@@ -163,7 +116,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4385,
+   "items": 4386,
    "errors": 0
   },
   "direct:avature": {
@@ -188,7 +141,7 @@
   },
   "direct:successfactors": {
    "ok": 58,
-   "items": 1139,
+   "items": 1140,
    "errors": 2
   },
   "direct:ibm": {
@@ -208,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 139,
+ "errors": 111,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 973,
+ "skipped_out_of_time": 979,
  "family_seconds": {
-  "workday": 1674,
-  "lever": 590,
-  "oracle": 145,
-  "greenhouse": 82,
-  "ashby": 78,
-  "successfactors": 59,
-  "jibe": 47,
-  "icims": 47,
-  "eightfold": 35,
-  "smartrecruiters": 32,
-  "bamboohr": 22,
-  "workable": 17,
-  "avature": 17,
-  "rippling": 15,
+  "workday": 1790,
+  "lever": 374,
+  "oracle": 147,
+  "greenhouse": 77,
+  "ashby": 63,
+  "successfactors": 61,
+  "jibe": 43,
+  "icims": 42,
+  "eightfold": 31,
+  "smartrecruiters": 29,
+  "bamboohr": 23,
+  "avature": 16,
+  "workable": 15,
+  "rippling": 13,
+  "tiktok": 5,
   "google": 4,
-  "tiktok": 4,
   "deshaw": 2,
-  "amazon": 2,
   "recruitee": 2,
+  "ibm": 2,
   "talentbrew": 1,
-  "ibm": 1,
+  "amazon": 1,
   "apple": 1
  }
 }
