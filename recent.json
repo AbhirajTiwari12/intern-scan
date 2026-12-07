@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-07T01:06:00Z",
+ "generated_utc": "2026-12-07T01:16:12Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-07T01:00:55Z",
-  "elapsed_s": 304.6,
+  "run_utc": "2026-12-07T01:11:08Z",
+  "elapsed_s": 304.1,
   "new_count": 0,
-  "errors": 115,
+  "errors": 138,
   "blocked_families": [],
-  "skipped_out_of_time": 976,
-  "direct_boards_ok": 1777,
-  "direct_boards_errors": 115,
+  "skipped_out_of_time": 967,
+  "direct_boards_ok": 1763,
+  "direct_boards_errors": 138,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
