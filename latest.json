@@ -1,12 +1,36 @@
 {
- "run_utc": "2026-12-07T07:59:06Z",
+ "run_utc": "2026-12-07T08:09:16Z",
  "elapsed_s": 304.2,
- "new_count": 0,
- "new": [],
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Microsoft",
+   "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
+   "location": "Redmond, WA, US",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
+   "posted_utc": "2026-12-07T08:00Z",
+   "posted_hours_ago": 0.2,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-07T08:09Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 17785,
+   "items": 17786,
    "errors": 0
   },
   "zapply": {
@@ -16,7 +40,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 326,
+   "items": 329,
    "errors": 0
   },
   "applyguy": {
@@ -51,7 +75,7 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40262,
+   "items": 40263,
    "errors": 15
   },
   "direct:ashby": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 22,
-   "items": 1248,
-   "errors": 72
+   "ok": 11,
+   "items": 677,
+   "errors": 89
   },
   "direct:google": {
    "ok": 1,
@@ -86,7 +110,7 @@
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1697,
+   "items": 1695,
    "errors": 0
   },
   "direct:lever": {
@@ -116,17 +140,17 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4395,
+   "items": 4396,
    "errors": 0
   },
   "direct:avature": {
    "ok": 4,
-   "items": 73,
+   "items": 74,
    "errors": 0
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4368,
+   "items": 4369,
    "errors": 0
   },
   "direct:tiktok": {
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 115,
+ "errors": 132,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 979,
+ "skipped_out_of_time": 973,
  "family_seconds": {
-  "workday": 1762,
-  "oracle": 138,
-  "lever": 100,
-  "icims": 72,
-  "ashby": 62,
-  "successfactors": 61,
-  "greenhouse": 59,
-  "jibe": 54,
-  "smartrecruiters": 28,
-  "bamboohr": 23,
-  "avature": 17,
-  "eightfold": 15,
-  "workable": 13,
-  "tiktok": 11,
-  "rippling": 9,
+  "workday": 1691,
+  "lever": 217,
+  "oracle": 124,
+  "eightfold": 53,
+  "ashby": 46,
+  "greenhouse": 46,
+  "successfactors": 34,
+  "icims": 32,
+  "jibe": 26,
+  "smartrecruiters": 23,
+  "bamboohr": 15,
+  "avature": 14,
+  "rippling": 13,
+  "workable": 8,
+  "tiktok": 4,
   "google": 3,
-  "deshaw": 2,
-  "ibm": 1,
-  "amazon": 1,
+  "ibm": 2,
+  "deshaw": 1,
   "recruitee": 1,
   "talentbrew": 1,
-  "apple": 0
+  "amazon": 1,
+  "apple": 1
  }
 }
