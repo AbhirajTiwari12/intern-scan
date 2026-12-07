@@ -1,29 +1,52 @@
 {
- "run_utc": "2026-12-07T18:42:54Z",
- "elapsed_s": 304.3,
- "new_count": 1,
+ "run_utc": "2026-12-07T18:53:14Z",
+ "elapsed_s": 303.4,
+ "new_count": 2,
  "new": [
   {
-   "company": "GRVTY",
-   "title": "AI Scientist Intern",
-   "location": "Cambridge, Massachusetts, United States",
-   "tier": "unrated",
-   "group": "3",
+   "company": "Northrop Grumman",
+   "title": "SkillBridge Internships (Active Duty or EOS Applicants Only) - Engineering Technician \u2013 4",
+   "location": "United States-Arizona-Chandler",
+   "tier": "C",
+   "group": "1",
    "crucial": false,
-   "group_label": "Group 3 (smaller company)",
+   "group_label": "Group 1 (B to C tier)",
    "pursuing": false,
-   "url": "https://job-boards.greenhouse.io/grvty/jobs/4538647009",
-   "posted_utc": "2026-12-07T18:36Z",
-   "posted_hours_ago": 0.1,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-07T18:42Z",
+   "url": "https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263181?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-07T18:53Z",
    "terms": [],
    "source": [
-    "direct:greenhouse"
+    "zapply"
    ],
    "eligibility": "unknown",
-   "eligibility_note": "software engineers to build working prototypes in Human-Centered AI.&nbsp; What You Need: U.S. Citizenship Currently pursuing or have completed a B.S. degree in Computer Science or similar&nbsp; P",
-   "citizen_heavy_company": false,
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false
+  },
+  {
+   "company": "Lockheed Martin",
+   "title": "Flight Test Discipline Engineer Intern",
+   "location": "MD,US",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478358290",
+   "posted_utc": "2026-12-07T18:34Z",
+   "posted_hours_ago": 0.3,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-07T18:53Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
    "dc_area": false
   }
  ],
@@ -40,7 +63,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 332,
+   "items": 333,
    "errors": 0
   },
   "applyguy": {
@@ -75,12 +98,12 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40290,
+   "items": 40294,
    "errors": 15
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 16986,
+   "items": 16987,
    "errors": 15
   },
   "direct:apple": {
@@ -94,9 +117,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 15,
-   "items": 801,
-   "errors": 85
+   "ok": 14,
+   "items": 1023,
+   "errors": 93
   },
   "direct:google": {
    "ok": 1,
@@ -110,22 +133,22 @@
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1730,
+   "items": 1729,
    "errors": 0
   },
   "direct:lever": {
-   "ok": 140,
-   "items": 7223,
-   "errors": 2
+   "ok": 139,
+   "items": 7157,
+   "errors": 3
   },
   "direct:workable": {
-   "ok": 79,
-   "items": 314,
-   "errors": 5
+   "ok": 0,
+   "items": 0,
+   "errors": 84
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 469,
+   "items": 470,
    "errors": 0
   },
   "direct:rippling": {
@@ -140,7 +163,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4394,
+   "items": 4393,
    "errors": 0
   },
   "direct:avature": {
@@ -150,7 +173,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4371,
+   "items": 4372,
    "errors": 0
   },
   "direct:tiktok": {
@@ -164,9 +187,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1140,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -185,32 +208,32 @@
   }
  },
  "blocked_families": [],
- "errors": 129,
+ "errors": 216,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 973,
+ "skipped_out_of_time": 966,
  "family_seconds": {
-  "workday": 1765,
-  "oracle": 143,
-  "lever": 133,
-  "successfactors": 72,
-  "icims": 68,
-  "greenhouse": 61,
-  "ashby": 60,
-  "jibe": 51,
-  "smartrecruiters": 31,
-  "eightfold": 26,
-  "bamboohr": 24,
-  "avature": 20,
-  "workable": 14,
-  "rippling": 12,
-  "tiktok": 5,
+  "workable": 5051,
+  "workday": 1754,
+  "lever": 155,
+  "oracle": 137,
+  "successfactors": 74,
+  "icims": 65,
+  "ashby": 59,
+  "jibe": 47,
+  "greenhouse": 42,
+  "smartrecruiters": 28,
+  "eightfold": 23,
+  "bamboohr": 20,
+  "avature": 18,
+  "rippling": 8,
+  "tiktok": 4,
   "google": 3,
-  "ibm": 2,
-  "deshaw": 2,
   "talentbrew": 2,
-  "amazon": 1,
+  "deshaw": 2,
+  "ibm": 1,
   "recruitee": 1,
-  "apple": 1
+  "amazon": 1,
+  "apple": 0
  }
 }
