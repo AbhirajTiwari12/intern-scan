@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-07T14:42:01Z",
+ "generated_utc": "2026-12-07T14:52:16Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-07T14:36:57Z",
+  "run_utc": "2026-12-07T14:47:12Z",
   "elapsed_s": 304.2,
   "new_count": 0,
-  "errors": 124,
+  "errors": 128,
   "blocked_families": [],
-  "skipped_out_of_time": 973,
-  "direct_boards_ok": 1771,
-  "direct_boards_errors": 124,
+  "skipped_out_of_time": 968,
+  "direct_boards_ok": 1772,
+  "direct_boards_errors": 128,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -57,7 +57,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 886,
+   "postings": 885,
    "err": ""
   },
   {
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -666,7 +666,7 @@
    "company": "Zipline",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 299,
+   "postings": 298,
    "err": ""
   },
   {
@@ -739,7 +739,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 261,
+ "count": 260,
  "items": [
   {
    "company": "RTX",
@@ -8606,36 +8606,6 @@
    "due_hour_utc": "2026-12-04T15:00Z",
    "due_half_hour_utc": "2026-12-04T15:00Z",
    "fast": false,
-   "send_slot_utc": "2026-12-04T15:00Z"
-  },
-  {
-   "company": "RTX",
-   "title": "Supplier Account Manager Co-Op (Spring/Summer 2027)",
-   "location": "CT-WINDSOR LOCKS-B2",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01880833?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-04T14:44Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": true,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-04T14:49Z",
-   "due_hour_utc": "2026-12-04T15:00Z",
-   "due_half_hour_utc": "2026-12-04T15:00Z",
-   "fast": true,
    "send_slot_utc": "2026-12-04T15:00Z"
   }
  ],
