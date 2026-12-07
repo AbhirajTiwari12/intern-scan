@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-07T08:24:34Z",
+ "generated_utc": "2026-12-07T08:34:48Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-07T08:19:28Z",
-  "elapsed_s": 305.8,
+  "run_utc": "2026-12-07T08:29:45Z",
+  "elapsed_s": 303.4,
   "new_count": 1,
-  "errors": 126,
+  "errors": 118,
   "blocked_families": [],
-  "skipped_out_of_time": 976,
-  "direct_boards_ok": 1766,
-  "direct_boards_errors": 126,
+  "skipped_out_of_time": 981,
+  "direct_boards_ok": 1769,
+  "direct_boards_errors": 118,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -113,7 +113,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3364,
+   "postings": 3357,
    "err": ""
   },
   {
@@ -309,7 +309,7 @@
    "company": "AMD",
    "ats": "jibe",
    "ok": true,
-   "postings": 12,
+   "postings": 6,
    "err": ""
   },
   {
@@ -568,7 +568,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 734,
+   "postings": 733,
    "err": ""
   },
   {
@@ -739,8 +739,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 260,
+ "count": 261,
  "items": [
+  {
+   "company": "Ivalua",
+   "title": "Value Engineering Specialist (3-Month Internship)",
+   "location": "Redwood City, CA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://boards.greenhouse.io/ivalua/jobs/8203651?gh_jid=8203651",
+   "posted_utc": "2026-12-07T08:28Z",
+   "posted_hours_ago": 0.0,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-07T08:29Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-07T08:34Z",
+   "due_hour_utc": "2026-12-07T09:00Z",
+   "due_half_hour_utc": "2026-12-07T09:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-07T09:00Z"
+  },
   {
    "company": "Belden",
    "title": "Internship R&D",
