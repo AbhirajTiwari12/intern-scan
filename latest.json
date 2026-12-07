@@ -1,12 +1,38 @@
 {
- "run_utc": "2026-12-07T07:28:27Z",
- "elapsed_s": 305.6,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-07T07:38:39Z",
+ "elapsed_s": 305.7,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Solventum",
+   "title": "Data Science Intern",
+   "location": "Eagan, MN",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://healthcare.wd1.myworkdayjobs.com/search/job/US-Minnesota-Eagan/Data-Science-Intern--Solventum---Summer-2027-_R01135929",
+   "posted_utc": "2026-12-06T00:00Z",
+   "posted_hours_ago": 31.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-07T07:38Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 17782,
+   "items": 17785,
    "errors": 0
   },
   "zapply": {
@@ -16,7 +42,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 325,
+   "items": 327,
    "errors": 0
   },
   "applyguy": {
@@ -51,7 +77,7 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40262,
+   "items": 40261,
    "errors": 15
   },
   "direct:ashby": {
@@ -70,9 +96,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 19,
-   "items": 1197,
-   "errors": 92
+   "ok": 16,
+   "items": 855,
+   "errors": 102
   },
   "direct:google": {
    "ok": 1,
@@ -100,9 +126,9 @@
    "errors": 5
   },
   "direct:eightfold": {
-   "ok": 9,
-   "items": 416,
-   "errors": 1
+   "ok": 10,
+   "items": 470,
+   "errors": 0
   },
   "direct:rippling": {
    "ok": 62,
@@ -140,9 +166,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1137,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +187,32 @@
   }
  },
  "blocked_families": [],
- "errors": 136,
+ "errors": 146,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 962,
+ "skipped_out_of_time": 955,
  "family_seconds": {
-  "workday": 1717,
-  "oracle": 143,
-  "lever": 111,
-  "ashby": 76,
-  "icims": 74,
-  "greenhouse": 64,
-  "successfactors": 57,
+  "workday": 1810,
+  "oracle": 137,
+  "successfactors": 73,
+  "ashby": 65,
+  "icims": 64,
+  "lever": 58,
+  "greenhouse": 54,
   "jibe": 53,
-  "eightfold": 35,
+  "eightfold": 42,
   "smartrecruiters": 28,
   "bamboohr": 22,
-  "avature": 18,
-  "workable": 13,
-  "rippling": 9,
-  "tiktok": 7,
+  "avature": 17,
+  "workable": 14,
+  "rippling": 10,
+  "tiktok": 5,
   "google": 4,
   "deshaw": 2,
   "ibm": 2,
+  "recruitee": 2,
   "amazon": 1,
   "talentbrew": 1,
-  "recruitee": 0,
   "apple": 0
  }
 }
