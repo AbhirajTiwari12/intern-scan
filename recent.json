@@ -1,23 +1,21 @@
 {
- "generated_utc": "2026-12-07T18:27:35Z",
+ "generated_utc": "2026-12-07T18:37:46Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-07T18:22:31Z",
-  "elapsed_s": 304.2,
-  "new_count": 0,
-  "errors": 121,
+  "run_utc": "2026-12-07T18:32:40Z",
+  "elapsed_s": 305.7,
+  "new_count": 5,
+  "errors": 114,
   "blocked_families": [],
-  "skipped_out_of_time": 981,
-  "direct_boards_ok": 1766,
-  "direct_boards_errors": 121,
+  "skipped_out_of_time": 982,
+  "direct_boards_ok": 1772,
+  "direct_boards_errors": 114,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
-   "GM",
    "Google DeepMind",
    "Groq",
    "NVIDIA",
@@ -29,7 +27,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 671,
+   "postings": 670,
    "err": ""
   },
   {
@@ -113,7 +111,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3397,
+   "postings": 3396,
    "err": ""
   },
   {
@@ -141,7 +139,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2603,
+   "postings": 2605,
    "err": ""
   },
   {
@@ -343,9 +341,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 77,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -372,7 +370,7 @@
    "company": "Commonwealth Fusion",
    "ats": "lever",
    "ok": true,
-   "postings": 140,
+   "postings": 139,
    "err": ""
   },
   {
@@ -386,7 +384,7 @@
    "company": "Discord",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 32,
+   "postings": 31,
    "err": ""
   },
   {
@@ -707,9 +705,9 @@
   {
    "company": "GM",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 120,
-   "err": "rs.wd5.myworkdayjobs.com\", \"site\": \"Careers_GM\", \"tenant\": \"generalmotors\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   }
  ],
  "sections": [
@@ -739,8 +737,159 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 278,
+ "count": 283,
  "items": [
+  {
+   "company": "Microsoft",
+   "title": "Product Design INTERN",
+   "location": "Redmond, WA, US",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114189",
+   "posted_utc": "2026-12-07T18:26Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-07T18:32Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-07T18:37Z",
+   "due_hour_utc": "2026-12-07T19:00Z",
+   "due_half_hour_utc": "2026-12-07T19:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-07T19:00Z"
+  },
+  {
+   "company": "KLA",
+   "title": "AI/ML Engineering Intern \u2013 Model Evaluation, Scalability & Agentic AI",
+   "location": "Milpitas, CA",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-kla-search-2641389?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-07T18:32Z",
+   "terms": [],
+   "source": [
+    "zapply",
+    "zapply-ml"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-07T18:37Z",
+   "due_hour_utc": "2026-12-07T19:00Z",
+   "due_half_hour_utc": "2026-12-07T19:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-07T19:00Z"
+  },
+  {
+   "company": "Marvell",
+   "title": "RTL Design Intern, BS - Summer 2027",
+   "location": "Santa Clara, CA",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-marvell-marvellcareers-2604006?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-07T18:32Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-07T18:37Z",
+   "due_hour_utc": "2026-12-07T19:00Z",
+   "due_half_hour_utc": "2026-12-07T19:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-07T19:00Z"
+  },
+  {
+   "company": "Veolia Environnement SA",
+   "title": "Quality Engineering Intern",
+   "location": "Boulder, CO",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/sr-VeoliaEnvironnementSA-744000165815269?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-07T18:32Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-07T18:37Z",
+   "due_hour_utc": "2026-12-07T19:00Z",
+   "due_half_hour_utc": "2026-12-07T19:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-07T19:00Z"
+  },
+  {
+   "company": "Samsung Research America Internship",
+   "title": "2027 Spring/Summer Intern, Memory and Personalization",
+   "location": "665 Clyde Avenue, Mountain...",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/greenhouse-samsungresearchamericainternship-8973021002?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-07T18:32Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-07T18:37Z",
+   "due_hour_utc": "2026-12-07T19:00Z",
+   "due_half_hour_utc": "2026-12-07T19:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-07T19:00Z"
+  },
   {
    "company": "Samsung",
    "title": "2027 Spring/Summer Intern, Memory and Personalization",
