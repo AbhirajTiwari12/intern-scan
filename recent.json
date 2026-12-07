@@ -1,21 +1,23 @@
 {
- "generated_utc": "2026-12-07T18:37:46Z",
+ "generated_utc": "2026-12-07T18:47:58Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-07T18:32:40Z",
-  "elapsed_s": 305.7,
-  "new_count": 5,
-  "errors": 114,
+  "run_utc": "2026-12-07T18:42:54Z",
+  "elapsed_s": 304.3,
+  "new_count": 1,
+  "errors": 129,
   "blocked_families": [],
-  "skipped_out_of_time": 982,
-  "direct_boards_ok": 1772,
-  "direct_boards_errors": 114,
+  "skipped_out_of_time": 973,
+  "direct_boards_ok": 1766,
+  "direct_boards_errors": 129,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
+   "GM",
    "Google DeepMind",
    "Groq",
    "NVIDIA",
@@ -27,7 +29,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 670,
+   "postings": 669,
    "err": ""
   },
   {
@@ -55,7 +57,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 884,
+   "postings": 883,
    "err": ""
   },
   {
@@ -139,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2605,
+   "postings": 2603,
    "err": ""
   },
   {
@@ -341,9 +343,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 77,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -601,7 +603,7 @@
    "company": "Skydio",
    "ats": "ashby",
    "ok": true,
-   "postings": 185,
+   "postings": 184,
    "err": ""
   },
   {
@@ -705,9 +707,9 @@
   {
    "company": "GM",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 120,
-   "err": ""
+   "err": "rs.wd5.myworkdayjobs.com\", \"site\": \"Careers_GM\", \"tenant\": \"generalmotors\"}: HTTPError HTTP Error 429: Too Many Requests"
   }
  ],
  "sections": [
@@ -739,6 +741,36 @@
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
  "count": 283,
  "items": [
+  {
+   "company": "GRVTY",
+   "title": "AI Scientist Intern",
+   "location": "Cambridge, Massachusetts, United States",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/grvty/jobs/4538647009",
+   "posted_utc": "2026-12-07T18:36Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-07T18:42Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "software engineers to build working prototypes in Human-Centered AI.&nbsp; What You Need: U.S. Citizenship Currently pursuing or have completed a B.S. degree in Computer Science or similar&nbsp; P",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-07T18:47Z",
+   "due_hour_utc": "2026-12-07T19:00Z",
+   "due_half_hour_utc": "2026-12-07T19:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-07T19:00Z"
+  },
   {
    "company": "Microsoft",
    "title": "Product Design INTERN",
@@ -9273,36 +9305,6 @@
    "due_half_hour_utc": "2026-12-04T19:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-04T20:00Z"
-  },
-  {
-   "company": "Honeywell",
-   "title": "Intern (Master's) Data Eng",
-   "location": "Atlanta, GA, United States",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159289",
-   "posted_utc": "2026-12-04T12:00Z",
-   "posted_hours_ago": 6.7,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-04T18:39Z",
-   "terms": [],
-   "source": [
-    "direct:oracle"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-04T18:44Z",
-   "due_hour_utc": "2026-12-04T19:00Z",
-   "due_half_hour_utc": "2026-12-04T19:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-04T19:00Z"
   }
  ],
  "backfill_count": 47,

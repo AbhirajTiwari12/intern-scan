@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-07T18:37:46Z",
+ "generated_utc": "2026-12-07T18:47:58Z",
  "window_hours": 72,
  "rule": "Alert every row whose published_utc is after the last alert you sent (or, with no memory, in the 60 minutes before this run). published_utc is set once per posting, so a row never changes or comes back.",
- "count": 74,
+ "count": 73,
  "items": [
   {
    "company": "Microsoft",
@@ -2205,36 +2205,6 @@
    "due_half_hour_utc": "2026-12-04T20:00Z",
    "fast": true,
    "send_slot_utc": "2026-12-04T20:00Z"
-  },
-  {
-   "company": "Honeywell",
-   "title": "Intern (Master's) Data Eng",
-   "location": "Atlanta, GA, United States",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159289",
-   "posted_utc": "2026-12-04T12:00Z",
-   "posted_hours_ago": 6.7,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-04T18:39Z",
-   "terms": [],
-   "source": [
-    "direct:oracle"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-04T18:44Z",
-   "due_hour_utc": "2026-12-04T19:00Z",
-   "due_half_hour_utc": "2026-12-04T19:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-04T19:00Z"
   }
  ]
 }
