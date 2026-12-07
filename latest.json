@@ -1,55 +1,8 @@
 {
- "run_utc": "2026-12-07T13:46:04Z",
+ "run_utc": "2026-12-07T13:56:09Z",
  "elapsed_s": 303.4,
- "new_count": 2,
- "new": [
-  {
-   "company": "JPMorgan",
-   "title": "Early Careers Intern Program Management - Program Manager, Senior Associate",
-   "location": "Jersey City, NJ, United States",
-   "tier": "C+",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814327",
-   "posted_utc": "2026-12-07T12:00Z",
-   "posted_hours_ago": 1.8,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-07T13:46Z",
-   "terms": [],
-   "source": [
-    "direct:oracle"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "Nokia",
-   "title": "Passive Optical Network Intern",
-   "location": "United States",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42544",
-   "posted_utc": "2026-12-07T12:00Z",
-   "posted_hours_ago": 1.8,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-07T13:46Z",
-   "terms": [],
-   "source": [
-    "direct:oracle"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -98,12 +51,12 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40225,
+   "items": 40227,
    "errors": 15
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 17072,
+   "items": 17070,
    "errors": 15
   },
   "direct:apple": {
@@ -117,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 11,
-   "items": 690,
-   "errors": 99
+   "ok": 14,
+   "items": 794,
+   "errors": 92
   },
   "direct:google": {
    "ok": 1,
@@ -137,9 +90,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 140,
-   "items": 7251,
-   "errors": 2
+   "ok": 139,
+   "items": 7126,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 79,
@@ -208,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 142,
+ "errors": 136,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 963,
+ "skipped_out_of_time": 967,
  "family_seconds": {
-  "workday": 1704,
+  "workday": 1765,
+  "lever": 240,
   "oracle": 129,
-  "lever": 109,
-  "icims": 72,
-  "successfactors": 61,
-  "ashby": 54,
-  "jibe": 47,
-  "greenhouse": 45,
-  "smartrecruiters": 38,
-  "eightfold": 34,
-  "bamboohr": 21,
-  "avature": 18,
-  "workable": 13,
-  "rippling": 8,
+  "greenhouse": 71,
+  "ashby": 56,
+  "successfactors": 47,
+  "icims": 40,
+  "jibe": 40,
+  "smartrecruiters": 29,
+  "eightfold": 27,
+  "bamboohr": 19,
+  "avature": 17,
+  "rippling": 13,
+  "workable": 11,
   "tiktok": 4,
   "google": 3,
   "deshaw": 2,
-  "ibm": 2,
+  "amazon": 2,
+  "ibm": 1,
   "recruitee": 1,
   "talentbrew": 1,
-  "amazon": 1,
-  "apple": 0
+  "apple": 1
  }
 }
