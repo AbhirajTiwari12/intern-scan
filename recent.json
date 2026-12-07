@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-07T09:36:01Z",
+ "generated_utc": "2026-12-07T09:46:13Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-07T09:30:55Z",
-  "elapsed_s": 305.6,
+  "run_utc": "2026-12-07T09:41:08Z",
+  "elapsed_s": 305.7,
   "new_count": 0,
-  "errors": 126,
+  "errors": 143,
   "blocked_families": [],
-  "skipped_out_of_time": 973,
-  "direct_boards_ok": 1769,
-  "direct_boards_errors": 126,
+  "skipped_out_of_time": 961,
+  "direct_boards_ok": 1764,
+  "direct_boards_errors": 143,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -295,7 +295,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 192,
+   "postings": 193,
    "err": ""
   },
   {
@@ -309,7 +309,7 @@
    "company": "AMD",
    "ats": "jibe",
    "ok": true,
-   "postings": 6,
+   "postings": 7,
    "err": ""
   },
   {
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -505,7 +505,7 @@
    "company": "Notion",
    "ats": "ashby",
    "ok": true,
-   "postings": 178,
+   "postings": 177,
    "err": ""
   },
   {
@@ -739,7 +739,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 259,
+ "count": 258,
  "items": [
   {
    "company": "Synopsys",
@@ -8547,36 +8547,6 @@
    "due_half_hour_utc": "2026-12-04T11:00Z",
    "fast": false,
    "send_slot_utc": "2026-12-04T11:00Z"
-  },
-  {
-   "company": "Nike",
-   "title": "NIKE, Inc. AI & Machine Learning, Innovation Graduate Internship",
-   "location": "Beaverton, Oregon",
-   "tier": "G4",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-nike-nke-R-94412?s=gh-awesome-ml-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-04T09:37Z",
-   "terms": [],
-   "source": [
-    "zapply-ml"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-04T09:43Z",
-   "due_hour_utc": "2026-12-04T10:00Z",
-   "due_half_hour_utc": "2026-12-04T10:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-04T10:00Z"
   }
  ],
  "backfill_count": 47,
