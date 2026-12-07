@@ -1,32 +1,8 @@
 {
- "run_utc": "2026-12-07T14:26:46Z",
- "elapsed_s": 304.3,
- "new_count": 1,
- "new": [
-  {
-   "company": "RTX",
-   "title": "Contracts Intern (Summer 2027)",
-   "location": "NC-REMOTE",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01891220?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-07T14:26Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": true,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-07T14:36:57Z",
+ "elapsed_s": 304.2,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -40,7 +16,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 332,
+   "items": 331,
    "errors": 0
   },
   "applyguy": {
@@ -75,12 +51,12 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40233,
+   "items": 40228,
    "errors": 15
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 17029,
+   "items": 17027,
    "errors": 15
   },
   "direct:apple": {
@@ -94,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 15,
-   "items": 883,
-   "errors": 97
+   "ok": 21,
+   "items": 1095,
+   "errors": 79
   },
   "direct:google": {
    "ok": 1,
@@ -105,18 +81,18 @@
   },
   "direct:icims": {
    "ok": 167,
-   "items": 1155,
+   "items": 1149,
    "errors": 2
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1704,
+   "items": 1703,
    "errors": 0
   },
   "direct:lever": {
-   "ok": 140,
-   "items": 7250,
-   "errors": 2
+   "ok": 139,
+   "items": 7123,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 79,
@@ -124,9 +100,9 @@
    "errors": 5
   },
   "direct:eightfold": {
-   "ok": 9,
-   "items": 418,
-   "errors": 1
+   "ok": 10,
+   "items": 473,
+   "errors": 0
   },
   "direct:rippling": {
    "ok": 62,
@@ -164,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1139,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -185,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 141,
+ "errors": 124,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 961,
+ "skipped_out_of_time": 973,
  "family_seconds": {
-  "workday": 1777,
-  "lever": 293,
-  "oracle": 127,
-  "greenhouse": 69,
-  "ashby": 62,
-  "successfactors": 55,
-  "icims": 50,
-  "jibe": 40,
-  "eightfold": 34,
-  "smartrecruiters": 28,
-  "bamboohr": 18,
-  "avature": 17,
-  "rippling": 13,
-  "workable": 12,
-  "tiktok": 7,
+  "workday": 1698,
+  "lever": 255,
+  "oracle": 128,
+  "greenhouse": 48,
+  "successfactors": 45,
+  "ashby": 39,
+  "jibe": 29,
+  "icims": 28,
+  "smartrecruiters": 25,
+  "eightfold": 22,
+  "avature": 14,
+  "bamboohr": 13,
+  "rippling": 12,
+  "workable": 8,
+  "tiktok": 3,
   "google": 3,
-  "deshaw": 2,
-  "talentbrew": 1,
-  "recruitee": 1,
   "ibm": 1,
   "amazon": 1,
+  "deshaw": 1,
+  "talentbrew": 1,
+  "recruitee": 1,
   "apple": 1
  }
 }
