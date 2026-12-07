@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-07T04:29:51Z",
+ "generated_utc": "2026-12-07T04:39:59Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-07T04:24:47Z",
-  "elapsed_s": 304.2,
+  "run_utc": "2026-12-07T04:34:55Z",
+  "elapsed_s": 304.4,
   "new_count": 0,
-  "errors": 133,
+  "errors": 146,
   "blocked_families": [],
-  "skipped_out_of_time": 971,
-  "direct_boards_ok": 1764,
-  "direct_boards_errors": 133,
+  "skipped_out_of_time": 961,
+  "direct_boards_ok": 1761,
+  "direct_boards_errors": 146,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -568,7 +568,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 735,
+   "postings": 736,
    "err": ""
   },
   {
