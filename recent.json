@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-07T05:31:13Z",
+ "generated_utc": "2026-12-07T05:41:21Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-07T05:26:10Z",
-  "elapsed_s": 303.4,
-  "new_count": 0,
-  "errors": 141,
+  "run_utc": "2026-12-07T05:36:17Z",
+  "elapsed_s": 303.0,
+  "new_count": 1,
+  "errors": 140,
   "blocked_families": [],
-  "skipped_out_of_time": 958,
-  "direct_boards_ok": 1769,
-  "direct_boards_errors": 141,
+  "skipped_out_of_time": 965,
+  "direct_boards_ok": 1763,
+  "direct_boards_errors": 140,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -21,7 +21,6 @@
    "Google DeepMind",
    "Groq",
    "NVIDIA",
-   "Qualcomm",
    "xAI"
   ]
  },
@@ -694,9 +693,9 @@
   {
    "company": "Qualcomm",
    "ats": "eightfold",
-   "ok": false,
-   "postings": 60,
-   "err": "direct:eightfold {\"ats\": \"eightfold\", \"slug\": \"qualcomm\"}: HTTPError HTTP Error 429: TOO MANY REQUESTS"
+   "ok": true,
+   "postings": 61,
+   "err": ""
   },
   {
    "company": "Reliable Robotics",
@@ -740,8 +739,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 266,
+ "count": 267,
  "items": [
+  {
+   "company": "Qualcomm",
+   "title": "2027 Intern(3 months)-Software & Multimedia Systems Intern",
+   "location": "Guangdong Province,CN",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": true,
+   "url": "https://qualcomm.eightfold.ai/careers/job/446722529598",
+   "posted_utc": "2026-12-07T00:00Z",
+   "posted_hours_ago": 5.6,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-07T05:36Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-07T05:41Z",
+   "due_hour_utc": "2026-12-07T06:00Z",
+   "due_half_hour_utc": "2026-12-07T06:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-07T06:00Z"
+  },
   {
    "company": "AMETEK",
    "title": "Lancaster Engineering Intern Hamilton Precision Metals PA 17601",
