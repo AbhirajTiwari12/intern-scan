@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-07T01:46:42Z",
+ "generated_utc": "2026-12-07T01:56:50Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-07T01:41:37Z",
-  "elapsed_s": 305.6,
+  "run_utc": "2026-12-07T01:51:46Z",
+  "elapsed_s": 304.2,
   "new_count": 0,
-  "errors": 123,
+  "errors": 137,
   "blocked_families": [],
-  "skipped_out_of_time": 971,
-  "direct_boards_ok": 1774,
-  "direct_boards_errors": 123,
+  "skipped_out_of_time": 967,
+  "direct_boards_ok": 1764,
+  "direct_boards_errors": 137,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -428,7 +428,7 @@
    "company": "Harvey",
    "ats": "ashby",
    "ok": true,
-   "postings": 368,
+   "postings": 369,
    "err": ""
   },
   {
