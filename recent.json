@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-07T11:38:23Z",
+ "generated_utc": "2026-12-07T11:48:35Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-07T11:33:19Z",
-  "elapsed_s": 304.3,
+  "run_utc": "2026-12-07T11:43:30Z",
+  "elapsed_s": 304.7,
   "new_count": 0,
-  "errors": 106,
+  "errors": 140,
   "blocked_families": [],
-  "skipped_out_of_time": 981,
-  "direct_boards_ok": 1781,
-  "direct_boards_errors": 106,
+  "skipped_out_of_time": 962,
+  "direct_boards_ok": 1766,
+  "direct_boards_errors": 140,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -739,7 +739,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 256,
+ "count": 255,
  "items": [
   {
    "company": "ExxonMobil",
@@ -8457,36 +8457,6 @@
    "due_half_hour_utc": "2026-12-04T12:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-04T13:00Z"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Account Management INTERN",
-   "location": "DE",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557025642",
-   "posted_utc": "2026-12-04T11:30Z",
-   "posted_hours_ago": 0.2,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-04T11:40Z",
-   "terms": [],
-   "source": [
-    "direct:eightfold"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-04T11:45Z",
-   "due_hour_utc": "2026-12-04T12:00Z",
-   "due_half_hour_utc": "2026-12-04T12:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-04T12:00Z"
   }
  ],
  "backfill_count": 49,
