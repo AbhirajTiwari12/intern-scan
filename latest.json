@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-07T16:19:47Z",
+ "run_utc": "2026-12-07T16:29:56Z",
  "elapsed_s": 304.3,
- "new_count": 0,
- "new": [],
+ "new_count": 1,
+ "new": [
+  {
+   "company": "CACI",
+   "title": "Finance Operations, Automation and AI Intern - Summer 2027",
+   "location": "Reston, VA, US",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://caci.wd1.myworkdayjobs.com/external/job/Reston-VA-US/Finance-Operations--Automation-and-AI-Intern---Summer-2027_335566-1",
+   "posted_utc": "2026-12-07T10:29Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-07T16:29Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": true
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,12 +75,12 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40235,
+   "items": 40240,
    "errors": 15
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 17024,
+   "items": 17026,
    "errors": 15
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 16,
-   "items": 1027,
-   "errors": 93
+   "ok": 17,
+   "items": 938,
+   "errors": 92
   },
   "direct:google": {
    "ok": 1,
@@ -81,18 +105,18 @@
   },
   "direct:icims": {
    "ok": 167,
-   "items": 1146,
+   "items": 1144,
    "errors": 2
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1735,
+   "items": 1734,
    "errors": 0
   },
   "direct:lever": {
-   "ok": 140,
-   "items": 7241,
-   "errors": 2
+   "ok": 137,
+   "items": 6767,
+   "errors": 5
   },
   "direct:workable": {
    "ok": 79,
@@ -106,7 +130,7 @@
   },
   "direct:rippling": {
    "ok": 62,
-   "items": 2033,
+   "items": 2032,
    "errors": 3
   },
   "direct:amazon": {
@@ -116,7 +140,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4374,
+   "items": 4375,
    "errors": 0
   },
   "direct:avature": {
@@ -126,7 +150,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4368,
+   "items": 4318,
    "errors": 0
   },
   "direct:tiktok": {
@@ -151,7 +175,7 @@
   },
   "direct:bamboohr": {
    "ok": 47,
-   "items": 830,
+   "items": 831,
    "errors": 0
   },
   "direct:recruitee": {
@@ -161,31 +185,31 @@
   }
  },
  "blocked_families": [],
- "errors": 137,
+ "errors": 139,
  "baseline_sources": [],
  "baseline_boards": 0,
  "skipped_out_of_time": 964,
  "family_seconds": {
-  "workday": 1709,
-  "lever": 244,
-  "oracle": 142,
-  "icims": 71,
-  "successfactors": 69,
-  "greenhouse": 55,
-  "jibe": 55,
-  "ashby": 40,
-  "eightfold": 38,
-  "smartrecruiters": 32,
-  "bamboohr": 24,
-  "avature": 18,
-  "workable": 13,
-  "rippling": 9,
-  "tiktok": 7,
+  "workday": 1762,
+  "lever": 323,
+  "oracle": 128,
+  "successfactors": 51,
+  "greenhouse": 49,
+  "eightfold": 47,
+  "ashby": 45,
+  "icims": 31,
+  "smartrecruiters": 29,
+  "jibe": 28,
+  "avature": 15,
+  "bamboohr": 15,
+  "rippling": 15,
+  "workable": 10,
+  "tiktok": 5,
   "google": 3,
   "talentbrew": 2,
   "deshaw": 2,
-  "amazon": 1,
   "ibm": 1,
+  "amazon": 1,
   "recruitee": 1,
   "apple": 1
  }

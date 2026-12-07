@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-07T16:24:51Z",
+ "generated_utc": "2026-12-07T16:35:00Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-07T16:19:47Z",
+  "run_utc": "2026-12-07T16:29:56Z",
   "elapsed_s": 304.3,
-  "new_count": 0,
-  "errors": 137,
+  "new_count": 1,
+  "errors": 139,
   "blocked_families": [],
   "skipped_out_of_time": 964,
-  "direct_boards_ok": 1767,
-  "direct_boards_errors": 137,
+  "direct_boards_ok": 1765,
+  "direct_boards_errors": 139,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -113,7 +113,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3391,
+   "postings": 3392,
    "err": ""
   },
   {
@@ -148,7 +148,7 @@
    "company": "Applied Intuition",
    "ats": "ashby",
    "ok": true,
-   "postings": 321,
+   "postings": 322,
    "err": ""
   },
   {
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -351,7 +351,7 @@
    "company": "Brex",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 259,
+   "postings": 263,
    "err": ""
   },
   {
@@ -372,7 +372,7 @@
    "company": "Commonwealth Fusion",
    "ats": "lever",
    "ok": true,
-   "postings": 141,
+   "postings": 140,
    "err": ""
   },
   {
@@ -505,7 +505,7 @@
    "company": "Notion",
    "ats": "ashby",
    "ok": true,
-   "postings": 176,
+   "postings": 177,
    "err": ""
   },
   {
@@ -610,7 +610,7 @@
    "company": "Squarepoint",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 87,
+   "postings": 86,
    "err": ""
   },
   {
@@ -741,6 +741,36 @@
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
  "count": 265,
  "items": [
+  {
+   "company": "CACI",
+   "title": "Finance Operations, Automation and AI Intern - Summer 2027",
+   "location": "Reston, VA, US",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://caci.wd1.myworkdayjobs.com/external/job/Reston-VA-US/Finance-Operations--Automation-and-AI-Intern---Summer-2027_335566-1",
+   "posted_utc": "2026-12-07T10:29Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-07T16:29Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": true,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-07T16:35Z",
+   "due_hour_utc": "2026-12-07T17:00Z",
+   "due_half_hour_utc": "2026-12-07T17:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-07T17:00Z"
+  },
   {
    "company": "ASML",
    "title": "Internship - Thermal design",
@@ -8726,36 +8756,6 @@
    "due_hour_utc": "2026-12-04T17:00Z",
    "due_half_hour_utc": "2026-12-04T17:00Z",
    "fast": false,
-   "send_slot_utc": "2026-12-04T17:00Z"
-  },
-  {
-   "company": "Northrop Grumman",
-   "title": "2027 PC Network Support Tech Intern - Roy UT",
-   "location": "United States-Utah-Roy",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263069?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-04T16:27Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": true,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-04T16:32Z",
-   "due_hour_utc": "2026-12-04T17:00Z",
-   "due_half_hour_utc": "2026-12-04T17:00Z",
-   "fast": true,
    "send_slot_utc": "2026-12-04T17:00Z"
   }
  ],
