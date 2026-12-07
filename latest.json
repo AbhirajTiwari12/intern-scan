@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-07T01:51:46Z",
- "elapsed_s": 304.2,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-07T02:01:56Z",
+ "elapsed_s": 305.7,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Zurich Insurance",
+   "title": "Internship",
+   "location": "",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://www.careers.zurich.com/job/Kuala-Lumpur-Internship/1332875357/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-07T02:01Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,12 +75,12 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40266,
+   "items": 40267,
    "errors": 15
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 17076,
+   "items": 17075,
    "errors": 15
   },
   "direct:apple": {
@@ -71,8 +95,8 @@
   },
   "direct:workday": {
    "ok": 14,
-   "items": 930,
-   "errors": 92
+   "items": 855,
+   "errors": 84
   },
   "direct:google": {
    "ok": 1,
@@ -85,14 +109,14 @@
    "errors": 2
   },
   "direct:jibe": {
-   "ok": 80,
-   "items": 1697,
-   "errors": 1
+   "ok": 81,
+   "items": 1700,
+   "errors": 0
   },
   "direct:lever": {
-   "ok": 140,
-   "items": 7260,
-   "errors": 2
+   "ok": 139,
+   "items": 7257,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 79,
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1138,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 137,
+ "errors": 128,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 967,
+ "skipped_out_of_time": 975,
  "family_seconds": {
-  "workday": 1695,
-  "lever": 151,
-  "oracle": 120,
-  "successfactors": 44,
-  "eightfold": 43,
-  "greenhouse": 41,
-  "ashby": 35,
-  "icims": 29,
-  "jibe": 25,
-  "smartrecruiters": 22,
-  "bamboohr": 14,
-  "avature": 12,
-  "rippling": 12,
-  "workable": 6,
-  "tiktok": 4,
-  "google": 3,
+  "workday": 1718,
+  "lever": 187,
+  "oracle": 146,
+  "greenhouse": 76,
+  "ashby": 63,
+  "successfactors": 47,
+  "icims": 42,
+  "jibe": 38,
+  "smartrecruiters": 30,
+  "eightfold": 23,
+  "bamboohr": 17,
+  "avature": 15,
+  "rippling": 13,
+  "workable": 12,
+  "tiktok": 8,
+  "google": 4,
+  "ibm": 3,
   "deshaw": 2,
   "talentbrew": 1,
-  "ibm": 1,
-  "recruitee": 1,
   "amazon": 1,
-  "apple": 0
+  "recruitee": 1,
+  "apple": 1
  }
 }
