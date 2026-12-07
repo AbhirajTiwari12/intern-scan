@@ -1,23 +1,21 @@
 {
- "generated_utc": "2026-12-07T09:46:13Z",
+ "generated_utc": "2026-12-07T09:56:24Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-07T09:41:08Z",
-  "elapsed_s": 305.7,
+  "run_utc": "2026-12-07T09:51:19Z",
+  "elapsed_s": 304.6,
   "new_count": 0,
-  "errors": 143,
+  "errors": 131,
   "blocked_families": [],
-  "skipped_out_of_time": 961,
-  "direct_boards_ok": 1764,
-  "direct_boards_errors": 143,
+  "skipped_out_of_time": 963,
+  "direct_boards_ok": 1774,
+  "direct_boards_errors": 131,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
-   "GM",
    "Google DeepMind",
    "Groq",
    "NVIDIA",
@@ -120,7 +118,7 @@
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 753,
+   "postings": 752,
    "err": ""
   },
   {
@@ -211,7 +209,7 @@
    "company": "IMC",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 142,
+   "postings": 143,
    "err": ""
   },
   {
@@ -324,7 +322,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -343,9 +341,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 77,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -707,9 +705,9 @@
   {
    "company": "GM",
    "ats": "workday",
-   "ok": false,
-   "postings": 115,
-   "err": "rs.wd5.myworkdayjobs.com\", \"site\": \"Careers_GM\", \"tenant\": \"generalmotors\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "postings": 120,
+   "err": ""
   }
  ],
  "sections": [
