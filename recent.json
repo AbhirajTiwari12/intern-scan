@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-07T17:46:39Z",
+ "generated_utc": "2026-12-07T17:57:00Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-07T17:41:36Z",
-  "elapsed_s": 303.1,
-  "new_count": 1,
-  "errors": 145,
+  "run_utc": "2026-12-07T17:51:57Z",
+  "elapsed_s": 303.4,
+  "new_count": 5,
+  "errors": 223,
   "blocked_families": [],
-  "skipped_out_of_time": 960,
-  "direct_boards_ok": 1763,
-  "direct_boards_errors": 145,
+  "skipped_out_of_time": 962,
+  "direct_boards_ok": 1683,
+  "direct_boards_errors": 223,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -20,6 +20,7 @@
    "GM",
    "Google DeepMind",
    "Groq",
+   "Hugging Face",
    "NVIDIA",
    "xAI"
   ]
@@ -29,7 +30,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 677,
+   "postings": 671,
    "err": ""
   },
   {
@@ -141,7 +142,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2600,
+   "postings": 2601,
    "err": ""
   },
   {
@@ -211,7 +212,7 @@
    "company": "IMC",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 140,
+   "postings": 139,
    "err": ""
   },
   {
@@ -324,7 +325,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -448,9 +449,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": true,
+   "ok": false,
    "postings": 2,
-   "err": ""
+   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Intrinsic",
@@ -575,7 +576,7 @@
    "company": "Roblox",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 258,
+   "postings": 259,
    "err": ""
   },
   {
@@ -638,7 +639,7 @@
    "company": "Varda",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 117,
+   "postings": 118,
    "err": ""
   },
   {
@@ -666,7 +667,7 @@
    "company": "Zipline",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 296,
+   "postings": 295,
    "err": ""
   },
   {
@@ -739,8 +740,161 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 271,
+ "count": 273,
  "items": [
+  {
+   "company": "Intel",
+   "title": "Electrical Validation Intern",
+   "location": "US, Oregon, Hillsboro",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-intel-external-JR0287287?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-07T17:51Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-07T17:57Z",
+   "due_hour_utc": "2026-12-07T18:00Z",
+   "due_half_hour_utc": "2026-12-07T18:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-07T18:00Z"
+  },
+  {
+   "company": "Proofpoint",
+   "title": "AI Engineer Intern",
+   "location": "Sunnyvale, CA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-proofpoint-proofpointcareers-R15099?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-07T17:51Z",
+   "terms": [],
+   "source": [
+    "zapply",
+    "zapply-ml"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-07T17:57Z",
+   "due_hour_utc": "2026-12-07T18:00Z",
+   "due_half_hour_utc": "2026-12-07T18:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-07T18:00Z"
+  },
+  {
+   "company": "Proofpoint",
+   "title": "AI Program Intern",
+   "location": "Draper, UT",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-proofpoint-proofpointcareers-R15095?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-07T17:51Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-07T17:57Z",
+   "due_hour_utc": "2026-12-07T18:00Z",
+   "due_half_hour_utc": "2026-12-07T18:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-07T18:00Z"
+  },
+  {
+   "company": "Moderna",
+   "title": "2027 Co-Op, Manufacturing Sciences & Technology (MS&T)",
+   "location": "Norwood, Massachusetts, Drug...",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-modernatx-m-tx-R20250?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-07T17:51Z",
+   "terms": [],
+   "source": [
+    "zapply",
+    "zapply-ml"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-07T17:57Z",
+   "due_hour_utc": "2026-12-07T18:00Z",
+   "due_half_hour_utc": "2026-12-07T18:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-07T18:00Z"
+  },
+  {
+   "company": "Moderna",
+   "title": "Co-Op, Compliance and Data QC",
+   "location": "Norwood, Massachusetts,...",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-modernatx-m-tx-R19862?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-07T17:51Z",
+   "terms": [],
+   "source": [
+    "zapply",
+    "zapply-ml"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-07T17:57Z",
+   "due_hour_utc": "2026-12-07T18:00Z",
+   "due_half_hour_utc": "2026-12-07T18:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-07T18:00Z"
+  },
   {
    "company": "Dell",
    "title": "OEM Solutions Sales Engineering Undergraduate Intern",
@@ -8849,96 +9003,6 @@
    "due_half_hour_utc": "2026-12-04T18:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-04T19:00Z"
-  },
-  {
-   "company": "IBM",
-   "title": "P-TECH at IBM Summer Intern 2027 - P-TECH Norwalk (Norwalk, CT)",
-   "location": "Armonk, US",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=148115",
-   "posted_utc": "2026-12-04T12:00Z",
-   "posted_hours_ago": 5.8,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-04T17:48Z",
-   "terms": [],
-   "source": [
-    "direct:ibm"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-04T17:53Z",
-   "due_hour_utc": "2026-12-04T18:00Z",
-   "due_half_hour_utc": "2026-12-04T18:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-04T18:00Z"
-  },
-  {
-   "company": "IBM",
-   "title": "P-TECH at IBM Summer Intern 2027 - P-TECH 535 (Rochester, MN)",
-   "location": "ROCHESTER, US",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=148112",
-   "posted_utc": "2026-12-04T12:00Z",
-   "posted_hours_ago": 5.8,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-04T17:48Z",
-   "terms": [],
-   "source": [
-    "direct:ibm"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-04T17:53Z",
-   "due_hour_utc": "2026-12-04T18:00Z",
-   "due_half_hour_utc": "2026-12-04T18:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-04T18:00Z"
-  },
-  {
-   "company": "IBM",
-   "title": "P-TECH at IBM Summer Intern 2027 - Durham School of Tech (Durham, NC)",
-   "location": "Multiple Cities",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=148105",
-   "posted_utc": "2026-12-04T12:00Z",
-   "posted_hours_ago": 5.8,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-04T17:48Z",
-   "terms": [],
-   "source": [
-    "direct:ibm"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-04T17:53Z",
-   "due_hour_utc": "2026-12-04T18:00Z",
-   "due_half_hour_utc": "2026-12-04T18:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-04T18:00Z"
   }
  ],
  "backfill_count": 47,
