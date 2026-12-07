@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-07T04:09:32Z",
+ "generated_utc": "2026-12-07T04:19:39Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-07T04:04:27Z",
-  "elapsed_s": 305.7,
+  "run_utc": "2026-12-07T04:14:35Z",
+  "elapsed_s": 304.3,
   "new_count": 0,
-  "errors": 147,
+  "errors": 223,
   "blocked_families": [],
-  "skipped_out_of_time": 957,
-  "direct_boards_ok": 1764,
-  "direct_boards_errors": 147,
+  "skipped_out_of_time": 961,
+  "direct_boards_ok": 1684,
+  "direct_boards_errors": 223,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -20,8 +20,8 @@
    "GM",
    "Google DeepMind",
    "Groq",
+   "Hugging Face",
    "NVIDIA",
-   "Qualcomm",
    "xAI"
   ]
  },
@@ -79,7 +79,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 845,
+   "postings": 846,
    "err": ""
   },
   {
@@ -449,9 +449,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": true,
+   "ok": false,
    "postings": 2,
-   "err": ""
+   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Intrinsic",
@@ -694,9 +694,9 @@
   {
    "company": "Qualcomm",
    "ats": "eightfold",
-   "ok": false,
+   "ok": true,
    "postings": 61,
-   "err": "direct:eightfold {\"ats\": \"eightfold\", \"slug\": \"qualcomm\"}: HTTPError HTTP Error 429: TOO MANY REQUESTS"
+   "err": ""
   },
   {
    "company": "Reliable Robotics",
@@ -740,7 +740,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 268,
+ "count": 266,
  "items": [
   {
    "company": "AMETEK",
@@ -8786,66 +8786,6 @@
    "due_half_hour_utc": "2026-12-04T06:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-04T07:00Z"
-  },
-  {
-   "company": "NVIDIA",
-   "title": "Media and Entertainment Product Marketing Intern \u2013 Summer 2027",
-   "location": "CA Santa Clara",
-   "tier": "A",
-   "group": "top",
-   "crucial": true,
-   "group_label": "Top tier (B+ or above)",
-   "pursuing": true,
-   "url": "https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2029604?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-04T04:11Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-04T04:16Z",
-   "due_hour_utc": "2026-12-04T05:00Z",
-   "due_half_hour_utc": "2026-12-04T04:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-04T04:30Z"
-  },
-  {
-   "company": "Eversource Energy",
-   "title": "2027 Gas Project Engineering Co-op-January",
-   "location": "MA Westborough Technology Dr",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-eversource-externalsite-R-032515?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-04T04:11Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-04T04:16Z",
-   "due_hour_utc": "2026-12-04T05:00Z",
-   "due_half_hour_utc": "2026-12-04T04:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-04T05:00Z"
   }
  ],
  "backfill_count": 47,
