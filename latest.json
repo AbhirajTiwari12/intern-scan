@@ -1,8 +1,78 @@
 {
- "run_utc": "2026-12-07T12:44:39Z",
- "elapsed_s": 305.8,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-07T12:54:57Z",
+ "elapsed_s": 303.7,
+ "new_count": 3,
+ "new": [
+  {
+   "company": "Bosch",
+   "title": "Logistics Technical Writing Internship",
+   "location": "Pineville, NC, us",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165741529",
+   "posted_utc": "2026-12-07T12:44Z",
+   "posted_hours_ago": 0.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-07T12:54Z",
+   "terms": [],
+   "source": [
+    "direct:smartrecruiters"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Bosch Home Comfort",
+   "title": "Logistics Technical Writing Internship",
+   "location": "Pineville, NC, us",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165741529",
+   "posted_utc": "2026-12-07T12:44Z",
+   "posted_hours_ago": 0.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-07T12:54Z",
+   "terms": [],
+   "source": [
+    "direct:smartrecruiters"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Robert Bosch Venture Capital",
+   "title": "Logistics Technical Writing Internship",
+   "location": "Pineville, NC, us",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165741529",
+   "posted_utc": "2026-12-07T12:44Z",
+   "posted_hours_ago": 0.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-07T12:54Z",
+   "terms": [],
+   "source": [
+    "direct:smartrecruiters"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -16,7 +86,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 331,
+   "items": 332,
    "errors": 0
   },
   "applyguy": {
@@ -56,7 +126,7 @@
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 17078,
+   "items": 17075,
    "errors": 15
   },
   "direct:apple": {
@@ -70,9 +140,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 15,
-   "items": 905,
-   "errors": 88
+   "ok": 12,
+   "items": 754,
+   "errors": 92
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +160,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 140,
-   "items": 7255,
-   "errors": 2
+   "ok": 138,
+   "items": 6188,
+   "errors": 4
   },
   "direct:workable": {
    "ok": 79,
@@ -100,9 +170,9 @@
    "errors": 5
   },
   "direct:eightfold": {
-   "ok": 9,
-   "items": 418,
-   "errors": 1
+   "ok": 10,
+   "items": 473,
+   "errors": 0
   },
   "direct:rippling": {
    "ok": 62,
@@ -140,9 +210,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1138,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +231,32 @@
   }
  },
  "blocked_families": [],
- "errors": 132,
+ "errors": 138,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 970,
+ "skipped_out_of_time": 969,
  "family_seconds": {
-  "workday": 1813,
-  "lever": 144,
-  "oracle": 124,
-  "ashby": 57,
-  "greenhouse": 48,
-  "icims": 42,
-  "eightfold": 40,
+  "workday": 1704,
+  "lever": 276,
+  "oracle": 120,
   "successfactors": 39,
-  "jibe": 27,
-  "smartrecruiters": 25,
-  "avature": 16,
-  "bamboohr": 15,
-  "rippling": 13,
+  "ashby": 33,
+  "greenhouse": 29,
+  "icims": 24,
+  "smartrecruiters": 22,
+  "eightfold": 21,
+  "jibe": 17,
+  "avature": 13,
+  "rippling": 12,
+  "bamboohr": 11,
   "workable": 7,
-  "google": 4,
   "tiktok": 4,
-  "deshaw": 2,
+  "google": 2,
+  "deshaw": 1,
   "ibm": 1,
-  "talentbrew": 1,
-  "amazon": 1,
+  "apple": 1,
   "recruitee": 1,
-  "apple": 1
+  "amazon": 1,
+  "talentbrew": 1
  }
 }
