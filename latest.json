@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-07T11:12:53Z",
- "elapsed_s": 303.3,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-07T11:23:06Z",
+ "elapsed_s": 305.6,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "ExxonMobil",
+   "title": "2027 Research Lab Technician Internship",
+   "location": "",
+   "tier": "G4",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://jobs.exxonmobil.com/ExxonMobil/job/Machelen-2027-Research-Lab-Technician-Internship-VBR-1831/1456298300/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-07T11:23Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,12 +75,12 @@
   },
   "direct:greenhouse": {
    "ok": 504,
-   "items": 40229,
+   "items": 40225,
    "errors": 15
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 17081,
+   "items": 17079,
    "errors": 15
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 35,
-   "items": 2170,
-   "errors": 58
+   "ok": 22,
+   "items": 1172,
+   "errors": 79
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +114,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 140,
-   "items": 7255,
-   "errors": 2
+   "ok": 139,
+   "items": 7237,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 79,
@@ -100,9 +124,9 @@
    "errors": 5
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 473,
-   "errors": 0
+   "ok": 9,
+   "items": 417,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 62,
@@ -121,7 +145,7 @@
   },
   "direct:avature": {
    "ok": 4,
-   "items": 75,
+   "items": 74,
    "errors": 0
   },
   "direct:oracle": {
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 102,
+ "errors": 125,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 980,
+ "skipped_out_of_time": 972,
  "family_seconds": {
-  "workday": 1729,
-  "lever": 165,
-  "oracle": 140,
-  "icims": 65,
-  "successfactors": 60,
-  "ashby": 57,
-  "greenhouse": 51,
-  "jibe": 49,
-  "eightfold": 43,
-  "smartrecruiters": 28,
-  "bamboohr": 24,
-  "avature": 19,
+  "workday": 1699,
+  "lever": 147,
+  "oracle": 138,
+  "ashby": 73,
+  "icims": 72,
+  "successfactors": 69,
+  "greenhouse": 59,
+  "jibe": 55,
+  "eightfold": 37,
+  "smartrecruiters": 30,
+  "bamboohr": 23,
+  "avature": 18,
   "workable": 13,
-  "rippling": 11,
-  "tiktok": 6,
-  "google": 2,
+  "rippling": 9,
+  "tiktok": 5,
+  "google": 4,
   "deshaw": 2,
-  "ibm": 1,
   "recruitee": 1,
+  "ibm": 1,
   "amazon": 1,
-  "apple": 1,
-  "talentbrew": 0
+  "talentbrew": 1,
+  "apple": 0
  }
 }
