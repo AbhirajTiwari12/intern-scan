@@ -1,20 +1,21 @@
 {
- "generated_utc": "2026-12-07T15:53:42Z",
+ "generated_utc": "2026-12-07T16:03:54Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-07T15:48:36Z",
-  "elapsed_s": 305.9,
-  "new_count": 4,
-  "errors": 134,
+  "run_utc": "2026-12-07T15:58:50Z",
+  "elapsed_s": 303.8,
+  "new_count": 2,
+  "errors": 144,
   "blocked_families": [],
-  "skipped_out_of_time": 967,
-  "direct_boards_ok": 1767,
-  "direct_boards_errors": 134,
+  "skipped_out_of_time": 962,
+  "direct_boards_ok": 1762,
+  "direct_boards_errors": 144,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -287,7 +288,7 @@
    "company": "Agility Robotics",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 65,
+   "postings": 64,
    "err": ""
   },
   {
@@ -342,9 +343,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 77,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -740,6 +741,66 @@
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
  "count": 263,
  "items": [
+  {
+   "company": "Intel",
+   "title": "AI and GPU Research Undergraduate Intern",
+   "location": "California Santa Clara",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-intel-external-JR0289744?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-07T15:58Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-07T16:03Z",
+   "due_hour_utc": "2026-12-07T17:00Z",
+   "due_half_hour_utc": "2026-12-07T16:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-07T16:30Z"
+  },
+  {
+   "company": "Haskell",
+   "title": "Summer 2027 Architectural Intern - Religious & Cultural",
+   "location": "Salt Lake City, Utah, United States",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://careers-haskell.icims.com/jobs/8212/login",
+   "posted_utc": "2026-12-07T15:54Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-07T15:58Z",
+   "terms": [],
+   "source": [
+    "direct:jibe"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-07T16:03Z",
+   "due_hour_utc": "2026-12-07T17:00Z",
+   "due_half_hour_utc": "2026-12-07T16:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-07T17:00Z"
+  },
   {
    "company": "Bosch",
    "title": "Quality Engineering Co-op 2027",
@@ -8636,69 +8697,9 @@
    "due_half_hour_utc": "2026-12-04T16:30Z",
    "fast": true,
    "send_slot_utc": "2026-12-04T16:30Z"
-  },
-  {
-   "company": "Northrop Grumman",
-   "title": "2027 Test Engineer Intern - Rolling Meadows IL",
-   "location": "United States-Illinois-Rolling...",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10262872?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-04T15:56Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": true,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-04T16:01Z",
-   "due_hour_utc": "2026-12-04T17:00Z",
-   "due_half_hour_utc": "2026-12-04T16:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-04T16:30Z"
-  },
-  {
-   "company": "AbbVie",
-   "title": "2027 mRNA Process Development Intern",
-   "location": "North Chicago, IL, us",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017248506",
-   "posted_utc": "2026-12-04T15:54Z",
-   "posted_hours_ago": 0.0,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-04T15:56Z",
-   "terms": [],
-   "source": [
-    "direct:smartrecruiters"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-04T16:01Z",
-   "due_hour_utc": "2026-12-04T17:00Z",
-   "due_half_hour_utc": "2026-12-04T16:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-04T17:00Z"
   }
  ],
- "backfill_count": 48,
+ "backfill_count": 47,
  "backfill": [
   {
    "company": "Medtronic",
@@ -10184,36 +10185,6 @@
    "due_half_hour_utc": "2026-12-04T17:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-04T18:00Z"
-  },
-  {
-   "company": "IEM",
-   "title": "Manufacturing Engineer Co-Op (Spring 2027)",
-   "location": "Jacksonville, Florida, United States",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://job-boards.greenhouse.io/industrialelectricmanufacturing/jobs/4411786009",
-   "posted_utc": "2026-10-21T23:27Z",
-   "posted_hours_ago": 1048.5,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-04T15:56Z",
-   "terms": [],
-   "source": [
-    "direct:greenhouse"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-04T16:01Z",
-   "due_hour_utc": "2026-12-04T17:00Z",
-   "due_half_hour_utc": "2026-12-04T16:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-04T17:00Z"
   }
  ]
 }
