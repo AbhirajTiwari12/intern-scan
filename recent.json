@@ -1,21 +1,22 @@
 {
- "generated_utc": "2026-12-07T07:02:52Z",
+ "generated_utc": "2026-12-07T07:13:06Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-07T06:57:48Z",
-  "elapsed_s": 304.2,
-  "new_count": 0,
-  "errors": 120,
+  "run_utc": "2026-12-07T07:08:02Z",
+  "elapsed_s": 304.3,
+  "new_count": 1,
+  "errors": 149,
   "blocked_families": [],
-  "skipped_out_of_time": 977,
-  "direct_boards_ok": 1771,
-  "direct_boards_errors": 120,
+  "skipped_out_of_time": 963,
+  "direct_boards_ok": 1756,
+  "direct_boards_errors": 149,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
    "Boston Dynamics",
+   "Commonwealth Fusion",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -324,7 +325,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -371,9 +372,9 @@
   {
    "company": "Commonwealth Fusion",
    "ats": "lever",
-   "ok": true,
+   "ok": false,
    "postings": 141,
-   "err": ""
+   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"cfsenergy\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Decagon",
@@ -739,8 +740,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 268,
+ "count": 269,
  "items": [
+  {
+   "company": "Microsoft",
+   "title": "Research Intern",
+   "location": "SG",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393556978904",
+   "posted_utc": "2026-12-07T06:39Z",
+   "posted_hours_ago": 0.5,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-07T07:08Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-07T07:13Z",
+   "due_hour_utc": "2026-12-07T08:00Z",
+   "due_half_hour_utc": "2026-12-07T07:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-07T07:30Z"
+  },
   {
    "company": "Texas Instruments",
    "title": "Information Technology Intern \u2013 Data Engineering",

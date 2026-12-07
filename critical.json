@@ -1,9 +1,39 @@
 {
- "generated_utc": "2026-12-07T07:02:52Z",
+ "generated_utc": "2026-12-07T07:13:06Z",
  "window_hours": 72,
  "rule": "Alert every row whose published_utc is after the last alert you sent (or, with no memory, in the 60 minutes before this run). published_utc is set once per posting, so a row never changes or comes back.",
- "count": 64,
+ "count": 65,
  "items": [
+  {
+   "company": "Microsoft",
+   "title": "Research Intern",
+   "location": "SG",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393556978904",
+   "posted_utc": "2026-12-07T06:39Z",
+   "posted_hours_ago": 0.5,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-07T07:08Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-07T07:13Z",
+   "due_hour_utc": "2026-12-07T08:00Z",
+   "due_half_hour_utc": "2026-12-07T07:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-07T07:30Z"
+  },
   {
    "company": "Texas Instruments",
    "title": "Information Technology Intern \u2013 Data Engineering",
