@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-08T21:46:16Z",
+ "generated_utc": "2026-12-08T21:56:27Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-08T21:41:12Z",
-  "elapsed_s": 304.1,
-  "new_count": 0,
-  "errors": 143,
+  "run_utc": "2026-12-08T21:51:21Z",
+  "elapsed_s": 306.1,
+  "new_count": 4,
+  "errors": 128,
   "blocked_families": [],
-  "skipped_out_of_time": 966,
-  "direct_boards_ok": 1759,
-  "direct_boards_errors": 143,
+  "skipped_out_of_time": 975,
+  "direct_boards_ok": 1765,
+  "direct_boards_errors": 128,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -29,7 +29,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 677,
+   "postings": 678,
    "err": ""
   },
   {
@@ -106,14 +106,14 @@
    "company": "Physical Intelligence",
    "ats": "ashby",
    "ok": true,
-   "postings": 45,
+   "postings": 44,
    "err": ""
   },
   {
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3396,
+   "postings": 3397,
    "err": ""
   },
   {
@@ -141,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2619,
+   "postings": 2620,
    "err": ""
   },
   {
@@ -197,7 +197,7 @@
    "company": "Figma",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 140,
+   "postings": 141,
    "err": ""
   },
   {
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -652,7 +652,7 @@
    "company": "Vercel",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 82,
+   "postings": 81,
    "err": ""
   },
   {
@@ -739,8 +739,128 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 407,
+ "count": 410,
  "items": [
+  {
+   "company": "GM",
+   "title": "2027 Summer Intern - Environmental Engineer",
+   "location": "Warren, Michigan, United States...",
+   "tier": "C+",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": true,
+   "url": "https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202619204?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-08T21:51Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-08T21:56Z",
+   "due_hour_utc": "2026-12-08T22:00Z",
+   "due_half_hour_utc": "2026-12-08T22:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-08T22:00Z"
+  },
+  {
+   "company": "Barry-Wehmiller",
+   "title": "Industrial Engineering Intern",
+   "location": "Green Bay, WI",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-barrywehmiller-bwcareers-R023522?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-08T21:51Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-08T21:56Z",
+   "due_hour_utc": "2026-12-08T22:00Z",
+   "due_half_hour_utc": "2026-12-08T22:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-08T22:00Z"
+  },
+  {
+   "company": "Veolia Environnement SA",
+   "title": "Engineering Intern",
+   "location": "West Orange, TX",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/sr-VeoliaEnvironnementSA-744000166068999?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-08T21:51Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-08T21:56Z",
+   "due_hour_utc": "2026-12-08T22:00Z",
+   "due_half_hour_utc": "2026-12-08T22:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-08T22:00Z"
+  },
+  {
+   "company": "Lunar Outpost",
+   "title": "Robotics Engineering Intern - Summer 2027",
+   "location": "Golden, Colorado",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://lunaroutpost.bamboohr.com/careers/391",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-08T21:51Z",
+   "terms": [],
+   "source": [
+    "direct:bamboohr"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-08T21:56Z",
+   "due_hour_utc": "2026-12-08T22:00Z",
+   "due_half_hour_utc": "2026-12-08T22:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-08T22:00Z"
+  },
   {
    "company": "ASML",
    "title": "Internship- Design Engineer",
@@ -13076,36 +13196,6 @@
    "due_half_hour_utc": "2026-12-06T00:00Z",
    "fast": true,
    "send_slot_utc": "2026-12-06T00:00Z"
-  },
-  {
-   "company": "Rescale",
-   "title": "Intern - HPC Engineer, Services",
-   "location": "Remote (United States)",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://swejoblists.com/jobs/intern-hpc-engineer-services-rescale-52247?utm_source=github&utm_medium=readme&utm_campaign=internships",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-05T21:51Z",
-   "terms": [],
-   "source": [
-    "swejoblists"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-05T21:56Z",
-   "due_hour_utc": "2026-12-05T22:00Z",
-   "due_half_hour_utc": "2026-12-05T22:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-05T22:00Z"
   }
  ],
  "backfill_count": 41,
