@@ -1,8 +1,55 @@
 {
- "run_utc": "2026-12-08T13:30:46Z",
- "elapsed_s": 304.3,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-08T13:41:01Z",
+ "elapsed_s": 304.4,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "SharkNinja",
+   "title": "Spring 2027: Product Development Co-op, Shark (January to June)",
+   "location": "Needham, MA, United States",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731368006",
+   "posted_utc": "2026-12-08T13:39Z",
+   "posted_hours_ago": 0.0,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-08T13:41Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Cigna",
+   "title": "Accredo Product - Summer Intern",
+   "location": "St. Louis, MO",
+   "tier": "G4",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-cigna-cignacareers-26009464?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-08T13:41Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -16,7 +63,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 331,
+   "items": 330,
    "errors": 0
   },
   "applyguy": {
@@ -51,7 +98,7 @@
   },
   "direct:greenhouse": {
    "ok": 502,
-   "items": 40254,
+   "items": 40251,
    "errors": 17
   },
   "direct:ashby": {
@@ -70,9 +117,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 26,
-   "items": 1353,
-   "errors": 70
+   "ok": 20,
+   "items": 1057,
+   "errors": 89
   },
   "direct:google": {
    "ok": 1,
@@ -90,23 +137,23 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 136,
-   "items": 7119,
-   "errors": 6
+   "ok": 140,
+   "items": 7219,
+   "errors": 2
   },
   "direct:workable": {
-   "ok": 76,
-   "items": 301,
-   "errors": 8
+   "ok": 79,
+   "items": 315,
+   "errors": 5
   },
   "direct:eightfold": {
-   "ok": 9,
-   "items": 416,
-   "errors": 1
+   "ok": 10,
+   "items": 471,
+   "errors": 0
   },
   "direct:rippling": {
    "ok": 62,
-   "items": 2036,
+   "items": 2035,
    "errors": 3
   },
   "direct:amazon": {
@@ -116,7 +163,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4398,
+   "items": 4399,
    "errors": 0
   },
   "direct:avature": {
@@ -161,32 +208,32 @@
   }
  },
  "blocked_families": [],
- "errors": 124,
+ "errors": 135,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 977,
+ "skipped_out_of_time": 964,
  "family_seconds": {
-  "workday": 1696,
-  "lever": 255,
-  "oracle": 145,
-  "successfactors": 72,
-  "icims": 69,
-  "greenhouse": 58,
-  "jibe": 53,
-  "ashby": 50,
-  "eightfold": 45,
-  "workable": 40,
-  "smartrecruiters": 28,
-  "bamboohr": 24,
-  "avature": 18,
-  "rippling": 9,
-  "tiktok": 8,
+  "workday": 1763,
+  "lever": 240,
+  "oracle": 136,
+  "greenhouse": 74,
+  "successfactors": 58,
+  "jibe": 42,
+  "ashby": 42,
+  "icims": 40,
+  "eightfold": 25,
+  "smartrecruiters": 24,
+  "bamboohr": 18,
+  "avature": 16,
+  "rippling": 14,
+  "workable": 12,
+  "tiktok": 5,
   "google": 3,
   "deshaw": 2,
-  "ibm": 2,
   "recruitee": 1,
   "talentbrew": 1,
+  "ibm": 1,
   "amazon": 1,
-  "apple": 0
+  "apple": 1
  }
 }
