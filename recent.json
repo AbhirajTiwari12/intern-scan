@@ -1,26 +1,26 @@
 {
- "generated_utc": "2026-12-08T18:12:00Z",
+ "generated_utc": "2026-12-08T18:22:11Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-08T18:06:55Z",
-  "elapsed_s": 304.6,
-  "new_count": 6,
-  "errors": 228,
+  "run_utc": "2026-12-08T18:17:07Z",
+  "elapsed_s": 304.1,
+  "new_count": 2,
+  "errors": 136,
   "blocked_families": [],
-  "skipped_out_of_time": 958,
-  "direct_boards_ok": 1682,
-  "direct_boards_errors": 228,
+  "skipped_out_of_time": 968,
+  "direct_boards_ok": 1764,
+  "direct_boards_errors": 136,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
+   "Anduril",
    "Arm",
    "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
    "Groq",
-   "Hugging Face",
    "NVIDIA",
    "xAI"
   ]
@@ -114,7 +114,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3390,
+   "postings": 3389,
    "err": ""
   },
   {
@@ -141,9 +141,9 @@
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 2613,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"andurilindustries\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Applied Intuition",
@@ -317,7 +317,7 @@
    "company": "Apptronik",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 79,
+   "postings": 78,
    "err": ""
   },
   {
@@ -325,7 +325,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -449,9 +449,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": false,
+   "ok": true,
    "postings": 2,
-   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Intrinsic",
@@ -639,7 +639,7 @@
    "company": "Varda",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 116,
+   "postings": 115,
    "err": ""
   },
   {
@@ -653,7 +653,7 @@
    "company": "Vercel",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 84,
+   "postings": 83,
    "err": ""
   },
   {
@@ -740,8 +740,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 360,
+ "count": 362,
  "items": [
+  {
+   "company": "NVIDIA",
+   "title": "Research Intern, MONAI-Physio \u2014 Summer 2027",
+   "location": "US, NC, Durham",
+   "tier": "A",
+   "group": "top",
+   "crucial": true,
+   "group_label": "Top tier (B+ or above)",
+   "pursuing": true,
+   "url": "https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2030436?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-08T18:17Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-08T18:22Z",
+   "due_hour_utc": "2026-12-08T19:00Z",
+   "due_half_hour_utc": "2026-12-08T18:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-08T18:30Z"
+  },
+  {
+   "company": "Northrop Grumman",
+   "title": "2027 Intern Business Management",
+   "location": "United States-Florida-Melbourne",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10253504?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-08T18:17Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-08T18:22Z",
+   "due_hour_utc": "2026-12-08T19:00Z",
+   "due_half_hour_utc": "2026-12-08T18:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-08T18:30Z"
+  },
   {
    "company": "Intuitive Surgical",
    "title": "Mechanical Engineering Intern \u2013 Intuitive Foundation",
