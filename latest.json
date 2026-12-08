@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-08T10:17:02Z",
- "elapsed_s": 304.6,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-08T10:27:14Z",
+ "elapsed_s": 304.1,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "ZF",
+   "title": "Software Developer Intern",
+   "location": "",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://jobs.zf.com/job/Shanghai-Software-Developer-Intern-SH-201814/1464185333/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-08T10:27Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -16,7 +40,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 330,
+   "items": 331,
    "errors": 0
   },
   "applyguy": {
@@ -51,7 +75,7 @@
   },
   "direct:greenhouse": {
    "ok": 502,
-   "items": 40265,
+   "items": 40268,
    "errors": 17
   },
   "direct:ashby": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 32,
-   "items": 1465,
-   "errors": 57
+   "ok": 18,
+   "items": 869,
+   "errors": 94
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +114,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7219,
-   "errors": 3
+   "ok": 140,
+   "items": 7221,
+   "errors": 2
   },
   "direct:workable": {
    "ok": 79,
@@ -101,7 +125,7 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 470,
+   "items": 469,
    "errors": 0
   },
   "direct:rippling": {
@@ -161,30 +185,30 @@
   }
  },
  "blocked_families": [],
- "errors": 104,
+ "errors": 140,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 984,
+ "skipped_out_of_time": 961,
  "family_seconds": {
-  "workday": 1743,
-  "lever": 185,
-  "oracle": 132,
-  "successfactors": 84,
-  "greenhouse": 80,
-  "ashby": 60,
-  "jibe": 47,
-  "icims": 43,
-  "eightfold": 33,
+  "workday": 1768,
+  "lever": 142,
+  "oracle": 131,
+  "greenhouse": 75,
+  "successfactors": 66,
+  "ashby": 62,
+  "icims": 42,
+  "jibe": 42,
+  "eightfold": 30,
   "smartrecruiters": 29,
   "bamboohr": 22,
   "avature": 17,
   "rippling": 13,
   "workable": 12,
-  "tiktok": 7,
-  "google": 4,
-  "deshaw": 2,
+  "tiktok": 6,
+  "google": 3,
   "amazon": 2,
-  "ibm": 2,
+  "deshaw": 2,
+  "ibm": 1,
   "recruitee": 1,
   "talentbrew": 1,
   "apple": 1
