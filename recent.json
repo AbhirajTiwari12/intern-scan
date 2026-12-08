@@ -1,20 +1,21 @@
 {
- "generated_utc": "2026-12-08T19:02:58Z",
+ "generated_utc": "2026-12-08T19:13:14Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-08T18:57:53Z",
-  "elapsed_s": 304.8,
-  "new_count": 10,
-  "errors": 133,
+  "run_utc": "2026-12-08T19:08:10Z",
+  "elapsed_s": 304.2,
+  "new_count": 2,
+  "errors": 147,
   "blocked_families": [],
-  "skipped_out_of_time": 971,
-  "direct_boards_ok": 1764,
-  "direct_boards_errors": 133,
+  "skipped_out_of_time": 963,
+  "direct_boards_ok": 1758,
+  "direct_boards_errors": 147,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -28,7 +29,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 674,
+   "postings": 675,
    "err": ""
   },
   {
@@ -112,7 +113,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3393,
+   "postings": 3388,
    "err": ""
   },
   {
@@ -175,7 +176,7 @@
    "company": "DRW",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 149,
+   "postings": 147,
    "err": ""
   },
   {
@@ -189,7 +190,7 @@
    "company": "DRW",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 6,
+   "postings": 5,
    "err": ""
   },
   {
@@ -273,7 +274,7 @@
    "company": "Waymo",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 330,
+   "postings": 331,
    "err": ""
   },
   {
@@ -323,13 +324,13 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 164,
+   "postings": 165,
    "err": ""
   },
   {
@@ -342,9 +343,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 77,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -651,7 +652,7 @@
    "company": "Vercel",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 84,
+   "postings": 83,
    "err": ""
   },
   {
@@ -738,8 +739,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 383,
+ "count": 385,
  "items": [
+  {
+   "company": "Keysight",
+   "title": "Radar Test Innovation Intern",
+   "location": "Santa Rosa, California, United States",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://careers-keysight.icims.com/jobs/58524/login",
+   "posted_utc": "2026-12-08T18:58Z",
+   "posted_hours_ago": 0.2,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-08T19:08Z",
+   "terms": [],
+   "source": [
+    "direct:jibe"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-08T19:13Z",
+   "due_hour_utc": "2026-12-08T20:00Z",
+   "due_half_hour_utc": "2026-12-08T19:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-08T20:00Z"
+  },
+  {
+   "company": "Booz Allen",
+   "title": "Corporate Growth AI & Data Intelligence Intern",
+   "location": "McLean, VA",
+   "tier": "C-",
+   "group": "2",
+   "crucial": false,
+   "group_label": "Group 2 (C- tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-bah-bah-jobs-R0254911?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-08T19:08Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": true,
+   "critical": false,
+   "section": "2",
+   "published_utc": "2026-12-08T19:13Z",
+   "due_hour_utc": "2026-12-08T20:00Z",
+   "due_half_hour_utc": "2026-12-08T19:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-08T20:00Z"
+  },
   {
    "company": "Lockheed Martin",
    "title": "Manufacturing Engineering Intern",
@@ -12381,7 +12442,7 @@
    "send_slot_utc": "2026-12-05T21:00Z"
   }
  ],
- "backfill_count": 44,
+ "backfill_count": 41,
  "backfill": [
   {
    "company": "Bask",
@@ -13689,96 +13750,6 @@
    "due_half_hour_utc": "2026-12-06T10:00Z",
    "fast": false,
    "send_slot_utc": "2026-12-06T10:00Z"
-  },
-  {
-   "company": "Palo Alto Networks",
-   "title": "Cortex GTM Intern",
-   "location": "2 Locations; Remote - USA - PA",
-   "tier": "B-",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/hidden-private-pawn-temp-gateway-147258369/job/Remote---USA---PA/Cortex-GTM-Intern_JR-021267",
-   "posted_utc": "2026-11-05T18:58Z",
-   "posted_hours_ago": 720.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-05T18:58Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-05T19:03Z",
-   "due_hour_utc": "2026-12-05T20:00Z",
-   "due_half_hour_utc": "2026-12-05T19:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-05T20:00Z"
-  },
-  {
-   "company": "Palo Alto Networks",
-   "title": "GTM Extern",
-   "location": "New York City, United States of America",
-   "tier": "B-",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/hidden-private-pawn-temp-gateway-147258369/job/New-York-City-United-States-of-America/GTM-Extern_JR-012730-1",
-   "posted_utc": "2026-11-05T18:58Z",
-   "posted_hours_ago": 720.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-05T18:58Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-05T19:03Z",
-   "due_hour_utc": "2026-12-05T20:00Z",
-   "due_half_hour_utc": "2026-12-05T19:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-05T20:00Z"
-  },
-  {
-   "company": "Palo Alto Networks",
-   "title": "Intern - Incident Response, Unit 42",
-   "location": "Office - USA - CA - Headquarters",
-   "tier": "B-",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/hidden-private-pawn-temp-gateway-147258369/job/Office---USA---CA---Headquarters/Intern---Incident-Response--Unit-42_JR-014343",
-   "posted_utc": "2026-11-05T18:58Z",
-   "posted_hours_ago": 720.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-05T18:58Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-05T19:03Z",
-   "due_hour_utc": "2026-12-05T20:00Z",
-   "due_half_hour_utc": "2026-12-05T19:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-05T20:00Z"
   }
  ]
 }
