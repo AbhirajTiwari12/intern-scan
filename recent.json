@@ -1,26 +1,26 @@
 {
- "generated_utc": "2026-12-08T19:43:51Z",
+ "generated_utc": "2026-12-08T19:54:01Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-08T19:38:46Z",
-  "elapsed_s": 304.4,
-  "new_count": 2,
-  "errors": 142,
+  "run_utc": "2026-12-08T19:48:56Z",
+  "elapsed_s": 304.6,
+  "new_count": 4,
+  "errors": 128,
   "blocked_families": [],
-  "skipped_out_of_time": 967,
-  "direct_boards_ok": 1759,
-  "direct_boards_errors": 142,
+  "skipped_out_of_time": 968,
+  "direct_boards_ok": 1772,
+  "direct_boards_errors": 128,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
    "Groq",
    "NVIDIA",
+   "SpaceX",
    "xAI"
   ]
  },
@@ -78,7 +78,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 822,
+   "postings": 823,
    "err": ""
   },
   {
@@ -112,9 +112,9 @@
   {
    "company": "SpaceX",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 3392,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"spacex\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Stripe",
@@ -211,7 +211,7 @@
    "company": "IMC",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 139,
+   "postings": 140,
    "err": ""
   },
   {
@@ -343,9 +343,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 77,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -739,8 +739,128 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 389,
+ "count": 393,
  "items": [
+  {
+   "company": "Clarios",
+   "title": "Engineering Intern - Geneva, IL (Summer 2027)",
+   "location": "IL",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-clarios-clarioscareers-WD51483?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-08T19:48Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-08T19:54Z",
+   "due_hour_utc": "2026-12-08T20:00Z",
+   "due_half_hour_utc": "2026-12-08T20:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-08T20:00Z"
+  },
+  {
+   "company": "Samsung Research America Internship",
+   "title": "2027 Summer Intern, Computational Designer, 3D Specialist",
+   "location": "201 Spear Street, San...",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/greenhouse-samsungresearchamericainternship-8963051002?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-08T19:48Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-08T19:54Z",
+   "due_hour_utc": "2026-12-08T20:00Z",
+   "due_half_hour_utc": "2026-12-08T20:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-08T20:00Z"
+  },
+  {
+   "company": "Samsung Research America Internship",
+   "title": "2027 Summer Intern, Computational Designer",
+   "location": "201 Spear Street, San...",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/greenhouse-samsungresearchamericainternship-8975329002?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-08T19:48Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-08T19:54Z",
+   "due_hour_utc": "2026-12-08T20:00Z",
+   "due_half_hour_utc": "2026-12-08T20:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-08T20:00Z"
+  },
+  {
+   "company": "Smartsheet Job Ads",
+   "title": "Software Engineering Intern, Knowledge Graph",
+   "location": "Bellevue, WA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/1V5?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-08T19:48Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-08T19:54Z",
+   "due_hour_utc": "2026-12-08T20:00Z",
+   "due_half_hour_utc": "2026-12-08T20:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-08T20:00Z"
+  },
   {
    "company": "Honeywell",
    "title": "Intern (Master's) - Marketing",
