@@ -1,8 +1,55 @@
 {
- "run_utc": "2026-12-08T14:52:29Z",
- "elapsed_s": 304.2,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-08T15:02:43Z",
+ "elapsed_s": 304.3,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "SS&C",
+   "title": "Winter Intern",
+   "location": "New York, NY",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-ssctech-ssctechnologies-R48285?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-08T15:02Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "SharkNinja",
+   "title": "Spring 2027: Product Development Co-op, Ninja (January to June)",
+   "location": "Needham, MA, United States",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731384006",
+   "posted_utc": "2026-12-08T14:57Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-08T15:02Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -16,7 +63,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 331,
+   "items": 330,
    "errors": 0
   },
   "applyguy": {
@@ -51,12 +98,12 @@
   },
   "direct:greenhouse": {
    "ok": 502,
-   "items": 40221,
+   "items": 40218,
    "errors": 17
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 16991,
+   "items": 16993,
    "errors": 15
   },
   "direct:apple": {
@@ -70,9 +117,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 27,
-   "items": 1432,
-   "errors": 73
+   "ok": 28,
+   "items": 1587,
+   "errors": 56
   },
   "direct:google": {
    "ok": 1,
@@ -86,13 +133,13 @@
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1722,
+   "items": 1723,
    "errors": 0
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7108,
-   "errors": 3
+   "ok": 135,
+   "items": 6814,
+   "errors": 7
   },
   "direct:workable": {
    "ok": 79,
@@ -116,7 +163,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4403,
+   "items": 4404,
    "errors": 0
   },
   "direct:avature": {
@@ -140,9 +187,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1136,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,31 +208,31 @@
   }
  },
  "blocked_families": [],
- "errors": 120,
+ "errors": 106,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 973,
+ "skipped_out_of_time": 989,
  "family_seconds": {
-  "workday": 1776,
-  "lever": 312,
-  "oracle": 130,
-  "successfactors": 52,
-  "greenhouse": 49,
-  "smartrecruiters": 46,
-  "icims": 44,
-  "ashby": 43,
-  "jibe": 30,
-  "eightfold": 27,
-  "bamboohr": 15,
-  "avature": 15,
+  "workday": 1678,
+  "lever": 611,
+  "oracle": 167,
+  "greenhouse": 67,
+  "ashby": 59,
+  "eightfold": 46,
+  "jibe": 44,
+  "icims": 43,
+  "successfactors": 42,
+  "smartrecruiters": 30,
+  "workable": 26,
+  "bamboohr": 22,
+  "avature": 18,
   "rippling": 13,
-  "workable": 9,
-  "tiktok": 4,
+  "talentbrew": 7,
+  "tiktok": 7,
   "google": 3,
-  "talentbrew": 2,
+  "ibm": 2,
+  "recruitee": 2,
   "deshaw": 2,
-  "ibm": 1,
-  "recruitee": 1,
   "amazon": 1,
   "apple": 1
  }
