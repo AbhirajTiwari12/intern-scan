@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-08T06:53:04Z",
- "elapsed_s": 304.0,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-08T07:03:17Z",
+ "elapsed_s": 304.2,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "TikTok",
+   "title": "Creator & Partner Strategy Project Intern (TikTok Shop - US Operation) - 2026 Start",
+   "location": "Los Angeles, California, United States of America",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://lifeattiktok.com/search/7680483393780058421",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-08T07:03Z",
+   "terms": [],
+   "source": [
+    "direct:tiktok"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -16,12 +40,12 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 330,
+   "items": 331,
    "errors": 0
   },
   "applyguy": {
    "ok": 1,
-   "items": 358,
+   "items": 359,
    "errors": 0
   },
   "swejoblists": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 23,
-   "items": 1537,
-   "errors": 73
+   "ok": 18,
+   "items": 1119,
+   "errors": 101
   },
   "direct:google": {
    "ok": 1,
@@ -126,7 +150,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4363,
+   "items": 4362,
    "errors": 0
   },
   "direct:tiktok": {
@@ -141,7 +165,7 @@
   },
   "direct:successfactors": {
    "ok": 58,
-   "items": 1140,
+   "items": 1138,
    "errors": 2
   },
   "direct:ibm": {
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 119,
+ "errors": 147,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 977,
+ "skipped_out_of_time": 954,
  "family_seconds": {
-  "workday": 1683,
-  "oracle": 140,
-  "lever": 80,
-  "icims": 67,
-  "ashby": 64,
-  "successfactors": 63,
-  "greenhouse": 60,
-  "jibe": 50,
+  "workday": 1795,
+  "oracle": 149,
+  "lever": 90,
+  "successfactors": 71,
+  "icims": 70,
+  "eightfold": 68,
+  "greenhouse": 59,
+  "jibe": 56,
+  "ashby": 54,
   "smartrecruiters": 29,
-  "bamboohr": 22,
-  "eightfold": 21,
+  "bamboohr": 23,
   "avature": 18,
   "workable": 14,
-  "rippling": 12,
-  "tiktok": 5,
+  "rippling": 9,
+  "tiktok": 7,
   "google": 3,
-  "talentbrew": 2,
   "deshaw": 2,
-  "amazon": 2,
   "ibm": 1,
   "recruitee": 1,
-  "apple": 1
+  "talentbrew": 1,
+  "amazon": 1,
+  "apple": 0
  }
 }
