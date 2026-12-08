@@ -1,78 +1,8 @@
 {
- "run_utc": "2026-12-08T21:30:59Z",
- "elapsed_s": 305.2,
- "new_count": 3,
- "new": [
-  {
-   "company": "ASML",
-   "title": "Internship- Design Engineer",
-   "location": "San Jose, CA, USA",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": true,
-   "url": "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00359216?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-08T21:30Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "LinkedIn",
-   "title": "Information Security Engineering Intern (Detection & Response), Summer 2027",
-   "location": "Sunnyvale, CA, us",
-   "tier": "B-",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://jobs.smartrecruiters.com/LinkedIn3/744000166069249",
-   "posted_utc": "2026-12-08T21:25Z",
-   "posted_hours_ago": 0.1,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-08T21:30Z",
-   "terms": [],
-   "source": [
-    "direct:smartrecruiters"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "DevSecOps Engineering Intern - Summer 2027",
-   "location": "King of Prussia, PA, US",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477564738",
-   "posted_utc": "2026-12-08T21:04Z",
-   "posted_hours_ago": 0.4,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-08T21:30Z",
-   "terms": [],
-   "source": [
-    "direct:eightfold"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": true,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-08T21:41:12Z",
+ "elapsed_s": 304.1,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -91,7 +21,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 357,
+   "items": 361,
    "errors": 0
   },
   "swejoblists": {
@@ -106,7 +36,7 @@
   },
   "vanshb03": {
    "ok": 1,
-   "items": 2190,
+   "items": 2191,
    "errors": 0
   },
   "speedyapply": {
@@ -121,7 +51,7 @@
   },
   "direct:greenhouse": {
    "ok": 502,
-   "items": 40256,
+   "items": 40253,
    "errors": 17
   },
   "direct:ashby": {
@@ -140,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 15,
-   "items": 831,
-   "errors": 91
+   "ok": 10,
+   "items": 582,
+   "errors": 97
   },
   "direct:google": {
    "ok": 1,
@@ -160,9 +90,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7181,
-   "errors": 3
+   "ok": 140,
+   "items": 7224,
+   "errors": 2
   },
   "direct:workable": {
    "ok": 79,
@@ -176,7 +106,7 @@
   },
   "direct:rippling": {
    "ok": 62,
-   "items": 2024,
+   "items": 2018,
    "errors": 3
   },
   "direct:amazon": {
@@ -196,7 +126,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4366,
+   "items": 4365,
    "errors": 0
   },
   "direct:tiktok": {
@@ -231,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 138,
+ "errors": 143,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 967,
+ "skipped_out_of_time": 966,
  "family_seconds": {
-  "workday": 1804,
-  "oracle": 159,
-  "lever": 148,
-  "icims": 69,
-  "successfactors": 67,
-  "ashby": 59,
-  "greenhouse": 57,
-  "jibe": 51,
-  "smartrecruiters": 32,
-  "bamboohr": 25,
-  "eightfold": 20,
-  "avature": 20,
-  "workable": 15,
-  "rippling": 13,
-  "tiktok": 7,
+  "workday": 1648,
+  "oracle": 144,
+  "lever": 95,
+  "icims": 72,
+  "successfactors": 69,
+  "greenhouse": 61,
+  "jibe": 54,
+  "ashby": 52,
+  "smartrecruiters": 27,
+  "eightfold": 24,
+  "bamboohr": 22,
+  "avature": 17,
+  "workable": 13,
+  "tiktok": 10,
+  "rippling": 9,
   "google": 3,
-  "amazon": 2,
+  "talentbrew": 2,
   "deshaw": 2,
   "ibm": 2,
+  "amazon": 1,
   "recruitee": 1,
-  "talentbrew": 1,
   "apple": 1
  }
 }
