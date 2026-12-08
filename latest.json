@@ -1,27 +1,25 @@
 {
- "run_utc": "2026-12-08T21:20:45Z",
- "elapsed_s": 303.5,
- "new_count": 2,
+ "run_utc": "2026-12-08T21:30:59Z",
+ "elapsed_s": 305.2,
+ "new_count": 3,
  "new": [
   {
-   "company": "Smartsheet Job Ads",
-   "title": "Software Engineering Internship, Knowledge Graph Team",
-   "location": "Bellevue, WA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8464329",
+   "company": "ASML",
+   "title": "Internship- Design Engineer",
+   "location": "San Jose, CA, USA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": true,
+   "url": "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00359216?s=gh-internships-2027",
    "posted_utc": null,
    "posted_hours_ago": null,
    "posted_precision": "none",
-   "first_seen_utc": "2026-12-08T21:20Z",
-   "terms": [
-    "Not specified"
-   ],
+   "first_seen_utc": "2026-12-08T21:30Z",
+   "terms": [],
    "source": [
-    "applyguy"
+    "zapply"
    ],
    "eligibility": "unknown",
    "eligibility_note": "",
@@ -29,19 +27,19 @@
    "dc_area": false
   },
   {
-   "company": "Veolia",
-   "title": "Engineering Intern",
-   "location": "West Orange, TX, us",
-   "tier": "unrated",
-   "group": "3",
+   "company": "LinkedIn",
+   "title": "Information Security Engineering Intern (Detection & Response), Summer 2027",
+   "location": "Sunnyvale, CA, us",
+   "tier": "B-",
+   "group": "1",
    "crucial": false,
-   "group_label": "Group 3 (smaller company)",
+   "group_label": "Group 1 (B to C tier)",
    "pursuing": false,
-   "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000166066373",
-   "posted_utc": "2026-12-08T21:18Z",
-   "posted_hours_ago": 0.0,
+   "url": "https://jobs.smartrecruiters.com/LinkedIn3/744000166069249",
+   "posted_utc": "2026-12-08T21:25Z",
+   "posted_hours_ago": 0.1,
    "posted_precision": "exact",
-   "first_seen_utc": "2026-12-08T21:20Z",
+   "first_seen_utc": "2026-12-08T21:30Z",
    "terms": [],
    "source": [
     "direct:smartrecruiters"
@@ -49,6 +47,29 @@
    "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Lockheed Martin",
+   "title": "DevSecOps Engineering Intern - Summer 2027",
+   "location": "King of Prussia, PA, US",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477564738",
+   "posted_utc": "2026-12-08T21:04Z",
+   "posted_hours_ago": 0.4,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-08T21:30Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
    "dc_area": false
   }
  ],
@@ -100,12 +121,12 @@
   },
   "direct:greenhouse": {
    "ok": 502,
-   "items": 40255,
+   "items": 40256,
    "errors": 17
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 17012,
+   "items": 17013,
    "errors": 15
   },
   "direct:apple": {
@@ -119,9 +140,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 21,
-   "items": 1200,
-   "errors": 89
+   "ok": 15,
+   "items": 831,
+   "errors": 91
   },
   "direct:google": {
    "ok": 1,
@@ -135,13 +156,13 @@
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1715,
+   "items": 1714,
    "errors": 0
   },
   "direct:lever": {
-   "ok": 137,
-   "items": 6701,
-   "errors": 5
+   "ok": 139,
+   "items": 7181,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 79,
@@ -165,7 +186,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4401,
+   "items": 4403,
    "errors": 0
   },
   "direct:avature": {
@@ -213,29 +234,29 @@
  "errors": 138,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 963,
+ "skipped_out_of_time": 967,
  "family_seconds": {
-  "workday": 1773,
-  "lever": 301,
-  "oracle": 176,
-  "icims": 67,
-  "successfactors": 65,
-  "greenhouse": 54,
-  "ashby": 51,
-  "jibe": 49,
-  "eightfold": 44,
-  "smartrecruiters": 28,
+  "workday": 1804,
+  "oracle": 159,
+  "lever": 148,
+  "icims": 69,
+  "successfactors": 67,
+  "ashby": 59,
+  "greenhouse": 57,
+  "jibe": 51,
+  "smartrecruiters": 32,
   "bamboohr": 25,
-  "avature": 18,
-  "workable": 14,
-  "rippling": 11,
-  "tiktok": 4,
-  "google": 2,
-  "talentbrew": 2,
+  "eightfold": 20,
+  "avature": 20,
+  "workable": 15,
+  "rippling": 13,
+  "tiktok": 7,
+  "google": 3,
+  "amazon": 2,
   "deshaw": 2,
-  "recruitee": 2,
-  "amazon": 1,
-  "ibm": 1,
+  "ibm": 2,
+  "recruitee": 1,
+  "talentbrew": 1,
   "apple": 1
  }
 }
