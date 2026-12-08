@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-08T08:14:35Z",
- "elapsed_s": 305.7,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-08T08:24:48Z",
+ "elapsed_s": 303.3,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "HPE",
+   "title": "Systems Engineering Intern",
+   "location": "Houston, Texas, United States...",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-hpe-jobsathpe-1213649?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-08T08:24Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -16,7 +40,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 330,
+   "items": 331,
    "errors": 0
   },
   "applyguy": {
@@ -36,7 +60,7 @@
   },
   "vanshb03": {
    "ok": 1,
-   "items": 2186,
+   "items": 2187,
    "errors": 0
   },
   "speedyapply": {
@@ -51,7 +75,7 @@
   },
   "direct:greenhouse": {
    "ok": 502,
-   "items": 40273,
+   "items": 40272,
    "errors": 17
   },
   "direct:ashby": {
@@ -71,8 +95,8 @@
   },
   "direct:workday": {
    "ok": 21,
-   "items": 1118,
-   "errors": 94
+   "items": 1139,
+   "errors": 73
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +114,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7158,
-   "errors": 3
+   "ok": 140,
+   "items": 7225,
+   "errors": 2
   },
   "direct:workable": {
    "ok": 79,
@@ -106,7 +130,7 @@
   },
   "direct:rippling": {
    "ok": 62,
-   "items": 2035,
+   "items": 2036,
    "errors": 3
   },
   "direct:amazon": {
@@ -121,7 +145,7 @@
   },
   "direct:avature": {
    "ok": 4,
-   "items": 76,
+   "items": 75,
    "errors": 0
   },
   "direct:oracle": {
@@ -161,31 +185,31 @@
   }
  },
  "blocked_families": [],
- "errors": 141,
+ "errors": 119,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 958,
+ "skipped_out_of_time": 979,
  "family_seconds": {
-  "workday": 1796,
-  "lever": 275,
-  "oracle": 124,
-  "eightfold": 57,
-  "ashby": 50,
-  "successfactors": 46,
-  "greenhouse": 42,
-  "icims": 31,
-  "jibe": 28,
-  "smartrecruiters": 23,
-  "avature": 14,
+  "workday": 1620,
+  "lever": 144,
+  "oracle": 140,
+  "greenhouse": 75,
+  "ashby": 57,
+  "successfactors": 56,
+  "jibe": 43,
+  "icims": 41,
+  "eightfold": 39,
+  "smartrecruiters": 28,
+  "bamboohr": 22,
+  "avature": 17,
   "rippling": 13,
-  "bamboohr": 13,
-  "workable": 7,
-  "tiktok": 6,
-  "google": 4,
+  "workable": 13,
+  "tiktok": 7,
+  "ibm": 5,
+  "google": 3,
   "deshaw": 2,
-  "ibm": 2,
   "talentbrew": 2,
-  "recruitee": 1,
+  "recruitee": 2,
   "amazon": 1,
   "apple": 1
  }
