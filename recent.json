@@ -1,22 +1,22 @@
 {
- "generated_utc": "2026-12-08T14:26:54Z",
+ "generated_utc": "2026-12-08T14:37:09Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-08T14:21:51Z",
-  "elapsed_s": 303.1,
+  "run_utc": "2026-12-08T14:32:05Z",
+  "elapsed_s": 304.1,
   "new_count": 0,
-  "errors": 107,
+  "errors": 133,
   "blocked_families": [],
-  "skipped_out_of_time": 987,
-  "direct_boards_ok": 1774,
-  "direct_boards_errors": 107,
+  "skipped_out_of_time": 976,
+  "direct_boards_ok": 1759,
+  "direct_boards_errors": 133,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
-   "Anduril",
    "Arm",
    "Boston Dynamics",
+   "Commonwealth Fusion",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -141,9 +141,9 @@
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 2605,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"andurilindustries\"}: TimeoutError The read operation timed out"
+   "err": ""
   },
   {
    "company": "Applied Intuition",
@@ -198,7 +198,7 @@
    "company": "Figma",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 137,
+   "postings": 136,
    "err": ""
   },
   {
@@ -325,7 +325,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -372,9 +372,9 @@
   {
    "company": "Commonwealth Fusion",
    "ats": "lever",
-   "ok": true,
+   "ok": false,
    "postings": 139,
-   "err": ""
+   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"cfsenergy\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Decagon",

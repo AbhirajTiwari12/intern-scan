@@ -1,8 +1,33 @@
 {
- "run_utc": "2026-12-08T14:21:51Z",
- "elapsed_s": 303.1,
+ "run_utc": "2026-12-08T14:32:05Z",
+ "elapsed_s": 304.1,
  "new_count": 0,
- "new": [],
+ "new": [
+  {
+   "company": "Noblis",
+   "title": "Spring and Summer 2027 Intern - Computer Hardware Integration",
+   "location": "San Diego, California, United States",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://jobs-noblis.icims.com/jobs/29435/login",
+   "posted_utc": "2026-12-08T14:29Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-08T14:32Z",
+   "terms": [],
+   "source": [
+    "direct:jibe"
+   ],
+   "eligibility": "citizen_or_clearance",
+   "eligibility_note": "ek preferably at Noblis locations in San Diego or Virginia Beach. Required Qualifications U.S. citizenship Currently enrolled in a bachelor's or master's degree program in Computer Engineering, El",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "skip_reason": "posting requires U.S. citizenship or a clearance"
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -50,13 +75,13 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 501,
-   "items": 37625,
-   "errors": 18
+   "ok": 502,
+   "items": 40224,
+   "errors": 17
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 16992,
+   "items": 16991,
    "errors": 15
   },
   "direct:apple": {
@@ -70,9 +95,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 28,
-   "items": 1788,
-   "errors": 58
+   "ok": 14,
+   "items": 916,
+   "errors": 83
   },
   "direct:google": {
    "ok": 1,
@@ -86,13 +111,13 @@
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1724,
+   "items": 1725,
    "errors": 0
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7053,
-   "errors": 3
+   "ok": 136,
+   "items": 6525,
+   "errors": 6
   },
   "direct:workable": {
    "ok": 79,
@@ -100,9 +125,9 @@
    "errors": 5
   },
   "direct:eightfold": {
-   "ok": 9,
-   "items": 416,
-   "errors": 1
+   "ok": 10,
+   "items": 470,
+   "errors": 0
   },
   "direct:rippling": {
    "ok": 62,
@@ -126,12 +151,12 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4365,
+   "items": 4364,
    "errors": 0
   },
   "direct:tiktok": {
    "ok": 1,
-   "items": 309,
+   "items": 200,
    "errors": 0
   },
   "direct:talentbrew": {
@@ -141,7 +166,7 @@
   },
   "direct:successfactors": {
    "ok": 58,
-   "items": 1135,
+   "items": 1136,
    "errors": 2
   },
   "direct:ibm": {
@@ -151,7 +176,7 @@
   },
   "direct:bamboohr": {
    "ok": 47,
-   "items": 829,
+   "items": 830,
    "errors": 0
   },
   "direct:recruitee": {
@@ -161,32 +186,32 @@
   }
  },
  "blocked_families": [],
- "errors": 107,
+ "errors": 133,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 987,
+ "skipped_out_of_time": 976,
  "family_seconds": {
-  "workday": 1788,
-  "lever": 210,
-  "oracle": 152,
-  "greenhouse": 87,
-  "ashby": 70,
-  "successfactors": 56,
-  "eightfold": 45,
-  "jibe": 45,
-  "icims": 41,
-  "smartrecruiters": 28,
-  "bamboohr": 22,
-  "rippling": 18,
-  "avature": 18,
-  "workable": 12,
-  "tiktok": 6,
-  "ibm": 3,
+  "workday": 1718,
+  "lever": 238,
+  "oracle": 157,
+  "icims": 70,
+  "ashby": 67,
+  "successfactors": 64,
+  "greenhouse": 50,
+  "jibe": 49,
+  "tiktok": 34,
+  "bamboohr": 31,
+  "smartrecruiters": 30,
+  "eightfold": 21,
+  "avature": 19,
+  "workable": 15,
+  "rippling": 12,
   "google": 3,
-  "deshaw": 1,
-  "amazon": 1,
-  "recruitee": 1,
-  "talentbrew": 1,
+  "amazon": 2,
+  "talentbrew": 2,
+  "ibm": 2,
+  "deshaw": 2,
+  "recruitee": 2,
   "apple": 1
  }
 }
