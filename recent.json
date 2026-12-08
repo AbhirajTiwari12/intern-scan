@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-08T15:48:38Z",
+ "generated_utc": "2026-12-08T15:58:58Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-08T15:43:32Z",
-  "elapsed_s": 305.7,
-  "new_count": 3,
-  "errors": 118,
+  "run_utc": "2026-12-08T15:53:55Z",
+  "elapsed_s": 303.4,
+  "new_count": 1,
+  "errors": 127,
   "blocked_families": [],
-  "skipped_out_of_time": 978,
-  "direct_boards_ok": 1772,
-  "direct_boards_errors": 118,
+  "skipped_out_of_time": 975,
+  "direct_boards_ok": 1766,
+  "direct_boards_errors": 127,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -57,7 +57,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 887,
+   "postings": 886,
    "err": ""
   },
   {
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -540,7 +540,7 @@
    "company": "Point72",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 202,
+   "postings": 201,
    "err": ""
   },
   {
@@ -739,8 +739,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 330,
+ "count": 331,
  "items": [
+  {
+   "company": "Base Power",
+   "title": "Supplier Industrialization Engineering Intern",
+   "location": "Austin, TX",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.ashbyhq.com/base-power/aaf3b9dc-e691-44db-9281-fd9ddcbd07e9",
+   "posted_utc": "2026-12-08T15:45Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-08T15:53Z",
+   "terms": [],
+   "source": [
+    "direct:ashby"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-08T15:58Z",
+   "due_hour_utc": "2026-12-08T16:00Z",
+   "due_half_hour_utc": "2026-12-08T16:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-08T16:00Z"
+  },
   {
    "company": "Lockheed Martin",
    "title": "Aviation Management Intern",
