@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-08T23:28:07Z",
+ "generated_utc": "2026-12-08T23:38:15Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-08T23:23:01Z",
-  "elapsed_s": 305.6,
-  "new_count": 2,
-  "errors": 145,
+  "run_utc": "2026-12-08T23:33:12Z",
+  "elapsed_s": 303.2,
+  "new_count": 4,
+  "errors": 142,
   "blocked_families": [],
-  "skipped_out_of_time": 957,
-  "direct_boards_ok": 1766,
-  "direct_boards_errors": 145,
+  "skipped_out_of_time": 962,
+  "direct_boards_ok": 1764,
+  "direct_boards_errors": 142,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -29,7 +29,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 676,
+   "postings": 677,
    "err": ""
   },
   {
@@ -57,7 +57,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 880,
+   "postings": 879,
    "err": ""
   },
   {
@@ -78,7 +78,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 820,
+   "postings": 819,
    "err": ""
   },
   {
@@ -274,7 +274,7 @@
    "company": "Waymo",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 331,
+   "postings": 332,
    "err": ""
   },
   {
@@ -575,7 +575,7 @@
    "company": "Roblox",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 260,
+   "postings": 259,
    "err": ""
   },
   {
@@ -739,8 +739,128 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 431,
+ "count": 434,
  "items": [
+  {
+   "company": "Amentum",
+   "title": "Intern - Digital & Logic Design Engineer Spring Intern",
+   "location": "AL-Huntsville",
+   "tier": "C-",
+   "group": "2",
+   "crucial": false,
+   "group_label": "Group 2 (C- tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-pae-amentum-careers-R0177459?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-08T23:33Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "critical": false,
+   "section": "2",
+   "published_utc": "2026-12-08T23:38Z",
+   "due_hour_utc": "2026-12-09T00:00Z",
+   "due_half_hour_utc": "2026-12-09T00:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-09T00:00Z"
+  },
+  {
+   "company": "AstraZeneca",
+   "title": "Cell Line Development Intern, Viral Vector for Cell Therapy",
+   "location": "Gaithersburg - MD",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-astrazeneca-careers-R-266091?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-08T23:33Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": true,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-08T23:38Z",
+   "due_hour_utc": "2026-12-09T00:00Z",
+   "due_half_hour_utc": "2026-12-09T00:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-09T00:00Z"
+  },
+  {
+   "company": "Amgen",
+   "title": "Undergrad Intern - R&D Business Insights & Performance (Summer 2027)",
+   "location": "United States - Remote",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-amgen-careers-R-263375?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-08T23:33Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-08T23:38Z",
+   "due_hour_utc": "2026-12-09T00:00Z",
+   "due_half_hour_utc": "2026-12-09T00:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-09T00:00Z"
+  },
+  {
+   "company": "Nebo Agency",
+   "title": "Full Stack Engineering Intern",
+   "location": "Atlanta, GA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://neboagency.applytojob.com/apply/LjpaOqetOU/Full-Stack-Engineering-Intern",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-08T23:33Z",
+   "terms": [],
+   "source": [
+    "speedyapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-08T23:38Z",
+   "due_hour_utc": "2026-12-09T00:00Z",
+   "due_half_hour_utc": "2026-12-09T00:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-09T00:00Z"
+  },
   {
    "company": "TikTok",
    "title": "Platform & Automation Project Intern (AI Data Service and Operations) - 2027 Start - Project Intern (TikTok AI Data Service and Operations) - 2027 Start",
@@ -13799,40 +13919,6 @@
    "due_half_hour_utc": "2026-12-06T08:00Z",
    "fast": false,
    "send_slot_utc": "2026-12-06T08:00Z"
-  },
-  {
-   "company": "KLA",
-   "title": "Materials Science & Data Analytics R&D Intern",
-   "location": "Milpitas, CA",
-   "tier": "B-",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Materials-Science---Data-Analytics-R-D-Intern_2643463",
-   "posted_utc": "2026-12-05T00:00Z",
-   "posted_hours_ago": 23.6,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-05T23:33Z",
-   "terms": [
-    "Winter 2027",
-    "Spring 2028",
-    "Summer 2028"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-05T23:38Z",
-   "due_hour_utc": "2026-12-06T00:00Z",
-   "due_half_hour_utc": "2026-12-06T00:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-06T00:00Z"
   }
  ],
  "backfill_count": 41,
