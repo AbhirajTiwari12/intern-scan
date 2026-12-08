@@ -1,6 +1,6 @@
 {
- "run_utc": "2026-12-08T07:23:47Z",
- "elapsed_s": 303.4,
+ "run_utc": "2026-12-08T07:33:52Z",
+ "elapsed_s": 305.7,
  "new_count": 0,
  "new": [],
  "sources": {
@@ -51,7 +51,7 @@
   },
   "direct:greenhouse": {
    "ok": 502,
-   "items": 40278,
+   "items": 40277,
    "errors": 17
   },
   "direct:ashby": {
@@ -70,8 +70,8 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 13,
-   "items": 881,
+   "ok": 16,
+   "items": 992,
    "errors": 98
   },
   "direct:google": {
@@ -91,7 +91,7 @@
   },
   "direct:lever": {
    "ok": 140,
-   "items": 7227,
+   "items": 7225,
    "errors": 2
   },
   "direct:workable": {
@@ -100,9 +100,9 @@
    "errors": 5
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 470,
-   "errors": 0
+   "ok": 9,
+   "items": 409,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 62,
@@ -116,13 +116,13 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4400,
+   "items": 4402,
    "errors": 0
   },
   "direct:avature": {
-   "ok": 0,
-   "items": 0,
-   "errors": 4
+   "ok": 4,
+   "items": 76,
+   "errors": 0
   },
   "direct:oracle": {
    "ok": 103,
@@ -140,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1138,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 147,
+ "errors": 145,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 962,
+ "skipped_out_of_time": 959,
  "family_seconds": {
-  "workday": 1705,
-  "lever": 205,
-  "oracle": 126,
-  "successfactors": 40,
-  "ashby": 29,
-  "greenhouse": 28,
-  "icims": 20,
-  "smartrecruiters": 20,
-  "eightfold": 19,
-  "jibe": 18,
-  "rippling": 11,
-  "bamboohr": 10,
-  "workable": 6,
-  "tiktok": 4,
-  "google": 2,
-  "ibm": 2,
+  "workday": 1804,
+  "lever": 141,
+  "oracle": 120,
+  "eightfold": 61,
+  "ashby": 51,
+  "icims": 45,
+  "successfactors": 45,
+  "greenhouse": 43,
+  "jibe": 26,
+  "smartrecruiters": 22,
+  "avature": 14,
+  "bamboohr": 14,
+  "rippling": 13,
+  "workable": 7,
+  "tiktok": 5,
+  "google": 4,
+  "deshaw": 2,
+  "ibm": 1,
   "talentbrew": 1,
-  "deshaw": 1,
   "amazon": 1,
   "recruitee": 1,
-  "apple": 1,
-  "avature": 0
+  "apple": 1
  }
 }
