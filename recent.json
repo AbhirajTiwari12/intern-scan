@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-08T17:10:35Z",
+ "generated_utc": "2026-12-08T17:20:50Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-08T17:05:31Z",
-  "elapsed_s": 304.0,
-  "new_count": 7,
-  "errors": 143,
+  "run_utc": "2026-12-08T17:15:44Z",
+  "elapsed_s": 305.6,
+  "new_count": 0,
+  "errors": 148,
   "blocked_families": [],
-  "skipped_out_of_time": 966,
-  "direct_boards_ok": 1759,
-  "direct_boards_errors": 143,
+  "skipped_out_of_time": 955,
+  "direct_boards_ok": 1765,
+  "direct_boards_errors": 148,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -29,7 +29,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 679,
+   "postings": 678,
    "err": ""
   },
   {
@@ -120,7 +120,7 @@
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 739,
+   "postings": 738,
    "err": ""
   },
   {
@@ -141,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2613,
+   "postings": 2612,
    "err": ""
   },
   {
@@ -176,7 +176,7 @@
    "company": "DRW",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 150,
+   "postings": 149,
    "err": ""
   },
   {
@@ -197,7 +197,7 @@
    "company": "Figma",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 137,
+   "postings": 138,
    "err": ""
   },
   {
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -568,7 +568,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 739,
+   "postings": 740,
    "err": ""
   },
   {
@@ -659,7 +659,7 @@
    "company": "Virtu",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 45,
+   "postings": 43,
    "err": ""
   },
   {
