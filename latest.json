@@ -1,53 +1,31 @@
 {
- "run_utc": "2026-12-08T22:42:16Z",
- "elapsed_s": 305.4,
- "new_count": 2,
+ "run_utc": "2026-12-08T22:52:26Z",
+ "elapsed_s": 303.6,
+ "new_count": 0,
  "new": [
   {
-   "company": "Honeywell",
-   "title": "Cyber Security Intern \u2013 Identity & Access Management (IAM)",
-   "location": "Phoenix, AZ, United States",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158455",
-   "posted_utc": "2026-12-08T12:00Z",
-   "posted_hours_ago": 10.7,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-08T22:42Z",
-   "terms": [],
-   "source": [
-    "direct:oracle"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "Brown & Brown Insurance",
-   "title": "Summer Intern",
-   "location": "Denver, CO, USA",
+   "company": "Scout AI",
+   "title": "Embedded Software Engineer Intern (Summer 2027)",
+   "location": "Sunnyvale, CA",
    "tier": "unrated",
    "group": "3",
    "crucial": false,
    "group_label": "Group 3 (smaller company)",
    "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-bbinsurance-careers-R26_0000004252?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-08T22:42Z",
+   "url": "https://jobs.ashbyhq.com/scout-ai/58cb9e6d-c026-4318-8f0f-4f34ca159292",
+   "posted_utc": "2026-12-08T22:49Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-08T22:52Z",
    "terms": [],
    "source": [
-    "zapply"
+    "direct:ashby"
    ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
+   "eligibility": "citizen_or_clearance",
+   "eligibility_note": "t defense of the United States and its allies - May be expected to obtain and hold a U.S. Top Secret security clearance NICE TO HAVE - Experience with embedded Linux - Experience with microc",
    "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": false,
+   "skip_reason": "posting requires U.S. citizenship or a clearance"
   }
  ],
  "sources": {
@@ -98,12 +76,12 @@
   },
   "direct:greenhouse": {
    "ok": 502,
-   "items": 40272,
+   "items": 40267,
    "errors": 17
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 16996,
+   "items": 16998,
    "errors": 15
   },
   "direct:apple": {
@@ -117,9 +95,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 12,
-   "items": 615,
-   "errors": 93
+   "ok": 13,
+   "items": 748,
+   "errors": 99
   },
   "direct:google": {
    "ok": 1,
@@ -138,7 +116,7 @@
   },
   "direct:lever": {
    "ok": 140,
-   "items": 7230,
+   "items": 7232,
    "errors": 2
   },
   "direct:workable": {
@@ -163,12 +141,12 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4403,
+   "items": 4404,
    "errors": 0
   },
   "direct:avature": {
    "ok": 4,
-   "items": 77,
+   "items": 76,
    "errors": 0
   },
   "direct:oracle": {
@@ -208,32 +186,32 @@
   }
  },
  "blocked_families": [],
- "errors": 139,
+ "errors": 145,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 968,
+ "skipped_out_of_time": 961,
  "family_seconds": {
-  "workday": 1715,
-  "lever": 163,
-  "oracle": 119,
-  "successfactors": 55,
-  "ashby": 54,
-  "greenhouse": 54,
-  "eightfold": 47,
-  "icims": 39,
-  "jibe": 33,
-  "smartrecruiters": 23,
-  "avature": 14,
-  "bamboohr": 13,
-  "rippling": 12,
-  "workable": 10,
-  "tiktok": 7,
-  "google": 4,
-  "talentbrew": 3,
+  "workday": 1711,
+  "oracle": 133,
+  "lever": 108,
+  "greenhouse": 67,
+  "successfactors": 60,
+  "ashby": 50,
+  "eightfold": 46,
+  "icims": 40,
+  "jibe": 40,
+  "smartrecruiters": 25,
+  "bamboohr": 19,
+  "avature": 15,
+  "rippling": 13,
+  "workable": 12,
+  "tiktok": 6,
+  "google": 3,
   "deshaw": 2,
   "ibm": 2,
-  "recruitee": 1,
   "amazon": 1,
+  "talentbrew": 1,
+  "recruitee": 1,
   "apple": 1
  }
 }
