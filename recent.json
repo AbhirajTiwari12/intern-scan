@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-08T12:54:58Z",
+ "generated_utc": "2026-12-08T13:05:09Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-08T12:49:53Z",
-  "elapsed_s": 304.6,
+  "run_utc": "2026-12-08T13:00:03Z",
+  "elapsed_s": 305.6,
   "new_count": 0,
-  "errors": 127,
+  "errors": 141,
   "blocked_families": [],
-  "skipped_out_of_time": 978,
-  "direct_boards_ok": 1763,
-  "direct_boards_errors": 127,
+  "skipped_out_of_time": 968,
+  "direct_boards_ok": 1759,
+  "direct_boards_errors": 141,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -21,6 +21,7 @@
    "Google DeepMind",
    "Groq",
    "NVIDIA",
+   "Netflix",
    "xAI"
   ]
  },
@@ -78,7 +79,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 833,
+   "postings": 832,
    "err": ""
   },
   {
@@ -497,9 +498,9 @@
   {
    "company": "Netflix",
    "ats": "eightfold",
-   "ok": true,
+   "ok": false,
    "postings": 10,
-   "err": ""
+   "err": "{\"ats\": \"eightfold\", \"host\": \"explore.jobs.netflix.net\", \"slug\": \"netflix\"}: HTTPError HTTP Error 429: TOO MANY REQUESTS"
   },
   {
    "company": "Notion",
@@ -694,7 +695,7 @@
    "company": "Qualcomm",
    "ats": "eightfold",
    "ok": true,
-   "postings": 60,
+   "postings": 61,
    "err": ""
   },
   {
