@@ -1,8 +1,33 @@
 {
- "run_utc": "2026-12-08T17:46:27Z",
- "elapsed_s": 303.0,
+ "run_utc": "2026-12-08T17:56:40Z",
+ "elapsed_s": 305.7,
  "new_count": 0,
- "new": [],
+ "new": [
+  {
+   "company": "HRL Laboratories",
+   "title": "GNC Embedded Software engineer Co-Op/Intern",
+   "location": "Malibu, CA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.lever.co/dodmg/c83a4640-9804-4c03-9964-f148665318c4",
+   "posted_utc": "2026-12-08T17:49Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-08T17:56Z",
+   "terms": [],
+   "source": [
+    "direct:lever"
+   ],
+   "eligibility": "citizen_or_clearance",
+   "eligibility_note": "Co-Op University \u2022 US Citizenship with the ability to obtain and maintain a US Government Security Clearance Compensation and Benefits: Pay Range: $43 - $48 per hour Our salary ranges are determined",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "skip_reason": "posting requires U.S. citizenship or a clearance"
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -16,7 +41,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 330,
+   "items": 331,
    "errors": 0
   },
   "applyguy": {
@@ -51,12 +76,12 @@
   },
   "direct:greenhouse": {
    "ok": 502,
-   "items": 40218,
+   "items": 40214,
    "errors": 17
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 17000,
+   "items": 16994,
    "errors": 15
   },
   "direct:apple": {
@@ -70,9 +95,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 30,
-   "items": 1759,
-   "errors": 65
+   "ok": 10,
+   "items": 597,
+   "errors": 102
   },
   "direct:google": {
    "ok": 1,
@@ -86,12 +111,12 @@
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1715,
+   "items": 1717,
    "errors": 0
   },
   "direct:lever": {
    "ok": 140,
-   "items": 7220,
+   "items": 7221,
    "errors": 2
   },
   "direct:workable": {
@@ -101,12 +126,12 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 471,
+   "items": 469,
    "errors": 0
   },
   "direct:rippling": {
    "ok": 62,
-   "items": 2028,
+   "items": 2023,
    "errors": 3
   },
   "direct:amazon": {
@@ -121,7 +146,7 @@
   },
   "direct:avature": {
    "ok": 4,
-   "items": 77,
+   "items": 76,
    "errors": 0
   },
   "direct:oracle": {
@@ -140,9 +165,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1135,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +186,32 @@
   }
  },
  "blocked_families": [],
- "errors": 110,
+ "errors": 148,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 978,
+ "skipped_out_of_time": 961,
  "family_seconds": {
-  "workday": 1803,
-  "lever": 186,
-  "oracle": 144,
-  "greenhouse": 73,
-  "ashby": 53,
-  "successfactors": 48,
-  "jibe": 44,
-  "icims": 42,
+  "workday": 1709,
+  "oracle": 145,
+  "lever": 123,
+  "icims": 76,
+  "successfactors": 73,
+  "ashby": 71,
+  "greenhouse": 61,
+  "jibe": 54,
+  "eightfold": 29,
   "smartrecruiters": 28,
-  "eightfold": 26,
-  "bamboohr": 22,
-  "avature": 17,
-  "rippling": 14,
-  "workable": 12,
+  "bamboohr": 24,
+  "avature": 18,
+  "workable": 13,
+  "rippling": 9,
   "tiktok": 7,
-  "google": 3,
-  "ibm": 2,
+  "google": 4,
   "deshaw": 2,
   "amazon": 1,
-  "talentbrew": 1,
   "recruitee": 1,
-  "apple": 1
+  "talentbrew": 1,
+  "ibm": 1,
+  "apple": 0
  }
 }

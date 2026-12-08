@@ -1,24 +1,26 @@
 {
- "generated_utc": "2026-12-08T17:51:31Z",
+ "generated_utc": "2026-12-08T18:01:46Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-08T17:46:27Z",
-  "elapsed_s": 303.0,
+  "run_utc": "2026-12-08T17:56:40Z",
+  "elapsed_s": 305.7,
   "new_count": 0,
-  "errors": 110,
+  "errors": 148,
   "blocked_families": [],
-  "skipped_out_of_time": 978,
-  "direct_boards_ok": 1780,
-  "direct_boards_errors": 110,
+  "skipped_out_of_time": 961,
+  "direct_boards_ok": 1759,
+  "direct_boards_errors": 148,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
    "Groq",
+   "NVIDIA",
    "xAI"
   ]
  },
@@ -27,7 +29,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 677,
+   "postings": 678,
    "err": ""
   },
   {
@@ -55,7 +57,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 886,
+   "postings": 881,
    "err": ""
   },
   {
@@ -96,9 +98,9 @@
   {
    "company": "NVIDIA",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 245,
-   "err": ""
+   "err": "myworkdayjobs.com\", \"site\": \"NVIDIAExternalCareerSite\", \"tenant\": \"nvidia\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Physical Intelligence",
@@ -111,7 +113,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3386,
+   "postings": 3387,
    "err": ""
   },
   {
@@ -244,7 +246,7 @@
    "company": "Ramp",
    "ats": "ashby",
    "ok": true,
-   "postings": 183,
+   "postings": 184,
    "err": ""
   },
   {
@@ -293,7 +295,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 191,
+   "postings": 190,
    "err": ""
   },
   {
@@ -335,15 +337,15 @@
    "company": "Aurora",
    "ats": "ashby",
    "ok": true,
-   "postings": 77,
+   "postings": 78,
    "err": ""
   },
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 77,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -377,7 +379,7 @@
    "company": "Decagon",
    "ats": "ashby",
    "ok": true,
-   "postings": 90,
+   "postings": 91,
    "err": ""
   },
   {
@@ -566,7 +568,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 740,
+   "postings": 736,
    "err": ""
   },
   {
@@ -587,7 +589,7 @@
    "company": "Scale AI",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 159,
+   "postings": 160,
    "err": ""
   },
   {
@@ -629,7 +631,7 @@
    "company": "Tower Research",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 90,
+   "postings": 92,
    "err": ""
   },
   {
@@ -664,14 +666,14 @@
    "company": "Zipline",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 293,
+   "postings": 295,
    "err": ""
   },
   {
    "company": "Zoox",
    "ats": "lever",
    "ok": true,
-   "postings": 248,
+   "postings": 247,
    "err": ""
   },
   {
