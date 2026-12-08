@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-08T19:13:14Z",
+ "generated_utc": "2026-12-08T19:23:28Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-08T19:08:10Z",
-  "elapsed_s": 304.2,
+  "run_utc": "2026-12-08T19:18:22Z",
+  "elapsed_s": 305.9,
   "new_count": 2,
-  "errors": 147,
+  "errors": 153,
   "blocked_families": [],
-  "skipped_out_of_time": 963,
-  "direct_boards_ok": 1758,
-  "direct_boards_errors": 147,
+  "skipped_out_of_time": 956,
+  "direct_boards_ok": 1759,
+  "direct_boards_errors": 153,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -29,7 +29,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 675,
+   "postings": 677,
    "err": ""
   },
   {
@@ -78,7 +78,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 824,
+   "postings": 822,
    "err": ""
   },
   {
@@ -113,14 +113,14 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3388,
+   "postings": 3389,
    "err": ""
   },
   {
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 736,
+   "postings": 735,
    "err": ""
   },
   {
@@ -281,7 +281,7 @@
    "company": "1X",
    "ats": "ashby",
    "ok": true,
-   "postings": 121,
+   "postings": 122,
    "err": ""
   },
   {
@@ -428,7 +428,7 @@
    "company": "Harvey",
    "ats": "ashby",
    "ok": true,
-   "postings": 355,
+   "postings": 354,
    "err": ""
   },
   {
@@ -739,8 +739,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 385,
+ "count": 387,
  "items": [
+  {
+   "company": "Samsung",
+   "title": "2027 Summer Intern, Computational Designer",
+   "location": "201 Spear Street, San Francisco, CA, USA",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8975329002",
+   "posted_utc": "2026-12-08T19:16Z",
+   "posted_hours_ago": 0.0,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-08T19:18Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-08T19:23Z",
+   "due_hour_utc": "2026-12-08T20:00Z",
+   "due_half_hour_utc": "2026-12-08T19:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-08T19:30Z"
+  },
+  {
+   "company": "Samsung",
+   "title": "2027 Summer Intern, Computational Designer, 3D Specialist",
+   "location": "201 Spear Street, San Francisco, CA, USA",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8963051002",
+   "posted_utc": "2026-12-08T19:17Z",
+   "posted_hours_ago": 0.0,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-08T19:18Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-08T19:23Z",
+   "due_hour_utc": "2026-12-08T20:00Z",
+   "due_half_hour_utc": "2026-12-08T19:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-08T19:30Z"
+  },
   {
    "company": "Keysight",
    "title": "Radar Test Innovation Intern",
