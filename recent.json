@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-08T16:50:07Z",
+ "generated_utc": "2026-12-08T17:00:20Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-08T16:45:01Z",
-  "elapsed_s": 306.0,
-  "new_count": 2,
-  "errors": 129,
+  "run_utc": "2026-12-08T16:55:15Z",
+  "elapsed_s": 304.5,
+  "new_count": 3,
+  "errors": 125,
   "blocked_families": [],
-  "skipped_out_of_time": 972,
-  "direct_boards_ok": 1767,
-  "direct_boards_errors": 129,
+  "skipped_out_of_time": 975,
+  "direct_boards_ok": 1768,
+  "direct_boards_errors": 125,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -78,7 +78,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 826,
+   "postings": 825,
    "err": ""
   },
   {
@@ -113,14 +113,14 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3380,
+   "postings": 3381,
    "err": ""
   },
   {
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 740,
+   "postings": 739,
    "err": ""
   },
   {
@@ -246,7 +246,7 @@
    "company": "Ramp",
    "ats": "ashby",
    "ok": true,
-   "postings": 182,
+   "postings": 183,
    "err": ""
   },
   {
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -526,7 +526,7 @@
    "company": "Palantir",
    "ats": "lever",
    "ok": true,
-   "postings": 304,
+   "postings": 305,
    "err": ""
   },
   {
@@ -568,7 +568,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 736,
+   "postings": 739,
    "err": ""
   },
   {
@@ -739,8 +739,98 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 346,
+ "count": 349,
  "items": [
+  {
+   "company": "ASML",
+   "title": "Internship- Business Process",
+   "location": "San Jose, CA, USA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": true,
+   "url": "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00358905?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-08T16:55Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-08T17:00Z",
+   "due_hour_utc": "2026-12-08T17:00Z",
+   "due_half_hour_utc": "2026-12-08T17:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-08T17:00Z"
+  },
+  {
+   "company": "Texas Instruments",
+   "title": "Product/Test Eng Intern",
+   "location": "Santa Clara, CA, United States",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25013575",
+   "posted_utc": "2026-12-08T12:00Z",
+   "posted_hours_ago": 4.9,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-08T16:55Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-08T17:00Z",
+   "due_hour_utc": "2026-12-08T17:00Z",
+   "due_half_hour_utc": "2026-12-08T17:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-08T17:00Z"
+  },
+  {
+   "company": "AECOM",
+   "title": "Science Intern \u2013 Hiring Event with AECOM \u2013 Coral Gables, FL",
+   "location": "Coral Gables, FL, us",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.smartrecruiters.com/AECOM2/744000166025939",
+   "posted_utc": "2026-12-08T16:52Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-08T16:55Z",
+   "terms": [],
+   "source": [
+    "direct:smartrecruiters"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-08T17:00Z",
+   "due_hour_utc": "2026-12-08T17:00Z",
+   "due_half_hour_utc": "2026-12-08T17:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-08T17:00Z"
+  },
   {
    "company": "Renesas",
    "title": "Intern, Process Engineer",
