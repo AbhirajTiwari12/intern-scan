@@ -1,55 +1,8 @@
 {
- "run_utc": "2026-12-08T22:21:57Z",
- "elapsed_s": 303.2,
- "new_count": 2,
- "new": [
-  {
-   "company": "Veolia Environnement SA",
-   "title": "Process Engineering Intern",
-   "location": "Minnetonka, MN",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/sr-VeoliaEnvironnementSA-744000166072299?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-08T22:21Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "Arconic",
-   "title": "Industrial Engineer- Former Intern",
-   "location": "Davenport, IA, United States",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://hdnn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/114436",
-   "posted_utc": "2026-12-08T12:00Z",
-   "posted_hours_ago": 10.4,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-08T22:21Z",
-   "terms": [],
-   "source": [
-    "direct:oracle"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-08T22:32:05Z",
+ "elapsed_s": 304.2,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -63,7 +16,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 330,
+   "items": 331,
    "errors": 0
   },
   "applyguy": {
@@ -98,12 +51,12 @@
   },
   "direct:greenhouse": {
    "ok": 502,
-   "items": 40274,
+   "items": 40275,
    "errors": 17
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 17002,
+   "items": 16994,
    "errors": 15
   },
   "direct:apple": {
@@ -117,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 33,
-   "items": 1736,
-   "errors": 66
+   "ok": 17,
+   "items": 944,
+   "errors": 84
   },
   "direct:google": {
    "ok": 1,
@@ -133,12 +86,12 @@
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1713,
+   "items": 1712,
    "errors": 0
   },
   "direct:lever": {
    "ok": 140,
-   "items": 7234,
+   "items": 7233,
    "errors": 2
   },
   "direct:workable": {
@@ -153,7 +106,7 @@
   },
   "direct:rippling": {
    "ok": 62,
-   "items": 2020,
+   "items": 2021,
    "errors": 3
   },
   "direct:amazon": {
@@ -163,7 +116,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4405,
+   "items": 4404,
    "errors": 0
   },
   "direct:avature": {
@@ -173,7 +126,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4365,
+   "items": 4364,
    "errors": 0
   },
   "direct:tiktok": {
@@ -208,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 112,
+ "errors": 130,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 974,
+ "skipped_out_of_time": 972,
  "family_seconds": {
-  "workday": 1697,
-  "oracle": 142,
-  "lever": 120,
-  "greenhouse": 72,
-  "successfactors": 64,
-  "ashby": 58,
-  "jibe": 43,
-  "icims": 42,
-  "eightfold": 31,
-  "smartrecruiters": 27,
-  "bamboohr": 23,
-  "avature": 17,
+  "workday": 1663,
+  "lever": 134,
+  "oracle": 131,
+  "eightfold": 56,
+  "greenhouse": 49,
+  "ashby": 45,
+  "successfactors": 44,
+  "icims": 30,
+  "jibe": 28,
+  "smartrecruiters": 23,
+  "bamboohr": 14,
+  "avature": 14,
   "rippling": 13,
-  "workable": 13,
-  "tiktok": 6,
-  "ibm": 3,
+  "workable": 9,
+  "tiktok": 4,
   "google": 3,
+  "talentbrew": 2,
+  "ibm": 2,
   "deshaw": 2,
-  "amazon": 1,
   "recruitee": 1,
-  "talentbrew": 1,
+  "amazon": 1,
   "apple": 1
  }
 }
