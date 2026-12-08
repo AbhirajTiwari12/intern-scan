@@ -1,82 +1,8 @@
 {
- "run_utc": "2026-12-08T21:00:22Z",
+ "run_utc": "2026-12-08T21:10:32Z",
  "elapsed_s": 305.7,
- "new_count": 3,
- "new": [
-  {
-   "company": "Innovative Defense Technologies",
-   "title": "AI Software Engineer Intern - JobID-0364",
-   "location": "Arlington, VA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://idtus.pinpointhq.com/jobs/630426",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-08T21:00Z",
-   "terms": [
-    "Not specified"
-   ],
-   "source": [
-    "applyguy"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": true
-  },
-  {
-   "company": "Innovative Defense Technologies",
-   "title": "Tactical Software Engineer Intern - JobID-0363",
-   "location": "Mount Laurel, NJ",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://idtus.pinpointhq.com/jobs/630417",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-08T21:00Z",
-   "terms": [
-    "Not specified"
-   ],
-   "source": [
-    "applyguy"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": true
-  },
-  {
-   "company": "RAVE Aerospace",
-   "title": "Intern - Mechanical Engineering",
-   "location": "Brea, California, United States",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://apply.workable.com/raveaerospace/j/782E373262/",
-   "posted_utc": "2026-12-08T00:00Z",
-   "posted_hours_ago": 21.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-08T21:00Z",
-   "terms": [],
-   "source": [
-    "direct:workable"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -124,13 +50,13 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 501,
-   "items": 36845,
-   "errors": 18
+   "ok": 502,
+   "items": 40244,
+   "errors": 17
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 17013,
+   "items": 17015,
    "errors": 15
   },
   "direct:apple": {
@@ -144,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 17,
-   "items": 1137,
-   "errors": 79
+   "ok": 16,
+   "items": 913,
+   "errors": 89
   },
   "direct:google": {
    "ok": 1,
@@ -154,19 +80,19 @@
    "errors": 0
   },
   "direct:icims": {
-   "ok": 166,
-   "items": 1125,
-   "errors": 3
+   "ok": 167,
+   "items": 1128,
+   "errors": 2
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1715,
+   "items": 1714,
    "errors": 0
   },
   "direct:lever": {
-   "ok": 140,
-   "items": 7225,
-   "errors": 2
+   "ok": 139,
+   "items": 7183,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 79,
@@ -174,13 +100,13 @@
    "errors": 5
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 469,
-   "errors": 0
+   "ok": 9,
+   "items": 414,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 62,
-   "items": 2024,
+   "items": 2025,
    "errors": 3
   },
   "direct:amazon": {
@@ -235,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 127,
+ "errors": 137,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 977,
+ "skipped_out_of_time": 968,
  "family_seconds": {
-  "workday": 1811,
-  "lever": 231,
-  "oracle": 155,
-  "icims": 93,
-  "greenhouse": 89,
-  "successfactors": 71,
-  "ashby": 63,
-  "jibe": 54,
-  "smartrecruiters": 32,
-  "bamboohr": 26,
-  "avature": 20,
-  "eightfold": 18,
-  "workable": 16,
-  "rippling": 12,
-  "tiktok": 7,
-  "google": 3,
-  "deshaw": 3,
+  "workday": 1707,
+  "lever": 303,
+  "oracle": 129,
+  "ashby": 58,
+  "eightfold": 57,
+  "greenhouse": 48,
+  "successfactors": 43,
+  "icims": 35,
+  "jibe": 33,
+  "smartrecruiters": 25,
+  "bamboohr": 16,
+  "avature": 14,
+  "rippling": 14,
+  "workable": 8,
+  "tiktok": 5,
+  "google": 4,
   "talentbrew": 2,
-  "amazon": 2,
-  "recruitee": 2,
-  "ibm": 1,
+  "deshaw": 2,
+  "ibm": 2,
+  "amazon": 1,
+  "recruitee": 1,
   "apple": 1
  }
 }
