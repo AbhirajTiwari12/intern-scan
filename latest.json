@@ -1,8 +1,79 @@
 {
- "run_utc": "2026-12-08T17:15:44Z",
- "elapsed_s": 305.6,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-08T17:26:06Z",
+ "elapsed_s": 303.5,
+ "new_count": 3,
+ "new": [
+  {
+   "company": "Boston Dynamics",
+   "title": "Mechanical Engineer Co-op, Atlas Hardware- Head",
+   "location": "Waltham",
+   "tier": "B+",
+   "group": "top",
+   "crucial": true,
+   "group_label": "Top tier (B+ or above)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-bostondynamics-boston-dynamics-R3489?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-08T17:26Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Intel",
+   "title": "Data Science and Analytics Graduate Intern New 2027",
+   "location": "US, Oregon, Hillsboro",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-intel-external-JR0287857?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-08T17:26Z",
+   "terms": [],
+   "source": [
+    "zapply",
+    "zapply-ml"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Thermo Fisher",
+   "title": "Sr. Co-op, Research & Development",
+   "location": "Hillsboro, Oregon, USA",
+   "tier": "C-",
+   "group": "2",
+   "crucial": false,
+   "group_label": "Group 2 (C- tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-thermofisher-thermofishercareers-R-01366614?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-08T17:26Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,12 +122,12 @@
   },
   "direct:greenhouse": {
    "ok": 502,
-   "items": 40223,
+   "items": 40218,
    "errors": 17
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 16972,
+   "items": 16987,
    "errors": 15
   },
   "direct:apple": {
@@ -70,9 +141,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 17,
-   "items": 916,
-   "errors": 101
+   "ok": 14,
+   "items": 741,
+   "errors": 89
   },
   "direct:google": {
    "ok": 1,
@@ -81,18 +152,18 @@
   },
   "direct:icims": {
    "ok": 167,
-   "items": 1130,
+   "items": 1129,
    "errors": 2
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1714,
+   "items": 1715,
    "errors": 0
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7150,
-   "errors": 3
+   "ok": 140,
+   "items": 7221,
+   "errors": 2
   },
   "direct:workable": {
    "ok": 79,
@@ -101,7 +172,7 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 471,
+   "items": 472,
    "errors": 0
   },
   "direct:rippling": {
@@ -116,7 +187,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4401,
+   "items": 4399,
    "errors": 0
   },
   "direct:avature": {
@@ -126,7 +197,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4365,
+   "items": 4364,
    "errors": 0
   },
   "direct:tiktok": {
@@ -161,32 +232,32 @@
   }
  },
  "blocked_families": [],
- "errors": 148,
+ "errors": 135,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 955,
+ "skipped_out_of_time": 970,
  "family_seconds": {
-  "workday": 1780,
-  "lever": 175,
-  "oracle": 141,
-  "successfactors": 72,
-  "icims": 66,
-  "ashby": 56,
-  "jibe": 56,
-  "greenhouse": 53,
-  "smartrecruiters": 30,
-  "eightfold": 27,
-  "bamboohr": 21,
-  "avature": 19,
-  "workable": 15,
-  "rippling": 10,
+  "workday": 1718,
+  "oracle": 140,
+  "lever": 98,
+  "successfactors": 71,
+  "icims": 65,
+  "jibe": 51,
+  "ashby": 46,
+  "greenhouse": 44,
+  "smartrecruiters": 28,
+  "eightfold": 17,
+  "avature": 17,
+  "bamboohr": 17,
+  "workable": 14,
+  "rippling": 9,
   "tiktok": 7,
-  "google": 4,
+  "google": 3,
   "talentbrew": 2,
-  "deshaw": 2,
-  "ibm": 1,
+  "ibm": 2,
+  "deshaw": 1,
   "recruitee": 1,
   "amazon": 1,
-  "apple": 1
+  "apple": 0
  }
 }
