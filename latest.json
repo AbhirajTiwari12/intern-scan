@@ -1,68 +1,45 @@
 {
- "run_utc": "2026-12-08T20:19:30Z",
- "elapsed_s": 304.2,
- "new_count": 3,
+ "run_utc": "2026-12-08T20:29:43Z",
+ "elapsed_s": 303.1,
+ "new_count": 2,
  "new": [
   {
-   "company": "The American Housing Corporation",
-   "title": "Software Engineering Intern",
-   "location": "Austin, TX",
-   "tier": "unrated",
-   "group": "3",
+   "company": "Lockheed Martin",
+   "title": "Post Grad Student - Technical - N5",
+   "location": "Englewood, CO, US",
+   "tier": "C",
+   "group": "1",
    "crucial": false,
-   "group_label": "Group 3 (smaller company)",
+   "group_label": "Group 1 (B to C tier)",
    "pursuing": false,
-   "url": "https://go.vansh.nyc/1Va?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-08T20:19Z",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478383599",
+   "posted_utc": "2026-12-08T20:18Z",
+   "posted_hours_ago": 0.2,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-08T20:29Z",
    "terms": [],
    "source": [
-    "vanshb03"
+    "direct:eightfold"
    ],
    "eligibility": "unknown",
    "eligibility_note": "",
-   "citizen_heavy_company": false,
+   "citizen_heavy_company": true,
    "dc_area": false
   },
   {
-   "company": "Navy Federal",
-   "title": "Manager Student Lending Products (Analytics & Member Experience)",
-   "location": "Vienna, VA, United States",
-   "tier": "G4",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/35024",
-   "posted_utc": "2026-12-08T12:00Z",
-   "posted_hours_ago": 8.3,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-08T20:19Z",
-   "terms": [],
-   "source": [
-    "direct:oracle"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": true
-  },
-  {
    "company": "Post Holdings",
-   "title": "Continous Improvement Engineer Intern",
+   "title": "Reliability Engineer Internship",
    "location": "Gaylord, Minnesota, United States",
    "tier": "unrated",
    "group": "4",
    "crucial": false,
    "group_label": "Group 4 (big non-tech company)",
    "pursuing": false,
-   "url": "https://michaelfoodshrjobs-postholdings.icims.com/jobs/38840/login",
-   "posted_utc": "2026-12-08T20:14Z",
-   "posted_hours_ago": 0.1,
+   "url": "https://michaelfoodshrjobs-postholdings.icims.com/jobs/38842/login",
+   "posted_utc": "2026-12-08T20:19Z",
+   "posted_hours_ago": 0.2,
    "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-08T20:19Z",
+   "first_seen_utc": "2026-12-08T20:29Z",
    "terms": [],
    "source": [
     "direct:jibe"
@@ -121,12 +98,12 @@
   },
   "direct:greenhouse": {
    "ok": 502,
-   "items": 40231,
+   "items": 40233,
    "errors": 17
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 17004,
+   "items": 17005,
    "errors": 15
   },
   "direct:apple": {
@@ -140,9 +117,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 12,
-   "items": 874,
-   "errors": 95
+   "ok": 17,
+   "items": 866,
+   "errors": 90
   },
   "direct:google": {
    "ok": 1,
@@ -151,7 +128,7 @@
   },
   "direct:icims": {
    "ok": 167,
-   "items": 1130,
+   "items": 1119,
    "errors": 2
   },
   "direct:jibe": {
@@ -161,7 +138,7 @@
   },
   "direct:lever": {
    "ok": 140,
-   "items": 7229,
+   "items": 7230,
    "errors": 2
   },
   "direct:workable": {
@@ -171,12 +148,12 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 470,
+   "items": 469,
    "errors": 0
   },
   "direct:rippling": {
    "ok": 62,
-   "items": 2026,
+   "items": 2025,
    "errors": 3
   },
   "direct:amazon": {
@@ -186,7 +163,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4400,
+   "items": 4399,
    "errors": 0
   },
   "direct:avature": {
@@ -201,7 +178,7 @@
   },
   "direct:tiktok": {
    "ok": 1,
-   "items": 308,
+   "items": 309,
    "errors": 0
   },
   "direct:talentbrew": {
@@ -231,32 +208,32 @@
   }
  },
  "blocked_families": [],
- "errors": 141,
+ "errors": 136,
  "baseline_sources": [],
  "baseline_boards": 0,
  "skipped_out_of_time": 966,
  "family_seconds": {
-  "workday": 1696,
-  "lever": 172,
-  "oracle": 128,
-  "successfactors": 45,
-  "eightfold": 40,
-  "greenhouse": 40,
-  "ashby": 39,
-  "icims": 32,
-  "jibe": 28,
-  "smartrecruiters": 22,
-  "bamboohr": 14,
-  "avature": 14,
+  "workday": 1655,
+  "oracle": 151,
+  "lever": 148,
+  "greenhouse": 68,
+  "successfactors": 62,
+  "ashby": 56,
+  "icims": 43,
+  "jibe": 38,
+  "eightfold": 32,
+  "smartrecruiters": 26,
+  "bamboohr": 19,
+  "avature": 18,
   "rippling": 13,
-  "workable": 7,
-  "tiktok": 4,
-  "google": 4,
+  "workable": 12,
+  "tiktok": 7,
+  "ibm": 3,
+  "google": 2,
   "deshaw": 2,
-  "ibm": 2,
-  "talentbrew": 2,
-  "recruitee": 1,
+  "talentbrew": 1,
   "amazon": 1,
-  "apple": 0
+  "recruitee": 1,
+  "apple": 1
  }
 }

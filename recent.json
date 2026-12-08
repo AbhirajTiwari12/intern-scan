@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-08T20:24:34Z",
+ "generated_utc": "2026-12-08T20:34:46Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-08T20:19:30Z",
-  "elapsed_s": 304.2,
-  "new_count": 3,
-  "errors": 141,
+  "run_utc": "2026-12-08T20:29:43Z",
+  "elapsed_s": 303.1,
+  "new_count": 2,
+  "errors": 136,
   "blocked_families": [],
   "skipped_out_of_time": 966,
-  "direct_boards_ok": 1761,
-  "direct_boards_errors": 141,
+  "direct_boards_ok": 1766,
+  "direct_boards_errors": 136,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -113,7 +113,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3394,
+   "postings": 3395,
    "err": ""
   },
   {
@@ -141,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2617,
+   "postings": 2614,
    "err": ""
   },
   {
@@ -428,7 +428,7 @@
    "company": "Harvey",
    "ats": "ashby",
    "ok": true,
-   "postings": 352,
+   "postings": 351,
    "err": ""
   },
   {
@@ -739,8 +739,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 397,
+ "count": 398,
  "items": [
+  {
+   "company": "Lockheed Martin",
+   "title": "Post Grad Student - Technical - N5",
+   "location": "Englewood, CO, US",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478383599",
+   "posted_utc": "2026-12-08T20:18Z",
+   "posted_hours_ago": 0.2,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-08T20:29Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-08T20:34Z",
+   "due_hour_utc": "2026-12-08T21:00Z",
+   "due_half_hour_utc": "2026-12-08T21:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-08T21:00Z"
+  },
+  {
+   "company": "Post Holdings",
+   "title": "Reliability Engineer Internship",
+   "location": "Gaylord, Minnesota, United States",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://michaelfoodshrjobs-postholdings.icims.com/jobs/38842/login",
+   "posted_utc": "2026-12-08T20:19Z",
+   "posted_hours_ago": 0.2,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-08T20:29Z",
+   "terms": [],
+   "source": [
+    "direct:jibe"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-08T20:34Z",
+   "due_hour_utc": "2026-12-08T21:00Z",
+   "due_half_hour_utc": "2026-12-08T21:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-08T21:00Z"
+  },
   {
    "company": "The American Housing Corporation",
    "title": "Software Engineering Intern",
@@ -12770,36 +12830,6 @@
    "due_half_hour_utc": "2026-12-05T21:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-05T22:00Z"
-  },
-  {
-   "company": "Dairyland Power Cooperative",
-   "title": "Intern - Reliability Engineering - On-Site - La Crosse - WI",
-   "location": "La Crosse, WI",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://dairynet.wd1.myworkdayjobs.com/en-US/dpccareers/job/La-Crosse-Wisconsin/Intern--Reliability-Engineering--On-Site---La-Crosse--WI-_JR101127",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-05T20:20Z",
-   "terms": [],
-   "source": [
-    "speedyapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-05T20:25Z",
-   "due_hour_utc": "2026-12-05T21:00Z",
-   "due_half_hour_utc": "2026-12-05T20:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-05T21:00Z"
   }
  ],
  "backfill_count": 41,
