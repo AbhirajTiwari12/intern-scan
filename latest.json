@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-08T08:45:14Z",
- "elapsed_s": 303.5,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-08T08:55:21Z",
+ "elapsed_s": 302.9,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "TikTok",
+   "title": "Category Management Project Intern (TikTok Shop - Personal Care & Life) - 2026 Start (BS/MS)",
+   "location": "Los Angeles, California, United States of America",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://lifeattiktok.com/search/7662167185435265333",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-08T08:55Z",
+   "terms": [],
+   "source": [
+    "direct:tiktok"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,12 +75,12 @@
   },
   "direct:greenhouse": {
    "ok": 502,
-   "items": 40270,
+   "items": 40269,
    "errors": 17
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 16990,
+   "items": 16991,
    "errors": 15
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 14,
-   "items": 758,
-   "errors": 100
+   "ok": 18,
+   "items": 831,
+   "errors": 90
   },
   "direct:google": {
    "ok": 1,
@@ -101,7 +125,7 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 469,
+   "items": 470,
    "errors": 0
   },
   "direct:rippling": {
@@ -126,7 +150,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4362,
+   "items": 4262,
    "errors": 0
   },
   "direct:tiktok": {
@@ -146,7 +170,7 @@
   },
   "direct:ibm": {
    "ok": 1,
-   "items": 196,
+   "items": 198,
    "errors": 0
   },
   "direct:bamboohr": {
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 145,
+ "errors": 135,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 959,
+ "skipped_out_of_time": 965,
  "family_seconds": {
-  "workday": 1802,
-  "oracle": 130,
-  "icims": 61,
-  "successfactors": 61,
-  "lever": 57,
-  "ashby": 57,
-  "greenhouse": 46,
-  "jibe": 46,
-  "smartrecruiters": 30,
-  "bamboohr": 22,
-  "avature": 17,
-  "eightfold": 15,
-  "workable": 13,
-  "rippling": 8,
+  "workday": 1757,
+  "lever": 130,
+  "oracle": 124,
+  "greenhouse": 45,
+  "ashby": 34,
+  "icims": 32,
+  "eightfold": 30,
+  "jibe": 28,
+  "successfactors": 27,
+  "smartrecruiters": 22,
+  "bamboohr": 15,
+  "avature": 14,
+  "rippling": 13,
+  "workable": 7,
   "tiktok": 6,
-  "google": 3,
-  "ibm": 2,
-  "deshaw": 2,
-  "talentbrew": 1,
+  "google": 2,
+  "talentbrew": 2,
+  "deshaw": 1,
+  "ibm": 1,
   "recruitee": 1,
-  "amazon": 1,
-  "apple": 1
+  "apple": 1,
+  "amazon": 1
  }
 }
