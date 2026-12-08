@@ -1,8 +1,57 @@
 {
- "run_utc": "2026-12-08T21:10:32Z",
- "elapsed_s": 305.7,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-08T21:20:45Z",
+ "elapsed_s": 303.5,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "Smartsheet Job Ads",
+   "title": "Software Engineering Internship, Knowledge Graph Team",
+   "location": "Bellevue, WA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8464329",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-08T21:20Z",
+   "terms": [
+    "Not specified"
+   ],
+   "source": [
+    "applyguy"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Veolia",
+   "title": "Engineering Intern",
+   "location": "West Orange, TX, us",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000166066373",
+   "posted_utc": "2026-12-08T21:18Z",
+   "posted_hours_ago": 0.0,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-08T21:20Z",
+   "terms": [],
+   "source": [
+    "direct:smartrecruiters"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -21,7 +70,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 359,
+   "items": 357,
    "errors": 0
   },
   "swejoblists": {
@@ -36,7 +85,7 @@
   },
   "vanshb03": {
    "ok": 1,
-   "items": 2189,
+   "items": 2190,
    "errors": 0
   },
   "speedyapply": {
@@ -51,12 +100,12 @@
   },
   "direct:greenhouse": {
    "ok": 502,
-   "items": 40244,
+   "items": 40255,
    "errors": 17
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 17015,
+   "items": 17012,
    "errors": 15
   },
   "direct:apple": {
@@ -70,8 +119,8 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 16,
-   "items": 913,
+   "ok": 21,
+   "items": 1200,
    "errors": 89
   },
   "direct:google": {
@@ -86,13 +135,13 @@
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1714,
+   "items": 1715,
    "errors": 0
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7183,
-   "errors": 3
+   "ok": 137,
+   "items": 6701,
+   "errors": 5
   },
   "direct:workable": {
    "ok": 79,
@@ -100,13 +149,13 @@
    "errors": 5
   },
   "direct:eightfold": {
-   "ok": 9,
-   "items": 414,
-   "errors": 1
+   "ok": 10,
+   "items": 470,
+   "errors": 0
   },
   "direct:rippling": {
    "ok": 62,
-   "items": 2025,
+   "items": 2024,
    "errors": 3
   },
   "direct:amazon": {
@@ -161,32 +210,32 @@
   }
  },
  "blocked_families": [],
- "errors": 137,
+ "errors": 138,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 968,
+ "skipped_out_of_time": 963,
  "family_seconds": {
-  "workday": 1707,
-  "lever": 303,
-  "oracle": 129,
-  "ashby": 58,
-  "eightfold": 57,
-  "greenhouse": 48,
-  "successfactors": 43,
-  "icims": 35,
-  "jibe": 33,
-  "smartrecruiters": 25,
-  "bamboohr": 16,
-  "avature": 14,
-  "rippling": 14,
-  "workable": 8,
-  "tiktok": 5,
-  "google": 4,
+  "workday": 1773,
+  "lever": 301,
+  "oracle": 176,
+  "icims": 67,
+  "successfactors": 65,
+  "greenhouse": 54,
+  "ashby": 51,
+  "jibe": 49,
+  "eightfold": 44,
+  "smartrecruiters": 28,
+  "bamboohr": 25,
+  "avature": 18,
+  "workable": 14,
+  "rippling": 11,
+  "tiktok": 4,
+  "google": 2,
   "talentbrew": 2,
   "deshaw": 2,
-  "ibm": 2,
+  "recruitee": 2,
   "amazon": 1,
-  "recruitee": 1,
+  "ibm": 1,
   "apple": 1
  }
 }
