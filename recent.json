@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-08T11:43:41Z",
+ "generated_utc": "2026-12-08T11:53:52Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-08T11:38:38Z",
-  "elapsed_s": 303.4,
-  "new_count": 0,
-  "errors": 137,
+  "run_utc": "2026-12-08T11:48:46Z",
+  "elapsed_s": 305.9,
+  "new_count": 1,
+  "errors": 122,
   "blocked_families": [],
-  "skipped_out_of_time": 961,
-  "direct_boards_ok": 1770,
-  "direct_boards_errors": 137,
+  "skipped_out_of_time": 970,
+  "direct_boards_ok": 1776,
+  "direct_boards_errors": 122,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -56,7 +56,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 886,
+   "postings": 885,
    "err": ""
   },
   {
@@ -738,8 +738,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 319,
+ "count": 320,
  "items": [
+  {
+   "company": "Rockwell Automation",
+   "title": "Engineering Intern",
+   "location": "4 Locations",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Pune-India/Engineering-Intern_R26-9241",
+   "posted_utc": "2026-12-08T05:48Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-08T11:48Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-08T11:53Z",
+   "due_hour_utc": "2026-12-08T12:00Z",
+   "due_half_hour_utc": "2026-12-08T12:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-08T12:00Z"
+  },
   {
    "company": "ZF",
    "title": "Software Developer Intern",
