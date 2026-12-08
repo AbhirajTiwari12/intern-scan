@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-08T16:19:27Z",
+ "generated_utc": "2026-12-08T16:29:38Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-08T16:14:21Z",
-  "elapsed_s": 305.9,
+  "run_utc": "2026-12-08T16:24:34Z",
+  "elapsed_s": 303.4,
   "new_count": 2,
-  "errors": 121,
+  "errors": 204,
   "blocked_families": [],
-  "skipped_out_of_time": 987,
-  "direct_boards_ok": 1760,
-  "direct_boards_errors": 121,
+  "skipped_out_of_time": 969,
+  "direct_boards_ok": 1695,
+  "direct_boards_errors": 204,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -29,7 +29,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 679,
+   "postings": 680,
    "err": ""
   },
   {
@@ -113,14 +113,14 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3382,
+   "postings": 3381,
    "err": ""
   },
   {
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 738,
+   "postings": 740,
    "err": ""
   },
   {
@@ -141,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2610,
+   "postings": 2613,
    "err": ""
   },
   {
@@ -739,8 +739,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 338,
+ "count": 340,
  "items": [
+  {
+   "company": "Boston Scientific",
+   "title": "Software Engineer Intern",
+   "location": "Arden Hills, MN, US",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://bostonscientific.eightfold.ai/careers/job/563602813542891",
+   "posted_utc": "2026-12-08T16:21Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-08T16:24Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-08T16:29Z",
+   "due_hour_utc": "2026-12-08T17:00Z",
+   "due_half_hour_utc": "2026-12-08T16:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-08T17:00Z"
+  },
+  {
+   "company": "Baxter International",
+   "title": "Intern, Pharma R&D",
+   "location": "Round Lake, Illinois",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-baxter-baxter-JR-214460?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-08T16:24Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-08T16:29Z",
+   "due_hour_utc": "2026-12-08T17:00Z",
+   "due_half_hour_utc": "2026-12-08T16:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-08T17:00Z"
+  },
   {
    "company": "Intuitive Surgical",
    "title": "Manufacturing Engineering Intern",
