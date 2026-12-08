@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-08T20:04:10Z",
+ "generated_utc": "2026-12-08T20:14:26Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-08T19:59:07Z",
-  "elapsed_s": 303.3,
+  "run_utc": "2026-12-08T20:09:20Z",
+  "elapsed_s": 305.9,
   "new_count": 1,
-  "errors": 143,
+  "errors": 129,
   "blocked_families": [],
-  "skipped_out_of_time": 967,
-  "direct_boards_ok": 1758,
-  "direct_boards_errors": 143,
+  "skipped_out_of_time": 975,
+  "direct_boards_ok": 1764,
+  "direct_boards_errors": 129,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -141,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2618,
+   "postings": 2617,
    "err": ""
   },
   {
@@ -274,7 +274,7 @@
    "company": "Waymo",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 331,
+   "postings": 332,
    "err": ""
   },
   {
@@ -288,7 +288,7 @@
    "company": "Agility Robotics",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 64,
+   "postings": 61,
    "err": ""
   },
   {
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -739,8 +739,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 394,
+ "count": 395,
  "items": [
+  {
+   "company": "Waymo",
+   "title": "2027 Summer Intern, BS/MS, Machine Learning Engineer",
+   "location": "Mountain View, California",
+   "tier": "A-",
+   "group": "top",
+   "crucial": true,
+   "group_label": "Top tier (B+ or above)",
+   "pursuing": false,
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8464008",
+   "posted_utc": "2026-12-08T20:02Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-08T20:09Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "top",
+   "published_utc": "2026-12-08T20:14Z",
+   "due_hour_utc": "2026-12-08T21:00Z",
+   "due_half_hour_utc": "2026-12-08T20:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-08T20:30Z"
+  },
   {
    "company": "ASML",
    "title": "Internship - Technical Author/Knowledge Management",
