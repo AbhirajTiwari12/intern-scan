@@ -1,9 +1,39 @@
 {
- "generated_utc": "2026-12-08T18:32:22Z",
+ "generated_utc": "2026-12-08T18:42:36Z",
  "window_hours": 72,
  "rule": "Alert every row whose published_utc is after the last alert you sent (or, with no memory, in the 60 minutes before this run). published_utc is set once per posting, so a row never changes or comes back.",
  "count": 106,
  "items": [
+  {
+   "company": "Applied Materials",
+   "title": "2027 Summer Facilities Manager Intern - Bachelors (Gloucester, MA)",
+   "location": "Gloucester,MA",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-amat-external-R2633632?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-08T18:37Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-08T18:42Z",
+   "due_hour_utc": "2026-12-08T19:00Z",
+   "due_half_hour_utc": "2026-12-08T19:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-08T19:00Z"
+  },
   {
    "company": "NVIDIA",
    "title": "Research Intern, MONAI-Physio \u2014 Summer 2027",
@@ -3176,36 +3206,6 @@
    "due_half_hour_utc": "2026-12-05T22:00Z",
    "fast": true,
    "send_slot_utc": "2026-12-05T22:00Z"
-  },
-  {
-   "company": "GE",
-   "title": "Operations Management Leadership Program - Internship",
-   "location": "Waukesha",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-gehc-gehc-externalsite-R4046211?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-05T18:28Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-05T18:33Z",
-   "due_hour_utc": "2026-12-05T19:00Z",
-   "due_half_hour_utc": "2026-12-05T19:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-05T19:00Z"
   }
  ]
 }

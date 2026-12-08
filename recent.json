@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-08T18:32:22Z",
+ "generated_utc": "2026-12-08T18:42:36Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-08T18:27:16Z",
-  "elapsed_s": 305.6,
-  "new_count": 0,
-  "errors": 132,
+  "run_utc": "2026-12-08T18:37:31Z",
+  "elapsed_s": 304.5,
+  "new_count": 4,
+  "errors": 161,
   "blocked_families": [],
-  "skipped_out_of_time": 972,
-  "direct_boards_ok": 1764,
-  "direct_boards_errors": 132,
+  "skipped_out_of_time": 955,
+  "direct_boards_ok": 1752,
+  "direct_boards_errors": 161,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -141,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2614,
+   "postings": 2616,
    "err": ""
   },
   {
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -337,7 +337,7 @@
    "company": "Aurora",
    "ats": "ashby",
    "ok": true,
-   "postings": 78,
+   "postings": 79,
    "err": ""
   },
   {
@@ -351,7 +351,7 @@
    "company": "Brex",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 263,
+   "postings": 261,
    "err": ""
   },
   {
@@ -603,7 +603,7 @@
    "company": "Skydio",
    "ats": "ashby",
    "ok": true,
-   "postings": 184,
+   "postings": 183,
    "err": ""
   },
   {
@@ -652,7 +652,7 @@
    "company": "Vercel",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 83,
+   "postings": 84,
    "err": ""
   },
   {
@@ -673,7 +673,7 @@
    "company": "Zoox",
    "ats": "lever",
    "ok": true,
-   "postings": 248,
+   "postings": 247,
    "err": ""
   },
   {
@@ -739,8 +739,128 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 362,
+ "count": 365,
  "items": [
+  {
+   "company": "Applied Materials",
+   "title": "2027 Summer Facilities Manager Intern - Bachelors (Gloucester, MA)",
+   "location": "Gloucester,MA",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-amat-external-R2633632?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-08T18:37Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-08T18:42Z",
+   "due_hour_utc": "2026-12-08T19:00Z",
+   "due_half_hour_utc": "2026-12-08T19:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-08T19:00Z"
+  },
+  {
+   "company": "Lucid",
+   "title": "Intern, AI Strategy and Value Realization, Summer 2027",
+   "location": "Newark, CA",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://lucidmotors.com/careers/search/5290807007?gh_jid=5290807007",
+   "posted_utc": "2026-12-08T18:35Z",
+   "posted_hours_ago": 0.0,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-08T18:37Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-08T18:42Z",
+   "due_hour_utc": "2026-12-08T19:00Z",
+   "due_half_hour_utc": "2026-12-08T19:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-08T19:00Z"
+  },
+  {
+   "company": "Lucid",
+   "title": "Intern, AI Strategy and Governance, Summer 2027",
+   "location": "Newark, CA",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://lucidmotors.com/careers/search/5290803007?gh_jid=5290803007",
+   "posted_utc": "2026-12-08T18:36Z",
+   "posted_hours_ago": 0.0,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-08T18:37Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-08T18:42Z",
+   "due_hour_utc": "2026-12-08T19:00Z",
+   "due_half_hour_utc": "2026-12-08T19:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-08T19:00Z"
+  },
+  {
+   "company": "Becton Dickinson",
+   "title": "Electrical Mechanical Technician Intern",
+   "location": "USA NE - Broken Bow",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-bdx-external-career-site-usa-R-562242?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-08T18:37Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-08T18:42Z",
+   "due_hour_utc": "2026-12-08T19:00Z",
+   "due_half_hour_utc": "2026-12-08T19:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-08T19:00Z"
+  },
   {
    "company": "NVIDIA",
    "title": "Research Intern, MONAI-Physio \u2014 Summer 2027",
@@ -11718,36 +11838,6 @@
    "due_half_hour_utc": "2026-12-05T20:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-05T21:00Z"
-  },
-  {
-   "company": "GE",
-   "title": "Operations Management Leadership Program - Internship",
-   "location": "Waukesha",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-gehc-gehc-externalsite-R4046211?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-05T18:28Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-05T18:33Z",
-   "due_hour_utc": "2026-12-05T19:00Z",
-   "due_half_hour_utc": "2026-12-05T19:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-05T19:00Z"
   }
  ],
  "backfill_count": 44,
