@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-08T20:55:10Z",
+ "generated_utc": "2026-12-08T21:05:28Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-08T20:50:06Z",
-  "elapsed_s": 303.2,
+  "run_utc": "2026-12-08T21:00:22Z",
+  "elapsed_s": 305.7,
   "new_count": 3,
-  "errors": 110,
+  "errors": 127,
   "blocked_families": [],
-  "skipped_out_of_time": 989,
-  "direct_boards_ok": 1769,
-  "direct_boards_errors": 110,
+  "skipped_out_of_time": 977,
+  "direct_boards_ok": 1764,
+  "direct_boards_errors": 127,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -21,6 +21,7 @@
    "Google DeepMind",
    "Groq",
    "NVIDIA",
+   "SpaceX",
    "xAI"
   ]
  },
@@ -112,9 +113,9 @@
   {
    "company": "SpaceX",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 3396,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"spacex\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Stripe",
@@ -141,7 +142,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2614,
+   "postings": 2610,
    "err": ""
   },
   {
@@ -162,7 +163,7 @@
    "company": "Cognition",
    "ats": "ashby",
    "ok": true,
-   "postings": 127,
+   "postings": 131,
    "err": ""
   },
   {
@@ -324,7 +325,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -372,14 +373,14 @@
    "company": "Commonwealth Fusion",
    "ats": "lever",
    "ok": true,
-   "postings": 138,
+   "postings": 137,
    "err": ""
   },
   {
    "company": "Decagon",
    "ats": "ashby",
    "ok": true,
-   "postings": 90,
+   "postings": 91,
    "err": ""
   },
   {
@@ -568,7 +569,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 736,
+   "postings": 735,
    "err": ""
   },
   {
@@ -652,7 +653,7 @@
    "company": "Vercel",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 83,
+   "postings": 82,
    "err": ""
   },
   {
@@ -701,7 +702,7 @@
    "company": "Reliable Robotics",
    "ats": "ashby",
    "ok": true,
-   "postings": 72,
+   "postings": 73,
    "err": ""
   },
   {
@@ -739,8 +740,102 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 402,
+ "count": 405,
  "items": [
+  {
+   "company": "Innovative Defense Technologies",
+   "title": "AI Software Engineer Intern - JobID-0364",
+   "location": "Arlington, VA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://idtus.pinpointhq.com/jobs/630426",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-08T21:00Z",
+   "terms": [
+    "Not specified"
+   ],
+   "source": [
+    "applyguy"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": true,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-08T21:05Z",
+   "due_hour_utc": "2026-12-08T22:00Z",
+   "due_half_hour_utc": "2026-12-08T21:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-08T22:00Z"
+  },
+  {
+   "company": "Innovative Defense Technologies",
+   "title": "Tactical Software Engineer Intern - JobID-0363",
+   "location": "Mount Laurel, NJ",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://idtus.pinpointhq.com/jobs/630417",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-08T21:00Z",
+   "terms": [
+    "Not specified"
+   ],
+   "source": [
+    "applyguy"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": true,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-08T21:05Z",
+   "due_hour_utc": "2026-12-08T22:00Z",
+   "due_half_hour_utc": "2026-12-08T21:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-08T22:00Z"
+  },
+  {
+   "company": "RAVE Aerospace",
+   "title": "Intern - Mechanical Engineering",
+   "location": "Brea, California, United States",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://apply.workable.com/raveaerospace/j/782E373262/",
+   "posted_utc": "2026-12-08T00:00Z",
+   "posted_hours_ago": 21.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-08T21:00Z",
+   "terms": [],
+   "source": [
+    "direct:workable"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-08T21:05Z",
+   "due_hour_utc": "2026-12-08T22:00Z",
+   "due_half_hour_utc": "2026-12-08T21:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-08T22:00Z"
+  },
   {
    "company": "Synopsys",
    "title": "Summer 2027: R&D Software Engineering Intern, RedHawk-SC",
