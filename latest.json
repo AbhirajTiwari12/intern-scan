@@ -1,8 +1,55 @@
 {
- "run_utc": "2026-12-08T14:01:26Z",
- "elapsed_s": 304.7,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-08T14:11:40Z",
+ "elapsed_s": 305.7,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "Lockheed Martin",
+   "title": "IT Project Engineer- Intern",
+   "location": "Cape Canaveral, FL, US",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477972606",
+   "posted_utc": "2026-12-08T13:59Z",
+   "posted_hours_ago": 0.2,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-08T14:11Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false
+  },
+  {
+   "company": "Arconic",
+   "title": "Electrical Engineer- Former Intern",
+   "location": "Davenport, IA, United States",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://hdnn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/114435",
+   "posted_utc": "2026-12-08T12:00Z",
+   "posted_hours_ago": 2.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-08T14:11Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -36,7 +83,7 @@
   },
   "vanshb03": {
    "ok": 1,
-   "items": 2188,
+   "items": 2187,
    "errors": 0
   },
   "speedyapply": {
@@ -51,12 +98,12 @@
   },
   "direct:greenhouse": {
    "ok": 502,
-   "items": 40234,
+   "items": 40232,
    "errors": 17
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 16991,
+   "items": 16993,
    "errors": 15
   },
   "direct:apple": {
@@ -70,9 +117,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 23,
-   "items": 1167,
-   "errors": 81
+   "ok": 19,
+   "items": 1270,
+   "errors": 75
   },
   "direct:google": {
    "ok": 1,
@@ -86,13 +133,13 @@
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1721,
+   "items": 1723,
    "errors": 0
   },
   "direct:lever": {
-   "ok": 137,
-   "items": 6057,
-   "errors": 5
+   "ok": 138,
+   "items": 6972,
+   "errors": 4
   },
   "direct:workable": {
    "ok": 79,
@@ -126,7 +173,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4364,
+   "items": 4365,
    "errors": 0
   },
   "direct:tiktok": {
@@ -140,9 +187,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
-   "items": 1134,
-   "errors": 2
+   "ok": 59,
+   "items": 1135,
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,31 +208,31 @@
   }
  },
  "blocked_families": [],
- "errors": 130,
+ "errors": 122,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 969,
+ "skipped_out_of_time": 979,
  "family_seconds": {
-  "workday": 1808,
-  "lever": 332,
-  "oracle": 154,
+  "workday": 1698,
+  "lever": 308,
+  "oracle": 141,
+  "ashby": 75,
   "icims": 69,
   "successfactors": 68,
-  "greenhouse": 62,
-  "ashby": 57,
-  "jibe": 51,
-  "eightfold": 39,
-  "smartrecruiters": 31,
-  "bamboohr": 26,
-  "avature": 18,
+  "greenhouse": 60,
+  "jibe": 59,
+  "eightfold": 42,
+  "smartrecruiters": 30,
+  "bamboohr": 25,
+  "avature": 20,
   "workable": 14,
-  "rippling": 12,
+  "rippling": 11,
   "tiktok": 6,
-  "google": 3,
+  "google": 4,
   "deshaw": 2,
-  "recruitee": 2,
   "amazon": 2,
-  "ibm": 1,
+  "recruitee": 2,
+  "ibm": 2,
   "talentbrew": 1,
   "apple": 1
  }
