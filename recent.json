@@ -1,19 +1,20 @@
 {
- "generated_utc": "2026-12-08T15:58:58Z",
+ "generated_utc": "2026-12-08T16:09:18Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-08T15:53:55Z",
+  "run_utc": "2026-12-08T16:04:15Z",
   "elapsed_s": 303.4,
-  "new_count": 1,
-  "errors": 127,
+  "new_count": 5,
+  "errors": 172,
   "blocked_families": [],
-  "skipped_out_of_time": 975,
-  "direct_boards_ok": 1766,
-  "direct_boards_errors": 127,
+  "skipped_out_of_time": 964,
+  "direct_boards_ok": 1732,
+  "direct_boards_errors": 172,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
+   "Anduril",
    "Arm",
    "Boston Dynamics",
    "Cursor",
@@ -92,7 +93,7 @@
    "company": "Jump Trading",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 76,
+   "postings": 75,
    "err": ""
   },
   {
@@ -140,9 +141,9 @@
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 2607,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"andurilindustries\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Applied Intuition",
@@ -197,7 +198,7 @@
    "company": "Figma",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 136,
+   "postings": 137,
    "err": ""
   },
   {
@@ -218,7 +219,7 @@
    "company": "Jump",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 76,
+   "postings": 75,
    "err": ""
   },
   {
@@ -246,7 +247,7 @@
    "company": "Ramp",
    "ats": "ashby",
    "ok": true,
-   "postings": 184,
+   "postings": 183,
    "err": ""
   },
   {
@@ -324,7 +325,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -442,7 +443,7 @@
    "company": "Helion",
    "ats": "ashby",
    "ok": true,
-   "postings": 59,
+   "postings": 58,
    "err": ""
   },
   {
@@ -540,7 +541,7 @@
    "company": "Point72",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 201,
+   "postings": 200,
    "err": ""
   },
   {
@@ -701,7 +702,7 @@
    "company": "Reliable Robotics",
    "ats": "ashby",
    "ok": true,
-   "postings": 73,
+   "postings": 72,
    "err": ""
   },
   {
@@ -739,8 +740,164 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 331,
+ "count": 336,
  "items": [
+  {
+   "company": "Crowe",
+   "title": "AI Engineering Intern",
+   "location": "Chicago IL USA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-crowe-external-careers-R-51782?s=gh-awesome-ml-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-08T16:04Z",
+   "terms": [],
+   "source": [
+    "zapply-ml"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-08T16:09Z",
+   "due_hour_utc": "2026-12-08T17:00Z",
+   "due_half_hour_utc": "2026-12-08T16:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-08T17:00Z"
+  },
+  {
+   "company": "Innovative Defense Technologies",
+   "title": "Tactical Software Engineer Intern",
+   "location": "Mt Laurel Township, NJ",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://idtus.pinpointhq.com/en/postings/2fa23021-c1b0-454c-9db3-23a6312a8ff4?ats=pinpointhq",
+   "posted_utc": "2026-12-08T14:22Z",
+   "posted_hours_ago": 1.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-08T16:04Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": true,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-08T16:09Z",
+   "due_hour_utc": "2026-12-08T17:00Z",
+   "due_half_hour_utc": "2026-12-08T16:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-08T17:00Z"
+  },
+  {
+   "company": "Innovative Defense Technologies",
+   "title": "AI Software Engineer Intern",
+   "location": "Mt Laurel Township, NJ; Arlington County, Arlington, VA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://idtus.pinpointhq.com/en/postings/fd4036d0-0fe6-48d7-bdc5-fae2764ed960?ats=pinpointhq",
+   "posted_utc": "2026-12-08T14:29Z",
+   "posted_hours_ago": 1.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-08T16:04Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": true,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-08T16:09Z",
+   "due_hour_utc": "2026-12-08T17:00Z",
+   "due_half_hour_utc": "2026-12-08T16:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-08T17:00Z"
+  },
+  {
+   "company": "Madison International Realty",
+   "title": "Business Analytics Intern",
+   "location": "NYC",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://madisonint.bamboohr.com/careers/21/",
+   "posted_utc": "2026-12-08T15:33Z",
+   "posted_hours_ago": 0.5,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-08T16:04Z",
+   "terms": [
+    "Spring 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-08T16:09Z",
+   "due_hour_utc": "2026-12-08T17:00Z",
+   "due_half_hour_utc": "2026-12-08T16:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-08T17:00Z"
+  },
+  {
+   "company": "Allstate",
+   "title": "Supply Management & Data Analytics Intern (Summer 2027)",
+   "location": "USA - IL",
+   "tier": "G4",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-allstate-allstate-careers-R36103?s=gh-awesome-ml-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-08T16:04Z",
+   "terms": [],
+   "source": [
+    "zapply-ml"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-08T16:09Z",
+   "due_hour_utc": "2026-12-08T17:00Z",
+   "due_half_hour_utc": "2026-12-08T16:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-08T17:00Z"
+  },
   {
    "company": "Base Power",
    "title": "Supplier Industrialization Engineering Intern",
