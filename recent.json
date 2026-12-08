@@ -1,26 +1,24 @@
 {
- "generated_utc": "2026-12-08T23:48:34Z",
+ "generated_utc": "2026-12-08T23:58:41Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-08T23:43:30Z",
-  "elapsed_s": 303.6,
-  "new_count": 11,
-  "errors": 218,
+  "run_utc": "2026-12-08T23:53:35Z",
+  "elapsed_s": 305.6,
+  "new_count": 2,
+  "errors": 124,
   "blocked_families": [],
-  "skipped_out_of_time": 966,
-  "direct_boards_ok": 1684,
-  "direct_boards_errors": 218,
+  "skipped_out_of_time": 974,
+  "direct_boards_ok": 1770,
+  "direct_boards_errors": 124,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
    "Groq",
-   "Hugging Face",
    "NVIDIA",
    "xAI"
   ]
@@ -344,9 +342,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 77,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -449,9 +447,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": false,
+   "ok": true,
    "postings": 2,
-   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Intrinsic",
@@ -506,7 +504,7 @@
    "company": "Notion",
    "ats": "ashby",
    "ok": true,
-   "postings": 173,
+   "postings": 172,
    "err": ""
   },
   {
@@ -569,7 +567,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 730,
+   "postings": 736,
    "err": ""
   },
   {
@@ -740,8 +738,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 445,
+ "count": 447,
  "items": [
+  {
+   "company": "Northrop Grumman",
+   "title": "2027 Material Process Engineer Intern- Redondo Beach CA",
+   "location": "United...",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263434?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-08T23:53Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-08T23:58Z",
+   "due_hour_utc": "2026-12-09T00:00Z",
+   "due_half_hour_utc": "2026-12-09T00:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-09T00:00Z"
+  },
+  {
+   "company": "Granite Construction",
+   "title": "Project Engineer Intern - Summer 2027",
+   "location": "Indio California",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-granite-careers-Unknown?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-08T23:53Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-08T23:58Z",
+   "due_hour_utc": "2026-12-09T00:00Z",
+   "due_half_hour_utc": "2026-12-09T00:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-09T00:00Z"
+  },
   {
    "company": "ASML",
    "title": "Internship-US CS UIR",
