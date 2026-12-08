@@ -1,8 +1,55 @@
 {
- "run_utc": "2026-12-08T05:31:26Z",
- "elapsed_s": 303.0,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-08T05:41:38Z",
+ "elapsed_s": 304.3,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "ASML",
+   "title": "Internship \u2013 Mechatronics & Test Competency Engineer",
+   "location": "Wilton, CT, USA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": true,
+   "url": "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00358877?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-08T05:41Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Samsung",
+   "title": "Intern, Generative AI Software Engineer",
+   "location": "San Jose, California, United States",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003",
+   "posted_utc": "2026-12-08T05:35Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-08T05:41Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -70,9 +117,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 21,
-   "items": 1383,
-   "errors": 77
+   "ok": 11,
+   "items": 708,
+   "errors": 92
   },
   "direct:google": {
    "ok": 1,
@@ -100,9 +147,9 @@
    "errors": 5
   },
   "direct:eightfold": {
-   "ok": 9,
-   "items": 414,
-   "errors": 1
+   "ok": 10,
+   "items": 469,
+   "errors": 0
   },
   "direct:rippling": {
    "ok": 62,
@@ -121,7 +168,7 @@
   },
   "direct:avature": {
    "ok": 4,
-   "items": 77,
+   "items": 76,
    "errors": 0
   },
   "direct:oracle": {
@@ -161,32 +208,32 @@
   }
  },
  "blocked_families": [],
- "errors": 123,
+ "errors": 137,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 975,
+ "skipped_out_of_time": 970,
  "family_seconds": {
   "workday": 1698,
-  "oracle": 154,
-  "lever": 125,
-  "icims": 65,
-  "greenhouse": 52,
-  "successfactors": 51,
-  "jibe": 50,
-  "ashby": 48,
-  "eightfold": 36,
-  "bamboohr": 28,
-  "smartrecruiters": 28,
-  "avature": 18,
-  "workable": 13,
+  "lever": 158,
+  "oracle": 140,
+  "greenhouse": 68,
+  "ashby": 50,
+  "icims": 41,
+  "successfactors": 39,
+  "jibe": 39,
+  "eightfold": 29,
+  "smartrecruiters": 23,
+  "bamboohr": 17,
+  "avature": 16,
   "rippling": 11,
+  "workable": 10,
   "tiktok": 5,
-  "google": 2,
+  "google": 3,
+  "talentbrew": 2,
   "ibm": 2,
-  "recruitee": 1,
-  "deshaw": 1,
   "amazon": 1,
-  "talentbrew": 1,
+  "deshaw": 1,
+  "recruitee": 1,
   "apple": 1
  }
 }
