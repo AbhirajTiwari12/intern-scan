@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-08T19:33:38Z",
+ "generated_utc": "2026-12-08T19:43:51Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-08T19:28:32Z",
-  "elapsed_s": 305.7,
-  "new_count": 0,
-  "errors": 116,
+  "run_utc": "2026-12-08T19:38:46Z",
+  "elapsed_s": 304.4,
+  "new_count": 2,
+  "errors": 142,
   "blocked_families": [],
-  "skipped_out_of_time": 984,
-  "direct_boards_ok": 1768,
-  "direct_boards_errors": 116,
+  "skipped_out_of_time": 967,
+  "direct_boards_ok": 1759,
+  "direct_boards_errors": 142,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -29,7 +29,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 675,
+   "postings": 674,
    "err": ""
   },
   {
@@ -113,14 +113,14 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3390,
+   "postings": 3392,
    "err": ""
   },
   {
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 735,
+   "postings": 736,
    "err": ""
   },
   {
@@ -141,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2617,
+   "postings": 2618,
    "err": ""
   },
   {
@@ -176,7 +176,7 @@
    "company": "DRW",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 147,
+   "postings": 146,
    "err": ""
   },
   {
@@ -739,8 +739,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 387,
+ "count": 389,
  "items": [
+  {
+   "company": "Honeywell",
+   "title": "Intern (Master's) - Marketing",
+   "location": "Charlotte, NC, United States",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/160760",
+   "posted_utc": "2026-12-08T12:00Z",
+   "posted_hours_ago": 7.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-08T19:38Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-08T19:43Z",
+   "due_hour_utc": "2026-12-08T20:00Z",
+   "due_half_hour_utc": "2026-12-08T20:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-08T20:00Z"
+  },
+  {
+   "company": "AbbVie",
+   "title": "2027 RDQA AI Tools Intern",
+   "location": "North Chicago, IL, us",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017319561",
+   "posted_utc": "2026-12-08T19:36Z",
+   "posted_hours_ago": 0.0,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-08T19:38Z",
+   "terms": [],
+   "source": [
+    "direct:smartrecruiters"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-08T19:43Z",
+   "due_hour_utc": "2026-12-08T20:00Z",
+   "due_half_hour_utc": "2026-12-08T20:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-08T20:00Z"
+  },
   {
    "company": "Samsung",
    "title": "2027 Summer Intern, Computational Designer",

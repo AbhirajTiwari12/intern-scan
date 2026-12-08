@@ -1,8 +1,55 @@
 {
- "run_utc": "2026-12-08T19:28:32Z",
- "elapsed_s": 305.7,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-08T19:38:46Z",
+ "elapsed_s": 304.4,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "Honeywell",
+   "title": "Intern (Master's) - Marketing",
+   "location": "Charlotte, NC, United States",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/160760",
+   "posted_utc": "2026-12-08T12:00Z",
+   "posted_hours_ago": 7.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-08T19:38Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "AbbVie",
+   "title": "2027 RDQA AI Tools Intern",
+   "location": "North Chicago, IL, us",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017319561",
+   "posted_utc": "2026-12-08T19:36Z",
+   "posted_hours_ago": 0.0,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-08T19:38Z",
+   "terms": [],
+   "source": [
+    "direct:smartrecruiters"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -56,7 +103,7 @@
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 16998,
+   "items": 16999,
    "errors": 15
   },
   "direct:apple": {
@@ -70,9 +117,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 21,
-   "items": 1048,
-   "errors": 68
+   "ok": 10,
+   "items": 600,
+   "errors": 96
   },
   "direct:google": {
    "ok": 1,
@@ -80,9 +127,9 @@
    "errors": 0
   },
   "direct:icims": {
-   "ok": 166,
+   "ok": 167,
    "items": 1132,
-   "errors": 3
+   "errors": 2
   },
   "direct:jibe": {
    "ok": 81,
@@ -91,7 +138,7 @@
   },
   "direct:lever": {
    "ok": 140,
-   "items": 7223,
+   "items": 7226,
    "errors": 2
   },
   "direct:workable": {
@@ -100,9 +147,9 @@
    "errors": 5
   },
   "direct:eightfold": {
-   "ok": 9,
-   "items": 415,
-   "errors": 1
+   "ok": 10,
+   "items": 469,
+   "errors": 0
   },
   "direct:rippling": {
    "ok": 62,
@@ -126,7 +173,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4362,
+   "items": 4363,
    "errors": 0
   },
   "direct:tiktok": {
@@ -161,32 +208,32 @@
   }
  },
  "blocked_families": [],
- "errors": 116,
+ "errors": 142,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 984,
+ "skipped_out_of_time": 967,
  "family_seconds": {
-  "workday": 1805,
-  "lever": 154,
-  "oracle": 126,
-  "icims": 56,
+  "workday": 1717,
+  "oracle": 145,
+  "lever": 116,
+  "icims": 77,
+  "successfactors": 75,
+  "greenhouse": 63,
+  "jibe": 54,
   "ashby": 53,
-  "greenhouse": 50,
-  "successfactors": 49,
-  "eightfold": 40,
-  "jibe": 27,
-  "smartrecruiters": 25,
-  "bamboohr": 15,
-  "avature": 14,
-  "rippling": 14,
-  "workable": 8,
-  "talentbrew": 7,
+  "smartrecruiters": 28,
+  "bamboohr": 25,
+  "eightfold": 18,
+  "avature": 18,
+  "workable": 14,
+  "rippling": 9,
   "tiktok": 4,
   "google": 3,
   "deshaw": 2,
   "ibm": 2,
-  "amazon": 1,
+  "amazon": 2,
   "recruitee": 1,
-  "apple": 0
+  "talentbrew": 1,
+  "apple": 1
  }
 }
