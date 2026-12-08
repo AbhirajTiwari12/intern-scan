@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-08T13:00:03Z",
- "elapsed_s": 305.6,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-08T13:10:25Z",
+ "elapsed_s": 303.4,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Lockheed Martin",
+   "title": "Systems Engineer (System Safety) - Intern",
+   "location": "King of Prussia, PA, US",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477968678",
+   "posted_utc": "2026-12-08T13:01Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-08T13:10Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -50,9 +74,9 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 501,
-   "items": 40259,
-   "errors": 18
+   "ok": 502,
+   "items": 40257,
+   "errors": 17
   },
   "direct:ashby": {
    "ok": 389,
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 11,
-   "items": 734,
-   "errors": 94
+   "ok": 17,
+   "items": 888,
+   "errors": 99
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +114,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 140,
-   "items": 7218,
-   "errors": 2
+   "ok": 138,
+   "items": 6265,
+   "errors": 4
   },
   "direct:workable": {
    "ok": 79,
@@ -100,9 +124,9 @@
    "errors": 5
   },
   "direct:eightfold": {
-   "ok": 9,
-   "items": 461,
-   "errors": 1
+   "ok": 10,
+   "items": 471,
+   "errors": 0
   },
   "direct:rippling": {
    "ok": 62,
@@ -126,7 +150,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4362,
+   "items": 4363,
    "errors": 0
   },
   "direct:tiktok": {
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 141,
+ "errors": 146,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 968,
+ "skipped_out_of_time": 957,
  "family_seconds": {
-  "workday": 1705,
-  "lever": 283,
-  "oracle": 128,
-  "greenhouse": 87,
-  "eightfold": 64,
-  "ashby": 47,
-  "successfactors": 33,
-  "icims": 29,
+  "workday": 1762,
+  "lever": 255,
+  "oracle": 130,
+  "successfactors": 61,
+  "icims": 61,
+  "ashby": 51,
+  "jibe": 44,
+  "greenhouse": 42,
+  "eightfold": 38,
   "smartrecruiters": 28,
-  "jibe": 26,
-  "bamboohr": 15,
-  "avature": 14,
-  "rippling": 13,
-  "workable": 8,
-  "tiktok": 5,
+  "bamboohr": 19,
+  "avature": 19,
+  "workable": 13,
+  "rippling": 8,
+  "tiktok": 4,
   "google": 3,
-  "ibm": 3,
-  "deshaw": 2,
+  "ibm": 2,
+  "deshaw": 1,
+  "recruitee": 1,
   "talentbrew": 1,
   "amazon": 1,
-  "recruitee": 1,
   "apple": 1
  }
 }
