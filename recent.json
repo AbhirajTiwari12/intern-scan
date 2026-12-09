@@ -1,15 +1,15 @@
 {
- "generated_utc": "2026-12-09T20:02:52Z",
+ "generated_utc": "2026-12-09T20:13:01Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-09T19:57:46Z",
-  "elapsed_s": 305.5,
-  "new_count": 7,
+  "run_utc": "2026-12-09T20:07:58Z",
+  "elapsed_s": 303.6,
+  "new_count": 1,
   "errors": 145,
   "blocked_families": [],
-  "skipped_out_of_time": 955,
-  "direct_boards_ok": 1768,
+  "skipped_out_of_time": 963,
+  "direct_boards_ok": 1760,
   "direct_boards_errors": 145,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
@@ -575,7 +575,7 @@
    "company": "Roblox",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 259,
+   "postings": 258,
    "err": ""
   },
   {
@@ -739,8 +739,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 516,
+ "count": 517,
  "items": [
+  {
+   "company": "Renesas",
+   "title": "Failure Analysis Engineering Intern",
+   "location": "Palm Bay, Florida, us",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://jobs.smartrecruiters.com/RenesasElectronics/744000166304909",
+   "posted_utc": "2026-12-09T20:05Z",
+   "posted_hours_ago": 0.0,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-09T20:07Z",
+   "terms": [],
+   "source": [
+    "direct:smartrecruiters"
+   ],
+   "eligibility": "us_person",
+   "eligibility_note": "on Statement . Renesas Electronics deals with dual-use technology that is subject to U.S. export controls regulations. Under these regulations it may be necessary for Renesas to obtain U.S. gove",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-09T20:13Z",
+   "due_hour_utc": "2026-12-09T21:00Z",
+   "due_half_hour_utc": "2026-12-09T20:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-09T21:00Z"
+  },
   {
    "company": "Microsoft",
    "title": "Research Intern - Pathfinding Engineer for Thermo-Mechanical Solutions in Future Server Platforms",
