@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-09T13:39:47Z",
- "elapsed_s": 305.5,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-09T13:49:57Z",
+ "elapsed_s": 304.7,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Man Group",
+   "title": "Technology Summer Internship",
+   "location": "Sofia",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://job-boards.eu.greenhouse.io/mangroup/jobs/4978895101",
+   "posted_utc": "2026-09-23T13:28Z",
+   "posted_hours_ago": 1848.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-09T13:49Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -16,7 +40,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 330,
+   "items": 331,
    "errors": 0
   },
   "applyguy": {
@@ -51,12 +75,12 @@
   },
   "direct:greenhouse": {
    "ok": 502,
-   "items": 40271,
+   "items": 40276,
    "errors": 17
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 16976,
+   "items": 16975,
    "errors": 15
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 13,
-   "items": 740,
-   "errors": 97
+   "ok": 18,
+   "items": 991,
+   "errors": 92
   },
   "direct:google": {
    "ok": 1,
@@ -86,12 +110,12 @@
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1709,
+   "items": 1708,
    "errors": 0
   },
   "direct:lever": {
    "ok": 140,
-   "items": 7122,
+   "items": 7121,
    "errors": 2
   },
   "direct:workable": {
@@ -116,7 +140,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4400,
+   "items": 4401,
    "errors": 0
   },
   "direct:avature": {
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 143,
+ "errors": 138,
  "baseline_sources": [],
  "baseline_boards": 0,
  "skipped_out_of_time": 963,
  "family_seconds": {
-  "workday": 1729,
-  "ashby": 150,
-  "oracle": 131,
-  "lever": 126,
-  "greenhouse": 56,
-  "successfactors": 52,
-  "eightfold": 40,
-  "icims": 38,
-  "jibe": 32,
-  "smartrecruiters": 23,
-  "avature": 18,
-  "bamboohr": 14,
-  "rippling": 12,
-  "workable": 11,
-  "tiktok": 6,
+  "workday": 1807,
+  "lever": 149,
+  "oracle": 139,
+  "greenhouse": 72,
+  "ashby": 64,
+  "successfactors": 58,
+  "icims": 42,
+  "jibe": 39,
+  "eightfold": 29,
+  "smartrecruiters": 26,
+  "bamboohr": 19,
+  "avature": 19,
+  "workable": 13,
+  "rippling": 13,
+  "tiktok": 5,
   "google": 3,
-  "ibm": 2,
-  "deshaw": 2,
-  "talentbrew": 2,
+  "recruitee": 2,
+  "deshaw": 1,
+  "ibm": 1,
+  "talentbrew": 1,
   "amazon": 1,
-  "recruitee": 1,
   "apple": 1
  }
 }
