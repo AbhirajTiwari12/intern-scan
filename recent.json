@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-09T21:14:11Z",
+ "generated_utc": "2026-12-09T21:24:24Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-09T21:09:08Z",
-  "elapsed_s": 303.0,
+  "run_utc": "2026-12-09T21:19:20Z",
+  "elapsed_s": 304.2,
   "new_count": 2,
-  "errors": 139,
+  "errors": 147,
   "blocked_families": [],
-  "skipped_out_of_time": 968,
-  "direct_boards_ok": 1761,
-  "direct_boards_errors": 139,
+  "skipped_out_of_time": 951,
+  "direct_boards_ok": 1770,
+  "direct_boards_errors": 147,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -57,7 +57,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 878,
+   "postings": 879,
    "err": ""
   },
   {
@@ -78,7 +78,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 821,
+   "postings": 820,
    "err": ""
   },
   {
@@ -113,7 +113,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3405,
+   "postings": 3406,
    "err": ""
   },
   {
@@ -141,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2643,
+   "postings": 2640,
    "err": ""
   },
   {
@@ -288,7 +288,7 @@
    "company": "Agility Robotics",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 59,
+   "postings": 60,
    "err": ""
   },
   {
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -372,7 +372,7 @@
    "company": "Commonwealth Fusion",
    "ats": "lever",
    "ok": true,
-   "postings": 141,
+   "postings": 140,
    "err": ""
   },
   {
@@ -739,8 +739,70 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 529,
+ "count": 528,
  "items": [
+  {
+   "company": "Smartsheet Job Ads",
+   "title": "Software Engineering Internship - Agent Engineering",
+   "location": "Bellevue, WA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8469895",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-09T21:19Z",
+   "terms": [
+    "Not specified"
+   ],
+   "source": [
+    "applyguy"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-09T21:24Z",
+   "due_hour_utc": "2026-12-09T22:00Z",
+   "due_half_hour_utc": "2026-12-09T21:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-09T22:00Z"
+  },
+  {
+   "company": "Fortive",
+   "title": "Verification and Validation Intern",
+   "location": "Everett, WA, United States",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/11452",
+   "posted_utc": "2026-12-09T12:00Z",
+   "posted_hours_ago": 9.3,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-09T21:19Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-09T21:24Z",
+   "due_hour_utc": "2026-12-09T22:00Z",
+   "due_half_hour_utc": "2026-12-09T21:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-09T22:00Z"
+  },
   {
    "company": "Analog Devices",
    "title": "Manufacturing Test Engineering Intern",
@@ -16739,96 +16801,6 @@
    "due_hour_utc": "2026-12-06T22:00Z",
    "due_half_hour_utc": "2026-12-06T22:00Z",
    "fast": true,
-   "send_slot_utc": "2026-12-06T22:00Z"
-  },
-  {
-   "company": "SemiAnalysis",
-   "title": "AI Tokenomics Intern",
-   "location": "San Francisco, CA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/1TB?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-06T21:16Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-06T21:21Z",
-   "due_hour_utc": "2026-12-06T22:00Z",
-   "due_half_hour_utc": "2026-12-06T21:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-06T22:00Z"
-  },
-  {
-   "company": "Lindsay",
-   "title": "Cybersecurity Intern",
-   "location": "Omaha, NE",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/1TE?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-06T21:16Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-06T21:21Z",
-   "due_hour_utc": "2026-12-06T22:00Z",
-   "due_half_hour_utc": "2026-12-06T21:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-06T22:00Z"
-  },
-  {
-   "company": "Americo: We\u2019re in this for life!",
-   "title": "Cybersecurity Intern",
-   "location": "Kansas City, MO",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/1TC?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-06T21:16Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-06T21:21Z",
-   "due_hour_utc": "2026-12-06T22:00Z",
-   "due_half_hour_utc": "2026-12-06T21:30Z",
-   "fast": false,
    "send_slot_utc": "2026-12-06T22:00Z"
   }
  ],
