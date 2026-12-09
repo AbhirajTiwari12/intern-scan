@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-09T22:46:05Z",
+ "generated_utc": "2026-12-09T22:56:19Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-09T22:41:02Z",
-  "elapsed_s": 303.0,
+  "run_utc": "2026-12-09T22:51:14Z",
+  "elapsed_s": 305.4,
   "new_count": 0,
-  "errors": 138,
+  "errors": 143,
   "blocked_families": [],
-  "skipped_out_of_time": 965,
-  "direct_boards_ok": 1765,
-  "direct_boards_errors": 138,
+  "skipped_out_of_time": 962,
+  "direct_boards_ok": 1763,
+  "direct_boards_errors": 143,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -21,6 +21,7 @@
    "Google DeepMind",
    "Groq",
    "NVIDIA",
+   "Qualcomm",
    "xAI"
   ]
  },
@@ -113,7 +114,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3402,
+   "postings": 3403,
    "err": ""
   },
   {
@@ -141,14 +142,14 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2634,
+   "postings": 2635,
    "err": ""
   },
   {
    "company": "Applied Intuition",
    "ats": "ashby",
    "ok": true,
-   "postings": 296,
+   "postings": 293,
    "err": ""
   },
   {
@@ -316,7 +317,7 @@
    "company": "Apptronik",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 78,
+   "postings": 77,
    "err": ""
   },
   {
@@ -428,7 +429,7 @@
    "company": "Harvey",
    "ats": "ashby",
    "ok": true,
-   "postings": 346,
+   "postings": 347,
    "err": ""
   },
   {
@@ -693,9 +694,9 @@
   {
    "company": "Qualcomm",
    "ats": "eightfold",
-   "ok": true,
+   "ok": false,
    "postings": 63,
-   "err": ""
+   "err": "direct:eightfold {\"ats\": \"eightfold\", \"slug\": \"qualcomm\"}: HTTPError HTTP Error 429: TOO MANY REQUESTS"
   },
   {
    "company": "Reliable Robotics",
@@ -739,7 +740,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 535,
+ "count": 534,
  "items": [
   {
    "company": "Genentech",
@@ -16982,36 +16983,6 @@
    "due_half_hour_utc": "2026-12-06T23:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-07T00:00Z"
-  },
-  {
-   "company": "Amgen",
-   "title": "Undergrad Intern \u2013 CPSO AI-Enabled Staff Allocation (Summer 2027)",
-   "location": "United States - Remote",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-amgen-careers-R-261851?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-06T22:48Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-06T22:53Z",
-   "due_hour_utc": "2026-12-06T23:00Z",
-   "due_half_hour_utc": "2026-12-06T23:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-06T23:00Z"
   }
  ],
  "backfill_count": 9,
