@@ -1,26 +1,48 @@
 {
- "run_utc": "2026-12-09T00:24:12Z",
- "elapsed_s": 305.7,
- "new_count": 1,
+ "run_utc": "2026-12-09T00:34:20Z",
+ "elapsed_s": 305.8,
+ "new_count": 2,
  "new": [
   {
-   "company": "Amazon.com Services LLC",
-   "title": "Applied Scientist Intern, Prime Air Flight Sciences \u2014 Vehicle Design, Modeling, & Test, Vehicle...",
-   "location": "Seattle, WA",
+   "company": "Samsung",
+   "title": "2027 Summer Intern, ML Research Engineer (AI Agent Security)",
+   "location": "665 Clyde Avenue, Mountain View,  CA, USA",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971522002",
+   "posted_utc": "2026-12-09T00:32Z",
+   "posted_hours_ago": 0.0,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-09T00:34Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "RAVE Aerospace",
+   "title": "Intern - Software Release Management",
+   "location": "Brea, California, United States",
    "tier": "unrated",
    "group": "3",
    "crucial": false,
    "group_label": "Group 3 (smaller company)",
    "pursuing": false,
-   "url": "https://zapply.jobs/l/d/amazon-f3c67447-d6b9-456e-adf6-e08b7fd66e22?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-09T00:24Z",
+   "url": "https://apply.workable.com/raveaerospace/j/8991373FD4/",
+   "posted_utc": "2026-12-09T00:00Z",
+   "posted_hours_ago": 0.6,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-09T00:34Z",
    "terms": [],
    "source": [
-    "zapply",
-    "zapply-ml"
+    "direct:workable"
    ],
    "eligibility": "unknown",
    "eligibility_note": "",
@@ -46,7 +68,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 360,
+   "items": 358,
    "errors": 0
   },
   "swejoblists": {
@@ -76,12 +98,12 @@
   },
   "direct:greenhouse": {
    "ok": 502,
-   "items": 40272,
+   "items": 40274,
    "errors": 17
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 16992,
+   "items": 16993,
    "errors": 15
   },
   "direct:apple": {
@@ -95,9 +117,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 29,
-   "items": 1450,
-   "errors": 66
+   "ok": 12,
+   "items": 719,
+   "errors": 96
   },
   "direct:google": {
    "ok": 1,
@@ -115,9 +137,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 138,
-   "items": 7124,
-   "errors": 4
+   "ok": 140,
+   "items": 7232,
+   "errors": 2
   },
   "direct:workable": {
    "ok": 79,
@@ -141,7 +163,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4406,
+   "items": 4405,
    "errors": 0
   },
   "direct:avature": {
@@ -165,9 +187,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1135,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -176,7 +198,7 @@
   },
   "direct:bamboohr": {
    "ok": 47,
-   "items": 829,
+   "items": 828,
    "errors": 0
   },
   "direct:recruitee": {
@@ -186,32 +208,32 @@
   }
  },
  "blocked_families": [],
- "errors": 114,
+ "errors": 141,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 978,
+ "skipped_out_of_time": 965,
  "family_seconds": {
-  "workday": 1788,
-  "lever": 186,
-  "oracle": 147,
-  "greenhouse": 91,
-  "ashby": 80,
-  "successfactors": 71,
-  "icims": 54,
-  "jibe": 46,
-  "smartrecruiters": 30,
-  "eightfold": 25,
-  "bamboohr": 24,
-  "rippling": 17,
-  "avature": 16,
-  "workable": 14,
-  "tiktok": 6,
+  "workday": 1722,
+  "lever": 143,
+  "oracle": 122,
+  "ashby": 60,
+  "greenhouse": 53,
+  "eightfold": 41,
+  "icims": 35,
+  "successfactors": 31,
+  "jibe": 28,
+  "smartrecruiters": 24,
+  "bamboohr": 15,
+  "avature": 15,
+  "rippling": 13,
+  "workable": 8,
+  "tiktok": 5,
   "google": 4,
-  "amazon": 2,
-  "ibm": 2,
   "deshaw": 2,
-  "recruitee": 2,
+  "ibm": 2,
   "talentbrew": 1,
+  "recruitee": 1,
+  "amazon": 1,
   "apple": 1
  }
 }
