@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-09T17:29:44Z",
+ "generated_utc": "2026-12-09T17:39:55Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-09T17:24:40Z",
-  "elapsed_s": 304.2,
-  "new_count": 3,
-  "errors": 147,
+  "run_utc": "2026-12-09T17:34:49Z",
+  "elapsed_s": 305.7,
+  "new_count": 1,
+  "errors": 129,
   "blocked_families": [],
-  "skipped_out_of_time": 960,
-  "direct_boards_ok": 1761,
-  "direct_boards_errors": 147,
+  "skipped_out_of_time": 977,
+  "direct_boards_ok": 1762,
+  "direct_boards_errors": 129,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -141,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2630,
+   "postings": 2631,
    "err": ""
   },
   {
@@ -274,7 +274,7 @@
    "company": "Waymo",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 331,
+   "postings": 332,
    "err": ""
   },
   {
@@ -428,7 +428,7 @@
    "company": "Harvey",
    "ats": "ashby",
    "ok": true,
-   "postings": 349,
+   "postings": 348,
    "err": ""
   },
   {
@@ -526,7 +526,7 @@
    "company": "Palantir",
    "ats": "lever",
    "ok": true,
-   "postings": 308,
+   "postings": 309,
    "err": ""
   },
   {
@@ -666,7 +666,7 @@
    "company": "Zipline",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 298,
+   "postings": 297,
    "err": ""
   },
   {
@@ -739,8 +739,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 482,
+ "count": 483,
  "items": [
+  {
+   "company": "Plexus",
+   "title": "Intern - Process Quality Engineer (Summer 2027)",
+   "location": "Neenah, WI",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-plexus-plexus-careers-R040377?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-09T17:34Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-09T17:39Z",
+   "due_hour_utc": "2026-12-09T18:00Z",
+   "due_half_hour_utc": "2026-12-09T18:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-09T18:00Z"
+  },
   {
    "company": "Synopsys",
    "title": "AI for Analog Design Internship",
