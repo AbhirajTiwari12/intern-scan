@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-09T22:35:58Z",
+ "generated_utc": "2026-12-09T22:46:05Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-09T22:30:52Z",
-  "elapsed_s": 305.7,
-  "new_count": 1,
-  "errors": 136,
+  "run_utc": "2026-12-09T22:41:02Z",
+  "elapsed_s": 303.0,
+  "new_count": 0,
+  "errors": 138,
   "blocked_families": [],
-  "skipped_out_of_time": 972,
-  "direct_boards_ok": 1760,
-  "direct_boards_errors": 136,
+  "skipped_out_of_time": 965,
+  "direct_boards_ok": 1765,
+  "direct_boards_errors": 138,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -21,7 +21,6 @@
    "Google DeepMind",
    "Groq",
    "NVIDIA",
-   "Palantir",
    "xAI"
   ]
  },
@@ -58,7 +57,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 881,
+   "postings": 880,
    "err": ""
   },
   {
@@ -149,7 +148,7 @@
    "company": "Applied Intuition",
    "ats": "ashby",
    "ok": true,
-   "postings": 297,
+   "postings": 296,
    "err": ""
   },
   {
@@ -177,7 +176,7 @@
    "company": "DRW",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 143,
+   "postings": 144,
    "err": ""
   },
   {
@@ -317,7 +316,7 @@
    "company": "Apptronik",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 77,
+   "postings": 78,
    "err": ""
   },
   {
@@ -526,9 +525,9 @@
   {
    "company": "Palantir",
    "ats": "lever",
-   "ok": false,
+   "ok": true,
    "postings": 309,
-   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"palantir\"}: TimeoutError The read operation timed out"
+   "err": ""
   },
   {
    "company": "Periodic Labs",
@@ -576,14 +575,14 @@
    "company": "Roblox",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 258,
+   "postings": 259,
    "err": ""
   },
   {
    "company": "Saronic",
    "ats": "ashby",
    "ok": true,
-   "postings": 322,
+   "postings": 321,
    "err": ""
   },
   {
