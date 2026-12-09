@@ -1,12 +1,64 @@
 {
- "run_utc": "2026-12-09T07:32:21Z",
- "elapsed_s": 305.7,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-09T07:42:30Z",
+ "elapsed_s": 305.6,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "EPRI",
+   "title": "Energy Supply Student Internship: Data Analytics and Data Science Intern",
+   "location": "Remote in USA; Charlotte, NC",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Energy-Supply-Student-Internship--Data-Analytics-and-Data-Science--_REQ-4209",
+   "posted_utc": "2026-12-09T00:00Z",
+   "posted_hours_ago": 7.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-09T07:42Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Acquired Data Solutions",
+   "title": "Test Integration Engineer Intern",
+   "location": "Rockville, MD",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://acquiredata.bamboohr.com/careers/26/",
+   "posted_utc": "2026-12-09T07:22Z",
+   "posted_hours_ago": 0.3,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-09T07:42Z",
+   "terms": [
+    "Summer 2027",
+    "Fall 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": true
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 17984,
+   "items": 17986,
    "errors": 0
   },
   "zapply": {
@@ -16,12 +68,12 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 330,
+   "items": 331,
    "errors": 0
   },
   "applyguy": {
    "ok": 1,
-   "items": 364,
+   "items": 367,
    "errors": 0
   },
   "swejoblists": {
@@ -56,7 +108,7 @@
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 16993,
+   "items": 16996,
    "errors": 15
   },
   "direct:apple": {
@@ -70,9 +122,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 19,
-   "items": 1244,
-   "errors": 80
+   "ok": 15,
+   "items": 943,
+   "errors": 90
   },
   "direct:google": {
    "ok": 1,
@@ -95,9 +147,9 @@
    "errors": 2
   },
   "direct:workable": {
-   "ok": 79,
-   "items": 315,
-   "errors": 5
+   "ok": 0,
+   "items": 0,
+   "errors": 84
   },
   "direct:eightfold": {
    "ok": 10,
@@ -116,12 +168,12 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4405,
+   "items": 4403,
    "errors": 0
   },
   "direct:avature": {
    "ok": 4,
-   "items": 75,
+   "items": 76,
    "errors": 0
   },
   "direct:oracle": {
@@ -161,30 +213,30 @@
   }
  },
  "blocked_families": [],
- "errors": 126,
+ "errors": 215,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 974,
+ "skipped_out_of_time": 968,
  "family_seconds": {
-  "workday": 1725,
-  "oracle": 131,
-  "lever": 131,
-  "ashby": 54,
-  "greenhouse": 46,
-  "icims": 45,
-  "successfactors": 44,
-  "eightfold": 32,
-  "jibe": 29,
-  "smartrecruiters": 24,
-  "avature": 15,
-  "bamboohr": 14,
+  "workable": 5046,
+  "workday": 1718,
+  "lever": 215,
+  "oracle": 133,
+  "greenhouse": 44,
+  "ashby": 43,
+  "successfactors": 42,
+  "eightfold": 38,
+  "icims": 33,
+  "jibe": 25,
+  "smartrecruiters": 21,
+  "avature": 14,
+  "bamboohr": 13,
   "rippling": 13,
-  "workable": 7,
-  "tiktok": 5,
+  "tiktok": 6,
   "google": 4,
+  "talentbrew": 2,
+  "ibm": 2,
   "deshaw": 2,
-  "ibm": 1,
-  "talentbrew": 1,
   "amazon": 1,
   "recruitee": 1,
   "apple": 1
