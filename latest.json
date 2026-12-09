@@ -1,27 +1,73 @@
 {
- "run_utc": "2026-12-09T21:29:31Z",
- "elapsed_s": 305.5,
- "new_count": 1,
+ "run_utc": "2026-12-09T21:39:42Z",
+ "elapsed_s": 304.6,
+ "new_count": 3,
  "new": [
   {
-   "company": "McDonald's",
-   "title": "Hardware Deployment Intern - US Market Technology",
-   "location": "",
+   "company": "Lucid",
+   "title": "Sales Engineer Intern - Summer 2027",
+   "location": "Salt Lake City, UT",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/lucidsoftware/jobs/5751217004",
+   "posted_utc": "2026-01-07T20:50Z",
+   "posted_hours_ago": 8064.8,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-09T21:39Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "GE",
+   "title": "Decarbonization Analyst Intern \u2013 Scope 3 Category 11 & SBTi",
+   "location": "Washington, DC",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-gevernova-vernova-externalsite-R5061206?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-09T21:39Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": true
+  },
+  {
+   "company": "Stifel",
+   "title": "Data Analyst Intern - Summer 2027",
+   "location": "Saint Louis, Missouri, United States",
    "tier": "unrated",
    "group": "4",
    "crucial": false,
    "group_label": "Group 4 (big non-tech company)",
    "pursuing": false,
-   "url": "https://jobs.mcdonalds.com/job/Chicago-Hardware-Deployment-Intern-US-Market-Technology-IL-60607/1457373800/",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-09T21:29Z",
+   "url": "https://careers-stifel.icims.com/jobs/11510/login",
+   "posted_utc": "2026-12-09T21:32Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-09T21:39Z",
    "terms": [],
    "source": [
-    "direct:successfactors"
+    "direct:jibe"
    ],
-   "eligibility": "unknown",
+   "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
    "dc_area": false
@@ -40,12 +86,12 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 331,
+   "items": 330,
    "errors": 0
   },
   "applyguy": {
    "ok": 1,
-   "items": 349,
+   "items": 347,
    "errors": 0
   },
   "swejoblists": {
@@ -75,12 +121,12 @@
   },
   "direct:greenhouse": {
    "ok": 502,
-   "items": 40276,
+   "items": 40280,
    "errors": 17
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16943,
+   "items": 16941,
    "errors": 16
   },
   "direct:apple": {
@@ -94,9 +140,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 14,
-   "items": 887,
-   "errors": 98
+   "ok": 17,
+   "items": 876,
+   "errors": 73
   },
   "direct:google": {
    "ok": 1,
@@ -105,17 +151,17 @@
   },
   "direct:icims": {
    "ok": 167,
-   "items": 1113,
+   "items": 1114,
    "errors": 2
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1722,
+   "items": 1723,
    "errors": 0
   },
   "direct:lever": {
    "ok": 140,
-   "items": 7117,
+   "items": 7118,
    "errors": 2
   },
   "direct:workable": {
@@ -125,12 +171,12 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 468,
+   "items": 467,
    "errors": 0
   },
   "direct:rippling": {
    "ok": 62,
-   "items": 2066,
+   "items": 2064,
    "errors": 3
   },
   "direct:amazon": {
@@ -145,7 +191,7 @@
   },
   "direct:avature": {
    "ok": 4,
-   "items": 76,
+   "items": 77,
    "errors": 0
   },
   "direct:oracle": {
@@ -164,9 +210,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
-   "items": 1134,
-   "errors": 2
+   "ok": 59,
+   "items": 1135,
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -185,32 +231,32 @@
   }
  },
  "blocked_families": [],
- "errors": 145,
+ "errors": 119,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 961,
+ "skipped_out_of_time": 983,
  "family_seconds": {
-  "workday": 1715,
-  "lever": 204,
-  "oracle": 124,
-  "eightfold": 73,
-  "ashby": 57,
-  "successfactors": 56,
-  "greenhouse": 51,
-  "icims": 36,
-  "jibe": 33,
-  "smartrecruiters": 23,
-  "avature": 16,
-  "bamboohr": 15,
-  "rippling": 12,
-  "workable": 9,
+  "workday": 1720,
+  "oracle": 159,
+  "lever": 126,
+  "greenhouse": 72,
+  "ashby": 58,
+  "icims": 52,
+  "successfactors": 45,
+  "jibe": 42,
+  "eightfold": 31,
+  "smartrecruiters": 27,
+  "bamboohr": 23,
+  "avature": 19,
+  "rippling": 14,
+  "workable": 13,
   "tiktok": 5,
   "google": 3,
   "deshaw": 2,
   "ibm": 2,
-  "amazon": 1,
-  "talentbrew": 1,
+  "amazon": 2,
   "recruitee": 1,
-  "apple": 0
+  "talentbrew": 1,
+  "apple": 1
  }
 }
