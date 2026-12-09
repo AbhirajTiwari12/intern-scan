@@ -1,8 +1,125 @@
 {
- "run_utc": "2026-12-09T16:23:15Z",
- "elapsed_s": 304.2,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-09T16:33:28Z",
+ "elapsed_s": 303.4,
+ "new_count": 5,
+ "new": [
+  {
+   "company": "ASML",
+   "title": "Internship-Algorithm/Deep Learning",
+   "location": "San Jose, CA, USA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": true,
+   "url": "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00359297?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-09T16:33Z",
+   "terms": [],
+   "source": [
+    "zapply",
+    "zapply-ml"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "ASML",
+   "title": "Internship - Optical Sensor Researcher",
+   "location": "Wilton, CT, USA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": true,
+   "url": "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00358394?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-09T16:33Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "T-Mobile",
+   "title": "Summer 2027 RF Engineering Internship",
+   "location": "Tampa, Florida",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Tampa-Florida/Summer-2027-RF-Engineering-Internship_REQ385251",
+   "posted_utc": "2026-12-09T10:33Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-09T16:33Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "RTX",
+   "title": "Advanced Technology AISS Engineering Intern (Summer 2027) (Onsite)",
+   "location": "MA-TEWKSBURY-TB2",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01893750?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-09T16:33Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false
+  },
+  {
+   "company": "Abbott",
+   "title": "2027 General Business Cancer Diagnostics Internship",
+   "location": "United States > Madison : 1...",
+   "tier": "C-",
+   "group": "2",
+   "crucial": false,
+   "group_label": "Group 2 (C- tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-abbott-abbottcareers-31163482?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-09T16:33Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,7 +168,7 @@
   },
   "direct:greenhouse": {
    "ok": 502,
-   "items": 40254,
+   "items": 40266,
    "errors": 17
   },
   "direct:ashby": {
@@ -70,9 +187,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 33,
-   "items": 1659,
-   "errors": 52
+   "ok": 35,
+   "items": 1792,
+   "errors": 57
   },
   "direct:google": {
    "ok": 1,
@@ -86,12 +203,12 @@
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1721,
+   "items": 1720,
    "errors": 0
   },
   "direct:lever": {
    "ok": 140,
-   "items": 7122,
+   "items": 7120,
    "errors": 2
   },
   "direct:workable": {
@@ -126,7 +243,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4352,
+   "items": 4351,
    "errors": 0
   },
   "direct:tiktok": {
@@ -161,32 +278,32 @@
   }
  },
  "blocked_families": [],
- "errors": 98,
+ "errors": 103,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 988,
+ "skipped_out_of_time": 981,
  "family_seconds": {
-  "workday": 1714,
-  "oracle": 159,
-  "lever": 137,
-  "greenhouse": 91,
-  "icims": 72,
-  "ashby": 69,
-  "successfactors": 63,
-  "eightfold": 48,
-  "jibe": 48,
-  "smartrecruiters": 30,
-  "bamboohr": 25,
-  "avature": 20,
-  "rippling": 15,
-  "workable": 14,
-  "tiktok": 5,
-  "google": 3,
-  "talentbrew": 2,
+  "workday": 1687,
+  "lever": 228,
+  "oracle": 150,
+  "greenhouse": 73,
+  "successfactors": 55,
+  "ashby": 53,
+  "icims": 42,
+  "eightfold": 41,
+  "jibe": 40,
+  "smartrecruiters": 26,
+  "bamboohr": 22,
+  "avature": 18,
+  "rippling": 14,
+  "workable": 13,
+  "tiktok": 4,
+  "google": 2,
+  "ibm": 2,
   "deshaw": 2,
-  "recruitee": 2,
-  "amazon": 2,
-  "ibm": 1,
+  "amazon": 1,
+  "recruitee": 1,
+  "talentbrew": 1,
   "apple": 1
  }
 }
