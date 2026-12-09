@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-09T01:04:51Z",
- "elapsed_s": 304.2,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-09T01:15:01Z",
+ "elapsed_s": 305.1,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Medtronic",
+   "title": "Business Support Intern Benelux",
+   "location": "2 Locations",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://medtronic.wd1.myworkdayjobs.com/redeploymentmedtroniccareers/job/Heerlen-Limburg-Netherlands/Intern-Business-Support-Benelux_R70695",
+   "posted_utc": "2026-12-08T19:15Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-09T01:15Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -21,7 +45,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 358,
+   "items": 362,
    "errors": 0
   },
   "swejoblists": {
@@ -36,7 +60,7 @@
   },
   "vanshb03": {
    "ok": 1,
-   "items": 2206,
+   "items": 2203,
    "errors": 0
   },
   "speedyapply": {
@@ -51,12 +75,12 @@
   },
   "direct:greenhouse": {
    "ok": 502,
-   "items": 40269,
+   "items": 40271,
    "errors": 17
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 16996,
+   "items": 16995,
    "errors": 15
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 25,
-   "items": 1434,
-   "errors": 80
+   "ok": 38,
+   "items": 2024,
+   "errors": 58
   },
   "direct:google": {
    "ok": 1,
@@ -106,7 +130,7 @@
   },
   "direct:rippling": {
    "ok": 62,
-   "items": 2027,
+   "items": 2028,
    "errors": 3
   },
   "direct:amazon": {
@@ -116,12 +140,12 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4405,
+   "items": 4404,
    "errors": 0
   },
   "direct:avature": {
    "ok": 4,
-   "items": 77,
+   "items": 76,
    "errors": 0
   },
   "direct:oracle": {
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1135,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 125,
+ "errors": 104,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 968,
+ "skipped_out_of_time": 977,
  "family_seconds": {
-  "workday": 1782,
-  "lever": 133,
-  "oracle": 132,
-  "successfactors": 74,
-  "greenhouse": 49,
-  "eightfold": 45,
-  "ashby": 42,
-  "icims": 31,
-  "jibe": 27,
-  "smartrecruiters": 23,
+  "workday": 1805,
+  "oracle": 142,
+  "lever": 136,
+  "successfactors": 53,
+  "greenhouse": 47,
+  "ashby": 45,
+  "jibe": 37,
+  "eightfold": 35,
+  "icims": 27,
+  "smartrecruiters": 25,
+  "bamboohr": 19,
+  "rippling": 17,
   "avature": 14,
-  "bamboohr": 14,
-  "rippling": 13,
-  "workable": 8,
-  "tiktok": 5,
+  "workable": 10,
+  "tiktok": 6,
   "google": 3,
+  "ibm": 2,
+  "deshaw": 2,
   "talentbrew": 2,
-  "deshaw": 1,
-  "ibm": 1,
-  "recruitee": 1,
   "amazon": 1,
+  "recruitee": 1,
   "apple": 1
  }
 }
