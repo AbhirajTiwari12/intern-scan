@@ -1,20 +1,21 @@
 {
- "generated_utc": "2026-12-08T23:58:41Z",
+ "generated_utc": "2026-12-09T00:08:51Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-08T23:53:35Z",
-  "elapsed_s": 305.6,
-  "new_count": 2,
-  "errors": 124,
+  "run_utc": "2026-12-09T00:03:45Z",
+  "elapsed_s": 305.5,
+  "new_count": 1,
+  "errors": 137,
   "blocked_families": [],
-  "skipped_out_of_time": 974,
-  "direct_boards_ok": 1770,
-  "direct_boards_errors": 124,
+  "skipped_out_of_time": 968,
+  "direct_boards_ok": 1763,
+  "direct_boards_errors": 137,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -342,9 +343,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 77,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -738,8 +739,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 447,
+ "count": 448,
  "items": [
+  {
+   "company": "Amazon",
+   "title": "Applied Scientist Intern, Prime Air Flight Sciences \u2014 Vehicle Design, Modeling, & Test,  Vehicle Design & Test, Prime Air-Dev",
+   "location": "Seattle, Washington, USA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://www.amazon.jobs/en/jobs/10623992/applied-scientist-intern-prime-air-flight-sciences-vehicle-design-modeling-test-vehicle-design-test-prime-air-dev",
+   "posted_utc": "2026-12-08T12:00Z",
+   "posted_hours_ago": 12.1,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-09T00:03Z",
+   "terms": [],
+   "source": [
+    "direct:amazon"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-09T00:08Z",
+   "due_hour_utc": "2026-12-09T01:00Z",
+   "due_half_hour_utc": "2026-12-09T00:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-09T00:30Z"
+  },
   {
    "company": "Northrop Grumman",
    "title": "2027 Material Process Engineer Intern- Redondo Beach CA",
