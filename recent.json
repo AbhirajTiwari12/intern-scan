@@ -1,21 +1,20 @@
 {
- "generated_utc": "2026-12-09T23:37:04Z",
+ "generated_utc": "2026-12-09T23:47:17Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-09T23:32:00Z",
-  "elapsed_s": 303.4,
-  "new_count": 0,
+  "run_utc": "2026-12-09T23:42:11Z",
+  "elapsed_s": 305.7,
+  "new_count": 9,
   "errors": 142,
   "blocked_families": [],
-  "skipped_out_of_time": 963,
-  "direct_boards_ok": 1763,
+  "skipped_out_of_time": 956,
+  "direct_boards_ok": 1770,
   "direct_boards_errors": 142,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -29,7 +28,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 684,
+   "postings": 683,
    "err": ""
   },
   {
@@ -343,9 +342,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 75,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -589,7 +588,7 @@
    "company": "Scale AI",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 161,
+   "postings": 162,
    "err": ""
   },
   {
@@ -739,8 +738,294 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 537,
+ "count": 546,
  "items": [
+  {
+   "company": "Meta",
+   "title": "Research Scientist Intern - Image Sensor Design and Characterization",
+   "location": "Redmond, WA",
+   "tier": "A-",
+   "group": "top",
+   "crucial": true,
+   "group_label": "Top tier (B+ or above)",
+   "pursuing": false,
+   "url": "https://www.metacareers.com/jobs/2317716962106354",
+   "posted_utc": "2026-12-09T23:06Z",
+   "posted_hours_ago": 0.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-09T23:42Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-09T23:47Z",
+   "due_hour_utc": "2026-12-10T00:00Z",
+   "due_half_hour_utc": "2026-12-10T00:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-10T00:00Z"
+  },
+  {
+   "company": "Meta",
+   "title": "Research Scientist Intern - Display Optics & Photonics",
+   "location": "Redmond, WA",
+   "tier": "A-",
+   "group": "top",
+   "crucial": true,
+   "group_label": "Top tier (B+ or above)",
+   "pursuing": false,
+   "url": "https://www.metacareers.com/jobs/1816476056131136",
+   "posted_utc": "2026-12-09T23:06Z",
+   "posted_hours_ago": 0.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-09T23:42Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-09T23:47Z",
+   "due_hour_utc": "2026-12-10T00:00Z",
+   "due_half_hour_utc": "2026-12-10T00:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-10T00:00Z"
+  },
+  {
+   "company": "Meta",
+   "title": "Research Scientist Intern - Optical System Researcher",
+   "location": "Redmond, WA",
+   "tier": "A-",
+   "group": "top",
+   "crucial": true,
+   "group_label": "Top tier (B+ or above)",
+   "pursuing": false,
+   "url": "https://www.metacareers.com/jobs/1837238490757659",
+   "posted_utc": "2026-12-09T23:06Z",
+   "posted_hours_ago": 0.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-09T23:42Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-09T23:47Z",
+   "due_hour_utc": "2026-12-10T00:00Z",
+   "due_half_hour_utc": "2026-12-10T00:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-10T00:00Z"
+  },
+  {
+   "company": "KLA",
+   "title": "System Engineer Intern",
+   "location": "Milpitas, CA",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/System-Engineering-Intern_2642445-1",
+   "posted_utc": "2026-12-09T00:00Z",
+   "posted_hours_ago": 23.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-09T23:42Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-09T23:47Z",
+   "due_hour_utc": "2026-12-10T00:00Z",
+   "due_half_hour_utc": "2026-12-10T00:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-10T00:00Z"
+  },
+  {
+   "company": "IBM",
+   "title": "Software Developer Intern 2027 SVL",
+   "location": "San Jose, US",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=133139",
+   "posted_utc": "2026-12-09T12:00Z",
+   "posted_hours_ago": 11.7,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-09T23:42Z",
+   "terms": [],
+   "source": [
+    "direct:ibm"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-09T23:47Z",
+   "due_hour_utc": "2026-12-10T00:00Z",
+   "due_half_hour_utc": "2026-12-10T00:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-10T00:00Z"
+  },
+  {
+   "company": "Genentech",
+   "title": "2027 Fall Intern - Multiple Teams",
+   "location": "South SF",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharmaceutical-Technical-Development---Analytical-Development---Digital-Sciences_202612-131225",
+   "posted_utc": "2026-12-09T00:00Z",
+   "posted_hours_ago": 23.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-09T23:42Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-09T23:47Z",
+   "due_hour_utc": "2026-12-10T00:00Z",
+   "due_half_hour_utc": "2026-12-10T00:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-10T00:00Z"
+  },
+  {
+   "company": "Lowes Foods Grocery Stores",
+   "title": "Data Analytics & Analytics Intern",
+   "location": "Winston-Salem, NC",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://careers-lowesfoods.icims.com/jobs/144326/job?mobile=true&needsRedirect=false",
+   "posted_utc": "2026-12-09T00:00Z",
+   "posted_hours_ago": 23.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-09T23:42Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-09T23:47Z",
+   "due_hour_utc": "2026-12-10T00:00Z",
+   "due_half_hour_utc": "2026-12-10T00:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-10T00:00Z"
+  },
+  {
+   "company": "Roche",
+   "title": "RDS Sequencing Network Intern - Sequencing Software Chapter",
+   "location": "Santa Clara, CA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---RDS-Sequencing-Network---Sequencing-Software-Chapter_202611-129253",
+   "posted_utc": "2026-12-09T00:00Z",
+   "posted_hours_ago": 23.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-09T23:42Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-09T23:47Z",
+   "due_hour_utc": "2026-12-10T00:00Z",
+   "due_half_hour_utc": "2026-12-10T00:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-10T00:00Z"
+  },
+  {
+   "company": "International",
+   "title": "Engineer Intern",
+   "location": "Lisle, IL",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://careers.international.com/jobs/62132?icims=1&lang=en-us",
+   "posted_utc": "2026-12-09T19:20Z",
+   "posted_hours_ago": 4.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-09T23:42Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-09T23:47Z",
+   "due_hour_utc": "2026-12-10T00:00Z",
+   "due_half_hour_utc": "2026-12-10T00:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-10T00:00Z"
+  },
   {
    "company": "Baxter International",
    "title": "Intern, Digital Applications SW-Systems",
