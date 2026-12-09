@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-09T21:04:03Z",
+ "generated_utc": "2026-12-09T21:14:11Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-09T20:58:59Z",
-  "elapsed_s": 303.5,
-  "new_count": 0,
-  "errors": 143,
+  "run_utc": "2026-12-09T21:09:08Z",
+  "elapsed_s": 303.0,
+  "new_count": 2,
+  "errors": 139,
   "blocked_families": [],
-  "skipped_out_of_time": 967,
-  "direct_boards_ok": 1758,
-  "direct_boards_errors": 143,
+  "skipped_out_of_time": 968,
+  "direct_boards_ok": 1761,
+  "direct_boards_errors": 139,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -78,7 +78,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 820,
+   "postings": 821,
    "err": ""
   },
   {
@@ -113,7 +113,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3402,
+   "postings": 3405,
    "err": ""
   },
   {
@@ -351,7 +351,7 @@
    "company": "Brex",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 264,
+   "postings": 268,
    "err": ""
   },
   {
@@ -739,8 +739,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 527,
+ "count": 529,
  "items": [
+  {
+   "company": "Analog Devices",
+   "title": "Manufacturing Test Engineering Intern",
+   "location": "US, MA, Chelmsford, Alpha",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-analogdevices-external-R269924?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-09T21:09Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-09T21:14Z",
+   "due_hour_utc": "2026-12-09T22:00Z",
+   "due_half_hour_utc": "2026-12-09T21:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-09T21:30Z"
+  },
+  {
+   "company": "Lockheed Martin",
+   "title": "IT Health Digital Solutions / AI Intern",
+   "location": "Fort Worth, TX, US; Orlando, FL, US; Owego, NY, US; Littleton, CO, US; Middlebury, CT, US; Arlington, VA, US",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477363194",
+   "posted_utc": "2026-12-09T20:58Z",
+   "posted_hours_ago": 0.2,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-09T21:09Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": true,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-09T21:14Z",
+   "due_hour_utc": "2026-12-09T22:00Z",
+   "due_half_hour_utc": "2026-12-09T21:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-09T21:30Z"
+  },
   {
    "company": "Lanteris Space",
    "title": "Flight Software Intern, Integrated Computer Unit (ICU)",
