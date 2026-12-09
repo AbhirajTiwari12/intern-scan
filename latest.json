@@ -1,25 +1,94 @@
 {
- "run_utc": "2026-12-09T15:21:57Z",
- "elapsed_s": 304.9,
- "new_count": 1,
+ "run_utc": "2026-12-09T15:32:08Z",
+ "elapsed_s": 306.0,
+ "new_count": 4,
  "new": [
   {
-   "company": "Nasdaq",
-   "title": "Issuer Surveillance Analyst (Student)",
-   "location": "Vilnius",
+   "company": "Bosch",
+   "title": "HR Intern - Winter 2027",
+   "location": "Farmington Hills, MI, us",
    "tier": "C",
    "group": "1",
    "crucial": false,
    "group_label": "Group 1 (B to C tier)",
    "pursuing": false,
-   "url": "https://job-boards.greenhouse.io/nasdaq/jobs/4536616009",
-   "posted_utc": "2026-12-09T15:16Z",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166256559",
+   "posted_utc": "2026-12-09T15:26Z",
    "posted_hours_ago": 0.1,
    "posted_precision": "exact",
-   "first_seen_utc": "2026-12-09T15:21Z",
+   "first_seen_utc": "2026-12-09T15:32Z",
    "terms": [],
    "source": [
-    "direct:greenhouse"
+    "direct:smartrecruiters"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "State Street",
+   "title": "State Street Enterprise Risk Management - Strategic Risk - Summer Internship 2027",
+   "location": "Boston, Massachusetts",
+   "tier": "C-",
+   "group": "2",
+   "crucial": false,
+   "group_label": "Group 2 (C- tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-statestreet-global-R-802124?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-09T15:32Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Bosch Home Comfort",
+   "title": "HR Intern - Winter 2027",
+   "location": "Farmington Hills, MI, us",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166256559",
+   "posted_utc": "2026-12-09T15:26Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-09T15:32Z",
+   "terms": [],
+   "source": [
+    "direct:smartrecruiters"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Robert Bosch Venture Capital",
+   "title": "HR Intern - Winter 2027",
+   "location": "Farmington Hills, MI, us",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166256559",
+   "posted_utc": "2026-12-09T15:26Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-09T15:32Z",
+   "terms": [],
+   "source": [
+    "direct:smartrecruiters"
    ],
    "eligibility": "ok",
    "eligibility_note": "",
@@ -40,7 +109,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 331,
+   "items": 330,
    "errors": 0
   },
   "applyguy": {
@@ -75,12 +144,12 @@
   },
   "direct:greenhouse": {
    "ok": 502,
-   "items": 40254,
+   "items": 40252,
    "errors": 17
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 16971,
+   "items": 16967,
    "errors": 15
   },
   "direct:apple": {
@@ -94,9 +163,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 16,
-   "items": 814,
-   "errors": 90
+   "ok": 29,
+   "items": 1507,
+   "errors": 58
   },
   "direct:google": {
    "ok": 1,
@@ -110,13 +179,13 @@
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1713,
+   "items": 1715,
    "errors": 0
   },
   "direct:lever": {
-   "ok": 140,
-   "items": 7119,
-   "errors": 2
+   "ok": 139,
+   "items": 6983,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 79,
@@ -164,9 +233,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1134,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -185,30 +254,30 @@
   }
  },
  "blocked_families": [],
- "errors": 136,
+ "errors": 104,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 967,
+ "skipped_out_of_time": 986,
  "family_seconds": {
-  "workday": 1762,
-  "oracle": 138,
-  "lever": 124,
-  "greenhouse": 71,
-  "ashby": 61,
-  "successfactors": 57,
-  "eightfold": 50,
-  "icims": 49,
-  "jibe": 39,
-  "smartrecruiters": 27,
-  "avature": 26,
-  "bamboohr": 18,
+  "workday": 1672,
+  "lever": 185,
+  "oracle": 133,
+  "greenhouse": 55,
+  "ashby": 52,
+  "successfactors": 37,
+  "icims": 34,
+  "eightfold": 32,
+  "jibe": 29,
+  "smartrecruiters": 23,
+  "avature": 18,
+  "bamboohr": 16,
   "rippling": 13,
-  "workable": 12,
-  "tiktok": 5,
-  "google": 3,
+  "workable": 8,
+  "tiktok": 8,
+  "google": 4,
+  "ibm": 3,
   "deshaw": 2,
   "talentbrew": 1,
-  "ibm": 1,
   "amazon": 1,
   "recruitee": 1,
   "apple": 1
