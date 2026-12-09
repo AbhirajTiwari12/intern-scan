@@ -1,31 +1,76 @@
 {
- "run_utc": "2026-12-09T20:18:07Z",
- "elapsed_s": 303.2,
- "new_count": 0,
+ "run_utc": "2026-12-09T20:28:19Z",
+ "elapsed_s": 304.1,
+ "new_count": 3,
  "new": [
   {
-   "company": "Castelion",
-   "title": "Development Test Engineer Intern",
-   "location": "Torrance, CA",
-   "tier": "B",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
+   "company": "Lightmatter",
+   "title": "Laser Development Intern \u2013 Summer 2027",
+   "location": "Mountain View, CA",
+   "tier": "B+",
+   "group": "top",
+   "crucial": true,
+   "group_label": "Top tier (B+ or above)",
    "pursuing": false,
-   "url": "https://job-boards.greenhouse.io/castelioncorporation/jobs/4545121009",
-   "posted_utc": "2026-12-09T20:16Z",
+   "url": "https://boards.greenhouse.io/lightmatter/jobs/5506048008?gh_jid=5506048008",
+   "posted_utc": "2026-12-09T20:28Z",
    "posted_hours_ago": 0.0,
    "posted_precision": "exact",
-   "first_seen_utc": "2026-12-09T20:18Z",
+   "first_seen_utc": "2026-12-09T20:28Z",
    "terms": [],
    "source": [
     "direct:greenhouse"
    ],
-   "eligibility": "citizen_or_clearance",
-   "eligibility_note": "e may be contingent upon your ability to obtain and maintain the required U.S. Government security clearance or other government authorization, and to satisfy any citizenship or other eligibility re",
+   "eligibility": "us_person",
+   "eligibility_note": "isability, age, veteran status, and other protected status as required by applicable law. Export Control Candidates should have capacity to comply with the federally mandated requirements of U.S",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Renesas",
+   "title": "Reliability Stress Lab Engineering Intern",
+   "location": "Palm Bay, Florida, us",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://jobs.smartrecruiters.com/RenesasElectronics/744000166307190",
+   "posted_utc": "2026-12-09T20:23Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-09T20:28Z",
+   "terms": [],
+   "source": [
+    "direct:smartrecruiters"
+   ],
+   "eligibility": "us_person",
+   "eligibility_note": "on Statement . Renesas Electronics deals with dual-use technology that is subject to U.S. export controls regulations. Under these regulations it may be necessary for Renesas to obtain U.S. gove",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "RTX",
+   "title": "Application Resiliency & Governance Intern (Summer 2027)",
+   "location": "CT-FARMINGTON",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01892718?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-09T20:28Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
    "citizen_heavy_company": true,
-   "dc_area": false,
-   "skip_reason": "posting requires U.S. citizenship or a clearance"
+   "dc_area": false
   }
  ],
  "sources": {
@@ -46,7 +91,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 353,
+   "items": 349,
    "errors": 0
   },
   "swejoblists": {
@@ -76,7 +121,7 @@
   },
   "direct:greenhouse": {
    "ok": 502,
-   "items": 40270,
+   "items": 40271,
    "errors": 17
   },
   "direct:ashby": {
@@ -95,9 +140,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 16,
-   "items": 942,
-   "errors": 95
+   "ok": 13,
+   "items": 826,
+   "errors": 93
   },
   "direct:google": {
    "ok": 1,
@@ -111,7 +156,7 @@
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1724,
+   "items": 1723,
    "errors": 0
   },
   "direct:lever": {
@@ -141,12 +186,12 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4406,
+   "items": 4405,
    "errors": 0
   },
   "direct:avature": {
    "ok": 4,
-   "items": 76,
+   "items": 77,
    "errors": 0
   },
   "direct:oracle": {
@@ -176,7 +221,7 @@
   },
   "direct:bamboohr": {
    "ok": 47,
-   "items": 831,
+   "items": 830,
    "errors": 0
   },
   "direct:recruitee": {
@@ -186,32 +231,32 @@
   }
  },
  "blocked_families": [],
- "errors": 142,
+ "errors": 140,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 962,
+ "skipped_out_of_time": 967,
  "family_seconds": {
-  "workday": 1768,
-  "lever": 156,
-  "oracle": 135,
-  "successfactors": 65,
-  "greenhouse": 48,
-  "eightfold": 41,
-  "icims": 34,
-  "ashby": 33,
-  "jibe": 25,
-  "smartrecruiters": 22,
-  "bamboohr": 15,
-  "avature": 15,
-  "rippling": 13,
-  "workable": 8,
-  "tiktok": 5,
-  "google": 2,
-  "ibm": 2,
-  "talentbrew": 1,
-  "deshaw": 1,
-  "recruitee": 1,
+  "workday": 1790,
+  "lever": 148,
+  "oracle": 143,
+  "greenhouse": 68,
+  "successfactors": 62,
+  "ashby": 48,
+  "icims": 42,
+  "jibe": 39,
+  "smartrecruiters": 25,
+  "eightfold": 25,
+  "bamboohr": 19,
+  "avature": 16,
+  "rippling": 14,
+  "workable": 12,
+  "tiktok": 8,
+  "google": 3,
+  "deshaw": 2,
   "amazon": 1,
+  "talentbrew": 1,
+  "recruitee": 1,
+  "ibm": 1,
   "apple": 1
  }
 }

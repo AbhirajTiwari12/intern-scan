@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-09T20:23:11Z",
+ "generated_utc": "2026-12-09T20:33:23Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-09T20:18:07Z",
-  "elapsed_s": 303.2,
-  "new_count": 0,
-  "errors": 142,
+  "run_utc": "2026-12-09T20:28:19Z",
+  "elapsed_s": 304.1,
+  "new_count": 3,
+  "errors": 140,
   "blocked_families": [],
-  "skipped_out_of_time": 962,
-  "direct_boards_ok": 1764,
-  "direct_boards_errors": 142,
+  "skipped_out_of_time": 967,
+  "direct_boards_ok": 1761,
+  "direct_boards_errors": 140,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -113,14 +113,14 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3399,
+   "postings": 3400,
    "err": ""
   },
   {
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 739,
+   "postings": 738,
    "err": ""
   },
   {
@@ -141,14 +141,14 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2641,
+   "postings": 2640,
    "err": ""
   },
   {
    "company": "Applied Intuition",
    "ats": "ashby",
    "ok": true,
-   "postings": 302,
+   "postings": 301,
    "err": ""
   },
   {
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -372,7 +372,7 @@
    "company": "Commonwealth Fusion",
    "ats": "lever",
    "ok": true,
-   "postings": 142,
+   "postings": 141,
    "err": ""
   },
   {
@@ -470,7 +470,7 @@
    "company": "Lightmatter",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 85,
+   "postings": 86,
    "err": ""
   },
   {
@@ -739,8 +739,98 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 517,
+ "count": 520,
  "items": [
+  {
+   "company": "Lightmatter",
+   "title": "Laser Development Intern \u2013 Summer 2027",
+   "location": "Mountain View, CA",
+   "tier": "B+",
+   "group": "top",
+   "crucial": true,
+   "group_label": "Top tier (B+ or above)",
+   "pursuing": false,
+   "url": "https://boards.greenhouse.io/lightmatter/jobs/5506048008?gh_jid=5506048008",
+   "posted_utc": "2026-12-09T20:28Z",
+   "posted_hours_ago": 0.0,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-09T20:28Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "us_person",
+   "eligibility_note": "isability, age, veteran status, and other protected status as required by applicable law. Export Control Candidates should have capacity to comply with the federally mandated requirements of U.S",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "top",
+   "published_utc": "2026-12-09T20:33Z",
+   "due_hour_utc": "2026-12-09T21:00Z",
+   "due_half_hour_utc": "2026-12-09T21:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-09T21:00Z"
+  },
+  {
+   "company": "Renesas",
+   "title": "Reliability Stress Lab Engineering Intern",
+   "location": "Palm Bay, Florida, us",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://jobs.smartrecruiters.com/RenesasElectronics/744000166307190",
+   "posted_utc": "2026-12-09T20:23Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-09T20:28Z",
+   "terms": [],
+   "source": [
+    "direct:smartrecruiters"
+   ],
+   "eligibility": "us_person",
+   "eligibility_note": "on Statement . Renesas Electronics deals with dual-use technology that is subject to U.S. export controls regulations. Under these regulations it may be necessary for Renesas to obtain U.S. gove",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-09T20:33Z",
+   "due_hour_utc": "2026-12-09T21:00Z",
+   "due_half_hour_utc": "2026-12-09T21:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-09T21:00Z"
+  },
+  {
+   "company": "RTX",
+   "title": "Application Resiliency & Governance Intern (Summer 2027)",
+   "location": "CT-FARMINGTON",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01892718?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-09T20:28Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-09T20:33Z",
+   "due_hour_utc": "2026-12-09T21:00Z",
+   "due_half_hour_utc": "2026-12-09T21:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-09T21:00Z"
+  },
   {
    "company": "Renesas",
    "title": "Failure Analysis Engineering Intern",
