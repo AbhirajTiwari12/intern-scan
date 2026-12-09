@@ -1,21 +1,21 @@
 {
- "generated_utc": "2026-12-09T15:37:14Z",
+ "generated_utc": "2026-12-09T15:47:28Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-09T15:32:08Z",
-  "elapsed_s": 306.0,
-  "new_count": 4,
-  "errors": 104,
+  "run_utc": "2026-12-09T15:42:23Z",
+  "elapsed_s": 304.2,
+  "new_count": 1,
+  "errors": 130,
   "blocked_families": [],
-  "skipped_out_of_time": 986,
-  "direct_boards_ok": 1778,
-  "direct_boards_errors": 104,
+  "skipped_out_of_time": 974,
+  "direct_boards_ok": 1764,
+  "direct_boards_errors": 130,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
-   "Commonwealth Fusion",
+   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -141,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2627,
+   "postings": 2628,
    "err": ""
   },
   {
@@ -176,7 +176,7 @@
    "company": "DRW",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 144,
+   "postings": 145,
    "err": ""
   },
   {
@@ -197,7 +197,7 @@
    "company": "Figma",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 144,
+   "postings": 145,
    "err": ""
   },
   {
@@ -343,9 +343,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 76,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -371,9 +371,9 @@
   {
    "company": "Commonwealth Fusion",
    "ats": "lever",
-   "ok": false,
+   "ok": true,
    "postings": 137,
-   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"cfsenergy\"}: TimeoutError The read operation timed out"
+   "err": ""
   },
   {
    "company": "Decagon",
@@ -414,7 +414,7 @@
    "company": "Glean",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 113,
+   "postings": 112,
    "err": ""
   },
   {
@@ -596,7 +596,7 @@
    "company": "Sierra",
    "ats": "ashby",
    "ok": true,
-   "postings": 200,
+   "postings": 199,
    "err": ""
   },
   {
@@ -694,7 +694,7 @@
    "company": "Qualcomm",
    "ats": "eightfold",
    "ok": true,
-   "postings": 63,
+   "postings": 62,
    "err": ""
   },
   {
@@ -739,8 +739,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 446,
+ "count": 447,
  "items": [
+  {
+   "company": "Menasha Corporation",
+   "title": "Pricing Data Governance Intern",
+   "location": "Neenah, Wisconsin",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-menasha-menashacorp-R16565?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-09T15:42Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-09T15:47Z",
+   "due_hour_utc": "2026-12-09T16:00Z",
+   "due_half_hour_utc": "2026-12-09T16:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-09T16:00Z"
+  },
   {
    "company": "Bosch",
    "title": "HR Intern - Winter 2027",
