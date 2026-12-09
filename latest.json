@@ -1,57 +1,8 @@
 {
- "run_utc": "2026-12-09T11:37:11Z",
- "elapsed_s": 304.3,
- "new_count": 2,
- "new": [
-  {
-   "company": "IBM",
-   "title": "Process Associate Intern",
-   "location": "Multiple Cities",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=147632",
-   "posted_utc": "2026-12-09T12:00Z",
-   "posted_hours_ago": -0.4,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-09T11:37Z",
-   "terms": [],
-   "source": [
-    "direct:ibm"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "Ascension",
-   "title": "Technology Analyst Intern",
-   "location": "Remote in USA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jobs.ascension.org/us/en/job/33927",
-   "posted_utc": "2026-12-09T11:14Z",
-   "posted_hours_ago": 0.4,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-09T11:37Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-09T11:47:31Z",
+ "elapsed_s": 303.4,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -70,7 +21,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 356,
+   "items": 360,
    "errors": 0
   },
   "swejoblists": {
@@ -100,7 +51,7 @@
   },
   "direct:greenhouse": {
    "ok": 502,
-   "items": 40271,
+   "items": 40269,
    "errors": 17
   },
   "direct:ashby": {
@@ -119,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 20,
-   "items": 1218,
-   "errors": 78
+   "ok": 11,
+   "items": 622,
+   "errors": 97
   },
   "direct:google": {
    "ok": 1,
@@ -140,12 +91,12 @@
   },
   "direct:lever": {
    "ok": 140,
-   "items": 7121,
+   "items": 7120,
    "errors": 2
   },
   "direct:workable": {
    "ok": 79,
-   "items": 317,
+   "items": 318,
    "errors": 5
   },
   "direct:eightfold": {
@@ -155,7 +106,7 @@
   },
   "direct:rippling": {
    "ok": 62,
-   "items": 2028,
+   "items": 2030,
    "errors": 3
   },
   "direct:amazon": {
@@ -165,7 +116,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4403,
+   "items": 4404,
    "errors": 0
   },
   "direct:avature": {
@@ -189,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1133,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -210,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 124,
+ "errors": 142,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 975,
+ "skipped_out_of_time": 965,
  "family_seconds": {
-  "workday": 1686,
-  "lever": 153,
-  "oracle": 146,
-  "icims": 75,
-  "successfactors": 71,
-  "greenhouse": 58,
-  "ashby": 55,
-  "jibe": 54,
+  "workday": 1726,
+  "oracle": 141,
+  "lever": 102,
+  "icims": 64,
+  "successfactors": 61,
+  "ashby": 54,
+  "jibe": 49,
+  "greenhouse": 45,
+  "eightfold": 37,
   "smartrecruiters": 27,
-  "eightfold": 23,
-  "bamboohr": 23,
-  "avature": 18,
+  "bamboohr": 20,
+  "avature": 17,
   "workable": 13,
-  "rippling": 9,
-  "tiktok": 6,
-  "google": 4,
+  "rippling": 8,
+  "tiktok": 8,
+  "google": 3,
   "deshaw": 2,
-  "amazon": 2,
-  "ibm": 1,
-  "recruitee": 1,
+  "recruitee": 2,
+  "ibm": 2,
   "talentbrew": 1,
+  "amazon": 1,
   "apple": 0
  }
 }

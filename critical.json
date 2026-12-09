@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-09T11:42:16Z",
+ "generated_utc": "2026-12-09T11:52:35Z",
  "window_hours": 72,
  "rule": "Alert every row whose published_utc is after the last alert you sent (or, with no memory, in the 60 minutes before this run). published_utc is set once per posting, so a row never changes or comes back.",
- "count": 131,
+ "count": 130,
  "items": [
   {
    "company": "IBM",
@@ -3934,36 +3934,6 @@
    "due_half_hour_utc": "2026-12-06T22:00Z",
    "fast": true,
    "send_slot_utc": "2026-12-06T22:00Z"
-  },
-  {
-   "company": "Honeywell",
-   "title": "Information Systems, IT, Cyber Engineer & Data Science - Summer 2027 Intern (US Person Required)",
-   "location": "United States",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/oracle-honeywell-155554?s=gh-awesome-ml-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-06T11:46Z",
-   "terms": [],
-   "source": [
-    "zapply-ml"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-06T11:51Z",
-   "due_hour_utc": "2026-12-06T12:00Z",
-   "due_half_hour_utc": "2026-12-06T12:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-06T12:00Z"
   }
  ]
 }
