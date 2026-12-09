@@ -1,27 +1,50 @@
 {
- "run_utc": "2026-12-09T19:27:10Z",
- "elapsed_s": 304.4,
- "new_count": 1,
+ "run_utc": "2026-12-09T19:37:23Z",
+ "elapsed_s": 305.8,
+ "new_count": 2,
  "new": [
   {
-   "company": "Bloomberg",
-   "title": "2027 Product Design Intern - New York",
-   "location": "New York, New York, United States of America",
-   "tier": "B",
+   "company": "Samsung",
+   "title": "2027 Summer Intern, Wireless Connectivity & AI Incubation Research",
+   "location": "6105 Tennyson Pkwy, Suite 300, Plano TX 75024",
+   "tier": "C+",
    "group": "1",
-   "crucial": true,
+   "crucial": false,
    "group_label": "Group 1 (B to C tier)",
    "pursuing": false,
-   "url": "https://bloomberg.avature.net/careers/JobDetail/2027-Product-Design-Intern-New-York/46522",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-09T19:27Z",
+   "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971836002",
+   "posted_utc": "2026-12-09T19:34Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-09T19:37Z",
    "terms": [],
    "source": [
-    "direct:avature"
+    "direct:greenhouse"
    ],
-   "eligibility": "unknown",
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Hypercubic",
+   "title": "Founding Software Engineer (Backend) - Intern",
+   "location": "San Francisco",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.ashbyhq.com/hypercubic/3eccd189-8e95-4279-abf5-b790534fca2f",
+   "posted_utc": "2026-12-09T19:34Z",
+   "posted_hours_ago": 0.0,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-09T19:37Z",
+   "terms": [],
+   "source": [
+    "direct:ashby"
+   ],
+   "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
    "dc_area": false
@@ -75,12 +98,12 @@
   },
   "direct:greenhouse": {
    "ok": 502,
-   "items": 40258,
+   "items": 40259,
    "errors": 17
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 16971,
+   "items": 16966,
    "errors": 15
   },
   "direct:apple": {
@@ -94,8 +117,8 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 17,
-   "items": 881,
+   "ok": 19,
+   "items": 1038,
    "errors": 94
   },
   "direct:google": {
@@ -124,9 +147,9 @@
    "errors": 5
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 471,
-   "errors": 0
+   "ok": 9,
+   "items": 415,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 62,
@@ -150,7 +173,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4301,
+   "items": 4351,
    "errors": 0
   },
   "direct:tiktok": {
@@ -175,7 +198,7 @@
   },
   "direct:bamboohr": {
    "ok": 47,
-   "items": 832,
+   "items": 830,
    "errors": 0
   },
   "direct:recruitee": {
@@ -185,32 +208,32 @@
   }
  },
  "blocked_families": [],
- "errors": 140,
+ "errors": 141,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 962,
+ "skipped_out_of_time": 960,
  "family_seconds": {
-  "workday": 1789,
-  "oracle": 140,
-  "lever": 109,
-  "greenhouse": 68,
-  "ashby": 56,
-  "successfactors": 54,
-  "icims": 43,
-  "jibe": 37,
-  "smartrecruiters": 24,
-  "eightfold": 23,
-  "bamboohr": 18,
-  "avature": 16,
-  "rippling": 14,
-  "workable": 12,
+  "workday": 1798,
+  "oracle": 182,
+  "lever": 131,
+  "successfactors": 69,
+  "icims": 66,
+  "greenhouse": 55,
+  "jibe": 53,
+  "ashby": 52,
+  "eightfold": 31,
+  "smartrecruiters": 30,
+  "bamboohr": 21,
+  "avature": 20,
+  "workable": 14,
+  "rippling": 10,
   "tiktok": 4,
-  "google": 3,
-  "deshaw": 2,
-  "amazon": 2,
+  "google": 4,
   "ibm": 2,
-  "recruitee": 1,
+  "deshaw": 2,
+  "recruitee": 2,
   "talentbrew": 1,
+  "amazon": 1,
   "apple": 1
  }
 }
