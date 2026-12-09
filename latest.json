@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-09T12:07:47Z",
- "elapsed_s": 304.2,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-09T12:17:56Z",
+ "elapsed_s": 304.3,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Ericsson",
+   "title": "Integration Engineer Intern",
+   "location": "Plano, TX",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/1VK?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-09T12:17Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -21,7 +45,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 360,
+   "items": 356,
    "errors": 0
   },
   "swejoblists": {
@@ -36,7 +60,7 @@
   },
   "vanshb03": {
    "ok": 1,
-   "items": 2208,
+   "items": 2209,
    "errors": 0
   },
   "speedyapply": {
@@ -51,7 +75,7 @@
   },
   "direct:greenhouse": {
    "ok": 502,
-   "items": 40269,
+   "items": 40274,
    "errors": 17
   },
   "direct:ashby": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 12,
-   "items": 697,
-   "errors": 97
+   "ok": 20,
+   "items": 1076,
+   "errors": 102
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +114,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 6239,
-   "errors": 3
+   "ok": 140,
+   "items": 7122,
+   "errors": 2
   },
   "direct:workable": {
    "ok": 79,
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1133,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 143,
+ "errors": 148,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 964,
+ "skipped_out_of_time": 951,
  "family_seconds": {
-  "workday": 1716,
-  "lever": 187,
-  "oracle": 140,
-  "greenhouse": 48,
-  "ashby": 44,
+  "workday": 1794,
+  "lever": 145,
+  "oracle": 139,
+  "greenhouse": 54,
+  "ashby": 46,
+  "successfactors": 46,
   "eightfold": 41,
-  "icims": 30,
-  "jibe": 27,
-  "successfactors": 26,
-  "smartrecruiters": 25,
+  "icims": 31,
+  "jibe": 28,
+  "smartrecruiters": 23,
   "avature": 16,
-  "bamboohr": 13,
+  "bamboohr": 14,
   "rippling": 13,
-  "workable": 9,
-  "tiktok": 4,
+  "workable": 8,
+  "tiktok": 5,
   "google": 3,
+  "ibm": 2,
   "deshaw": 1,
-  "ibm": 1,
+  "talentbrew": 1,
   "recruitee": 1,
   "amazon": 1,
-  "talentbrew": 1,
   "apple": 1
  }
 }
