@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-09T21:44:47Z",
+ "generated_utc": "2026-12-09T21:55:00Z",
  "window_hours": 72,
  "rule": "Alert every row whose published_utc is after the last alert you sent (or, with no memory, in the 60 minutes before this run). published_utc is set once per posting, so a row never changes or comes back.",
- "count": 168,
+ "count": 167,
  "items": [
   {
    "company": "GE",
@@ -5046,36 +5046,6 @@
    "due_half_hour_utc": "2026-12-06T22:30Z",
    "fast": true,
    "send_slot_utc": "2026-12-06T22:30Z"
-  },
-  {
-   "company": "KLA",
-   "title": "Supply Chain Network Optimization Intern",
-   "location": "2 Locations",
-   "tier": "B-",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://kla.wd1.myworkdayjobs.com/UR/job/USA-CA-Milpitas-KLA/Supply-Chain-Network-Optimization-Intern_2643708",
-   "posted_utc": "2026-12-05T15:47Z",
-   "posted_hours_ago": 30.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-06T21:47Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-06T21:52Z",
-   "due_hour_utc": "2026-12-06T22:00Z",
-   "due_half_hour_utc": "2026-12-06T22:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-06T22:00Z"
   }
  ]
 }

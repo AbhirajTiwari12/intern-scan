@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-09T21:44:47Z",
+ "generated_utc": "2026-12-09T21:55:00Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-09T21:39:42Z",
-  "elapsed_s": 304.6,
-  "new_count": 3,
-  "errors": 119,
+  "run_utc": "2026-12-09T21:49:55Z",
+  "elapsed_s": 305.0,
+  "new_count": 1,
+  "errors": 127,
   "blocked_families": [],
-  "skipped_out_of_time": 983,
-  "direct_boards_ok": 1766,
-  "direct_boards_errors": 119,
+  "skipped_out_of_time": 979,
+  "direct_boards_ok": 1762,
+  "direct_boards_errors": 127,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -20,7 +20,6 @@
    "GM",
    "Google DeepMind",
    "Groq",
-   "NVIDIA",
    "xAI"
   ]
  },
@@ -29,7 +28,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 685,
+   "postings": 684,
    "err": ""
   },
   {
@@ -57,7 +56,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 879,
+   "postings": 880,
    "err": ""
   },
   {
@@ -98,29 +97,29 @@
   {
    "company": "NVIDIA",
    "ats": "workday",
-   "ok": false,
-   "postings": 244,
-   "err": "myworkdayjobs.com\", \"site\": \"NVIDIAExternalCareerSite\", \"tenant\": \"nvidia\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "postings": 245,
+   "err": ""
   },
   {
    "company": "Physical Intelligence",
    "ats": "ashby",
    "ok": true,
-   "postings": 44,
+   "postings": 43,
    "err": ""
   },
   {
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3399,
+   "postings": 3398,
    "err": ""
   },
   {
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 738,
+   "postings": 739,
    "err": ""
   },
   {
@@ -141,7 +140,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2637,
+   "postings": 2632,
    "err": ""
   },
   {
@@ -324,7 +323,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -379,7 +378,7 @@
    "company": "Decagon",
    "ats": "ashby",
    "ok": true,
-   "postings": 88,
+   "postings": 89,
    "err": ""
   },
   {
@@ -505,7 +504,7 @@
    "company": "Notion",
    "ats": "ashby",
    "ok": true,
-   "postings": 171,
+   "postings": 172,
    "err": ""
   },
   {
@@ -575,7 +574,7 @@
    "company": "Roblox",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 259,
+   "postings": 258,
    "err": ""
   },
   {
@@ -741,6 +740,36 @@
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
  "count": 531,
  "items": [
+  {
+   "company": "iCapital Network",
+   "title": "AI - Summer 2027 Intern",
+   "location": "New York, New York, United States",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958792002",
+   "posted_utc": "2026-12-09T21:42Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-09T21:49Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-09T21:55Z",
+   "due_hour_utc": "2026-12-09T22:00Z",
+   "due_half_hour_utc": "2026-12-09T22:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-09T22:00Z"
+  },
   {
    "company": "GE",
    "title": "Decarbonization Analyst Intern \u2013 Scope 3 Category 11 & SBTi",
@@ -16862,39 +16891,9 @@
    "due_half_hour_utc": "2026-12-06T22:30Z",
    "fast": true,
    "send_slot_utc": "2026-12-06T22:30Z"
-  },
-  {
-   "company": "KLA",
-   "title": "Supply Chain Network Optimization Intern",
-   "location": "2 Locations",
-   "tier": "B-",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://kla.wd1.myworkdayjobs.com/UR/job/USA-CA-Milpitas-KLA/Supply-Chain-Network-Optimization-Intern_2643708",
-   "posted_utc": "2026-12-05T15:47Z",
-   "posted_hours_ago": 30.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-06T21:47Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-06T21:52Z",
-   "due_hour_utc": "2026-12-06T22:00Z",
-   "due_half_hour_utc": "2026-12-06T22:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-06T22:00Z"
   }
  ],
- "backfill_count": 14,
+ "backfill_count": 9,
  "backfill": [
   {
    "company": "Lucid",
@@ -17167,156 +17166,6 @@
    "due_half_hour_utc": "2026-12-07T11:00Z",
    "fast": true,
    "send_slot_utc": "2026-12-07T11:00Z"
-  },
-  {
-   "company": "Intel",
-   "title": "GPU Pre SIlicon Validation Intern",
-   "location": "Costa Rica, San Jose",
-   "tier": "B-",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://intel.wd1.myworkdayjobs.com/external/job/Costa-Rica-San-Jose/GPU-Pre-SIlicon-Validation-Intern_JR0289484-1",
-   "posted_utc": "2026-12-02T21:47Z",
-   "posted_hours_ago": 96.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-06T21:47Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-06T21:52Z",
-   "due_hour_utc": "2026-12-06T22:00Z",
-   "due_half_hour_utc": "2026-12-06T22:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-06T22:00Z"
-  },
-  {
-   "company": "Intel",
-   "title": "GPU Pre SIlicon Performance Validation Student Worker",
-   "location": "Costa Rica, San Jose",
-   "tier": "B-",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://intel.wd1.myworkdayjobs.com/external/job/Costa-Rica-San-Jose/GPU-Pre-SIlicon-Performance-Validation-Student-Worker_JR0289480",
-   "posted_utc": "2026-12-02T21:47Z",
-   "posted_hours_ago": 96.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-06T21:47Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-06T21:52Z",
-   "due_hour_utc": "2026-12-06T22:00Z",
-   "due_half_hour_utc": "2026-12-06T22:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-06T22:00Z"
-  },
-  {
-   "company": "Intel",
-   "title": "GPU Design Integration Student Worker",
-   "location": "Costa Rica, San Jose",
-   "tier": "B-",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://intel.wd1.myworkdayjobs.com/external/job/Costa-Rica-San-Jose/GPU-Design-Integration-Student-Worker_JR0289487",
-   "posted_utc": "2026-12-02T21:47Z",
-   "posted_hours_ago": 96.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-06T21:47Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-06T21:52Z",
-   "due_hour_utc": "2026-12-06T22:00Z",
-   "due_half_hour_utc": "2026-12-06T22:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-06T22:00Z"
-  },
-  {
-   "company": "Intel",
-   "title": "GPU Software Development Student Worker",
-   "location": "Costa Rica, San Jose",
-   "tier": "B-",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://intel.wd1.myworkdayjobs.com/external/job/Costa-Rica-San-Jose/GPU-Software-Development-Student-Worker_JR0289482",
-   "posted_utc": "2026-12-02T21:47Z",
-   "posted_hours_ago": 96.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-06T21:47Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-06T21:52Z",
-   "due_hour_utc": "2026-12-06T22:00Z",
-   "due_half_hour_utc": "2026-12-06T22:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-06T22:00Z"
-  },
-  {
-   "company": "Intel",
-   "title": "IT LTG Student Systems Analyst",
-   "location": "Costa Rica, San Jose",
-   "tier": "B-",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://intel.wd1.myworkdayjobs.com/external/job/Costa-Rica-San-Jose/IT-LTG-Student-Systems-Analyst_JR0288638",
-   "posted_utc": "2026-12-03T21:47Z",
-   "posted_hours_ago": 72.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-06T21:47Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-06T21:52Z",
-   "due_hour_utc": "2026-12-06T22:00Z",
-   "due_half_hour_utc": "2026-12-06T22:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-06T22:00Z"
   }
  ]
 }
