@@ -1,6 +1,6 @@
 {
- "run_utc": "2026-12-09T07:22:10Z",
- "elapsed_s": 304.1,
+ "run_utc": "2026-12-09T07:32:21Z",
+ "elapsed_s": 305.7,
  "new_count": 0,
  "new": [],
  "sources": {
@@ -51,12 +51,12 @@
   },
   "direct:greenhouse": {
    "ok": 502,
-   "items": 40289,
+   "items": 40291,
    "errors": 17
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 16990,
+   "items": 16993,
    "errors": 15
   },
   "direct:apple": {
@@ -70,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 11,
-   "items": 673,
-   "errors": 93
+   "ok": 19,
+   "items": 1244,
+   "errors": 80
   },
   "direct:google": {
    "ok": 1,
@@ -125,9 +125,9 @@
    "errors": 0
   },
   "direct:oracle": {
-   "ok": 102,
-   "items": 4305,
-   "errors": 1
+   "ok": 103,
+   "items": 4355,
+   "errors": 0
   },
   "direct:tiktok": {
    "ok": 1,
@@ -161,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 140,
+ "errors": 126,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 969,
+ "skipped_out_of_time": 974,
  "family_seconds": {
-  "workday": 1701,
-  "lever": 146,
-  "oracle": 121,
-  "greenhouse": 49,
-  "successfactors": 47,
-  "ashby": 42,
-  "eightfold": 41,
-  "icims": 32,
-  "jibe": 30,
-  "smartrecruiters": 22,
-  "bamboohr": 15,
-  "rippling": 14,
-  "avature": 14,
-  "tiktok": 8,
+  "workday": 1725,
+  "oracle": 131,
+  "lever": 131,
+  "ashby": 54,
+  "greenhouse": 46,
+  "icims": 45,
+  "successfactors": 44,
+  "eightfold": 32,
+  "jibe": 29,
+  "smartrecruiters": 24,
+  "avature": 15,
+  "bamboohr": 14,
+  "rippling": 13,
   "workable": 7,
-  "google": 3,
-  "talentbrew": 2,
+  "tiktok": 5,
+  "google": 4,
   "deshaw": 2,
-  "ibm": 2,
-  "recruitee": 1,
+  "ibm": 1,
+  "talentbrew": 1,
   "amazon": 1,
+  "recruitee": 1,
   "apple": 1
  }
 }
