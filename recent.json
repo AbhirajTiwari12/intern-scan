@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-09T22:15:36Z",
+ "generated_utc": "2026-12-09T22:25:44Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-09T22:10:32Z",
-  "elapsed_s": 303.4,
-  "new_count": 0,
-  "errors": 142,
+  "run_utc": "2026-12-09T22:20:40Z",
+  "elapsed_s": 304.2,
+  "new_count": 2,
+  "errors": 141,
   "blocked_families": [],
-  "skipped_out_of_time": 965,
-  "direct_boards_ok": 1761,
-  "direct_boards_errors": 142,
+  "skipped_out_of_time": 960,
+  "direct_boards_ok": 1767,
+  "direct_boards_errors": 141,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -20,7 +20,6 @@
    "Google DeepMind",
    "Groq",
    "NVIDIA",
-   "SpaceX",
    "xAI"
   ]
  },
@@ -57,7 +56,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 880,
+   "postings": 881,
    "err": ""
   },
   {
@@ -112,9 +111,9 @@
   {
    "company": "SpaceX",
    "ats": "greenhouse",
-   "ok": false,
-   "postings": 3399,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"spacex\"}: TimeoutError The read operation timed out"
+   "ok": true,
+   "postings": 3400,
+   "err": ""
   },
   {
    "company": "Stripe",
@@ -141,7 +140,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2632,
+   "postings": 2633,
    "err": ""
   },
   {
@@ -274,7 +273,7 @@
    "company": "Waymo",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 331,
+   "postings": 330,
    "err": ""
   },
   {
@@ -505,7 +504,7 @@
    "company": "Notion",
    "ats": "ashby",
    "ok": true,
-   "postings": 172,
+   "postings": 171,
    "err": ""
   },
   {
@@ -568,14 +567,14 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 762,
+   "postings": 763,
    "err": ""
   },
   {
    "company": "Roblox",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 257,
+   "postings": 258,
    "err": ""
   },
   {
@@ -631,7 +630,7 @@
    "company": "Tower Research",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 91,
+   "postings": 90,
    "err": ""
   },
   {
@@ -739,8 +738,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 532,
+ "count": 534,
  "items": [
+  {
+   "company": "GE",
+   "title": "GE Vernova Gas Power Greenville Manufacturing Summer 2027 Internship",
+   "location": "Greenville",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-gevernova-vernova-externalsite-R5061397?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-09T22:20Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-09T22:25Z",
+   "due_hour_utc": "2026-12-09T23:00Z",
+   "due_half_hour_utc": "2026-12-09T22:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-09T22:30Z"
+  },
+  {
+   "company": "Goaly",
+   "title": "Applied AI Engineer Intern",
+   "location": "Palo Alto, CA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/1We?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-09T22:20Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-09T22:25Z",
+   "due_hour_utc": "2026-12-09T23:00Z",
+   "due_half_hour_utc": "2026-12-09T22:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-09T23:00Z"
+  },
   {
    "company": "Magna",
    "title": "Quality Engineer Internship",
