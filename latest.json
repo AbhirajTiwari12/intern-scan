@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-09T01:35:27Z",
- "elapsed_s": 303.5,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-09T01:45:32Z",
+ "elapsed_s": 305.7,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "HPE",
+   "title": "Supply Planning & Analytics Intern",
+   "location": "Sunnyvale, California, United...",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-hpe-jobsathpe-1213085?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-09T01:45Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -16,12 +40,12 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 330,
+   "items": 331,
    "errors": 0
   },
   "applyguy": {
    "ok": 1,
-   "items": 360,
+   "items": 362,
    "errors": 0
   },
   "swejoblists": {
@@ -56,7 +80,7 @@
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 16975,
+   "items": 16964,
    "errors": 15
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 19,
-   "items": 894,
-   "errors": 78
+   "ok": 13,
+   "items": 877,
+   "errors": 93
   },
   "direct:google": {
    "ok": 1,
@@ -91,7 +115,7 @@
   },
   "direct:lever": {
    "ok": 140,
-   "items": 7231,
+   "items": 7227,
    "errors": 2
   },
   "direct:workable": {
@@ -106,7 +130,7 @@
   },
   "direct:rippling": {
    "ok": 62,
-   "items": 2028,
+   "items": 2029,
    "errors": 3
   },
   "direct:amazon": {
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1135,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 123,
+ "errors": 139,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 976,
+ "skipped_out_of_time": 967,
  "family_seconds": {
-  "workday": 1675,
-  "lever": 235,
-  "oracle": 125,
-  "ashby": 33,
-  "eightfold": 29,
-  "greenhouse": 28,
-  "successfactors": 28,
-  "smartrecruiters": 20,
-  "icims": 20,
-  "jibe": 18,
-  "rippling": 12,
-  "avature": 12,
-  "bamboohr": 11,
-  "workable": 7,
-  "tiktok": 4,
-  "google": 3,
-  "talentbrew": 2,
-  "ibm": 1,
-  "deshaw": 1,
-  "recruitee": 1,
+  "workday": 1701,
+  "lever": 146,
+  "oracle": 126,
+  "ashby": 63,
+  "greenhouse": 53,
+  "successfactors": 46,
+  "icims": 34,
+  "eightfold": 33,
+  "jibe": 30,
+  "smartrecruiters": 25,
+  "bamboohr": 16,
+  "rippling": 14,
+  "avature": 13,
+  "workable": 9,
+  "tiktok": 5,
+  "google": 4,
+  "deshaw": 2,
+  "ibm": 2,
+  "talentbrew": 1,
   "amazon": 1,
-  "apple": 0
+  "recruitee": 1,
+  "apple": 1
  }
 }
