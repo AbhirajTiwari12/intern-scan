@@ -1,6 +1,6 @@
 {
- "run_utc": "2026-12-09T12:28:14Z",
- "elapsed_s": 305.7,
+ "run_utc": "2026-12-09T12:38:26Z",
+ "elapsed_s": 303.3,
  "new_count": 0,
  "new": [],
  "sources": {
@@ -16,7 +16,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 330,
+   "items": 331,
    "errors": 0
   },
   "applyguy": {
@@ -51,7 +51,7 @@
   },
   "direct:greenhouse": {
    "ok": 502,
-   "items": 40276,
+   "items": 40274,
    "errors": 17
   },
   "direct:ashby": {
@@ -70,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 14,
-   "items": 756,
-   "errors": 92
+   "ok": 17,
+   "items": 851,
+   "errors": 85
   },
   "direct:google": {
    "ok": 1,
@@ -81,7 +81,7 @@
   },
   "direct:icims": {
    "ok": 167,
-   "items": 1123,
+   "items": 1118,
    "errors": 2
   },
   "direct:jibe": {
@@ -100,9 +100,9 @@
    "errors": 5
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 470,
-   "errors": 0
+   "ok": 9,
+   "items": 392,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 62,
@@ -121,7 +121,7 @@
   },
   "direct:avature": {
    "ok": 4,
-   "items": 76,
+   "items": 77,
    "errors": 0
   },
   "direct:oracle": {
@@ -161,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 138,
+ "errors": 132,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 967,
+ "skipped_out_of_time": 971,
  "family_seconds": {
-  "workday": 1710,
-  "oracle": 151,
-  "successfactors": 70,
-  "icims": 67,
-  "greenhouse": 65,
-  "ashby": 64,
-  "lever": 56,
-  "jibe": 52,
-  "smartrecruiters": 30,
-  "eightfold": 30,
-  "bamboohr": 21,
+  "workday": 1712,
+  "oracle": 145,
+  "lever": 106,
+  "eightfold": 78,
+  "greenhouse": 71,
+  "successfactors": 55,
+  "ashby": 50,
+  "icims": 42,
+  "jibe": 40,
+  "smartrecruiters": 24,
   "avature": 18,
-  "workable": 15,
-  "rippling": 10,
+  "bamboohr": 18,
+  "rippling": 12,
+  "workable": 11,
   "tiktok": 5,
-  "google": 4,
+  "google": 3,
+  "ibm": 3,
   "deshaw": 2,
-  "talentbrew": 2,
+  "talentbrew": 1,
   "amazon": 1,
-  "ibm": 1,
   "recruitee": 1,
-  "apple": 0
+  "apple": 1
  }
 }
