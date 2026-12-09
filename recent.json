@@ -1,26 +1,26 @@
 {
- "generated_utc": "2026-12-09T18:41:14Z",
+ "generated_utc": "2026-12-09T18:51:22Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-09T18:36:08Z",
-  "elapsed_s": 305.7,
-  "new_count": 1,
-  "errors": 100,
+  "run_utc": "2026-12-09T18:46:19Z",
+  "elapsed_s": 303.1,
+  "new_count": 2,
+  "errors": 126,
   "blocked_families": [],
-  "skipped_out_of_time": 989,
-  "direct_boards_ok": 1779,
-  "direct_boards_errors": 100,
+  "skipped_out_of_time": 967,
+  "direct_boards_ok": 1775,
+  "direct_boards_errors": 126,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
    "Boston Dynamics",
    "Cursor",
+   "GM",
    "Google DeepMind",
    "Groq",
    "NVIDIA",
-   "Qualcomm",
    "xAI"
   ]
  },
@@ -113,7 +113,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3396,
+   "postings": 3397,
    "err": ""
   },
   {
@@ -281,7 +281,7 @@
    "company": "1X",
    "ats": "ashby",
    "ok": true,
-   "postings": 123,
+   "postings": 122,
    "err": ""
   },
   {
@@ -498,7 +498,7 @@
    "company": "Netflix",
    "ats": "eightfold",
    "ok": true,
-   "postings": 10,
+   "postings": 9,
    "err": ""
   },
   {
@@ -568,7 +568,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 753,
+   "postings": 755,
    "err": ""
   },
   {
@@ -693,9 +693,9 @@
   {
    "company": "Qualcomm",
    "ats": "eightfold",
-   "ok": false,
+   "ok": true,
    "postings": 63,
-   "err": "direct:eightfold {\"ats\": \"eightfold\", \"slug\": \"qualcomm\"}: HTTPError HTTP Error 429: TOO MANY REQUESTS"
+   "err": ""
   },
   {
    "company": "Reliable Robotics",
@@ -707,9 +707,9 @@
   {
    "company": "GM",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 123,
-   "err": ""
+   "err": "rs.wd5.myworkdayjobs.com\", \"site\": \"Careers_GM\", \"tenant\": \"generalmotors\"}: HTTPError HTTP Error 429: Too Many Requests"
   }
  ],
  "sections": [
@@ -739,8 +739,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 500,
+ "count": 502,
  "items": [
+  {
+   "company": "Bayesian Health",
+   "title": "Data Science Intern",
+   "location": "Remote United States",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/1W6?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-09T18:46Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-09T18:51Z",
+   "due_hour_utc": "2026-12-09T19:00Z",
+   "due_half_hour_utc": "2026-12-09T19:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-09T19:00Z"
+  },
+  {
+   "company": "Westinghouse Electric Company",
+   "title": "Summer Intern - Reporting & Analytics",
+   "location": "",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Reporting-&amp;-Analytics-PA-16066/1457281100/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-09T18:46Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-09T18:51Z",
+   "due_hour_utc": "2026-12-09T19:00Z",
+   "due_half_hour_utc": "2026-12-09T19:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-09T19:00Z"
+  },
   {
    "company": "Post Holdings",
    "title": "Microsoft 365 & Power Platform Intern - Summer 2027",
