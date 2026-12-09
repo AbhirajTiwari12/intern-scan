@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-09T06:56:48Z",
+ "generated_utc": "2026-12-09T07:06:56Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-09T06:51:45Z",
-  "elapsed_s": 303.5,
+  "run_utc": "2026-12-09T07:01:50Z",
+  "elapsed_s": 305.8,
   "new_count": 0,
-  "errors": 146,
+  "errors": 143,
   "blocked_families": [],
-  "skipped_out_of_time": 959,
-  "direct_boards_ok": 1763,
-  "direct_boards_errors": 146,
+  "skipped_out_of_time": 963,
+  "direct_boards_ok": 1762,
+  "direct_boards_errors": 143,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -78,7 +78,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 819,
+   "postings": 820,
    "err": ""
   },
   {
