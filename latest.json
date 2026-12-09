@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-09T04:59:15Z",
- "elapsed_s": 304.2,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-09T05:09:25Z",
+ "elapsed_s": 303.3,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "State Street",
+   "title": "State Street - North America Asset Manager Relationship Management - Summer Internship 2027",
+   "location": "Boston, Massachusetts",
+   "tier": "C-",
+   "group": "2",
+   "crucial": false,
+   "group_label": "Group 2 (C- tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-statestreet-global-R-802062?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-09T05:09Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -16,7 +40,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 331,
+   "items": 330,
    "errors": 0
   },
   "applyguy": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 11,
-   "items": 732,
-   "errors": 98
+   "ok": 28,
+   "items": 1462,
+   "errors": 50
   },
   "direct:google": {
    "ok": 1,
@@ -86,7 +110,7 @@
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1708,
+   "items": 1709,
    "errors": 0
   },
   "direct:lever": {
@@ -101,12 +125,12 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 472,
+   "items": 471,
    "errors": 0
   },
   "direct:rippling": {
    "ok": 62,
-   "items": 2025,
+   "items": 2026,
    "errors": 3
   },
   "direct:amazon": {
@@ -126,7 +150,7 @@
   },
   "direct:oracle": {
    "ok": 102,
-   "items": 4315,
+   "items": 4308,
    "errors": 1
   },
   "direct:tiktok": {
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
-   "items": 1135,
-   "errors": 1
+   "ok": 58,
+   "items": 1134,
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 144,
+ "errors": 97,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 964,
+ "skipped_out_of_time": 995,
  "family_seconds": {
-  "workday": 1704,
-  "lever": 284,
-  "oracle": 127,
-  "greenhouse": 47,
-  "successfactors": 45,
-  "ashby": 39,
-  "icims": 30,
-  "eightfold": 30,
-  "jibe": 27,
-  "smartrecruiters": 21,
-  "bamboohr": 14,
-  "rippling": 14,
-  "avature": 13,
-  "workable": 7,
-  "tiktok": 5,
+  "workday": 1690,
+  "oracle": 141,
+  "lever": 85,
+  "greenhouse": 68,
+  "eightfold": 57,
+  "successfactors": 54,
+  "ashby": 48,
+  "jibe": 45,
+  "icims": 42,
+  "smartrecruiters": 26,
+  "bamboohr": 22,
+  "avature": 19,
+  "rippling": 13,
+  "workable": 12,
+  "tiktok": 7,
   "google": 3,
-  "talentbrew": 3,
   "deshaw": 2,
-  "ibm": 2,
   "amazon": 1,
+  "ibm": 1,
   "recruitee": 1,
+  "talentbrew": 1,
   "apple": 1
  }
 }

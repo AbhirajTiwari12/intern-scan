@@ -1,23 +1,22 @@
 {
- "generated_utc": "2026-12-09T05:04:19Z",
+ "generated_utc": "2026-12-09T05:14:29Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-09T04:59:15Z",
-  "elapsed_s": 304.2,
-  "new_count": 0,
-  "errors": 144,
+  "run_utc": "2026-12-09T05:09:25Z",
+  "elapsed_s": 303.3,
+  "new_count": 1,
+  "errors": 97,
   "blocked_families": [],
-  "skipped_out_of_time": 964,
-  "direct_boards_ok": 1760,
-  "direct_boards_errors": 144,
+  "skipped_out_of_time": 995,
+  "direct_boards_ok": 1776,
+  "direct_boards_errors": 97,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
    "Boston Dynamics",
    "Cursor",
-   "GM",
    "Google DeepMind",
    "Groq",
    "NVIDIA",
@@ -568,7 +567,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 733,
+   "postings": 734,
    "err": ""
   },
   {
@@ -707,9 +706,9 @@
   {
    "company": "GM",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 123,
-   "err": "rs.wd5.myworkdayjobs.com\", \"site\": \"Careers_GM\", \"tenant\": \"generalmotors\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   }
  ],
  "sections": [
@@ -739,8 +738,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 479,
+ "count": 480,
  "items": [
+  {
+   "company": "State Street",
+   "title": "State Street - North America Asset Manager Relationship Management - Summer Internship 2027",
+   "location": "Boston, Massachusetts",
+   "tier": "C-",
+   "group": "2",
+   "crucial": false,
+   "group_label": "Group 2 (C- tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-statestreet-global-R-802062?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-09T05:09Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "2",
+   "published_utc": "2026-12-09T05:14Z",
+   "due_hour_utc": "2026-12-09T06:00Z",
+   "due_half_hour_utc": "2026-12-09T05:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-09T06:00Z"
+  },
   {
    "company": "Autonomique",
    "title": "Robotics/Physical AI Manipulation Intern",
