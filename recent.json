@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-09T22:56:19Z",
+ "generated_utc": "2026-12-09T23:06:29Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-09T22:51:14Z",
-  "elapsed_s": 305.4,
-  "new_count": 0,
-  "errors": 143,
+  "run_utc": "2026-12-09T23:01:25Z",
+  "elapsed_s": 304.2,
+  "new_count": 2,
+  "errors": 134,
   "blocked_families": [],
-  "skipped_out_of_time": 962,
-  "direct_boards_ok": 1763,
-  "direct_boards_errors": 143,
+  "skipped_out_of_time": 975,
+  "direct_boards_ok": 1759,
+  "direct_boards_errors": 134,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -21,7 +21,6 @@
    "Google DeepMind",
    "Groq",
    "NVIDIA",
-   "Qualcomm",
    "xAI"
   ]
  },
@@ -58,7 +57,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 880,
+   "postings": 878,
    "err": ""
   },
   {
@@ -114,7 +113,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3403,
+   "postings": 3401,
    "err": ""
   },
   {
@@ -149,7 +148,7 @@
    "company": "Applied Intuition",
    "ats": "ashby",
    "ok": true,
-   "postings": 293,
+   "postings": 287,
    "err": ""
   },
   {
@@ -205,7 +204,7 @@
    "company": "Google",
    "ats": "google",
    "ok": true,
-   "postings": 72,
+   "postings": 71,
    "err": ""
   },
   {
@@ -429,7 +428,7 @@
    "company": "Harvey",
    "ats": "ashby",
    "ok": true,
-   "postings": 347,
+   "postings": 351,
    "err": ""
   },
   {
@@ -694,9 +693,9 @@
   {
    "company": "Qualcomm",
    "ats": "eightfold",
-   "ok": false,
+   "ok": true,
    "postings": 63,
-   "err": "direct:eightfold {\"ats\": \"eightfold\", \"slug\": \"qualcomm\"}: HTTPError HTTP Error 429: TOO MANY REQUESTS"
+   "err": ""
   },
   {
    "company": "Reliable Robotics",
@@ -740,8 +739,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 534,
+ "count": 536,
  "items": [
+  {
+   "company": "Riot Games",
+   "title": "Illustration Art Intern, Teamfight Tactics - Summer 2027",
+   "location": "Los Angeles, USA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/greenhouse-riotgames-8356873?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-09T23:01Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-09T23:06Z",
+   "due_hour_utc": "2026-12-10T00:00Z",
+   "due_half_hour_utc": "2026-12-09T23:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-09T23:30Z"
+  },
+  {
+   "company": "JLL",
+   "title": "Mechanical Engineer, Summer 2027 Internship - New York, NY",
+   "location": "New York, NY",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-jll-jllcareers-REQ551311?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-09T23:01Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-09T23:06Z",
+   "due_hour_utc": "2026-12-10T00:00Z",
+   "due_half_hour_utc": "2026-12-09T23:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-10T00:00Z"
+  },
   {
    "company": "Genentech",
    "title": "2027 Fall Intern - Pharma Technical Development - Cell and Gene Therapy",

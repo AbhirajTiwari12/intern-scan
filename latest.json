@@ -1,8 +1,79 @@
 {
- "run_utc": "2026-12-09T22:51:14Z",
- "elapsed_s": 305.4,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-09T23:01:25Z",
+ "elapsed_s": 304.2,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "Riot Games",
+   "title": "Illustration Art Intern, Teamfight Tactics - Summer 2027",
+   "location": "Los Angeles, USA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/greenhouse-riotgames-8356873?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-09T23:01Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "JLL",
+   "title": "Mechanical Engineer, Summer 2027 Internship - New York, NY",
+   "location": "New York, NY",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-jll-jllcareers-REQ551311?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-09T23:01Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "ViaSat",
+   "title": "Full-Stack Software Engineer Intern",
+   "location": "Carlsbad, California, United States",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://careers-viasat.icims.com/jobs/13019/login",
+   "posted_utc": "2026-12-09T22:57Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-09T23:01Z",
+   "terms": [],
+   "source": [
+    "direct:jibe"
+   ],
+   "eligibility": "citizen_or_clearance",
+   "eligibility_note": "6, 2027 Cohort 2: June 21, 2027 \u2013 September 10, 2027 Citizenship: This position requires U.S. Citizenship. Additional: Demonstrated interest in generative AI and AI-assisted software development",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "skip_reason": "posting requires U.S. citizenship or a clearance"
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,12 +122,12 @@
   },
   "direct:greenhouse": {
    "ok": 502,
-   "items": 40283,
+   "items": 40279,
    "errors": 17
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16937,
+   "items": 16933,
    "errors": 16
   },
   "direct:apple": {
@@ -70,13 +141,13 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 15,
-   "items": 808,
-   "errors": 96
+   "ok": 12,
+   "items": 851,
+   "errors": 86
   },
   "direct:google": {
    "ok": 1,
-   "items": 72,
+   "items": 71,
    "errors": 0
   },
   "direct:icims": {
@@ -86,12 +157,12 @@
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1721,
+   "items": 1723,
    "errors": 0
   },
   "direct:lever": {
    "ok": 140,
-   "items": 7121,
+   "items": 7125,
    "errors": 2
   },
   "direct:workable": {
@@ -101,7 +172,7 @@
   },
   "direct:eightfold": {
    "ok": 9,
-   "items": 405,
+   "items": 412,
    "errors": 1
   },
   "direct:rippling": {
@@ -126,7 +197,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4349,
+   "items": 4348,
    "errors": 0
   },
   "direct:tiktok": {
@@ -140,9 +211,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1135,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +232,32 @@
   }
  },
  "blocked_families": [],
- "errors": 143,
+ "errors": 134,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 962,
+ "skipped_out_of_time": 975,
  "family_seconds": {
-  "workday": 1715,
-  "lever": 150,
-  "oracle": 127,
-  "ashby": 60,
-  "greenhouse": 56,
-  "eightfold": 50,
-  "successfactors": 45,
-  "icims": 43,
-  "jibe": 33,
+  "workday": 1790,
+  "lever": 212,
+  "oracle": 137,
+  "successfactors": 66,
+  "greenhouse": 64,
+  "ashby": 49,
+  "eightfold": 47,
+  "jibe": 41,
+  "icims": 39,
   "smartrecruiters": 25,
-  "bamboohr": 16,
-  "avature": 13,
-  "rippling": 12,
-  "workable": 10,
-  "tiktok": 5,
+  "bamboohr": 19,
+  "avature": 16,
+  "rippling": 13,
+  "workable": 11,
+  "tiktok": 4,
   "google": 3,
+  "talentbrew": 2,
   "deshaw": 2,
-  "ibm": 2,
-  "recruitee": 1,
+  "recruitee": 2,
+  "ibm": 1,
   "amazon": 1,
-  "talentbrew": 1,
   "apple": 1
  }
 }
