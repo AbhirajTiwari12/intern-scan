@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-09T21:24:24Z",
+ "generated_utc": "2026-12-09T21:34:36Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-09T21:19:20Z",
-  "elapsed_s": 304.2,
-  "new_count": 2,
-  "errors": 147,
+  "run_utc": "2026-12-09T21:29:31Z",
+  "elapsed_s": 305.5,
+  "new_count": 1,
+  "errors": 145,
   "blocked_families": [],
-  "skipped_out_of_time": 951,
-  "direct_boards_ok": 1770,
-  "direct_boards_errors": 147,
+  "skipped_out_of_time": 961,
+  "direct_boards_ok": 1762,
+  "direct_boards_errors": 145,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -29,7 +29,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 684,
+   "postings": 685,
    "err": ""
   },
   {
@@ -113,7 +113,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3406,
+   "postings": 3399,
    "err": ""
   },
   {
@@ -141,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2640,
+   "postings": 2637,
    "err": ""
   },
   {
@@ -739,8 +739,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 528,
+ "count": 529,
  "items": [
+  {
+   "company": "McDonald's",
+   "title": "Hardware Deployment Intern - US Market Technology",
+   "location": "",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://jobs.mcdonalds.com/job/Chicago-Hardware-Deployment-Intern-US-Market-Technology-IL-60607/1457373800/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-09T21:29Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-09T21:34Z",
+   "due_hour_utc": "2026-12-09T22:00Z",
+   "due_half_hour_utc": "2026-12-09T22:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-09T22:00Z"
+  },
   {
    "company": "Smartsheet Job Ads",
    "title": "Software Engineering Internship - Agent Engineering",
