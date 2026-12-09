@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-09T06:05:44Z",
+ "generated_utc": "2026-12-09T06:15:55Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-09T06:00:40Z",
-  "elapsed_s": 303.4,
-  "new_count": 0,
-  "errors": 225,
+  "run_utc": "2026-12-09T06:10:49Z",
+  "elapsed_s": 305.7,
+  "new_count": 1,
+  "errors": 142,
   "blocked_families": [],
-  "skipped_out_of_time": 966,
-  "direct_boards_ok": 1677,
-  "direct_boards_errors": 225,
+  "skipped_out_of_time": 958,
+  "direct_boards_ok": 1768,
+  "direct_boards_errors": 142,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -20,7 +20,6 @@
    "GM",
    "Google DeepMind",
    "Groq",
-   "Hugging Face",
    "NVIDIA",
    "xAI"
   ]
@@ -449,9 +448,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": false,
+   "ok": true,
    "postings": 2,
-   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Intrinsic",
@@ -740,8 +739,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 480,
+ "count": 481,
  "items": [
+  {
+   "company": "BAE Systems",
+   "title": "Software Engineering Intern II, (Summer 2027) Onsite",
+   "location": "Nashua, New Hampshire",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/phenom-bae-systems-128054BR?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-09T06:10Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-09T06:15Z",
+   "due_hour_utc": "2026-12-09T07:00Z",
+   "due_half_hour_utc": "2026-12-09T06:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-09T07:00Z"
+  },
   {
    "company": "State Street",
    "title": "State Street - North America Asset Manager Relationship Management - Summer Internship 2027",

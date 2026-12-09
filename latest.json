@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-09T06:00:40Z",
- "elapsed_s": 303.4,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-09T06:10:49Z",
+ "elapsed_s": 305.7,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "BAE Systems",
+   "title": "Software Engineering Intern II, (Summer 2027) Onsite",
+   "location": "Nashua, New Hampshire",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/phenom-bae-systems-128054BR?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-09T06:10Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -56,7 +80,7 @@
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 16991,
+   "items": 16990,
    "errors": 15
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 10,
-   "items": 600,
-   "errors": 97
+   "ok": 20,
+   "items": 1013,
+   "errors": 95
   },
   "direct:google": {
    "ok": 1,
@@ -90,19 +114,19 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7009,
-   "errors": 3
+   "ok": 140,
+   "items": 7122,
+   "errors": 2
   },
   "direct:workable": {
-   "ok": 0,
-   "items": 0,
-   "errors": 84
+   "ok": 79,
+   "items": 315,
+   "errors": 5
   },
   "direct:eightfold": {
-   "ok": 9,
-   "items": 416,
-   "errors": 1
+   "ok": 10,
+   "items": 470,
+   "errors": 0
   },
   "direct:rippling": {
    "ok": 62,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 225,
+ "errors": 142,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 966,
+ "skipped_out_of_time": 958,
  "family_seconds": {
-  "workable": 5046,
-  "workday": 1678,
-  "lever": 287,
-  "oracle": 128,
-  "eightfold": 52,
-  "successfactors": 48,
-  "greenhouse": 28,
-  "ashby": 27,
-  "smartrecruiters": 22,
-  "icims": 20,
-  "jibe": 17,
-  "avature": 14,
-  "rippling": 12,
-  "bamboohr": 12,
-  "tiktok": 7,
-  "google": 2,
-  "ibm": 2,
-  "talentbrew": 2,
-  "deshaw": 1,
-  "recruitee": 1,
+  "workday": 1798,
+  "lever": 160,
+  "oracle": 136,
+  "successfactors": 67,
+  "icims": 67,
+  "ashby": 62,
+  "jibe": 54,
+  "greenhouse": 52,
+  "smartrecruiters": 29,
+  "avature": 20,
+  "bamboohr": 20,
+  "eightfold": 16,
+  "workable": 14,
+  "rippling": 10,
+  "tiktok": 8,
+  "google": 4,
+  "deshaw": 2,
+  "recruitee": 2,
   "amazon": 1,
-  "apple": 0
+  "talentbrew": 1,
+  "ibm": 1,
+  "apple": 1
  }
 }
