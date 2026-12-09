@@ -1,8 +1,80 @@
 {
- "run_utc": "2026-12-09T00:44:31Z",
- "elapsed_s": 304.3,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-09T00:54:41Z",
+ "elapsed_s": 305.7,
+ "new_count": 3,
+ "new": [
+  {
+   "company": "Northrop Grumman",
+   "title": "2027 Intern Industrial Security",
+   "location": "10 Locations",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263244?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-09T00:54Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false
+  },
+  {
+   "company": "Aerospace",
+   "title": "2027 Computer Science/Data Engineering Grad Intern",
+   "location": "El Segundo, CA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-aero-external-R017436?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-09T00:54Z",
+   "terms": [],
+   "source": [
+    "zapply",
+    "zapply-ml"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Samsung Research America Internship",
+   "title": "2027 Summer Intern, ML Research Engineer (AI Agent Security)",
+   "location": "665 Clyde Avenue, Mountain...",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/greenhouse-samsungresearchamericainternship-8971522002?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-09T00:54Z",
+   "terms": [],
+   "source": [
+    "zapply",
+    "zapply-ml"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -56,7 +128,7 @@
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 16994,
+   "items": 16989,
    "errors": 15
   },
   "direct:apple": {
@@ -70,9 +142,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 12,
-   "items": 708,
-   "errors": 100
+   "ok": 17,
+   "items": 1059,
+   "errors": 78
   },
   "direct:google": {
    "ok": 1,
@@ -140,9 +212,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1135,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +233,32 @@
   }
  },
  "blocked_families": [],
- "errors": 145,
+ "errors": 124,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 961,
+ "skipped_out_of_time": 978,
  "family_seconds": {
-  "workday": 1778,
-  "oracle": 154,
-  "lever": 82,
-  "icims": 76,
-  "successfactors": 70,
-  "greenhouse": 65,
-  "ashby": 57,
-  "jibe": 55,
-  "eightfold": 32,
-  "smartrecruiters": 27,
-  "bamboohr": 23,
-  "avature": 17,
-  "workable": 13,
-  "rippling": 9,
-  "tiktok": 6,
-  "google": 3,
-  "ibm": 3,
-  "talentbrew": 2,
+  "workday": 1750,
+  "lever": 137,
+  "oracle": 123,
+  "successfactors": 73,
+  "ashby": 51,
+  "greenhouse": 48,
+  "eightfold": 38,
+  "icims": 32,
+  "jibe": 26,
+  "smartrecruiters": 23,
+  "bamboohr": 14,
+  "rippling": 14,
+  "avature": 13,
+  "workable": 7,
+  "google": 4,
+  "tiktok": 3,
   "deshaw": 2,
+  "talentbrew": 2,
+  "ibm": 2,
+  "amazon": 2,
   "recruitee": 1,
-  "amazon": 1,
   "apple": 1
  }
 }
