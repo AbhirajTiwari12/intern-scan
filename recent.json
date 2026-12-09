@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-09T20:13:01Z",
+ "generated_utc": "2026-12-09T20:23:11Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-09T20:07:58Z",
-  "elapsed_s": 303.6,
-  "new_count": 1,
-  "errors": 145,
+  "run_utc": "2026-12-09T20:18:07Z",
+  "elapsed_s": 303.2,
+  "new_count": 0,
+  "errors": 142,
   "blocked_families": [],
-  "skipped_out_of_time": 963,
-  "direct_boards_ok": 1760,
-  "direct_boards_errors": 145,
+  "skipped_out_of_time": 962,
+  "direct_boards_ok": 1764,
+  "direct_boards_errors": 142,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -29,7 +29,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 683,
+   "postings": 684,
    "err": ""
   },
   {
@@ -274,7 +274,7 @@
    "company": "Waymo",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 333,
+   "postings": 332,
    "err": ""
   },
   {
@@ -400,7 +400,7 @@
    "company": "Figure",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 27,
+   "postings": 26,
    "err": ""
   },
   {
@@ -442,7 +442,7 @@
    "company": "Helion",
    "ats": "ashby",
    "ok": true,
-   "postings": 58,
+   "postings": 59,
    "err": ""
   },
   {
@@ -505,7 +505,7 @@
    "company": "Notion",
    "ats": "ashby",
    "ok": true,
-   "postings": 172,
+   "postings": 171,
    "err": ""
   },
   {
@@ -568,14 +568,14 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 756,
+   "postings": 759,
    "err": ""
   },
   {
    "company": "Roblox",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 258,
+   "postings": 259,
    "err": ""
   },
   {
