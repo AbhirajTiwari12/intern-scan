@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-09T21:55:00Z",
+ "generated_utc": "2026-12-09T22:05:16Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-09T21:49:55Z",
-  "elapsed_s": 305.0,
-  "new_count": 1,
-  "errors": 127,
+  "run_utc": "2026-12-09T22:00:11Z",
+  "elapsed_s": 304.3,
+  "new_count": 3,
+  "errors": 141,
   "blocked_families": [],
-  "skipped_out_of_time": 979,
-  "direct_boards_ok": 1762,
-  "direct_boards_errors": 127,
+  "skipped_out_of_time": 966,
+  "direct_boards_ok": 1761,
+  "direct_boards_errors": 141,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -20,6 +20,7 @@
    "GM",
    "Google DeepMind",
    "Groq",
+   "NVIDIA",
    "xAI"
   ]
  },
@@ -97,9 +98,9 @@
   {
    "company": "NVIDIA",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 245,
-   "err": ""
+   "err": "myworkdayjobs.com\", \"site\": \"NVIDIAExternalCareerSite\", \"tenant\": \"nvidia\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Physical Intelligence",
@@ -112,7 +113,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3398,
+   "postings": 3399,
    "err": ""
   },
   {
@@ -140,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2632,
+   "postings": 2631,
    "err": ""
   },
   {
@@ -175,7 +176,7 @@
    "company": "DRW",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 144,
+   "postings": 143,
    "err": ""
   },
   {
@@ -210,7 +211,7 @@
    "company": "IMC",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 140,
+   "postings": 141,
    "err": ""
   },
   {
@@ -323,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -406,7 +407,7 @@
    "company": "Figure",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 99,
+   "postings": 100,
    "err": ""
   },
   {
@@ -738,8 +739,98 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 531,
+ "count": 532,
  "items": [
+  {
+   "company": "Magna",
+   "title": "Quality Engineer Internship",
+   "location": "Highland Park, Michigan, US",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Highland-Park-Michigan-US/Quality-Engineer-Internship_R00272326",
+   "posted_utc": "2026-12-09T16:00Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-09T22:00Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-09T22:05Z",
+   "due_hour_utc": "2026-12-09T23:00Z",
+   "due_half_hour_utc": "2026-12-09T22:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-09T23:00Z"
+  },
+  {
+   "company": "Magna",
+   "title": "AI & Business Process Improvement Intern",
+   "location": "Highland Park, Michigan, US",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Highland-Park-Michigan-US/AI---Business-Process-Improvement-Intern_R00273270",
+   "posted_utc": "2026-12-09T16:00Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-09T22:00Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-09T22:05Z",
+   "due_hour_utc": "2026-12-09T23:00Z",
+   "due_half_hour_utc": "2026-12-09T22:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-09T23:00Z"
+  },
+  {
+   "company": "Magna",
+   "title": "Intern, IT",
+   "location": "Highland Park, Michigan, US",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Highland-Park-Michigan-US/Intern--IT_R00273062",
+   "posted_utc": "2026-12-09T16:00Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-09T22:00Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-09T22:05Z",
+   "due_hour_utc": "2026-12-09T23:00Z",
+   "due_half_hour_utc": "2026-12-09T22:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-09T23:00Z"
+  },
   {
    "company": "iCapital Network",
    "title": "AI - Summer 2027 Intern",
@@ -16831,66 +16922,6 @@
    "due_half_hour_utc": "2026-12-06T23:00Z",
    "fast": false,
    "send_slot_utc": "2026-12-06T23:00Z"
-  },
-  {
-   "company": "BAE Systems",
-   "title": "Systems Engineering Internship - Summer 2027",
-   "location": "Hudson, New Hampshire",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/phenom-bae-systems-132795BR?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-06T21:57Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": true,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-06T22:02Z",
-   "due_hour_utc": "2026-12-06T23:00Z",
-   "due_half_hour_utc": "2026-12-06T22:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-06T23:00Z"
-  },
-  {
-   "company": "Amazon.com Services LLC",
-   "title": "2027 Applied Science Internship - Reinforcement Learning & Optimization (Machine Learning) -...",
-   "location": "Seattle, WA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/amazon-de9fd61c-eb9b-488f-aac1-e0675b4e88fc?s=gh-awesome-ml-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-06T21:57Z",
-   "terms": [],
-   "source": [
-    "zapply-ml"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-06T22:02Z",
-   "due_hour_utc": "2026-12-06T23:00Z",
-   "due_half_hour_utc": "2026-12-06T22:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-06T22:30Z"
   }
  ],
  "backfill_count": 9,
