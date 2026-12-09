@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-09T09:50:00Z",
+ "generated_utc": "2026-12-09T10:00:11Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-09T09:44:54Z",
-  "elapsed_s": 305.8,
+  "run_utc": "2026-12-09T09:55:05Z",
+  "elapsed_s": 305.9,
   "new_count": 0,
-  "errors": 123,
+  "errors": 140,
   "blocked_families": [],
-  "skipped_out_of_time": 969,
-  "direct_boards_ok": 1776,
-  "direct_boards_errors": 123,
+  "skipped_out_of_time": 962,
+  "direct_boards_ok": 1766,
+  "direct_boards_errors": 140,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -568,7 +568,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 733,
+   "postings": 734,
    "err": ""
   },
   {
@@ -739,7 +739,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 434,
+ "count": 431,
  "items": [
   {
    "company": "NetApp",
@@ -13872,96 +13872,6 @@
    "due_half_hour_utc": "2026-12-06T10:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-06T11:00Z"
-  },
-  {
-   "company": "EXP",
-   "title": "Macy's 2027 Summer Internship \u2013 Consumer Insights: Customer & Digital Intelligence and Analytics",
-   "location": "New York, NY, United States",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/oracle-exp-93380?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-06T09:54Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-06T09:59Z",
-   "due_hour_utc": "2026-12-06T10:00Z",
-   "due_half_hour_utc": "2026-12-06T10:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-06T10:00Z"
-  },
-  {
-   "company": "EXP",
-   "title": "Macy's 2027 Summer Internship \u2013 Customer & Digital Growth, Insights and Platforms \u2013 Analytics",
-   "location": "New York, NY, United States",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/oracle-exp-93389?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-06T09:54Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-06T09:59Z",
-   "due_hour_utc": "2026-12-06T10:00Z",
-   "due_half_hour_utc": "2026-12-06T10:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-06T10:00Z"
-  },
-  {
-   "company": "Trane",
-   "title": "2027 Energy Engineering Intern",
-   "location": "Chesapeake, Virginia",
-   "tier": "G4",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-tranetechnologies-trane-technologies-car-JR-15161?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-06T09:54Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": true,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-06T09:59Z",
-   "due_hour_utc": "2026-12-06T10:00Z",
-   "due_half_hour_utc": "2026-12-06T10:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-06T10:00Z"
   }
  ],
  "backfill_count": 34,
