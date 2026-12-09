@@ -1,25 +1,27 @@
 {
- "generated_utc": "2026-12-09T22:25:44Z",
+ "generated_utc": "2026-12-09T22:35:58Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-09T22:20:40Z",
-  "elapsed_s": 304.2,
-  "new_count": 2,
-  "errors": 141,
+  "run_utc": "2026-12-09T22:30:52Z",
+  "elapsed_s": 305.7,
+  "new_count": 1,
+  "errors": 136,
   "blocked_families": [],
-  "skipped_out_of_time": 960,
-  "direct_boards_ok": 1767,
-  "direct_boards_errors": 141,
+  "skipped_out_of_time": 972,
+  "direct_boards_ok": 1760,
+  "direct_boards_errors": 136,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
    "Groq",
    "NVIDIA",
+   "Palantir",
    "xAI"
   ]
  },
@@ -112,7 +114,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3400,
+   "postings": 3402,
    "err": ""
   },
   {
@@ -140,14 +142,14 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2633,
+   "postings": 2634,
    "err": ""
   },
   {
    "company": "Applied Intuition",
    "ats": "ashby",
    "ok": true,
-   "postings": 301,
+   "postings": 297,
    "err": ""
   },
   {
@@ -238,7 +240,7 @@
    "company": "Perplexity",
    "ats": "ashby",
    "ok": true,
-   "postings": 144,
+   "postings": 146,
    "err": ""
   },
   {
@@ -342,9 +344,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 75,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -455,7 +457,7 @@
    "company": "Intrinsic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 15,
+   "postings": 10,
    "err": ""
   },
   {
@@ -524,9 +526,9 @@
   {
    "company": "Palantir",
    "ats": "lever",
-   "ok": true,
+   "ok": false,
    "postings": 309,
-   "err": ""
+   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"palantir\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Periodic Labs",
@@ -738,8 +740,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 534,
+ "count": 535,
  "items": [
+  {
+   "company": "Genentech",
+   "title": "2027 Fall Intern - Pharma Technical Development - Cell and Gene Therapy",
+   "location": "South San Francisco",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-131646?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-09T22:30Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-09T22:35Z",
+   "due_hour_utc": "2026-12-09T23:00Z",
+   "due_half_hour_utc": "2026-12-09T23:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-09T23:00Z"
+  },
   {
    "company": "GE",
    "title": "GE Vernova Gas Power Greenville Manufacturing Summer 2027 Internship",
