@@ -1,25 +1,49 @@
 {
- "run_utc": "2026-12-09T18:15:44Z",
- "elapsed_s": 303.3,
- "new_count": 1,
+ "run_utc": "2026-12-09T18:25:55Z",
+ "elapsed_s": 305.8,
+ "new_count": 2,
  "new": [
   {
-   "company": "Iridium",
-   "title": "Data Engineering Intern",
-   "location": "Chandler, AZ",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/1W4?s=y",
+   "company": "ASML",
+   "title": "Internship - DevOps AI Engineer",
+   "location": "Wilton, CT, USA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": true,
+   "url": "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00356311?s=gh-internships-2027",
    "posted_utc": null,
    "posted_hours_ago": null,
    "posted_precision": "none",
-   "first_seen_utc": "2026-12-09T18:15Z",
+   "first_seen_utc": "2026-12-09T18:25Z",
    "terms": [],
    "source": [
-    "vanshb03"
+    "zapply",
+    "zapply-ml"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Analog Devices",
+   "title": "Garage Business Discovery Intern - Robotics Solution Development",
+   "location": "US, MA, Boston",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-analogdevices-external-R269887?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-09T18:25Z",
+   "terms": [],
+   "source": [
+    "zapply"
    ],
    "eligibility": "unknown",
    "eligibility_note": "",
@@ -80,7 +104,7 @@
   },
   "direct:ashby": {
    "ok": 389,
-   "items": 16975,
+   "items": 16970,
    "errors": 15
   },
   "direct:apple": {
@@ -94,9 +118,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 24,
-   "items": 1404,
-   "errors": 71
+   "ok": 15,
+   "items": 808,
+   "errors": 84
   },
   "direct:google": {
    "ok": 1,
@@ -105,7 +129,7 @@
   },
   "direct:icims": {
    "ok": 167,
-   "items": 1116,
+   "items": 1115,
    "errors": 2
   },
   "direct:jibe": {
@@ -115,22 +139,22 @@
   },
   "direct:lever": {
    "ok": 140,
-   "items": 7121,
+   "items": 7122,
    "errors": 2
   },
   "direct:workable": {
    "ok": 79,
-   "items": 308,
+   "items": 309,
    "errors": 5
   },
   "direct:eightfold": {
-   "ok": 9,
-   "items": 415,
-   "errors": 1
+   "ok": 10,
+   "items": 471,
+   "errors": 0
   },
   "direct:rippling": {
    "ok": 62,
-   "items": 2050,
+   "items": 2051,
    "errors": 3
   },
   "direct:amazon": {
@@ -140,7 +164,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4407,
+   "items": 4405,
    "errors": 0
   },
   "direct:avature": {
@@ -185,32 +209,32 @@
   }
  },
  "blocked_families": [],
- "errors": 117,
+ "errors": 129,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 978,
+ "skipped_out_of_time": 974,
  "family_seconds": {
-  "workday": 1613,
-  "lever": 232,
-  "oracle": 129,
-  "greenhouse": 51,
-  "eightfold": 45,
-  "ashby": 36,
-  "icims": 32,
+  "workday": 1729,
+  "lever": 169,
+  "oracle": 123,
+  "ashby": 54,
+  "greenhouse": 50,
+  "successfactors": 39,
+  "icims": 35,
+  "eightfold": 32,
   "jibe": 31,
-  "successfactors": 29,
-  "smartrecruiters": 24,
-  "avature": 17,
-  "bamboohr": 14,
+  "smartrecruiters": 23,
+  "avature": 16,
+  "bamboohr": 15,
   "rippling": 14,
-  "workable": 9,
-  "tiktok": 4,
-  "google": 3,
-  "talentbrew": 2,
-  "deshaw": 1,
-  "recruitee": 1,
+  "workable": 8,
+  "tiktok": 5,
+  "google": 4,
+  "deshaw": 2,
+  "amazon": 2,
   "ibm": 1,
-  "amazon": 1,
+  "talentbrew": 1,
+  "recruitee": 1,
   "apple": 1
  }
 }
