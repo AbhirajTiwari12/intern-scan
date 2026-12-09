@@ -1,59 +1,12 @@
 {
- "run_utc": "2026-12-09T02:26:16Z",
- "elapsed_s": 304.2,
- "new_count": 2,
- "new": [
-  {
-   "company": "Paccar",
-   "title": "2027 Summer Internship: Warranty Containment Engineer",
-   "location": "",
-   "tier": "G4",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://jobs.paccar.com/job/Denton-2027-Summer-Internship-Warranty-Containment-Engineer-TX-76205-7864/1456235533/",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-09T02:26Z",
-   "terms": [],
-   "source": [
-    "direct:successfactors"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "Paccar",
-   "title": "Technical Support Analyst Intern",
-   "location": "",
-   "tier": "G4",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://jobs.paccar.com/job/Chillicothe-Technical-Support-Analyst-Intern-OH-45601-8829/1456137633/",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-09T02:26Z",
-   "terms": [],
-   "source": [
-    "direct:successfactors"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-09T02:36:39Z",
+ "elapsed_s": 303.5,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 17989,
+   "items": 17991,
    "errors": 0
   },
   "zapply": {
@@ -98,7 +51,7 @@
   },
   "direct:greenhouse": {
    "ok": 502,
-   "items": 40279,
+   "items": 40282,
    "errors": 17
   },
   "direct:ashby": {
@@ -117,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 13,
-   "items": 686,
-   "errors": 90
+   "ok": 14,
+   "items": 753,
+   "errors": 96
   },
   "direct:google": {
    "ok": 1,
@@ -133,7 +86,7 @@
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1710,
+   "items": 1709,
    "errors": 0
   },
   "direct:lever": {
@@ -148,12 +101,12 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 470,
+   "items": 471,
    "errors": 0
   },
   "direct:rippling": {
    "ok": 62,
-   "items": 2029,
+   "items": 2025,
    "errors": 3
   },
   "direct:amazon": {
@@ -208,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 136,
+ "errors": 142,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 970,
+ "skipped_out_of_time": 963,
  "family_seconds": {
-  "workday": 1708,
-  "lever": 145,
-  "oracle": 124,
-  "greenhouse": 49,
-  "ashby": 44,
-  "successfactors": 43,
-  "jibe": 34,
-  "eightfold": 31,
-  "icims": 31,
-  "smartrecruiters": 22,
-  "bamboohr": 14,
-  "avature": 14,
-  "rippling": 14,
-  "workable": 8,
+  "workday": 1707,
+  "oracle": 132,
+  "successfactors": 76,
+  "ashby": 71,
+  "icims": 64,
+  "lever": 51,
+  "greenhouse": 48,
+  "jibe": 45,
+  "eightfold": 30,
+  "smartrecruiters": 28,
+  "bamboohr": 21,
+  "avature": 16,
+  "workable": 13,
+  "rippling": 8,
   "tiktok": 6,
   "google": 3,
+  "talentbrew": 3,
   "deshaw": 2,
-  "amazon": 2,
-  "ibm": 1,
-  "talentbrew": 1,
-  "apple": 1,
-  "recruitee": 1
+  "ibm": 2,
+  "recruitee": 1,
+  "amazon": 1,
+  "apple": 0
  }
 }
