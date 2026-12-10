@@ -1,32 +1,8 @@
 {
- "run_utc": "2026-12-10T00:43:27Z",
- "elapsed_s": 305.7,
- "new_count": 1,
- "new": [
-  {
-   "company": "Emerson Collective",
-   "title": "Technology Intern, Cyber Operations",
-   "location": "Washington, DC",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/1Ww?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-10T00:43Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": true
-  }
- ],
+ "run_utc": "2026-12-10T00:53:37Z",
+ "elapsed_s": 303.0,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -75,12 +51,12 @@
   },
   "direct:greenhouse": {
    "ok": 502,
-   "items": 40303,
+   "items": 40305,
    "errors": 17
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16918,
+   "items": 16915,
    "errors": 16
   },
   "direct:apple": {
@@ -94,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 18,
-   "items": 1010,
-   "errors": 87
+   "ok": 24,
+   "items": 1321,
+   "errors": 73
   },
   "direct:google": {
    "ok": 1,
@@ -125,7 +101,7 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 467,
+   "items": 468,
    "errors": 0
   },
   "direct:rippling": {
@@ -164,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1135,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -185,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 133,
+ "errors": 120,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 968,
+ "skipped_out_of_time": 976,
  "family_seconds": {
-  "workday": 1798,
-  "lever": 211,
-  "oracle": 131,
-  "ashby": 51,
-  "greenhouse": 46,
-  "icims": 31,
-  "successfactors": 31,
-  "jibe": 27,
-  "eightfold": 25,
-  "smartrecruiters": 22,
-  "bamboohr": 15,
-  "rippling": 14,
-  "avature": 13,
-  "workable": 8,
-  "tiktok": 4,
-  "google": 4,
-  "deshaw": 2,
-  "talentbrew": 2,
+  "workday": 1759,
+  "oracle": 135,
+  "lever": 107,
+  "greenhouse": 78,
+  "successfactors": 64,
+  "ashby": 45,
+  "icims": 41,
+  "jibe": 38,
+  "eightfold": 30,
+  "smartrecruiters": 23,
+  "bamboohr": 18,
+  "avature": 15,
+  "rippling": 13,
+  "workable": 11,
+  "tiktok": 6,
+  "google": 3,
   "ibm": 2,
+  "talentbrew": 2,
   "amazon": 1,
+  "deshaw": 1,
   "recruitee": 1,
-  "apple": 0
+  "apple": 1
  }
 }
