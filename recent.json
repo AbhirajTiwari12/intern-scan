@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-10T19:35:39Z",
+ "generated_utc": "2026-12-10T19:45:48Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-10T19:30:35Z",
-  "elapsed_s": 303.7,
-  "new_count": 0,
-  "errors": 215,
+  "run_utc": "2026-12-10T19:40:42Z",
+  "elapsed_s": 305.7,
+  "new_count": 2,
+  "errors": 139,
   "blocked_families": [],
-  "skipped_out_of_time": 971,
-  "direct_boards_ok": 1682,
-  "direct_boards_errors": 215,
+  "skipped_out_of_time": 968,
+  "direct_boards_ok": 1761,
+  "direct_boards_errors": 139,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -20,7 +20,6 @@
    "GM",
    "Google DeepMind",
    "Groq",
-   "Hugging Face",
    "NVIDIA",
    "xAI"
   ]
@@ -30,7 +29,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 702,
+   "postings": 701,
    "err": ""
   },
   {
@@ -121,7 +120,7 @@
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 727,
+   "postings": 726,
    "err": ""
   },
   {
@@ -142,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2644,
+   "postings": 2645,
    "err": ""
   },
   {
@@ -275,14 +274,14 @@
    "company": "Waymo",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 334,
+   "postings": 335,
    "err": ""
   },
   {
    "company": "1X",
    "ats": "ashby",
    "ok": true,
-   "postings": 121,
+   "postings": 127,
    "err": ""
   },
   {
@@ -296,7 +295,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 183,
+   "postings": 184,
    "err": ""
   },
   {
@@ -331,7 +330,7 @@
    "company": "Astranis",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 166,
+   "postings": 167,
    "err": ""
   },
   {
@@ -408,7 +407,7 @@
    "company": "Figure",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 100,
+   "postings": 99,
    "err": ""
   },
   {
@@ -449,9 +448,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": false,
+   "ok": true,
    "postings": 2,
-   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Intrinsic",
@@ -740,8 +739,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 577,
+ "count": 579,
  "items": [
+  {
+   "company": "AstraZeneca",
+   "title": "Biologics Engineering Intern: Benchmarking AI-Guided Bispecific Antibody Design and Characterization",
+   "location": "Gaithersburg - MD",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-astrazeneca-careers-R-266326?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-10T19:40Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": true,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-10T19:45Z",
+   "due_hour_utc": "2026-12-10T20:00Z",
+   "due_half_hour_utc": "2026-12-10T20:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-10T20:00Z"
+  },
+  {
+   "company": "GM financial",
+   "title": "Intern - Human Resources",
+   "location": "Fort Worth, TX, United States",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261434",
+   "posted_utc": "2026-12-10T12:00Z",
+   "posted_hours_ago": 7.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-10T19:40Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-10T19:45Z",
+   "due_hour_utc": "2026-12-10T20:00Z",
+   "due_half_hour_utc": "2026-12-10T20:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-10T20:00Z"
+  },
   {
    "company": "RTX",
    "title": "Networking Research Engineer \u2013 Summer 2027 Intern",
