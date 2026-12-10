@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-10T03:42:05Z",
+ "generated_utc": "2026-12-10T03:52:13Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-10T03:37:00Z",
-  "elapsed_s": 304.7,
-  "new_count": 1,
-  "errors": 99,
+  "run_utc": "2026-12-10T03:47:10Z",
+  "elapsed_s": 303.0,
+  "new_count": 0,
+  "errors": 107,
   "blocked_families": [],
-  "skipped_out_of_time": 993,
-  "direct_boards_ok": 1776,
-  "direct_boards_errors": 99,
+  "skipped_out_of_time": 984,
+  "direct_boards_ok": 1777,
+  "direct_boards_errors": 107,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -20,6 +20,7 @@
    "GM",
    "Google DeepMind",
    "Groq",
+   "NVIDIA",
    "xAI"
   ]
  },
@@ -97,9 +98,9 @@
   {
    "company": "NVIDIA",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 245,
-   "err": ""
+   "err": "myworkdayjobs.com\", \"site\": \"NVIDIAExternalCareerSite\", \"tenant\": \"nvidia\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Physical Intelligence",
@@ -119,7 +120,7 @@
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 736,
+   "postings": 737,
    "err": ""
   },
   {
@@ -140,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2632,
+   "postings": 2631,
    "err": ""
   },
   {
@@ -273,7 +274,7 @@
    "company": "Waymo",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 335,
+   "postings": 336,
    "err": ""
   },
   {
@@ -323,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
