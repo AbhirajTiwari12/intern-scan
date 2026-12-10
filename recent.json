@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-09T23:57:27Z",
+ "generated_utc": "2026-12-10T00:07:45Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-09T23:52:23Z",
-  "elapsed_s": 303.1,
-  "new_count": 2,
-  "errors": 136,
+  "run_utc": "2026-12-10T00:02:42Z",
+  "elapsed_s": 303.5,
+  "new_count": 1,
+  "errors": 145,
   "blocked_families": [],
-  "skipped_out_of_time": 967,
-  "direct_boards_ok": 1765,
-  "direct_boards_errors": 136,
+  "skipped_out_of_time": 961,
+  "direct_boards_ok": 1762,
+  "direct_boards_errors": 145,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -739,8 +739,40 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 548,
+ "count": 549,
  "items": [
+  {
+   "company": "GreenLancer Energy, Inc.",
+   "title": "Software Engineer Intern - Summer 2027 Internship",
+   "location": "Detroit, MI",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://ats.rippling.com/greenlancer/jobs/2881d279-dd39-48d8-a046-e970829c6bdc",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-10T00:02Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "applyguy"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-10T00:07Z",
+   "due_hour_utc": "2026-12-10T01:00Z",
+   "due_half_hour_utc": "2026-12-10T00:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-10T01:00Z"
+  },
   {
    "company": "TikTok",
    "title": "Jewelry Category Management Project Intern (TikTok Shop - US Operation) - 2027 Start",
