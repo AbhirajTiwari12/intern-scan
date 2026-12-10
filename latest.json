@@ -1,34 +1,8 @@
 {
- "run_utc": "2026-12-10T07:41:50Z",
- "elapsed_s": 303.4,
- "new_count": 1,
- "new": [
-  {
-   "company": "Danaher",
-   "title": "Hardware Engineer Intern",
-   "location": "Irvine, CA",
-   "tier": "C-",
-   "group": "2",
-   "crucial": false,
-   "group_label": "Group 2 (C- tier)",
-   "pursuing": false,
-   "url": "https://danaher.wd1.myworkdayjobs.com/danaherjobs/job/Irvine-California-United-States/Hardware-Engineer-Intern_R1322349",
-   "posted_utc": "2026-12-09T00:00Z",
-   "posted_hours_ago": 31.7,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-10T07:41Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-10T07:51:56Z",
+ "elapsed_s": 304.3,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -47,7 +21,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 350,
+   "items": 354,
    "errors": 0
   },
   "swejoblists": {
@@ -77,12 +51,12 @@
   },
   "direct:greenhouse": {
    "ok": 502,
-   "items": 40336,
+   "items": 40334,
    "errors": 17
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16911,
+   "items": 16916,
    "errors": 16
   },
   "direct:apple": {
@@ -96,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 16,
-   "items": 1013,
-   "errors": 100
+   "ok": 13,
+   "items": 906,
+   "errors": 97
   },
   "direct:google": {
    "ok": 1,
@@ -121,9 +95,9 @@
    "errors": 2
   },
   "direct:workable": {
-   "ok": 7,
-   "items": 54,
-   "errors": 77
+   "ok": 79,
+   "items": 309,
+   "errors": 5
   },
   "direct:eightfold": {
    "ok": 10,
@@ -171,9 +145,9 @@
    "errors": 2
   },
   "direct:ibm": {
-   "ok": 1,
-   "items": 199,
-   "errors": 0
+   "ok": 0,
+   "items": 0,
+   "errors": 1
   },
   "direct:bamboohr": {
    "ok": 47,
@@ -187,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 219,
+ "errors": 145,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 957,
+ "skipped_out_of_time": 963,
  "family_seconds": {
-  "workable": 4907,
-  "workday": 1703,
-  "oracle": 129,
-  "lever": 116,
+  "workday": 1698,
+  "oracle": 151,
+  "lever": 145,
+  "greenhouse": 51,
   "successfactors": 46,
-  "eightfold": 30,
-  "ashby": 30,
-  "greenhouse": 28,
-  "smartrecruiters": 21,
-  "icims": 20,
-  "jibe": 17,
+  "ashby": 45,
+  "icims": 34,
+  "jibe": 28,
+  "smartrecruiters": 23,
+  "eightfold": 21,
+  "bamboohr": 14,
+  "rippling": 14,
   "avature": 14,
-  "rippling": 12,
-  "bamboohr": 11,
+  "workable": 8,
   "tiktok": 4,
   "google": 3,
-  "deshaw": 1,
-  "ibm": 1,
+  "deshaw": 2,
+  "ibm": 2,
   "recruitee": 1,
   "talentbrew": 1,
   "amazon": 1,
-  "apple": 0
+  "apple": 1
  }
 }
