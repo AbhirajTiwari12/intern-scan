@@ -1,9 +1,39 @@
 {
- "generated_utc": "2026-12-10T16:58:27Z",
+ "generated_utc": "2026-12-10T17:08:45Z",
  "window_hours": 72,
  "rule": "Alert every row whose published_utc is after the last alert you sent (or, with no memory, in the 60 minutes before this run). published_utc is set once per posting, so a row never changes or comes back.",
  "count": 162,
  "items": [
+  {
+   "company": "ASML",
+   "title": "Internship- Customer Support Engineer",
+   "location": "Fishkill NY, USA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": true,
+   "url": "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00359019?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-10T17:03Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-10T17:08Z",
+   "due_hour_utc": "2026-12-10T18:00Z",
+   "due_half_hour_utc": "2026-12-10T17:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-10T17:30Z"
+  },
   {
    "company": "Lockheed Martin",
    "title": "Software Engineer (Simulation) - Intern",
@@ -4874,36 +4904,6 @@
    "due_half_hour_utc": "2026-12-07T18:00Z",
    "fast": true,
    "send_slot_utc": "2026-12-07T18:00Z"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "Software Engineer (Math/Physics) - Intern",
-   "location": "Huntsville, AL, US",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478147457",
-   "posted_utc": "2026-12-07T16:37Z",
-   "posted_hours_ago": 0.4,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-07T17:00Z",
-   "terms": [],
-   "source": [
-    "direct:eightfold"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": true,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-07T17:05Z",
-   "due_hour_utc": "2026-12-07T18:00Z",
-   "due_half_hour_utc": "2026-12-07T17:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-07T17:30Z"
   }
  ]
 }
