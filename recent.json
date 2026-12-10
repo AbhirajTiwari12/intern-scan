@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-10T20:26:34Z",
+ "generated_utc": "2026-12-10T20:36:43Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-10T20:21:28Z",
-  "elapsed_s": 305.7,
+  "run_utc": "2026-12-10T20:31:37Z",
+  "elapsed_s": 305.6,
   "new_count": 1,
-  "errors": 135,
+  "errors": 142,
   "blocked_families": [],
-  "skipped_out_of_time": 970,
-  "direct_boards_ok": 1763,
-  "direct_boards_errors": 135,
+  "skipped_out_of_time": 966,
+  "direct_boards_ok": 1760,
+  "direct_boards_errors": 142,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -113,7 +113,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3455,
+   "postings": 3456,
    "err": ""
   },
   {
@@ -141,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2644,
+   "postings": 2643,
    "err": ""
   },
   {
@@ -246,7 +246,7 @@
    "company": "Ramp",
    "ats": "ashby",
    "ok": true,
-   "postings": 189,
+   "postings": 188,
    "err": ""
   },
   {
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -400,14 +400,14 @@
    "company": "Figure",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 26,
+   "postings": 27,
    "err": ""
   },
   {
    "company": "Figure",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 104,
+   "postings": 105,
    "err": ""
   },
   {
@@ -540,7 +540,7 @@
    "company": "Point72",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 198,
+   "postings": 199,
    "err": ""
   },
   {
@@ -624,7 +624,7 @@
    "company": "Together AI",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 84,
+   "postings": 83,
    "err": ""
   },
   {
@@ -666,7 +666,7 @@
    "company": "Zipline",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 296,
+   "postings": 293,
    "err": ""
   },
   {
@@ -739,8 +739,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 599,
+ "count": 600,
  "items": [
+  {
+   "company": "Asana",
+   "title": "Software Engineer Intern",
+   "location": "Reykjav\u00edk",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://www.asana.com/jobs/apply/8443434?gh_jid=8443434",
+   "posted_utc": "2026-12-10T20:24Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-10T20:31Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-10T20:36Z",
+   "due_hour_utc": "2026-12-10T21:00Z",
+   "due_half_hour_utc": "2026-12-10T21:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-10T21:00Z"
+  },
   {
    "company": "Idaho National Laboratory",
    "title": "Large Language Models (LLM) Testing and Analysis Intern",
