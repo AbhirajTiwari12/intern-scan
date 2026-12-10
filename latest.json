@@ -1,12 +1,39 @@
 {
- "run_utc": "2026-12-10T03:26:46Z",
- "elapsed_s": 305.7,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-10T03:37:00Z",
+ "elapsed_s": 304.7,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "UntilLabs",
+   "title": "Robotics & Software Intern",
+   "location": "United States",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.lever.co/until/b4d67737-7062-458d-8fa9-96faef5f320c/apply",
+   "posted_utc": "2026-12-10T03:05Z",
+   "posted_hours_ago": 0.5,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-10T03:37Z",
+   "terms": [
+    "Winter 2027",
+    "Spring 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18000,
+   "items": 18001,
    "errors": 0
   },
   "zapply": {
@@ -16,12 +43,12 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 331,
+   "items": 330,
    "errors": 0
   },
   "applyguy": {
    "ok": 1,
-   "items": 351,
+   "items": 347,
    "errors": 0
   },
   "swejoblists": {
@@ -51,12 +78,12 @@
   },
   "direct:greenhouse": {
    "ok": 502,
-   "items": 40333,
+   "items": 40335,
    "errors": 17
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16908,
+   "items": 16901,
    "errors": 16
   },
   "direct:apple": {
@@ -70,9 +97,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 19,
-   "items": 1024,
-   "errors": 88
+   "ok": 29,
+   "items": 1500,
+   "errors": 51
   },
   "direct:google": {
    "ok": 1,
@@ -100,9 +127,9 @@
    "errors": 5
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 468,
-   "errors": 0
+   "ok": 9,
+   "items": 389,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 62,
@@ -161,32 +188,32 @@
   }
  },
  "blocked_families": [],
- "errors": 135,
+ "errors": 99,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 966,
+ "skipped_out_of_time": 993,
  "family_seconds": {
-  "workday": 1759,
-  "lever": 251,
-  "oracle": 140,
-  "greenhouse": 68,
-  "successfactors": 64,
-  "ashby": 59,
-  "icims": 41,
-  "jibe": 39,
-  "eightfold": 34,
-  "smartrecruiters": 25,
-  "avature": 16,
-  "bamboohr": 16,
-  "rippling": 14,
-  "workable": 11,
+  "workday": 1672,
+  "lever": 217,
+  "oracle": 146,
+  "greenhouse": 87,
+  "ashby": 74,
+  "successfactors": 65,
+  "eightfold": 63,
+  "icims": 60,
+  "jibe": 45,
+  "smartrecruiters": 30,
+  "bamboohr": 24,
+  "avature": 17,
+  "rippling": 15,
+  "workable": 14,
   "tiktok": 6,
-  "google": 4,
+  "google": 3,
+  "apple": 3,
+  "amazon": 2,
   "deshaw": 2,
   "ibm": 2,
-  "amazon": 1,
-  "talentbrew": 1,
-  "recruitee": 1,
-  "apple": 1
+  "talentbrew": 2,
+  "recruitee": 2
  }
 }
