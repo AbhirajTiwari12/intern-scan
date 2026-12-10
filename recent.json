@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-10T23:20:08Z",
+ "generated_utc": "2026-12-10T23:30:24Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-10T23:15:04Z",
-  "elapsed_s": 304.2,
-  "new_count": 1,
-  "errors": 152,
+  "run_utc": "2026-12-10T23:25:20Z",
+  "elapsed_s": 303.5,
+  "new_count": 3,
+  "errors": 144,
   "blocked_families": [],
-  "skipped_out_of_time": 959,
+  "skipped_out_of_time": 967,
   "direct_boards_ok": 1757,
-  "direct_boards_errors": 152,
+  "direct_boards_errors": 144,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -57,7 +57,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 896,
+   "postings": 895,
    "err": ""
   },
   {
@@ -113,14 +113,14 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3466,
+   "postings": 3465,
    "err": ""
   },
   {
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 727,
+   "postings": 726,
    "err": ""
   },
   {
@@ -162,7 +162,7 @@
    "company": "Cognition",
    "ats": "ashby",
    "ok": true,
-   "postings": 135,
+   "postings": 136,
    "err": ""
   },
   {
@@ -561,7 +561,7 @@
    "company": "Replit",
    "ats": "ashby",
    "ok": true,
-   "postings": 38,
+   "postings": 36,
    "err": ""
   },
   {
@@ -582,7 +582,7 @@
    "company": "Saronic",
    "ats": "ashby",
    "ok": true,
-   "postings": 322,
+   "postings": 323,
    "err": ""
   },
   {
@@ -739,8 +739,98 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 644,
+ "count": 647,
  "items": [
+  {
+   "company": "Trimble",
+   "title": "DevOps Engineering Intern",
+   "location": "OR, Lake Oswego",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-trimble-trimblecareers-R57844?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-10T23:25Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-10T23:30Z",
+   "due_hour_utc": "2026-12-11T00:00Z",
+   "due_half_hour_utc": "2026-12-10T23:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-11T00:00Z"
+  },
+  {
+   "company": "Trimble",
+   "title": "Software Testing Engineer Intern",
+   "location": "CO, Westminster",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-trimble-trimblecareers-R58077?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-10T23:25Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-10T23:30Z",
+   "due_hour_utc": "2026-12-11T00:00Z",
+   "due_half_hour_utc": "2026-12-10T23:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-11T00:00Z"
+  },
+  {
+   "company": "Legrand",
+   "title": "Copper Engineering Intern",
+   "location": "New London, CT, United States",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2224",
+   "posted_utc": "2026-12-10T12:00Z",
+   "posted_hours_ago": 11.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-10T23:25Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-10T23:30Z",
+   "due_hour_utc": "2026-12-11T00:00Z",
+   "due_half_hour_utc": "2026-12-10T23:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-11T00:00Z"
+  },
   {
    "company": "Genentech",
    "title": "2027 Summer Intern \u2013 Perturb-seq & Statistical Modeling (AIBT)",
