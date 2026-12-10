@@ -1,12 +1,36 @@
 {
- "run_utc": "2026-12-10T08:32:40Z",
- "elapsed_s": 305.8,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-10T08:42:49Z",
+ "elapsed_s": 304.5,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Arizona Public Service",
+   "title": "Palo Verde Engineering Summer Internship (Nuclear Engineer)",
+   "location": "",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://careers.aps.com/job/TONOPAH-Palo-Verde-Engineering-Summer-Internship-%28Nuclear-Engineer%29-AZ-85354/1422195400/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-10T08:42Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18003,
+   "items": 18001,
    "errors": 0
   },
   "zapply": {
@@ -16,12 +40,12 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 331,
+   "items": 330,
    "errors": 0
   },
   "applyguy": {
    "ok": 1,
-   "items": 354,
+   "items": 352,
    "errors": 0
   },
   "swejoblists": {
@@ -51,7 +75,7 @@
   },
   "direct:greenhouse": {
    "ok": 502,
-   "items": 40346,
+   "items": 40347,
    "errors": 17
   },
   "direct:ashby": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 16,
-   "items": 963,
-   "errors": 99
+   "ok": 13,
+   "items": 851,
+   "errors": 93
   },
   "direct:google": {
    "ok": 1,
@@ -101,7 +125,7 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 468,
+   "items": 467,
    "errors": 0
   },
   "direct:rippling": {
@@ -121,7 +145,7 @@
   },
   "direct:avature": {
    "ok": 4,
-   "items": 74,
+   "items": 75,
    "errors": 0
   },
   "direct:oracle": {
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
-   "items": 1094,
-   "errors": 2
+   "ok": 59,
+   "items": 1090,
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 146,
+ "errors": 139,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 958,
+ "skipped_out_of_time": 967,
  "family_seconds": {
-  "workday": 1695,
-  "lever": 301,
-  "oracle": 123,
-  "ashby": 52,
+  "workday": 1762,
+  "lever": 174,
+  "oracle": 128,
   "greenhouse": 51,
-  "successfactors": 44,
-  "icims": 34,
-  "eightfold": 32,
-  "jibe": 26,
-  "smartrecruiters": 25,
-  "avature": 14,
-  "bamboohr": 14,
+  "eightfold": 48,
+  "ashby": 47,
+  "successfactors": 45,
+  "icims": 31,
+  "jibe": 25,
+  "smartrecruiters": 23,
+  "avature": 15,
+  "bamboohr": 15,
   "rippling": 13,
-  "workable": 7,
-  "tiktok": 4,
-  "google": 4,
-  "ibm": 2,
+  "workable": 8,
+  "tiktok": 5,
+  "talentbrew": 3,
+  "google": 3,
   "deshaw": 2,
-  "talentbrew": 1,
-  "amazon": 1,
+  "ibm": 2,
   "recruitee": 1,
+  "amazon": 1,
   "apple": 1
  }
 }
