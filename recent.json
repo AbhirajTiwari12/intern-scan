@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-10T22:08:51Z",
+ "generated_utc": "2026-12-10T22:19:02Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-10T22:03:47Z",
-  "elapsed_s": 304.3,
-  "new_count": 5,
-  "errors": 149,
+  "run_utc": "2026-12-10T22:13:56Z",
+  "elapsed_s": 305.6,
+  "new_count": 2,
+  "errors": 147,
   "blocked_families": [],
-  "skipped_out_of_time": 961,
-  "direct_boards_ok": 1758,
-  "direct_boards_errors": 149,
+  "skipped_out_of_time": 965,
+  "direct_boards_ok": 1756,
+  "direct_boards_errors": 147,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -29,7 +29,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 703,
+   "postings": 704,
    "err": ""
   },
   {
@@ -113,7 +113,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3468,
+   "postings": 3463,
    "err": ""
   },
   {
@@ -176,7 +176,7 @@
    "company": "DRW",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 142,
+   "postings": 143,
    "err": ""
   },
   {
@@ -190,7 +190,7 @@
    "company": "DRW",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 5,
+   "postings": 6,
    "err": ""
   },
   {
@@ -246,7 +246,7 @@
    "company": "Ramp",
    "ats": "ashby",
    "ok": true,
-   "postings": 186,
+   "postings": 185,
    "err": ""
   },
   {
@@ -274,7 +274,7 @@
    "company": "Waymo",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 336,
+   "postings": 337,
    "err": ""
   },
   {
@@ -330,7 +330,7 @@
    "company": "Astranis",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 166,
+   "postings": 165,
    "err": ""
   },
   {
@@ -739,8 +739,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 633,
+ "count": 635,
  "items": [
+  {
+   "company": "General Dynamics",
+   "title": "Software Test Engineering Intern",
+   "location": "Dedham, MA",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/1Xb?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-10T22:13Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-10T22:19Z",
+   "due_hour_utc": "2026-12-10T23:00Z",
+   "due_half_hour_utc": "2026-12-10T22:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-10T23:00Z"
+  },
+  {
+   "company": "Panasonic Holdings",
+   "title": "Manufacturing Engineering Intern",
+   "location": "Sparks, Nevada, United States",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://uscareers-napanasonic.icims.com/jobs/51633/login",
+   "posted_utc": "2026-12-10T22:10Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-10T22:13Z",
+   "terms": [],
+   "source": [
+    "direct:jibe"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-10T22:19Z",
+   "due_hour_utc": "2026-12-10T23:00Z",
+   "due_half_hour_utc": "2026-12-10T22:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-10T23:00Z"
+  },
   {
    "company": "Etched",
    "title": "Datapath Architecture Intern",
