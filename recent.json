@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-10T01:29:19Z",
+ "generated_utc": "2026-12-10T01:39:35Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-10T01:24:15Z",
+  "run_utc": "2026-12-10T01:34:30Z",
   "elapsed_s": 304.3,
-  "new_count": 1,
-  "errors": 130,
+  "new_count": 3,
+  "errors": 114,
   "blocked_families": [],
-  "skipped_out_of_time": 975,
-  "direct_boards_ok": 1763,
-  "direct_boards_errors": 130,
+  "skipped_out_of_time": 983,
+  "direct_boards_ok": 1771,
+  "direct_boards_errors": 114,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -113,7 +113,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3420,
+   "postings": 3421,
    "err": ""
   },
   {
@@ -148,7 +148,7 @@
    "company": "Applied Intuition",
    "ats": "ashby",
    "ok": true,
-   "postings": 276,
+   "postings": 275,
    "err": ""
   },
   {
@@ -568,7 +568,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 761,
+   "postings": 763,
    "err": ""
   },
   {
@@ -652,7 +652,7 @@
    "company": "Vercel",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 80,
+   "postings": 79,
    "err": ""
   },
   {
@@ -739,8 +739,98 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 561,
+ "count": 564,
  "items": [
+  {
+   "company": "T-Mobile",
+   "title": "Summer 2027 RF Engineer Internship",
+   "location": "New York, New York",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-tmobile-external-REQ385182?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-10T01:34Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-10T01:39Z",
+   "due_hour_utc": "2026-12-10T02:00Z",
+   "due_half_hour_utc": "2026-12-10T02:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-10T02:00Z"
+  },
+  {
+   "company": "Crane Co.",
+   "title": "Test Engineering Intern",
+   "location": "Lynnwood, Washington",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-cranecompany-careers-JR103024?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-10T01:34Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-10T01:39Z",
+   "due_hour_utc": "2026-12-10T02:00Z",
+   "due_half_hour_utc": "2026-12-10T02:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-10T02:00Z"
+  },
+  {
+   "company": "Crane Co.",
+   "title": "Systems Engineering Intern",
+   "location": "Lynnwood, Washington",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-cranecompany-careers-JR103033?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-10T01:34Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-10T01:39Z",
+   "due_hour_utc": "2026-12-10T02:00Z",
+   "due_half_hour_utc": "2026-12-10T02:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-10T02:00Z"
+  },
   {
    "company": "McDonald's",
    "title": "Business Technical Analyst Intern",

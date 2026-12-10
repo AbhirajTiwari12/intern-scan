@@ -1,25 +1,71 @@
 {
- "run_utc": "2026-12-10T01:24:15Z",
+ "run_utc": "2026-12-10T01:34:30Z",
  "elapsed_s": 304.3,
- "new_count": 1,
+ "new_count": 3,
  "new": [
   {
-   "company": "McDonald's",
-   "title": "Business Technical Analyst Intern",
-   "location": "",
-   "tier": "unrated",
-   "group": "4",
+   "company": "T-Mobile",
+   "title": "Summer 2027 RF Engineer Internship",
+   "location": "New York, New York",
+   "tier": "C+",
+   "group": "1",
    "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
+   "group_label": "Group 1 (B to C tier)",
    "pursuing": false,
-   "url": "https://jobs.mcdonalds.com/job/Chicago-Business-Technical-Analyst-Intern-IL-60607/1457439200/",
+   "url": "https://zapply.jobs/l/d/workday-tmobile-external-REQ385182?s=gh-internships-2027",
    "posted_utc": null,
    "posted_hours_ago": null,
    "posted_precision": "none",
-   "first_seen_utc": "2026-12-10T01:24Z",
+   "first_seen_utc": "2026-12-10T01:34Z",
    "terms": [],
    "source": [
-    "direct:successfactors"
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Crane Co.",
+   "title": "Test Engineering Intern",
+   "location": "Lynnwood, Washington",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-cranecompany-careers-JR103024?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-10T01:34Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Crane Co.",
+   "title": "Systems Engineering Intern",
+   "location": "Lynnwood, Washington",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-cranecompany-careers-JR103033?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-10T01:34Z",
+   "terms": [],
+   "source": [
+    "zapply"
    ],
    "eligibility": "unknown",
    "eligibility_note": "",
@@ -30,7 +76,7 @@
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 17998,
+   "items": 17994,
    "errors": 0
   },
   "zapply": {
@@ -75,12 +121,12 @@
   },
   "direct:greenhouse": {
    "ok": 502,
-   "items": 40326,
+   "items": 40324,
    "errors": 17
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16914,
+   "items": 16913,
    "errors": 16
   },
   "direct:apple": {
@@ -94,9 +140,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 15,
-   "items": 877,
-   "errors": 83
+   "ok": 23,
+   "items": 1144,
+   "errors": 67
   },
   "direct:google": {
    "ok": 1,
@@ -130,7 +176,7 @@
   },
   "direct:rippling": {
    "ok": 62,
-   "items": 2071,
+   "items": 2073,
    "errors": 3
   },
   "direct:amazon": {
@@ -185,32 +231,32 @@
   }
  },
  "blocked_families": [],
- "errors": 130,
+ "errors": 114,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 975,
+ "skipped_out_of_time": 983,
  "family_seconds": {
-  "workday": 1600,
-  "oracle": 153,
-  "lever": 71,
-  "successfactors": 70,
-  "icims": 70,
-  "greenhouse": 62,
-  "jibe": 56,
-  "ashby": 52,
-  "eightfold": 27,
-  "smartrecruiters": 27,
-  "bamboohr": 24,
-  "avature": 17,
-  "workable": 14,
-  "rippling": 9,
-  "tiktok": 6,
+  "workday": 1644,
+  "oracle": 161,
+  "lever": 110,
+  "ashby": 76,
+  "icims": 68,
+  "successfactors": 68,
+  "greenhouse": 59,
+  "jibe": 46,
+  "smartrecruiters": 30,
+  "bamboohr": 27,
+  "avature": 18,
+  "eightfold": 16,
+  "workable": 15,
+  "rippling": 12,
+  "tiktok": 3,
   "google": 3,
   "talentbrew": 2,
-  "ibm": 2,
   "deshaw": 2,
+  "ibm": 2,
+  "recruitee": 2,
   "amazon": 1,
-  "recruitee": 1,
   "apple": 1
  }
 }
