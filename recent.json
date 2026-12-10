@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-10T19:15:14Z",
+ "generated_utc": "2026-12-10T19:25:26Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-10T19:10:08Z",
-  "elapsed_s": 305.7,
+  "run_utc": "2026-12-10T19:20:20Z",
+  "elapsed_s": 305.5,
   "new_count": 4,
-  "errors": 137,
+  "errors": 155,
   "blocked_families": [],
-  "skipped_out_of_time": 968,
+  "skipped_out_of_time": 950,
   "direct_boards_ok": 1763,
-  "direct_boards_errors": 137,
+  "direct_boards_errors": 155,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -57,7 +57,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 897,
+   "postings": 896,
    "err": ""
   },
   {
@@ -78,7 +78,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 819,
+   "postings": 821,
    "err": ""
   },
   {
@@ -120,7 +120,7 @@
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 728,
+   "postings": 727,
    "err": ""
   },
   {
@@ -141,14 +141,14 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2643,
+   "postings": 2645,
    "err": ""
   },
   {
    "company": "Applied Intuition",
    "ats": "ashby",
    "ok": true,
-   "postings": 271,
+   "postings": 269,
    "err": ""
   },
   {
@@ -316,7 +316,7 @@
    "company": "Apptronik",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 77,
+   "postings": 76,
    "err": ""
   },
   {
@@ -428,7 +428,7 @@
    "company": "Harvey",
    "ats": "ashby",
    "ok": true,
-   "postings": 346,
+   "postings": 347,
    "err": ""
   },
   {
@@ -568,7 +568,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 764,
+   "postings": 765,
    "err": ""
   },
   {
@@ -739,8 +739,128 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 573,
+ "count": 577,
  "items": [
+  {
+   "company": "RTX",
+   "title": "Networking Research Engineer \u2013 Summer 2027 Intern",
+   "location": "MA-CAMBRIDGE-BBN06",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01892546?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-10T19:20Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-10T19:25Z",
+   "due_hour_utc": "2026-12-10T20:00Z",
+   "due_half_hour_utc": "2026-12-10T19:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-10T19:30Z"
+  },
+  {
+   "company": "HPE",
+   "title": "AI Efficiency Intern",
+   "location": "San Jose, California, United...",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-hpe-jobsathpe-1216068?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-10T19:20Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-10T19:25Z",
+   "due_hour_utc": "2026-12-10T20:00Z",
+   "due_half_hour_utc": "2026-12-10T19:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-10T19:30Z"
+  },
+  {
+   "company": "Lockheed Martin",
+   "title": "Classified Cyber Security Intern- Orlando, FL",
+   "location": "Orlando, FL, US",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478364883",
+   "posted_utc": "2026-12-10T18:56Z",
+   "posted_hours_ago": 0.4,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-10T19:20Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-10T19:25Z",
+   "due_hour_utc": "2026-12-10T20:00Z",
+   "due_half_hour_utc": "2026-12-10T19:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-10T19:30Z"
+  },
+  {
+   "company": "Winklevoss Capital",
+   "title": "Software Engineering Intern",
+   "location": "New York, NY",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/1X3?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-10T19:20Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-10T19:25Z",
+   "due_hour_utc": "2026-12-10T20:00Z",
+   "due_half_hour_utc": "2026-12-10T19:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-10T20:00Z"
+  },
   {
    "company": "ASML",
    "title": "Internship - Optical Design Engineer",
