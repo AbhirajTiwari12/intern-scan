@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-10T05:49:33Z",
- "elapsed_s": 305.7,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-10T05:59:43Z",
+ "elapsed_s": 304.1,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "BAE Systems",
+   "title": "Industrial Engineering Intern II, Summer 2027 - Austin, TX",
+   "location": "Austin, Texas",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/phenom-bae-systems-131671BR?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-10T05:59Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -16,12 +40,12 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 330,
+   "items": 331,
    "errors": 0
   },
   "applyguy": {
    "ok": 1,
-   "items": 354,
+   "items": 350,
    "errors": 0
   },
   "swejoblists": {
@@ -51,7 +75,7 @@
   },
   "direct:greenhouse": {
    "ok": 502,
-   "items": 40330,
+   "items": 40333,
    "errors": 17
   },
   "direct:ashby": {
@@ -71,8 +95,8 @@
   },
   "direct:workday": {
    "ok": 15,
-   "items": 1011,
-   "errors": 105
+   "items": 969,
+   "errors": 87
   },
   "direct:google": {
    "ok": 1,
@@ -91,7 +115,7 @@
   },
   "direct:lever": {
    "ok": 140,
-   "items": 7134,
+   "items": 7136,
    "errors": 2
   },
   "direct:workable": {
@@ -101,7 +125,7 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 467,
+   "items": 468,
    "errors": 0
   },
   "direct:rippling": {
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 153,
+ "errors": 135,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 953,
+ "skipped_out_of_time": 971,
  "family_seconds": {
-  "workday": 1813,
-  "oracle": 130,
-  "lever": 111,
-  "greenhouse": 70,
-  "ashby": 69,
+  "workday": 1695,
+  "lever": 157,
+  "oracle": 156,
+  "greenhouse": 79,
+  "eightfold": 72,
   "successfactors": 56,
-  "icims": 40,
-  "jibe": 39,
-  "eightfold": 33,
-  "smartrecruiters": 25,
-  "avature": 17,
-  "bamboohr": 15,
-  "rippling": 13,
-  "workable": 10,
-  "tiktok": 6,
-  "google": 4,
-  "deshaw": 2,
+  "ashby": 42,
+  "icims": 30,
+  "jibe": 27,
+  "smartrecruiters": 27,
+  "avature": 18,
+  "bamboohr": 16,
+  "rippling": 14,
+  "workable": 9,
+  "tiktok": 4,
+  "google": 3,
   "ibm": 2,
-  "talentbrew": 1,
-  "recruitee": 1,
+  "deshaw": 2,
   "amazon": 1,
+  "recruitee": 1,
+  "talentbrew": 1,
   "apple": 1
  }
 }

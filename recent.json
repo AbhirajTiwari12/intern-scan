@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-10T05:54:38Z",
+ "generated_utc": "2026-12-10T06:04:47Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-10T05:49:33Z",
-  "elapsed_s": 305.7,
-  "new_count": 0,
-  "errors": 153,
+  "run_utc": "2026-12-10T05:59:43Z",
+  "elapsed_s": 304.1,
+  "new_count": 1,
+  "errors": 135,
   "blocked_families": [],
-  "skipped_out_of_time": 953,
+  "skipped_out_of_time": 971,
   "direct_boards_ok": 1762,
-  "direct_boards_errors": 153,
+  "direct_boards_errors": 135,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -29,7 +29,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 686,
+   "postings": 688,
    "err": ""
   },
   {
@@ -120,7 +120,7 @@
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 735,
+   "postings": 736,
    "err": ""
   },
   {
@@ -739,8 +739,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 576,
+ "count": 577,
  "items": [
+  {
+   "company": "BAE Systems",
+   "title": "Industrial Engineering Intern II, Summer 2027 - Austin, TX",
+   "location": "Austin, Texas",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/phenom-bae-systems-131671BR?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-10T05:59Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-10T06:04Z",
+   "due_hour_utc": "2026-12-10T07:00Z",
+   "due_half_hour_utc": "2026-12-10T06:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-10T07:00Z"
+  },
   {
    "company": "Northrop Grumman",
    "title": "2027 Systems Engineering Intern \u2013 Apopka FL",
