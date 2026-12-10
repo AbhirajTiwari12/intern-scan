@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-10T11:21:15Z",
+ "generated_utc": "2026-12-10T11:31:26Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-10T11:16:09Z",
-  "elapsed_s": 305.7,
+  "run_utc": "2026-12-10T11:26:21Z",
+  "elapsed_s": 304.2,
   "new_count": 0,
-  "errors": 141,
+  "errors": 118,
   "blocked_families": [],
-  "skipped_out_of_time": 959,
+  "skipped_out_of_time": 982,
   "direct_boards_ok": 1768,
-  "direct_boards_errors": 141,
+  "direct_boards_errors": 118,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -739,7 +739,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 576,
+ "count": 575,
  "items": [
   {
    "company": "Nokia",
@@ -18255,36 +18255,6 @@
    "due_half_hour_utc": "2026-12-07T13:00Z",
    "fast": true,
    "send_slot_utc": "2026-12-07T13:00Z"
-  },
-  {
-   "company": "ExxonMobil",
-   "title": "2027 Research Lab Technician Internship",
-   "location": "",
-   "tier": "G4",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://jobs.exxonmobil.com/ExxonMobil/job/Machelen-2027-Research-Lab-Technician-Internship-VBR-1831/1456298300/",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-07T11:23Z",
-   "terms": [],
-   "source": [
-    "direct:successfactors"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-07T11:28Z",
-   "due_hour_utc": "2026-12-07T12:00Z",
-   "due_half_hour_utc": "2026-12-07T11:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-07T12:00Z"
   }
  ],
  "backfill_count": 7,
