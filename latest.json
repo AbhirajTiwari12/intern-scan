@@ -1,55 +1,8 @@
 {
- "run_utc": "2026-12-10T08:22:28Z",
- "elapsed_s": 303.2,
- "new_count": 2,
- "new": [
-  {
-   "company": "Hershey",
-   "title": "Future Opportunities Process Engineering Co-Op (Spring 2027)",
-   "location": "",
-   "tier": "G4",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://careers.thehersheycompany.com/job/Hershey-Future-Opportunities-Process-Engineering-Co-Op-%28Spring-2027%29-PA-17033/1449782700/",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-10T08:22Z",
-   "terms": [],
-   "source": [
-    "direct:successfactors"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "McDonald's",
-   "title": "Technology Internship",
-   "location": "",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://jobs.mcdonalds.com/job/DIEGEM-Technology-Internship-1831/1404783100/",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-10T08:22Z",
-   "terms": [],
-   "source": [
-    "direct:successfactors"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-10T08:32:40Z",
+ "elapsed_s": 305.8,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -63,7 +16,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 330,
+   "items": 331,
    "errors": 0
   },
   "applyguy": {
@@ -98,12 +51,12 @@
   },
   "direct:greenhouse": {
    "ok": 502,
-   "items": 40347,
+   "items": 40346,
    "errors": 17
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16915,
+   "items": 16914,
    "errors": 16
   },
   "direct:apple": {
@@ -117,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 13,
-   "items": 779,
-   "errors": 90
+   "ok": 16,
+   "items": 963,
+   "errors": 99
   },
   "direct:google": {
    "ok": 1,
@@ -138,7 +91,7 @@
   },
   "direct:lever": {
    "ok": 140,
-   "items": 7132,
+   "items": 7134,
    "errors": 2
   },
   "direct:workable": {
@@ -148,7 +101,7 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 467,
+   "items": 468,
    "errors": 0
   },
   "direct:rippling": {
@@ -168,7 +121,7 @@
   },
   "direct:avature": {
    "ok": 4,
-   "items": 75,
+   "items": 74,
    "errors": 0
   },
   "direct:oracle": {
@@ -188,7 +141,7 @@
   },
   "direct:successfactors": {
    "ok": 58,
-   "items": 1022,
+   "items": 1094,
    "errors": 2
   },
   "direct:ibm": {
@@ -208,31 +161,31 @@
   }
  },
  "blocked_families": [],
- "errors": 137,
+ "errors": 146,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 970,
+ "skipped_out_of_time": 958,
  "family_seconds": {
-  "workday": 1634,
-  "oracle": 131,
-  "lever": 105,
-  "greenhouse": 68,
-  "successfactors": 56,
-  "ashby": 50,
-  "jibe": 42,
-  "icims": 40,
-  "eightfold": 30,
-  "smartrecruiters": 23,
-  "bamboohr": 16,
-  "avature": 15,
-  "rippling": 12,
-  "workable": 10,
-  "tiktok": 7,
-  "google": 3,
+  "workday": 1695,
+  "lever": 301,
+  "oracle": 123,
+  "ashby": 52,
+  "greenhouse": 51,
+  "successfactors": 44,
+  "icims": 34,
+  "eightfold": 32,
+  "jibe": 26,
+  "smartrecruiters": 25,
+  "avature": 14,
+  "bamboohr": 14,
+  "rippling": 13,
+  "workable": 7,
+  "tiktok": 4,
+  "google": 4,
   "ibm": 2,
   "deshaw": 2,
-  "amazon": 1,
   "talentbrew": 1,
+  "amazon": 1,
   "recruitee": 1,
   "apple": 1
  }

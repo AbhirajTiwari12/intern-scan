@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-10T08:27:31Z",
+ "generated_utc": "2026-12-10T08:37:46Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-10T08:22:28Z",
-  "elapsed_s": 303.2,
-  "new_count": 2,
-  "errors": 137,
+  "run_utc": "2026-12-10T08:32:40Z",
+  "elapsed_s": 305.8,
+  "new_count": 0,
+  "errors": 146,
   "blocked_families": [],
-  "skipped_out_of_time": 970,
-  "direct_boards_ok": 1761,
-  "direct_boards_errors": 137,
+  "skipped_out_of_time": 958,
+  "direct_boards_ok": 1764,
+  "direct_boards_errors": 146,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -739,7 +739,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 575,
+ "count": 574,
  "items": [
   {
    "company": "Hershey",
@@ -18224,36 +18224,6 @@
    "due_hour_utc": "2026-12-07T09:00Z",
    "due_half_hour_utc": "2026-12-07T09:00Z",
    "fast": true,
-   "send_slot_utc": "2026-12-07T09:00Z"
-  },
-  {
-   "company": "Ivalua",
-   "title": "Value Engineering Specialist (3-Month Internship)",
-   "location": "Redwood City, CA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://boards.greenhouse.io/ivalua/jobs/8203651?gh_jid=8203651",
-   "posted_utc": "2026-12-07T08:28Z",
-   "posted_hours_ago": 0.0,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-07T08:29Z",
-   "terms": [],
-   "source": [
-    "direct:greenhouse"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-07T08:34Z",
-   "due_hour_utc": "2026-12-07T09:00Z",
-   "due_half_hour_utc": "2026-12-07T09:00Z",
-   "fast": false,
    "send_slot_utc": "2026-12-07T09:00Z"
   }
  ],
