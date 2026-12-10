@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-10T10:40:22Z",
+ "generated_utc": "2026-12-10T10:50:38Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-10T10:35:16Z",
-  "elapsed_s": 305.8,
+  "run_utc": "2026-12-10T10:45:35Z",
+  "elapsed_s": 303.5,
   "new_count": 0,
-  "errors": 138,
+  "errors": 143,
   "blocked_families": [],
-  "skipped_out_of_time": 963,
-  "direct_boards_ok": 1767,
-  "direct_boards_errors": 138,
+  "skipped_out_of_time": 966,
+  "direct_boards_ok": 1759,
+  "direct_boards_errors": 143,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -176,7 +176,7 @@
    "company": "DRW",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 143,
+   "postings": 144,
    "err": ""
   },
   {
@@ -694,7 +694,7 @@
    "company": "Qualcomm",
    "ats": "eightfold",
    "ok": true,
-   "postings": 63,
+   "postings": 62,
    "err": ""
   },
   {
@@ -18287,7 +18287,7 @@
    "send_slot_utc": "2026-12-07T12:00Z"
   }
  ],
- "backfill_count": 8,
+ "backfill_count": 7,
  "backfill": [
   {
    "company": "Lucid",
@@ -18500,36 +18500,6 @@
    "due_half_hour_utc": "2026-12-07T17:00Z",
    "fast": false,
    "send_slot_utc": "2026-12-07T17:00Z"
-  },
-  {
-   "company": "Medtronic",
-   "title": "Trainee Medizintechnik-Vertrieb (m/w/d) \u2013 CST Graduate Program  Medtronic",
-   "location": "5 Locations",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Mollsfeld-Meerbusch-Germany/Trainee-Medizintechnik-Vertrieb--m-w-d----CST-Graduate-Program--Medtronic_R81661-1",
-   "posted_utc": "2026-12-04T10:42Z",
-   "posted_hours_ago": 72.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-07T10:42Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-07T10:47Z",
-   "due_hour_utc": "2026-12-07T11:00Z",
-   "due_half_hour_utc": "2026-12-07T11:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-07T11:00Z"
   }
  ]
 }
