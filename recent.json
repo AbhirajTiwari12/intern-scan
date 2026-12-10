@@ -1,20 +1,21 @@
 {
- "generated_utc": "2026-12-10T18:14:05Z",
+ "generated_utc": "2026-12-10T18:24:19Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-10T18:08:59Z",
-  "elapsed_s": 305.6,
-  "new_count": 4,
-  "errors": 142,
+  "run_utc": "2026-12-10T18:19:14Z",
+  "elapsed_s": 304.2,
+  "new_count": 2,
+  "errors": 138,
   "blocked_families": [],
-  "skipped_out_of_time": 963,
+  "skipped_out_of_time": 967,
   "direct_boards_ok": 1763,
-  "direct_boards_errors": 142,
+  "direct_boards_errors": 138,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -56,7 +57,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 894,
+   "postings": 895,
    "err": ""
   },
   {
@@ -77,7 +78,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 820,
+   "postings": 819,
    "err": ""
   },
   {
@@ -323,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -342,9 +343,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 75,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -385,7 +386,7 @@
    "company": "Discord",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 30,
+   "postings": 29,
    "err": ""
   },
   {
@@ -665,7 +666,7 @@
    "company": "Zipline",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 299,
+   "postings": 298,
    "err": ""
   },
   {
@@ -740,6 +741,66 @@
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
  "count": 573,
  "items": [
+  {
+   "company": "Tektronix",
+   "title": "Quantum Sensing Engineering Intern (Summer 2027)",
+   "location": "Boulder, CO, US; Beaverton, OR, US",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://ralliant.eightfold.ai/careers/job/1133916926133",
+   "posted_utc": "2026-12-10T17:49Z",
+   "posted_hours_ago": 0.5,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-10T18:19Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-10T18:24Z",
+   "due_hour_utc": "2026-12-10T19:00Z",
+   "due_half_hour_utc": "2026-12-10T18:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-10T19:00Z"
+  },
+  {
+   "company": "Tektronix",
+   "title": "Silicon Photonics Engineering Intern (Summer 2027)",
+   "location": "Beaverton, OR, US",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://ralliant.eightfold.ai/careers/job/1133916926294",
+   "posted_utc": "2026-12-10T17:50Z",
+   "posted_hours_ago": 0.5,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-10T18:19Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-10T18:24Z",
+   "due_hour_utc": "2026-12-10T19:00Z",
+   "due_half_hour_utc": "2026-12-10T18:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-10T19:00Z"
+  },
   {
    "company": "Hermeus",
    "title": "Avionics Manufacturing Engineering Intern - Spring 2027",
@@ -18133,66 +18194,6 @@
    "due_hour_utc": "2026-12-07T19:00Z",
    "due_half_hour_utc": "2026-12-07T19:00Z",
    "fast": true,
-   "send_slot_utc": "2026-12-07T19:00Z"
-  },
-  {
-   "company": "Samsung",
-   "title": "2027 Spring/Summer Intern, Memory and Personalization",
-   "location": "665 Clyde Avenue, Mountain View,  CA, USA",
-   "tier": "C+",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8973021002",
-   "posted_utc": "2026-12-07T18:06Z",
-   "posted_hours_ago": 0.1,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-07T18:12Z",
-   "terms": [],
-   "source": [
-    "direct:greenhouse"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-07T18:17Z",
-   "due_hour_utc": "2026-12-07T19:00Z",
-   "due_half_hour_utc": "2026-12-07T18:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-07T18:30Z"
-  },
-  {
-   "company": "Veolia",
-   "title": "Quality Engineering Intern",
-   "location": "Boulder, CO, us",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165815269",
-   "posted_utc": "2026-12-07T18:08Z",
-   "posted_hours_ago": 0.1,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-07T18:12Z",
-   "terms": [],
-   "source": [
-    "direct:smartrecruiters"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-07T18:17Z",
-   "due_hour_utc": "2026-12-07T19:00Z",
-   "due_half_hour_utc": "2026-12-07T18:30Z",
-   "fast": false,
    "send_slot_utc": "2026-12-07T19:00Z"
   }
  ],
