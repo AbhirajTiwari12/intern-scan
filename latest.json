@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-10T00:33:14Z",
- "elapsed_s": 304.9,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-10T00:43:27Z",
+ "elapsed_s": 305.7,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Emerson Collective",
+   "title": "Technology Intern, Cyber Operations",
+   "location": "Washington, DC",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/1Ww?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-10T00:43Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": true
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -16,7 +40,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 331,
+   "items": 330,
    "errors": 0
   },
   "applyguy": {
@@ -36,7 +60,7 @@
   },
   "vanshb03": {
    "ok": 1,
-   "items": 2215,
+   "items": 2218,
    "errors": 0
   },
   "speedyapply": {
@@ -51,12 +75,12 @@
   },
   "direct:greenhouse": {
    "ok": 502,
-   "items": 40301,
+   "items": 40303,
    "errors": 17
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16919,
+   "items": 16918,
    "errors": 16
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 19,
-   "items": 1048,
-   "errors": 89
+   "ok": 18,
+   "items": 1010,
+   "errors": 87
   },
   "direct:google": {
    "ok": 1,
@@ -101,12 +125,12 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 468,
+   "items": 467,
    "errors": 0
   },
   "direct:rippling": {
    "ok": 62,
-   "items": 2070,
+   "items": 2071,
    "errors": 3
   },
   "direct:amazon": {
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1135,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 136,
+ "errors": 133,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 965,
+ "skipped_out_of_time": 968,
  "family_seconds": {
-  "workday": 1778,
-  "oracle": 143,
-  "lever": 103,
-  "greenhouse": 72,
-  "ashby": 72,
-  "successfactors": 57,
-  "eightfold": 48,
-  "icims": 41,
-  "jibe": 39,
-  "smartrecruiters": 25,
-  "bamboohr": 18,
-  "avature": 15,
+  "workday": 1798,
+  "lever": 211,
+  "oracle": 131,
+  "ashby": 51,
+  "greenhouse": 46,
+  "icims": 31,
+  "successfactors": 31,
+  "jibe": 27,
+  "eightfold": 25,
+  "smartrecruiters": 22,
+  "bamboohr": 15,
   "rippling": 14,
-  "workable": 12,
-  "tiktok": 5,
-  "google": 3,
+  "avature": 13,
+  "workable": 8,
+  "tiktok": 4,
+  "google": 4,
   "deshaw": 2,
-  "ibm": 1,
+  "talentbrew": 2,
+  "ibm": 2,
   "amazon": 1,
-  "talentbrew": 1,
   "recruitee": 1,
-  "apple": 1
+  "apple": 0
  }
 }
