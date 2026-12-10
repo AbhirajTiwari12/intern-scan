@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-10T18:44:38Z",
+ "generated_utc": "2026-12-10T18:54:48Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-10T18:39:35Z",
-  "elapsed_s": 303.0,
-  "new_count": 3,
-  "errors": 119,
+  "run_utc": "2026-12-10T18:49:44Z",
+  "elapsed_s": 304.0,
+  "new_count": 2,
+  "errors": 123,
   "blocked_families": [],
-  "skipped_out_of_time": 985,
-  "direct_boards_ok": 1764,
-  "direct_boards_errors": 119,
+  "skipped_out_of_time": 978,
+  "direct_boards_ok": 1767,
+  "direct_boards_errors": 123,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -29,7 +29,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 702,
+   "postings": 703,
    "err": ""
   },
   {
@@ -113,7 +113,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3449,
+   "postings": 3450,
    "err": ""
   },
   {
@@ -141,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2636,
+   "postings": 2638,
    "err": ""
   },
   {
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -739,8 +739,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 572,
+ "count": 573,
  "items": [
+  {
+   "company": "Amentum",
+   "title": "Intern - GN&C Spring Intern",
+   "location": "AL-Huntsville",
+   "tier": "C-",
+   "group": "2",
+   "crucial": false,
+   "group_label": "Group 2 (C- tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-pae-amentum-careers-R0174254?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-10T18:49Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "critical": false,
+   "section": "2",
+   "published_utc": "2026-12-10T18:54Z",
+   "due_hour_utc": "2026-12-10T19:00Z",
+   "due_half_hour_utc": "2026-12-10T19:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-10T19:00Z"
+  },
+  {
+   "company": "Genentech",
+   "title": "2027 Summer Intern - AI for Biology and Translation (AIBT)",
+   "location": "South San Francisco",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-131178?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-10T18:49Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-10T18:54Z",
+   "due_hour_utc": "2026-12-10T19:00Z",
+   "due_half_hour_utc": "2026-12-10T19:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-10T19:00Z"
+  },
   {
    "company": "ASML",
    "title": "Internship - High Performance Computing Engineer",
@@ -18133,36 +18193,6 @@
    "due_hour_utc": "2026-12-07T19:00Z",
    "due_half_hour_utc": "2026-12-07T19:00Z",
    "fast": true,
-   "send_slot_utc": "2026-12-07T19:00Z"
-  },
-  {
-   "company": "GRVTY",
-   "title": "AI Scientist Intern",
-   "location": "Cambridge, Massachusetts, United States",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://job-boards.greenhouse.io/grvty/jobs/4538647009",
-   "posted_utc": "2026-12-07T18:36Z",
-   "posted_hours_ago": 0.1,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-07T18:42Z",
-   "terms": [],
-   "source": [
-    "direct:greenhouse"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "software engineers to build working prototypes in Human-Centered AI.&nbsp; What You Need: U.S. Citizenship Currently pursuing or have completed a B.S. degree in Computer Science or similar&nbsp; P",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-07T18:47Z",
-   "due_hour_utc": "2026-12-07T19:00Z",
-   "due_half_hour_utc": "2026-12-07T19:00Z",
-   "fast": false,
    "send_slot_utc": "2026-12-07T19:00Z"
   }
  ],
