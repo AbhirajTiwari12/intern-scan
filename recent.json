@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-10T21:37:57Z",
+ "generated_utc": "2026-12-10T21:48:14Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-10T21:32:54Z",
-  "elapsed_s": 303.2,
-  "new_count": 6,
-  "errors": 135,
+  "run_utc": "2026-12-10T21:43:10Z",
+  "elapsed_s": 304.2,
+  "new_count": 0,
+  "errors": 131,
   "blocked_families": [],
-  "skipped_out_of_time": 970,
-  "direct_boards_ok": 1763,
-  "direct_boards_errors": 135,
+  "skipped_out_of_time": 971,
+  "direct_boards_ok": 1766,
+  "direct_boards_errors": 131,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -21,7 +21,6 @@
    "Google DeepMind",
    "Groq",
    "NVIDIA",
-   "Qualcomm",
    "xAI"
   ]
  },
@@ -44,7 +43,7 @@
    "company": "Hudson River Trading",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 81,
+   "postings": 82,
    "err": ""
   },
   {
@@ -58,7 +57,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 895,
+   "postings": 896,
    "err": ""
   },
   {
@@ -114,7 +113,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3465,
+   "postings": 3468,
    "err": ""
   },
   {
@@ -198,7 +197,7 @@
    "company": "Figma",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 150,
+   "postings": 149,
    "err": ""
   },
   {
@@ -275,7 +274,7 @@
    "company": "Waymo",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 336,
+   "postings": 337,
    "err": ""
   },
   {
@@ -352,7 +351,7 @@
    "company": "Brex",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 274,
+   "postings": 276,
    "err": ""
   },
   {
@@ -569,7 +568,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 767,
+   "postings": 768,
    "err": ""
   },
   {
@@ -639,7 +638,7 @@
    "company": "Varda",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 119,
+   "postings": 120,
    "err": ""
   },
   {
@@ -667,7 +666,7 @@
    "company": "Zipline",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 293,
+   "postings": 292,
    "err": ""
   },
   {
@@ -694,9 +693,9 @@
   {
    "company": "Qualcomm",
    "ats": "eightfold",
-   "ok": false,
+   "ok": true,
    "postings": 64,
-   "err": "direct:eightfold {\"ats\": \"eightfold\", \"slug\": \"qualcomm\"}: HTTPError HTTP Error 429: TOO MANY REQUESTS"
+   "err": ""
   },
   {
    "company": "Reliable Robotics",
