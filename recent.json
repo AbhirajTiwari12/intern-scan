@@ -1,21 +1,20 @@
 {
- "generated_utc": "2026-12-10T12:22:27Z",
+ "generated_utc": "2026-12-10T12:32:37Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-10T12:17:24Z",
-  "elapsed_s": 303.6,
+  "run_utc": "2026-12-10T12:27:32Z",
+  "elapsed_s": 304.2,
   "new_count": 0,
-  "errors": 141,
+  "errors": 136,
   "blocked_families": [],
-  "skipped_out_of_time": 966,
-  "direct_boards_ok": 1761,
-  "direct_boards_errors": 141,
+  "skipped_out_of_time": 961,
+  "direct_boards_ok": 1771,
+  "direct_boards_errors": 136,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -120,7 +119,7 @@
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 738,
+   "postings": 737,
    "err": ""
   },
   {
@@ -295,7 +294,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 182,
+   "postings": 184,
    "err": ""
   },
   {
@@ -324,7 +323,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -343,9 +342,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 75,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
