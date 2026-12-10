@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-10T17:17:50Z",
- "elapsed_s": 305.6,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-10T17:28:08Z",
+ "elapsed_s": 303.4,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Constellation Energy",
+   "title": "Summer 2027 Chemical Engineering Intern - Byron, IL",
+   "location": "Byron, Illinois, United States",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://careers-constellationenergy.icims.com/jobs/138592/login",
+   "posted_utc": "2026-12-10T17:26Z",
+   "posted_hours_ago": 0.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-10T17:28Z",
+   "terms": [],
+   "source": [
+    "direct:jibe"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -21,7 +45,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 344,
+   "items": 346,
    "errors": 0
   },
   "swejoblists": {
@@ -50,13 +74,13 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 500,
-   "items": 37654,
-   "errors": 19
+   "ok": 501,
+   "items": 40288,
+   "errors": 18
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16917,
+   "items": 16929,
    "errors": 16
   },
   "direct:apple": {
@@ -71,8 +95,8 @@
   },
   "direct:workday": {
    "ok": 19,
-   "items": 1141,
-   "errors": 68
+   "items": 1110,
+   "errors": 90
   },
   "direct:google": {
    "ok": 1,
@@ -81,7 +105,7 @@
   },
   "direct:icims": {
    "ok": 167,
-   "items": 1111,
+   "items": 1112,
    "errors": 2
   },
   "direct:jibe": {
@@ -91,7 +115,7 @@
   },
   "direct:lever": {
    "ok": 140,
-   "items": 7115,
+   "items": 7116,
    "errors": 2
   },
   "direct:workable": {
@@ -106,7 +130,7 @@
   },
   "direct:rippling": {
    "ok": 62,
-   "items": 2075,
+   "items": 2077,
    "errors": 3
   },
   "direct:amazon": {
@@ -116,7 +140,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4416,
+   "items": 4417,
    "errors": 0
   },
   "direct:avature": {
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1134,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 117,
+ "errors": 137,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 986,
+ "skipped_out_of_time": 964,
  "family_seconds": {
-  "workday": 1715,
-  "lever": 179,
-  "oracle": 123,
-  "greenhouse": 61,
-  "successfactors": 59,
-  "eightfold": 49,
-  "ashby": 46,
-  "icims": 34,
-  "jibe": 30,
-  "smartrecruiters": 23,
-  "avature": 16,
-  "bamboohr": 14,
+  "workday": 1777,
+  "lever": 258,
+  "oracle": 144,
+  "ashby": 76,
+  "successfactors": 73,
+  "icims": 68,
+  "greenhouse": 60,
+  "jibe": 50,
+  "smartrecruiters": 29,
+  "eightfold": 26,
+  "bamboohr": 25,
+  "avature": 19,
+  "workable": 15,
   "rippling": 13,
-  "workable": 9,
   "tiktok": 5,
   "google": 3,
+  "ibm": 2,
   "talentbrew": 2,
   "deshaw": 2,
-  "ibm": 2,
+  "amazon": 2,
   "recruitee": 1,
-  "amazon": 1,
   "apple": 1
  }
 }
