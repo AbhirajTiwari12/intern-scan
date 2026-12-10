@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-10T00:17:55Z",
+ "generated_utc": "2026-12-10T00:28:07Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-10T00:12:51Z",
-  "elapsed_s": 304.3,
-  "new_count": 7,
-  "errors": 145,
+  "run_utc": "2026-12-10T00:23:02Z",
+  "elapsed_s": 304.7,
+  "new_count": 2,
+  "errors": 117,
   "blocked_families": [],
-  "skipped_out_of_time": 965,
-  "direct_boards_ok": 1758,
-  "direct_boards_errors": 145,
+  "skipped_out_of_time": 981,
+  "direct_boards_ok": 1770,
+  "direct_boards_errors": 117,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -29,7 +29,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 683,
+   "postings": 682,
    "err": ""
   },
   {
@@ -141,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2635,
+   "postings": 2636,
    "err": ""
   },
   {
@@ -739,8 +739,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 556,
+ "count": 558,
  "items": [
+  {
+   "company": "Northrop Grumman",
+   "title": "2027 Quality Engineering Intern - Apopka FL",
+   "location": "United States-Florida-Apopka",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263621?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-10T00:23Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-10T00:28Z",
+   "due_hour_utc": "2026-12-10T01:00Z",
+   "due_half_hour_utc": "2026-12-10T00:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-10T00:30Z"
+  },
+  {
+   "company": "Northrop Grumman",
+   "title": "2027 Supplier Quality Engineering Intern - San Diego CA",
+   "location": "United States-California-San Diego",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263613?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-10T00:23Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-10T00:28Z",
+   "due_hour_utc": "2026-12-10T01:00Z",
+   "due_half_hour_utc": "2026-12-10T00:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-10T00:30Z"
+  },
   {
    "company": "Skyworks",
    "title": "Systems Modeling Intern",
