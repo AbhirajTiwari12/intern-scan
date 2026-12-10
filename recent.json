@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-10T09:08:30Z",
+ "generated_utc": "2026-12-10T09:18:39Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-10T09:03:26Z",
-  "elapsed_s": 303.5,
-  "new_count": 0,
-  "errors": 225,
+  "run_utc": "2026-12-10T09:13:33Z",
+  "elapsed_s": 305.7,
+  "new_count": 1,
+  "errors": 138,
   "blocked_families": [],
-  "skipped_out_of_time": 957,
-  "direct_boards_ok": 1686,
-  "direct_boards_errors": 225,
+  "skipped_out_of_time": 967,
+  "direct_boards_ok": 1763,
+  "direct_boards_errors": 138,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -20,7 +20,6 @@
    "GM",
    "Google DeepMind",
    "Groq",
-   "Hugging Face",
    "NVIDIA",
    "xAI"
   ]
@@ -449,9 +448,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": false,
+   "ok": true,
    "postings": 2,
-   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Intrinsic",
@@ -740,8 +739,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 574,
+ "count": 575,
  "items": [
+  {
+   "company": "Morgan Street",
+   "title": "Security Intern",
+   "location": "Chicago, IL",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/1WQ?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-10T09:13Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-10T09:18Z",
+   "due_hour_utc": "2026-12-10T10:00Z",
+   "due_half_hour_utc": "2026-12-10T09:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-10T10:00Z"
+  },
   {
    "company": "Westinghouse Electric Company",
    "title": "Internship",

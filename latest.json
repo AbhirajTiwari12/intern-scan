@@ -1,12 +1,36 @@
 {
- "run_utc": "2026-12-10T09:03:26Z",
- "elapsed_s": 303.5,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-10T09:13:33Z",
+ "elapsed_s": 305.7,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Morgan Street",
+   "title": "Security Intern",
+   "location": "Chicago, IL",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/1WQ?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-10T09:13Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18001,
+   "items": 17995,
    "errors": 0
   },
   "zapply": {
@@ -21,7 +45,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 352,
+   "items": 348,
    "errors": 0
   },
   "swejoblists": {
@@ -36,7 +60,7 @@
   },
   "vanshb03": {
    "ok": 1,
-   "items": 2228,
+   "items": 2229,
    "errors": 0
   },
   "speedyapply": {
@@ -51,7 +75,7 @@
   },
   "direct:greenhouse": {
    "ok": 502,
-   "items": 40344,
+   "items": 40342,
    "errors": 17
   },
   "direct:ashby": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 16,
-   "items": 917,
-   "errors": 100
+   "ok": 15,
+   "items": 862,
+   "errors": 91
   },
   "direct:google": {
    "ok": 1,
@@ -95,9 +119,9 @@
    "errors": 2
   },
   "direct:workable": {
-   "ok": 0,
-   "items": 0,
-   "errors": 84
+   "ok": 79,
+   "items": 309,
+   "errors": 5
   },
   "direct:eightfold": {
    "ok": 10,
@@ -116,12 +140,12 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4407,
+   "items": 4406,
    "errors": 0
   },
   "direct:avature": {
    "ok": 4,
-   "items": 76,
+   "items": 77,
    "errors": 0
   },
   "direct:oracle": {
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
-   "items": 1110,
-   "errors": 1
+   "ok": 58,
+   "items": 1134,
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 225,
+ "errors": 138,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 957,
+ "skipped_out_of_time": 967,
  "family_seconds": {
-  "workable": 5050,
-  "workday": 1714,
+  "workday": 1703,
+  "lever": 195,
   "oracle": 133,
-  "lever": 103,
-  "successfactors": 61,
-  "icims": 61,
-  "ashby": 47,
-  "greenhouse": 46,
-  "jibe": 44,
-  "eightfold": 44,
-  "smartrecruiters": 30,
-  "bamboohr": 19,
-  "avature": 18,
-  "rippling": 8,
-  "tiktok": 5,
-  "google": 3,
-  "ibm": 2,
+  "greenhouse": 69,
+  "ashby": 62,
+  "successfactors": 62,
+  "icims": 45,
+  "jibe": 39,
+  "smartrecruiters": 25,
+  "eightfold": 21,
+  "bamboohr": 17,
+  "avature": 16,
+  "rippling": 13,
+  "workable": 10,
+  "tiktok": 6,
+  "google": 4,
   "deshaw": 2,
-  "recruitee": 1,
+  "amazon": 2,
+  "recruitee": 2,
+  "ibm": 1,
   "talentbrew": 1,
-  "amazon": 1,
-  "apple": 0
+  "apple": 1
  }
 }
