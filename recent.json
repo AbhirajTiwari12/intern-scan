@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-10T07:36:36Z",
+ "generated_utc": "2026-12-10T07:46:53Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-10T07:31:33Z",
-  "elapsed_s": 303.3,
+  "run_utc": "2026-12-10T07:41:50Z",
+  "elapsed_s": 303.4,
   "new_count": 1,
-  "errors": 145,
+  "errors": 219,
   "blocked_families": [],
-  "skipped_out_of_time": 958,
-  "direct_boards_ok": 1765,
-  "direct_boards_errors": 145,
+  "skipped_out_of_time": 957,
+  "direct_boards_ok": 1692,
+  "direct_boards_errors": 219,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -20,6 +20,7 @@
    "GM",
    "Google DeepMind",
    "Groq",
+   "Hugging Face",
    "NVIDIA",
    "xAI"
   ]
@@ -204,7 +205,7 @@
    "company": "Google",
    "ats": "google",
    "ok": true,
-   "postings": 72,
+   "postings": 73,
    "err": ""
   },
   {
@@ -448,9 +449,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": true,
+   "ok": false,
    "postings": 2,
-   "err": ""
+   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Intrinsic",
@@ -741,6 +742,38 @@
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
  "count": 575,
  "items": [
+  {
+   "company": "Danaher",
+   "title": "Hardware Engineer Intern",
+   "location": "Irvine, CA",
+   "tier": "C-",
+   "group": "2",
+   "crucial": false,
+   "group_label": "Group 2 (C- tier)",
+   "pursuing": false,
+   "url": "https://danaher.wd1.myworkdayjobs.com/danaherjobs/job/Irvine-California-United-States/Hardware-Engineer-Intern_R1322349",
+   "posted_utc": "2026-12-09T00:00Z",
+   "posted_hours_ago": 31.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-10T07:41Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "2",
+   "published_utc": "2026-12-10T07:46Z",
+   "due_hour_utc": "2026-12-10T08:00Z",
+   "due_half_hour_utc": "2026-12-10T08:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-10T08:00Z"
+  },
   {
    "company": "Bosch",
    "title": "Internship 2027,\u200bPS-\u200bGH/\u200bENG5-\u200bTH Test & Software Engineer (R&D Engineering Laboratory)",
@@ -18223,38 +18256,6 @@
    "due_half_hour_utc": "2026-12-07T08:30Z",
    "fast": true,
    "send_slot_utc": "2026-12-07T08:30Z"
-  },
-  {
-   "company": "Solventum",
-   "title": "Data Science Intern",
-   "location": "Eagan, MN",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://healthcare.wd1.myworkdayjobs.com/search/job/US-Minnesota-Eagan/Data-Science-Intern--Solventum---Summer-2027-_R01135929",
-   "posted_utc": "2026-12-06T00:00Z",
-   "posted_hours_ago": 31.6,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-07T07:38Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-07T07:43Z",
-   "due_hour_utc": "2026-12-07T08:00Z",
-   "due_half_hour_utc": "2026-12-07T08:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-07T08:00Z"
   }
  ],
  "backfill_count": 9,
