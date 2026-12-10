@@ -1,27 +1,25 @@
 {
- "generated_utc": "2026-12-10T14:14:39Z",
+ "generated_utc": "2026-12-10T14:24:51Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-10T14:09:34Z",
-  "elapsed_s": 305.7,
-  "new_count": 0,
-  "errors": 141,
+  "run_utc": "2026-12-10T14:19:47Z",
+  "elapsed_s": 304.3,
+  "new_count": 1,
+  "errors": 120,
   "blocked_families": [],
-  "skipped_out_of_time": 969,
-  "direct_boards_ok": 1758,
-  "direct_boards_errors": 141,
+  "skipped_out_of_time": 979,
+  "direct_boards_ok": 1769,
+  "direct_boards_errors": 120,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
    "Groq",
    "NVIDIA",
-   "Palantir",
    "xAI"
   ]
  },
@@ -344,9 +342,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 75,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -526,9 +524,9 @@
   {
    "company": "Palantir",
    "ats": "lever",
-   "ok": false,
+   "ok": true,
    "postings": 309,
-   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"palantir\"}: TimeoutError The read operation timed out"
+   "err": ""
   },
   {
    "company": "Periodic Labs",
@@ -541,7 +539,7 @@
    "company": "Point72",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 199,
+   "postings": 198,
    "err": ""
   },
   {
@@ -597,7 +595,7 @@
    "company": "Sierra",
    "ats": "ashby",
    "ok": true,
-   "postings": 197,
+   "postings": 198,
    "err": ""
   },
   {
@@ -740,8 +738,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 573,
+ "count": 570,
  "items": [
+  {
+   "company": "BAE Systems",
+   "title": "Additive Manufacturing Intern II, Summer 2027 (Onsite)",
+   "location": "Hudson, New Hampshire",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/phenom-bae-systems-129369BR?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-10T14:19Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-10T14:24Z",
+   "due_hour_utc": "2026-12-10T15:00Z",
+   "due_half_hour_utc": "2026-12-10T14:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-10T15:00Z"
+  },
   {
    "company": "Synopsys",
    "title": "Campus Intern - Technical-Engineering",
@@ -18075,126 +18103,6 @@
    "due_hour_utc": "2026-12-07T15:00Z",
    "due_half_hour_utc": "2026-12-07T15:00Z",
    "fast": true,
-   "send_slot_utc": "2026-12-07T15:00Z"
-  },
-  {
-   "company": "First Solar",
-   "title": "Data Science Intern \u2013 Device Characterization (Spring 2027)",
-   "location": "Perrysburg, OH, United States",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/oracle-first-solar-1026161?s=gh-awesome-ml-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-07T14:16Z",
-   "terms": [],
-   "source": [
-    "zapply-ml"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-07T14:21Z",
-   "due_hour_utc": "2026-12-07T15:00Z",
-   "due_half_hour_utc": "2026-12-07T14:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-07T15:00Z"
-  },
-  {
-   "company": "First Solar",
-   "title": "Data Science Intern (Spring 2027)",
-   "location": "Perrysburg, OH, United States",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/oracle-first-solar-1026043?s=gh-awesome-ml-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-07T14:16Z",
-   "terms": [],
-   "source": [
-    "zapply-ml"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-07T14:21Z",
-   "due_hour_utc": "2026-12-07T15:00Z",
-   "due_half_hour_utc": "2026-12-07T14:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-07T15:00Z"
-  },
-  {
-   "company": "First Solar",
-   "title": "AI/ML Process Engineering Intern (Spring 2027)",
-   "location": "Perrysburg, OH, United States",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/oracle-first-solar-1026120?s=gh-awesome-ml-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-07T14:16Z",
-   "terms": [],
-   "source": [
-    "zapply-ml"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-07T14:21Z",
-   "due_hour_utc": "2026-12-07T15:00Z",
-   "due_half_hour_utc": "2026-12-07T14:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-07T15:00Z"
-  },
-  {
-   "company": "Hyundai Motor Company",
-   "title": "Materials Engineering Intern(Internship - Summer 2027)",
-   "location": "",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-Materials-Engineering-Intern%28Internship-Summer-2027%29-MI-48198/1456328100/",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-07T14:16Z",
-   "terms": [],
-   "source": [
-    "direct:successfactors"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-07T14:21Z",
-   "due_hour_utc": "2026-12-07T15:00Z",
-   "due_half_hour_utc": "2026-12-07T14:30Z",
-   "fast": false,
    "send_slot_utc": "2026-12-07T15:00Z"
   }
  ],
