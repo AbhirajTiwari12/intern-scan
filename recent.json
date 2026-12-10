@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-10T19:25:26Z",
+ "generated_utc": "2026-12-10T19:35:39Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-10T19:20:20Z",
-  "elapsed_s": 305.5,
-  "new_count": 4,
-  "errors": 155,
+  "run_utc": "2026-12-10T19:30:35Z",
+  "elapsed_s": 303.7,
+  "new_count": 0,
+  "errors": 215,
   "blocked_families": [],
-  "skipped_out_of_time": 950,
-  "direct_boards_ok": 1763,
-  "direct_boards_errors": 155,
+  "skipped_out_of_time": 971,
+  "direct_boards_ok": 1682,
+  "direct_boards_errors": 215,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -20,6 +20,7 @@
    "GM",
    "Google DeepMind",
    "Groq",
+   "Hugging Face",
    "NVIDIA",
    "xAI"
   ]
@@ -29,7 +30,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 703,
+   "postings": 702,
    "err": ""
   },
   {
@@ -57,7 +58,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 896,
+   "postings": 895,
    "err": ""
   },
   {
@@ -78,7 +79,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 821,
+   "postings": 819,
    "err": ""
   },
   {
@@ -113,7 +114,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3452,
+   "postings": 3451,
    "err": ""
   },
   {
@@ -141,7 +142,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2645,
+   "postings": 2644,
    "err": ""
   },
   {
@@ -295,7 +296,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 184,
+   "postings": 183,
    "err": ""
   },
   {
@@ -324,7 +325,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -400,7 +401,7 @@
    "company": "Figure",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 27,
+   "postings": 26,
    "err": ""
   },
   {
@@ -448,9 +449,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": true,
+   "ok": false,
    "postings": 2,
-   "err": ""
+   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Intrinsic",
@@ -505,7 +506,7 @@
    "company": "Notion",
    "ats": "ashby",
    "ok": true,
-   "postings": 170,
+   "postings": 171,
    "err": ""
   },
   {
@@ -666,7 +667,7 @@
    "company": "Zipline",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 298,
+   "postings": 296,
    "err": ""
   },
   {
@@ -694,7 +695,7 @@
    "company": "Qualcomm",
    "ats": "eightfold",
    "ok": true,
-   "postings": 63,
+   "postings": 64,
    "err": ""
   },
   {
