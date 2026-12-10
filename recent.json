@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-10T20:16:23Z",
+ "generated_utc": "2026-12-10T20:26:34Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-10T20:11:20Z",
-  "elapsed_s": 303.2,
+  "run_utc": "2026-12-10T20:21:28Z",
+  "elapsed_s": 305.7,
   "new_count": 1,
-  "errors": 154,
+  "errors": 135,
   "blocked_families": [],
-  "skipped_out_of_time": 966,
-  "direct_boards_ok": 1748,
-  "direct_boards_errors": 154,
+  "skipped_out_of_time": 970,
+  "direct_boards_ok": 1763,
+  "direct_boards_errors": 135,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -141,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2645,
+   "postings": 2644,
    "err": ""
   },
   {
@@ -351,7 +351,7 @@
    "company": "Brex",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 274,
+   "postings": 275,
    "err": ""
   },
   {
@@ -407,7 +407,7 @@
    "company": "Figure",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 101,
+   "postings": 104,
    "err": ""
   },
   {
@@ -673,7 +673,7 @@
    "company": "Zoox",
    "ats": "lever",
    "ok": true,
-   "postings": 251,
+   "postings": 252,
    "err": ""
   },
   {
@@ -739,8 +739,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 598,
+ "count": 599,
  "items": [
+  {
+   "company": "Idaho National Laboratory",
+   "title": "Large Language Models (LLM) Testing and Analysis Intern",
+   "location": "Idaho Falls, ID",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/1X5?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-10T20:21Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-10T20:26Z",
+   "due_hour_utc": "2026-12-10T21:00Z",
+   "due_half_hour_utc": "2026-12-10T20:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-10T21:00Z"
+  },
   {
    "company": "Lockheed Martin",
    "title": "Project Engineering Intern",
