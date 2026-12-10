@@ -1,20 +1,21 @@
 {
- "generated_utc": "2026-12-10T20:57:08Z",
+ "generated_utc": "2026-12-10T21:07:22Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-10T20:52:03Z",
-  "elapsed_s": 304.7,
-  "new_count": 2,
-  "errors": 142,
+  "run_utc": "2026-12-10T21:02:18Z",
+  "elapsed_s": 303.2,
+  "new_count": 1,
+  "errors": 153,
   "blocked_families": [],
-  "skipped_out_of_time": 964,
-  "direct_boards_ok": 1762,
-  "direct_boards_errors": 142,
+  "skipped_out_of_time": 965,
+  "direct_boards_ok": 1750,
+  "direct_boards_errors": 153,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -119,7 +120,7 @@
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 726,
+   "postings": 728,
    "err": ""
   },
   {
@@ -140,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2642,
+   "postings": 2644,
    "err": ""
   },
   {
@@ -154,7 +155,7 @@
    "company": "Cerebras",
    "ats": "ashby",
    "ok": true,
-   "postings": 112,
+   "postings": 110,
    "err": ""
   },
   {
@@ -210,7 +211,7 @@
    "company": "IMC",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 140,
+   "postings": 139,
    "err": ""
   },
   {
@@ -245,7 +246,7 @@
    "company": "Ramp",
    "ats": "ashby",
    "ok": true,
-   "postings": 188,
+   "postings": 187,
    "err": ""
   },
   {
@@ -342,9 +343,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 75,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -738,8 +739,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 607,
+ "count": 608,
  "items": [
+  {
+   "company": "Paccar",
+   "title": "Summer Internship 2027 - Vehicle Software and Diagnostics Engineer",
+   "location": "",
+   "tier": "G4",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Vehicle-Software-and-Diagnostics-Engineer-WA-98273-9671/1465258333/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-10T21:02Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-10T21:07Z",
+   "due_hour_utc": "2026-12-10T22:00Z",
+   "due_half_hour_utc": "2026-12-10T21:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-10T22:00Z"
+  },
   {
    "company": "Kulicke & Soffa",
    "title": "Intern, Electrical",
