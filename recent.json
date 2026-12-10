@@ -1,21 +1,20 @@
 {
- "generated_utc": "2026-12-10T16:48:12Z",
+ "generated_utc": "2026-12-10T16:58:27Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-10T16:43:08Z",
-  "elapsed_s": 304.3,
+  "run_utc": "2026-12-10T16:53:23Z",
+  "elapsed_s": 304.2,
   "new_count": 1,
-  "errors": 135,
+  "errors": 139,
   "blocked_families": [],
-  "skipped_out_of_time": 970,
-  "direct_boards_ok": 1763,
-  "direct_boards_errors": 135,
+  "skipped_out_of_time": 961,
+  "direct_boards_ok": 1768,
+  "direct_boards_errors": 139,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -113,14 +112,14 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3438,
+   "postings": 3442,
    "err": ""
   },
   {
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 732,
+   "postings": 733,
    "err": ""
   },
   {
@@ -343,9 +342,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 75,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -484,7 +483,7 @@
    "company": "Mistral",
    "ats": "ashby",
    "ok": true,
-   "postings": 292,
+   "postings": 291,
    "err": ""
   },
   {
@@ -739,8 +738,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 574,
+ "count": 573,
  "items": [
+  {
+   "company": "Hyundai Motor Company",
+   "title": "Vehicle Development & Technology Engineering Intern (Internship - Summer 2027)",
+   "location": "",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-Vehicle-Development-&amp;-Technology-Engineering-Intern-%28Internship-Summer-2027%29-MI-48198/1457612600/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-10T16:53Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-10T16:58Z",
+   "due_hour_utc": "2026-12-10T17:00Z",
+   "due_half_hour_utc": "2026-12-10T17:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-10T17:00Z"
+  },
   {
    "company": "Lockheed Martin",
    "title": "Software Engineer (Simulation) - Intern",
@@ -18170,66 +18199,6 @@
    "due_half_hour_utc": "2026-12-07T17:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-07T18:00Z"
-  },
-  {
-   "company": "Dell",
-   "title": "Global Operations Procurement Supply Chain Co-op Intern",
-   "location": "Franklin, MA, United States",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/299300",
-   "posted_utc": "2026-12-07T12:00Z",
-   "posted_hours_ago": 4.8,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-07T16:50Z",
-   "terms": [],
-   "source": [
-    "direct:oracle"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-07T16:55Z",
-   "due_hour_utc": "2026-12-07T17:00Z",
-   "due_half_hour_utc": "2026-12-07T17:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-07T17:00Z"
-  },
-  {
-   "company": "iCapital Network",
-   "title": "Data Governance, Engineering and Analytics - Summer 2027 Intern",
-   "location": "New York, New York, United States",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958773002",
-   "posted_utc": "2026-12-07T16:42Z",
-   "posted_hours_ago": 0.1,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-07T16:50Z",
-   "terms": [],
-   "source": [
-    "direct:greenhouse"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-07T16:55Z",
-   "due_hour_utc": "2026-12-07T17:00Z",
-   "due_half_hour_utc": "2026-12-07T17:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-07T17:00Z"
   }
  ],
  "backfill_count": 6,
