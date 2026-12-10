@@ -1,12 +1,38 @@
 {
- "run_utc": "2026-12-10T02:56:14Z",
+ "run_utc": "2026-12-10T03:06:26Z",
  "elapsed_s": 303.5,
- "new_count": 0,
- "new": [],
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Mass General Brigham",
+   "title": "Digital Research AI Co-op",
+   "location": "Somerville, MA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://massgeneralbrigham.wd1.myworkdayjobs.com/mgbexternal/job/Somerville-MA/Digital-Research-AI-Co-op_RQ4083676",
+   "posted_utc": "2026-12-09T00:00Z",
+   "posted_hours_ago": 27.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-10T03:06Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 17997,
+   "items": 18000,
    "errors": 0
   },
   "zapply": {
@@ -16,7 +42,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 330,
+   "items": 331,
    "errors": 0
   },
   "applyguy": {
@@ -51,7 +77,7 @@
   },
   "direct:greenhouse": {
    "ok": 502,
-   "items": 40335,
+   "items": 40331,
    "errors": 17
   },
   "direct:ashby": {
@@ -70,9 +96,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 18,
-   "items": 1146,
-   "errors": 84
+   "ok": 14,
+   "items": 849,
+   "errors": 89
   },
   "direct:google": {
    "ok": 1,
@@ -91,7 +117,7 @@
   },
   "direct:lever": {
    "ok": 140,
-   "items": 7127,
+   "items": 7129,
    "errors": 2
   },
   "direct:workable": {
@@ -101,7 +127,7 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 466,
+   "items": 467,
    "errors": 0
   },
   "direct:rippling": {
@@ -116,7 +142,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4408,
+   "items": 4407,
    "errors": 0
   },
   "direct:avature": {
@@ -126,7 +152,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4350,
+   "items": 4349,
    "errors": 0
   },
   "direct:tiktok": {
@@ -161,32 +187,32 @@
   }
  },
  "blocked_families": [],
- "errors": 131,
+ "errors": 136,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 971,
+ "skipped_out_of_time": 970,
  "family_seconds": {
-  "workday": 1743,
-  "lever": 124,
-  "oracle": 119,
-  "successfactors": 39,
-  "ashby": 35,
-  "eightfold": 32,
+  "workday": 1701,
+  "oracle": 127,
+  "lever": 121,
+  "eightfold": 59,
+  "successfactors": 41,
+  "ashby": 31,
   "greenhouse": 29,
-  "icims": 20,
-  "smartrecruiters": 20,
-  "jibe": 19,
-  "avature": 14,
+  "smartrecruiters": 22,
+  "icims": 19,
+  "jibe": 17,
+  "avature": 13,
   "rippling": 13,
   "bamboohr": 12,
-  "workable": 7,
-  "tiktok": 4,
-  "ibm": 3,
+  "workable": 6,
+  "tiktok": 5,
   "google": 2,
-  "talentbrew": 2,
+  "ibm": 2,
   "deshaw": 2,
   "recruitee": 1,
   "amazon": 1,
+  "talentbrew": 1,
   "apple": 0
  }
 }
