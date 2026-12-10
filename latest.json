@@ -1,22 +1,45 @@
 {
- "run_utc": "2026-12-10T21:53:25Z",
- "elapsed_s": 304.7,
- "new_count": 1,
+ "run_utc": "2026-12-10T22:03:47Z",
+ "elapsed_s": 304.3,
+ "new_count": 5,
  "new": [
   {
-   "company": "Hitachi",
-   "title": "Intern Manufacturing Engineer(Production)",
-   "location": "Hagerstown, Maryland, United States",
-   "tier": "unrated",
-   "group": "3",
+   "company": "Etched",
+   "title": "Datapath Architecture Intern",
+   "location": "San Jose",
+   "tier": "B+",
+   "group": "top",
+   "crucial": true,
+   "group_label": "Top tier (B+ or above)",
+   "pursuing": true,
+   "url": "https://jobs.ashbyhq.com/Etched/953b6f2c-2c63-41d4-8d4b-0bffe36fb187",
+   "posted_utc": "2026-12-10T22:01Z",
+   "posted_hours_ago": 0.0,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-10T22:03Z",
+   "terms": [],
+   "source": [
+    "direct:ashby"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "CrowdStrike",
+   "title": "IT Launch Intern (Summer 2027)",
+   "location": "Sunnyvale, CA",
+   "tier": "B-",
+   "group": "1",
    "crucial": false,
-   "group_label": "Group 3 (smaller company)",
+   "group_label": "Group 1 (B to C tier)",
    "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-hitachi-hitachi-R0155078?s=gh-internships-2027",
+   "url": "https://zapply.jobs/l/d/workday-crowdstrike-crowdstrikecareers-R31046?s=gh-internships-2027",
    "posted_utc": null,
    "posted_hours_ago": null,
    "posted_precision": "none",
-   "first_seen_utc": "2026-12-10T21:53Z",
+   "first_seen_utc": "2026-12-10T22:03Z",
    "terms": [],
    "source": [
     "zapply"
@@ -24,7 +47,77 @@
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Samsung",
+   "title": "2027 Summer Intern, Software Engineer, Knox Security",
+   "location": "665 Clyde Avenue, Mountain View,  CA, USA",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8976875002",
+   "posted_utc": "2026-12-10T22:03Z",
+   "posted_hours_ago": 0.0,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-10T22:03Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "General Dynamics",
+   "title": "Summer 2027 Cloud Services Internship",
+   "location": "USA VA Chantilly",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-gdit-external-career-site-RQ233855?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-10T22:03Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
    "dc_area": true
+  },
+  {
+   "company": "AstraZeneca",
+   "title": "Process Development AI & Data Science Engineering Intern",
+   "location": "\u2013 Santa Monica Colorado Avenue \u2013 CA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-astrazeneca-careers-R-266331?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-10T22:03Z",
+   "terms": [],
+   "source": [
+    "zapply",
+    "zapply-ml"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
   }
  ],
  "sources": {
@@ -40,7 +133,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 331,
+   "items": 330,
    "errors": 0
   },
   "applyguy": {
@@ -75,12 +168,12 @@
   },
   "direct:greenhouse": {
    "ok": 501,
-   "items": 40319,
+   "items": 40324,
    "errors": 18
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16915,
+   "items": 16916,
    "errors": 16
   },
   "direct:apple": {
@@ -94,9 +187,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 21,
-   "items": 1288,
-   "errors": 93
+   "ok": 13,
+   "items": 907,
+   "errors": 99
   },
   "direct:google": {
    "ok": 1,
@@ -115,7 +208,7 @@
   },
   "direct:lever": {
    "ok": 140,
-   "items": 7118,
+   "items": 7119,
    "errors": 2
   },
   "direct:workable": {
@@ -124,9 +217,9 @@
    "errors": 5
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 472,
-   "errors": 0
+   "ok": 9,
+   "items": 416,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 61,
@@ -140,7 +233,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4418,
+   "items": 4417,
    "errors": 0
   },
   "direct:avature": {
@@ -175,7 +268,7 @@
   },
   "direct:bamboohr": {
    "ok": 47,
-   "items": 821,
+   "items": 820,
    "errors": 0
   },
   "direct:recruitee": {
@@ -185,32 +278,32 @@
   }
  },
  "blocked_families": [],
- "errors": 142,
+ "errors": 149,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 959,
+ "skipped_out_of_time": 961,
  "family_seconds": {
-  "workday": 1794,
-  "lever": 151,
-  "oracle": 137,
-  "greenhouse": 69,
-  "ashby": 68,
-  "successfactors": 57,
-  "icims": 43,
-  "jibe": 40,
-  "eightfold": 33,
-  "smartrecruiters": 26,
-  "bamboohr": 18,
-  "avature": 17,
-  "rippling": 13,
-  "workable": 12,
+  "workday": 1705,
+  "oracle": 150,
+  "lever": 104,
+  "icims": 74,
+  "successfactors": 73,
+  "greenhouse": 65,
+  "jibe": 54,
+  "ashby": 52,
+  "eightfold": 32,
+  "smartrecruiters": 29,
+  "bamboohr": 23,
+  "avature": 20,
+  "workable": 13,
+  "rippling": 9,
   "tiktok": 6,
-  "ibm": 3,
-  "google": 3,
+  "google": 4,
+  "talentbrew": 2,
   "deshaw": 2,
-  "talentbrew": 1,
   "recruitee": 1,
+  "ibm": 1,
   "amazon": 1,
-  "apple": 1
+  "apple": 0
  }
 }
