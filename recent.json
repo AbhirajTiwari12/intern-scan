@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-10T02:51:01Z",
+ "generated_utc": "2026-12-10T03:01:17Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-10T02:45:58Z",
-  "elapsed_s": 303.1,
-  "new_count": 2,
-  "errors": 133,
+  "run_utc": "2026-12-10T02:56:14Z",
+  "elapsed_s": 303.5,
+  "new_count": 0,
+  "errors": 131,
   "blocked_families": [],
-  "skipped_out_of_time": 970,
-  "direct_boards_ok": 1765,
-  "direct_boards_errors": 133,
+  "skipped_out_of_time": 971,
+  "direct_boards_ok": 1766,
+  "direct_boards_errors": 131,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -113,7 +113,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3440,
+   "postings": 3438,
    "err": ""
   },
   {
@@ -176,7 +176,7 @@
    "company": "DRW",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 144,
+   "postings": 143,
    "err": ""
   },
   {
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -694,7 +694,7 @@
    "company": "Qualcomm",
    "ats": "eightfold",
    "ok": true,
-   "postings": 63,
+   "postings": 61,
    "err": ""
   },
   {
@@ -739,7 +739,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 569,
+ "count": 567,
  "items": [
   {
    "company": "Penlink",
@@ -18010,66 +18010,6 @@
    "due_half_hour_utc": "2026-12-07T06:00Z",
    "fast": true,
    "send_slot_utc": "2026-12-07T06:00Z"
-  },
-  {
-   "company": "AMETEK",
-   "title": "Lancaster Engineering Intern Hamilton Precision Metals PA 17601",
-   "location": "Lancaster, US",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/successfactors-ametek-1443019500?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-07T02:53Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-07T02:58Z",
-   "due_hour_utc": "2026-12-07T03:00Z",
-   "due_half_hour_utc": "2026-12-07T03:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-07T03:00Z"
-  },
-  {
-   "company": "AMETEK",
-   "title": "Eighty Four Engineering Intern Eighty Four, PA PA 15330",
-   "location": "Eighty Four, US",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/successfactors-ametek-1443019200?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-07T02:53Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-07T02:58Z",
-   "due_hour_utc": "2026-12-07T03:00Z",
-   "due_half_hour_utc": "2026-12-07T03:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-07T03:00Z"
   }
  ],
  "backfill_count": 9,
