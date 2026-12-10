@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-10T09:39:07Z",
+ "generated_utc": "2026-12-10T09:49:27Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-10T09:34:01Z",
-  "elapsed_s": 305.7,
+  "run_utc": "2026-12-10T09:44:23Z",
+  "elapsed_s": 303.5,
   "new_count": 0,
-  "errors": 140,
+  "errors": 145,
   "blocked_families": [],
-  "skipped_out_of_time": 962,
-  "direct_boards_ok": 1766,
-  "direct_boards_errors": 140,
+  "skipped_out_of_time": 959,
+  "direct_boards_ok": 1764,
+  "direct_boards_errors": 145,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -57,7 +57,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 881,
+   "postings": 882,
    "err": ""
   },
   {
@@ -463,7 +463,7 @@
    "company": "Isomorphic Labs",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 41,
+   "postings": 42,
    "err": ""
   },
   {
