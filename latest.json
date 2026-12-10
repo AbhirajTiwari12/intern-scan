@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-10T07:11:14Z",
- "elapsed_s": 303.5,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-10T07:21:19Z",
+ "elapsed_s": 305.7,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Troon",
+   "title": "Information Technology Intern, Security",
+   "location": "Scottsdale, AZ",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/1WP?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-10T07:21Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -36,7 +60,7 @@
   },
   "vanshb03": {
    "ok": 1,
-   "items": 2227,
+   "items": 2228,
    "errors": 0
   },
   "speedyapply": {
@@ -51,7 +75,7 @@
   },
   "direct:greenhouse": {
    "ok": 502,
-   "items": 40334,
+   "items": 40333,
    "errors": 17
   },
   "direct:ashby": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 11,
-   "items": 611,
-   "errors": 96
+   "ok": 15,
+   "items": 927,
+   "errors": 101
   },
   "direct:google": {
    "ok": 1,
@@ -80,9 +104,9 @@
    "errors": 0
   },
   "direct:icims": {
-   "ok": 166,
-   "items": 1097,
-   "errors": 3
+   "ok": 167,
+   "items": 1110,
+   "errors": 2
   },
   "direct:jibe": {
    "ok": 81,
@@ -90,9 +114,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 6715,
-   "errors": 3
+   "ok": 140,
+   "items": 7134,
+   "errors": 2
   },
   "direct:workable": {
    "ok": 79,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 145,
+ "errors": 148,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 966,
+ "skipped_out_of_time": 957,
  "family_seconds": {
-  "workday": 1706,
-  "oracle": 134,
-  "lever": 111,
-  "successfactors": 75,
-  "icims": 62,
-  "ashby": 53,
-  "jibe": 45,
-  "greenhouse": 42,
-  "smartrecruiters": 28,
-  "eightfold": 22,
-  "bamboohr": 21,
-  "avature": 18,
-  "workable": 14,
-  "rippling": 8,
-  "tiktok": 4,
+  "workday": 1726,
+  "lever": 219,
+  "oracle": 144,
+  "ashby": 49,
+  "successfactors": 48,
+  "greenhouse": 45,
+  "icims": 33,
+  "jibe": 27,
+  "eightfold": 23,
+  "smartrecruiters": 23,
+  "avature": 14,
+  "rippling": 13,
+  "bamboohr": 13,
+  "workable": 7,
+  "google": 4,
+  "tiktok": 3,
   "ibm": 3,
-  "google": 3,
-  "deshaw": 1,
-  "recruitee": 1,
+  "talentbrew": 2,
+  "deshaw": 2,
   "amazon": 1,
-  "talentbrew": 1,
+  "recruitee": 1,
   "apple": 1
  }
 }
