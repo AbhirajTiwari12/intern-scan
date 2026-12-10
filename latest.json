@@ -1,55 +1,8 @@
 {
- "run_utc": "2026-12-10T04:28:00Z",
- "elapsed_s": 305.8,
- "new_count": 2,
- "new": [
-  {
-   "company": "Emerson Collective",
-   "title": "Technology Intern, CRM AI Enablement",
-   "location": "New York, NY",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/1WJ?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-10T04:28Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "Nabors",
-   "title": "IT Cybersecurity Intern",
-   "location": "Houston, TX",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/1WL?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-10T04:28Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-10T04:38:20Z",
+ "elapsed_s": 303.4,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -63,12 +16,12 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 330,
+   "items": 331,
    "errors": 0
   },
   "applyguy": {
    "ok": 1,
-   "items": 353,
+   "items": 349,
    "errors": 0
   },
   "swejoblists": {
@@ -98,12 +51,12 @@
   },
   "direct:greenhouse": {
    "ok": 502,
-   "items": 40336,
+   "items": 40335,
    "errors": 17
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16907,
+   "items": 16909,
    "errors": 16
   },
   "direct:apple": {
@@ -117,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 27,
-   "items": 1307,
-   "errors": 67
+   "ok": 12,
+   "items": 739,
+   "errors": 98
   },
   "direct:google": {
    "ok": 1,
@@ -208,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 115,
+ "errors": 146,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 979,
+ "skipped_out_of_time": 963,
  "family_seconds": {
-  "workday": 1804,
-  "lever": 213,
-  "oracle": 138,
-  "greenhouse": 95,
-  "ashby": 80,
-  "successfactors": 66,
-  "icims": 51,
+  "workday": 1680,
+  "oracle": 136,
+  "lever": 110,
+  "successfactors": 73,
+  "icims": 61,
+  "ashby": 57,
   "jibe": 46,
-  "smartrecruiters": 29,
-  "eightfold": 23,
-  "bamboohr": 23,
-  "avature": 17,
-  "rippling": 16,
+  "greenhouse": 42,
+  "eightfold": 31,
+  "smartrecruiters": 26,
+  "bamboohr": 19,
+  "avature": 18,
   "workable": 14,
-  "tiktok": 6,
-  "google": 4,
-  "amazon": 3,
-  "deshaw": 2,
+  "rippling": 8,
+  "tiktok": 3,
+  "google": 3,
+  "talentbrew": 2,
   "ibm": 2,
-  "recruitee": 2,
-  "talentbrew": 1,
-  "apple": 1
+  "deshaw": 2,
+  "recruitee": 1,
+  "amazon": 1,
+  "apple": 0
  }
 }
