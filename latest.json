@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-10T21:43:10Z",
- "elapsed_s": 304.2,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-10T21:53:25Z",
+ "elapsed_s": 304.7,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Hitachi",
+   "title": "Intern Manufacturing Engineer(Production)",
+   "location": "Hagerstown, Maryland, United States",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-hitachi-hitachi-R0155078?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-10T21:53Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": true
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -16,7 +40,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 330,
+   "items": 331,
    "errors": 0
   },
   "applyguy": {
@@ -51,7 +75,7 @@
   },
   "direct:greenhouse": {
    "ok": 501,
-   "items": 40317,
+   "items": 40319,
    "errors": 18
   },
   "direct:ashby": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 20,
-   "items": 955,
-   "errors": 82
+   "ok": 21,
+   "items": 1288,
+   "errors": 93
   },
   "direct:google": {
    "ok": 1,
@@ -91,7 +115,7 @@
   },
   "direct:lever": {
    "ok": 140,
-   "items": 7119,
+   "items": 7118,
    "errors": 2
   },
   "direct:workable": {
@@ -116,7 +140,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4417,
+   "items": 4418,
    "errors": 0
   },
   "direct:avature": {
@@ -131,7 +155,7 @@
   },
   "direct:tiktok": {
    "ok": 1,
-   "items": 308,
+   "items": 309,
    "errors": 0
   },
   "direct:talentbrew": {
@@ -151,7 +175,7 @@
   },
   "direct:bamboohr": {
    "ok": 47,
-   "items": 820,
+   "items": 821,
    "errors": 0
   },
   "direct:recruitee": {
@@ -161,30 +185,30 @@
   }
  },
  "blocked_families": [],
- "errors": 131,
+ "errors": 142,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 971,
+ "skipped_out_of_time": 959,
  "family_seconds": {
-  "workday": 1685,
-  "oracle": 155,
-  "icims": 90,
-  "successfactors": 73,
-  "lever": 61,
-  "greenhouse": 59,
-  "ashby": 55,
-  "jibe": 54,
-  "smartrecruiters": 27,
-  "eightfold": 24,
-  "bamboohr": 21,
-  "avature": 18,
-  "workable": 13,
-  "rippling": 9,
-  "tiktok": 7,
+  "workday": 1794,
+  "lever": 151,
+  "oracle": 137,
+  "greenhouse": 69,
+  "ashby": 68,
+  "successfactors": 57,
+  "icims": 43,
+  "jibe": 40,
+  "eightfold": 33,
+  "smartrecruiters": 26,
+  "bamboohr": 18,
+  "avature": 17,
+  "rippling": 13,
+  "workable": 12,
+  "tiktok": 6,
+  "ibm": 3,
   "google": 3,
-  "talentbrew": 2,
-  "ibm": 2,
   "deshaw": 2,
+  "talentbrew": 1,
   "recruitee": 1,
   "amazon": 1,
   "apple": 1
