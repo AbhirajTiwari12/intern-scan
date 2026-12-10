@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-10T22:19:02Z",
+ "generated_utc": "2026-12-10T22:29:13Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-10T22:13:56Z",
-  "elapsed_s": 305.6,
+  "run_utc": "2026-12-10T22:24:08Z",
+  "elapsed_s": 304.7,
   "new_count": 2,
-  "errors": 147,
+  "errors": 95,
   "blocked_families": [],
-  "skipped_out_of_time": 965,
-  "direct_boards_ok": 1756,
-  "direct_boards_errors": 147,
+  "skipped_out_of_time": 986,
+  "direct_boards_ok": 1787,
+  "direct_boards_errors": 95,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -113,7 +113,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3463,
+   "postings": 3464,
    "err": ""
   },
   {
@@ -568,14 +568,14 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 768,
+   "postings": 769,
    "err": ""
   },
   {
    "company": "Roblox",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 256,
+   "postings": 255,
    "err": ""
   },
   {
@@ -701,7 +701,7 @@
    "company": "Reliable Robotics",
    "ats": "ashby",
    "ok": true,
-   "postings": 73,
+   "postings": 72,
    "err": ""
   },
   {
@@ -739,8 +739,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 635,
+ "count": 637,
  "items": [
+  {
+   "company": "Atlantic Health System",
+   "title": "Data Management (Clinical Education) Intern",
+   "location": "Morristown, NJ, United States",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/oracle-atlantic-health-35132?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-10T22:24Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-10T22:29Z",
+   "due_hour_utc": "2026-12-10T23:00Z",
+   "due_half_hour_utc": "2026-12-10T22:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-10T23:00Z"
+  },
+  {
+   "company": "Panasonic Holdings",
+   "title": "Controls Engineering Intern",
+   "location": "Sparks, Nevada, United States",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://uscareers-napanasonic.icims.com/jobs/51632/login",
+   "posted_utc": "2026-12-10T22:14Z",
+   "posted_hours_ago": 0.2,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-10T22:24Z",
+   "terms": [],
+   "source": [
+    "direct:jibe"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-10T22:29Z",
+   "due_hour_utc": "2026-12-10T23:00Z",
+   "due_half_hour_utc": "2026-12-10T22:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-10T23:00Z"
+  },
   {
    "company": "General Dynamics",
    "title": "Software Test Engineering Intern",
