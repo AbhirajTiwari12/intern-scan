@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-10T04:07:33Z",
- "elapsed_s": 303.2,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-10T04:17:52Z",
+ "elapsed_s": 303.5,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "nLIGHT",
+   "title": "Software Engineering Intern",
+   "location": "Camas, WA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/1WI?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-10T04:17Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -36,7 +60,7 @@
   },
   "vanshb03": {
    "ok": 1,
-   "items": 2222,
+   "items": 2223,
    "errors": 0
   },
   "speedyapply": {
@@ -51,12 +75,12 @@
   },
   "direct:greenhouse": {
    "ok": 502,
-   "items": 40336,
+   "items": 40335,
    "errors": 17
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16903,
+   "items": 16904,
    "errors": 16
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 21,
-   "items": 1048,
-   "errors": 86
+   "ok": 11,
+   "items": 659,
+   "errors": 99
   },
   "direct:google": {
    "ok": 1,
@@ -80,9 +104,9 @@
    "errors": 0
   },
   "direct:icims": {
-   "ok": 0,
-   "items": 0,
-   "errors": 169
+   "ok": 164,
+   "items": 1095,
+   "errors": 5
   },
   "direct:jibe": {
    "ok": 81,
@@ -95,13 +119,13 @@
    "errors": 2
   },
   "direct:workable": {
-   "ok": 79,
-   "items": 309,
-   "errors": 5
+   "ok": 0,
+   "items": 0,
+   "errors": 84
   },
   "direct:eightfold": {
    "ok": 9,
-   "items": 412,
+   "items": 405,
    "errors": 1
   },
   "direct:rippling": {
@@ -121,7 +145,7 @@
   },
   "direct:avature": {
    "ok": 4,
-   "items": 76,
+   "items": 77,
    "errors": 0
   },
   "direct:oracle": {
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 301,
+ "errors": 229,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 966,
+ "skipped_out_of_time": 963,
  "family_seconds": {
-  "workday": 1769,
-  "oracle": 135,
-  "lever": 113,
-  "greenhouse": 66,
-  "successfactors": 56,
-  "ashby": 48,
-  "jibe": 40,
-  "eightfold": 35,
-  "icims": 32,
-  "smartrecruiters": 23,
-  "bamboohr": 16,
-  "avature": 16,
-  "rippling": 13,
-  "workable": 11,
-  "tiktok": 7,
-  "google": 3,
+  "workable": 5047,
+  "workday": 1758,
+  "icims": 218,
+  "oracle": 121,
+  "lever": 103,
+  "successfactors": 46,
+  "eightfold": 36,
+  "greenhouse": 31,
+  "ashby": 30,
+  "smartrecruiters": 20,
+  "jibe": 18,
+  "avature": 13,
+  "rippling": 12,
+  "bamboohr": 11,
+  "tiktok": 3,
+  "google": 2,
   "ibm": 2,
+  "talentbrew": 1,
+  "recruitee": 1,
   "deshaw": 1,
   "amazon": 1,
-  "recruitee": 1,
-  "talentbrew": 1,
-  "apple": 1
+  "apple": 0
  }
 }
