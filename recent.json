@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-10T08:58:13Z",
+ "generated_utc": "2026-12-10T09:08:30Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-10T08:53:09Z",
+  "run_utc": "2026-12-10T09:03:26Z",
   "elapsed_s": 303.5,
-  "new_count": 1,
-  "errors": 229,
+  "new_count": 0,
+  "errors": 225,
   "blocked_families": [],
-  "skipped_out_of_time": 958,
-  "direct_boards_ok": 1681,
-  "direct_boards_errors": 229,
+  "skipped_out_of_time": 957,
+  "direct_boards_ok": 1686,
+  "direct_boards_errors": 225,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -740,7 +740,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 575,
+ "count": 574,
  "items": [
   {
    "company": "Westinghouse Electric Company",
@@ -18226,36 +18226,6 @@
    "due_half_hour_utc": "2026-12-07T11:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-07T12:00Z"
-  },
-  {
-   "company": "Synopsys",
-   "title": "Technical Engineering Intern - Memory Design Engineering Internship (19957)",
-   "location": "",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://synopsys.avature.net/careers/JobDetail/Intern-Technical-Engineering-19957/19957",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-07T09:00Z",
-   "terms": [],
-   "source": [
-    "direct:avature"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-07T09:05Z",
-   "due_hour_utc": "2026-12-07T10:00Z",
-   "due_half_hour_utc": "2026-12-07T09:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-07T09:30Z"
   }
  ],
  "backfill_count": 9,
