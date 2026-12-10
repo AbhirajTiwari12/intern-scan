@@ -1,32 +1,8 @@
 {
- "run_utc": "2026-12-10T09:13:33Z",
- "elapsed_s": 305.7,
- "new_count": 1,
- "new": [
-  {
-   "company": "Morgan Street",
-   "title": "Security Intern",
-   "location": "Chicago, IL",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/1WQ?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-10T09:13Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-10T09:23:49Z",
+ "elapsed_s": 304.3,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -45,7 +21,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 348,
+   "items": 352,
    "errors": 0
   },
   "swejoblists": {
@@ -75,7 +51,7 @@
   },
   "direct:greenhouse": {
    "ok": 502,
-   "items": 40342,
+   "items": 40347,
    "errors": 17
   },
   "direct:ashby": {
@@ -94,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 15,
-   "items": 862,
-   "errors": 91
+   "ok": 12,
+   "items": 741,
+   "errors": 97
   },
   "direct:google": {
    "ok": 1,
@@ -185,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 138,
+ "errors": 144,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 967,
+ "skipped_out_of_time": 964,
  "family_seconds": {
-  "workday": 1703,
-  "lever": 195,
-  "oracle": 133,
-  "greenhouse": 69,
-  "ashby": 62,
-  "successfactors": 62,
-  "icims": 45,
-  "jibe": 39,
-  "smartrecruiters": 25,
-  "eightfold": 21,
-  "bamboohr": 17,
-  "avature": 16,
-  "rippling": 13,
-  "workable": 10,
-  "tiktok": 6,
-  "google": 4,
+  "workday": 1704,
+  "oracle": 149,
+  "icims": 71,
+  "successfactors": 71,
+  "lever": 67,
+  "greenhouse": 61,
+  "ashby": 55,
+  "jibe": 54,
+  "eightfold": 48,
+  "smartrecruiters": 28,
+  "bamboohr": 24,
+  "avature": 18,
+  "workable": 13,
+  "rippling": 9,
+  "tiktok": 5,
+  "google": 3,
+  "ibm": 3,
   "deshaw": 2,
-  "amazon": 2,
   "recruitee": 2,
-  "ibm": 1,
   "talentbrew": 1,
+  "amazon": 1,
   "apple": 1
  }
 }
