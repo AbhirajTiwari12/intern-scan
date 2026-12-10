@@ -1,21 +1,20 @@
 {
- "generated_utc": "2026-12-10T00:28:07Z",
+ "generated_utc": "2026-12-10T00:38:19Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-10T00:23:02Z",
-  "elapsed_s": 304.7,
-  "new_count": 2,
-  "errors": 117,
+  "run_utc": "2026-12-10T00:33:14Z",
+  "elapsed_s": 304.9,
+  "new_count": 0,
+  "errors": 136,
   "blocked_families": [],
-  "skipped_out_of_time": 981,
-  "direct_boards_ok": 1770,
-  "direct_boards_errors": 117,
+  "skipped_out_of_time": 965,
+  "direct_boards_ok": 1767,
+  "direct_boards_errors": 136,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -246,7 +245,7 @@
    "company": "Ramp",
    "ats": "ashby",
    "ok": true,
-   "postings": 187,
+   "postings": 188,
    "err": ""
   },
   {
@@ -324,7 +323,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -343,15 +342,15 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 75,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 268,
+   "postings": 272,
    "err": ""
   },
   {
@@ -442,7 +441,7 @@
    "company": "Helion",
    "ats": "ashby",
    "ok": true,
-   "postings": 59,
+   "postings": 60,
    "err": ""
   },
   {
