@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-10T16:27:47Z",
+ "generated_utc": "2026-12-10T16:37:58Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-10T16:22:43Z",
-  "elapsed_s": 304.7,
-  "new_count": 3,
-  "errors": 130,
+  "run_utc": "2026-12-10T16:32:53Z",
+  "elapsed_s": 305.0,
+  "new_count": 1,
+  "errors": 126,
   "blocked_families": [],
-  "skipped_out_of_time": 972,
-  "direct_boards_ok": 1766,
-  "direct_boards_errors": 130,
+  "skipped_out_of_time": 977,
+  "direct_boards_ok": 1765,
+  "direct_boards_errors": 126,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -21,6 +21,7 @@
    "Google DeepMind",
    "Groq",
    "NVIDIA",
+   "Qualcomm",
    "xAI"
   ]
  },
@@ -29,7 +30,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 699,
+   "postings": 700,
    "err": ""
   },
   {
@@ -78,7 +79,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 819,
+   "postings": 821,
    "err": ""
   },
   {
@@ -120,7 +121,7 @@
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 733,
+   "postings": 732,
    "err": ""
   },
   {
@@ -148,7 +149,7 @@
    "company": "Applied Intuition",
    "ats": "ashby",
    "ok": true,
-   "postings": 275,
+   "postings": 273,
    "err": ""
   },
   {
@@ -324,7 +325,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -351,7 +352,7 @@
    "company": "Brex",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 271,
+   "postings": 268,
    "err": ""
   },
   {
@@ -693,9 +694,9 @@
   {
    "company": "Qualcomm",
    "ats": "eightfold",
-   "ok": true,
+   "ok": false,
    "postings": 63,
-   "err": ""
+   "err": "direct:eightfold {\"ats\": \"eightfold\", \"slug\": \"qualcomm\"}: HTTPError HTTP Error 429: TOO MANY REQUESTS"
   },
   {
    "company": "Reliable Robotics",
@@ -741,6 +742,36 @@
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
  "count": 577,
  "items": [
+  {
+   "company": "Microchip",
+   "title": "Intern-Engineering (Power Electronics)",
+   "location": "AZ - Chandler",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/AZ---Chandler/Intern-Engineering--Power-Electronics-_R4971-26",
+   "posted_utc": "2026-12-10T10:32Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-10T16:32Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-10T16:37Z",
+   "due_hour_utc": "2026-12-10T17:00Z",
+   "due_half_hour_utc": "2026-12-10T17:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-10T17:00Z"
+  },
   {
    "company": "Analog Devices",
    "title": "Process Development Engineering Intern",
@@ -18290,36 +18321,6 @@
    "critical": false,
    "section": "4",
    "published_utc": "2026-12-07T16:45Z",
-   "due_hour_utc": "2026-12-07T17:00Z",
-   "due_half_hour_utc": "2026-12-07T17:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-07T17:00Z"
-  },
-  {
-   "company": "CACI",
-   "title": "Finance Operations, Automation and AI Intern - Summer 2027",
-   "location": "Reston, VA, US",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://caci.wd1.myworkdayjobs.com/external/job/Reston-VA-US/Finance-Operations--Automation-and-AI-Intern---Summer-2027_335566-1",
-   "posted_utc": "2026-12-07T10:29Z",
-   "posted_hours_ago": 6.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-07T16:29Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": true,
-   "dc_area": true,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-07T16:35Z",
    "due_hour_utc": "2026-12-07T17:00Z",
    "due_half_hour_utc": "2026-12-07T17:00Z",
    "fast": false,
