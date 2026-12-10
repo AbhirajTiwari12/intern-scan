@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-10T16:07:14Z",
+ "generated_utc": "2026-12-10T16:17:37Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-10T16:02:09Z",
-  "elapsed_s": 305.3,
-  "new_count": 1,
-  "errors": 141,
+  "run_utc": "2026-12-10T16:12:33Z",
+  "elapsed_s": 303.4,
+  "new_count": 2,
+  "errors": 140,
   "blocked_families": [],
-  "skipped_out_of_time": 961,
-  "direct_boards_ok": 1766,
-  "direct_boards_errors": 141,
+  "skipped_out_of_time": 966,
+  "direct_boards_ok": 1762,
+  "direct_boards_errors": 140,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -29,7 +29,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 695,
+   "postings": 697,
    "err": ""
   },
   {
@@ -57,7 +57,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 884,
+   "postings": 892,
    "err": ""
   },
   {
@@ -78,7 +78,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 818,
+   "postings": 819,
    "err": ""
   },
   {
@@ -246,7 +246,7 @@
    "company": "Ramp",
    "ats": "ashby",
    "ok": true,
-   "postings": 188,
+   "postings": 189,
    "err": ""
   },
   {
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -739,8 +739,71 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 575,
+ "count": 574,
  "items": [
+  {
+   "company": "ClearEdge",
+   "title": "Software Engineer Intern - Artificial Intelligence/Machine Learning",
+   "location": "Annapolis Junction, MD",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.lever.co/clearedge/7e922129-1aa9-4ef9-a92e-e65c0971fb98/apply",
+   "posted_utc": "2026-12-10T15:46Z",
+   "posted_hours_ago": 0.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-10T16:12Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify",
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": true,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-10T16:17Z",
+   "due_hour_utc": "2026-12-10T17:00Z",
+   "due_half_hour_utc": "2026-12-10T16:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-10T17:00Z"
+  },
+  {
+   "company": "Hyundai Motor Company",
+   "title": "Vehicle Safety Test Engineering Intern (Internship - Summer 2027)",
+   "location": "",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-Vehicle-Safety-Test-Engineering-Intern-%28Internship-Summer-2027%29-MI-48198/1457588100/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-10T16:12Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-10T16:17Z",
+   "due_hour_utc": "2026-12-10T17:00Z",
+   "due_half_hour_utc": "2026-12-10T16:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-10T17:00Z"
+  },
   {
    "company": "Baxter International",
    "title": "Materials Development R&D Intern",
@@ -18168,96 +18231,6 @@
    "published_utc": "2026-12-07T16:35Z",
    "due_hour_utc": "2026-12-07T17:00Z",
    "due_half_hour_utc": "2026-12-07T17:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-07T17:00Z"
-  },
-  {
-   "company": "ASML",
-   "title": "Internship - Thermal design",
-   "location": "San Jose, CA, USA",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": true,
-   "url": "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00360184?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-07T16:09Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-07T16:14Z",
-   "due_hour_utc": "2026-12-07T17:00Z",
-   "due_half_hour_utc": "2026-12-07T16:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-07T16:30Z"
-  },
-  {
-   "company": "Haskell",
-   "title": "Summer 2027 Landscape Architecture Intern",
-   "location": "Jacksonville, Florida, United States",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://careers-haskell.icims.com/jobs/8206/login",
-   "posted_utc": "2026-12-07T15:59Z",
-   "posted_hours_ago": 0.2,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-07T16:09Z",
-   "terms": [],
-   "source": [
-    "direct:jibe"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-07T16:14Z",
-   "due_hour_utc": "2026-12-07T17:00Z",
-   "due_half_hour_utc": "2026-12-07T16:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-07T17:00Z"
-  },
-  {
-   "company": "Haskell",
-   "title": "Summer 2027 System Analytics Intern",
-   "location": "Atlanta, Georgia, United States",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://careers-haskell.icims.com/jobs/8219/login",
-   "posted_utc": "2026-12-07T16:06Z",
-   "posted_hours_ago": 0.1,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-07T16:09Z",
-   "terms": [],
-   "source": [
-    "direct:jibe"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-07T16:14Z",
-   "due_hour_utc": "2026-12-07T17:00Z",
-   "due_half_hour_utc": "2026-12-07T16:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-07T17:00Z"
   }
