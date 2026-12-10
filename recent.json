@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-10T20:36:43Z",
+ "generated_utc": "2026-12-10T20:46:58Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-10T20:31:37Z",
-  "elapsed_s": 305.6,
-  "new_count": 1,
-  "errors": 142,
+  "run_utc": "2026-12-10T20:41:53Z",
+  "elapsed_s": 304.0,
+  "new_count": 5,
+  "errors": 137,
   "blocked_families": [],
-  "skipped_out_of_time": 966,
-  "direct_boards_ok": 1760,
-  "direct_boards_errors": 142,
+  "skipped_out_of_time": 967,
+  "direct_boards_ok": 1764,
+  "direct_boards_errors": 137,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -29,7 +29,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 702,
+   "postings": 703,
    "err": ""
   },
   {
@@ -141,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2643,
+   "postings": 2644,
    "err": ""
   },
   {
@@ -155,7 +155,7 @@
    "company": "Cerebras",
    "ats": "ashby",
    "ok": true,
-   "postings": 113,
+   "postings": 112,
    "err": ""
   },
   {
@@ -197,7 +197,7 @@
    "company": "Figma",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 148,
+   "postings": 149,
    "err": ""
   },
   {
@@ -274,7 +274,7 @@
    "company": "Waymo",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 336,
+   "postings": 337,
    "err": ""
   },
   {
@@ -330,7 +330,7 @@
    "company": "Astranis",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 167,
+   "postings": 166,
    "err": ""
   },
   {
@@ -407,7 +407,7 @@
    "company": "Figure",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 105,
+   "postings": 106,
    "err": ""
   },
   {
@@ -739,8 +739,158 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 600,
+ "count": 605,
  "items": [
+  {
+   "company": "NVIDIA",
+   "title": "Segment Sales Intern, NVIDIA Cloud Partner - Summer 2027",
+   "location": "US, CA, Santa Clara",
+   "tier": "A",
+   "group": "top",
+   "crucial": true,
+   "group_label": "Top tier (B+ or above)",
+   "pursuing": true,
+   "url": "https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2031238?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-10T20:41Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-10T20:46Z",
+   "due_hour_utc": "2026-12-10T21:00Z",
+   "due_half_hour_utc": "2026-12-10T21:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-10T21:00Z"
+  },
+  {
+   "company": "ABB",
+   "title": "Computer Engineering Intern - Summer 2027",
+   "location": "Greenville, South Carolina,...",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-abb-external-career-page-JR00048883?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-10T20:41Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-10T20:46Z",
+   "due_hour_utc": "2026-12-10T21:00Z",
+   "due_half_hour_utc": "2026-12-10T21:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-10T21:00Z"
+  },
+  {
+   "company": "Fidelity",
+   "title": "Summer 2027 Undergraduate Internship - Corporate Services Support",
+   "location": "6 Locations",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://fmr.wd1.myworkdayjobs.com/targeted/job/Boston-MA/Summer-2027-Undergraduate-Internship---Corporate-Services-Support_2134897",
+   "posted_utc": "2026-12-10T14:41Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-10T20:41Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-10T20:46Z",
+   "due_hour_utc": "2026-12-10T21:00Z",
+   "due_half_hour_utc": "2026-12-10T21:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-10T21:00Z"
+  },
+  {
+   "company": "Atlantic Health System",
+   "title": "Information Technology Support Tech Intern",
+   "location": "Morristown, NJ, United States",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/oracle-atlantic-health-35115?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-10T20:41Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-10T20:46Z",
+   "due_hour_utc": "2026-12-10T21:00Z",
+   "due_half_hour_utc": "2026-12-10T21:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-10T21:00Z"
+  },
+  {
+   "company": "Blue Cross Blue Shield of Michigan",
+   "title": "Full Year Intern-IT Application Management",
+   "location": "Detroit, MI, United States",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/15115",
+   "posted_utc": "2026-12-10T12:00Z",
+   "posted_hours_ago": 8.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-10T20:41Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-10T20:46Z",
+   "due_hour_utc": "2026-12-10T21:00Z",
+   "due_half_hour_utc": "2026-12-10T21:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-10T21:00Z"
+  },
   {
    "company": "Asana",
    "title": "Software Engineer Intern",
