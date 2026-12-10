@@ -1,15 +1,15 @@
 {
- "generated_utc": "2026-12-10T00:07:45Z",
+ "generated_utc": "2026-12-10T00:17:55Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-10T00:02:42Z",
-  "elapsed_s": 303.5,
-  "new_count": 1,
+  "run_utc": "2026-12-10T00:12:51Z",
+  "elapsed_s": 304.3,
+  "new_count": 7,
   "errors": 145,
   "blocked_families": [],
-  "skipped_out_of_time": 961,
-  "direct_boards_ok": 1762,
+  "skipped_out_of_time": 965,
+  "direct_boards_ok": 1758,
   "direct_boards_errors": 145,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
@@ -113,7 +113,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3402,
+   "postings": 3401,
    "err": ""
   },
   {
@@ -267,7 +267,7 @@
    "company": "Tenstorrent",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 144,
+   "postings": 143,
    "err": ""
   },
   {
@@ -739,8 +739,234 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 549,
+ "count": 556,
  "items": [
+  {
+   "company": "Skyworks",
+   "title": "Systems Modeling Intern",
+   "location": "United States",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://careers.skyworksinc.com/job/San-Jose-Systems-Modeling-Summer-Internship-(May-Aug-'27)-CA-95134/1457345200/?ats=successfactors",
+   "posted_utc": "2026-12-09T23:39Z",
+   "posted_hours_ago": 0.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-10T00:12Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-10T00:17Z",
+   "due_hour_utc": "2026-12-10T01:00Z",
+   "due_half_hour_utc": "2026-12-10T00:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-10T01:00Z"
+  },
+  {
+   "company": "Skyworks",
+   "title": "RISC-5 Processing Intern",
+   "location": "United States",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://careers.skyworksinc.com/job/San-Jose-RISC-V-Processing-Summer-Internship-(May-Aug-'27)-CA-95134/1457345000/?ats=successfactors",
+   "posted_utc": "2026-12-09T23:39Z",
+   "posted_hours_ago": 0.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-10T00:12Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-10T00:17Z",
+   "due_hour_utc": "2026-12-10T01:00Z",
+   "due_half_hour_utc": "2026-12-10T00:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-10T01:00Z"
+  },
+  {
+   "company": "Callaway Golf",
+   "title": "Business Data Reporting and Analytics Intern",
+   "location": "Carlsbad, CA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://tcbrands.wd1.myworkdayjobs.com/callaway-careers/job/CGC---HQ---Carlsbad/Summer-2027-Internship---Business-Data-Reporting-and-Analytics_JR2023-16991",
+   "posted_utc": "2026-12-09T00:00Z",
+   "posted_hours_ago": 24.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-10T00:12Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-10T00:17Z",
+   "due_hour_utc": "2026-12-10T01:00Z",
+   "due_half_hour_utc": "2026-12-10T00:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-10T01:00Z"
+  },
+  {
+   "company": "Baird",
+   "title": "Finance Data & Analytics Intern",
+   "location": "Milwaukee, WI",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://baird.wd1.myworkdayjobs.com/careers/job/WI-Milwaukee/Internship---Finance-Data---Analytics--Year-Roud--Immediate-Start-_R20261394-2",
+   "posted_utc": "2026-12-09T00:00Z",
+   "posted_hours_ago": 24.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-10T00:12Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-10T00:17Z",
+   "due_hour_utc": "2026-12-10T01:00Z",
+   "due_half_hour_utc": "2026-12-10T00:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-10T01:00Z"
+  },
+  {
+   "company": "Forward Networks",
+   "title": "Productivity Engineering Intern",
+   "location": "Santa Clara, CA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/forwardnetworks/jobs/8228737003",
+   "posted_utc": "2026-12-09T17:23Z",
+   "posted_hours_ago": 6.8,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-10T00:12Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify",
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-10T00:17Z",
+   "due_hour_utc": "2026-12-10T01:00Z",
+   "due_half_hour_utc": "2026-12-10T00:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-10T01:00Z"
+  },
+  {
+   "company": "nLIGHT",
+   "title": "Software Engineer Intern",
+   "location": "Camas, WA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.jobvite.com/nlight/job/ozLbBfwQ?nl=1&nl=1&fr=false",
+   "posted_utc": "2026-12-09T23:30Z",
+   "posted_hours_ago": 0.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-10T00:12Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify",
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-10T00:17Z",
+   "due_hour_utc": "2026-12-10T01:00Z",
+   "due_half_hour_utc": "2026-12-10T00:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-10T01:00Z"
+  },
+  {
+   "company": "Emerson Collective",
+   "title": "Data Intern",
+   "location": "Chicago, IL",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.lever.co/emersoncollective/5209b0ac-a8a3-4280-a9b3-92086a2482b5/apply",
+   "posted_utc": "2026-12-09T23:37Z",
+   "posted_hours_ago": 0.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-10T00:12Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-10T00:17Z",
+   "due_hour_utc": "2026-12-10T01:00Z",
+   "due_half_hour_utc": "2026-12-10T00:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-10T01:00Z"
+  },
   {
    "company": "GreenLancer Energy, Inc.",
    "title": "Software Engineer Intern - Summer 2027 Internship",
