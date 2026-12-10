@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-10T01:08:55Z",
+ "generated_utc": "2026-12-10T01:19:05Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-10T01:03:50Z",
-  "elapsed_s": 304.3,
+  "run_utc": "2026-12-10T01:14:02Z",
+  "elapsed_s": 303.3,
   "new_count": 1,
-  "errors": 148,
+  "errors": 133,
   "blocked_families": [],
-  "skipped_out_of_time": 957,
-  "direct_boards_ok": 1763,
-  "direct_boards_errors": 148,
+  "skipped_out_of_time": 966,
+  "direct_boards_ok": 1769,
+  "direct_boards_errors": 133,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -113,7 +113,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3404,
+   "postings": 3420,
    "err": ""
   },
   {
@@ -141,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2638,
+   "postings": 2635,
    "err": ""
   },
   {
@@ -267,7 +267,7 @@
    "company": "Tenstorrent",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 143,
+   "postings": 144,
    "err": ""
   },
   {
@@ -742,34 +742,34 @@
  "count": 560,
  "items": [
   {
-   "company": "Microsoft",
-   "title": "Research Intern - Quantum Error Correction",
-   "location": "Redmond, WA, US",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
+   "company": "McDonald's",
+   "title": "Support Business Technical Internship - US Market Technology",
+   "location": "",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
    "pursuing": false,
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557132215",
-   "posted_utc": "2026-12-10T00:39Z",
-   "posted_hours_ago": 0.4,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-10T01:03Z",
+   "url": "https://jobs.mcdonalds.com/job/Chicago-Support-Business-Technical-Internship-US-Market-Technology-IL-60607/1457436800/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-10T01:14Z",
    "terms": [],
    "source": [
-    "direct:eightfold"
+    "direct:successfactors"
    ],
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
    "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-10T01:08Z",
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-10T01:19Z",
    "due_hour_utc": "2026-12-10T02:00Z",
    "due_half_hour_utc": "2026-12-10T01:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-10T01:30Z"
+   "fast": false,
+   "send_slot_utc": "2026-12-10T02:00Z"
   },
   {
    "company": "Emerson Collective",
