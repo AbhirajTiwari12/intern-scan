@@ -1,8 +1,55 @@
 {
- "run_utc": "2026-12-10T13:28:44Z",
- "elapsed_s": 304.3,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-10T13:39:00Z",
+ "elapsed_s": 305.5,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "Synopsys",
+   "title": "Campus Intern - Technical-Engineering",
+   "location": "",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://synopsys.avature.net/careers/JobDetail/Intern-Technical-Engineering-19814/19814",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-10T13:39Z",
+   "terms": [],
+   "source": [
+    "direct:avature"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Radiance Technologies",
+   "title": "Engineering Technician Co-op",
+   "location": "Dayton",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-radiancetech-radiance-external-HR102613?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-10T13:39Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -16,7 +63,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 330,
+   "items": 331,
    "errors": 0
   },
   "applyguy": {
@@ -51,12 +98,12 @@
   },
   "direct:greenhouse": {
    "ok": 502,
-   "items": 40357,
+   "items": 40361,
    "errors": 17
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16900,
+   "items": 16899,
    "errors": 16
   },
   "direct:apple": {
@@ -71,8 +118,8 @@
   },
   "direct:workday": {
    "ok": 16,
-   "items": 828,
-   "errors": 98
+   "items": 769,
+   "errors": 84
   },
   "direct:google": {
    "ok": 1,
@@ -96,7 +143,7 @@
   },
   "direct:workable": {
    "ok": 79,
-   "items": 309,
+   "items": 308,
    "errors": 5
   },
   "direct:eightfold": {
@@ -156,37 +203,37 @@
   },
   "direct:recruitee": {
    "ok": 1,
-   "items": 188,
+   "items": 189,
    "errors": 0
   }
  },
  "blocked_families": [],
- "errors": 144,
+ "errors": 130,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 959,
+ "skipped_out_of_time": 973,
  "family_seconds": {
-  "workday": 1712,
-  "oracle": 143,
-  "lever": 72,
-  "icims": 62,
-  "ashby": 56,
-  "jibe": 52,
-  "successfactors": 51,
-  "greenhouse": 45,
-  "smartrecruiters": 28,
-  "bamboohr": 23,
-  "avature": 21,
-  "eightfold": 20,
-  "workable": 13,
-  "rippling": 10,
-  "tiktok": 4,
+  "workday": 1727,
+  "lever": 223,
+  "oracle": 130,
+  "ashby": 49,
+  "greenhouse": 43,
+  "successfactors": 37,
+  "icims": 32,
+  "eightfold": 31,
+  "jibe": 25,
+  "smartrecruiters": 23,
+  "avature": 15,
+  "bamboohr": 14,
+  "rippling": 14,
+  "workable": 8,
+  "tiktok": 3,
   "google": 3,
-  "deshaw": 2,
   "recruitee": 2,
-  "ibm": 2,
-  "talentbrew": 2,
+  "deshaw": 1,
+  "ibm": 1,
   "amazon": 1,
+  "talentbrew": 1,
   "apple": 1
  }
 }
