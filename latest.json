@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-10T12:47:55Z",
- "elapsed_s": 305.7,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-10T12:58:10Z",
+ "elapsed_s": 305.6,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Legrand",
+   "title": "Electrical Engineering Intern (Part Time, Spring 2027)",
+   "location": "Syracuse, NY, United States",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2139",
+   "posted_utc": "2026-12-10T12:00Z",
+   "posted_hours_ago": 1.0,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-10T12:58Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,12 +75,12 @@
   },
   "direct:greenhouse": {
    "ok": 502,
-   "items": 40357,
+   "items": 40355,
    "errors": 17
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16898,
+   "items": 16899,
    "errors": 16
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 14,
-   "items": 862,
-   "errors": 89
+   "ok": 19,
+   "items": 1164,
+   "errors": 83
   },
   "direct:google": {
    "ok": 1,
@@ -86,7 +110,7 @@
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1722,
+   "items": 1721,
    "errors": 0
   },
   "direct:lever": {
@@ -101,7 +125,7 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 468,
+   "items": 471,
    "errors": 0
   },
   "direct:rippling": {
@@ -116,7 +140,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4411,
+   "items": 4410,
    "errors": 0
   },
   "direct:avature": {
@@ -125,9 +149,9 @@
    "errors": 0
   },
   "direct:oracle": {
-   "ok": 103,
-   "items": 4343,
-   "errors": 0
+   "ok": 102,
+   "items": 4293,
+   "errors": 1
   },
   "direct:tiktok": {
    "ok": 1,
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1134,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 136,
+ "errors": 130,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 970,
+ "skipped_out_of_time": 971,
  "family_seconds": {
-  "workday": 1758,
-  "lever": 149,
-  "oracle": 133,
-  "successfactors": 63,
-  "ashby": 52,
-  "eightfold": 47,
-  "greenhouse": 42,
-  "icims": 30,
-  "jibe": 27,
-  "smartrecruiters": 23,
-  "avature": 16,
-  "rippling": 14,
-  "bamboohr": 13,
-  "workable": 7,
-  "tiktok": 5,
+  "workday": 1711,
+  "oracle": 164,
+  "lever": 123,
+  "icims": 74,
+  "ashby": 66,
+  "greenhouse": 61,
+  "successfactors": 58,
+  "jibe": 58,
+  "eightfold": 31,
+  "smartrecruiters": 28,
+  "bamboohr": 24,
+  "avature": 19,
+  "workable": 13,
+  "rippling": 9,
+  "tiktok": 6,
   "google": 4,
+  "ibm": 2,
   "deshaw": 2,
+  "recruitee": 2,
+  "talentbrew": 2,
   "amazon": 1,
-  "talentbrew": 1,
-  "ibm": 1,
-  "apple": 1,
-  "recruitee": 0
+  "apple": 0
  }
 }
