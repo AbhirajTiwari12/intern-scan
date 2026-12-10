@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-10T10:14:49Z",
- "elapsed_s": 305.7,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-10T10:25:01Z",
+ "elapsed_s": 304.2,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Nokia",
+   "title": "Quantum Information Research Intern",
+   "location": "United States",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42688",
+   "posted_utc": "2026-12-10T12:00Z",
+   "posted_hours_ago": -1.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-10T10:25Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,7 +75,7 @@
   },
   "direct:greenhouse": {
    "ok": 502,
-   "items": 40349,
+   "items": 40353,
    "errors": 17
   },
   "direct:ashby": {
@@ -70,8 +94,8 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 14,
-   "items": 717,
+   "ok": 17,
+   "items": 999,
    "errors": 94
   },
   "direct:google": {
@@ -100,9 +124,9 @@
    "errors": 5
   },
   "direct:eightfold": {
-   "ok": 9,
-   "items": 390,
-   "errors": 1
+   "ok": 10,
+   "items": 469,
+   "errors": 0
   },
   "direct:rippling": {
    "ok": 62,
@@ -116,7 +140,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4406,
+   "items": 4405,
    "errors": 0
   },
   "direct:avature": {
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1134,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -164,29 +188,29 @@
  "errors": 141,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 965,
+ "skipped_out_of_time": 962,
  "family_seconds": {
-  "workday": 1703,
-  "oracle": 128,
-  "lever": 127,
-  "successfactors": 59,
-  "ashby": 51,
-  "eightfold": 45,
-  "greenhouse": 45,
-  "icims": 32,
-  "jibe": 28,
+  "workday": 1702,
+  "lever": 143,
+  "oracle": 130,
+  "successfactors": 72,
+  "greenhouse": 63,
+  "ashby": 53,
+  "icims": 39,
+  "jibe": 39,
+  "eightfold": 29,
   "smartrecruiters": 26,
+  "bamboohr": 16,
   "avature": 16,
-  "bamboohr": 14,
-  "rippling": 14,
-  "workable": 8,
-  "tiktok": 5,
-  "google": 4,
-  "ibm": 3,
+  "rippling": 13,
+  "workable": 10,
+  "tiktok": 4,
+  "google": 3,
+  "ibm": 2,
   "deshaw": 2,
-  "talentbrew": 1,
   "amazon": 1,
   "recruitee": 1,
+  "talentbrew": 1,
   "apple": 1
  }
 }
