@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-10T10:30:05Z",
+ "generated_utc": "2026-12-10T10:40:22Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-10T10:25:01Z",
-  "elapsed_s": 304.2,
-  "new_count": 1,
-  "errors": 141,
+  "run_utc": "2026-12-10T10:35:16Z",
+  "elapsed_s": 305.8,
+  "new_count": 0,
+  "errors": 138,
   "blocked_families": [],
-  "skipped_out_of_time": 962,
-  "direct_boards_ok": 1765,
-  "direct_boards_errors": 141,
+  "skipped_out_of_time": 963,
+  "direct_boards_ok": 1767,
+  "direct_boards_errors": 138,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -78,7 +78,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 820,
+   "postings": 821,
    "err": ""
   },
   {
@@ -484,7 +484,7 @@
    "company": "Mistral",
    "ats": "ashby",
    "ok": true,
-   "postings": 289,
+   "postings": 290,
    "err": ""
   },
   {
@@ -18287,7 +18287,7 @@
    "send_slot_utc": "2026-12-07T12:00Z"
   }
  ],
- "backfill_count": 9,
+ "backfill_count": 8,
  "backfill": [
   {
    "company": "Lucid",
@@ -18529,36 +18529,6 @@
    "due_hour_utc": "2026-12-07T11:00Z",
    "due_half_hour_utc": "2026-12-07T11:00Z",
    "fast": false,
-   "send_slot_utc": "2026-12-07T11:00Z"
-  },
-  {
-   "company": "Together AI",
-   "title": "Research Intern, Frontier Agents (Summer 2027)",
-   "location": "San Francisco",
-   "tier": "B+",
-   "group": "top",
-   "crucial": true,
-   "group_label": "Top tier (B+ or above)",
-   "pursuing": false,
-   "url": "https://job-boards.greenhouse.io/togetherai/jobs/5238468007",
-   "posted_utc": "2026-09-18T18:40Z",
-   "posted_hours_ago": 1911.9,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-07T10:32Z",
-   "terms": [],
-   "source": [
-    "direct:greenhouse"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "top",
-   "published_utc": "2026-12-07T10:37Z",
-   "due_hour_utc": "2026-12-07T11:00Z",
-   "due_half_hour_utc": "2026-12-07T11:00Z",
-   "fast": true,
    "send_slot_utc": "2026-12-07T11:00Z"
   }
  ]
