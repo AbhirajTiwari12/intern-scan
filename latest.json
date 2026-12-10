@@ -1,12 +1,59 @@
 {
- "run_utc": "2026-12-10T14:29:56Z",
- "elapsed_s": 305.6,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-10T14:40:12Z",
+ "elapsed_s": 304.3,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "Medtronic",
+   "title": "Internal Communication & Sharepoint Development Intern",
+   "location": "2 Locations",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://medtronic.wd1.myworkdayjobs.com/redeploymentmedtroniccareers/job/Heerlen-Limburg-Netherlands/Internal-Communication---Sharepoint-Development-Intern_R82878-1",
+   "posted_utc": "2026-12-10T08:40Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-10T14:40Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Baker Hughes",
+   "title": "Intern \u2013 System Engineering \u2013 2027 (M/F/D)",
+   "location": "Celle, DE",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-bakerhughes-bakerhughes-R174771?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-10T14:40Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 17991,
+   "items": 17981,
    "errors": 0
   },
   "zapply": {
@@ -51,12 +98,12 @@
   },
   "direct:greenhouse": {
    "ok": 502,
-   "items": 40341,
+   "items": 40342,
    "errors": 17
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16906,
+   "items": 16909,
    "errors": 16
   },
   "direct:apple": {
@@ -70,9 +117,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 12,
-   "items": 798,
-   "errors": 97
+   "ok": 20,
+   "items": 1288,
+   "errors": 80
   },
   "direct:google": {
    "ok": 1,
@@ -86,13 +133,13 @@
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1721,
+   "items": 1722,
    "errors": 0
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7073,
-   "errors": 3
+   "ok": 140,
+   "items": 7130,
+   "errors": 2
   },
   "direct:workable": {
    "ok": 79,
@@ -116,7 +163,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4416,
+   "items": 4414,
    "errors": 0
   },
   "direct:avature": {
@@ -161,32 +208,32 @@
   }
  },
  "blocked_families": [],
- "errors": 144,
+ "errors": 126,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 964,
+ "skipped_out_of_time": 973,
  "family_seconds": {
-  "workday": 1806,
-  "lever": 244,
-  "oracle": 139,
-  "ashby": 63,
-  "greenhouse": 58,
-  "successfactors": 48,
-  "icims": 36,
-  "eightfold": 32,
-  "jibe": 28,
-  "smartrecruiters": 27,
-  "avature": 18,
-  "bamboohr": 17,
-  "rippling": 14,
-  "workable": 9,
-  "tiktok": 5,
-  "google": 4,
+  "workday": 1735,
+  "lever": 251,
+  "oracle": 157,
+  "ashby": 72,
+  "icims": 71,
+  "successfactors": 60,
+  "greenhouse": 56,
+  "jibe": 48,
+  "smartrecruiters": 31,
+  "eightfold": 28,
+  "bamboohr": 25,
+  "avature": 21,
+  "workable": 14,
+  "rippling": 12,
+  "tiktok": 4,
+  "google": 3,
+  "talentbrew": 2,
   "ibm": 2,
   "deshaw": 2,
-  "talentbrew": 1,
+  "recruitee": 2,
   "amazon": 1,
-  "recruitee": 1,
   "apple": 1
  }
 }
