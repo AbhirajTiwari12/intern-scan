@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-10T20:06:11Z",
+ "generated_utc": "2026-12-10T20:16:23Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-10T20:01:05Z",
-  "elapsed_s": 305.9,
-  "new_count": 16,
-  "errors": 120,
+  "run_utc": "2026-12-10T20:11:20Z",
+  "elapsed_s": 303.2,
+  "new_count": 1,
+  "errors": 154,
   "blocked_families": [],
-  "skipped_out_of_time": 985,
-  "direct_boards_ok": 1763,
-  "direct_boards_errors": 120,
+  "skipped_out_of_time": 966,
+  "direct_boards_ok": 1748,
+  "direct_boards_errors": 154,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -29,7 +29,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 701,
+   "postings": 702,
    "err": ""
   },
   {
@@ -92,7 +92,7 @@
    "company": "Jump Trading",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 73,
+   "postings": 74,
    "err": ""
   },
   {
@@ -113,7 +113,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3452,
+   "postings": 3455,
    "err": ""
   },
   {
@@ -141,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2646,
+   "postings": 2645,
    "err": ""
   },
   {
@@ -218,7 +218,7 @@
    "company": "Jump",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 73,
+   "postings": 74,
    "err": ""
   },
   {
@@ -351,7 +351,7 @@
    "company": "Brex",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 271,
+   "postings": 274,
    "err": ""
   },
   {
@@ -407,7 +407,7 @@
    "company": "Figure",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 100,
+   "postings": 101,
    "err": ""
   },
   {
@@ -739,8 +739,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 597,
+ "count": 598,
  "items": [
+  {
+   "company": "Lockheed Martin",
+   "title": "Project Engineering Intern",
+   "location": "King of Prussia, PA, US",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478363429",
+   "posted_utc": "2026-12-10T19:40Z",
+   "posted_hours_ago": 0.5,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-10T20:11Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-10T20:16Z",
+   "due_hour_utc": "2026-12-10T21:00Z",
+   "due_half_hour_utc": "2026-12-10T20:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-10T20:30Z"
+  },
   {
    "company": "SpaceX",
    "title": "Summer 2027 Internship/Co-op",
