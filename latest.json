@@ -1,32 +1,8 @@
 {
- "run_utc": "2026-12-10T11:56:54Z",
- "elapsed_s": 304.3,
- "new_count": 1,
- "new": [
-  {
-   "company": "IBM",
-   "title": "Design Intern 2027",
-   "location": "Mulhuddart, IE",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=132615",
-   "posted_utc": "2026-12-10T12:00Z",
-   "posted_hours_ago": -0.1,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-10T11:56Z",
-   "terms": [],
-   "source": [
-    "direct:ibm"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-10T12:07:07Z",
+ "elapsed_s": 305.7,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -75,12 +51,12 @@
   },
   "direct:greenhouse": {
    "ok": 502,
-   "items": 40343,
+   "items": 40355,
    "errors": 17
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16896,
+   "items": 16897,
    "errors": 16
   },
   "direct:apple": {
@@ -94,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 21,
-   "items": 1339,
-   "errors": 76
+   "ok": 11,
+   "items": 647,
+   "errors": 90
   },
   "direct:google": {
    "ok": 1,
@@ -140,7 +116,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4410,
+   "items": 4411,
    "errors": 0
   },
   "direct:avature": {
@@ -149,9 +125,9 @@
    "errors": 0
   },
   "direct:oracle": {
-   "ok": 102,
-   "items": 4292,
-   "errors": 1
+   "ok": 103,
+   "items": 4343,
+   "errors": 0
   },
   "direct:tiktok": {
    "ok": 1,
@@ -185,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 124,
+ "errors": 137,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 976,
+ "skipped_out_of_time": 972,
  "family_seconds": {
-  "workday": 1735,
-  "oracle": 164,
-  "lever": 84,
-  "successfactors": 72,
-  "ashby": 70,
-  "icims": 67,
-  "greenhouse": 54,
-  "jibe": 47,
-  "eightfold": 33,
-  "smartrecruiters": 29,
-  "bamboohr": 24,
-  "avature": 19,
-  "workable": 14,
-  "rippling": 11,
-  "tiktok": 5,
+  "workday": 1708,
+  "lever": 335,
+  "oracle": 130,
+  "ashby": 48,
+  "successfactors": 47,
+  "greenhouse": 42,
+  "eightfold": 38,
+  "icims": 31,
+  "smartrecruiters": 26,
+  "jibe": 25,
+  "avature": 15,
+  "bamboohr": 14,
+  "rippling": 13,
+  "workable": 7,
+  "tiktok": 4,
   "google": 3,
-  "talentbrew": 2,
   "ibm": 2,
-  "amazon": 2,
-  "recruitee": 2,
   "deshaw": 2,
+  "recruitee": 1,
+  "talentbrew": 1,
+  "amazon": 1,
   "apple": 1
  }
 }
