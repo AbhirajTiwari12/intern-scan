@@ -1,19 +1,20 @@
 {
- "generated_utc": "2026-12-10T17:08:45Z",
+ "generated_utc": "2026-12-10T17:22:56Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-10T17:03:40Z",
-  "elapsed_s": 304.4,
-  "new_count": 1,
-  "errors": 136,
+  "run_utc": "2026-12-10T17:17:50Z",
+  "elapsed_s": 305.6,
+  "new_count": 0,
+  "errors": 117,
   "blocked_families": [],
-  "skipped_out_of_time": 971,
-  "direct_boards_ok": 1761,
-  "direct_boards_errors": 136,
+  "skipped_out_of_time": 986,
+  "direct_boards_ok": 1765,
+  "direct_boards_errors": 117,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
+   "Anduril",
    "Arm",
    "Boston Dynamics",
    "Cursor",
@@ -113,14 +114,14 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3444,
+   "postings": 3441,
    "err": ""
   },
   {
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 732,
+   "postings": 731,
    "err": ""
   },
   {
@@ -140,9 +141,9 @@
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 2636,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"andurilindustries\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Applied Intuition",
@@ -324,7 +325,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -386,7 +387,7 @@
    "company": "Discord",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 29,
+   "postings": 30,
    "err": ""
   },
   {
@@ -739,7 +740,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 572,
+ "count": 570,
  "items": [
   {
    "company": "ASML",
@@ -18108,66 +18109,6 @@
    "published_utc": "2026-12-07T17:36Z",
    "due_hour_utc": "2026-12-07T18:00Z",
    "due_half_hour_utc": "2026-12-07T18:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-07T18:00Z"
-  },
-  {
-   "company": "Pinterest",
-   "title": "Software Engineer Intern, AI Enablement (USA)",
-   "location": "San Francisco, CA, US; Seattle, WA, US",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8443043",
-   "posted_utc": "2026-12-07T17:07Z",
-   "posted_hours_ago": 0.1,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-07T17:10Z",
-   "terms": [],
-   "source": [
-    "direct:greenhouse"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-07T17:15Z",
-   "due_hour_utc": "2026-12-07T18:00Z",
-   "due_half_hour_utc": "2026-12-07T17:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-07T17:30Z"
-  },
-  {
-   "company": "HeartFlow",
-   "title": "Information Security Analyst Intern",
-   "location": "San Francisco, CA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/1U4?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-07T17:10Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-07T17:15Z",
-   "due_hour_utc": "2026-12-07T18:00Z",
-   "due_half_hour_utc": "2026-12-07T17:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-07T18:00Z"
   }
