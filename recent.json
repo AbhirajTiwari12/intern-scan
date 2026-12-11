@@ -1,21 +1,22 @@
 {
- "generated_utc": "2026-12-11T16:40:14Z",
+ "generated_utc": "2026-12-11T16:50:23Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-11T16:35:09Z",
-  "elapsed_s": 304.4,
-  "new_count": 1,
-  "errors": 130,
+  "run_utc": "2026-12-11T16:45:19Z",
+  "elapsed_s": 304.6,
+  "new_count": 2,
+  "errors": 126,
   "blocked_families": [],
-  "skipped_out_of_time": 969,
-  "direct_boards_ok": 1769,
-  "direct_boards_errors": 130,
+  "skipped_out_of_time": 980,
+  "direct_boards_ok": 1762,
+  "direct_boards_errors": 126,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
    "Boston Dynamics",
+   "Commonwealth Fusion",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -29,7 +30,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 708,
+   "postings": 709,
    "err": ""
   },
   {
@@ -57,7 +58,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 904,
+   "postings": 905,
    "err": ""
   },
   {
@@ -113,7 +114,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3469,
+   "postings": 3470,
    "err": ""
   },
   {
@@ -267,7 +268,7 @@
    "company": "Tenstorrent",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 143,
+   "postings": 140,
    "err": ""
   },
   {
@@ -324,7 +325,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -365,15 +366,15 @@
    "company": "Cohere",
    "ats": "ashby",
    "ok": true,
-   "postings": 113,
+   "postings": 114,
    "err": ""
   },
   {
    "company": "Commonwealth Fusion",
    "ats": "lever",
-   "ok": true,
+   "ok": false,
    "postings": 140,
-   "err": ""
+   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"cfsenergy\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Decagon",
@@ -741,6 +742,66 @@
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
  "count": 569,
  "items": [
+  {
+   "company": "GE",
+   "title": "GE Vernova - Power Systems Intern - Summer 2027",
+   "location": "Bellevue",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-gevernova-vernova-externalsite-R5050148?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-11T16:45Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-11T16:50Z",
+   "due_hour_utc": "2026-12-11T17:00Z",
+   "due_half_hour_utc": "2026-12-11T17:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-11T17:00Z"
+  },
+  {
+   "company": "GE",
+   "title": "GE Vernova Hitachi - Nuclear Licensing Intern - Summer 2027",
+   "location": "Wilmington NC USA",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-gevernova-vernova-externalsite-R5050202?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-11T16:45Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-11T16:50Z",
+   "due_hour_utc": "2026-12-11T17:00Z",
+   "due_half_hour_utc": "2026-12-11T17:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-11T17:00Z"
+  },
   {
    "company": "Nokia",
    "title": "Optical Sensing Hardware Dev Co-Op",
@@ -17938,66 +17999,6 @@
    "critical": false,
    "section": "3",
    "published_utc": "2026-12-08T17:00Z",
-   "due_hour_utc": "2026-12-08T17:00Z",
-   "due_half_hour_utc": "2026-12-08T17:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-08T17:00Z"
-  },
-  {
-   "company": "Renesas",
-   "title": "Intern, Process Engineer",
-   "location": "Palm Bay, Florida, us",
-   "tier": "C+",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://jobs.smartrecruiters.com/RenesasElectronics/744000166023959",
-   "posted_utc": "2026-12-08T16:37Z",
-   "posted_hours_ago": 0.1,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-08T16:45Z",
-   "terms": [],
-   "source": [
-    "direct:smartrecruiters"
-   ],
-   "eligibility": "us_person",
-   "eligibility_note": "applicable U.S. person requirements for ITAR access. This includes individuals who are: A U.S. citizen or U.S. national; A lawful permanent resident (Green Card holder); or A protected individ",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-08T16:50Z",
-   "due_hour_utc": "2026-12-08T17:00Z",
-   "due_half_hour_utc": "2026-12-08T17:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-08T17:00Z"
-  },
-  {
-   "company": "Nokia",
-   "title": "Bell Labs Radio Systems 6G Intern",
-   "location": "United States",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42628",
-   "posted_utc": "2026-12-08T12:00Z",
-   "posted_hours_ago": 4.8,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-08T16:45Z",
-   "terms": [],
-   "source": [
-    "direct:oracle"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-08T16:50Z",
    "due_hour_utc": "2026-12-08T17:00Z",
    "due_half_hour_utc": "2026-12-08T17:00Z",
    "fast": false,
