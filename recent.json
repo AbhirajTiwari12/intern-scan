@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-11T02:03:20Z",
+ "generated_utc": "2026-12-11T02:13:31Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-11T01:58:17Z",
-  "elapsed_s": 303.5,
-  "new_count": 0,
-  "errors": 215,
+  "run_utc": "2026-12-11T02:08:27Z",
+  "elapsed_s": 304.2,
+  "new_count": 2,
+  "errors": 139,
   "blocked_families": [],
-  "skipped_out_of_time": 971,
-  "direct_boards_ok": 1682,
-  "direct_boards_errors": 215,
+  "skipped_out_of_time": 967,
+  "direct_boards_ok": 1762,
+  "direct_boards_errors": 139,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -20,7 +20,6 @@
    "GM",
    "Google DeepMind",
    "Groq",
-   "Hugging Face",
    "NVIDIA",
    "xAI"
   ]
@@ -114,7 +113,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3469,
+   "postings": 3468,
    "err": ""
   },
   {
@@ -142,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2643,
+   "postings": 2645,
    "err": ""
   },
   {
@@ -449,9 +448,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": false,
+   "ok": true,
    "postings": 2,
-   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Intrinsic",
@@ -740,8 +739,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 678,
+ "count": 680,
  "items": [
+  {
+   "company": "ZF",
+   "title": "Intern Programaci\u00f3n PLC",
+   "location": "",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://jobs.zf.com/job/Santa-Rosa-Jauregui-Intern-Programaci%C3%B3n-PLC-Quer-76220/1447746233/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-11T02:08Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-11T02:13Z",
+   "due_hour_utc": "2026-12-11T03:00Z",
+   "due_half_hour_utc": "2026-12-11T02:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-11T03:00Z"
+  },
+  {
+   "company": "Oracle",
+   "title": "Intern Conversion - Applied Scientist",
+   "location": "United States",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353626",
+   "posted_utc": "2026-12-11T12:00Z",
+   "posted_hours_ago": -9.9,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-11T02:08Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-11T02:13Z",
+   "due_hour_utc": "2026-12-11T03:00Z",
+   "due_half_hour_utc": "2026-12-11T02:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-11T02:30Z"
+  },
   {
    "company": "HPE",
    "title": "Automation Engineering Intern",

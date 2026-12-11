@@ -1,8 +1,55 @@
 {
- "run_utc": "2026-12-11T01:58:17Z",
- "elapsed_s": 303.5,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-11T02:08:27Z",
+ "elapsed_s": 304.2,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "ZF",
+   "title": "Intern Programaci\u00f3n PLC",
+   "location": "",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://jobs.zf.com/job/Santa-Rosa-Jauregui-Intern-Programaci%C3%B3n-PLC-Quer-76220/1447746233/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-11T02:08Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Oracle",
+   "title": "Intern Conversion - Applied Scientist",
+   "location": "United States",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353626",
+   "posted_utc": "2026-12-11T12:00Z",
+   "posted_hours_ago": -9.9,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-11T02:08Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,12 +98,12 @@
   },
   "direct:greenhouse": {
    "ok": 501,
-   "items": 40330,
+   "items": 40332,
    "errors": 18
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16923,
+   "items": 16924,
    "errors": 16
   },
   "direct:apple": {
@@ -70,9 +117,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 13,
-   "items": 788,
-   "errors": 89
+   "ok": 15,
+   "items": 769,
+   "errors": 91
   },
   "direct:google": {
    "ok": 1,
@@ -85,9 +132,9 @@
    "errors": 2
   },
   "direct:jibe": {
-   "ok": 80,
-   "items": 1705,
-   "errors": 1
+   "ok": 81,
+   "items": 1713,
+   "errors": 0
   },
   "direct:lever": {
    "ok": 140,
@@ -95,9 +142,9 @@
    "errors": 2
   },
   "direct:workable": {
-   "ok": 2,
-   "items": 19,
-   "errors": 82
+   "ok": 79,
+   "items": 308,
+   "errors": 5
   },
   "direct:eightfold": {
    "ok": 10,
@@ -161,32 +208,32 @@
   }
  },
  "blocked_families": [],
- "errors": 215,
+ "errors": 139,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 971,
+ "skipped_out_of_time": 967,
  "family_seconds": {
-  "workable": 5029,
-  "workday": 1712,
-  "lever": 122,
-  "oracle": 120,
-  "eightfold": 48,
-  "successfactors": 40,
-  "jibe": 37,
-  "ashby": 33,
-  "greenhouse": 28,
-  "icims": 21,
-  "smartrecruiters": 20,
-  "bamboohr": 13,
-  "avature": 13,
-  "rippling": 12,
+  "workday": 1704,
+  "oracle": 145,
+  "lever": 92,
+  "icims": 87,
+  "successfactors": 74,
+  "greenhouse": 62,
+  "jibe": 56,
+  "ashby": 50,
+  "eightfold": 35,
+  "smartrecruiters": 29,
+  "bamboohr": 20,
+  "avature": 19,
+  "workable": 13,
+  "rippling": 9,
   "tiktok": 4,
-  "google": 2,
-  "talentbrew": 1,
+  "google": 3,
+  "deshaw": 2,
   "ibm": 1,
-  "deshaw": 1,
   "recruitee": 1,
+  "talentbrew": 1,
   "amazon": 1,
-  "apple": 0
+  "apple": 1
  }
 }
