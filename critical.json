@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-11T20:45:21Z",
+ "generated_utc": "2026-12-11T20:55:29Z",
  "window_hours": 72,
  "rule": "Alert every row whose published_utc is after the last alert you sent (or, with no memory, in the 60 minutes before this run). published_utc is set once per posting, so a row never changes or comes back.",
- "count": 137,
+ "count": 135,
  "items": [
   {
    "company": "ASML",
@@ -4079,66 +4079,6 @@
    "due_half_hour_utc": "2026-12-08T22:00Z",
    "fast": true,
    "send_slot_utc": "2026-12-08T22:00Z"
-  },
-  {
-   "company": "Synopsys",
-   "title": "Summer 2027: R&D Software Engineering Intern, RedHawk-SC",
-   "location": "",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://synopsys.avature.net/careers/JobDetail/Intern-Technical-Engineering-19910/19910",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-08T20:50Z",
-   "terms": [],
-   "source": [
-    "direct:avature"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-08T20:55Z",
-   "due_hour_utc": "2026-12-08T21:00Z",
-   "due_half_hour_utc": "2026-12-08T21:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-08T21:00Z"
-  },
-  {
-   "company": "IBM",
-   "title": "Business Analyst-ADM Intern",
-   "location": "BANGKOK, TH",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=138649",
-   "posted_utc": "2026-12-09T12:00Z",
-   "posted_hours_ago": -15.2,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-08T20:50Z",
-   "terms": [],
-   "source": [
-    "direct:ibm"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-08T20:55Z",
-   "due_hour_utc": "2026-12-08T21:00Z",
-   "due_half_hour_utc": "2026-12-08T21:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-08T21:00Z"
   }
  ]
 }

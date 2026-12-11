@@ -1,55 +1,8 @@
 {
- "run_utc": "2026-12-11T20:40:17Z",
- "elapsed_s": 304.1,
- "new_count": 2,
- "new": [
-  {
-   "company": "Antares",
-   "title": "Directed Energy Intern - Summer 2027",
-   "location": "Los Angeles",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jobs.ashbyhq.com/Antares/47ed8dfd-130d-4b5c-9e08-52b0152022c1",
-   "posted_utc": "2026-12-11T20:31Z",
-   "posted_hours_ago": 0.1,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-11T20:40Z",
-   "terms": [],
-   "source": [
-    "direct:ashby"
-   ],
-   "eligibility": "us_person",
-   "eligibility_note": "AR REQUIREMENTS To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "Antares Nuclear",
-   "title": "Directed Energy Intern - Summer 2027",
-   "location": "Los Angeles",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jobs.ashbyhq.com/Antares/47ed8dfd-130d-4b5c-9e08-52b0152022c1",
-   "posted_utc": "2026-12-11T20:31Z",
-   "posted_hours_ago": 0.1,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-11T20:40Z",
-   "terms": [],
-   "source": [
-    "direct:ashby"
-   ],
-   "eligibility": "us_person",
-   "eligibility_note": "AR REQUIREMENTS To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-11T20:50:25Z",
+ "elapsed_s": 304.2,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -63,7 +16,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 331,
+   "items": 330,
    "errors": 0
   },
   "applyguy": {
@@ -97,13 +50,13 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 500,
-   "items": 36827,
-   "errors": 19
+   "ok": 501,
+   "items": 40305,
+   "errors": 18
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16901,
+   "items": 16899,
    "errors": 16
   },
   "direct:apple": {
@@ -117,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 24,
-   "items": 1402,
-   "errors": 84
+   "ok": 13,
+   "items": 839,
+   "errors": 89
   },
   "direct:google": {
    "ok": 1,
@@ -128,7 +81,7 @@
   },
   "direct:icims": {
    "ok": 167,
-   "items": 1115,
+   "items": 1114,
    "errors": 2
   },
   "direct:jibe": {
@@ -137,9 +90,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 138,
-   "items": 6858,
-   "errors": 4
+   "ok": 140,
+   "items": 7125,
+   "errors": 2
   },
   "direct:workable": {
    "ok": 79,
@@ -148,7 +101,7 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 474,
+   "items": 473,
    "errors": 0
   },
   "direct:rippling": {
@@ -163,22 +116,22 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4406,
+   "items": 4405,
    "errors": 0
   },
   "direct:avature": {
    "ok": 4,
-   "items": 78,
+   "items": 77,
    "errors": 0
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4342,
+   "items": 4344,
    "errors": 0
   },
   "direct:tiktok": {
    "ok": 1,
-   "items": 305,
+   "items": 309,
    "errors": 0
   },
   "direct:talentbrew": {
@@ -208,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 136,
+ "errors": 138,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 965,
+ "skipped_out_of_time": 971,
  "family_seconds": {
-  "workday": 1789,
-  "lever": 433,
-  "oracle": 152,
-  "greenhouse": 87,
-  "icims": 80,
-  "successfactors": 62,
-  "ashby": 55,
-  "jibe": 47,
-  "eightfold": 30,
-  "smartrecruiters": 28,
-  "bamboohr": 25,
-  "avature": 19,
-  "workable": 14,
-  "rippling": 11,
-  "tiktok": 5,
+  "workday": 1712,
+  "lever": 185,
+  "oracle": 124,
+  "greenhouse": 46,
+  "successfactors": 46,
+  "ashby": 44,
+  "icims": 41,
+  "eightfold": 32,
+  "jibe": 27,
+  "smartrecruiters": 23,
+  "bamboohr": 15,
+  "avature": 14,
+  "rippling": 13,
+  "workable": 8,
+  "tiktok": 4,
   "google": 3,
-  "deshaw": 3,
   "talentbrew": 2,
-  "amazon": 2,
-  "recruitee": 2,
   "ibm": 2,
+  "deshaw": 2,
+  "amazon": 1,
+  "recruitee": 1,
   "apple": 1
  }
 }
