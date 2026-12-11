@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-11T18:27:28Z",
- "elapsed_s": 304.3,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-11T18:37:39Z",
+ "elapsed_s": 304.2,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "SAIC",
+   "title": "SOC AI Cybersecurity Intern",
+   "location": "United States",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619961",
+   "posted_utc": "2026-12-11T12:00Z",
+   "posted_hours_ago": 6.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-11T18:37Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,12 +75,12 @@
   },
   "direct:greenhouse": {
    "ok": 501,
-   "items": 40285,
+   "items": 40284,
    "errors": 18
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16884,
+   "items": 16885,
    "errors": 16
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 17,
-   "items": 988,
-   "errors": 89
+   "ok": 19,
+   "items": 1015,
+   "errors": 90
   },
   "direct:google": {
    "ok": 1,
@@ -81,18 +105,18 @@
   },
   "direct:icims": {
    "ok": 167,
-   "items": 1123,
+   "items": 1122,
    "errors": 2
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1699,
+   "items": 1696,
    "errors": 0
   },
   "direct:lever": {
-   "ok": 140,
-   "items": 7113,
-   "errors": 2
+   "ok": 139,
+   "items": 7109,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 79,
@@ -101,7 +125,7 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 473,
+   "items": 474,
    "errors": 0
   },
   "direct:rippling": {
@@ -121,7 +145,7 @@
   },
   "direct:avature": {
    "ok": 4,
-   "items": 76,
+   "items": 78,
    "errors": 0
   },
   "direct:oracle": {
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1131,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 137,
+ "errors": 140,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 967,
+ "skipped_out_of_time": 964,
  "family_seconds": {
-  "workday": 1759,
-  "oracle": 142,
-  "icims": 78,
-  "lever": 61,
-  "ashby": 61,
-  "greenhouse": 61,
-  "jibe": 56,
-  "successfactors": 55,
-  "eightfold": 32,
-  "smartrecruiters": 31,
-  "bamboohr": 22,
+  "workday": 1719,
+  "lever": 180,
+  "oracle": 138,
+  "greenhouse": 64,
+  "ashby": 62,
+  "successfactors": 54,
+  "icims": 50,
+  "jibe": 41,
+  "eightfold": 30,
+  "smartrecruiters": 25,
+  "bamboohr": 18,
   "avature": 18,
-  "workable": 14,
-  "rippling": 9,
+  "workable": 12,
+  "rippling": 12,
   "tiktok": 5,
-  "google": 4,
+  "talentbrew": 4,
+  "ibm": 4,
+  "google": 3,
   "deshaw": 2,
-  "talentbrew": 2,
-  "ibm": 1,
   "amazon": 1,
   "recruitee": 1,
-  "apple": 0
+  "apple": 1
  }
 }

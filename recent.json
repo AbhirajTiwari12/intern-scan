@@ -1,20 +1,21 @@
 {
- "generated_utc": "2026-12-11T18:32:33Z",
+ "generated_utc": "2026-12-11T18:42:43Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-11T18:27:28Z",
-  "elapsed_s": 304.3,
-  "new_count": 0,
-  "errors": 137,
+  "run_utc": "2026-12-11T18:37:39Z",
+  "elapsed_s": 304.2,
+  "new_count": 1,
+  "errors": 140,
   "blocked_families": [],
-  "skipped_out_of_time": 967,
+  "skipped_out_of_time": 964,
   "direct_boards_ok": 1764,
-  "direct_boards_errors": 137,
+  "direct_boards_errors": 140,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -28,7 +29,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 710,
+   "postings": 709,
    "err": ""
   },
   {
@@ -140,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2643,
+   "postings": 2645,
    "err": ""
   },
   {
@@ -273,14 +274,14 @@
    "company": "Waymo",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 335,
+   "postings": 334,
    "err": ""
   },
   {
    "company": "1X",
    "ats": "ashby",
    "ok": true,
-   "postings": 128,
+   "postings": 129,
    "err": ""
   },
   {
@@ -323,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -342,9 +343,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 75,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -385,7 +386,7 @@
    "company": "Discord",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 29,
+   "postings": 28,
    "err": ""
   },
   {
@@ -574,7 +575,7 @@
    "company": "Roblox",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 257,
+   "postings": 258,
    "err": ""
   },
   {
@@ -602,7 +603,7 @@
    "company": "Skydio",
    "ats": "ashby",
    "ok": true,
-   "postings": 187,
+   "postings": 188,
    "err": ""
   },
   {
@@ -693,7 +694,7 @@
    "company": "Qualcomm",
    "ats": "eightfold",
    "ok": true,
-   "postings": 63,
+   "postings": 64,
    "err": ""
   },
   {
@@ -738,8 +739,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 565,
+ "count": 562,
  "items": [
+  {
+   "company": "SAIC",
+   "title": "SOC AI Cybersecurity Intern",
+   "location": "United States",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619961",
+   "posted_utc": "2026-12-11T12:00Z",
+   "posted_hours_ago": 6.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-11T18:37Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-11T18:42Z",
+   "due_hour_utc": "2026-12-11T19:00Z",
+   "due_half_hour_utc": "2026-12-11T19:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-11T19:00Z"
+  },
   {
    "company": "CVS Health",
    "title": "Medicare Business Analytics Corporate Internship \u2013 Summer 2027 (Undergraduate)",
@@ -17756,126 +17787,6 @@
    "critical": false,
    "section": "3",
    "published_utc": "2026-12-08T18:52Z",
-   "due_hour_utc": "2026-12-08T19:00Z",
-   "due_half_hour_utc": "2026-12-08T19:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-08T19:00Z"
-  },
-  {
-   "company": "Applied Materials",
-   "title": "2027 Summer Facilities Manager Intern - Bachelors (Gloucester, MA)",
-   "location": "Gloucester,MA",
-   "tier": "B-",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-amat-external-R2633632?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-08T18:37Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-08T18:42Z",
-   "due_hour_utc": "2026-12-08T19:00Z",
-   "due_half_hour_utc": "2026-12-08T19:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-08T19:00Z"
-  },
-  {
-   "company": "Lucid",
-   "title": "Intern, AI Strategy and Value Realization, Summer 2027",
-   "location": "Newark, CA",
-   "tier": "B-",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://lucidmotors.com/careers/search/5290807007?gh_jid=5290807007",
-   "posted_utc": "2026-12-08T18:35Z",
-   "posted_hours_ago": 0.0,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-08T18:37Z",
-   "terms": [],
-   "source": [
-    "direct:greenhouse"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-08T18:42Z",
-   "due_hour_utc": "2026-12-08T19:00Z",
-   "due_half_hour_utc": "2026-12-08T19:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-08T19:00Z"
-  },
-  {
-   "company": "Lucid",
-   "title": "Intern, AI Strategy and Governance, Summer 2027",
-   "location": "Newark, CA",
-   "tier": "B-",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://lucidmotors.com/careers/search/5290803007?gh_jid=5290803007",
-   "posted_utc": "2026-12-08T18:36Z",
-   "posted_hours_ago": 0.0,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-08T18:37Z",
-   "terms": [],
-   "source": [
-    "direct:greenhouse"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-08T18:42Z",
-   "due_hour_utc": "2026-12-08T19:00Z",
-   "due_half_hour_utc": "2026-12-08T19:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-08T19:00Z"
-  },
-  {
-   "company": "Becton Dickinson",
-   "title": "Electrical Mechanical Technician Intern",
-   "location": "USA NE - Broken Bow",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-bdx-external-career-site-usa-R-562242?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-08T18:37Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-08T18:42Z",
    "due_hour_utc": "2026-12-08T19:00Z",
    "due_half_hour_utc": "2026-12-08T19:00Z",
    "fast": false,
