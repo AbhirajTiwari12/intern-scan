@@ -1,32 +1,8 @@
 {
- "run_utc": "2026-12-11T14:32:44Z",
- "elapsed_s": 304.6,
- "new_count": 1,
- "new": [
-  {
-   "company": "Halliburton",
-   "title": "Geoscience Internship (AI, Machine Learning )",
-   "location": "",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://jobs.halliburton.com/job/Abingdon-Geoscience-Internship-%28AI%2C-Machine-Learning-%29-OXF-OX14-4RW/1457910200/",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-11T14:32Z",
-   "terms": [],
-   "source": [
-    "direct:successfactors"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-11T14:42:55Z",
+ "elapsed_s": 305.6,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -40,7 +16,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 331,
+   "items": 330,
    "errors": 0
   },
   "applyguy": {
@@ -75,12 +51,12 @@
   },
   "direct:greenhouse": {
    "ok": 501,
-   "items": 40330,
+   "items": 40334,
    "errors": 18
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16915,
+   "items": 16914,
    "errors": 16
   },
   "direct:apple": {
@@ -94,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 42,
-   "items": 2513,
-   "errors": 58
+   "ok": 12,
+   "items": 891,
+   "errors": 89
   },
   "direct:google": {
    "ok": 1,
@@ -109,14 +85,14 @@
    "errors": 2
   },
   "direct:jibe": {
-   "ok": 81,
-   "items": 1704,
-   "errors": 0
+   "ok": 79,
+   "items": 1694,
+   "errors": 2
   },
   "direct:lever": {
-   "ok": 140,
-   "items": 7110,
-   "errors": 2
+   "ok": 139,
+   "items": 6867,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 79,
@@ -125,12 +101,12 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 472,
+   "items": 470,
    "errors": 0
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 2077,
+   "items": 2078,
    "errors": 4
   },
   "direct:amazon": {
@@ -140,12 +116,12 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4415,
+   "items": 4414,
    "errors": 0
   },
   "direct:avature": {
    "ok": 4,
-   "items": 76,
+   "items": 77,
    "errors": 0
   },
   "direct:oracle": {
@@ -185,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 107,
+ "errors": 141,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 973,
+ "skipped_out_of_time": 972,
  "family_seconds": {
-  "workday": 1780,
-  "oracle": 193,
-  "lever": 160,
-  "eightfold": 64,
-  "successfactors": 57,
-  "ashby": 47,
-  "greenhouse": 44,
-  "jibe": 41,
-  "icims": 34,
-  "smartrecruiters": 23,
-  "avature": 18,
-  "bamboohr": 17,
-  "rippling": 14,
-  "workable": 9,
-  "tiktok": 7,
+  "workday": 1727,
+  "lever": 178,
+  "oracle": 126,
+  "jibe": 67,
+  "ashby": 53,
+  "successfactors": 50,
+  "greenhouse": 46,
+  "icims": 43,
+  "eightfold": 25,
+  "smartrecruiters": 24,
+  "avature": 17,
+  "bamboohr": 14,
+  "rippling": 13,
+  "tiktok": 13,
+  "workable": 8,
   "google": 4,
   "ibm": 3,
-  "talentbrew": 2,
   "deshaw": 2,
-  "amazon": 2,
   "recruitee": 1,
-  "apple": 1
+  "talentbrew": 1,
+  "amazon": 1,
+  "apple": 0
  }
 }
