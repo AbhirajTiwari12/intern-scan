@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-11T01:22:28Z",
+ "generated_utc": "2026-12-11T01:32:37Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-11T01:17:24Z",
-  "elapsed_s": 304.4,
-  "new_count": 2,
-  "errors": 136,
+  "run_utc": "2026-12-11T01:27:34Z",
+  "elapsed_s": 303.2,
+  "new_count": 3,
+  "errors": 140,
   "blocked_families": [],
-  "skipped_out_of_time": 976,
-  "direct_boards_ok": 1756,
-  "direct_boards_errors": 136,
+  "skipped_out_of_time": 957,
+  "direct_boards_ok": 1771,
+  "direct_boards_errors": 140,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -57,7 +57,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 895,
+   "postings": 899,
    "err": ""
   },
   {
@@ -113,7 +113,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3467,
+   "postings": 3468,
    "err": ""
   },
   {
@@ -141,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2644,
+   "postings": 2643,
    "err": ""
   },
   {
@@ -673,7 +673,7 @@
    "company": "Zoox",
    "ats": "lever",
    "ok": true,
-   "postings": 254,
+   "postings": 253,
    "err": ""
   },
   {
@@ -739,8 +739,98 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 672,
+ "count": 675,
  "items": [
+  {
+   "company": "Re:Build Manufacturing",
+   "title": "Wire Harness Design Engineer Co-Op (Spring-Summer 2027)",
+   "location": "Rochester, NY",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://swejoblists.com/jobs/wire-harness-design-engineer-co-op-spring-summer-2027-re-build-manufacturing-52928?utm_source=github&utm_medium=readme&utm_campaign=internships",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-11T01:27Z",
+   "terms": [],
+   "source": [
+    "swejoblists"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-11T01:32Z",
+   "due_hour_utc": "2026-12-11T02:00Z",
+   "due_half_hour_utc": "2026-12-11T02:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-11T02:00Z"
+  },
+  {
+   "company": "Smartsheet",
+   "title": "Software Engineering Internship, Resource Management Team",
+   "location": "Bellevue, WA, USA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://swejoblists.com/jobs/software-engineering-internship-resource-management-team-smartsheet-52914?utm_source=github&utm_medium=readme&utm_campaign=internships",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-11T01:27Z",
+   "terms": [],
+   "source": [
+    "swejoblists"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-11T01:32Z",
+   "due_hour_utc": "2026-12-11T02:00Z",
+   "due_half_hour_utc": "2026-12-11T02:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-11T02:00Z"
+  },
+  {
+   "company": "Apex Companies",
+   "title": "Engineering Internship (Spring/Summer 2027)",
+   "location": "Boise, ID",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://swejoblists.com/jobs/engineering-internship-spring-summer-2027-apex-companies-52910?utm_source=github&utm_medium=readme&utm_campaign=internships",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-11T01:27Z",
+   "terms": [],
+   "source": [
+    "swejoblists"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-11T01:32Z",
+   "due_hour_utc": "2026-12-11T02:00Z",
+   "due_half_hour_utc": "2026-12-11T02:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-11T02:00Z"
+  },
   {
    "company": "Planet",
    "title": "Intern, Software Engineer - Enterprise AI",
