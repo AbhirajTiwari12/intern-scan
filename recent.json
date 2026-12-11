@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-11T06:58:53Z",
+ "generated_utc": "2026-12-11T07:09:04Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-11T06:53:48Z",
-  "elapsed_s": 305.3,
+  "run_utc": "2026-12-11T07:03:58Z",
+  "elapsed_s": 305.7,
   "new_count": 0,
-  "errors": 143,
+  "errors": 150,
   "blocked_families": [],
-  "skipped_out_of_time": 965,
-  "direct_boards_ok": 1760,
-  "direct_boards_errors": 143,
+  "skipped_out_of_time": 961,
+  "direct_boards_ok": 1757,
+  "direct_boards_errors": 150,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -78,7 +78,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 820,
+   "postings": 819,
    "err": ""
   },
   {
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -739,7 +739,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 568,
+ "count": 567,
  "items": [
   {
    "company": "S&P Global",
@@ -17932,36 +17932,6 @@
    "due_half_hour_utc": "2026-12-08T08:30Z",
    "fast": true,
    "send_slot_utc": "2026-12-08T08:30Z"
-  },
-  {
-   "company": "TikTok",
-   "title": "Creator & Partner Strategy Project Intern (TikTok Shop - US Operation) - 2026 Start",
-   "location": "Los Angeles, California, United States of America",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://lifeattiktok.com/search/7680483393780058421",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-08T07:03Z",
-   "terms": [],
-   "source": [
-    "direct:tiktok"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-08T07:08Z",
-   "due_hour_utc": "2026-12-08T08:00Z",
-   "due_half_hour_utc": "2026-12-08T07:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-08T07:30Z"
   }
  ],
  "backfill_count": 5,
