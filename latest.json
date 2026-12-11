@@ -1,8 +1,55 @@
 {
- "run_utc": "2026-12-11T09:06:21Z",
- "elapsed_s": 303.1,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-11T09:16:40Z",
+ "elapsed_s": 303.5,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "Amazon",
+   "title": "Application-Specific Integrated Circuit (ASIC) Engineer Intern, Project Leo",
+   "location": "Redmond, WA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/1XU?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-11T09:16Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Tektronix",
+   "title": "Internship \u2013 Power Electronics",
+   "location": "Viersen, NRW, DE",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://ralliant.eightfold.ai/careers/job/1133917387428",
+   "posted_utc": "2026-12-11T08:50Z",
+   "posted_hours_ago": 0.4,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-11T09:16Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -36,7 +83,7 @@
   },
   "vanshb03": {
    "ok": 1,
-   "items": 2241,
+   "items": 2244,
    "errors": 0
   },
   "speedyapply": {
@@ -51,12 +98,12 @@
   },
   "direct:greenhouse": {
    "ok": 501,
-   "items": 40324,
+   "items": 40323,
    "errors": 18
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16914,
+   "items": 16913,
    "errors": 16
   },
   "direct:apple": {
@@ -71,8 +118,8 @@
   },
   "direct:workday": {
    "ok": 14,
-   "items": 768,
-   "errors": 103
+   "items": 977,
+   "errors": 97
   },
   "direct:google": {
    "ok": 1,
@@ -101,7 +148,7 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 470,
+   "items": 471,
    "errors": 0
   },
   "direct:rippling": {
@@ -140,9 +187,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1134,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +208,32 @@
   }
  },
  "blocked_families": [],
- "errors": 152,
+ "errors": 145,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 956,
+ "skipped_out_of_time": 962,
  "family_seconds": {
-  "workday": 1713,
-  "lever": 167,
+  "workday": 1794,
   "oracle": 124,
-  "successfactors": 51,
-  "greenhouse": 48,
-  "icims": 35,
-  "jibe": 34,
+  "lever": 113,
+  "eightfold": 45,
   "ashby": 33,
-  "eightfold": 28,
-  "smartrecruiters": 24,
-  "avature": 15,
-  "bamboohr": 14,
-  "rippling": 11,
-  "workable": 8,
-  "tiktok": 5,
+  "greenhouse": 28,
+  "successfactors": 25,
+  "smartrecruiters": 23,
+  "icims": 20,
+  "jibe": 20,
+  "avature": 18,
+  "rippling": 12,
+  "bamboohr": 11,
+  "workable": 7,
+  "tiktok": 4,
   "google": 2,
-  "ibm": 2,
   "deshaw": 1,
-  "amazon": 1,
+  "ibm": 1,
   "recruitee": 1,
-  "apple": 1,
-  "talentbrew": 1
+  "talentbrew": 1,
+  "amazon": 1,
+  "apple": 1
  }
 }
