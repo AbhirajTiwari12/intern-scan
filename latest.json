@@ -1,22 +1,45 @@
 {
- "run_utc": "2026-12-11T08:05:08Z",
- "elapsed_s": 305.8,
- "new_count": 2,
+ "run_utc": "2026-12-11T08:15:18Z",
+ "elapsed_s": 303.2,
+ "new_count": 4,
  "new": [
   {
-   "company": "ExxonMobil",
-   "title": "KLTC Internship Program - Chemical Engineering",
+   "company": "Lucas James Talent Partners",
+   "title": "Data Science Intern",
+   "location": "Columbia, SC",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/1XP?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-11T08:15Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Entergy",
+   "title": "Student, Intern Power Generation Spring 2027",
    "location": "",
-   "tier": "G4",
+   "tier": "unrated",
    "group": "4",
    "crucial": false,
    "group_label": "Group 4 (big non-tech company)",
    "pursuing": false,
-   "url": "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-KLTC-Internship-Program-Chemical-Engineering-Fede-50088/1393242200/",
+   "url": "https://jobs.entergy.com/job/Westwego-Student%2C-Intern-Power-Generation-Spring-2027-Loui/1430305200/",
    "posted_utc": null,
    "posted_hours_ago": null,
    "posted_precision": "none",
-   "first_seen_utc": "2026-12-11T08:05Z",
+   "first_seen_utc": "2026-12-11T08:15Z",
    "terms": [],
    "source": [
     "direct:successfactors"
@@ -27,19 +50,42 @@
    "dc_area": false
   },
   {
-   "company": "Leggett & Platt",
-   "title": "Systems Engineer Intern",
+   "company": "Westinghouse Electric Company",
+   "title": "Instrumentation and control Engineering Intern",
    "location": "",
    "tier": "unrated",
    "group": "4",
    "crucial": false,
    "group_label": "Group 4 (big non-tech company)",
    "pursuing": false,
-   "url": "https://careers.leggett.com/job/Detroit-Systems-Engineer-Intern-MI/1385085600/",
+   "url": "https://careers.westinghousenuclear.com/job/L&amp;apos;Hospitalet-de-L&amp;apos;Infant-Instrumentation-and-control-Engineering-Intern-T-43890/1420030600/",
    "posted_utc": null,
    "posted_hours_ago": null,
    "posted_precision": "none",
-   "first_seen_utc": "2026-12-11T08:05Z",
+   "first_seen_utc": "2026-12-11T08:15Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Westinghouse Electric Company",
+   "title": "Chemical Engineering Intern",
+   "location": "",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://careers.westinghousenuclear.com/job/L&amp;apos;Hospitalet-de-L&amp;apos;Infant-Chemical-Engineering-Intern-T-43890/1420037800/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-11T08:15Z",
    "terms": [],
    "source": [
     "direct:successfactors"
@@ -53,7 +99,7 @@
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18030,
+   "items": 18031,
    "errors": 0
   },
   "zapply": {
@@ -83,7 +129,7 @@
   },
   "vanshb03": {
    "ok": 1,
-   "items": 2239,
+   "items": 2241,
    "errors": 0
   },
   "speedyapply": {
@@ -98,7 +144,7 @@
   },
   "direct:greenhouse": {
    "ok": 501,
-   "items": 40321,
+   "items": 40323,
    "errors": 18
   },
   "direct:ashby": {
@@ -117,9 +163,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 18,
-   "items": 1118,
-   "errors": 93
+   "ok": 14,
+   "items": 714,
+   "errors": 98
   },
   "direct:google": {
    "ok": 1,
@@ -187,9 +233,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1134,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -208,32 +254,32 @@
   }
  },
  "blocked_families": [],
- "errors": 142,
+ "errors": 146,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 962,
+ "skipped_out_of_time": 961,
  "family_seconds": {
-  "workday": 1765,
-  "oracle": 134,
-  "lever": 107,
-  "icims": 75,
-  "successfactors": 74,
-  "ashby": 70,
-  "greenhouse": 68,
-  "jibe": 53,
-  "eightfold": 42,
-  "smartrecruiters": 34,
-  "bamboohr": 24,
-  "avature": 18,
-  "workable": 14,
-  "rippling": 9,
-  "tiktok": 6,
-  "google": 4,
-  "ibm": 3,
+  "workday": 1755,
+  "oracle": 195,
+  "lever": 109,
+  "greenhouse": 71,
+  "ashby": 55,
+  "successfactors": 50,
+  "icims": 41,
+  "eightfold": 41,
+  "jibe": 40,
+  "smartrecruiters": 33,
+  "bamboohr": 22,
+  "avature": 16,
+  "workable": 12,
+  "rippling": 12,
+  "tiktok": 8,
+  "google": 3,
   "deshaw": 2,
-  "talentbrew": 2,
-  "recruitee": 1,
   "amazon": 1,
-  "apple": 0
+  "ibm": 1,
+  "recruitee": 1,
+  "talentbrew": 1,
+  "apple": 1
  }
 }
