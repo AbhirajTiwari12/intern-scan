@@ -1,27 +1,50 @@
 {
- "run_utc": "2026-12-11T15:13:43Z",
- "elapsed_s": 303.5,
- "new_count": 1,
+ "run_utc": "2026-12-11T15:23:51Z",
+ "elapsed_s": 304.2,
+ "new_count": 2,
  "new": [
   {
-   "company": "Toyota",
-   "title": "Human-Centered AI Research Intern, Human Computer Interaction",
-   "location": "Los Altos, CA",
-   "tier": "C",
-   "group": "1",
+   "company": "Clarios",
+   "title": "Engineering Intern - St Joseph, MO DC (Summer 2027)",
+   "location": "MO",
+   "tier": "unrated",
+   "group": "3",
    "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
+   "group_label": "Group 3 (smaller company)",
    "pursuing": false,
-   "url": "https://jobs.lever.co/tri/84e8a9b2-9835-4e89-ab1a-f7915341237e",
-   "posted_utc": "2026-12-11T15:10Z",
-   "posted_hours_ago": 0.0,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-11T15:13Z",
+   "url": "https://zapply.jobs/l/d/workday-clarios-clarioscareers-WD51695?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-11T15:23Z",
    "terms": [],
    "source": [
-    "direct:lever"
+    "zapply"
    ],
-   "eligibility": "ok",
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Baxter International",
+   "title": "Research and Development Co-op",
+   "location": "Batesville, Indiana",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-baxter-baxter-JR-212689?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-11T15:23Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
    "dc_area": false
@@ -40,12 +63,12 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 330,
+   "items": 331,
    "errors": 0
   },
   "applyguy": {
    "ok": 1,
-   "items": 350,
+   "items": 346,
    "errors": 0
   },
   "swejoblists": {
@@ -80,7 +103,7 @@
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16914,
+   "items": 16909,
    "errors": 16
   },
   "direct:apple": {
@@ -94,9 +117,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 14,
-   "items": 836,
-   "errors": 95
+   "ok": 22,
+   "items": 1298,
+   "errors": 91
   },
   "direct:google": {
    "ok": 1,
@@ -109,14 +132,14 @@
    "errors": 2
   },
   "direct:jibe": {
-   "ok": 81,
-   "items": 1705,
-   "errors": 0
+   "ok": 80,
+   "items": 1707,
+   "errors": 1
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 6927,
-   "errors": 3
+   "ok": 138,
+   "items": 5807,
+   "errors": 4
   },
   "direct:workable": {
    "ok": 79,
@@ -125,13 +148,13 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 471,
+   "items": 470,
    "errors": 0
   },
   "direct:rippling": {
-   "ok": 61,
-   "items": 2076,
-   "errors": 4
+   "ok": 60,
+   "items": 2070,
+   "errors": 5
   },
   "direct:amazon": {
    "ok": 1,
@@ -150,7 +173,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4343,
+   "items": 4344,
    "errors": 0
   },
   "direct:tiktok": {
@@ -185,32 +208,32 @@
   }
  },
  "blocked_families": [],
- "errors": 145,
+ "errors": 144,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 964,
+ "skipped_out_of_time": 960,
  "family_seconds": {
-  "workday": 1753,
-  "lever": 306,
-  "oracle": 132,
-  "successfactors": 78,
-  "icims": 65,
-  "ashby": 57,
-  "jibe": 50,
-  "greenhouse": 43,
-  "eightfold": 34,
-  "smartrecruiters": 28,
-  "bamboohr": 24,
-  "avature": 21,
-  "workable": 14,
-  "rippling": 8,
-  "tiktok": 3,
-  "ibm": 3,
+  "workday": 1806,
+  "lever": 417,
+  "oracle": 145,
+  "successfactors": 80,
+  "icims": 75,
+  "jibe": 73,
+  "greenhouse": 55,
+  "ashby": 52,
+  "eightfold": 44,
+  "smartrecruiters": 30,
+  "rippling": 29,
+  "avature": 22,
+  "bamboohr": 21,
+  "workable": 13,
+  "tiktok": 6,
   "google": 3,
   "deshaw": 2,
+  "ibm": 1,
+  "amazon": 1,
   "recruitee": 1,
   "talentbrew": 1,
-  "apple": 1,
-  "amazon": 1
+  "apple": 0
  }
 }
