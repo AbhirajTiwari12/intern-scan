@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-11T22:16:57Z",
+ "generated_utc": "2026-12-11T22:27:10Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-11T22:11:53Z",
-  "elapsed_s": 304.3,
+  "run_utc": "2026-12-11T22:22:05Z",
+  "elapsed_s": 305.5,
   "new_count": 0,
-  "errors": 146,
+  "errors": 137,
   "blocked_families": [],
-  "skipped_out_of_time": 967,
-  "direct_boards_ok": 1755,
-  "direct_boards_errors": 146,
+  "skipped_out_of_time": 968,
+  "direct_boards_ok": 1763,
+  "direct_boards_errors": 137,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -57,7 +57,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 904,
+   "postings": 905,
    "err": ""
   },
   {
@@ -78,7 +78,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 803,
+   "postings": 802,
    "err": ""
   },
   {
@@ -113,7 +113,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3470,
+   "postings": 3471,
    "err": ""
   },
   {
@@ -141,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2641,
+   "postings": 2642,
    "err": ""
   },
   {
@@ -162,7 +162,7 @@
    "company": "Cognition",
    "ats": "ashby",
    "ok": true,
-   "postings": 136,
+   "postings": 139,
    "err": ""
   },
   {
@@ -281,7 +281,7 @@
    "company": "1X",
    "ats": "ashby",
    "ok": true,
-   "postings": 130,
+   "postings": 131,
    "err": ""
   },
   {
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -372,7 +372,7 @@
    "company": "Commonwealth Fusion",
    "ats": "lever",
    "ok": true,
-   "postings": 139,
+   "postings": 138,
    "err": ""
   },
   {
@@ -739,7 +739,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 544,
+ "count": 542,
  "items": [
   {
    "company": "Hologic",
@@ -17185,66 +17185,6 @@
    "published_utc": "2026-12-08T22:47Z",
    "due_hour_utc": "2026-12-08T23:00Z",
    "due_half_hour_utc": "2026-12-08T23:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-08T23:00Z"
-  },
-  {
-   "company": "Veolia Environnement SA",
-   "title": "Process Engineering Intern",
-   "location": "Minnetonka, MN",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/sr-VeoliaEnvironnementSA-744000166072299?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-08T22:21Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-08T22:27Z",
-   "due_hour_utc": "2026-12-08T23:00Z",
-   "due_half_hour_utc": "2026-12-08T22:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-08T23:00Z"
-  },
-  {
-   "company": "Arconic",
-   "title": "Industrial Engineer- Former Intern",
-   "location": "Davenport, IA, United States",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://hdnn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/114436",
-   "posted_utc": "2026-12-08T12:00Z",
-   "posted_hours_ago": 10.4,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-08T22:21Z",
-   "terms": [],
-   "source": [
-    "direct:oracle"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-08T22:27Z",
-   "due_hour_utc": "2026-12-08T23:00Z",
-   "due_half_hour_utc": "2026-12-08T22:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-08T23:00Z"
   }
