@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-11T02:43:58Z",
+ "generated_utc": "2026-12-11T02:54:10Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-11T02:38:55Z",
-  "elapsed_s": 303.2,
-  "new_count": 1,
-  "errors": 106,
+  "run_utc": "2026-12-11T02:49:06Z",
+  "elapsed_s": 303.3,
+  "new_count": 2,
+  "errors": 135,
   "blocked_families": [],
-  "skipped_out_of_time": 985,
-  "direct_boards_ok": 1777,
-  "direct_boards_errors": 106,
+  "skipped_out_of_time": 967,
+  "direct_boards_ok": 1766,
+  "direct_boards_errors": 135,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -29,7 +29,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 706,
+   "postings": 705,
    "err": ""
   },
   {
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -739,8 +739,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 684,
+ "count": 686,
  "items": [
+  {
+   "company": "TikTok",
+   "title": "Machine Learning Engineer - Project Intern (Global Monetization Product and Technology) - 2027 Start",
+   "location": "San Jose, California, United States of America",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://lifeattiktok.com/search/7716921021072296245",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-11T02:49Z",
+   "terms": [],
+   "source": [
+    "direct:tiktok"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-11T02:54Z",
+   "due_hour_utc": "2026-12-11T03:00Z",
+   "due_half_hour_utc": "2026-12-11T03:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-11T03:00Z"
+  },
+  {
+   "company": "Amazon.com Services LLC",
+   "title": "Application-Specific Integrated Circut (ASIC) Engineer Intern - Summer 2027, Project Leo",
+   "location": "Redmond, WA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/amazon-8065efcb-6be2-427a-bfef-b8e57a07a0b0?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-11T02:49Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-11T02:54Z",
+   "due_hour_utc": "2026-12-11T03:00Z",
+   "due_half_hour_utc": "2026-12-11T03:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-11T03:00Z"
+  },
   {
    "company": "Adobe",
    "title": "2027 Intern - Design Engineer",
