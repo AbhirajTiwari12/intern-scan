@@ -1,78 +1,8 @@
 {
- "run_utc": "2026-12-11T13:52:00Z",
- "elapsed_s": 305.8,
- "new_count": 3,
- "new": [
-  {
-   "company": "SAIC",
-   "title": "Aerospace Engineering Intern",
-   "location": "El Segundo, CA, United States",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619791",
-   "posted_utc": "2026-12-11T12:00Z",
-   "posted_hours_ago": 1.9,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-11T13:52Z",
-   "terms": [],
-   "source": [
-    "direct:oracle"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": true,
-   "dc_area": false
-  },
-  {
-   "company": "Continental",
-   "title": "PLT eXplore Manufacturing Graduate Trainee",
-   "location": "Mount Vernon, IL, us",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://jobs.smartrecruiters.com/Continental/744000166659869",
-   "posted_utc": "2026-12-11T13:49Z",
-   "posted_hours_ago": 0.0,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-11T13:52Z",
-   "terms": [],
-   "source": [
-    "direct:smartrecruiters"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "Allianz",
-   "title": "Digital Platforms Intern",
-   "location": "Richmond, VA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/1Ya?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-11T13:52Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": true
-  }
- ],
+ "run_utc": "2026-12-11T14:02:11Z",
+ "elapsed_s": 304.3,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -121,12 +51,12 @@
   },
   "direct:greenhouse": {
    "ok": 501,
-   "items": 40320,
+   "items": 40324,
    "errors": 18
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16913,
+   "items": 16912,
    "errors": 16
   },
   "direct:apple": {
@@ -140,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 13,
-   "items": 768,
-   "errors": 96
+   "ok": 10,
+   "items": 643,
+   "errors": 97
   },
   "direct:google": {
    "ok": 1,
@@ -160,9 +90,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 140,
-   "items": 7112,
-   "errors": 2
+   "ok": 139,
+   "items": 7102,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 79,
@@ -186,7 +116,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4415,
+   "items": 4413,
    "errors": 0
   },
   "direct:avature": {
@@ -210,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1133,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -221,42 +151,42 @@
   },
   "direct:bamboohr": {
    "ok": 47,
-   "items": 820,
+   "items": 819,
    "errors": 0
   },
   "direct:recruitee": {
    "ok": 1,
-   "items": 189,
+   "items": 192,
    "errors": 0
   }
  },
  "blocked_families": [],
- "errors": 146,
+ "errors": 147,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 964,
+ "skipped_out_of_time": 966,
  "family_seconds": {
-  "workday": 1716,
-  "lever": 244,
-  "oracle": 147,
-  "greenhouse": 91,
-  "ashby": 78,
-  "successfactors": 69,
-  "icims": 57,
+  "workday": 1714,
+  "greenhouse": 443,
+  "lever": 246,
+  "oracle": 159,
+  "icims": 65,
+  "successfactors": 55,
   "eightfold": 51,
-  "jibe": 48,
-  "smartrecruiters": 31,
-  "bamboohr": 26,
+  "ashby": 42,
+  "jibe": 40,
+  "smartrecruiters": 30,
+  "bamboohr": 22,
   "avature": 18,
-  "workable": 15,
-  "rippling": 14,
-  "tiktok": 5,
-  "google": 4,
-  "amazon": 2,
-  "deshaw": 2,
-  "ibm": 2,
-  "recruitee": 1,
+  "workable": 14,
+  "rippling": 13,
+  "tiktok": 6,
+  "ibm": 3,
+  "google": 2,
+  "recruitee": 2,
+  "deshaw": 1,
   "talentbrew": 1,
+  "amazon": 1,
   "apple": 1
  }
 }
