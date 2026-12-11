@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-11T18:22:21Z",
+ "generated_utc": "2026-12-11T18:32:33Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-11T18:17:16Z",
-  "elapsed_s": 304.7,
-  "new_count": 1,
-  "errors": 147,
+  "run_utc": "2026-12-11T18:27:28Z",
+  "elapsed_s": 304.3,
+  "new_count": 0,
+  "errors": 137,
   "blocked_families": [],
-  "skipped_out_of_time": 954,
-  "direct_boards_ok": 1767,
-  "direct_boards_errors": 147,
+  "skipped_out_of_time": 967,
+  "direct_boards_ok": 1764,
+  "direct_boards_errors": 137,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -56,7 +56,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 902,
+   "postings": 903,
    "err": ""
   },
   {
@@ -91,7 +91,7 @@
    "company": "Jump Trading",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 74,
+   "postings": 73,
    "err": ""
   },
   {
@@ -217,7 +217,7 @@
    "company": "Jump",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 74,
+   "postings": 73,
    "err": ""
   },
   {
@@ -294,7 +294,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 174,
+   "postings": 175,
    "err": ""
   },
   {
@@ -323,7 +323,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -623,7 +623,7 @@
    "company": "Together AI",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 83,
+   "postings": 84,
    "err": ""
   },
   {
@@ -693,7 +693,7 @@
    "company": "Qualcomm",
    "ats": "eightfold",
    "ok": true,
-   "postings": 64,
+   "postings": 63,
    "err": ""
   },
   {
