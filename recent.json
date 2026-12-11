@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-11T19:44:08Z",
+ "generated_utc": "2026-12-11T19:54:21Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-11T19:39:04Z",
+  "run_utc": "2026-12-11T19:49:17Z",
   "elapsed_s": 303.5,
   "new_count": 2,
-  "errors": 150,
+  "errors": 212,
   "blocked_families": [],
-  "skipped_out_of_time": 958,
-  "direct_boards_ok": 1760,
-  "direct_boards_errors": 150,
+  "skipped_out_of_time": 973,
+  "direct_boards_ok": 1683,
+  "direct_boards_errors": 212,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -20,6 +20,7 @@
    "GM",
    "Google DeepMind",
    "Groq",
+   "Hugging Face",
    "NVIDIA",
    "xAI"
   ]
@@ -120,7 +121,7 @@
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 729,
+   "postings": 730,
    "err": ""
   },
   {
@@ -141,7 +142,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2641,
+   "postings": 2640,
    "err": ""
   },
   {
@@ -351,7 +352,7 @@
    "company": "Brex",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 285,
+   "postings": 286,
    "err": ""
   },
   {
@@ -448,9 +449,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": true,
+   "ok": false,
    "postings": 2,
-   "err": ""
+   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Intrinsic",
@@ -596,7 +597,7 @@
    "company": "Sierra",
    "ats": "ashby",
    "ok": true,
-   "postings": 198,
+   "postings": 199,
    "err": ""
   },
   {
@@ -694,7 +695,7 @@
    "company": "Qualcomm",
    "ats": "eightfold",
    "ok": true,
-   "postings": 63,
+   "postings": 64,
    "err": ""
   },
   {
@@ -739,8 +740,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 550,
+ "count": 548,
  "items": [
+  {
+   "company": "Clarios",
+   "title": "Manufacturing Engineering Intern - Tampa, FL (Summer 2027)",
+   "location": "FL",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-clarios-clarioscareers-WD51689?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-11T19:49Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-11T19:54Z",
+   "due_hour_utc": "2026-12-11T20:00Z",
+   "due_half_hour_utc": "2026-12-11T20:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-11T20:00Z"
+  },
+  {
+   "company": "The Clearing House",
+   "title": "Infrastructure Intern, Windows & Unix Security Vulnerability Management",
+   "location": "Winston-Salem, NC",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/1Yl?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-11T19:49Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-11T19:54Z",
+   "due_hour_utc": "2026-12-11T20:00Z",
+   "due_half_hour_utc": "2026-12-11T20:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-11T20:00Z"
+  },
   {
    "company": "T-Mobile",
    "title": "Summer 2027 Network Build Standards & Vendor Management Internship",
@@ -17309,126 +17370,6 @@
    "due_half_hour_utc": "2026-12-08T20:30Z",
    "fast": true,
    "send_slot_utc": "2026-12-08T20:30Z"
-  },
-  {
-   "company": "Clarios",
-   "title": "Engineering Intern - Geneva, IL (Summer 2027)",
-   "location": "IL",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-clarios-clarioscareers-WD51483?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-08T19:48Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-08T19:54Z",
-   "due_hour_utc": "2026-12-08T20:00Z",
-   "due_half_hour_utc": "2026-12-08T20:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-08T20:00Z"
-  },
-  {
-   "company": "Samsung Research America Internship",
-   "title": "2027 Summer Intern, Computational Designer, 3D Specialist",
-   "location": "201 Spear Street, San...",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/greenhouse-samsungresearchamericainternship-8963051002?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-08T19:48Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-08T19:54Z",
-   "due_hour_utc": "2026-12-08T20:00Z",
-   "due_half_hour_utc": "2026-12-08T20:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-08T20:00Z"
-  },
-  {
-   "company": "Samsung Research America Internship",
-   "title": "2027 Summer Intern, Computational Designer",
-   "location": "201 Spear Street, San...",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/greenhouse-samsungresearchamericainternship-8975329002?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-08T19:48Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-08T19:54Z",
-   "due_hour_utc": "2026-12-08T20:00Z",
-   "due_half_hour_utc": "2026-12-08T20:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-08T20:00Z"
-  },
-  {
-   "company": "Smartsheet Job Ads",
-   "title": "Software Engineering Intern, Knowledge Graph",
-   "location": "Bellevue, WA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/1V5?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-08T19:48Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-08T19:54Z",
-   "due_hour_utc": "2026-12-08T20:00Z",
-   "due_half_hour_utc": "2026-12-08T20:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-08T20:00Z"
   }
  ],
  "backfill_count": 5,
