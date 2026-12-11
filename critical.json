@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-11T16:50:23Z",
+ "generated_utc": "2026-12-11T17:00:35Z",
  "window_hours": 72,
  "rule": "Alert every row whose published_utc is after the last alert you sent (or, with no memory, in the 60 minutes before this run). published_utc is set once per posting, so a row never changes or comes back.",
- "count": 160,
+ "count": 158,
  "items": [
   {
    "company": "GE",
@@ -4770,66 +4770,6 @@
    "due_half_hour_utc": "2026-12-08T17:30Z",
    "fast": true,
    "send_slot_utc": "2026-12-08T17:30Z"
-  },
-  {
-   "company": "ASML",
-   "title": "Internship- Business Process",
-   "location": "San Jose, CA, USA",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": true,
-   "url": "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00358905?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-08T16:55Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-08T17:00Z",
-   "due_hour_utc": "2026-12-08T17:00Z",
-   "due_half_hour_utc": "2026-12-08T17:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-08T17:00Z"
-  },
-  {
-   "company": "Texas Instruments",
-   "title": "Product/Test Eng Intern",
-   "location": "Santa Clara, CA, United States",
-   "tier": "B-",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25013575",
-   "posted_utc": "2026-12-08T12:00Z",
-   "posted_hours_ago": 4.9,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-08T16:55Z",
-   "terms": [],
-   "source": [
-    "direct:oracle"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-08T17:00Z",
-   "due_hour_utc": "2026-12-08T17:00Z",
-   "due_half_hour_utc": "2026-12-08T17:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-08T17:00Z"
   }
  ]
 }
