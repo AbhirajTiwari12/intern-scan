@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-11T23:18:10Z",
+ "generated_utc": "2026-12-11T23:28:27Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-11T23:13:04Z",
-  "elapsed_s": 305.7,
+  "run_utc": "2026-12-11T23:23:24Z",
+  "elapsed_s": 303.5,
   "new_count": 1,
-  "errors": 142,
+  "errors": 145,
   "blocked_families": [],
-  "skipped_out_of_time": 963,
-  "direct_boards_ok": 1763,
-  "direct_boards_errors": 142,
+  "skipped_out_of_time": 964,
+  "direct_boards_ok": 1759,
+  "direct_boards_errors": 145,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -78,7 +78,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 802,
+   "postings": 801,
    "err": ""
   },
   {
@@ -141,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2643,
+   "postings": 2642,
    "err": ""
   },
   {
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -575,7 +575,7 @@
    "company": "Roblox",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 258,
+   "postings": 259,
    "err": ""
   },
   {
@@ -739,8 +739,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 534,
+ "count": 533,
  "items": [
+  {
+   "company": "Dell",
+   "title": "ISG Product Management Graduate Internship",
+   "location": "Round Rock, TX, United States",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/297775",
+   "posted_utc": "2026-12-11T12:00Z",
+   "posted_hours_ago": 11.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-11T23:23Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-11T23:28Z",
+   "due_hour_utc": "2026-12-12T00:00Z",
+   "due_half_hour_utc": "2026-12-11T23:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-11T23:30Z"
+  },
   {
    "company": "Microsoft",
    "title": "Research Intern - OneDrive and SharePoint",
@@ -16884,66 +16914,6 @@
    "due_half_hour_utc": "2026-12-09T00:00Z",
    "fast": false,
    "send_slot_utc": "2026-12-09T00:00Z"
-  },
-  {
-   "company": "TikTok",
-   "title": "Platform & Automation Project Intern (AI Data Service and Operations) - 2027 Start - Project Intern (TikTok AI Data Service and Operations) - 2027 Start",
-   "location": "San Jose, California, United States of America",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://lifeattiktok.com/search/7716609901754370357",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-08T23:23Z",
-   "terms": [],
-   "source": [
-    "direct:tiktok"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-08T23:28Z",
-   "due_hour_utc": "2026-12-09T00:00Z",
-   "due_half_hour_utc": "2026-12-08T23:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-08T23:30Z"
-  },
-  {
-   "company": "RTX",
-   "title": "Tool Design Engineering Intern (Summer 2027)",
-   "location": "CT-WINDSOR LOCKS-B1",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01893061?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-08T23:23Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": true,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-08T23:28Z",
-   "due_hour_utc": "2026-12-09T00:00Z",
-   "due_half_hour_utc": "2026-12-08T23:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-08T23:30Z"
   }
  ],
  "backfill_count": 5,
