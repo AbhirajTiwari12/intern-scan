@@ -1,8 +1,103 @@
 {
- "run_utc": "2026-12-11T21:21:00Z",
- "elapsed_s": 304.7,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-11T21:31:12Z",
+ "elapsed_s": 304.3,
+ "new_count": 4,
+ "new": [
+  {
+   "company": "Amazon",
+   "title": "Creative Assistant Intern, Prime Video & Amazon MGM Studios \u2013 Summer 2027",
+   "location": "Culver City, California, USA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://www.amazon.jobs/en/jobs/10627301/creative-assistant-intern-prime-video-amazon-mgm-studios-summer-2027",
+   "posted_utc": "2026-12-11T12:00Z",
+   "posted_hours_ago": 9.5,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-11T21:31Z",
+   "terms": [],
+   "source": [
+    "direct:amazon"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Insulet",
+   "title": "Co-op, Supplier Quality Engineering",
+   "location": "Acton, Massachusetts",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-insulet-insuletcareers-REQ-2026-19298?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-11T21:31Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Genentech",
+   "title": "2027 Summer Intern - Generative AI & Scientific Reasoning AI for Biology Translation (AIBT)",
+   "location": "South San Francisco",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-131185?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-11T21:31Z",
+   "terms": [],
+   "source": [
+    "zapply",
+    "zapply-ml"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Moderna",
+   "title": "2027 Co-Op, Technical Development",
+   "location": "Norwood, Massachusetts,...",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-modernatx-m-tx-R20391?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-11T21:31Z",
+   "terms": [],
+   "source": [
+    "zapply",
+    "zapply-ml"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -21,7 +116,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 350,
+   "items": 353,
    "errors": 0
   },
   "swejoblists": {
@@ -51,7 +146,7 @@
   },
   "direct:greenhouse": {
    "ok": 501,
-   "items": 40316,
+   "items": 40306,
    "errors": 18
   },
   "direct:ashby": {
@@ -71,8 +166,8 @@
   },
   "direct:workday": {
    "ok": 19,
-   "items": 1362,
-   "errors": 81
+   "items": 1094,
+   "errors": 91
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +185,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 140,
-   "items": 7124,
-   "errors": 2
+   "ok": 139,
+   "items": 7063,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 79,
@@ -106,7 +201,7 @@
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 2079,
+   "items": 2080,
    "errors": 4
   },
   "direct:amazon": {
@@ -121,7 +216,7 @@
   },
   "direct:avature": {
    "ok": 4,
-   "items": 77,
+   "items": 78,
    "errors": 0
   },
   "direct:oracle": {
@@ -136,12 +231,12 @@
   },
   "direct:talentbrew": {
    "ok": 1,
-   "items": 45,
+   "items": 31,
    "errors": 0
   },
   "direct:successfactors": {
    "ok": 58,
-   "items": 1132,
+   "items": 1133,
    "errors": 2
   },
   "direct:ibm": {
@@ -151,7 +246,7 @@
   },
   "direct:bamboohr": {
    "ok": 47,
-   "items": 816,
+   "items": 817,
    "errors": 0
   },
   "direct:recruitee": {
@@ -161,32 +256,32 @@
   }
  },
  "blocked_families": [],
- "errors": 130,
+ "errors": 141,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 973,
+ "skipped_out_of_time": 963,
  "family_seconds": {
-  "workday": 1715,
-  "oracle": 137,
-  "lever": 116,
-  "greenhouse": 69,
-  "successfactors": 59,
-  "ashby": 58,
-  "icims": 44,
-  "jibe": 41,
-  "eightfold": 37,
-  "smartrecruiters": 27,
-  "bamboohr": 19,
-  "avature": 16,
-  "rippling": 13,
-  "workable": 13,
-  "tiktok": 4,
+  "workday": 1721,
+  "lever": 273,
+  "oracle": 151,
+  "icims": 84,
+  "successfactors": 72,
+  "greenhouse": 59,
+  "jibe": 55,
+  "ashby": 46,
+  "eightfold": 33,
+  "smartrecruiters": 28,
+  "bamboohr": 21,
+  "avature": 19,
+  "workable": 14,
+  "rippling": 8,
+  "tiktok": 7,
   "google": 3,
-  "ibm": 3,
   "talentbrew": 2,
   "deshaw": 2,
-  "amazon": 1,
+  "ibm": 2,
   "recruitee": 1,
-  "apple": 1
+  "amazon": 1,
+  "apple": 0
  }
 }
