@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-11T10:43:16Z",
+ "generated_utc": "2026-12-11T10:53:28Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-11T10:38:12Z",
-  "elapsed_s": 304.2,
-  "new_count": 1,
-  "errors": 147,
+  "run_utc": "2026-12-11T10:48:22Z",
+  "elapsed_s": 305.7,
+  "new_count": 0,
+  "errors": 138,
   "blocked_families": [],
-  "skipped_out_of_time": 957,
-  "direct_boards_ok": 1764,
-  "direct_boards_errors": 147,
+  "skipped_out_of_time": 971,
+  "direct_boards_ok": 1759,
+  "direct_boards_errors": 138,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -295,7 +295,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 179,
+   "postings": 176,
    "err": ""
   },
   {
