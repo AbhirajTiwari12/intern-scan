@@ -1,8 +1,55 @@
 {
- "run_utc": "2026-12-11T07:54:55Z",
- "elapsed_s": 304.3,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-11T08:05:08Z",
+ "elapsed_s": 305.8,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "ExxonMobil",
+   "title": "KLTC Internship Program - Chemical Engineering",
+   "location": "",
+   "tier": "G4",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://jobs.exxonmobil.com/ExxonMobil/job/Kuala-Lumpur-KLTC-Internship-Program-Chemical-Engineering-Fede-50088/1393242200/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-11T08:05Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Leggett & Platt",
+   "title": "Systems Engineer Intern",
+   "location": "",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://careers.leggett.com/job/Detroit-Systems-Engineer-Intern-MI/1385085600/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-11T08:05Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -16,7 +63,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 331,
+   "items": 330,
    "errors": 0
   },
   "applyguy": {
@@ -56,7 +103,7 @@
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16915,
+   "items": 16913,
    "errors": 16
   },
   "direct:apple": {
@@ -70,9 +117,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 16,
-   "items": 1020,
-   "errors": 90
+   "ok": 18,
+   "items": 1118,
+   "errors": 93
   },
   "direct:google": {
    "ok": 1,
@@ -101,7 +148,7 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 471,
+   "items": 470,
    "errors": 0
   },
   "direct:rippling": {
@@ -140,9 +187,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1134,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +208,32 @@
   }
  },
  "blocked_families": [],
- "errors": 138,
+ "errors": 142,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 967,
+ "skipped_out_of_time": 962,
  "family_seconds": {
-  "workday": 1744,
-  "oracle": 138,
-  "icims": 74,
-  "lever": 74,
-  "successfactors": 73,
-  "jibe": 55,
-  "ashby": 54,
-  "greenhouse": 53,
-  "smartrecruiters": 28,
-  "bamboohr": 23,
-  "eightfold": 19,
-  "avature": 19,
-  "workable": 13,
-  "rippling": 8,
-  "tiktok": 5,
-  "google": 3,
+  "workday": 1765,
+  "oracle": 134,
+  "lever": 107,
+  "icims": 75,
+  "successfactors": 74,
+  "ashby": 70,
+  "greenhouse": 68,
+  "jibe": 53,
+  "eightfold": 42,
+  "smartrecruiters": 34,
+  "bamboohr": 24,
+  "avature": 18,
+  "workable": 14,
+  "rippling": 9,
+  "tiktok": 6,
+  "google": 4,
+  "ibm": 3,
   "deshaw": 2,
-  "ibm": 2,
-  "amazon": 1,
+  "talentbrew": 2,
   "recruitee": 1,
-  "talentbrew": 1,
+  "amazon": 1,
   "apple": 0
  }
 }
