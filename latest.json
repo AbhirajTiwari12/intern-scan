@@ -1,12 +1,38 @@
 {
- "run_utc": "2026-12-11T02:59:19Z",
- "elapsed_s": 304.3,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-11T03:09:34Z",
+ "elapsed_s": 303.5,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "BioMarin",
+   "title": "Data Management Science Intern",
+   "location": "Remote in USA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.jobvite.com/biomarin/job/oFHcBfwT?nl=1&nl=1&fr=false",
+   "posted_utc": "2026-12-11T02:52Z",
+   "posted_hours_ago": 0.3,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-11T03:09Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18030,
+   "items": 18034,
    "errors": 0
   },
   "zapply": {
@@ -51,7 +77,7 @@
   },
   "direct:greenhouse": {
    "ok": 501,
-   "items": 40333,
+   "items": 40329,
    "errors": 18
   },
   "direct:ashby": {
@@ -70,9 +96,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 17,
-   "items": 742,
-   "errors": 84
+   "ok": 16,
+   "items": 897,
+   "errors": 80
   },
   "direct:google": {
    "ok": 1,
@@ -91,7 +117,7 @@
   },
   "direct:lever": {
    "ok": 140,
-   "items": 7121,
+   "items": 7122,
    "errors": 2
   },
   "direct:workable": {
@@ -100,9 +126,9 @@
    "errors": 5
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 472,
-   "errors": 0
+   "ok": 9,
+   "items": 416,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 61,
@@ -121,7 +147,7 @@
   },
   "direct:avature": {
    "ok": 4,
-   "items": 74,
+   "items": 75,
    "errors": 0
   },
   "direct:oracle": {
@@ -161,32 +187,32 @@
   }
  },
  "blocked_families": [],
- "errors": 133,
+ "errors": 130,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 972,
+ "skipped_out_of_time": 977,
  "family_seconds": {
-  "workday": 1683,
-  "oracle": 144,
-  "lever": 108,
-  "icims": 72,
-  "ashby": 68,
-  "successfactors": 61,
-  "greenhouse": 57,
-  "jibe": 49,
-  "smartrecruiters": 28,
-  "bamboohr": 24,
-  "eightfold": 18,
-  "avature": 18,
-  "workable": 14,
-  "rippling": 13,
-  "tiktok": 6,
-  "google": 3,
-  "amazon": 2,
+  "workday": 1718,
+  "lever": 175,
+  "oracle": 125,
+  "eightfold": 52,
+  "successfactors": 42,
+  "ashby": 33,
+  "greenhouse": 29,
+  "smartrecruiters": 21,
+  "icims": 20,
+  "avature": 19,
+  "jibe": 18,
+  "rippling": 12,
+  "bamboohr": 11,
+  "workable": 7,
+  "tiktok": 5,
+  "google": 2,
+  "ibm": 2,
   "deshaw": 2,
-  "talentbrew": 2,
-  "ibm": 1,
+  "amazon": 1,
   "recruitee": 1,
-  "apple": 1
+  "talentbrew": 1,
+  "apple": 0
  }
 }
