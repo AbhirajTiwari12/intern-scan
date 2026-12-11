@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-11T01:42:55Z",
+ "generated_utc": "2026-12-11T01:53:08Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-11T01:37:49Z",
-  "elapsed_s": 305.7,
-  "new_count": 1,
-  "errors": 142,
+  "run_utc": "2026-12-11T01:48:05Z",
+  "elapsed_s": 303.5,
+  "new_count": 2,
+  "errors": 231,
   "blocked_families": [],
   "skipped_out_of_time": 960,
-  "direct_boards_ok": 1766,
-  "direct_boards_errors": 142,
+  "direct_boards_ok": 1677,
+  "direct_boards_errors": 231,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -20,6 +20,7 @@
    "GM",
    "Google DeepMind",
    "Groq",
+   "Hugging Face",
    "NVIDIA",
    "xAI"
   ]
@@ -141,7 +142,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2642,
+   "postings": 2643,
    "err": ""
   },
   {
@@ -448,9 +449,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": true,
+   "ok": false,
    "postings": 2,
-   "err": ""
+   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Intrinsic",
@@ -739,8 +740,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 676,
+ "count": 678,
  "items": [
+  {
+   "company": "HPE",
+   "title": "Automation Engineering Intern",
+   "location": "Chippewa Falls, Wisconsin,...",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-hpe-jobsathpe-1213075?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-11T01:48Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-11T01:53Z",
+   "due_hour_utc": "2026-12-11T02:00Z",
+   "due_half_hour_utc": "2026-12-11T02:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-11T02:00Z"
+  },
+  {
+   "company": "GE",
+   "title": "GE Vernova GridOS Software Test Engineer - Intern - Summer 2027",
+   "location": "Atlanta",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-gevernova-vernova-externalsite-R5049907?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-11T01:48Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-11T01:53Z",
+   "due_hour_utc": "2026-12-11T02:00Z",
+   "due_half_hour_utc": "2026-12-11T02:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-11T02:00Z"
+  },
   {
    "company": "NVIDIA",
    "title": "Research Intern, AI Agent Evaluation and Generation - Summer 2027",
