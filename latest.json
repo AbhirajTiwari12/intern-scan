@@ -1,101 +1,8 @@
 {
- "run_utc": "2026-12-11T19:59:25Z",
- "elapsed_s": 304.3,
- "new_count": 4,
- "new": [
-  {
-   "company": "ASML",
-   "title": "Internship - EUV End to End Industrialization",
-   "location": "Hillsboro, OR, USA",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": true,
-   "url": "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00360929?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-11T19:59Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "Micron",
-   "title": "Intern - DRAM Test Structure Design and Layout Engineering",
-   "location": "Boise, Idaho, United States of...",
-   "tier": "C+",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/eightfold-micron-44332522?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-11T19:59Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "Eulerity",
-   "title": "Web Development Engineer Intern",
-   "location": "New York, New York",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://job-boards.greenhouse.io/eulerity/jobs/4735861006",
-   "posted_utc": "2026-12-11T19:51Z",
-   "posted_hours_ago": 0.1,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-11T19:59Z",
-   "terms": [],
-   "source": [
-    "direct:greenhouse"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "UL Solutions",
-   "title": "Laboratory Technician Apprentice - Process Automation",
-   "location": "Northbrook, IL, United States",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/11075",
-   "posted_utc": "2026-12-11T12:00Z",
-   "posted_hours_ago": 8.0,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-11T19:59Z",
-   "terms": [],
-   "source": [
-    "direct:oracle"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-11T20:09:35Z",
+ "elapsed_s": 305.8,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -144,7 +51,7 @@
   },
   "direct:greenhouse": {
    "ok": 501,
-   "items": 40297,
+   "items": 40299,
    "errors": 18
   },
   "direct:ashby": {
@@ -163,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 11,
-   "items": 640,
-   "errors": 98
+   "ok": 17,
+   "items": 914,
+   "errors": 89
   },
   "direct:google": {
    "ok": 1,
@@ -183,9 +90,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 140,
-   "items": 7129,
-   "errors": 2
+   "ok": 138,
+   "items": 6868,
+   "errors": 4
   },
   "direct:workable": {
    "ok": 79,
@@ -194,7 +101,7 @@
   },
   "direct:eightfold": {
    "ok": 9,
-   "items": 418,
+   "items": 419,
    "errors": 1
   },
   "direct:rippling": {
@@ -224,7 +131,7 @@
   },
   "direct:tiktok": {
    "ok": 1,
-   "items": 309,
+   "items": 308,
    "errors": 0
   },
   "direct:talentbrew": {
@@ -233,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1132,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -254,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 147,
+ "errors": 141,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 964,
+ "skipped_out_of_time": 967,
  "family_seconds": {
-  "workday": 1712,
-  "oracle": 141,
-  "lever": 83,
-  "icims": 74,
-  "ashby": 61,
-  "successfactors": 58,
-  "greenhouse": 56,
-  "jibe": 54,
-  "eightfold": 31,
-  "smartrecruiters": 27,
-  "bamboohr": 24,
-  "avature": 18,
-  "workable": 14,
-  "rippling": 8,
-  "tiktok": 7,
-  "google": 3,
-  "ibm": 2,
+  "workday": 1804,
+  "lever": 371,
+  "oracle": 130,
+  "ashby": 55,
+  "successfactors": 47,
+  "greenhouse": 43,
+  "eightfold": 39,
+  "icims": 33,
+  "jibe": 26,
+  "smartrecruiters": 22,
+  "avature": 16,
+  "bamboohr": 14,
+  "rippling": 13,
+  "workable": 8,
+  "tiktok": 6,
+  "google": 4,
   "deshaw": 2,
   "talentbrew": 1,
-  "recruitee": 1,
   "amazon": 1,
-  "apple": 0
+  "recruitee": 1,
+  "ibm": 1,
+  "apple": 1
  }
 }
