@@ -1,12 +1,60 @@
 {
- "run_utc": "2026-12-11T00:26:34Z",
- "elapsed_s": 303.5,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-11T00:36:40Z",
+ "elapsed_s": 304.7,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "Proofpoint",
+   "title": "AI Intern \u2014 Education",
+   "location": "Draper, UT",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-proofpoint-proofpointcareers-R15115?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-11T00:36Z",
+   "terms": [],
+   "source": [
+    "zapply",
+    "zapply-ml"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Hologic",
+   "title": "Co-Op, New Product Development Engineer",
+   "location": "Marlborough, MA, United States",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12916",
+   "posted_utc": "2026-12-11T12:00Z",
+   "posted_hours_ago": -11.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-11T00:36Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 17996,
+   "items": 18024,
    "errors": 0
   },
   "zapply": {
@@ -21,7 +69,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 356,
+   "items": 352,
    "errors": 0
   },
   "swejoblists": {
@@ -71,8 +119,8 @@
   },
   "direct:workday": {
    "ok": 13,
-   "items": 683,
-   "errors": 99
+   "items": 762,
+   "errors": 102
   },
   "direct:google": {
    "ok": 1,
@@ -91,7 +139,7 @@
   },
   "direct:lever": {
    "ok": 140,
-   "items": 7121,
+   "items": 7120,
    "errors": 2
   },
   "direct:workable": {
@@ -106,7 +154,7 @@
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 2076,
+   "items": 2079,
    "errors": 4
   },
   "direct:amazon": {
@@ -125,9 +173,9 @@
    "errors": 0
   },
   "direct:oracle": {
-   "ok": 102,
-   "items": 4286,
-   "errors": 1
+   "ok": 103,
+   "items": 4336,
+   "errors": 0
   },
   "direct:tiktok": {
    "ok": 1,
@@ -161,32 +209,32 @@
   }
  },
  "blocked_families": [],
- "errors": 149,
+ "errors": 151,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 961,
+ "skipped_out_of_time": 958,
  "family_seconds": {
-  "workday": 1697,
-  "jibe": 149,
-  "lever": 145,
-  "oracle": 135,
-  "successfactors": 44,
-  "ashby": 32,
-  "eightfold": 32,
-  "greenhouse": 30,
-  "smartrecruiters": 21,
-  "icims": 20,
-  "avature": 12,
-  "rippling": 12,
-  "bamboohr": 11,
-  "workable": 7,
-  "tiktok": 5,
+  "workday": 1785,
+  "lever": 317,
+  "oracle": 131,
+  "successfactors": 54,
+  "greenhouse": 54,
+  "eightfold": 50,
+  "ashby": 44,
+  "icims": 36,
+  "jibe": 33,
+  "smartrecruiters": 22,
+  "bamboohr": 18,
+  "avature": 15,
+  "rippling": 11,
+  "workable": 9,
+  "tiktok": 4,
   "google": 3,
+  "deshaw": 2,
   "ibm": 2,
-  "deshaw": 1,
   "talentbrew": 1,
   "recruitee": 1,
   "amazon": 1,
-  "apple": 0
+  "apple": 1
  }
 }
