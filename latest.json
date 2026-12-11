@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-11T22:22:05Z",
- "elapsed_s": 305.5,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-11T22:32:16Z",
+ "elapsed_s": 305.8,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Vital Lyfe",
+   "title": "Mechanical Engineering Internship - Summer 2027",
+   "location": "Los Angeles - Greater Area",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.ashbyhq.com/vital-lyfe/47fae5bd-29f1-4c67-ab09-071a34d5247a",
+   "posted_utc": "2026-12-11T22:26Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-11T22:32Z",
+   "terms": [],
+   "source": [
+    "direct:ashby"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -16,7 +40,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 331,
+   "items": 330,
    "errors": 0
   },
   "applyguy": {
@@ -51,12 +75,12 @@
   },
   "direct:greenhouse": {
    "ok": 501,
-   "items": 40314,
+   "items": 40315,
    "errors": 18
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16913,
+   "items": 16910,
    "errors": 16
   },
   "direct:apple": {
@@ -71,8 +95,8 @@
   },
   "direct:workday": {
    "ok": 19,
-   "items": 1047,
-   "errors": 86
+   "items": 1050,
+   "errors": 92
   },
   "direct:google": {
    "ok": 1,
@@ -81,13 +105,13 @@
   },
   "direct:icims": {
    "ok": 167,
-   "items": 1118,
+   "items": 1119,
    "errors": 2
   },
   "direct:jibe": {
-   "ok": 80,
-   "items": 1690,
-   "errors": 1
+   "ok": 81,
+   "items": 1700,
+   "errors": 0
   },
   "direct:lever": {
    "ok": 140,
@@ -100,9 +124,9 @@
    "errors": 5
   },
   "direct:eightfold": {
-   "ok": 9,
-   "items": 418,
-   "errors": 1
+   "ok": 10,
+   "items": 474,
+   "errors": 0
   },
   "direct:rippling": {
    "ok": 61,
@@ -126,7 +150,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4345,
+   "items": 4346,
    "errors": 0
   },
   "direct:tiktok": {
@@ -141,7 +165,7 @@
   },
   "direct:successfactors": {
    "ok": 58,
-   "items": 1133,
+   "items": 1134,
    "errors": 2
   },
   "direct:ibm": {
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 137,
+ "errors": 141,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 968,
+ "skipped_out_of_time": 962,
  "family_seconds": {
-  "workday": 1694,
-  "oracle": 142,
-  "lever": 97,
-  "greenhouse": 77,
-  "ashby": 76,
-  "icims": 66,
-  "jibe": 62,
-  "successfactors": 56,
-  "eightfold": 45,
-  "smartrecruiters": 29,
-  "bamboohr": 22,
-  "avature": 16,
-  "rippling": 13,
-  "workable": 13,
+  "workday": 1811,
+  "oracle": 140,
+  "lever": 109,
+  "icims": 67,
+  "successfactors": 65,
+  "ashby": 57,
+  "jibe": 53,
+  "greenhouse": 52,
+  "eightfold": 36,
+  "smartrecruiters": 30,
+  "bamboohr": 19,
+  "avature": 17,
+  "workable": 14,
+  "rippling": 10,
   "tiktok": 5,
   "google": 4,
   "talentbrew": 2,
   "deshaw": 2,
-  "ibm": 2,
-  "amazon": 1,
   "recruitee": 1,
-  "apple": 1
+  "ibm": 1,
+  "amazon": 1,
+  "apple": 0
  }
 }

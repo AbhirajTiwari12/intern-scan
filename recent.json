@@ -1,21 +1,20 @@
 {
- "generated_utc": "2026-12-11T22:27:10Z",
+ "generated_utc": "2026-12-11T22:37:22Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-11T22:22:05Z",
-  "elapsed_s": 305.5,
-  "new_count": 0,
-  "errors": 137,
+  "run_utc": "2026-12-11T22:32:16Z",
+  "elapsed_s": 305.8,
+  "new_count": 1,
+  "errors": 141,
   "blocked_families": [],
-  "skipped_out_of_time": 968,
-  "direct_boards_ok": 1763,
-  "direct_boards_errors": 137,
+  "skipped_out_of_time": 962,
+  "direct_boards_ok": 1765,
+  "direct_boards_errors": 141,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -57,7 +56,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 905,
+   "postings": 906,
    "err": ""
   },
   {
@@ -113,7 +112,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3471,
+   "postings": 3472,
    "err": ""
   },
   {
@@ -141,7 +140,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2642,
+   "postings": 2641,
    "err": ""
   },
   {
@@ -162,7 +161,7 @@
    "company": "Cognition",
    "ats": "ashby",
    "ok": true,
-   "postings": 139,
+   "postings": 141,
    "err": ""
   },
   {
@@ -274,7 +273,7 @@
    "company": "Waymo",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 333,
+   "postings": 334,
    "err": ""
   },
   {
@@ -343,9 +342,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 75,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -428,7 +427,7 @@
    "company": "Harvey",
    "ats": "ashby",
    "ok": true,
-   "postings": 340,
+   "postings": 338,
    "err": ""
   },
   {
@@ -603,7 +602,7 @@
    "company": "Skydio",
    "ats": "ashby",
    "ok": true,
-   "postings": 188,
+   "postings": 189,
    "err": ""
   },
   {
@@ -739,8 +738,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 542,
+ "count": 543,
  "items": [
+  {
+   "company": "Vital Lyfe",
+   "title": "Mechanical Engineering Internship - Summer 2027",
+   "location": "Los Angeles - Greater Area",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.ashbyhq.com/vital-lyfe/47fae5bd-29f1-4c67-ab09-071a34d5247a",
+   "posted_utc": "2026-12-11T22:26Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-11T22:32Z",
+   "terms": [],
+   "source": [
+    "direct:ashby"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-11T22:37Z",
+   "due_hour_utc": "2026-12-11T23:00Z",
+   "due_half_hour_utc": "2026-12-11T23:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-11T23:00Z"
+  },
   {
    "company": "Hologic",
    "title": "IT Project Communications & AI Video Intern",
