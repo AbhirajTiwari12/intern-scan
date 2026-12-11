@@ -1,25 +1,27 @@
 {
- "run_utc": "2026-12-11T08:25:32Z",
- "elapsed_s": 305.7,
+ "run_utc": "2026-12-11T08:35:44Z",
+ "elapsed_s": 304.7,
  "new_count": 2,
  "new": [
   {
-   "company": "Caterpillar",
-   "title": "Modern Manufacturing IIOT Intern",
-   "location": "Wuxi, Jiangsu",
-   "tier": "C",
+   "company": "TikTok",
+   "title": "Machine Learning Engineer Project Intern - Global Monetization Product and Technology",
+   "location": "San Jose, CA",
+   "tier": "B",
    "group": "1",
-   "crucial": false,
+   "crucial": true,
    "group_label": "Group 1 (B to C tier)",
    "pursuing": false,
-   "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Wuxi-Jiangsu/Smart-Manufacturing-Intern--Simulation_R0000373925",
-   "posted_utc": "2026-12-11T02:25Z",
-   "posted_hours_ago": 6.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-11T08:25Z",
-   "terms": [],
+   "url": "https://lifeattiktok.com/search/7716921021072296245",
+   "posted_utc": "2026-12-11T08:03Z",
+   "posted_hours_ago": 0.5,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-11T08:35Z",
+   "terms": [
+    "Summer 2027"
+   ],
    "source": [
-    "direct:workday"
+    "simplify"
    ],
    "eligibility": "unknown",
    "eligibility_note": "",
@@ -27,22 +29,24 @@
    "dc_area": false
   },
   {
-   "company": "Hershey",
-   "title": "Future Opportunities Continuous Improvement Intern (Spring 2027)",
-   "location": "",
-   "tier": "G4",
-   "group": "4",
+   "company": "BNSF Railway",
+   "title": "Tech Intern",
+   "location": "Remote in USA; Fort Worth, TX",
+   "tier": "unrated",
+   "group": "3",
    "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
+   "group_label": "Group 3 (smaller company)",
    "pursuing": false,
-   "url": "https://careers.thehersheycompany.com/job/Memphis-Future-Opportunities-Continuous-Improvement-Intern-%28Spring-2027%29-TN-37501/1450326600/",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-11T08:25Z",
-   "terms": [],
+   "url": "https://bnsf.jobs2web.com/job/REMOTE-bnsf-tech-Summer-Intern-2027-(Remote-US)-US-76131/1428273200/?ats=successfactors",
+   "posted_utc": "2026-12-11T08:02Z",
+   "posted_hours_ago": 0.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-11T08:35Z",
+   "terms": [
+    "Summer 2027"
+   ],
    "source": [
-    "direct:successfactors"
+    "simplify"
    ],
    "eligibility": "unknown",
    "eligibility_note": "",
@@ -53,7 +57,7 @@
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18031,
+   "items": 18035,
    "errors": 0
   },
   "zapply": {
@@ -98,7 +102,7 @@
   },
   "direct:greenhouse": {
    "ok": 501,
-   "items": 40321,
+   "items": 40323,
    "errors": 18
   },
   "direct:ashby": {
@@ -118,8 +122,8 @@
   },
   "direct:workday": {
    "ok": 18,
-   "items": 1085,
-   "errors": 94
+   "items": 1252,
+   "errors": 84
   },
   "direct:google": {
    "ok": 1,
@@ -147,9 +151,9 @@
    "errors": 5
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 470,
-   "errors": 0
+   "ok": 8,
+   "items": 350,
+   "errors": 2
   },
   "direct:rippling": {
    "ok": 61,
@@ -163,7 +167,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4409,
+   "items": 4411,
    "errors": 0
   },
   "direct:avature": {
@@ -187,9 +191,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1134,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -208,31 +212,31 @@
   }
  },
  "blocked_families": [],
- "errors": 142,
+ "errors": 135,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 961,
+ "skipped_out_of_time": 971,
  "family_seconds": {
-  "workday": 1810,
-  "oracle": 126,
-  "lever": 79,
-  "ashby": 69,
-  "icims": 68,
-  "successfactors": 64,
+  "workday": 1741,
+  "oracle": 127,
+  "lever": 99,
+  "greenhouse": 79,
+  "icims": 78,
+  "ashby": 64,
+  "successfactors": 63,
+  "eightfold": 57,
   "jibe": 53,
-  "greenhouse": 51,
-  "smartrecruiters": 31,
-  "bamboohr": 20,
-  "eightfold": 20,
+  "smartrecruiters": 33,
+  "bamboohr": 27,
   "avature": 18,
-  "workable": 13,
-  "rippling": 10,
-  "tiktok": 4,
-  "google": 4,
+  "workable": 15,
+  "rippling": 13,
+  "tiktok": 7,
+  "google": 3,
   "deshaw": 2,
   "amazon": 2,
-  "recruitee": 2,
-  "ibm": 2,
+  "recruitee": 1,
+  "ibm": 1,
   "talentbrew": 1,
   "apple": 1
  }
