@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-11T17:41:28Z",
+ "generated_utc": "2026-12-11T17:51:40Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-11T17:36:22Z",
-  "elapsed_s": 305.8,
-  "new_count": 1,
-  "errors": 124,
+  "run_utc": "2026-12-11T17:46:35Z",
+  "elapsed_s": 304.2,
+  "new_count": 2,
+  "errors": 139,
   "blocked_families": [],
-  "skipped_out_of_time": 972,
-  "direct_boards_ok": 1772,
-  "direct_boards_errors": 124,
+  "skipped_out_of_time": 961,
+  "direct_boards_ok": 1768,
+  "direct_boards_errors": 139,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -225,7 +225,7 @@
    "company": "Neuralink",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 77,
+   "postings": 78,
    "err": ""
   },
   {
@@ -246,7 +246,7 @@
    "company": "Ramp",
    "ats": "ashby",
    "ok": true,
-   "postings": 184,
+   "postings": 183,
    "err": ""
   },
   {
@@ -351,7 +351,7 @@
    "company": "Brex",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 278,
+   "postings": 282,
    "err": ""
   },
   {
@@ -568,7 +568,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 773,
+   "postings": 774,
    "err": ""
   },
   {
@@ -694,7 +694,7 @@
    "company": "Qualcomm",
    "ats": "eightfold",
    "ok": true,
-   "postings": 64,
+   "postings": 63,
    "err": ""
   },
   {
@@ -739,8 +739,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 564,
+ "count": 566,
  "items": [
+  {
+   "company": "IBM",
+   "title": "Data Science and AI Intern - Austin 2027",
+   "location": "Austin, US",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=149123",
+   "posted_utc": "2026-12-11T12:00Z",
+   "posted_hours_ago": 5.8,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-11T17:46Z",
+   "terms": [],
+   "source": [
+    "direct:ibm"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-11T17:51Z",
+   "due_hour_utc": "2026-12-11T18:00Z",
+   "due_half_hour_utc": "2026-12-11T18:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-11T18:00Z"
+  },
+  {
+   "company": "Genentech",
+   "title": "2027 Fall Intern - Pharma Technical Development - Engineering and Computer Science Focus",
+   "location": "South San Francisco",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-131522?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-11T17:46Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-11T17:51Z",
+   "due_hour_utc": "2026-12-11T18:00Z",
+   "due_half_hour_utc": "2026-12-11T18:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-11T18:00Z"
+  },
   {
    "company": "GE",
    "title": "GE Aerospace Research - 2027 Internship: Power Controls & Systems",
