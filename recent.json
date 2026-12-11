@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-11T10:22:53Z",
+ "generated_utc": "2026-12-11T10:33:04Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-11T10:17:50Z",
-  "elapsed_s": 303.0,
+  "run_utc": "2026-12-11T10:27:59Z",
+  "elapsed_s": 304.6,
   "new_count": 0,
-  "errors": 131,
+  "errors": 149,
   "blocked_families": [],
-  "skipped_out_of_time": 973,
-  "direct_boards_ok": 1764,
-  "direct_boards_errors": 131,
+  "skipped_out_of_time": 960,
+  "direct_boards_ok": 1759,
+  "direct_boards_errors": 149,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -739,7 +739,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 571,
+ "count": 570,
  "items": [
   {
    "company": "Amazon",
@@ -18027,36 +18027,6 @@
    "due_half_hour_utc": "2026-12-08T12:00Z",
    "fast": false,
    "send_slot_utc": "2026-12-08T12:00Z"
-  },
-  {
-   "company": "ZF",
-   "title": "Software Developer Intern",
-   "location": "",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://jobs.zf.com/job/Shanghai-Software-Developer-Intern-SH-201814/1464185333/",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-08T10:27Z",
-   "terms": [],
-   "source": [
-    "direct:successfactors"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-08T10:32Z",
-   "due_hour_utc": "2026-12-08T11:00Z",
-   "due_half_hour_utc": "2026-12-08T11:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-08T11:00Z"
   }
  ],
  "backfill_count": 5,
