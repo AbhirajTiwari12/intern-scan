@@ -1,12 +1,38 @@
 {
- "run_utc": "2026-12-11T10:27:59Z",
- "elapsed_s": 304.6,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-11T10:38:12Z",
+ "elapsed_s": 304.2,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Atlas Copco Group",
+   "title": "Applications Engineer Intern - AI",
+   "location": "Houston, TX",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://www.jobs.atlascopcogroup.com/job/Houston-Texas-Applications-Engineer-(AI)-Intern-Texa/1455817433/?ats=successfactors",
+   "posted_utc": "2026-12-11T10:18Z",
+   "posted_hours_ago": 0.3,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-11T10:38Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18033,
+   "items": 18036,
    "errors": 0
   },
   "zapply": {
@@ -21,7 +47,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 353,
+   "items": 349,
    "errors": 0
   },
   "swejoblists": {
@@ -51,12 +77,12 @@
   },
   "direct:greenhouse": {
    "ok": 501,
-   "items": 40339,
+   "items": 40328,
    "errors": 18
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16912,
+   "items": 16913,
    "errors": 16
   },
   "direct:apple": {
@@ -70,8 +96,8 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 15,
-   "items": 879,
+   "ok": 18,
+   "items": 1135,
    "errors": 98
   },
   "direct:google": {
@@ -85,9 +111,9 @@
    "errors": 2
   },
   "direct:jibe": {
-   "ok": 80,
-   "items": 1695,
-   "errors": 1
+   "ok": 81,
+   "items": 1705,
+   "errors": 0
   },
   "direct:lever": {
    "ok": 140,
@@ -100,9 +126,9 @@
    "errors": 5
   },
   "direct:eightfold": {
-   "ok": 9,
-   "items": 414,
-   "errors": 1
+   "ok": 10,
+   "items": 470,
+   "errors": 0
   },
   "direct:rippling": {
    "ok": 61,
@@ -161,32 +187,32 @@
   }
  },
  "blocked_families": [],
- "errors": 149,
+ "errors": 147,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 960,
+ "skipped_out_of_time": 957,
  "family_seconds": {
-  "workday": 1716,
-  "lever": 152,
-  "oracle": 127,
-  "eightfold": 68,
-  "greenhouse": 49,
-  "ashby": 49,
-  "jibe": 48,
-  "successfactors": 43,
-  "icims": 31,
-  "smartrecruiters": 24,
-  "avature": 15,
-  "bamboohr": 14,
-  "rippling": 13,
-  "workable": 9,
-  "tiktok": 5,
+  "workday": 1755,
+  "lever": 172,
+  "oracle": 154,
+  "greenhouse": 85,
+  "ashby": 70,
+  "successfactors": 63,
+  "icims": 58,
+  "jibe": 45,
+  "eightfold": 31,
+  "smartrecruiters": 30,
+  "bamboohr": 25,
+  "avature": 17,
+  "rippling": 14,
+  "workable": 13,
+  "tiktok": 6,
   "google": 3,
+  "amazon": 2,
   "deshaw": 2,
-  "ibm": 2,
-  "recruitee": 1,
+  "recruitee": 2,
+  "ibm": 1,
   "talentbrew": 1,
-  "amazon": 1,
   "apple": 1
  }
 }
