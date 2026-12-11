@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-11T12:09:54Z",
+ "run_utc": "2026-12-11T12:20:07Z",
  "elapsed_s": 305.7,
- "new_count": 0,
- "new": [],
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Schneider Electric",
+   "title": "Intern / Apprentice / Trainee, Data and AI",
+   "location": "Le Siege, Casablanca, Morocco",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://careers-se.icims.com/jobs/159797/login",
+   "posted_utc": "2026-12-11T12:00Z",
+   "posted_hours_ago": 0.3,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-11T12:20Z",
+   "terms": [],
+   "source": [
+    "direct:jibe"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -16,12 +40,12 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 331,
+   "items": 332,
    "errors": 0
   },
   "applyguy": {
    "ok": 1,
-   "items": 353,
+   "items": 349,
    "errors": 0
   },
   "swejoblists": {
@@ -51,7 +75,7 @@
   },
   "direct:greenhouse": {
    "ok": 501,
-   "items": 40324,
+   "items": 40323,
    "errors": 18
   },
   "direct:ashby": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 14,
-   "items": 890,
-   "errors": 95
+   "ok": 15,
+   "items": 808,
+   "errors": 102
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +114,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 6667,
-   "errors": 3
+   "ok": 140,
+   "items": 7119,
+   "errors": 2
   },
   "direct:workable": {
    "ok": 79,
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1133,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 144,
+ "errors": 151,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 964,
+ "skipped_out_of_time": 956,
  "family_seconds": {
-  "workday": 1711,
-  "lever": 149,
-  "oracle": 141,
-  "icims": 68,
-  "successfactors": 66,
-  "ashby": 65,
+  "workday": 1766,
+  "oracle": 138,
+  "lever": 100,
+  "ashby": 64,
+  "successfactors": 63,
+  "icims": 63,
+  "eightfold": 57,
   "jibe": 51,
-  "greenhouse": 48,
-  "smartrecruiters": 29,
-  "eightfold": 28,
-  "bamboohr": 19,
-  "avature": 18,
+  "greenhouse": 49,
+  "smartrecruiters": 31,
+  "avature": 19,
+  "bamboohr": 18,
   "workable": 14,
   "rippling": 9,
-  "tiktok": 6,
+  "tiktok": 4,
   "google": 4,
   "deshaw": 2,
-  "talentbrew": 2,
   "recruitee": 2,
-  "ibm": 2,
-  "amazon": 1,
+  "amazon": 2,
+  "ibm": 1,
+  "talentbrew": 1,
   "apple": 1
  }
 }
