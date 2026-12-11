@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-11T11:44:28Z",
+ "generated_utc": "2026-12-11T11:54:38Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-11T11:39:22Z",
-  "elapsed_s": 305.8,
+  "run_utc": "2026-12-11T11:49:32Z",
+  "elapsed_s": 305.7,
   "new_count": 0,
-  "errors": 147,
+  "errors": 149,
   "blocked_families": [],
-  "skipped_out_of_time": 955,
-  "direct_boards_ok": 1766,
-  "direct_boards_errors": 147,
+  "skipped_out_of_time": 959,
+  "direct_boards_ok": 1760,
+  "direct_boards_errors": 149,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -204,7 +204,7 @@
    "company": "Google",
    "ats": "google",
    "ok": true,
-   "postings": 75,
+   "postings": 74,
    "err": ""
   },
   {
@@ -568,7 +568,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 772,
+   "postings": 770,
    "err": ""
   },
   {
@@ -739,7 +739,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 576,
+ "count": 575,
  "items": [
   {
    "company": "Nokia",
@@ -18187,36 +18187,6 @@
    "due_half_hour_utc": "2026-12-08T13:30Z",
    "fast": true,
    "send_slot_utc": "2026-12-08T13:30Z"
-  },
-  {
-   "company": "Rockwell Automation",
-   "title": "Engineering Intern",
-   "location": "4 Locations",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Pune-India/Engineering-Intern_R26-9241",
-   "posted_utc": "2026-12-08T05:48Z",
-   "posted_hours_ago": 6.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-08T11:48Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-08T11:53Z",
-   "due_hour_utc": "2026-12-08T12:00Z",
-   "due_half_hour_utc": "2026-12-08T12:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-08T12:00Z"
   }
  ],
  "backfill_count": 5,
