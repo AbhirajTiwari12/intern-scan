@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-11T18:12:09Z",
+ "generated_utc": "2026-12-11T18:22:21Z",
  "window_hours": 72,
  "rule": "Alert every row whose published_utc is after the last alert you sent (or, with no memory, in the 60 minutes before this run). published_utc is set once per posting, so a row never changes or comes back.",
- "count": 153,
+ "count": 151,
  "items": [
   {
    "company": "IBM",
@@ -4559,66 +4559,6 @@
    "due_half_hour_utc": "2026-12-08T19:00Z",
    "fast": true,
    "send_slot_utc": "2026-12-08T19:00Z"
-  },
-  {
-   "company": "NVIDIA",
-   "title": "Research Intern, MONAI-Physio \u2014 Summer 2027",
-   "location": "US, NC, Durham",
-   "tier": "A",
-   "group": "top",
-   "crucial": true,
-   "group_label": "Top tier (B+ or above)",
-   "pursuing": true,
-   "url": "https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2030436?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-08T18:17Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-08T18:22Z",
-   "due_hour_utc": "2026-12-08T19:00Z",
-   "due_half_hour_utc": "2026-12-08T18:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-08T18:30Z"
-  },
-  {
-   "company": "Northrop Grumman",
-   "title": "2027 Intern Business Management",
-   "location": "United States-Florida-Melbourne",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10253504?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-08T18:17Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": true,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-08T18:22Z",
-   "due_hour_utc": "2026-12-08T19:00Z",
-   "due_half_hour_utc": "2026-12-08T18:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-08T18:30Z"
   }
  ]
 }

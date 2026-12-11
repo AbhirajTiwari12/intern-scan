@@ -1,21 +1,20 @@
 {
- "generated_utc": "2026-12-11T18:12:09Z",
+ "generated_utc": "2026-12-11T18:22:21Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-11T18:07:05Z",
-  "elapsed_s": 304.3,
-  "new_count": 0,
-  "errors": 108,
+  "run_utc": "2026-12-11T18:17:16Z",
+  "elapsed_s": 304.7,
+  "new_count": 1,
+  "errors": 147,
   "blocked_families": [],
-  "skipped_out_of_time": 983,
-  "direct_boards_ok": 1777,
-  "direct_boards_errors": 108,
+  "skipped_out_of_time": 954,
+  "direct_boards_ok": 1767,
+  "direct_boards_errors": 147,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -29,7 +28,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 709,
+   "postings": 710,
    "err": ""
   },
   {
@@ -141,7 +140,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2644,
+   "postings": 2643,
    "err": ""
   },
   {
@@ -324,7 +323,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -337,15 +336,15 @@
    "company": "Aurora",
    "ats": "ashby",
    "ok": true,
-   "postings": 80,
+   "postings": 81,
    "err": ""
   },
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 75,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -568,7 +567,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 774,
+   "postings": 775,
    "err": ""
   },
   {
@@ -666,7 +665,7 @@
    "company": "Zipline",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 291,
+   "postings": 290,
    "err": ""
   },
   {
@@ -739,8 +738,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 566,
+ "count": 565,
  "items": [
+  {
+   "company": "CVS Health",
+   "title": "Medicare Business Analytics Corporate Internship \u2013 Summer 2027 (Undergraduate)",
+   "location": "CT - Hartford",
+   "tier": "G4",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1052378?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-11T18:17Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-11T18:22Z",
+   "due_hour_utc": "2026-12-11T19:00Z",
+   "due_half_hour_utc": "2026-12-11T18:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-11T19:00Z"
+  },
   {
    "company": "Redwood Materials",
    "title": "Power Systems Intern",
@@ -17851,66 +17880,6 @@
    "due_half_hour_utc": "2026-12-08T19:00Z",
    "fast": false,
    "send_slot_utc": "2026-12-08T19:00Z"
-  },
-  {
-   "company": "NVIDIA",
-   "title": "Research Intern, MONAI-Physio \u2014 Summer 2027",
-   "location": "US, NC, Durham",
-   "tier": "A",
-   "group": "top",
-   "crucial": true,
-   "group_label": "Top tier (B+ or above)",
-   "pursuing": true,
-   "url": "https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2030436?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-08T18:17Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-08T18:22Z",
-   "due_hour_utc": "2026-12-08T19:00Z",
-   "due_half_hour_utc": "2026-12-08T18:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-08T18:30Z"
-  },
-  {
-   "company": "Northrop Grumman",
-   "title": "2027 Intern Business Management",
-   "location": "United States-Florida-Melbourne",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10253504?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-08T18:17Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": true,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-08T18:22Z",
-   "due_hour_utc": "2026-12-08T19:00Z",
-   "due_half_hour_utc": "2026-12-08T18:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-08T18:30Z"
   }
  ],
  "backfill_count": 5,
