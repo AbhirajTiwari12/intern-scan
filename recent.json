@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-11T19:33:51Z",
+ "generated_utc": "2026-12-11T19:44:08Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-11T19:28:48Z",
+  "run_utc": "2026-12-11T19:39:04Z",
   "elapsed_s": 303.5,
-  "new_count": 0,
-  "errors": 140,
+  "new_count": 2,
+  "errors": 150,
   "blocked_families": [],
-  "skipped_out_of_time": 968,
+  "skipped_out_of_time": 958,
   "direct_boards_ok": 1760,
-  "direct_boards_errors": 140,
+  "direct_boards_errors": 150,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -78,7 +78,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 809,
+   "postings": 808,
    "err": ""
   },
   {
@@ -113,14 +113,14 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3476,
+   "postings": 3477,
    "err": ""
   },
   {
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 728,
+   "postings": 729,
    "err": ""
   },
   {
@@ -267,7 +267,7 @@
    "company": "Tenstorrent",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 139,
+   "postings": 141,
    "err": ""
   },
   {
@@ -295,7 +295,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 175,
+   "postings": 176,
    "err": ""
   },
   {
@@ -568,14 +568,14 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 772,
+   "postings": 776,
    "err": ""
   },
   {
    "company": "Roblox",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 258,
+   "postings": 259,
    "err": ""
   },
   {
@@ -694,7 +694,7 @@
    "company": "Qualcomm",
    "ats": "eightfold",
    "ok": true,
-   "postings": 64,
+   "postings": 63,
    "err": ""
   },
   {
@@ -741,6 +741,66 @@
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
  "count": 550,
  "items": [
+  {
+   "company": "T-Mobile",
+   "title": "Summer 2027 Network Build Standards & Vendor Management Internship",
+   "location": "Frisco Texas",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-tmobile-external-REQ385246?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-11T19:39Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-11T19:44Z",
+   "due_hour_utc": "2026-12-11T20:00Z",
+   "due_half_hour_utc": "2026-12-11T20:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-11T20:00Z"
+  },
+  {
+   "company": "Carrier",
+   "title": "Building Automation Systems Engineer Intern - Summer",
+   "location": "CAI26: ALC - Chicago, 2400...",
+   "tier": "G4",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-carrier-jobs-30222065?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-11T19:39Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-11T19:44Z",
+   "due_hour_utc": "2026-12-11T20:00Z",
+   "due_half_hour_utc": "2026-12-11T20:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-11T20:00Z"
+  },
   {
    "company": "Atoms",
    "title": "Operations Intern",
@@ -17365,66 +17425,6 @@
    "critical": false,
    "section": "3",
    "published_utc": "2026-12-08T19:54Z",
-   "due_hour_utc": "2026-12-08T20:00Z",
-   "due_half_hour_utc": "2026-12-08T20:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-08T20:00Z"
-  },
-  {
-   "company": "Honeywell",
-   "title": "Intern (Master's) - Marketing",
-   "location": "Charlotte, NC, United States",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/160760",
-   "posted_utc": "2026-12-08T12:00Z",
-   "posted_hours_ago": 7.6,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-08T19:38Z",
-   "terms": [],
-   "source": [
-    "direct:oracle"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-08T19:43Z",
-   "due_hour_utc": "2026-12-08T20:00Z",
-   "due_half_hour_utc": "2026-12-08T20:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-08T20:00Z"
-  },
-  {
-   "company": "AbbVie",
-   "title": "2027 RDQA AI Tools Intern",
-   "location": "North Chicago, IL, us",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017319561",
-   "posted_utc": "2026-12-08T19:36Z",
-   "posted_hours_ago": 0.0,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-08T19:38Z",
-   "terms": [],
-   "source": [
-    "direct:smartrecruiters"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-08T19:43Z",
    "due_hour_utc": "2026-12-08T20:00Z",
    "due_half_hour_utc": "2026-12-08T20:00Z",
    "fast": false,
