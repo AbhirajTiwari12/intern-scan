@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-11T15:34:03Z",
- "elapsed_s": 304.2,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-11T15:44:16Z",
+ "elapsed_s": 304.8,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "General Mills",
+   "title": "Internship - Manufacturing & Engineering Associate",
+   "location": "Belvidere, IL",
+   "tier": "G4",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-genmills-gmi-external-careers-10128707?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-11T15:44Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -16,12 +40,12 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 331,
+   "items": 330,
    "errors": 0
   },
   "applyguy": {
    "ok": 1,
-   "items": 345,
+   "items": 350,
    "errors": 0
   },
   "swejoblists": {
@@ -51,7 +75,7 @@
   },
   "direct:greenhouse": {
    "ok": 501,
-   "items": 40339,
+   "items": 40327,
    "errors": 18
   },
   "direct:ashby": {
@@ -70,8 +94,8 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 25,
-   "items": 1370,
+   "ok": 21,
+   "items": 1276,
    "errors": 77
   },
   "direct:google": {
@@ -81,17 +105,17 @@
   },
   "direct:icims": {
    "ok": 167,
-   "items": 1123,
+   "items": 1124,
    "errors": 2
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1708,
+   "items": 1709,
    "errors": 0
   },
   "direct:lever": {
    "ok": 140,
-   "items": 7108,
+   "items": 7107,
    "errors": 2
   },
   "direct:workable": {
@@ -106,7 +130,7 @@
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 2075,
+   "items": 2072,
    "errors": 4
   },
   "direct:amazon": {
@@ -116,12 +140,12 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4411,
+   "items": 4409,
    "errors": 0
   },
   "direct:avature": {
    "ok": 4,
-   "items": 77,
+   "items": 76,
    "errors": 0
   },
   "direct:oracle": {
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1133,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 125,
+ "errors": 126,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 971,
+ "skipped_out_of_time": 975,
  "family_seconds": {
-  "workday": 1709,
-  "oracle": 139,
-  "lever": 105,
-  "icims": 75,
-  "greenhouse": 67,
-  "ashby": 56,
-  "successfactors": 54,
-  "jibe": 54,
+  "workday": 1785,
+  "oracle": 153,
+  "lever": 103,
+  "ashby": 83,
+  "icims": 81,
+  "successfactors": 67,
+  "greenhouse": 58,
+  "jibe": 48,
   "smartrecruiters": 29,
-  "bamboohr": 24,
+  "bamboohr": 26,
+  "eightfold": 25,
   "avature": 23,
-  "eightfold": 23,
-  "workable": 14,
-  "rippling": 9,
-  "google": 4,
-  "tiktok": 3,
-  "ibm": 2,
+  "workable": 15,
+  "rippling": 11,
+  "tiktok": 5,
+  "google": 3,
+  "talentbrew": 2,
+  "amazon": 2,
   "deshaw": 2,
-  "amazon": 1,
-  "recruitee": 1,
-  "talentbrew": 1,
+  "recruitee": 2,
+  "ibm": 2,
   "apple": 1
  }
 }
