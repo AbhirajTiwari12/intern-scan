@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-11T11:18:57Z",
- "elapsed_s": 303.2,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-11T11:29:10Z",
+ "elapsed_s": 304.3,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Nokia",
+   "title": "Photonic Integrated Circuits Test Coop",
+   "location": "United States",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42065",
+   "posted_utc": "2026-12-10T12:00Z",
+   "posted_hours_ago": 23.5,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-11T11:29Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,7 +75,7 @@
   },
   "direct:greenhouse": {
    "ok": 501,
-   "items": 40327,
+   "items": 40330,
    "errors": 18
   },
   "direct:ashby": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 23,
-   "items": 1382,
-   "errors": 86
+   "ok": 16,
+   "items": 886,
+   "errors": 89
   },
   "direct:google": {
    "ok": 1,
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
-   "items": 1134,
-   "errors": 2
+   "ok": 59,
+   "items": 1133,
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 135,
+ "errors": 137,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 964,
+ "skipped_out_of_time": 968,
  "family_seconds": {
-  "workday": 1689,
-  "oracle": 149,
-  "icims": 75,
-  "lever": 74,
-  "successfactors": 74,
-  "greenhouse": 56,
-  "jibe": 55,
-  "ashby": 46,
+  "workday": 1774,
+  "oracle": 147,
+  "lever": 119,
+  "icims": 73,
+  "successfactors": 59,
+  "greenhouse": 59,
+  "ashby": 54,
+  "jibe": 53,
   "smartrecruiters": 27,
-  "bamboohr": 22,
+  "bamboohr": 23,
   "avature": 18,
-  "eightfold": 18,
+  "eightfold": 17,
   "workable": 13,
   "rippling": 8,
   "tiktok": 6,
-  "google": 3,
-  "ibm": 2,
+  "google": 4,
+  "ibm": 3,
   "deshaw": 2,
-  "amazon": 1,
   "recruitee": 1,
+  "amazon": 1,
   "talentbrew": 1,
-  "apple": 0
+  "apple": 1
  }
 }
