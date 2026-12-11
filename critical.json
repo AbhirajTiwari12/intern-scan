@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-11T23:48:47Z",
+ "generated_utc": "2026-12-11T23:58:57Z",
  "window_hours": 72,
  "rule": "Alert every row whose published_utc is after the last alert you sent (or, with no memory, in the 60 minutes before this run). published_utc is set once per posting, so a row never changes or comes back.",
- "count": 134,
+ "count": 133,
  "items": [
   {
    "company": "IBM",
@@ -4021,36 +4021,6 @@
    "due_half_hour_utc": "2026-12-09T00:30Z",
    "fast": true,
    "send_slot_utc": "2026-12-09T00:30Z"
-  },
-  {
-   "company": "Northrop Grumman",
-   "title": "2027 Material Process Engineer Intern- Redondo Beach CA",
-   "location": "United...",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263434?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-08T23:53Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": true,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-08T23:58Z",
-   "due_hour_utc": "2026-12-09T00:00Z",
-   "due_half_hour_utc": "2026-12-09T00:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-09T00:00Z"
   }
  ]
 }

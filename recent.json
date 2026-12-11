@@ -1,20 +1,21 @@
 {
- "generated_utc": "2026-12-11T23:48:47Z",
+ "generated_utc": "2026-12-11T23:58:57Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-11T23:43:43Z",
-  "elapsed_s": 304.2,
-  "new_count": 2,
-  "errors": 131,
+  "run_utc": "2026-12-11T23:53:54Z",
+  "elapsed_s": 303.3,
+  "new_count": 1,
+  "errors": 149,
   "blocked_families": [],
-  "skipped_out_of_time": 967,
-  "direct_boards_ok": 1770,
-  "direct_boards_errors": 131,
+  "skipped_out_of_time": 959,
+  "direct_boards_ok": 1760,
+  "direct_boards_errors": 149,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -77,7 +78,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 801,
+   "postings": 802,
    "err": ""
   },
   {
@@ -112,7 +113,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3473,
+   "postings": 3474,
    "err": ""
   },
   {
@@ -140,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2641,
+   "postings": 2638,
    "err": ""
   },
   {
@@ -342,9 +343,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 75,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -595,7 +596,7 @@
    "company": "Sierra",
    "ats": "ashby",
    "ok": true,
-   "postings": 199,
+   "postings": 200,
    "err": ""
   },
   {
@@ -738,8 +739,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 526,
+ "count": 525,
  "items": [
+  {
+   "company": "Robinhood",
+   "title": "Financial Reporting Intern (Summer 2027)",
+   "location": "Menlo Park, CA",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8475675?t=gh_src=&gh_jid=8475675",
+   "posted_utc": "2026-12-11T23:52Z",
+   "posted_hours_ago": 0.0,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-11T23:53Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-11T23:58Z",
+   "due_hour_utc": "2026-12-12T00:00Z",
+   "due_half_hour_utc": "2026-12-12T00:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-12T00:00Z"
+  },
   {
    "company": "IBM",
    "title": "QA/Test Automation Developer Intern - Tucson, AZ",
@@ -16638,66 +16669,6 @@
    "due_half_hour_utc": "2026-12-09T00:30Z",
    "fast": true,
    "send_slot_utc": "2026-12-09T00:30Z"
-  },
-  {
-   "company": "Northrop Grumman",
-   "title": "2027 Material Process Engineer Intern- Redondo Beach CA",
-   "location": "United...",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263434?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-08T23:53Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": true,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-08T23:58Z",
-   "due_hour_utc": "2026-12-09T00:00Z",
-   "due_half_hour_utc": "2026-12-09T00:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-09T00:00Z"
-  },
-  {
-   "company": "Granite Construction",
-   "title": "Project Engineer Intern - Summer 2027",
-   "location": "Indio California",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-granite-careers-Unknown?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-08T23:53Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-08T23:58Z",
-   "due_hour_utc": "2026-12-09T00:00Z",
-   "due_half_hour_utc": "2026-12-09T00:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-09T00:00Z"
   }
  ],
  "backfill_count": 5,
