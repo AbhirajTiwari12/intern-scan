@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-11T22:37:22Z",
+ "generated_utc": "2026-12-11T22:47:32Z",
  "window_hours": 72,
  "rule": "Alert every row whose published_utc is after the last alert you sent (or, with no memory, in the 60 minutes before this run). published_utc is set once per posting, so a row never changes or comes back.",
- "count": 135,
+ "count": 134,
  "items": [
   {
    "company": "ASML",
@@ -4049,36 +4049,6 @@
    "due_half_hour_utc": "2026-12-08T23:30Z",
    "fast": true,
    "send_slot_utc": "2026-12-08T23:30Z"
-  },
-  {
-   "company": "Honeywell",
-   "title": "Cyber Security Intern \u2013 Identity & Access Management (IAM)",
-   "location": "Phoenix, AZ, United States",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158455",
-   "posted_utc": "2026-12-08T12:00Z",
-   "posted_hours_ago": 10.7,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-08T22:42Z",
-   "terms": [],
-   "source": [
-    "direct:oracle"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-08T22:47Z",
-   "due_hour_utc": "2026-12-08T23:00Z",
-   "due_half_hour_utc": "2026-12-08T23:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-08T23:00Z"
   }
  ]
 }
