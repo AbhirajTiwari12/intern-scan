@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-11T17:21:06Z",
+ "generated_utc": "2026-12-11T17:31:15Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-11T17:16:03Z",
-  "elapsed_s": 303.7,
-  "new_count": 4,
-  "errors": 139,
+  "run_utc": "2026-12-11T17:26:09Z",
+  "elapsed_s": 305.7,
+  "new_count": 1,
+  "errors": 124,
   "blocked_families": [],
-  "skipped_out_of_time": 968,
-  "direct_boards_ok": 1761,
-  "direct_boards_errors": 139,
+  "skipped_out_of_time": 982,
+  "direct_boards_ok": 1762,
+  "direct_boards_errors": 124,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -29,7 +29,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 708,
+   "postings": 709,
    "err": ""
   },
   {
@@ -57,7 +57,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 905,
+   "postings": 904,
    "err": ""
   },
   {
@@ -113,7 +113,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3473,
+   "postings": 3472,
    "err": ""
   },
   {
@@ -141,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2645,
+   "postings": 2644,
    "err": ""
   },
   {
@@ -274,7 +274,7 @@
    "company": "Waymo",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 336,
+   "postings": 335,
    "err": ""
   },
   {
@@ -568,7 +568,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 775,
+   "postings": 773,
    "err": ""
   },
   {
@@ -739,8 +739,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 568,
+ "count": 566,
  "items": [
+  {
+   "company": "Sanofi",
+   "title": "2027 Summer Intern Virology Platform Waltham MA",
+   "location": "Waltham, Massachusetts",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/radancy-sanofi-47686167488?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-11T17:26Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-11T17:31Z",
+   "due_hour_utc": "2026-12-11T18:00Z",
+   "due_half_hour_utc": "2026-12-11T18:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-11T18:00Z"
+  },
   {
    "company": "Boston Scientific",
    "title": "Electrophysiology R&D Engineering Intern",
@@ -17877,97 +17907,6 @@
    "critical": false,
    "section": "3",
    "published_utc": "2026-12-08T17:41Z",
-   "due_hour_utc": "2026-12-08T18:00Z",
-   "due_half_hour_utc": "2026-12-08T18:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-08T18:00Z"
-  },
-  {
-   "company": "Boston Dynamics",
-   "title": "Mechanical Engineer Co-op, Atlas Hardware- Head",
-   "location": "Waltham",
-   "tier": "B+",
-   "group": "top",
-   "crucial": true,
-   "group_label": "Top tier (B+ or above)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-bostondynamics-boston-dynamics-R3489?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-08T17:26Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "top",
-   "published_utc": "2026-12-08T17:31Z",
-   "due_hour_utc": "2026-12-08T18:00Z",
-   "due_half_hour_utc": "2026-12-08T18:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-08T18:00Z"
-  },
-  {
-   "company": "Intel",
-   "title": "Data Science and Analytics Graduate Intern New 2027",
-   "location": "US, Oregon, Hillsboro",
-   "tier": "B-",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-intel-external-JR0287857?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-08T17:26Z",
-   "terms": [],
-   "source": [
-    "zapply",
-    "zapply-ml"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-08T17:31Z",
-   "due_hour_utc": "2026-12-08T18:00Z",
-   "due_half_hour_utc": "2026-12-08T18:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-08T18:00Z"
-  },
-  {
-   "company": "Thermo Fisher",
-   "title": "Sr. Co-op, Research & Development",
-   "location": "Hillsboro, Oregon, USA",
-   "tier": "C-",
-   "group": "2",
-   "crucial": false,
-   "group_label": "Group 2 (C- tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-thermofisher-thermofishercareers-R-01366614?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-08T17:26Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "2",
-   "published_utc": "2026-12-08T17:31Z",
    "due_hour_utc": "2026-12-08T18:00Z",
    "due_half_hour_utc": "2026-12-08T18:00Z",
    "fast": false,
