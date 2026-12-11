@@ -1,36 +1,12 @@
 {
- "run_utc": "2026-12-11T11:29:10Z",
- "elapsed_s": 304.3,
- "new_count": 1,
- "new": [
-  {
-   "company": "Nokia",
-   "title": "Photonic Integrated Circuits Test Coop",
-   "location": "United States",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42065",
-   "posted_utc": "2026-12-10T12:00Z",
-   "posted_hours_ago": 23.5,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-11T11:29Z",
-   "terms": [],
-   "source": [
-    "direct:oracle"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-11T11:39:22Z",
+ "elapsed_s": 305.8,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18046,
+   "items": 18050,
    "errors": 0
   },
   "zapply": {
@@ -75,12 +51,12 @@
   },
   "direct:greenhouse": {
    "ok": 501,
-   "items": 40330,
+   "items": 40327,
    "errors": 18
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16915,
+   "items": 16916,
    "errors": 16
   },
   "direct:apple": {
@@ -94,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 16,
-   "items": 886,
-   "errors": 89
+   "ok": 19,
+   "items": 1175,
+   "errors": 99
   },
   "direct:google": {
    "ok": 1,
@@ -185,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 137,
+ "errors": 147,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 968,
+ "skipped_out_of_time": 955,
  "family_seconds": {
-  "workday": 1774,
-  "oracle": 147,
-  "lever": 119,
-  "icims": 73,
-  "successfactors": 59,
-  "greenhouse": 59,
-  "ashby": 54,
-  "jibe": 53,
-  "smartrecruiters": 27,
-  "bamboohr": 23,
-  "avature": 18,
-  "eightfold": 17,
-  "workable": 13,
-  "rippling": 8,
+  "workday": 1783,
+  "oracle": 145,
+  "ashby": 75,
+  "icims": 72,
+  "greenhouse": 67,
+  "lever": 60,
+  "jibe": 56,
+  "successfactors": 53,
+  "smartrecruiters": 30,
+  "bamboohr": 21,
+  "avature": 20,
+  "eightfold": 16,
+  "workable": 15,
+  "rippling": 9,
   "tiktok": 6,
   "google": 4,
-  "ibm": 3,
   "deshaw": 2,
-  "recruitee": 1,
+  "talentbrew": 2,
+  "ibm": 2,
   "amazon": 1,
-  "talentbrew": 1,
+  "recruitee": 1,
   "apple": 1
  }
 }
