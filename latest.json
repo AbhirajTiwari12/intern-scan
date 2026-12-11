@@ -1,25 +1,48 @@
 {
- "run_utc": "2026-12-11T02:18:36Z",
- "elapsed_s": 305.6,
- "new_count": 1,
+ "run_utc": "2026-12-11T02:28:46Z",
+ "elapsed_s": 305.9,
+ "new_count": 2,
  "new": [
   {
-   "company": "Zurich Insurance",
-   "title": "Internal Control Testing Platform Intern",
-   "location": "",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
+   "company": "Amazon",
+   "title": "Application-Specific Integrated Circut (ASIC) Engineer Intern - Summer 2027, Project Leo",
+   "location": "Redmond, Washington, USA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
    "pursuing": false,
-   "url": "https://www.careers.zurich.com/job/Madrid-Internal-Control-Testing-Platform-Intern/1374886557/",
+   "url": "https://www.amazon.jobs/en/jobs/10626600/application-specific-integrated-circut-asic-engineer-intern-summer-2027-project-leo",
+   "posted_utc": "2026-12-11T12:00Z",
+   "posted_hours_ago": -9.5,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-11T02:28Z",
+   "terms": [],
+   "source": [
+    "direct:amazon"
+   ],
+   "eligibility": "us_person",
+   "eligibility_note": "Requirement: Due to applicable export control laws and regulations, candidates must be a U.S. citizen or national, U.S. permanent resident (i.e., current Green Card holder), or lawfully admit",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Adobe",
+   "title": "2027 Intern - Design Program Manager",
+   "location": "San Jose",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-adobe-external-experienced-R173614?s=gh-internships-2027",
    "posted_utc": null,
    "posted_hours_ago": null,
    "posted_precision": "none",
-   "first_seen_utc": "2026-12-11T02:18Z",
+   "first_seen_utc": "2026-12-11T02:28Z",
    "terms": [],
    "source": [
-    "direct:successfactors"
+    "zapply"
    ],
    "eligibility": "unknown",
    "eligibility_note": "",
@@ -75,12 +98,12 @@
   },
   "direct:greenhouse": {
    "ok": 501,
-   "items": 40331,
+   "items": 40334,
    "errors": 18
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16926,
+   "items": 16925,
    "errors": 16
   },
   "direct:apple": {
@@ -94,8 +117,8 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 10,
-   "items": 601,
+   "ok": 12,
+   "items": 789,
    "errors": 97
   },
   "direct:google": {
@@ -109,14 +132,14 @@
    "errors": 2
   },
   "direct:jibe": {
-   "ok": 80,
-   "items": 1710,
-   "errors": 1
+   "ok": 81,
+   "items": 1713,
+   "errors": 0
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7117,
-   "errors": 3
+   "ok": 140,
+   "items": 7119,
+   "errors": 2
   },
   "direct:workable": {
    "ok": 79,
@@ -124,9 +147,9 @@
    "errors": 5
   },
   "direct:eightfold": {
-   "ok": 9,
-   "items": 416,
-   "errors": 1
+   "ok": 10,
+   "items": 472,
+   "errors": 0
   },
   "direct:rippling": {
    "ok": 61,
@@ -164,9 +187,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1136,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -185,32 +208,32 @@
   }
  },
  "blocked_families": [],
- "errors": 149,
+ "errors": 145,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 966,
+ "skipped_out_of_time": 964,
  "family_seconds": {
-  "workday": 1813,
-  "lever": 171,
-  "oracle": 126,
-  "ashby": 46,
-  "greenhouse": 46,
-  "successfactors": 41,
-  "eightfold": 38,
-  "icims": 32,
+  "workday": 1679,
+  "lever": 140,
+  "greenhouse": 128,
+  "oracle": 128,
+  "ashby": 58,
+  "successfactors": 43,
+  "icims": 36,
   "jibe": 27,
-  "smartrecruiters": 22,
-  "bamboohr": 14,
-  "avature": 14,
-  "rippling": 12,
-  "workable": 7,
-  "tiktok": 5,
-  "google": 3,
+  "eightfold": 25,
+  "smartrecruiters": 24,
+  "bamboohr": 15,
+  "rippling": 14,
+  "avature": 13,
+  "workable": 8,
+  "tiktok": 6,
+  "google": 4,
+  "ibm": 3,
   "deshaw": 2,
-  "ibm": 2,
-  "apple": 1,
   "amazon": 1,
   "talentbrew": 1,
+  "apple": 1,
   "recruitee": 1
  }
 }
