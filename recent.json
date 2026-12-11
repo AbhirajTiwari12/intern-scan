@@ -1,26 +1,27 @@
 {
- "generated_utc": "2026-12-11T20:35:12Z",
+ "generated_utc": "2026-12-11T20:45:21Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-11T20:30:08Z",
-  "elapsed_s": 303.8,
-  "new_count": 6,
-  "errors": 149,
+  "run_utc": "2026-12-11T20:40:17Z",
+  "elapsed_s": 304.1,
+  "new_count": 2,
+  "errors": 136,
   "blocked_families": [],
-  "skipped_out_of_time": 956,
-  "direct_boards_ok": 1763,
-  "direct_boards_errors": 149,
+  "skipped_out_of_time": 965,
+  "direct_boards_ok": 1767,
+  "direct_boards_errors": 136,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
    "Groq",
    "NVIDIA",
+   "SpaceX",
+   "Zoox",
    "xAI"
   ]
  },
@@ -112,9 +113,9 @@
   {
    "company": "SpaceX",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 3479,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"spacex\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Stripe",
@@ -141,7 +142,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2639,
+   "postings": 2640,
    "err": ""
   },
   {
@@ -197,7 +198,7 @@
    "company": "Figma",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 149,
+   "postings": 148,
    "err": ""
   },
   {
@@ -343,9 +344,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 75,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -568,7 +569,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 777,
+   "postings": 778,
    "err": ""
   },
   {
@@ -603,7 +604,7 @@
    "company": "Skydio",
    "ats": "ashby",
    "ok": true,
-   "postings": 188,
+   "postings": 189,
    "err": ""
   },
   {
@@ -672,9 +673,9 @@
   {
    "company": "Zoox",
    "ats": "lever",
-   "ok": true,
+   "ok": false,
    "postings": 256,
-   "err": ""
+   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"zoox\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "ASML",
@@ -739,8 +740,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 555,
+ "count": 556,
  "items": [
+  {
+   "company": "Antares",
+   "title": "Directed Energy Intern - Summer 2027",
+   "location": "Los Angeles",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.ashbyhq.com/Antares/47ed8dfd-130d-4b5c-9e08-52b0152022c1",
+   "posted_utc": "2026-12-11T20:31Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-11T20:40Z",
+   "terms": [],
+   "source": [
+    "direct:ashby"
+   ],
+   "eligibility": "us_person",
+   "eligibility_note": "AR REQUIREMENTS To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-11T20:45Z",
+   "due_hour_utc": "2026-12-11T21:00Z",
+   "due_half_hour_utc": "2026-12-11T21:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-11T21:00Z"
+  },
+  {
+   "company": "Antares Nuclear",
+   "title": "Directed Energy Intern - Summer 2027",
+   "location": "Los Angeles",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.ashbyhq.com/Antares/47ed8dfd-130d-4b5c-9e08-52b0152022c1",
+   "posted_utc": "2026-12-11T20:31Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-11T20:40Z",
+   "terms": [],
+   "source": [
+    "direct:ashby"
+   ],
+   "eligibility": "us_person",
+   "eligibility_note": "AR REQUIREMENTS To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-11T20:45Z",
+   "due_hour_utc": "2026-12-11T21:00Z",
+   "due_half_hour_utc": "2026-12-11T21:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-11T21:00Z"
+  },
   {
    "company": "TikTok",
    "title": "Machine Learning Engineer - Intern (TikTok Privacy and Security) - 2027 Start",
@@ -17554,36 +17615,6 @@
    "due_hour_utc": "2026-12-08T21:00Z",
    "due_half_hour_utc": "2026-12-08T21:00Z",
    "fast": false,
-   "send_slot_utc": "2026-12-08T21:00Z"
-  },
-  {
-   "company": "IBM",
-   "title": "Application Developer-Cloud FullStack Intern",
-   "location": "BANGKOK, TH",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=140154",
-   "posted_utc": "2026-12-09T12:00Z",
-   "posted_hours_ago": -15.3,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-08T20:39Z",
-   "terms": [],
-   "source": [
-    "direct:ibm"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-08T20:45Z",
-   "due_hour_utc": "2026-12-08T21:00Z",
-   "due_half_hour_utc": "2026-12-08T21:00Z",
-   "fast": true,
    "send_slot_utc": "2026-12-08T21:00Z"
   }
  ],
