@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-11T06:28:22Z",
+ "generated_utc": "2026-12-11T06:38:28Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-11T06:23:19Z",
-  "elapsed_s": 303.5,
-  "new_count": 1,
-  "errors": 150,
+  "run_utc": "2026-12-11T06:33:24Z",
+  "elapsed_s": 304.2,
+  "new_count": 0,
+  "errors": 149,
   "blocked_families": [],
-  "skipped_out_of_time": 956,
-  "direct_boards_ok": 1762,
-  "direct_boards_errors": 150,
+  "skipped_out_of_time": 961,
+  "direct_boards_ok": 1758,
+  "direct_boards_errors": 149,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -197,7 +197,7 @@
    "company": "Figma",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 149,
+   "postings": 150,
    "err": ""
   },
   {
@@ -295,7 +295,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 179,
+   "postings": 178,
    "err": ""
   },
   {
@@ -17994,7 +17994,7 @@
    "send_slot_utc": "2026-12-08T07:00Z"
   }
  ],
- "backfill_count": 6,
+ "backfill_count": 5,
  "backfill": [
   {
    "company": "Robinhood",
@@ -18145,36 +18145,6 @@
    "due_half_hour_utc": "2026-12-09T14:00Z",
    "fast": false,
    "send_slot_utc": "2026-12-09T14:00Z"
-  },
-  {
-   "company": "Bask",
-   "title": "Technical Support Intern",
-   "location": "United States",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://apply.workable.com/bask-health-1/j/0F7C20F77C/",
-   "posted_utc": "2026-11-13T00:00Z",
-   "posted_hours_ago": 606.5,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-08T06:32Z",
-   "terms": [],
-   "source": [
-    "direct:workable"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-08T06:37Z",
-   "due_hour_utc": "2026-12-08T07:00Z",
-   "due_half_hour_utc": "2026-12-08T07:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-08T07:00Z"
   }
  ]
 }
