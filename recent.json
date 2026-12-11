@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-11T15:08:22Z",
+ "generated_utc": "2026-12-11T15:18:47Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-11T15:03:17Z",
-  "elapsed_s": 304.8,
+  "run_utc": "2026-12-11T15:13:43Z",
+  "elapsed_s": 303.5,
   "new_count": 1,
-  "errors": 140,
+  "errors": 145,
   "blocked_families": [],
-  "skipped_out_of_time": 967,
-  "direct_boards_ok": 1761,
-  "direct_boards_errors": 140,
+  "skipped_out_of_time": 964,
+  "direct_boards_ok": 1759,
+  "direct_boards_errors": 145,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -428,7 +428,7 @@
    "company": "Harvey",
    "ats": "ashby",
    "ok": true,
-   "postings": 342,
+   "postings": 341,
    "err": ""
   },
   {
@@ -741,6 +741,36 @@
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
  "count": 575,
  "items": [
+  {
+   "company": "Toyota",
+   "title": "Human-Centered AI Research Intern, Human Computer Interaction",
+   "location": "Los Altos, CA",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://jobs.lever.co/tri/84e8a9b2-9835-4e89-ab1a-f7915341237e",
+   "posted_utc": "2026-12-11T15:10Z",
+   "posted_hours_ago": 0.0,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-11T15:13Z",
+   "terms": [],
+   "source": [
+    "direct:lever"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-11T15:18Z",
+   "due_hour_utc": "2026-12-11T16:00Z",
+   "due_half_hour_utc": "2026-12-11T15:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-11T16:00Z"
+  },
   {
    "company": "Oshkosh",
    "title": "Test & Development Engineering Intern",
@@ -18155,36 +18185,6 @@
    "published_utc": "2026-12-08T15:48Z",
    "due_hour_utc": "2026-12-08T16:00Z",
    "due_half_hour_utc": "2026-12-08T16:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-08T16:00Z"
-  },
-  {
-   "company": "Renesas",
-   "title": "Mixed-Signal System Design Intern",
-   "location": "Austin, TX, us; Morrisville, North Carolina, us",
-   "tier": "C+",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://jobs.smartrecruiters.com/RenesasElectronics/744000166001572",
-   "posted_utc": "2026-12-08T15:03Z",
-   "posted_hours_ago": 0.2,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-08T15:12Z",
-   "terms": [],
-   "source": [
-    "direct:smartrecruiters"
-   ],
-   "eligibility": "us_person",
-   "eligibility_note": "on Statement . Renesas Electronics deals with dual-use technology that is subject to U.S. export controls regulations. Under these regulations it may be necessary for Renesas to obtain U.S. gove",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-08T15:17Z",
-   "due_hour_utc": "2026-12-08T16:00Z",
-   "due_half_hour_utc": "2026-12-08T15:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-08T16:00Z"
   }
