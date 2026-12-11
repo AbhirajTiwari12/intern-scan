@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-11T00:00:51Z",
+ "generated_utc": "2026-12-11T00:11:05Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-10T23:55:48Z",
-  "elapsed_s": 302.9,
-  "new_count": 0,
-  "errors": 145,
+  "run_utc": "2026-12-11T00:06:00Z",
+  "elapsed_s": 304.3,
+  "new_count": 1,
+  "errors": 151,
   "blocked_families": [],
-  "skipped_out_of_time": 962,
-  "direct_boards_ok": 1761,
-  "direct_boards_errors": 145,
+  "skipped_out_of_time": 955,
+  "direct_boards_ok": 1762,
+  "direct_boards_errors": 151,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -113,7 +113,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3467,
+   "postings": 3468,
    "err": ""
   },
   {
@@ -141,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2644,
+   "postings": 2645,
    "err": ""
   },
   {
@@ -155,7 +155,7 @@
    "company": "Cerebras",
    "ats": "ashby",
    "ok": true,
-   "postings": 111,
+   "postings": 112,
    "err": ""
   },
   {
@@ -295,7 +295,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 178,
+   "postings": 179,
    "err": ""
   },
   {
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -739,8 +739,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 650,
+ "count": 651,
  "items": [
+  {
+   "company": "Lucid",
+   "title": "Intern, ADAS Product Benchmarking & Analytics, Summer 2027",
+   "location": "Newark, CA",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://lucidmotors.com/careers/search/5290782007?gh_jid=5290782007",
+   "posted_utc": "2026-12-11T00:02Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-11T00:06Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-11T00:11Z",
+   "due_hour_utc": "2026-12-11T01:00Z",
+   "due_half_hour_utc": "2026-12-11T00:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-11T01:00Z"
+  },
   {
    "company": "Genentech",
    "title": "2027 Summer Intern - Agentic AI AI for Drug Discovery",

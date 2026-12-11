@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-10T23:55:48Z",
- "elapsed_s": 302.9,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-11T00:06:00Z",
+ "elapsed_s": 304.3,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Lucid",
+   "title": "Intern, ADAS Product Benchmarking & Analytics, Summer 2027",
+   "location": "Newark, CA",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://lucidmotors.com/careers/search/5290782007?gh_jid=5290782007",
+   "posted_utc": "2026-12-11T00:02Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-11T00:06Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,12 +75,12 @@
   },
   "direct:greenhouse": {
    "ok": 501,
-   "items": 40339,
+   "items": 40337,
    "errors": 18
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16914,
+   "items": 16915,
    "errors": 16
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 15,
-   "items": 828,
-   "errors": 96
+   "ok": 17,
+   "items": 1035,
+   "errors": 101
   },
   "direct:google": {
    "ok": 1,
@@ -81,7 +105,7 @@
   },
   "direct:icims": {
    "ok": 167,
-   "items": 1126,
+   "items": 1125,
    "errors": 2
   },
   "direct:jibe": {
@@ -91,7 +115,7 @@
   },
   "direct:lever": {
    "ok": 140,
-   "items": 7120,
+   "items": 7121,
    "errors": 2
   },
   "direct:workable": {
@@ -116,17 +140,17 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4416,
+   "items": 4414,
    "errors": 0
   },
   "direct:avature": {
    "ok": 4,
-   "items": 77,
+   "items": 76,
    "errors": 0
   },
   "direct:oracle": {
    "ok": 102,
-   "items": 4287,
+   "items": 4286,
    "errors": 1
   },
   "direct:tiktok": {
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1136,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 145,
+ "errors": 151,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 962,
+ "skipped_out_of_time": 955,
  "family_seconds": {
-  "workday": 1679,
-  "oracle": 132,
-  "successfactors": 112,
-  "lever": 88,
-  "greenhouse": 65,
-  "ashby": 50,
-  "jibe": 42,
-  "icims": 39,
-  "smartrecruiters": 23,
-  "eightfold": 23,
-  "bamboohr": 19,
-  "avature": 17,
-  "rippling": 12,
-  "workable": 11,
+  "workday": 1809,
+  "oracle": 162,
+  "lever": 131,
+  "icims": 79,
+  "successfactors": 74,
+  "greenhouse": 59,
+  "ashby": 56,
+  "jibe": 54,
+  "smartrecruiters": 29,
+  "bamboohr": 22,
+  "avature": 18,
+  "eightfold": 16,
+  "workable": 15,
+  "rippling": 9,
   "tiktok": 6,
-  "google": 2,
-  "amazon": 2,
-  "deshaw": 1,
-  "ibm": 1,
-  "recruitee": 1,
-  "talentbrew": 1,
+  "google": 4,
+  "talentbrew": 3,
+  "recruitee": 2,
+  "ibm": 2,
+  "deshaw": 2,
+  "amazon": 1,
   "apple": 1
  }
 }
