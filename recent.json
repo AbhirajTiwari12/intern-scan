@@ -1,15 +1,15 @@
 {
- "generated_utc": "2026-12-11T09:21:44Z",
+ "generated_utc": "2026-12-11T09:31:51Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-11T09:16:40Z",
-  "elapsed_s": 303.5,
-  "new_count": 2,
+  "run_utc": "2026-12-11T09:26:47Z",
+  "elapsed_s": 303.7,
+  "new_count": 0,
   "errors": 145,
   "blocked_families": [],
-  "skipped_out_of_time": 962,
-  "direct_boards_ok": 1761,
+  "skipped_out_of_time": 965,
+  "direct_boards_ok": 1758,
   "direct_boards_errors": 145,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
@@ -29,7 +29,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 703,
+   "postings": 704,
    "err": ""
   },
   {
@@ -120,7 +120,7 @@
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 726,
+   "postings": 727,
    "err": ""
   },
   {
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -463,7 +463,7 @@
    "company": "Isomorphic Labs",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 42,
+   "postings": 41,
    "err": ""
   },
   {
@@ -739,7 +739,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 574,
+ "count": 571,
  "items": [
   {
    "company": "Amazon",
@@ -18057,96 +18057,6 @@
    "due_half_hour_utc": "2026-12-08T11:00Z",
    "fast": false,
    "send_slot_utc": "2026-12-08T11:00Z"
-  },
-  {
-   "company": "TikTok",
-   "title": "TikTok Shop Partner Manager Project Intern (TikTok Shop - US Operation) - 2026 Start (BS/MS)",
-   "location": "Los Angeles, California, United States of America",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://lifeattiktok.com/search/7636104027887372549",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-08T09:26Z",
-   "terms": [],
-   "source": [
-    "direct:tiktok"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-08T09:31Z",
-   "due_hour_utc": "2026-12-08T10:00Z",
-   "due_half_hour_utc": "2026-12-08T10:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-08T10:00Z"
-  },
-  {
-   "company": "Bristol Myers Squibb",
-   "title": "Summer Intern \u2013 AI for Single-Cell & Spatial Genomics in Neurodegeneration",
-   "location": "Seattle 400 Dexter - WA - US",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1609308?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-08T09:26Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-08T09:31Z",
-   "due_hour_utc": "2026-12-08T10:00Z",
-   "due_half_hour_utc": "2026-12-08T10:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-08T10:00Z"
-  },
-  {
-   "company": "Bristol Myers Squibb",
-   "title": "Undergraduate Intern, Computational Sciences",
-   "location": "San Diego - CA - US",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1609307?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-08T09:26Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-08T09:31Z",
-   "due_hour_utc": "2026-12-08T10:00Z",
-   "due_half_hour_utc": "2026-12-08T10:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-08T10:00Z"
   }
  ],
  "backfill_count": 5,
