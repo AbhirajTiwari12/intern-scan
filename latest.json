@@ -1,8 +1,56 @@
 {
- "run_utc": "2026-12-11T13:21:26Z",
- "elapsed_s": 303.9,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-11T13:31:34Z",
+ "elapsed_s": 303.2,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Universal Health Services",
+   "title": "Application Analyst Intern - Data and Analytics",
+   "location": "KING OF PRUSSIA, Pennsylvania, United States",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://careers-uhsinc.icims.com/jobs/399382/login",
+   "posted_utc": "2026-12-10T14:57Z",
+   "posted_hours_ago": 22.6,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-11T13:31Z",
+   "terms": [],
+   "source": [
+    "direct:jibe"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "V2X",
+   "title": "Wiring Engineering Intern- Junior",
+   "location": "Indianapolis, Indiana, United States",
+   "tier": "C-",
+   "group": "2",
+   "crucial": false,
+   "group_label": "Group 2 (C- tier)",
+   "pursuing": false,
+   "url": "https://careers-gov2x.icims.com/jobs/70570/login",
+   "posted_utc": "2026-12-11T13:29Z",
+   "posted_hours_ago": 0.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-11T13:31Z",
+   "terms": [],
+   "source": [
+    "direct:jibe"
+   ],
+   "eligibility": "citizen_or_clearance",
+   "eligibility_note": "oad an unofficial transcript when applying). Must be able to obtain and maintain a US DoD secret clearance. At V2X, we are deeply committed to both equal employment opportunity, including protecti",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "skip_reason": "posting requires U.S. citizenship or a clearance"
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,12 +99,12 @@
   },
   "direct:greenhouse": {
    "ok": 501,
-   "items": 40319,
+   "items": 40315,
    "errors": 18
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16914,
+   "items": 16915,
    "errors": 16
   },
   "direct:apple": {
@@ -70,9 +118,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 11,
-   "items": 711,
-   "errors": 99
+   "ok": 14,
+   "items": 981,
+   "errors": 87
   },
   "direct:google": {
    "ok": 1,
@@ -86,13 +134,13 @@
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1702,
+   "items": 1703,
    "errors": 0
   },
   "direct:lever": {
-   "ok": 140,
-   "items": 7118,
-   "errors": 2
+   "ok": 139,
+   "items": 6809,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 79,
@@ -116,7 +164,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4414,
+   "items": 4415,
    "errors": 0
   },
   "direct:avature": {
@@ -161,32 +209,32 @@
   }
  },
  "blocked_families": [],
- "errors": 148,
+ "errors": 137,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 963,
+ "skipped_out_of_time": 972,
  "family_seconds": {
-  "workday": 1694,
-  "oracle": 131,
-  "lever": 98,
-  "greenhouse": 67,
-  "successfactors": 57,
-  "icims": 51,
-  "ashby": 48,
-  "jibe": 42,
-  "eightfold": 32,
-  "smartrecruiters": 27,
-  "bamboohr": 17,
-  "avature": 16,
+  "workday": 1691,
+  "lever": 324,
+  "oracle": 142,
+  "eightfold": 46,
+  "successfactors": 44,
+  "greenhouse": 37,
+  "icims": 31,
+  "ashby": 28,
+  "jibe": 26,
+  "smartrecruiters": 20,
+  "avature": 15,
+  "bamboohr": 14,
   "rippling": 12,
-  "workable": 12,
-  "tiktok": 5,
-  "google": 3,
-  "deshaw": 2,
-  "talentbrew": 1,
-  "amazon": 1,
-  "ibm": 1,
+  "workable": 7,
+  "tiktok": 4,
+  "google": 2,
+  "ibm": 2,
+  "talentbrew": 2,
+  "deshaw": 1,
   "recruitee": 1,
+  "amazon": 1,
   "apple": 1
  }
 }

@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-11T13:26:30Z",
+ "generated_utc": "2026-12-11T13:36:38Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-11T13:21:26Z",
-  "elapsed_s": 303.9,
-  "new_count": 0,
-  "errors": 148,
+  "run_utc": "2026-12-11T13:31:34Z",
+  "elapsed_s": 303.2,
+  "new_count": 1,
+  "errors": 137,
   "blocked_families": [],
-  "skipped_out_of_time": 963,
-  "direct_boards_ok": 1757,
-  "direct_boards_errors": 148,
+  "skipped_out_of_time": 972,
+  "direct_boards_ok": 1759,
+  "direct_boards_errors": 137,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -21,6 +21,7 @@
    "Google DeepMind",
    "Groq",
    "NVIDIA",
+   "Palantir",
    "xAI"
   ]
  },
@@ -324,7 +325,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -525,9 +526,9 @@
   {
    "company": "Palantir",
    "ats": "lever",
-   "ok": true,
+   "ok": false,
    "postings": 309,
-   "err": ""
+   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"palantir\"}: HTTPError HTTP Error 502: Bad Gateway"
   },
   {
    "company": "Periodic Labs",
@@ -739,8 +740,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 575,
+ "count": 576,
  "items": [
+  {
+   "company": "Universal Health Services",
+   "title": "Application Analyst Intern - Data and Analytics",
+   "location": "KING OF PRUSSIA, Pennsylvania, United States",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://careers-uhsinc.icims.com/jobs/399382/login",
+   "posted_utc": "2026-12-10T14:57Z",
+   "posted_hours_ago": 22.6,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-11T13:31Z",
+   "terms": [],
+   "source": [
+    "direct:jibe"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-11T13:36Z",
+   "due_hour_utc": "2026-12-11T14:00Z",
+   "due_half_hour_utc": "2026-12-11T14:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-11T14:00Z"
+  },
   {
    "company": "Schneider Electric",
    "title": "Intern / Apprentice / Trainee, Data and AI",
