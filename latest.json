@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-11T03:50:11Z",
- "elapsed_s": 304.6,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-11T04:00:25Z",
+ "elapsed_s": 304.8,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "ASML",
+   "title": "Internship - Manufacturing Engineer",
+   "location": "Wilton, CT, USA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": true,
+   "url": "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00360676?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-11T04:00Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,7 +75,7 @@
   },
   "direct:greenhouse": {
    "ok": 501,
-   "items": 40325,
+   "items": 40324,
    "errors": 18
   },
   "direct:ashby": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 41,
-   "items": 2405,
-   "errors": 59
+   "ok": 25,
+   "items": 1044,
+   "errors": 70
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +114,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 140,
-   "items": 7122,
-   "errors": 2
+   "ok": 139,
+   "items": 6956,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 79,
@@ -126,7 +150,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4337,
+   "items": 4336,
    "errors": 0
   },
   "direct:tiktok": {
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1136,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 107,
+ "errors": 120,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 973,
+ "skipped_out_of_time": 978,
  "family_seconds": {
-  "workday": 1802,
-  "oracle": 136,
-  "lever": 133,
-  "successfactors": 48,
-  "greenhouse": 47,
-  "ashby": 46,
-  "jibe": 30,
-  "icims": 29,
-  "smartrecruiters": 24,
-  "eightfold": 24,
-  "bamboohr": 16,
-  "avature": 15,
-  "rippling": 13,
-  "tiktok": 9,
-  "workable": 8,
+  "workday": 1705,
+  "lever": 200,
+  "oracle": 146,
+  "eightfold": 78,
+  "icims": 71,
+  "successfactors": 65,
+  "ashby": 63,
+  "greenhouse": 61,
+  "jibe": 46,
+  "smartrecruiters": 38,
+  "bamboohr": 27,
+  "avature": 18,
+  "workable": 15,
+  "rippling": 12,
+  "tiktok": 6,
   "google": 3,
+  "ibm": 3,
   "deshaw": 2,
-  "ibm": 1,
-  "talentbrew": 1,
-  "recruitee": 1,
   "amazon": 1,
+  "recruitee": 1,
+  "talentbrew": 1,
   "apple": 1
  }
 }
