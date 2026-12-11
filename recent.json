@@ -1,20 +1,21 @@
 {
- "generated_utc": "2026-12-11T22:47:32Z",
+ "generated_utc": "2026-12-11T22:57:51Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-11T22:42:26Z",
-  "elapsed_s": 305.7,
-  "new_count": 1,
-  "errors": 139,
+  "run_utc": "2026-12-11T22:52:48Z",
+  "elapsed_s": 303.5,
+  "new_count": 0,
+  "errors": 119,
   "blocked_families": [],
-  "skipped_out_of_time": 971,
-  "direct_boards_ok": 1758,
-  "direct_boards_errors": 139,
+  "skipped_out_of_time": 985,
+  "direct_boards_ok": 1764,
+  "direct_boards_errors": 119,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -56,7 +57,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 906,
+   "postings": 908,
    "err": ""
   },
   {
@@ -112,7 +113,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3472,
+   "postings": 3471,
    "err": ""
   },
   {
@@ -140,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2642,
+   "postings": 2644,
    "err": ""
   },
   {
@@ -161,7 +162,7 @@
    "company": "Cognition",
    "ats": "ashby",
    "ok": true,
-   "postings": 142,
+   "postings": 144,
    "err": ""
   },
   {
@@ -273,7 +274,7 @@
    "company": "Waymo",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 334,
+   "postings": 333,
    "err": ""
   },
   {
@@ -336,15 +337,15 @@
    "company": "Aurora",
    "ats": "ashby",
    "ok": true,
-   "postings": 81,
+   "postings": 82,
    "err": ""
   },
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 75,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -602,7 +603,7 @@
    "company": "Skydio",
    "ats": "ashby",
    "ok": true,
-   "postings": 190,
+   "postings": 189,
    "err": ""
   },
   {
