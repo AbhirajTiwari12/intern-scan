@@ -1,12 +1,36 @@
 {
- "run_utc": "2026-12-11T06:33:24Z",
+ "run_utc": "2026-12-11T06:43:37Z",
  "elapsed_s": 304.2,
- "new_count": 0,
- "new": [],
+ "new_count": 1,
+ "new": [
+  {
+   "company": "S&P Global",
+   "title": "Commercial Intern",
+   "location": "New York, NY",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-spgi-spgi-careers-332675?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-11T06:43Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18034,
+   "items": 18030,
    "errors": 0
   },
   "zapply": {
@@ -16,7 +40,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 331,
+   "items": 330,
    "errors": 0
   },
   "applyguy": {
@@ -51,7 +75,7 @@
   },
   "direct:greenhouse": {
    "ok": 501,
-   "items": 40322,
+   "items": 40320,
    "errors": 18
   },
   "direct:ashby": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 13,
-   "items": 784,
-   "errors": 99
+   "ok": 16,
+   "items": 968,
+   "errors": 104
   },
   "direct:google": {
    "ok": 1,
@@ -85,9 +109,9 @@
    "errors": 2
   },
   "direct:jibe": {
-   "ok": 81,
-   "items": 1706,
-   "errors": 0
+   "ok": 80,
+   "items": 1696,
+   "errors": 1
   },
   "direct:lever": {
    "ok": 140,
@@ -100,9 +124,9 @@
    "errors": 5
   },
   "direct:eightfold": {
-   "ok": 9,
-   "items": 380,
-   "errors": 1
+   "ok": 10,
+   "items": 471,
+   "errors": 0
   },
   "direct:rippling": {
    "ok": 61,
@@ -121,7 +145,7 @@
   },
   "direct:avature": {
    "ok": 4,
-   "items": 77,
+   "items": 76,
    "errors": 0
   },
   "direct:oracle": {
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 149,
+ "errors": 154,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 961,
+ "skipped_out_of_time": 953,
  "family_seconds": {
-  "workday": 1774,
-  "lever": 126,
-  "oracle": 126,
-  "eightfold": 61,
-  "greenhouse": 46,
-  "ashby": 44,
-  "successfactors": 43,
-  "icims": 32,
-  "jibe": 27,
-  "smartrecruiters": 23,
-  "bamboohr": 15,
-  "avature": 14,
-  "rippling": 12,
-  "workable": 7,
-  "tiktok": 6,
-  "google": 3,
+  "workday": 1775,
+  "oracle": 136,
+  "lever": 125,
+  "successfactors": 79,
+  "icims": 73,
+  "jibe": 72,
+  "greenhouse": 59,
+  "ashby": 51,
+  "smartrecruiters": 28,
+  "eightfold": 24,
+  "bamboohr": 22,
+  "avature": 18,
+  "workable": 14,
+  "rippling": 8,
+  "tiktok": 7,
+  "google": 4,
   "ibm": 2,
   "deshaw": 2,
-  "recruitee": 1,
   "amazon": 1,
+  "recruitee": 1,
   "talentbrew": 1,
-  "apple": 1
+  "apple": 0
  }
 }
