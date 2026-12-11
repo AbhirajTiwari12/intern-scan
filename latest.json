@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-11T06:12:56Z",
- "elapsed_s": 304.2,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-11T06:23:19Z",
+ "elapsed_s": 303.5,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "S&P Global",
+   "title": "Summer Intern, Americas Client Coverage",
+   "location": "New York, NY",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-spgi-spgi-careers-332673?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-11T06:23Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -16,7 +40,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 330,
+   "items": 331,
    "errors": 0
   },
   "applyguy": {
@@ -51,7 +75,7 @@
   },
   "direct:greenhouse": {
    "ok": 501,
-   "items": 40318,
+   "items": 40320,
    "errors": 18
   },
   "direct:ashby": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 14,
-   "items": 803,
-   "errors": 85
+   "ok": 15,
+   "items": 839,
+   "errors": 102
   },
   "direct:google": {
    "ok": 1,
@@ -121,13 +145,13 @@
   },
   "direct:avature": {
    "ok": 4,
-   "items": 76,
+   "items": 77,
    "errors": 0
   },
   "direct:oracle": {
-   "ok": 102,
-   "items": 4330,
-   "errors": 1
+   "ok": 103,
+   "items": 4340,
+   "errors": 0
   },
   "direct:tiktok": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 134,
+ "errors": 150,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 974,
+ "skipped_out_of_time": 956,
  "family_seconds": {
-  "workday": 1687,
-  "lever": 147,
-  "oracle": 140,
-  "icims": 73,
-  "successfactors": 56,
-  "greenhouse": 54,
-  "jibe": 52,
-  "ashby": 45,
-  "smartrecruiters": 27,
-  "bamboohr": 23,
+  "workday": 1781,
+  "oracle": 129,
+  "ashby": 66,
+  "icims": 65,
+  "lever": 61,
+  "successfactors": 60,
+  "jibe": 49,
+  "greenhouse": 44,
+  "smartrecruiters": 30,
+  "bamboohr": 20,
   "avature": 18,
   "eightfold": 16,
   "workable": 13,
   "rippling": 8,
-  "tiktok": 4,
+  "tiktok": 5,
+  "ibm": 4,
   "google": 3,
   "deshaw": 2,
   "recruitee": 2,
-  "ibm": 1,
-  "amazon": 1,
   "talentbrew": 1,
-  "apple": 0
+  "amazon": 1,
+  "apple": 1
  }
 }
