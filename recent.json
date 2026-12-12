@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-11T23:58:57Z",
+ "generated_utc": "2026-12-12T00:09:09Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-11T23:53:54Z",
-  "elapsed_s": 303.3,
-  "new_count": 1,
-  "errors": 149,
+  "run_utc": "2026-12-12T00:04:04Z",
+  "elapsed_s": 305.7,
+  "new_count": 6,
+  "errors": 148,
   "blocked_families": [],
-  "skipped_out_of_time": 959,
-  "direct_boards_ok": 1760,
-  "direct_boards_errors": 149,
+  "skipped_out_of_time": 964,
+  "direct_boards_ok": 1756,
+  "direct_boards_errors": 148,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -694,7 +694,7 @@
    "company": "Qualcomm",
    "ats": "eightfold",
    "ok": true,
-   "postings": 64,
+   "postings": 63,
    "err": ""
   },
   {
@@ -739,8 +739,168 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 525,
+ "count": 529,
  "items": [
+  {
+   "company": "Meta",
+   "title": "Research Scientist Intern - Machine Perception for Input and Interaction",
+   "location": "Burlingame, CA; Redmond, WA; Menlo Park, CA",
+   "tier": "A-",
+   "group": "top",
+   "crucial": true,
+   "group_label": "Top tier (B+ or above)",
+   "pursuing": false,
+   "url": "https://www.metacareers.com/jobs/1129574636745960",
+   "posted_utc": "2026-12-11T23:47Z",
+   "posted_hours_ago": 0.3,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-12T00:04Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-12T00:09Z",
+   "due_hour_utc": "2026-12-12T01:00Z",
+   "due_half_hour_utc": "2026-12-12T00:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-12T00:30Z"
+  },
+  {
+   "company": "Space Kinetic",
+   "title": "Software Engineering Development Program Intern - 3 Months - Path to Hire",
+   "location": "El Segundo, CA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/spacekinetic/jobs/5493997008",
+   "posted_utc": "2026-12-11T15:49Z",
+   "posted_hours_ago": 8.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-12T00:04Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-12T00:09Z",
+   "due_hour_utc": "2026-12-12T01:00Z",
+   "due_half_hour_utc": "2026-12-12T00:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-12T01:00Z"
+  },
+  {
+   "company": "Space Kinetic",
+   "title": "Software Engineer Intern - Firmware - Engineering Development Program",
+   "location": "El Segundo, CA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/spacekinetic/jobs/5482826008",
+   "posted_utc": "2026-12-11T15:49Z",
+   "posted_hours_ago": 8.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-12T00:04Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-12T00:09Z",
+   "due_hour_utc": "2026-12-12T01:00Z",
+   "due_half_hour_utc": "2026-12-12T00:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-12T01:00Z"
+  },
+  {
+   "company": "Port Authority NY NJ",
+   "title": "Summer Intern - Data Analysis & Performance Reporting",
+   "location": "Jersey City, NJ",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.jobvite.com/panynj/job/oNWdBfwh?nl=1&nl=1&fr=false",
+   "posted_utc": "2026-12-11T23:27Z",
+   "posted_hours_ago": 0.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-12T00:04Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-12T00:09Z",
+   "due_hour_utc": "2026-12-12T01:00Z",
+   "due_half_hour_utc": "2026-12-12T00:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-12T01:00Z"
+  },
+  {
+   "company": "CarMax",
+   "title": "Technology Intern",
+   "location": "Atlanta, GA",
+   "tier": "G4",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Atlanta/CarMax-Auto-Finance--Technology-Intern_JR-191466",
+   "posted_utc": "2026-12-11T00:00Z",
+   "posted_hours_ago": 24.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-12T00:04Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-12T00:09Z",
+   "due_hour_utc": "2026-12-12T01:00Z",
+   "due_half_hour_utc": "2026-12-12T00:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-12T01:00Z"
+  },
   {
    "company": "Robinhood",
    "title": "Financial Reporting Intern (Summer 2027)",
@@ -16639,40 +16799,42 @@
    "due_half_hour_utc": "2026-12-09T00:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-09T01:00Z"
-  },
+  }
+ ],
+ "backfill_count": 6,
+ "backfill": [
   {
-   "company": "Amazon",
-   "title": "Applied Scientist Intern, Prime Air Flight Sciences \u2014 Vehicle Design, Modeling, & Test,  Vehicle Design & Test, Prime Air-Dev",
-   "location": "Seattle, Washington, USA",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
+   "company": "Echodyne",
+   "title": "Radar Verification & Flight Test Intern",
+   "location": "Kirkland, WA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
    "pursuing": false,
-   "url": "https://www.amazon.jobs/en/jobs/10623992/applied-scientist-intern-prime-air-flight-sciences-vehicle-design-modeling-test-vehicle-design-test-prime-air-dev",
-   "posted_utc": "2026-12-08T12:00Z",
-   "posted_hours_ago": 12.1,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-09T00:03Z",
-   "terms": [],
-   "source": [
-    "direct:amazon"
+   "url": "https://job-boards.greenhouse.io/echodyneinternships/jobs/4734265006",
+   "posted_utc": "2026-12-08T02:34Z",
+   "posted_hours_ago": 93.5,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-12T00:04Z",
+   "terms": [
+    "Summer 2027"
    ],
-   "eligibility": "ok",
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
    "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-09T00:08Z",
-   "due_hour_utc": "2026-12-09T01:00Z",
-   "due_half_hour_utc": "2026-12-09T00:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-09T00:30Z"
-  }
- ],
- "backfill_count": 5,
- "backfill": [
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-12T00:09Z",
+   "due_hour_utc": "2026-12-12T01:00Z",
+   "due_half_hour_utc": "2026-12-12T00:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-12T01:00Z"
+  },
   {
    "company": "Robinhood",
    "title": "Crypto Partnership Intern (Summer 2027)",
