@@ -1,32 +1,8 @@
 {
- "run_utc": "2026-12-12T00:55:07Z",
- "elapsed_s": 303.5,
- "new_count": 1,
- "new": [
-  {
-   "company": "SAIC",
-   "title": "Technical Intern",
-   "location": "Reston, VA, United States",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619147",
-   "posted_utc": "2026-12-12T12:00Z",
-   "posted_hours_ago": -11.1,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-12T00:55Z",
-   "terms": [],
-   "source": [
-    "direct:oracle"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": true,
-   "dc_area": true
-  }
- ],
+ "run_utc": "2026-12-12T01:05:15Z",
+ "elapsed_s": 304.6,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -75,12 +51,12 @@
   },
   "direct:greenhouse": {
    "ok": 501,
-   "items": 40349,
+   "items": 40347,
    "errors": 18
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16913,
+   "items": 16914,
    "errors": 16
   },
   "direct:apple": {
@@ -94,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 13,
-   "items": 801,
-   "errors": 92
+   "ok": 14,
+   "items": 754,
+   "errors": 97
   },
   "direct:google": {
    "ok": 1,
@@ -114,9 +90,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 137,
-   "items": 6905,
-   "errors": 5
+   "ok": 140,
+   "items": 7121,
+   "errors": 2
   },
   "direct:workable": {
    "ok": 79,
@@ -145,7 +121,7 @@
   },
   "direct:avature": {
    "ok": 4,
-   "items": 78,
+   "items": 77,
    "errors": 0
   },
   "direct:oracle": {
@@ -185,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 145,
+ "errors": 147,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 968,
+ "skipped_out_of_time": 962,
  "family_seconds": {
-  "workday": 1687,
-  "lever": 247,
+  "workday": 1797,
+  "lever": 218,
   "oracle": 133,
-  "successfactors": 74,
-  "icims": 64,
-  "jibe": 49,
-  "ashby": 48,
-  "greenhouse": 42,
-  "smartrecruiters": 26,
-  "bamboohr": 21,
-  "avature": 16,
-  "eightfold": 14,
-  "workable": 13,
-  "rippling": 8,
-  "tiktok": 6,
+  "successfactors": 106,
+  "eightfold": 66,
+  "greenhouse": 51,
+  "ashby": 49,
+  "icims": 34,
+  "jibe": 27,
+  "smartrecruiters": 24,
+  "bamboohr": 16,
+  "avature": 14,
+  "rippling": 13,
+  "workable": 8,
+  "tiktok": 5,
   "google": 3,
+  "talentbrew": 2,
   "ibm": 2,
   "deshaw": 2,
   "recruitee": 1,
-  "talentbrew": 1,
   "amazon": 1,
-  "apple": 0
+  "apple": 1
  }
 }
