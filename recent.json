@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-12T10:10:38Z",
+ "generated_utc": "2026-12-12T10:20:47Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-12T10:05:34Z",
-  "elapsed_s": 303.5,
+  "run_utc": "2026-12-12T10:15:41Z",
+  "elapsed_s": 305.7,
   "new_count": 0,
-  "errors": 185,
+  "errors": 157,
   "blocked_families": [],
-  "skipped_out_of_time": 969,
-  "direct_boards_ok": 1714,
-  "direct_boards_errors": 185,
+  "skipped_out_of_time": 951,
+  "direct_boards_ok": 1760,
+  "direct_boards_errors": 157,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -681,7 +681,7 @@
    "ats": "workday",
    "ok": false,
    "postings": 224,
-   "err": "wd3.myworkdayjobs.com\", \"site\": \"asmlext1\", \"tenant\": \"asml\"}: JSONDecodeError Expecting value: line 1 column 1 (char 0)"
+   "err": "\"host\": \"asml.wd3.myworkdayjobs.com\", \"site\": \"asmlext1\", \"tenant\": \"asml\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "d_model",
@@ -694,7 +694,7 @@
    "company": "Qualcomm",
    "ats": "eightfold",
    "ok": true,
-   "postings": 64,
+   "postings": 63,
    "err": ""
   },
   {
