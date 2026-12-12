@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-12T11:01:34Z",
+ "generated_utc": "2026-12-12T11:11:40Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-12T10:56:30Z",
-  "elapsed_s": 303.5,
-  "new_count": 0,
-  "errors": 136,
+  "run_utc": "2026-12-12T11:06:36Z",
+  "elapsed_s": 303.9,
+  "new_count": 1,
+  "errors": 148,
   "blocked_families": [],
-  "skipped_out_of_time": 966,
-  "direct_boards_ok": 1766,
-  "direct_boards_errors": 136,
+  "skipped_out_of_time": 960,
+  "direct_boards_ok": 1760,
+  "direct_boards_errors": 148,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -16330,8 +16330,40 @@
    "send_slot_utc": "2026-12-09T12:00Z"
   }
  ],
- "backfill_count": 8,
+ "backfill_count": 9,
  "backfill": [
+  {
+   "company": "General Dynamics",
+   "title": "Test Automation Engineering Intern",
+   "location": "Scottsdale, AZ",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://careers-gdms.icims.com/jobs/88072/job?mobile=true&needsRedirect=false",
+   "posted_utc": "2026-12-09T00:00Z",
+   "posted_hours_ago": 83.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-12T11:06Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-12T11:11Z",
+   "due_hour_utc": "2026-12-12T12:00Z",
+   "due_half_hour_utc": "2026-12-12T11:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-12T12:00Z"
+  },
   {
    "company": "Cantor Fitzgerald",
    "title": "FPGA Technology Intern",
