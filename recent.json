@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-12T08:18:17Z",
+ "generated_utc": "2026-12-12T08:28:25Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-12T08:13:13Z",
-  "elapsed_s": 304.7,
-  "new_count": 1,
-  "errors": 208,
+  "run_utc": "2026-12-12T08:23:22Z",
+  "elapsed_s": 303.1,
+  "new_count": 0,
+  "errors": 191,
   "blocked_families": [],
-  "skipped_out_of_time": 901,
-  "direct_boards_ok": 1759,
-  "direct_boards_errors": 208,
+  "skipped_out_of_time": 917,
+  "direct_boards_ok": 1760,
+  "direct_boards_errors": 191,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -345,7 +345,7 @@
    "ats": "workday",
    "ok": false,
    "postings": 75,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ".com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: JSONDecodeError Expecting value: line 1 column 1 (char 0)"
   },
   {
    "company": "Brex",
@@ -681,7 +681,7 @@
    "ats": "workday",
    "ok": false,
    "postings": 224,
-   "err": "wd3.myworkdayjobs.com\", \"site\": \"asmlext1\", \"tenant\": \"asml\"}: JSONDecodeError Expecting value: line 1 column 1 (char 0)"
+   "err": "\"host\": \"asml.wd3.myworkdayjobs.com\", \"site\": \"asmlext1\", \"tenant\": \"asml\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "d_model",
@@ -709,7 +709,7 @@
    "ats": "workday",
    "ok": false,
    "postings": 151,
-   "err": "rs.wd5.myworkdayjobs.com\", \"site\": \"Careers_GM\", \"tenant\": \"generalmotors\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "ayjobs.com\", \"site\": \"Careers_GM\", \"tenant\": \"generalmotors\"}: JSONDecodeError Expecting value: line 1 column 1 (char 0)"
   }
  ],
  "sections": [
