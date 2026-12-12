@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-12T01:10:19Z",
+ "generated_utc": "2026-12-12T01:20:32Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-12T01:05:15Z",
-  "elapsed_s": 304.6,
+  "run_utc": "2026-12-12T01:15:27Z",
+  "elapsed_s": 304.3,
   "new_count": 0,
-  "errors": 147,
+  "errors": 130,
   "blocked_families": [],
-  "skipped_out_of_time": 962,
-  "direct_boards_ok": 1759,
-  "direct_boards_errors": 147,
+  "skipped_out_of_time": 975,
+  "direct_boards_ok": 1763,
+  "direct_boards_errors": 130,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -29,7 +29,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 715,
+   "postings": 716,
    "err": ""
   },
   {
@@ -113,7 +113,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3473,
+   "postings": 3475,
    "err": ""
   },
   {
@@ -141,14 +141,14 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2638,
+   "postings": 2639,
    "err": ""
   },
   {
    "company": "Applied Intuition",
    "ats": "ashby",
    "ok": true,
-   "postings": 260,
+   "postings": 259,
    "err": ""
   },
   {
@@ -739,7 +739,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 522,
+ "count": 521,
  "items": [
   {
    "company": "SAIC",
@@ -16539,36 +16539,6 @@
    "due_hour_utc": "2026-12-09T02:00Z",
    "due_half_hour_utc": "2026-12-09T02:00Z",
    "fast": true,
-   "send_slot_utc": "2026-12-09T02:00Z"
-  },
-  {
-   "company": "Medtronic",
-   "title": "Business Support Intern Benelux",
-   "location": "2 Locations",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://medtronic.wd1.myworkdayjobs.com/redeploymentmedtroniccareers/job/Heerlen-Limburg-Netherlands/Intern-Business-Support-Benelux_R70695",
-   "posted_utc": "2026-12-08T19:15Z",
-   "posted_hours_ago": 6.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-09T01:15Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-09T01:20Z",
-   "due_hour_utc": "2026-12-09T02:00Z",
-   "due_half_hour_utc": "2026-12-09T01:30Z",
-   "fast": false,
    "send_slot_utc": "2026-12-09T02:00Z"
   }
  ],
