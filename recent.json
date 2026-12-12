@@ -1,21 +1,20 @@
 {
- "generated_utc": "2026-12-12T13:13:56Z",
+ "generated_utc": "2026-12-12T13:24:06Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-12T13:08:51Z",
-  "elapsed_s": 304.2,
+  "run_utc": "2026-12-12T13:19:01Z",
+  "elapsed_s": 304.6,
   "new_count": 0,
-  "errors": 144,
+  "errors": 117,
   "blocked_families": [],
-  "skipped_out_of_time": 965,
-  "direct_boards_ok": 1759,
-  "direct_boards_errors": 144,
+  "skipped_out_of_time": 970,
+  "direct_boards_ok": 1781,
+  "direct_boards_errors": 117,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -204,7 +203,7 @@
    "company": "Google",
    "ats": "google",
    "ok": true,
-   "postings": 73,
+   "postings": 74,
    "err": ""
   },
   {
@@ -343,9 +342,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 75,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -694,7 +693,7 @@
    "company": "Qualcomm",
    "ats": "eightfold",
    "ok": true,
-   "postings": 63,
+   "postings": 64,
    "err": ""
   },
   {
@@ -739,7 +738,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 505,
+ "count": 504,
  "items": [
   {
    "company": "Oracle",
@@ -16026,36 +16025,6 @@
    "due_half_hour_utc": "2026-12-09T14:30Z",
    "fast": true,
    "send_slot_utc": "2026-12-09T14:30Z"
-  },
-  {
-   "company": "Eversource Energy",
-   "title": "2027 Summer: Transmission System Planning Interns",
-   "location": "Westwood, MA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-eversource-externalsite-R-032377?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-09T13:09Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-09T13:14Z",
-   "due_hour_utc": "2026-12-09T14:00Z",
-   "due_half_hour_utc": "2026-12-09T13:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-09T14:00Z"
   }
  ],
  "backfill_count": 9,
