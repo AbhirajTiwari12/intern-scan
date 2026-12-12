@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-12T18:04:18Z",
- "elapsed_s": 303.0,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-12T18:14:30Z",
+ "elapsed_s": 303.2,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "GM",
+   "title": "2027 Summer Intern - Warehouse Operations Intern",
+   "location": "3 Locations",
+   "tier": "C+",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": true,
+   "url": "https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202619684?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-12T18:14Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -16,7 +40,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 330,
+   "items": 331,
    "errors": 0
   },
   "applyguy": {
@@ -51,12 +75,12 @@
   },
   "direct:greenhouse": {
    "ok": 501,
-   "items": 40350,
+   "items": 40349,
    "errors": 18
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16921,
+   "items": 16923,
    "errors": 16
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 14,
-   "items": 865,
-   "errors": 76
+   "ok": 15,
+   "items": 805,
+   "errors": 99
   },
   "direct:google": {
    "ok": 1,
@@ -100,9 +124,9 @@
    "errors": 5
   },
   "direct:eightfold": {
-   "ok": 9,
-   "items": 417,
-   "errors": 1
+   "ok": 10,
+   "items": 473,
+   "errors": 0
   },
   "direct:rippling": {
    "ok": 61,
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1129,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,31 +185,31 @@
   }
  },
  "blocked_families": [],
- "errors": 126,
+ "errors": 147,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 983,
+ "skipped_out_of_time": 959,
  "family_seconds": {
-  "workday": 1648,
-  "oracle": 147,
+  "workday": 1716,
+  "oracle": 150,
   "lever": 92,
-  "icims": 73,
-  "successfactors": 72,
-  "greenhouse": 54,
-  "jibe": 53,
-  "ashby": 46,
-  "eightfold": 34,
-  "smartrecruiters": 30,
-  "bamboohr": 22,
-  "avature": 17,
-  "workable": 13,
-  "rippling": 8,
+  "greenhouse": 86,
+  "icims": 76,
+  "ashby": 66,
+  "successfactors": 53,
+  "jibe": 45,
+  "smartrecruiters": 28,
+  "eightfold": 28,
+  "bamboohr": 24,
+  "avature": 16,
+  "workable": 14,
+  "rippling": 14,
   "tiktok": 5,
   "google": 3,
+  "amazon": 2,
   "ibm": 2,
-  "recruitee": 2,
   "deshaw": 2,
-  "amazon": 1,
+  "recruitee": 2,
   "talentbrew": 1,
   "apple": 1
  }
