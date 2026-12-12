@@ -1,21 +1,20 @@
 {
- "generated_utc": "2026-12-12T06:15:56Z",
+ "generated_utc": "2026-12-12T06:26:11Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-12T06:10:52Z",
-  "elapsed_s": 303.5,
+  "run_utc": "2026-12-12T06:21:05Z",
+  "elapsed_s": 305.6,
   "new_count": 0,
-  "errors": 149,
+  "errors": 140,
   "blocked_families": [],
-  "skipped_out_of_time": 961,
-  "direct_boards_ok": 1758,
-  "direct_boards_errors": 149,
+  "skipped_out_of_time": 966,
+  "direct_boards_ok": 1762,
+  "direct_boards_errors": 140,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -324,7 +323,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -343,9 +342,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 75,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -739,7 +738,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 508,
+ "count": 507,
  "items": [
   {
    "company": "Internships at Echodyne",
@@ -16121,36 +16120,6 @@
    "due_half_hour_utc": "2026-12-09T08:00Z",
    "fast": false,
    "send_slot_utc": "2026-12-09T08:00Z"
-  },
-  {
-   "company": "Emerson",
-   "title": "Cloud Software Engineering Intern",
-   "location": "Austin, TX, United States",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008995",
-   "posted_utc": "2026-12-09T12:00Z",
-   "posted_hours_ago": -5.7,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-09T06:20Z",
-   "terms": [],
-   "source": [
-    "direct:oracle"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-09T06:26Z",
-   "due_hour_utc": "2026-12-09T07:00Z",
-   "due_half_hour_utc": "2026-12-09T06:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-09T07:00Z"
   }
  ],
  "backfill_count": 6,
