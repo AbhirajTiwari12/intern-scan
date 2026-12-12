@@ -1,20 +1,21 @@
 {
- "generated_utc": "2026-12-12T04:03:25Z",
+ "generated_utc": "2026-12-12T04:13:33Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-12T03:58:22Z",
-  "elapsed_s": 302.9,
+  "run_utc": "2026-12-12T04:08:30Z",
+  "elapsed_s": 303.2,
   "new_count": 0,
-  "errors": 138,
+  "errors": 147,
   "blocked_families": [],
-  "skipped_out_of_time": 970,
+  "skipped_out_of_time": 961,
   "direct_boards_ok": 1760,
-  "direct_boards_errors": 138,
+  "direct_boards_errors": 147,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -342,9 +343,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 75,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
