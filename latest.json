@@ -1,12 +1,38 @@
 {
- "run_utc": "2026-12-12T10:36:11Z",
- "elapsed_s": 303.5,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-12T10:46:15Z",
+ "elapsed_s": 303.2,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Cantor Fitzgerald",
+   "title": "FPGA Technology Intern",
+   "location": "NYC",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250628",
+   "posted_utc": "2026-12-03T23:55Z",
+   "posted_hours_ago": 202.8,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-12T10:46Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18066,
+   "items": 18067,
    "errors": 0
   },
   "zapply": {
@@ -70,9 +96,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 27,
-   "items": 1600,
-   "errors": 69
+   "ok": 15,
+   "items": 985,
+   "errors": 93
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +116,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 6931,
-   "errors": 3
+   "ok": 140,
+   "items": 7122,
+   "errors": 2
   },
   "direct:workable": {
    "ok": 79,
@@ -161,32 +187,32 @@
   }
  },
  "blocked_families": [],
- "errors": 119,
+ "errors": 142,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 977,
+ "skipped_out_of_time": 965,
  "family_seconds": {
-  "workday": 1742,
-  "oracle": 130,
-  "lever": 96,
-  "successfactors": 74,
-  "icims": 63,
-  "jibe": 49,
-  "greenhouse": 43,
-  "ashby": 40,
-  "smartrecruiters": 28,
-  "eightfold": 24,
-  "bamboohr": 17,
-  "avature": 17,
-  "workable": 12,
-  "rippling": 8,
-  "tiktok": 4,
-  "google": 3,
-  "deshaw": 2,
+  "workday": 1770,
+  "oracle": 125,
+  "lever": 122,
+  "successfactors": 46,
+  "eightfold": 38,
+  "greenhouse": 35,
+  "ashby": 33,
+  "icims": 27,
+  "jibe": 25,
+  "smartrecruiters": 20,
+  "bamboohr": 13,
+  "avature": 13,
+  "rippling": 12,
+  "workable": 6,
+  "tiktok": 3,
+  "google": 2,
+  "deshaw": 1,
   "ibm": 1,
   "recruitee": 1,
-  "talentbrew": 1,
   "amazon": 1,
+  "talentbrew": 1,
   "apple": 0
  }
 }

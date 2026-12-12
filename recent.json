@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-12T10:41:14Z",
+ "generated_utc": "2026-12-12T10:51:18Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-12T10:36:11Z",
-  "elapsed_s": 303.5,
-  "new_count": 0,
-  "errors": 119,
+  "run_utc": "2026-12-12T10:46:15Z",
+  "elapsed_s": 303.2,
+  "new_count": 1,
+  "errors": 142,
   "blocked_families": [],
-  "skipped_out_of_time": 977,
-  "direct_boards_ok": 1772,
-  "direct_boards_errors": 119,
+  "skipped_out_of_time": 965,
+  "direct_boards_ok": 1761,
+  "direct_boards_errors": 142,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -16360,8 +16360,40 @@
    "send_slot_utc": "2026-12-09T12:00Z"
   }
  ],
- "backfill_count": 7,
+ "backfill_count": 8,
  "backfill": [
+  {
+   "company": "Cantor Fitzgerald",
+   "title": "FPGA Technology Intern",
+   "location": "NYC",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250628",
+   "posted_utc": "2026-12-03T23:55Z",
+   "posted_hours_ago": 202.8,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-12T10:46Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-12T10:51Z",
+   "due_hour_utc": "2026-12-12T11:00Z",
+   "due_half_hour_utc": "2026-12-12T11:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-12T11:00Z"
+  },
   {
    "company": "Walmart",
    "title": "(USA) Summer 2027 Corporate Intern:  Fulfillment and Automation Intern",
