@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-12T11:32:10Z",
+ "generated_utc": "2026-12-12T11:42:17Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-12T11:27:07Z",
-  "elapsed_s": 303.5,
+  "run_utc": "2026-12-12T11:37:14Z",
+  "elapsed_s": 303.4,
   "new_count": 0,
-  "errors": 126,
+  "errors": 116,
   "blocked_families": [],
-  "skipped_out_of_time": 974,
-  "direct_boards_ok": 1768,
-  "direct_boards_errors": 126,
+  "skipped_out_of_time": 977,
+  "direct_boards_ok": 1775,
+  "direct_boards_errors": 116,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -739,7 +739,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 508,
+ "count": 506,
  "items": [
   {
    "company": "Oracle",
@@ -16086,68 +16086,6 @@
    "due_half_hour_utc": "2026-12-09T12:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-09T13:00Z"
-  },
-  {
-   "company": "IBM",
-   "title": "Process Associate Intern",
-   "location": "Multiple Cities",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=147632",
-   "posted_utc": "2026-12-09T12:00Z",
-   "posted_hours_ago": -0.4,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-09T11:37Z",
-   "terms": [],
-   "source": [
-    "direct:ibm"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-09T11:42Z",
-   "due_hour_utc": "2026-12-09T12:00Z",
-   "due_half_hour_utc": "2026-12-09T12:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-09T12:00Z"
-  },
-  {
-   "company": "Ascension",
-   "title": "Technology Analyst Intern",
-   "location": "Remote in USA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jobs.ascension.org/us/en/job/33927",
-   "posted_utc": "2026-12-09T11:14Z",
-   "posted_hours_ago": 0.4,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-09T11:37Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-09T11:42Z",
-   "due_hour_utc": "2026-12-09T12:00Z",
-   "due_half_hour_utc": "2026-12-09T12:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-09T12:00Z"
   }
  ],
  "backfill_count": 9,
