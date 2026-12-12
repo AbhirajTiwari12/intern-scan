@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-12T23:25:03Z",
+ "generated_utc": "2026-12-12T23:35:18Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-12T23:20:00Z",
-  "elapsed_s": 303.3,
-  "new_count": 0,
-  "errors": 124,
+  "run_utc": "2026-12-12T23:30:13Z",
+  "elapsed_s": 304.9,
+  "new_count": 1,
+  "errors": 129,
   "blocked_families": [],
-  "skipped_out_of_time": 981,
-  "direct_boards_ok": 1763,
-  "direct_boards_errors": 124,
+  "skipped_out_of_time": 970,
+  "direct_boards_ok": 1769,
+  "direct_boards_errors": 129,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -57,7 +57,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 905,
+   "postings": 904,
    "err": ""
   },
   {
@@ -739,8 +739,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 396,
+ "count": 395,
  "items": [
+  {
+   "company": "AMETEK",
+   "title": "Collegeville Winter Engineering Intern PA 19426",
+   "location": "Collegeville, US",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/successfactors-ametek-1457785100?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-12T23:30Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-12T23:35Z",
+   "due_hour_utc": "2026-12-13T00:00Z",
+   "due_half_hour_utc": "2026-12-13T00:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-13T00:00Z"
+  },
   {
    "company": "Genuine Parts Company",
    "title": "Technology Intern, Cybersecurity",
@@ -12706,68 +12736,6 @@
    "published_utc": "2026-12-09T23:47Z",
    "due_hour_utc": "2026-12-10T00:00Z",
    "due_half_hour_utc": "2026-12-10T00:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-10T00:00Z"
-  },
-  {
-   "company": "Baxter International",
-   "title": "Intern, Digital Applications SW-Systems",
-   "location": "Raleigh, North Carolina",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-baxter-baxter-JR-214575?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-09T23:21Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-09T23:26Z",
-   "due_hour_utc": "2026-12-10T00:00Z",
-   "due_half_hour_utc": "2026-12-09T23:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-10T00:00Z"
-  },
-  {
-   "company": "Gd Ais",
-   "title": "Software Engineering Intern",
-   "location": "Dedham, MA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://careers-gdms.icims.com/jobs/88962/software-engineering-intern/job",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-09T23:21Z",
-   "terms": [
-    "Not specified"
-   ],
-   "source": [
-    "applyguy"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-09T23:26Z",
-   "due_hour_utc": "2026-12-10T00:00Z",
-   "due_half_hour_utc": "2026-12-09T23:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-10T00:00Z"
   }
