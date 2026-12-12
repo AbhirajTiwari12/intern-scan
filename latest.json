@@ -1,12 +1,38 @@
 {
- "run_utc": "2026-12-12T00:24:28Z",
- "elapsed_s": 302.9,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-12T00:34:39Z",
+ "elapsed_s": 304.8,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "The Clearing House",
+   "title": "Chips Tech Intern",
+   "location": "Winston-Salem, NC; NYC",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--CHIPs-Tech_JR100252",
+   "posted_utc": "2026-12-11T00:00Z",
+   "posted_hours_ago": 24.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-12T00:34Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18057,
+   "items": 18067,
    "errors": 0
   },
   "zapply": {
@@ -21,7 +47,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 344,
+   "items": 341,
    "errors": 0
   },
   "swejoblists": {
@@ -51,12 +77,12 @@
   },
   "direct:greenhouse": {
    "ok": 501,
-   "items": 40338,
+   "items": 40343,
    "errors": 18
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16916,
+   "items": 16915,
    "errors": 16
   },
   "direct:apple": {
@@ -70,9 +96,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 14,
-   "items": 774,
-   "errors": 92
+   "ok": 11,
+   "items": 749,
+   "errors": 98
   },
   "direct:google": {
    "ok": 1,
@@ -131,7 +157,7 @@
   },
   "direct:tiktok": {
    "ok": 1,
-   "items": 309,
+   "items": 308,
    "errors": 0
   },
   "direct:talentbrew": {
@@ -161,31 +187,31 @@
   }
  },
  "blocked_families": [],
- "errors": 142,
+ "errors": 148,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 967,
+ "skipped_out_of_time": 964,
  "family_seconds": {
-  "workday": 1758,
-  "oracle": 145,
-  "lever": 98,
-  "greenhouse": 61,
-  "successfactors": 57,
-  "ashby": 46,
-  "icims": 40,
-  "jibe": 35,
-  "eightfold": 31,
-  "smartrecruiters": 23,
-  "bamboohr": 17,
+  "workday": 1719,
+  "oracle": 131,
+  "lever": 123,
+  "ashby": 55,
+  "eightfold": 54,
+  "greenhouse": 51,
+  "successfactors": 47,
+  "icims": 32,
+  "jibe": 27,
+  "smartrecruiters": 24,
+  "bamboohr": 16,
+  "rippling": 14,
   "avature": 14,
-  "rippling": 11,
-  "workable": 10,
-  "tiktok": 6,
-  "ibm": 3,
-  "google": 2,
+  "workable": 8,
+  "tiktok": 4,
+  "google": 3,
   "deshaw": 2,
+  "talentbrew": 2,
+  "ibm": 2,
   "amazon": 1,
-  "talentbrew": 1,
   "recruitee": 1,
   "apple": 1
  }
