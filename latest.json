@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-12T21:07:43Z",
- "elapsed_s": 304.4,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-12T21:17:54Z",
+ "elapsed_s": 304.1,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Genuine Parts Company",
+   "title": "Technology Intern, Cybersecurity",
+   "location": "United States",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/1YS?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-12T21:17Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -36,7 +60,7 @@
   },
   "vanshb03": {
    "ok": 1,
-   "items": 2273,
+   "items": 2274,
    "errors": 0
   },
   "speedyapply": {
@@ -51,7 +75,7 @@
   },
   "direct:greenhouse": {
    "ok": 501,
-   "items": 40352,
+   "items": 40349,
    "errors": 18
   },
   "direct:ashby": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 19,
-   "items": 984,
-   "errors": 87
+   "ok": 13,
+   "items": 878,
+   "errors": 89
   },
   "direct:google": {
    "ok": 1,
@@ -101,7 +125,7 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 471,
+   "items": 473,
    "errors": 0
   },
   "direct:rippling": {
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1129,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,27 +185,27 @@
   }
  },
  "blocked_families": [],
- "errors": 136,
+ "errors": 137,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 967,
+ "skipped_out_of_time": 971,
  "family_seconds": {
   "workday": 1712,
-  "oracle": 142,
-  "lever": 106,
-  "greenhouse": 72,
-  "ashby": 56,
-  "successfactors": 54,
-  "icims": 42,
-  "eightfold": 41,
-  "jibe": 39,
-  "smartrecruiters": 30,
-  "bamboohr": 21,
+  "oracle": 145,
+  "lever": 96,
+  "icims": 73,
+  "greenhouse": 64,
+  "ashby": 64,
+  "successfactors": 62,
+  "jibe": 56,
+  "smartrecruiters": 28,
+  "bamboohr": 25,
+  "eightfold": 18,
   "avature": 17,
-  "workable": 13,
-  "rippling": 12,
-  "tiktok": 4,
-  "google": 3,
+  "workable": 14,
+  "rippling": 9,
+  "tiktok": 5,
+  "google": 4,
   "ibm": 2,
   "deshaw": 2,
   "recruitee": 1,
