@@ -1,8 +1,55 @@
 {
- "run_utc": "2026-12-12T07:42:42Z",
- "elapsed_s": 303.3,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-12T07:52:51Z",
+ "elapsed_s": 319.7,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "Walmart",
+   "title": "(USA) Summer 2027 Corporate Intern:  Fulfillment and Automation Intern",
+   "location": "(USA) Together Building AR Bentonville Home Office",
+   "tier": "G4",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/XMLNAME--USA--Summer-2027-Corporate-Intern---Fulfillment-and-Automation-Intern_R-2725223",
+   "posted_utc": "2026-12-09T07:52Z",
+   "posted_hours_ago": 72.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-12T07:52Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Walmart",
+   "title": "Summer 2027 Corporate Intern: APD Automation Engineer - Masters",
+   "location": "Bentonville, AR",
+   "tier": "G4",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Bentonville-AR/Summer-2027-Corporate-Intern--APD-Automation-Engineer---Masters_R-2728213",
+   "posted_utc": "2026-12-12T01:52Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-12T07:52Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -56,7 +103,7 @@
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16915,
+   "items": 16917,
    "errors": 16
   },
   "direct:apple": {
@@ -70,9 +117,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 8,
-   "items": 414,
-   "errors": 134
+   "ok": 23,
+   "items": 1212,
+   "errors": 194
   },
   "direct:google": {
    "ok": 1,
@@ -161,32 +208,32 @@
   }
  },
  "blocked_families": [],
- "errors": 183,
+ "errors": 243,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 931,
+ "skipped_out_of_time": 856,
  "family_seconds": {
-  "workday": 1686,
-  "oracle": 135,
-  "lever": 127,
-  "successfactors": 48,
-  "eightfold": 38,
-  "icims": 38,
-  "greenhouse": 36,
-  "ashby": 31,
-  "jibe": 25,
-  "smartrecruiters": 20,
-  "avature": 15,
-  "bamboohr": 14,
-  "rippling": 11,
-  "workable": 6,
+  "workday": 1791,
+  "lever": 128,
+  "oracle": 125,
+  "ashby": 53,
+  "successfactors": 52,
+  "greenhouse": 49,
+  "icims": 46,
+  "jibe": 27,
+  "eightfold": 26,
+  "smartrecruiters": 24,
+  "avature": 14,
+  "bamboohr": 13,
+  "rippling": 12,
+  "workable": 7,
   "tiktok": 4,
-  "google": 2,
+  "google": 4,
   "deshaw": 2,
   "ibm": 2,
+  "talentbrew": 1,
   "amazon": 1,
   "recruitee": 1,
-  "talentbrew": 1,
-  "apple": 0
+  "apple": 1
  }
 }
