@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-12T17:28:38Z",
+ "generated_utc": "2026-12-12T17:38:47Z",
  "window_hours": 72,
  "rule": "Alert every row whose published_utc is after the last alert you sent (or, with no memory, in the 60 minutes before this run). published_utc is set once per posting, so a row never changes or comes back.",
- "count": 102,
+ "count": 101,
  "items": [
   {
    "company": "Oracle",
@@ -3050,36 +3050,6 @@
    "due_half_hour_utc": "2026-12-09T18:00Z",
    "fast": true,
    "send_slot_utc": "2026-12-09T18:00Z"
-  },
-  {
-   "company": "Synopsys",
-   "title": "AI for Analog Design Internship",
-   "location": "",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://synopsys.avature.net/careers/JobDetail/Intern-Technical-Engineering-IP-Immersive-19917/19917",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-09T17:24Z",
-   "terms": [],
-   "source": [
-    "direct:avature"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-09T17:29Z",
-   "due_hour_utc": "2026-12-09T18:00Z",
-   "due_half_hour_utc": "2026-12-09T17:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-09T17:30Z"
   }
  ]
 }
