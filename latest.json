@@ -1,55 +1,8 @@
 {
- "run_utc": "2026-12-12T06:41:25Z",
- "elapsed_s": 304.2,
- "new_count": 2,
- "new": [
-  {
-   "company": "Oracle",
-   "title": "Intern Conversion - Platform Software Engineer",
-   "location": "United States",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353768",
-   "posted_utc": "2026-12-12T12:00Z",
-   "posted_hours_ago": -5.3,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-12T06:41Z",
-   "terms": [],
-   "source": [
-    "direct:oracle"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "Oracle",
-   "title": "Intern Conversion - Application Software Engineer",
-   "location": "United States",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353769",
-   "posted_utc": "2026-12-12T12:00Z",
-   "posted_hours_ago": -5.3,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-12T06:41Z",
-   "terms": [],
-   "source": [
-    "direct:oracle"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-12T06:51:45Z",
+ "elapsed_s": 303.2,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -117,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 17,
-   "items": 1038,
-   "errors": 82
+   "ok": 14,
+   "items": 878,
+   "errors": 96
   },
   "direct:google": {
    "ok": 1,
@@ -187,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1129,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -208,31 +161,31 @@
   }
  },
  "blocked_families": [],
- "errors": 130,
+ "errors": 145,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 974,
+ "skipped_out_of_time": 963,
  "family_seconds": {
-  "workday": 1685,
-  "lever": 188,
-  "oracle": 148,
-  "icims": 86,
-  "greenhouse": 58,
-  "ashby": 49,
-  "jibe": 47,
-  "successfactors": 44,
-  "smartrecruiters": 27,
-  "eightfold": 24,
-  "bamboohr": 24,
-  "avature": 18,
-  "workable": 14,
-  "rippling": 11,
+  "workday": 1682,
+  "oracle": 128,
+  "lever": 127,
+  "greenhouse": 69,
+  "successfactors": 54,
+  "ashby": 51,
+  "icims": 40,
+  "jibe": 38,
+  "smartrecruiters": 23,
+  "eightfold": 21,
+  "bamboohr": 17,
+  "avature": 15,
+  "rippling": 12,
+  "workable": 9,
   "tiktok": 5,
   "google": 3,
-  "talentbrew": 2,
-  "amazon": 2,
-  "deshaw": 2,
   "ibm": 2,
+  "deshaw": 2,
+  "talentbrew": 2,
+  "amazon": 1,
   "recruitee": 1,
   "apple": 1
  }
