@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-12T01:51:03Z",
+ "generated_utc": "2026-12-12T02:01:13Z",
  "window_hours": 72,
  "rule": "Alert every row whose published_utc is after the last alert you sent (or, with no memory, in the 60 minutes before this run). published_utc is set once per posting, so a row never changes or comes back.",
- "count": 124,
+ "count": 122,
  "items": [
   {
    "company": "Meta",
@@ -3681,67 +3681,6 @@
    "due_half_hour_utc": "2026-12-09T03:00Z",
    "fast": true,
    "send_slot_utc": "2026-12-09T03:00Z"
-  },
-  {
-   "company": "Marvell",
-   "title": "Business Analyst Intern, BS - Summer 2027",
-   "location": "Burlington, VT",
-   "tier": "B-",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Burlington-VT/Business-Analyst-Intern--BS---Summer-2027_2603783-1",
-   "posted_utc": "2026-12-08T19:55Z",
-   "posted_hours_ago": 6.0,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-09T01:55Z",
-   "terms": [],
-   "source": [
-    "direct:workday",
-    "zapply"
-   ],
-   "eligibility": "us_person",
-   "eligibility_note": "oval from the U.S. Department of Commerce and/or the U.S. Department of State. Except for U.S. citizens, lawful permanent residents, or protected individuals as defined by 8 U.S.C. 1324b(a)(3)",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-09T02:00Z",
-   "due_hour_utc": "2026-12-09T02:00Z",
-   "due_half_hour_utc": "2026-12-09T02:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-09T02:00Z"
-  },
-  {
-   "company": "Marvell",
-   "title": "Machine Learning Engineer Intern, BS/MS - Summer 2027",
-   "location": "Santa Clara, CA",
-   "tier": "B-",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Machine-Learning-Engineer-Intern--BS-MS---Summer-2027_2604989",
-   "posted_utc": "2026-12-08T19:55Z",
-   "posted_hours_ago": 6.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-09T01:55Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "us_person",
-   "eligibility_note": "oval from the U.S. Department of Commerce and/or the U.S. Department of State. Except for U.S. citizens, lawful permanent residents, or protected individuals as defined by 8 U.S.C. 1324b(a)(3)",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-09T02:00Z",
-   "due_hour_utc": "2026-12-09T02:00Z",
-   "due_half_hour_utc": "2026-12-09T02:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-09T02:00Z"
   }
  ]
 }
