@@ -1,8 +1,34 @@
 {
- "run_utc": "2026-12-12T03:17:40Z",
- "elapsed_s": 305.7,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-12T03:27:48Z",
+ "elapsed_s": 303.6,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Internships at Echodyne",
+   "title": "Summer Intern - Software Test Engineering",
+   "location": "Kirkland, WA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/echodyneinternships/jobs/4734264006",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-12T03:27Z",
+   "terms": [
+    "Summer"
+   ],
+   "source": [
+    "applyguy"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -16,12 +42,12 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 330,
+   "items": 331,
    "errors": 0
   },
   "applyguy": {
    "ok": 1,
-   "items": 347,
+   "items": 348,
    "errors": 0
   },
   "swejoblists": {
@@ -70,9 +96,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 24,
-   "items": 1158,
-   "errors": 64
+   "ok": 15,
+   "items": 964,
+   "errors": 98
   },
   "direct:google": {
    "ok": 1,
@@ -85,9 +111,9 @@
    "errors": 2
   },
   "direct:jibe": {
-   "ok": 81,
-   "items": 1698,
-   "errors": 0
+   "ok": 80,
+   "items": 1688,
+   "errors": 1
   },
   "direct:lever": {
    "ok": 140,
@@ -125,9 +151,9 @@
    "errors": 0
   },
   "direct:oracle": {
-   "ok": 98,
-   "items": 4120,
-   "errors": 5
+   "ok": 99,
+   "items": 4170,
+   "errors": 4
   },
   "direct:tiktok": {
    "ok": 1,
@@ -161,32 +187,32 @@
   }
  },
  "blocked_families": [],
- "errors": 117,
+ "errors": 151,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 985,
+ "skipped_out_of_time": 960,
  "family_seconds": {
-  "workday": 1779,
-  "oracle": 199,
-  "lever": 114,
-  "ashby": 58,
-  "greenhouse": 47,
-  "eightfold": 39,
-  "icims": 35,
-  "successfactors": 31,
-  "jibe": 28,
+  "workday": 1675,
+  "oracle": 165,
+  "lever": 90,
+  "greenhouse": 68,
+  "jibe": 58,
+  "successfactors": 46,
+  "icims": 42,
+  "ashby": 38,
+  "eightfold": 28,
   "smartrecruiters": 24,
-  "bamboohr": 14,
-  "rippling": 14,
-  "avature": 13,
-  "workable": 8,
+  "bamboohr": 18,
+  "avature": 15,
+  "rippling": 12,
+  "workable": 10,
   "tiktok": 5,
-  "google": 4,
-  "ibm": 3,
+  "google": 3,
+  "ibm": 2,
   "deshaw": 2,
-  "talentbrew": 2,
   "amazon": 1,
   "recruitee": 1,
+  "talentbrew": 1,
   "apple": 1
  }
 }
