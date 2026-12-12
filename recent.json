@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-12T07:37:39Z",
+ "generated_utc": "2026-12-12T07:47:45Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-12T07:32:33Z",
-  "elapsed_s": 305.7,
+  "run_utc": "2026-12-12T07:42:42Z",
+  "elapsed_s": 303.3,
   "new_count": 0,
-  "errors": 192,
+  "errors": 183,
   "blocked_families": [],
-  "skipped_out_of_time": 917,
-  "direct_boards_ok": 1759,
-  "direct_boards_errors": 192,
+  "skipped_out_of_time": 931,
+  "direct_boards_ok": 1754,
+  "direct_boards_errors": 183,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -345,7 +345,7 @@
    "ats": "workday",
    "ok": false,
    "postings": 75,
-   "err": ".com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: JSONDecodeError Expecting value: line 1 column 1 (char 0)"
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -709,7 +709,7 @@
    "ats": "workday",
    "ok": false,
    "postings": 151,
-   "err": "ayjobs.com\", \"site\": \"Careers_GM\", \"tenant\": \"generalmotors\"}: JSONDecodeError Expecting value: line 1 column 1 (char 0)"
+   "err": "rs.wd5.myworkdayjobs.com\", \"site\": \"Careers_GM\", \"tenant\": \"generalmotors\"}: HTTPError HTTP Error 429: Too Many Requests"
   }
  ],
  "sections": [
@@ -739,7 +739,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 510,
+ "count": 508,
  "items": [
   {
    "company": "Northrop Grumman",
@@ -16146,71 +16146,6 @@
    "due_half_hour_utc": "2026-12-09T08:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-09T09:00Z"
-  },
-  {
-   "company": "EPRI",
-   "title": "Energy Supply Student Internship: Data Analytics and Data Science Intern",
-   "location": "Remote in USA; Charlotte, NC",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Energy-Supply-Student-Internship--Data-Analytics-and-Data-Science--_REQ-4209",
-   "posted_utc": "2026-12-09T00:00Z",
-   "posted_hours_ago": 7.7,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-09T07:42Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-09T07:47Z",
-   "due_hour_utc": "2026-12-09T08:00Z",
-   "due_half_hour_utc": "2026-12-09T08:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-09T08:00Z"
-  },
-  {
-   "company": "Acquired Data Solutions",
-   "title": "Test Integration Engineer Intern",
-   "location": "Rockville, MD",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://acquiredata.bamboohr.com/careers/26/",
-   "posted_utc": "2026-12-09T07:22Z",
-   "posted_hours_ago": 0.3,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-09T07:42Z",
-   "terms": [
-    "Summer 2027",
-    "Fall 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": true,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-09T07:47Z",
-   "due_hour_utc": "2026-12-09T08:00Z",
-   "due_half_hour_utc": "2026-12-09T08:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-09T08:00Z"
   }
  ],
  "backfill_count": 6,
