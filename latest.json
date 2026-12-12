@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-12T19:25:53Z",
- "elapsed_s": 303.3,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-12T19:36:03Z",
+ "elapsed_s": 305.8,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "GE",
+   "title": "Engineering Intern - Power Conversion and Storage Summer 2027",
+   "location": "Findlay Township",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-gevernova-vernova-externalsite-R5061655?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-12T19:36Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -16,12 +40,12 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 330,
+   "items": 331,
    "errors": 0
   },
   "applyguy": {
    "ok": 1,
-   "items": 367,
+   "items": 363,
    "errors": 0
   },
   "swejoblists": {
@@ -51,7 +75,7 @@
   },
   "direct:greenhouse": {
    "ok": 501,
-   "items": 40349,
+   "items": 40350,
    "errors": 18
   },
   "direct:ashby": {
@@ -71,8 +95,8 @@
   },
   "direct:workday": {
    "ok": 20,
-   "items": 1109,
-   "errors": 86
+   "items": 1154,
+   "errors": 91
   },
   "direct:google": {
    "ok": 1,
@@ -101,7 +125,7 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 472,
+   "items": 470,
    "errors": 0
   },
   "direct:rippling": {
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1129,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 134,
+ "errors": 140,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 967,
+ "skipped_out_of_time": 962,
  "family_seconds": {
-  "workday": 1760,
-  "oracle": 139,
-  "lever": 109,
-  "greenhouse": 73,
-  "ashby": 51,
-  "icims": 44,
-  "jibe": 40,
-  "successfactors": 37,
-  "eightfold": 32,
-  "smartrecruiters": 27,
-  "bamboohr": 22,
-  "avature": 16,
-  "rippling": 12,
-  "workable": 12,
+  "workday": 1771,
+  "oracle": 125,
+  "lever": 115,
+  "ashby": 53,
+  "greenhouse": 46,
+  "successfactors": 45,
+  "eightfold": 45,
+  "jibe": 32,
+  "icims": 30,
+  "smartrecruiters": 24,
+  "bamboohr": 14,
+  "rippling": 13,
+  "avature": 13,
+  "workable": 8,
   "tiktok": 4,
-  "google": 3,
+  "google": 4,
   "deshaw": 2,
   "ibm": 2,
-  "recruitee": 1,
   "amazon": 1,
   "talentbrew": 1,
-  "apple": 1
+  "recruitee": 1,
+  "apple": 0
  }
 }
