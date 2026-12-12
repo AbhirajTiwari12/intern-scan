@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-12T17:59:12Z",
+ "generated_utc": "2026-12-12T18:09:21Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-12T17:54:07Z",
-  "elapsed_s": 304.6,
+  "run_utc": "2026-12-12T18:04:18Z",
+  "elapsed_s": 303.0,
   "new_count": 0,
-  "errors": 123,
+  "errors": 126,
   "blocked_families": [],
-  "skipped_out_of_time": 973,
-  "direct_boards_ok": 1772,
-  "direct_boards_errors": 123,
+  "skipped_out_of_time": 983,
+  "direct_boards_ok": 1759,
+  "direct_boards_errors": 126,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -739,7 +739,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 443,
+ "count": 442,
  "items": [
   {
    "company": "Hubcareers Docusign",
@@ -14152,36 +14152,6 @@
    "due_half_hour_utc": "2026-12-09T18:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-09T19:00Z"
-  },
-  {
-   "company": "Post Holdings",
-   "title": "Applied Analytics Intern",
-   "location": "Saint Louis, Missouri, United States",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://postholdingsjobs-postholdings.icims.com/jobs/39005/login",
-   "posted_utc": "2026-12-09T17:50Z",
-   "posted_hours_ago": 0.1,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-09T17:55Z",
-   "terms": [],
-   "source": [
-    "direct:jibe"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-09T18:00Z",
-   "due_hour_utc": "2026-12-09T18:00Z",
-   "due_half_hour_utc": "2026-12-09T18:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-09T18:00Z"
   }
  ],
  "backfill_count": 7,
