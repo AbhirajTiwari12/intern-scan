@@ -1,12 +1,38 @@
 {
- "run_utc": "2026-12-12T08:03:04Z",
- "elapsed_s": 304.3,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-12T08:13:13Z",
+ "elapsed_s": 304.7,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Tiffany & Co.",
+   "title": "Digital Product Analytics Intern",
+   "location": "NYC",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64207",
+   "posted_utc": "2026-12-12T07:57Z",
+   "posted_hours_ago": 0.3,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-12T08:13Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18062,
+   "items": 18065,
    "errors": 0
   },
   "zapply": {
@@ -70,9 +96,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 13,
-   "items": 847,
-   "errors": 170
+   "ok": 12,
+   "items": 749,
+   "errors": 160
   },
   "direct:google": {
    "ok": 1,
@@ -121,7 +147,7 @@
   },
   "direct:avature": {
    "ok": 4,
-   "items": 77,
+   "items": 76,
    "errors": 0
   },
   "direct:oracle": {
@@ -140,9 +166,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1129,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +187,32 @@
   }
  },
  "blocked_families": [],
- "errors": 219,
+ "errors": 208,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 890,
+ "skipped_out_of_time": 901,
  "family_seconds": {
-  "workday": 1719,
-  "oracle": 152,
-  "successfactors": 78,
-  "lever": 77,
-  "icims": 73,
-  "greenhouse": 56,
-  "jibe": 55,
-  "ashby": 51,
-  "eightfold": 41,
-  "smartrecruiters": 28,
-  "bamboohr": 22,
-  "avature": 18,
-  "workable": 13,
-  "tiktok": 10,
-  "rippling": 8,
+  "workday": 1726,
+  "lever": 138,
+  "oracle": 128,
+  "ashby": 50,
+  "greenhouse": 48,
+  "successfactors": 47,
+  "icims": 32,
+  "eightfold": 29,
+  "jibe": 27,
+  "smartrecruiters": 23,
+  "bamboohr": 15,
+  "avature": 13,
+  "rippling": 13,
+  "workable": 7,
+  "tiktok": 4,
   "google": 3,
-  "ibm": 2,
   "deshaw": 2,
-  "amazon": 2,
-  "recruitee": 1,
+  "ibm": 2,
+  "amazon": 1,
   "talentbrew": 1,
-  "apple": 0
+  "recruitee": 1,
+  "apple": 1
  }
 }
