@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-12T01:30:45Z",
+ "generated_utc": "2026-12-12T01:40:54Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-12T01:25:40Z",
-  "elapsed_s": 304.8,
+  "run_utc": "2026-12-12T01:35:48Z",
+  "elapsed_s": 305.9,
   "new_count": 0,
-  "errors": 121,
+  "errors": 129,
   "blocked_families": [],
-  "skipped_out_of_time": 966,
-  "direct_boards_ok": 1781,
-  "direct_boards_errors": 121,
+  "skipped_out_of_time": 975,
+  "direct_boards_ok": 1764,
+  "direct_boards_errors": 129,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -57,7 +57,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 906,
+   "postings": 905,
    "err": ""
   },
   {
@@ -666,7 +666,7 @@
    "company": "Zipline",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 286,
+   "postings": 287,
    "err": ""
   },
   {
