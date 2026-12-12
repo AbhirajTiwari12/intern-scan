@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-12T17:38:47Z",
+ "generated_utc": "2026-12-12T17:49:01Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-12T17:33:42Z",
-  "elapsed_s": 304.3,
+  "run_utc": "2026-12-12T17:43:55Z",
+  "elapsed_s": 305.8,
   "new_count": 0,
-  "errors": 216,
+  "errors": 142,
   "blocked_families": [],
-  "skipped_out_of_time": 966,
-  "direct_boards_ok": 1686,
-  "direct_boards_errors": 216,
+  "skipped_out_of_time": 960,
+  "direct_boards_ok": 1766,
+  "direct_boards_errors": 142,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -20,7 +20,6 @@
    "GM",
    "Google DeepMind",
    "Groq",
-   "Hugging Face",
    "NVIDIA",
    "xAI"
   ]
@@ -449,9 +448,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": false,
+   "ok": true,
    "postings": 2,
-   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Intrinsic",
@@ -740,7 +739,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 452,
+ "count": 451,
  "items": [
   {
    "company": "Hubcareers Docusign",
@@ -14419,36 +14418,6 @@
    "critical": false,
    "section": "4",
    "published_utc": "2026-12-09T17:50Z",
-   "due_hour_utc": "2026-12-09T18:00Z",
-   "due_half_hour_utc": "2026-12-09T18:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-09T18:00Z"
-  },
-  {
-   "company": "Plexus",
-   "title": "Intern - Process Quality Engineer (Summer 2027)",
-   "location": "Neenah, WI",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-plexus-plexus-careers-R040377?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-09T17:34Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-09T17:39Z",
    "due_hour_utc": "2026-12-09T18:00Z",
    "due_half_hour_utc": "2026-12-09T18:00Z",
    "fast": false,
