@@ -1,55 +1,8 @@
 {
- "run_utc": "2026-12-13T13:15:46Z",
- "elapsed_s": 305.7,
- "new_count": 2,
- "new": [
-  {
-   "company": "PACCAR Technical Center",
-   "title": "Vehicle Software and Diagnostics Engineer Intern",
-   "location": "Mount Vernon, WA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/1Ze?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-13T13:15Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "CarMax",
-   "title": "Technology Intern, Auto Finance",
-   "location": "Atlanta, GA",
-   "tier": "G4",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/1Zc?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-13T13:15Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-13T13:25:56Z",
+ "elapsed_s": 305.6,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -98,7 +51,7 @@
   },
   "direct:greenhouse": {
    "ok": 501,
-   "items": 40357,
+   "items": 40356,
    "errors": 18
   },
   "direct:ashby": {
@@ -118,8 +71,8 @@
   },
   "direct:workday": {
    "ok": 16,
-   "items": 997,
-   "errors": 88
+   "items": 934,
+   "errors": 95
   },
   "direct:google": {
    "ok": 1,
@@ -148,7 +101,7 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 471,
+   "items": 473,
    "errors": 0
   },
   "direct:rippling": {
@@ -187,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1128,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -208,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 136,
+ "errors": 144,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 969,
+ "skipped_out_of_time": 962,
  "family_seconds": {
-  "workday": 1725,
-  "oracle": 127,
-  "lever": 111,
-  "successfactors": 72,
+  "workday": 1724,
+  "lever": 151,
+  "oracle": 124,
+  "successfactors": 78,
   "greenhouse": 58,
-  "ashby": 56,
-  "icims": 43,
-  "smartrecruiters": 35,
-  "jibe": 34,
-  "eightfold": 28,
+  "ashby": 52,
+  "smartrecruiters": 43,
+  "icims": 41,
+  "jibe": 32,
+  "eightfold": 21,
+  "bamboohr": 15,
   "avature": 14,
-  "bamboohr": 14,
   "rippling": 11,
-  "workable": 10,
-  "ibm": 4,
+  "workable": 9,
+  "tiktok": 5,
   "google": 3,
-  "tiktok": 3,
   "deshaw": 2,
+  "ibm": 2,
   "recruitee": 1,
   "amazon": 1,
   "talentbrew": 1,
-  "apple": 0
+  "apple": 1
  }
 }
