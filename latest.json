@@ -1,12 +1,37 @@
 {
- "run_utc": "2026-12-13T19:03:06Z",
- "elapsed_s": 304.6,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-13T23:54:41Z",
+ "elapsed_s": 305.7,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Amazon",
+   "title": "Applied Scientist Intern, Prime Air Flight Sciences \u2014 Vehicle Design, Modeling, & Test, Vehicle...",
+   "location": "Seattle, WA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/amazon-f3c67447-d6b9-456e-adf6-e08b7fd66e22?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-13T23:54Z",
+   "terms": [],
+   "source": [
+    "zapply",
+    "zapply-ml"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 17978,
+   "items": 17937,
    "errors": 0
   },
   "zapply": {
@@ -21,7 +46,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 365,
+   "items": 357,
    "errors": 0
   },
   "swejoblists": {
@@ -51,12 +76,12 @@
   },
   "direct:greenhouse": {
    "ok": 501,
-   "items": 40343,
+   "items": 40327,
    "errors": 18
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16923,
+   "items": 16912,
    "errors": 16
   },
   "direct:apple": {
@@ -70,9 +95,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 20,
-   "items": 1131,
-   "errors": 93
+   "ok": 18,
+   "items": 1076,
+   "errors": 85
   },
   "direct:google": {
    "ok": 1,
@@ -86,7 +111,7 @@
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1697,
+   "items": 1699,
    "errors": 0
   },
   "direct:lever": {
@@ -96,12 +121,12 @@
   },
   "direct:workable": {
    "ok": 79,
-   "items": 301,
+   "items": 300,
    "errors": 5
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 472,
+   "items": 473,
    "errors": 0
   },
   "direct:rippling": {
@@ -116,12 +141,12 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4402,
+   "items": 4399,
    "errors": 0
   },
   "direct:avature": {
    "ok": 4,
-   "items": 77,
+   "items": 78,
    "errors": 0
   },
   "direct:oracle": {
@@ -161,32 +186,32 @@
   }
  },
  "blocked_families": [],
- "errors": 142,
+ "errors": 134,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 960,
+ "skipped_out_of_time": 970,
  "family_seconds": {
-  "workday": 1706,
-  "oracle": 142,
-  "lever": 132,
-  "greenhouse": 78,
-  "ashby": 68,
-  "successfactors": 54,
-  "smartrecruiters": 54,
-  "icims": 44,
-  "jibe": 40,
-  "eightfold": 36,
-  "bamboohr": 21,
-  "avature": 16,
-  "workable": 15,
-  "rippling": 14,
-  "tiktok": 6,
+  "workday": 1760,
+  "lever": 126,
+  "oracle": 123,
+  "ashby": 57,
+  "successfactors": 47,
+  "greenhouse": 45,
+  "smartrecruiters": 33,
+  "icims": 31,
+  "jibe": 28,
+  "eightfold": 23,
+  "bamboohr": 15,
+  "avature": 13,
+  "rippling": 13,
+  "workable": 7,
   "google": 4,
+  "tiktok": 4,
+  "ibm": 3,
   "deshaw": 2,
-  "recruitee": 1,
-  "ibm": 1,
   "talentbrew": 1,
   "amazon": 1,
+  "recruitee": 1,
   "apple": 1
  }
 }
