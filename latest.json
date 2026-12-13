@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-13T05:06:44Z",
- "elapsed_s": 303.5,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-13T05:16:51Z",
+ "elapsed_s": 304.7,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Port Authority NY NJ",
+   "title": "Engineering Technology Solutions Intern",
+   "location": "Jersey City, NJ",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/1YZ?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-13T05:16Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,7 +75,7 @@
   },
   "direct:greenhouse": {
    "ok": 501,
-   "items": 40350,
+   "items": 40349,
    "errors": 18
   },
   "direct:ashby": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 18,
-   "items": 1033,
-   "errors": 91
+   "ok": 10,
+   "items": 649,
+   "errors": 94
   },
   "direct:google": {
    "ok": 1,
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1128,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 159,
+ "errors": 161,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 964,
+ "skipped_out_of_time": 969,
  "family_seconds": {
-  "workday": 1690,
-  "oracle": 418,
-  "lever": 144,
-  "successfactors": 70,
-  "icims": 65,
-  "ashby": 52,
-  "jibe": 49,
-  "greenhouse": 45,
-  "eightfold": 32,
-  "smartrecruiters": 30,
-  "bamboohr": 18,
-  "avature": 16,
-  "workable": 15,
-  "rippling": 9,
+  "workday": 1715,
+  "oracle": 421,
+  "lever": 116,
+  "greenhouse": 52,
+  "ashby": 49,
+  "successfactors": 37,
+  "icims": 34,
+  "jibe": 30,
+  "eightfold": 24,
+  "smartrecruiters": 23,
+  "bamboohr": 16,
+  "avature": 13,
+  "rippling": 13,
+  "workable": 9,
   "tiktok": 4,
   "google": 3,
+  "ibm": 2,
   "deshaw": 2,
-  "recruitee": 1,
-  "ibm": 1,
-  "talentbrew": 1,
+  "talentbrew": 2,
   "amazon": 1,
-  "apple": 0
+  "recruitee": 1,
+  "apple": 1
  }
 }
