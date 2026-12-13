@@ -1,32 +1,8 @@
 {
- "run_utc": "2026-12-13T01:22:24Z",
- "elapsed_s": 303.5,
- "new_count": 1,
- "new": [
-  {
-   "company": "Venerable",
-   "title": "IT Intern",
-   "location": "West Chester, PA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/1YV?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-13T01:22Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-13T01:32:36Z",
+ "elapsed_s": 304.2,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -40,7 +16,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 329,
+   "items": 330,
    "errors": 0
   },
   "applyguy": {
@@ -94,8 +70,8 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 12,
-   "items": 821,
+   "ok": 18,
+   "items": 1238,
    "errors": 95
   },
   "direct:google": {
@@ -109,9 +85,9 @@
    "errors": 2
   },
   "direct:jibe": {
-   "ok": 80,
-   "items": 1687,
-   "errors": 1
+   "ok": 81,
+   "items": 1693,
+   "errors": 0
   },
   "direct:lever": {
    "ok": 140,
@@ -124,9 +100,9 @@
    "errors": 5
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 473,
-   "errors": 0
+   "ok": 9,
+   "items": 417,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 61,
@@ -188,29 +164,29 @@
  "errors": 145,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 966,
+ "skipped_out_of_time": 960,
  "family_seconds": {
-  "workday": 1702,
-  "oracle": 131,
-  "successfactors": 71,
-  "icims": 62,
-  "ashby": 57,
-  "jibe": 48,
-  "greenhouse": 44,
-  "lever": 43,
-  "smartrecruiters": 27,
-  "bamboohr": 20,
-  "avature": 16,
-  "eightfold": 15,
-  "workable": 13,
+  "workday": 1704,
+  "oracle": 142,
+  "lever": 142,
+  "icims": 73,
+  "successfactors": 70,
+  "greenhouse": 56,
+  "ashby": 55,
+  "jibe": 54,
+  "eightfold": 28,
+  "smartrecruiters": 26,
+  "bamboohr": 23,
+  "avature": 17,
+  "workable": 14,
   "rippling": 8,
-  "tiktok": 6,
+  "tiktok": 5,
   "google": 3,
-  "ibm": 2,
-  "recruitee": 2,
-  "deshaw": 1,
+  "ibm": 3,
+  "deshaw": 2,
   "talentbrew": 1,
   "amazon": 1,
-  "apple": 1
+  "recruitee": 1,
+  "apple": 0
  }
 }
