@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-13T06:02:46Z",
+ "generated_utc": "2026-12-13T06:13:03Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-13T05:57:40Z",
-  "elapsed_s": 305.7,
+  "run_utc": "2026-12-13T06:07:59Z",
+  "elapsed_s": 303.5,
   "new_count": 0,
-  "errors": 147,
+  "errors": 161,
   "blocked_families": [],
-  "skipped_out_of_time": 954,
-  "direct_boards_ok": 1767,
-  "direct_boards_errors": 147,
+  "skipped_out_of_time": 964,
+  "direct_boards_ok": 1743,
+  "direct_boards_errors": 161,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -739,7 +739,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 357,
+ "count": 356,
  "items": [
   {
    "company": "Port Authority NY NJ",
@@ -11527,36 +11527,6 @@
    "due_half_hour_utc": "2026-12-10T07:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-10T08:00Z"
-  },
-  {
-   "company": "BAE Systems",
-   "title": "Industrial Engineering Intern II, Summer 2027 - Austin, TX",
-   "location": "Austin, Texas",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/phenom-bae-systems-131671BR?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-10T05:59Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": true,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-10T06:04Z",
-   "due_hour_utc": "2026-12-10T07:00Z",
-   "due_half_hour_utc": "2026-12-10T06:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-10T07:00Z"
   }
  ],
  "backfill_count": 5,
