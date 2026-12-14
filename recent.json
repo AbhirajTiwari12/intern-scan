@@ -1,21 +1,19 @@
 {
- "generated_utc": "2026-12-14T06:47:16Z",
+ "generated_utc": "2026-12-14T06:57:31Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-14T06:42:12Z",
-  "elapsed_s": 304.2,
-  "new_count": 0,
-  "errors": 146,
+  "run_utc": "2026-12-14T06:52:25Z",
+  "elapsed_s": 305.3,
+  "new_count": 6,
+  "errors": 142,
   "blocked_families": [],
-  "skipped_out_of_time": 957,
-  "direct_boards_ok": 1765,
-  "direct_boards_errors": 146,
+  "skipped_out_of_time": 962,
+  "direct_boards_ok": 1764,
+  "direct_boards_errors": 142,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
-   "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -197,7 +195,7 @@
    "company": "Figma",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 146,
+   "postings": 147,
    "err": ""
   },
   {
@@ -324,7 +322,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -343,9 +341,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 75,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -679,9 +677,9 @@
   {
    "company": "ASML",
    "ats": "workday",
-   "ok": false,
-   "postings": 224,
-   "err": "\"host\": \"asml.wd3.myworkdayjobs.com\", \"site\": \"asmlext1\", \"tenant\": \"asml\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "postings": 215,
+   "err": ""
   },
   {
    "company": "d_model",
@@ -741,6 +739,36 @@
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
  "count": 190,
  "items": [
+  {
+   "company": "Philips",
+   "title": "Key Account Intern (all genders)",
+   "location": "Warszawa",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Warszawa/Key-Account-Intern--all-genders-_592831",
+   "posted_utc": "2026-12-12T06:52Z",
+   "posted_hours_ago": 48.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-14T06:52Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-14T06:57Z",
+   "due_hour_utc": "2026-12-14T07:00Z",
+   "due_half_hour_utc": "2026-12-14T07:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-14T07:00Z"
+  },
   {
    "company": "Medical Associates",
    "title": "IT AI Development Intern",
@@ -6471,24 +6499,27 @@
    "due_half_hour_utc": "2026-12-11T08:00Z",
    "fast": false,
    "send_slot_utc": "2026-12-11T08:00Z"
-  },
+  }
+ ],
+ "backfill_count": 9,
+ "backfill": [
   {
-   "company": "S&P Global",
-   "title": "Commercial Intern",
-   "location": "New York, NY",
+   "company": "Philips",
+   "title": "Customer Order Intern (all genders)",
+   "location": "Lodz",
    "tier": "C",
    "group": "1",
    "crucial": false,
    "group_label": "Group 1 (B to C tier)",
    "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-spgi-spgi-careers-332675?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-11T06:43Z",
+   "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Lodz/Customer-Order-Intern--all-genders-_595578",
+   "posted_utc": "2026-12-05T06:52Z",
+   "posted_hours_ago": 216.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-14T06:52Z",
    "terms": [],
    "source": [
-    "zapply"
+    "direct:workday"
    ],
    "eligibility": "unknown",
    "eligibility_note": "",
@@ -6496,15 +6527,132 @@
    "dc_area": false,
    "critical": false,
    "section": "1",
-   "published_utc": "2026-12-11T06:48Z",
-   "due_hour_utc": "2026-12-11T07:00Z",
-   "due_half_hour_utc": "2026-12-11T07:00Z",
+   "published_utc": "2026-12-14T06:57Z",
+   "due_hour_utc": "2026-12-14T07:00Z",
+   "due_half_hour_utc": "2026-12-14T07:00Z",
    "fast": false,
-   "send_slot_utc": "2026-12-11T07:00Z"
-  }
- ],
- "backfill_count": 4,
- "backfill": [
+   "send_slot_utc": "2026-12-14T07:00Z"
+  },
+  {
+   "company": "Philips",
+   "title": "Order Fulfillment Intern (all genders)",
+   "location": "Lodz",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Lodz/Order-Fulfillment-Intern--all-genders-_596375-1",
+   "posted_utc": "2026-12-05T06:52Z",
+   "posted_hours_ago": 216.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-14T06:52Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-14T06:57Z",
+   "due_hour_utc": "2026-12-14T07:00Z",
+   "due_half_hour_utc": "2026-12-14T07:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-14T07:00Z"
+  },
+  {
+   "company": "Philips",
+   "title": "Site Planning Intern (all genders)",
+   "location": "Lodz",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Lodz/Site-Planning-Intern--all-genders-_596778",
+   "posted_utc": "2026-12-09T06:52Z",
+   "posted_hours_ago": 120.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-14T06:52Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-14T06:57Z",
+   "due_hour_utc": "2026-12-14T07:00Z",
+   "due_half_hour_utc": "2026-12-14T07:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-14T07:00Z"
+  },
+  {
+   "company": "Philips",
+   "title": "Internship - People Function PD",
+   "location": "Best",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Best/Internship---People-Function-PD_596534",
+   "posted_utc": "2026-12-10T06:52Z",
+   "posted_hours_ago": 96.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-14T06:52Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-14T06:57Z",
+   "due_hour_utc": "2026-12-14T07:00Z",
+   "due_half_hour_utc": "2026-12-14T07:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-14T07:00Z"
+  },
+  {
+   "company": "Philips",
+   "title": "Molding Intern: Automated vision for molding",
+   "location": "Drachten",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Drachten/Molding-Intern--Automated-vision-for-molding_596592",
+   "posted_utc": "2026-12-10T06:52Z",
+   "posted_hours_ago": 96.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-14T06:52Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-14T06:57Z",
+   "due_hour_utc": "2026-12-14T07:00Z",
+   "due_half_hour_utc": "2026-12-14T07:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-14T07:00Z"
+  },
   {
    "company": "General Dynamics",
    "title": "Test Automation Engineering Intern",
