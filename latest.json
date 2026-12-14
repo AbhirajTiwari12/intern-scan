@@ -1,32 +1,8 @@
 {
- "run_utc": "2026-12-14T20:49:58Z",
- "elapsed_s": 305.8,
- "new_count": 1,
- "new": [
-  {
-   "company": "Staples",
-   "title": "MarTech Software Engineer Intern",
-   "location": "Framingham, MA, United States",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/77119",
-   "posted_utc": "2026-12-14T12:00Z",
-   "posted_hours_ago": 8.8,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-14T20:49Z",
-   "terms": [],
-   "source": [
-    "direct:oracle"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-14T21:00:08Z",
+ "elapsed_s": 304.6,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -40,7 +16,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 330,
+   "items": 331,
    "errors": 0
   },
   "applyguy": {
@@ -74,13 +50,13 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 483,
-   "items": 38761,
-   "errors": 36
+   "ok": 482,
+   "items": 38760,
+   "errors": 37
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16832,
+   "items": 16826,
    "errors": 16
   },
   "direct:apple": {
@@ -94,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 27,
-   "items": 1617,
-   "errors": 68
+   "ok": 28,
+   "items": 1496,
+   "errors": 70
   },
   "direct:google": {
    "ok": 1,
@@ -110,13 +86,13 @@
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1699,
+   "items": 1700,
    "errors": 0
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7069,
-   "errors": 3
+   "ok": 138,
+   "items": 6954,
+   "errors": 4
   },
   "direct:workable": {
    "ok": 79,
@@ -130,7 +106,7 @@
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 2061,
+   "items": 2062,
    "errors": 4
   },
   "direct:amazon": {
@@ -185,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 136,
+ "errors": 140,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 978,
+ "skipped_out_of_time": 975,
  "family_seconds": {
-  "workday": 1735,
-  "greenhouse": 348,
-  "oracle": 144,
-  "lever": 125,
-  "successfactors": 125,
-  "ashby": 59,
-  "icims": 34,
-  "eightfold": 33,
-  "jibe": 30,
-  "smartrecruiters": 23,
-  "bamboohr": 16,
-  "avature": 14,
-  "rippling": 14,
-  "workable": 8,
+  "workday": 1786,
+  "greenhouse": 358,
+  "lever": 238,
+  "oracle": 168,
+  "successfactors": 111,
+  "eightfold": 58,
+  "ashby": 44,
+  "jibe": 36,
+  "icims": 31,
+  "bamboohr": 31,
+  "smartrecruiters": 24,
+  "rippling": 16,
+  "avature": 16,
+  "workable": 10,
   "tiktok": 5,
-  "google": 4,
+  "google": 3,
   "deshaw": 2,
-  "ibm": 2,
-  "apple": 1,
-  "talentbrew": 1,
+  "talentbrew": 2,
   "amazon": 1,
-  "recruitee": 1
+  "ibm": 1,
+  "recruitee": 1,
+  "apple": 1
  }
 }
