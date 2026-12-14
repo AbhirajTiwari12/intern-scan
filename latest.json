@@ -1,55 +1,8 @@
 {
- "run_utc": "2026-12-14T22:42:13Z",
- "elapsed_s": 305.7,
- "new_count": 2,
- "new": [
-  {
-   "company": "Toll Brothers",
-   "title": "Applied AI Engineering Intern",
-   "location": "Fort Washington, PA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/20g?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-14T22:42Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "Toll Brothers",
-   "title": "Software Engineering Intern",
-   "location": "Fort Washington, PA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/20h?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-14T22:42Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-14T22:52:26Z",
+ "elapsed_s": 305.5,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -97,13 +50,13 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 482,
-   "items": 38766,
-   "errors": 37
+   "ok": 500,
+   "items": 40123,
+   "errors": 19
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16841,
+   "items": 16838,
    "errors": 16
   },
   "direct:apple": {
@@ -117,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 36,
-   "items": 1730,
-   "errors": 63
+   "ok": 15,
+   "items": 878,
+   "errors": 92
   },
   "direct:google": {
    "ok": 1,
@@ -128,17 +81,17 @@
   },
   "direct:icims": {
    "ok": 167,
-   "items": 1102,
+   "items": 1101,
    "errors": 2
   },
   "direct:jibe": {
-   "ok": 80,
-   "items": 1693,
-   "errors": 1
+   "ok": 81,
+   "items": 1696,
+   "errors": 0
   },
   "direct:lever": {
    "ok": 139,
-   "items": 7082,
+   "items": 7087,
    "errors": 3
   },
   "direct:workable": {
@@ -148,7 +101,7 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 473,
+   "items": 474,
    "errors": 0
   },
   "direct:rippling": {
@@ -208,30 +161,30 @@
   }
  },
  "blocked_families": [],
- "errors": 133,
+ "errors": 143,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 974,
+ "skipped_out_of_time": 966,
  "family_seconds": {
-  "workday": 1758,
-  "greenhouse": 352,
-  "lever": 149,
-  "oracle": 139,
-  "ashby": 75,
-  "successfactors": 58,
-  "icims": 37,
-  "jibe": 34,
-  "smartrecruiters": 26,
-  "eightfold": 24,
-  "bamboohr": 18,
-  "rippling": 15,
+  "workday": 1692,
+  "greenhouse": 348,
+  "oracle": 138,
+  "lever": 114,
+  "successfactors": 93,
+  "ashby": 50,
+  "icims": 40,
+  "jibe": 32,
+  "eightfold": 30,
+  "smartrecruiters": 23,
+  "bamboohr": 16,
   "avature": 14,
-  "workable": 11,
-  "ibm": 7,
-  "tiktok": 6,
-  "google": 4,
+  "rippling": 12,
+  "workable": 9,
+  "google": 3,
+  "tiktok": 3,
   "deshaw": 2,
-  "talentbrew": 2,
+  "ibm": 2,
+  "talentbrew": 1,
   "recruitee": 1,
   "amazon": 1,
   "apple": 1
