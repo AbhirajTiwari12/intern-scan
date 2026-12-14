@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-14T18:52:19Z",
+ "generated_utc": "2026-12-14T19:02:30Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-14T18:47:15Z",
-  "elapsed_s": 304.2,
-  "new_count": 3,
-  "errors": 158,
+  "run_utc": "2026-12-14T18:57:26Z",
+  "elapsed_s": 303.9,
+  "new_count": 2,
+  "errors": 144,
   "blocked_families": [],
-  "skipped_out_of_time": 968,
-  "direct_boards_ok": 1742,
-  "direct_boards_errors": 158,
+  "skipped_out_of_time": 976,
+  "direct_boards_ok": 1748,
+  "direct_boards_errors": 144,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -29,7 +29,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 717,
+   "postings": 716,
    "err": ""
   },
   {
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -575,7 +575,7 @@
    "company": "Roblox",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 252,
+   "postings": 253,
    "err": ""
   },
   {
@@ -603,7 +603,7 @@
    "company": "Skydio",
    "ats": "ashby",
    "ok": true,
-   "postings": 188,
+   "postings": 190,
    "err": ""
   },
   {
@@ -739,8 +739,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 187,
+ "count": 189,
  "items": [
+  {
+   "company": "ABB",
+   "title": "Quality Intern",
+   "location": "USA, NJ, Hackettstown",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-abb-external-career-page-JR00052688?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-14T18:57Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-14T19:02Z",
+   "due_hour_utc": "2026-12-14T20:00Z",
+   "due_half_hour_utc": "2026-12-14T19:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-14T20:00Z"
+  },
+  {
+   "company": "ABB",
+   "title": "Manufacturing Engineering Intern",
+   "location": "USA, AR, Jonesboro",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-abb-external-career-page-JR00052686?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-14T18:57Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-14T19:02Z",
+   "due_hour_utc": "2026-12-14T20:00Z",
+   "due_half_hour_utc": "2026-12-14T19:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-14T20:00Z"
+  },
   {
    "company": "GE",
    "title": "Government Affairs & Policy Intern",
