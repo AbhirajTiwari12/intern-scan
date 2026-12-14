@@ -1,8 +1,55 @@
 {
- "run_utc": "2026-12-14T19:18:16Z",
- "elapsed_s": 304.2,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-14T19:28:25Z",
+ "elapsed_s": 305.7,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "Amazon",
+   "title": "Cloud Hardware Development Engineer Intern (Mechanical/Thermal), Annapurna Labs - 2027",
+   "location": "Austin, Texas, USA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://www.amazon.jobs/en/jobs/10628679/cloud-hardware-development-engineer-intern-mechanical-thermal-annapurna-labs-2027",
+   "posted_utc": "2026-12-14T12:00Z",
+   "posted_hours_ago": 7.5,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-14T19:28Z",
+   "terms": [],
+   "source": [
+    "direct:amazon"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Bread Financial",
+   "title": "Intern - Cybersecurity",
+   "location": "Columbus, OH",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-alliancedata-breadfinancial-us-R1013438?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-14T19:28Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -50,13 +97,13 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 483,
-   "items": 38843,
-   "errors": 36
+   "ok": 500,
+   "items": 40161,
+   "errors": 19
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16856,
+   "items": 16852,
    "errors": 16
   },
   "direct:apple": {
@@ -70,9 +117,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 11,
-   "items": 601,
-   "errors": 96
+   "ok": 19,
+   "items": 1035,
+   "errors": 88
   },
   "direct:google": {
    "ok": 1,
@@ -86,13 +133,13 @@
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1697,
+   "items": 1698,
    "errors": 0
   },
   "direct:lever": {
-   "ok": 138,
-   "items": 6815,
-   "errors": 4
+   "ok": 139,
+   "items": 7075,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 79,
@@ -106,7 +153,7 @@
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 2064,
+   "items": 2062,
    "errors": 4
   },
   "direct:amazon": {
@@ -116,7 +163,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4376,
+   "items": 4374,
    "errors": 0
   },
   "direct:avature": {
@@ -126,7 +173,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4344,
+   "items": 4343,
    "errors": 0
   },
   "direct:tiktok": {
@@ -140,9 +187,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1133,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,31 +208,31 @@
   }
  },
  "blocked_families": [],
- "errors": 165,
+ "errors": 138,
  "baseline_sources": [],
  "baseline_boards": 0,
  "skipped_out_of_time": 966,
  "family_seconds": {
-  "workday": 1693,
-  "greenhouse": 368,
-  "lever": 202,
-  "oracle": 141,
-  "successfactors": 114,
-  "icims": 72,
-  "jibe": 53,
-  "ashby": 50,
-  "smartrecruiters": 28,
-  "bamboohr": 24,
-  "eightfold": 23,
+  "workday": 1719,
+  "lever": 373,
+  "greenhouse": 239,
+  "oracle": 129,
+  "successfactors": 84,
+  "icims": 49,
+  "ashby": 49,
+  "eightfold": 40,
+  "jibe": 26,
+  "smartrecruiters": 22,
   "avature": 19,
-  "workable": 14,
-  "rippling": 9,
-  "tiktok": 6,
-  "google": 3,
-  "ibm": 3,
-  "talentbrew": 3,
+  "bamboohr": 15,
+  "rippling": 14,
+  "workable": 8,
+  "tiktok": 4,
+  "google": 4,
+  "ibm": 2,
   "deshaw": 2,
-  "amazon": 2,
+  "talentbrew": 1,
+  "amazon": 1,
   "recruitee": 1,
   "apple": 1
  }
