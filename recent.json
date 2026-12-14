@@ -1,20 +1,21 @@
 {
- "generated_utc": "2026-12-14T21:56:19Z",
+ "generated_utc": "2026-12-14T22:06:26Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-14T21:51:14Z",
-  "elapsed_s": 305.7,
-  "new_count": 5,
-  "errors": 134,
+  "run_utc": "2026-12-14T22:01:22Z",
+  "elapsed_s": 304.3,
+  "new_count": 0,
+  "errors": 136,
   "blocked_families": [],
-  "skipped_out_of_time": 983,
-  "direct_boards_ok": 1751,
-  "direct_boards_errors": 134,
+  "skipped_out_of_time": 977,
+  "direct_boards_ok": 1755,
+  "direct_boards_errors": 136,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -140,14 +141,14 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2637,
+   "postings": 2639,
    "err": ""
   },
   {
    "company": "Applied Intuition",
    "ats": "ashby",
    "ok": true,
-   "postings": 254,
+   "postings": 253,
    "err": ""
   },
   {
@@ -161,7 +162,7 @@
    "company": "Cognition",
    "ats": "ashby",
    "ok": true,
-   "postings": 149,
+   "postings": 152,
    "err": ""
   },
   {
@@ -196,7 +197,7 @@
    "company": "Figma",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 150,
+   "postings": 151,
    "err": ""
   },
   {
@@ -329,7 +330,7 @@
    "company": "Astranis",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 161,
+   "postings": 159,
    "err": ""
   },
   {
@@ -342,9 +343,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 76,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -560,7 +561,7 @@
    "company": "Replit",
    "ats": "ashby",
    "ok": true,
-   "postings": 34,
+   "postings": 35,
    "err": ""
   },
   {
@@ -574,14 +575,14 @@
    "company": "Roblox",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 251,
+   "postings": 250,
    "err": ""
   },
   {
    "company": "Saronic",
    "ats": "ashby",
    "ok": true,
-   "postings": 319,
+   "postings": 318,
    "err": ""
   },
   {
@@ -602,7 +603,7 @@
    "company": "Skydio",
    "ats": "ashby",
    "ok": true,
-   "postings": 190,
+   "postings": 191,
    "err": ""
   },
   {
@@ -738,7 +739,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 192,
+ "count": 191,
  "items": [
   {
    "company": "Microsoft",
@@ -6533,36 +6534,6 @@
    "published_utc": "2026-12-11T22:37Z",
    "due_hour_utc": "2026-12-11T23:00Z",
    "due_half_hour_utc": "2026-12-11T23:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-11T23:00Z"
-  },
-  {
-   "company": "Hologic",
-   "title": "IT Project Communications & AI Video Intern",
-   "location": "United States",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12860",
-   "posted_utc": "2026-12-11T12:00Z",
-   "posted_hours_ago": 10.0,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-11T22:01Z",
-   "terms": [],
-   "source": [
-    "direct:oracle"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-11T22:06Z",
-   "due_hour_utc": "2026-12-11T23:00Z",
-   "due_half_hour_utc": "2026-12-11T22:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-11T23:00Z"
   }
