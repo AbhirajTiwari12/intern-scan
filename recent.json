@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-14T03:02:58Z",
+ "generated_utc": "2026-12-14T03:13:08Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-14T02:57:53Z",
-  "elapsed_s": 304.4,
-  "new_count": 1,
-  "errors": 141,
+  "run_utc": "2026-12-14T03:08:05Z",
+  "elapsed_s": 303.3,
+  "new_count": 0,
+  "errors": 154,
   "blocked_families": [],
-  "skipped_out_of_time": 966,
-  "direct_boards_ok": 1761,
-  "direct_boards_errors": 141,
+  "skipped_out_of_time": 957,
+  "direct_boards_ok": 1757,
+  "direct_boards_errors": 154,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -92,7 +92,7 @@
    "company": "Jump Trading",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 71,
+   "postings": 70,
    "err": ""
   },
   {
@@ -218,7 +218,7 @@
    "company": "Jump",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 71,
+   "postings": 70,
    "err": ""
   },
   {
