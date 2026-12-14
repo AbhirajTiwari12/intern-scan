@@ -1,21 +1,22 @@
 {
- "generated_utc": "2026-12-14T23:38:23Z",
+ "generated_utc": "2026-12-14T23:48:33Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-14T23:33:20Z",
-  "elapsed_s": 303.5,
-  "new_count": 0,
-  "errors": 174,
+  "run_utc": "2026-12-14T23:43:27Z",
+  "elapsed_s": 305.9,
+  "new_count": 13,
+  "errors": 145,
   "blocked_families": [],
-  "skipped_out_of_time": 957,
-  "direct_boards_ok": 1737,
-  "direct_boards_errors": 174,
+  "skipped_out_of_time": 962,
+  "direct_boards_ok": 1761,
+  "direct_boards_errors": 145,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
    "Boston Dynamics",
+   "Commonwealth Fusion",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -29,7 +30,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 716,
+   "postings": 715,
    "err": ""
   },
   {
@@ -141,7 +142,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2629,
+   "postings": 2628,
    "err": ""
   },
   {
@@ -324,7 +325,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -371,9 +372,9 @@
   {
    "company": "Commonwealth Fusion",
    "ats": "lever",
-   "ok": true,
+   "ok": false,
    "postings": 137,
-   "err": ""
+   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"cfsenergy\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Decagon",
@@ -428,7 +429,7 @@
    "company": "Harvey",
    "ats": "ashby",
    "ok": true,
-   "postings": 336,
+   "postings": 337,
    "err": ""
   },
   {
@@ -561,7 +562,7 @@
    "company": "Replit",
    "ats": "ashby",
    "ok": true,
-   "postings": 35,
+   "postings": 34,
    "err": ""
   },
   {
@@ -582,7 +583,7 @@
    "company": "Saronic",
    "ats": "ashby",
    "ok": true,
-   "postings": 317,
+   "postings": 318,
    "err": ""
   },
   {
@@ -739,8 +740,422 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 191,
+ "count": 202,
  "items": [
+  {
+   "company": "Anduril",
+   "title": "2027 Operational Support Specialist Intern",
+   "location": "Quincy, Massachusetts, United States",
+   "tier": "A-",
+   "group": "top",
+   "crucial": true,
+   "group_label": "Top tier (B+ or above)",
+   "pursuing": false,
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5291693007?gh_jid=5291693007",
+   "posted_utc": "2026-12-14T23:35Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-14T23:43Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "us_person",
+   "eligibility_note": "e internship to continue academic studies for at least one quarter or semester. Must be a U.S. Person due to required access to U.S. export-controlled information or facilities; U.S. clearanc",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "critical": false,
+   "section": "top",
+   "published_utc": "2026-12-14T23:48Z",
+   "due_hour_utc": "2026-12-15T00:00Z",
+   "due_half_hour_utc": "2026-12-15T00:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-15T00:00Z"
+  },
+  {
+   "company": "General Dynamics",
+   "title": "Digital Engineering Intern",
+   "location": "Canonsburg, PA",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://careers-gdms.icims.com/jobs/75273/job?mobile=true&needsRedirect=false",
+   "posted_utc": "2026-12-14T00:00Z",
+   "posted_hours_ago": 23.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-14T23:43Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-14T23:48Z",
+   "due_hour_utc": "2026-12-15T00:00Z",
+   "due_half_hour_utc": "2026-12-15T00:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-15T00:00Z"
+  },
+  {
+   "company": "Ewing Marion Kauffman Foundation",
+   "title": "Data & AI Analyst Intern",
+   "location": "Kansas City, MO",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://kauffman.wd1.myworkdayjobs.com/External/job/Headquarters/Data---AI-Analyst-Intern_R215",
+   "posted_utc": "2026-12-14T00:00Z",
+   "posted_hours_ago": 23.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-14T23:43Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-14T23:48Z",
+   "due_hour_utc": "2026-12-15T00:00Z",
+   "due_half_hour_utc": "2026-12-15T00:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-15T00:00Z"
+  },
+  {
+   "company": "Toll Brothers",
+   "title": "Applied AI Engineer Intern",
+   "location": "Fort Washington, PA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs-tollbrothers.icims.com/jobs/26869/job?mobile=true&needsRedirect=false",
+   "posted_utc": "2026-12-14T00:00Z",
+   "posted_hours_ago": 23.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-14T23:43Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-14T23:48Z",
+   "due_hour_utc": "2026-12-15T00:00Z",
+   "due_half_hour_utc": "2026-12-15T00:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-15T00:00Z"
+  },
+  {
+   "company": "Genentech",
+   "title": "Translational Pharmacokinetics & Pharmacodynamics Intern - Translational Pharmacokinetics & Pharmacodynamics - Development Sciences",
+   "location": "South SF",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Translational-Pharmacokinetics---Pharmacodynamics--tPKPD----Development-Sciences_202612-131359",
+   "posted_utc": "2026-12-14T00:00Z",
+   "posted_hours_ago": 23.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-14T23:43Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-14T23:48Z",
+   "due_hour_utc": "2026-12-15T00:00Z",
+   "due_half_hour_utc": "2026-12-15T00:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-15T00:00Z"
+  },
+  {
+   "company": "Xscape Photonics",
+   "title": "Firmware Development Intern",
+   "location": "Santa Clara, CA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://www.xscapephotonics.com/join-us?gh_jid=4551491009",
+   "posted_utc": "2026-12-14T17:45Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-14T23:43Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-14T23:48Z",
+   "due_hour_utc": "2026-12-15T00:00Z",
+   "due_half_hour_utc": "2026-12-15T00:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-15T00:00Z"
+  },
+  {
+   "company": "Foot Locker",
+   "title": "GenAI & Automation Intern",
+   "location": "NYC",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://careers.footlocker.com/jobs/76327?icims=1&lang=en-us",
+   "posted_utc": "2026-12-14T20:35Z",
+   "posted_hours_ago": 3.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-14T23:43Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-14T23:48Z",
+   "due_hour_utc": "2026-12-15T00:00Z",
+   "due_half_hour_utc": "2026-12-15T00:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-15T00:00Z"
+  },
+  {
+   "company": "Foot Locker",
+   "title": "Technology Intern - iOS Mobile Engineering",
+   "location": "NYC",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://careers.footlocker.com/jobs/75798?icims=1&lang=en-us",
+   "posted_utc": "2026-12-14T20:40Z",
+   "posted_hours_ago": 3.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-14T23:43Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-14T23:48Z",
+   "due_hour_utc": "2026-12-15T00:00Z",
+   "due_half_hour_utc": "2026-12-15T00:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-15T00:00Z"
+  },
+  {
+   "company": "Ralliant",
+   "title": "Firmware Engineer Co-op",
+   "location": "Solon, OH",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10505",
+   "posted_utc": "2026-12-14T23:06Z",
+   "posted_hours_ago": 0.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-14T23:43Z",
+   "terms": [
+    "Spring 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-14T23:48Z",
+   "due_hour_utc": "2026-12-15T00:00Z",
+   "due_half_hour_utc": "2026-12-15T00:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-15T00:00Z"
+  },
+  {
+   "company": "CoServ",
+   "title": "Software Engineer Intern",
+   "location": "Corinth, TX",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://recruiting2.ultipro.com/DEN1011DCEC/JobBoard/2615a3dd-3aa5-47ba-9a80-f7725d698200/OpportunityDetail?opportunityId=31b9ba4d-8cea-43a7-b825-09cc347d1d2b",
+   "posted_utc": "2026-12-14T23:06Z",
+   "posted_hours_ago": 0.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-14T23:43Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-14T23:48Z",
+   "due_hour_utc": "2026-12-15T00:00Z",
+   "due_half_hour_utc": "2026-12-15T00:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-15T00:00Z"
+  },
+  {
+   "company": "7-Eleven",
+   "title": "Robotics Engineer Intern",
+   "location": "Irving, TX",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Robotics-Engineering-Intern_R26_5977",
+   "posted_utc": "2026-12-14T23:18Z",
+   "posted_hours_ago": 0.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-14T23:43Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-14T23:48Z",
+   "due_hour_utc": "2026-12-15T00:00Z",
+   "due_half_hour_utc": "2026-12-15T00:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-15T00:00Z"
+  },
+  {
+   "company": "The State Bar of California",
+   "title": "Office of Research & Statistics Intern",
+   "location": "SF",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://egsd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21159",
+   "posted_utc": "2026-12-14T23:25Z",
+   "posted_hours_ago": 0.3,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-14T23:43Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-14T23:48Z",
+   "due_hour_utc": "2026-12-15T00:00Z",
+   "due_half_hour_utc": "2026-12-15T00:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-15T00:00Z"
+  },
+  {
+   "company": "Costco",
+   "title": "Costco Digital Services Intern - Payment Services",
+   "location": "Issaquah, WA",
+   "tier": "G4",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://phf.tbe.taleo.net/phf02/ats/careers/v2/viewRequisition?org=COSTCO&cws=41&rid=11053",
+   "posted_utc": "2026-12-14T00:00Z",
+   "posted_hours_ago": 23.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-14T23:43Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-14T23:48Z",
+   "due_hour_utc": "2026-12-15T00:00Z",
+   "due_half_hour_utc": "2026-12-15T00:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-15T00:00Z"
+  },
   {
    "company": "AMETEK",
    "title": "Orange AI Automation Intern CA 92865",
@@ -6460,66 +6875,6 @@
    "critical": false,
    "section": "1",
    "published_utc": "2026-12-11T23:58Z",
-   "due_hour_utc": "2026-12-12T00:00Z",
-   "due_half_hour_utc": "2026-12-12T00:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-12T00:00Z"
-  },
-  {
-   "company": "IBM",
-   "title": "QA/Test Automation Developer Intern - Tucson, AZ",
-   "location": "TUCSON, US",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=142564",
-   "posted_utc": "2026-12-11T12:00Z",
-   "posted_hours_ago": 11.7,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-11T23:43Z",
-   "terms": [],
-   "source": [
-    "direct:ibm"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-11T23:48Z",
-   "due_hour_utc": "2026-12-12T00:00Z",
-   "due_half_hour_utc": "2026-12-12T00:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-12T00:00Z"
-  },
-  {
-   "company": "Zayo",
-   "title": "Summer 2027 Internship \u2013 Engineering, Technology & Operations",
-   "location": "CO - Denver",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-zayo-zayo-careers-R0017870?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-11T23:43Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-11T23:48Z",
    "due_hour_utc": "2026-12-12T00:00Z",
    "due_half_hour_utc": "2026-12-12T00:00Z",
    "fast": false,
