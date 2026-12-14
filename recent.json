@@ -1,19 +1,20 @@
 {
- "generated_utc": "2026-12-14T15:48:25Z",
+ "generated_utc": "2026-12-14T15:58:42Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-14T15:43:20Z",
-  "elapsed_s": 304.5,
-  "new_count": 5,
-  "errors": 116,
+  "run_utc": "2026-12-14T15:53:36Z",
+  "elapsed_s": 305.7,
+  "new_count": 0,
+  "errors": 147,
   "blocked_families": [],
-  "skipped_out_of_time": 997,
-  "direct_boards_ok": 1755,
-  "direct_boards_errors": 116,
+  "skipped_out_of_time": 956,
+  "direct_boards_ok": 1765,
+  "direct_boards_errors": 147,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
+   "Anduril",
    "Arm",
    "Boston Dynamics",
    "Cursor",
@@ -113,7 +114,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3489,
+   "postings": 3495,
    "err": ""
   },
   {
@@ -140,9 +141,9 @@
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 2634,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"andurilindustries\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Applied Intuition",
@@ -295,7 +296,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 180,
+   "postings": 181,
    "err": ""
   },
   {
@@ -582,7 +583,7 @@
    "company": "Saronic",
    "ats": "ashby",
    "ok": true,
-   "postings": 322,
+   "postings": 323,
    "err": ""
   },
   {
@@ -709,7 +710,7 @@
    "ats": "workday",
    "ok": false,
    "postings": 151,
-   "err": "neralmotors.wd5.myworkdayjobs.com\", \"site\": \"Careers_GM\", \"tenant\": \"generalmotors\"}: URLError <urlopen error timed out>"
+   "err": "rs.wd5.myworkdayjobs.com\", \"site\": \"Careers_GM\", \"tenant\": \"generalmotors\"}: HTTPError HTTP Error 429: Too Many Requests"
   }
  ],
  "sections": [
@@ -739,7 +740,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 183,
+ "count": 182,
  "items": [
   {
    "company": "ZF",
@@ -6258,36 +6259,6 @@
    "due_half_hour_utc": "2026-12-11T16:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-11T17:00Z"
-  },
-  {
-   "company": "General Mills",
-   "title": "Internship - Manufacturing & Engineering Associate",
-   "location": "Belvidere, IL",
-   "tier": "G4",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-genmills-gmi-external-careers-10128707?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-11T15:44Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-11T15:49Z",
-   "due_hour_utc": "2026-12-11T16:00Z",
-   "due_half_hour_utc": "2026-12-11T16:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-11T16:00Z"
   }
  ],
  "backfill_count": 10,
