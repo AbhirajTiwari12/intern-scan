@@ -1,19 +1,20 @@
 {
- "generated_utc": "2026-12-14T05:25:35Z",
+ "generated_utc": "2026-12-14T05:35:54Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-14T05:20:29Z",
-  "elapsed_s": 305.8,
-  "new_count": 3,
-  "errors": 135,
+  "run_utc": "2026-12-14T05:30:51Z",
+  "elapsed_s": 303.4,
+  "new_count": 0,
+  "errors": 147,
   "blocked_families": [],
-  "skipped_out_of_time": 965,
-  "direct_boards_ok": 1768,
-  "direct_boards_errors": 135,
+  "skipped_out_of_time": 964,
+  "direct_boards_ok": 1757,
+  "direct_boards_errors": 147,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
+   "Anduril",
    "Arm",
    "Boston Dynamics",
    "Cursor",
@@ -57,7 +58,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 904,
+   "postings": 903,
    "err": ""
   },
   {
@@ -140,9 +141,9 @@
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 2634,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"andurilindustries\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Applied Intuition",
