@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-14T07:38:16Z",
+ "generated_utc": "2026-12-14T07:48:30Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-14T07:33:13Z",
-  "elapsed_s": 303.3,
+  "run_utc": "2026-12-14T07:43:25Z",
+  "elapsed_s": 304.6,
   "new_count": 0,
-  "errors": 144,
+  "errors": 228,
   "blocked_families": [],
-  "skipped_out_of_time": 966,
-  "direct_boards_ok": 1758,
-  "direct_boards_errors": 144,
+  "skipped_out_of_time": 960,
+  "direct_boards_ok": 1680,
+  "direct_boards_errors": 228,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -20,6 +20,7 @@
    "GM",
    "Google DeepMind",
    "Groq",
+   "Hugging Face",
    "NVIDIA",
    "xAI"
   ]
@@ -204,7 +205,7 @@
    "company": "Google",
    "ats": "google",
    "ok": true,
-   "postings": 73,
+   "postings": 72,
    "err": ""
   },
   {
@@ -448,9 +449,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": true,
+   "ok": false,
    "postings": 2,
-   "err": ""
+   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Intrinsic",
