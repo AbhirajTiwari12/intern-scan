@@ -1,36 +1,60 @@
 {
- "run_utc": "2026-12-14T14:52:17Z",
- "elapsed_s": 303.2,
+ "run_utc": "2026-12-14T15:02:33Z",
+ "elapsed_s": 304.6,
  "new_count": 1,
  "new": [
   {
-   "company": "Northrop Grumman",
-   "title": "2027 Software Engineer Intern - Baltimore MD",
-   "location": "United States-Maryland-Linthicum",
-   "tier": "C",
-   "group": "1",
+   "company": "Thornton Tomasetti",
+   "title": "Structrual Engineer Intern",
+   "location": "Boston, MA, USA",
+   "tier": "unrated",
+   "group": "3",
    "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
+   "group_label": "Group 3 (smaller company)",
    "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10264008?s=gh-internships-2027",
+   "url": "https://zapply.jobs/l/d/workday-tt-thorntontomasetti-R7629?s=gh-internships-2027",
    "posted_utc": null,
    "posted_hours_ago": null,
    "posted_precision": "none",
-   "first_seen_utc": "2026-12-14T14:52Z",
+   "first_seen_utc": "2026-12-14T15:02Z",
    "terms": [],
    "source": [
     "zapply"
    ],
    "eligibility": "unknown",
    "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Johns Hopkins APL",
+   "title": "2027 Internship - Electronic Warfare Intern",
+   "location": "Laurel, Maryland, United States",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://studentcareers-jhuapl.icims.com/jobs/61572/login",
+   "posted_utc": "2026-12-14T14:48Z",
+   "posted_hours_ago": 0.2,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-14T15:02Z",
+   "terms": [],
+   "source": [
+    "direct:jibe"
+   ],
+   "eligibility": "citizen_or_clearance",
+   "eligibility_note": "college transcripts (unofficial transcripts are acceptable). Are able to obtain a Secret security clearance. If selected, you will be subject to a government security clearance investigation and mu",
    "citizen_heavy_company": true,
-   "dc_area": true
+   "dc_area": true,
+   "skip_reason": "posting requires U.S. citizenship or a clearance"
   }
  ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 17937,
+   "items": 17926,
    "errors": 0
   },
   "zapply": {
@@ -45,7 +69,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 351,
+   "items": 348,
    "errors": 0
   },
   "swejoblists": {
@@ -75,12 +99,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 40247,
+   "items": 40244,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16891,
+   "items": 16890,
    "errors": 16
   },
   "direct:apple": {
@@ -94,9 +118,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 24,
-   "items": 1326,
-   "errors": 77
+   "ok": 20,
+   "items": 1199,
+   "errors": 93
   },
   "direct:google": {
    "ok": 1,
@@ -114,9 +138,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 138,
-   "items": 6914,
-   "errors": 4
+   "ok": 137,
+   "items": 6777,
+   "errors": 5
   },
   "direct:workable": {
    "ok": 79,
@@ -140,7 +164,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4388,
+   "items": 4390,
    "errors": 0
   },
   "direct:avature": {
@@ -150,7 +174,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4343,
+   "items": 4344,
    "errors": 0
   },
   "direct:tiktok": {
@@ -185,32 +209,32 @@
   }
  },
  "blocked_families": [],
- "errors": 129,
+ "errors": 146,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 972,
+ "skipped_out_of_time": 960,
  "family_seconds": {
-  "workday": 1735,
-  "lever": 250,
+  "workday": 1716,
+  "lever": 268,
   "oracle": 147,
-  "greenhouse": 72,
-  "successfactors": 58,
-  "ashby": 50,
-  "icims": 45,
-  "jibe": 42,
-  "eightfold": 40,
-  "smartrecruiters": 26,
-  "bamboohr": 22,
-  "avature": 19,
-  "rippling": 14,
-  "workable": 13,
-  "tiktok": 6,
-  "google": 2,
-  "amazon": 1,
-  "ibm": 1,
-  "deshaw": 1,
-  "recruitee": 1,
-  "talentbrew": 1,
+  "jibe": 120,
+  "icims": 75,
+  "successfactors": 62,
+  "greenhouse": 53,
+  "ashby": 45,
+  "eightfold": 39,
+  "smartrecruiters": 28,
+  "bamboohr": 21,
+  "avature": 20,
+  "workable": 16,
+  "rippling": 10,
+  "google": 3,
+  "tiktok": 3,
+  "ibm": 2,
+  "amazon": 2,
+  "recruitee": 2,
+  "deshaw": 2,
+  "talentbrew": 2,
   "apple": 1
  }
 }
