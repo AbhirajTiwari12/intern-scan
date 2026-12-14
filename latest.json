@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-14T01:16:05Z",
- "elapsed_s": 303.5,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-14T01:26:11Z",
+ "elapsed_s": 303.1,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "M&T Bank",
+   "title": "2027 Summer High School Technology Internship Program",
+   "location": "Buffalo, NY",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-mtb-campus-R92856?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-14T01:26Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,7 +75,7 @@
   },
   "direct:greenhouse": {
    "ok": 501,
-   "items": 40313,
+   "items": 40315,
    "errors": 18
   },
   "direct:ashby": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 28,
-   "items": 1662,
-   "errors": 69
+   "ok": 12,
+   "items": 793,
+   "errors": 90
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +114,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 138,
-   "items": 7025,
-   "errors": 4
+   "ok": 139,
+   "items": 7109,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 79,
@@ -101,7 +125,7 @@
   },
   "direct:eightfold": {
    "ok": 9,
-   "items": 417,
+   "items": 416,
    "errors": 1
   },
   "direct:rippling": {
@@ -121,7 +145,7 @@
   },
   "direct:avature": {
    "ok": 4,
-   "items": 77,
+   "items": 76,
    "errors": 0
   },
   "direct:oracle": {
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1128,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 121,
+ "errors": 140,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 976,
+ "skipped_out_of_time": 971,
  "family_seconds": {
-  "workday": 1748,
-  "lever": 293,
-  "oracle": 120,
-  "eightfold": 42,
-  "successfactors": 40,
-  "ashby": 31,
-  "greenhouse": 30,
-  "smartrecruiters": 21,
-  "icims": 20,
-  "jibe": 17,
+  "workday": 1632,
+  "lever": 227,
+  "oracle": 125,
+  "greenhouse": 82,
+  "ashby": 54,
+  "successfactors": 44,
+  "icims": 42,
+  "jibe": 39,
+  "eightfold": 35,
+  "smartrecruiters": 23,
+  "bamboohr": 16,
+  "avature": 15,
   "rippling": 12,
-  "avature": 12,
-  "bamboohr": 11,
-  "workable": 7,
-  "tiktok": 5,
-  "ibm": 3,
+  "workable": 12,
+  "tiktok": 4,
   "google": 3,
-  "deshaw": 1,
-  "recruitee": 1,
-  "amazon": 1,
+  "ibm": 3,
+  "deshaw": 2,
+  "amazon": 2,
   "talentbrew": 1,
-  "apple": 0
+  "recruitee": 1,
+  "apple": 1
  }
 }
