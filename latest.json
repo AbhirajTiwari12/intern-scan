@@ -1,55 +1,8 @@
 {
- "run_utc": "2026-12-14T17:25:37Z",
- "elapsed_s": 303.1,
- "new_count": 2,
- "new": [
-  {
-   "company": "Amazon",
-   "title": "Aerospace Manufacturing Engineer Intern - Summer 2027",
-   "location": "Kirkland, Washington, USA",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://www.amazon.jobs/en/jobs/10628401/aerospace-manufacturing-engineer-intern-summer-2027",
-   "posted_utc": "2026-12-14T12:00Z",
-   "posted_hours_ago": 5.4,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-14T17:25Z",
-   "terms": [],
-   "source": [
-    "direct:amazon"
-   ],
-   "eligibility": "us_person",
-   "eligibility_note": "Requirement: Due to applicable export control laws and regulations, candidates must be a U.S. citizen or national, U.S. permanent resident (i.e., current Green Card holder), or lawfully admit",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "Deloitte",
-   "title": "NYJCC/CUNY PMO Support Intern - Package and Technology Enablement",
-   "location": "",
-   "tier": "C-",
-   "group": "2",
-   "crucial": false,
-   "group_label": "Group 2 (C- tier)",
-   "pursuing": false,
-   "url": "https://apply.deloitte.com/en_US/careers/JobDetail/NYJCC-CUNY-PMO-Support-Intern-Package-and-Technology-Enablement/370142",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-14T17:25Z",
-   "terms": [],
-   "source": [
-    "direct:avature"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-14T17:35:50Z",
+ "elapsed_s": 305.7,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -98,12 +51,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 40218,
+   "items": 40205,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16866,
+   "items": 16864,
    "errors": 16
   },
   "direct:apple": {
@@ -117,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 14,
-   "items": 872,
-   "errors": 84
+   "ok": 15,
+   "items": 895,
+   "errors": 99
   },
   "direct:google": {
    "ok": 1,
@@ -133,7 +86,7 @@
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1692,
+   "items": 1693,
    "errors": 0
   },
   "direct:lever": {
@@ -143,13 +96,13 @@
   },
   "direct:workable": {
    "ok": 79,
-   "items": 295,
+   "items": 294,
    "errors": 5
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 476,
-   "errors": 0
+   "ok": 9,
+   "items": 419,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 61,
@@ -198,7 +151,7 @@
   },
   "direct:bamboohr": {
    "ok": 47,
-   "items": 813,
+   "items": 812,
    "errors": 0
   },
   "direct:recruitee": {
@@ -208,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 135,
+ "errors": 151,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 975,
+ "skipped_out_of_time": 959,
  "family_seconds": {
-  "workday": 1690,
-  "lever": 304,
-  "oracle": 128,
-  "successfactors": 52,
-  "greenhouse": 47,
-  "ashby": 41,
-  "icims": 32,
-  "eightfold": 30,
-  "jibe": 28,
-  "smartrecruiters": 22,
-  "avature": 15,
-  "bamboohr": 15,
-  "rippling": 14,
-  "ibm": 10,
-  "workable": 8,
+  "workday": 1803,
+  "lever": 290,
+  "oracle": 160,
+  "icims": 74,
+  "successfactors": 71,
+  "greenhouse": 65,
+  "ashby": 59,
+  "jibe": 53,
+  "eightfold": 32,
+  "smartrecruiters": 28,
+  "bamboohr": 21,
+  "avature": 18,
+  "workable": 14,
+  "rippling": 9,
+  "ibm": 8,
   "tiktok": 5,
-  "google": 3,
+  "google": 4,
   "deshaw": 2,
+  "talentbrew": 2,
   "recruitee": 1,
   "amazon": 1,
-  "talentbrew": 1,
   "apple": 1
  }
 }
