@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-14T11:43:13Z",
+ "generated_utc": "2026-12-14T11:53:23Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-14T11:38:10Z",
+  "run_utc": "2026-12-14T11:48:20Z",
   "elapsed_s": 303.2,
   "new_count": 0,
-  "errors": 151,
+  "errors": 147,
   "blocked_families": [],
-  "skipped_out_of_time": 957,
-  "direct_boards_ok": 1760,
-  "direct_boards_errors": 151,
+  "skipped_out_of_time": 962,
+  "direct_boards_ok": 1759,
+  "direct_boards_errors": 147,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -694,7 +694,7 @@
    "company": "Qualcomm",
    "ats": "eightfold",
    "ok": true,
-   "postings": 64,
+   "postings": 63,
    "err": ""
   },
   {
