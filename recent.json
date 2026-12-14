@@ -1,19 +1,20 @@
 {
- "generated_utc": "2026-12-14T18:11:29Z",
+ "generated_utc": "2026-12-14T18:21:41Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-14T18:06:25Z",
-  "elapsed_s": 303.3,
-  "new_count": 3,
-  "errors": 145,
+  "run_utc": "2026-12-14T18:16:35Z",
+  "elapsed_s": 305.8,
+  "new_count": 2,
+  "errors": 143,
   "blocked_families": [],
-  "skipped_out_of_time": 967,
-  "direct_boards_ok": 1756,
-  "direct_boards_errors": 145,
+  "skipped_out_of_time": 968,
+  "direct_boards_ok": 1757,
+  "direct_boards_errors": 143,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
+   "Apple",
    "Arm",
    "Boston Dynamics",
    "Cursor",
@@ -29,7 +30,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 716,
+   "postings": 717,
    "err": ""
   },
   {
@@ -57,15 +58,15 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 904,
+   "postings": 903,
    "err": ""
   },
   {
    "company": "Apple",
    "ats": "apple",
-   "ok": true,
+   "ok": false,
    "postings": 24,
-   "err": ""
+   "err": "direct:apple {\"ats\": \"apple\", \"slug\": \"apple\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "D. E. Shaw",
@@ -141,14 +142,14 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2628,
+   "postings": 2630,
    "err": ""
   },
   {
    "company": "Applied Intuition",
    "ats": "ashby",
    "ok": true,
-   "postings": 256,
+   "postings": 255,
    "err": ""
   },
   {
@@ -324,7 +325,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -575,7 +576,7 @@
    "company": "Roblox",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 255,
+   "postings": 253,
    "err": ""
   },
   {
@@ -666,7 +667,7 @@
    "company": "Zipline",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 281,
+   "postings": 280,
    "err": ""
   },
   {
@@ -739,8 +740,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 178,
+ "count": 180,
  "items": [
+  {
+   "company": "Skydio",
+   "title": "Computational Photography Intern",
+   "location": "FI Tampere",
+   "tier": "B+",
+   "group": "top",
+   "crucial": true,
+   "group_label": "Top tier (B+ or above)",
+   "pursuing": false,
+   "url": "https://jobs.ashbyhq.com/skydio/39c4238e-4f2d-4c38-8fae-0dde7a014561",
+   "posted_utc": "2026-12-14T18:13Z",
+   "posted_hours_ago": 0.0,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-14T18:16Z",
+   "terms": [],
+   "source": [
+    "direct:ashby"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "top",
+   "published_utc": "2026-12-14T18:21Z",
+   "due_hour_utc": "2026-12-14T19:00Z",
+   "due_half_hour_utc": "2026-12-14T18:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-14T18:30Z"
+  },
+  {
+   "company": "eBay",
+   "title": "Working Student \u2013 Product Mgmt (m/f/d)",
+   "location": "Kleinmachnow",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://ebay.wd5.myworkdayjobs.com/apply/job/Kleinmachnow/Working-Student---Product-Mgmt--m-f-d-_R0077964",
+   "posted_utc": "2026-12-14T12:16Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-14T18:16Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-14T18:21Z",
+   "due_hour_utc": "2026-12-14T19:00Z",
+   "due_half_hour_utc": "2026-12-14T18:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-14T19:00Z"
+  },
   {
    "company": "CIBC",
    "title": "2027 Summer Intern Data Science and Reporting",
