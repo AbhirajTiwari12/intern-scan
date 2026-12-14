@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-14T11:12:44Z",
+ "generated_utc": "2026-12-14T11:22:50Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-14T11:07:40Z",
-  "elapsed_s": 303.5,
-  "new_count": 1,
-  "errors": 158,
+  "run_utc": "2026-12-14T11:17:47Z",
+  "elapsed_s": 303.0,
+  "new_count": 0,
+  "errors": 149,
   "blocked_families": [],
-  "skipped_out_of_time": 966,
-  "direct_boards_ok": 1744,
-  "direct_boards_errors": 158,
+  "skipped_out_of_time": 957,
+  "direct_boards_ok": 1762,
+  "direct_boards_errors": 149,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -21,7 +21,6 @@
    "Google DeepMind",
    "Groq",
    "NVIDIA",
-   "Qualcomm",
    "xAI"
   ]
  },
@@ -58,7 +57,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 903,
+   "postings": 902,
    "err": ""
   },
   {
@@ -325,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -380,7 +379,7 @@
    "company": "Decagon",
    "ats": "ashby",
    "ok": true,
-   "postings": 88,
+   "postings": 87,
    "err": ""
   },
   {
@@ -694,9 +693,9 @@
   {
    "company": "Qualcomm",
    "ats": "eightfold",
-   "ok": false,
-   "postings": 64,
-   "err": "direct:eightfold {\"ats\": \"eightfold\", \"slug\": \"qualcomm\"}: HTTPError HTTP Error 429: TOO MANY REQUESTS"
+   "ok": true,
+   "postings": 63,
+   "err": ""
   },
   {
    "company": "Reliable Robotics",
@@ -740,7 +739,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 182,
+ "count": 178,
  "items": [
   {
    "company": "WPP Media",
@@ -6129,134 +6128,6 @@
    "published_utc": "2026-12-11T11:34Z",
    "due_hour_utc": "2026-12-11T12:00Z",
    "due_half_hour_utc": "2026-12-11T12:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-11T12:00Z"
-  },
-  {
-   "company": "Allianz",
-   "title": "Data Science Intern",
-   "location": "Richmond, VA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://internal-careers.allianz.com/job/Richmond-Data-Science-Intern-VA-23233/1460032433/?ats=successfactors",
-   "posted_utc": "2026-12-11T10:42Z",
-   "posted_hours_ago": 0.4,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-11T11:08Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": true,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-11T11:13Z",
-   "due_hour_utc": "2026-12-11T12:00Z",
-   "due_half_hour_utc": "2026-12-11T11:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-11T12:00Z"
-  },
-  {
-   "company": "Allianz",
-   "title": "AIM Investment Systems Analyst Intern",
-   "location": "Minneapolis, MN",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://internal-careers.allianz.com/job/Minneapolis-Summer-2027-AIM-Investment-Systems-Analyst-Internship-Fully-Onsite-MN-55416/1451914333/?ats=successfactors",
-   "posted_utc": "2026-12-11T10:43Z",
-   "posted_hours_ago": 0.4,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-11T11:08Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-11T11:13Z",
-   "due_hour_utc": "2026-12-11T12:00Z",
-   "due_half_hour_utc": "2026-12-11T11:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-11T12:00Z"
-  },
-  {
-   "company": "Komatsu",
-   "title": "Hardware Intern",
-   "location": "Warrendale, PA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://komatsu.jobs/job/Warrendale-Hardware-Intern-PA-15086/1456395800/?ats=successfactors",
-   "posted_utc": "2026-12-11T10:52Z",
-   "posted_hours_ago": 0.3,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-11T11:08Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-11T11:13Z",
-   "due_hour_utc": "2026-12-11T12:00Z",
-   "due_half_hour_utc": "2026-12-11T11:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-11T12:00Z"
-  },
-  {
-   "company": "Komatsu",
-   "title": "Robotics Intern",
-   "location": "Warrendale, PA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://komatsu.jobs/job/Warrendale-Robotics-Intern-PA-15086/1456400100/?ats=successfactors",
-   "posted_utc": "2026-12-11T10:52Z",
-   "posted_hours_ago": 0.3,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-11T11:08Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-11T11:13Z",
-   "due_hour_utc": "2026-12-11T12:00Z",
-   "due_half_hour_utc": "2026-12-11T11:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-11T12:00Z"
   }
