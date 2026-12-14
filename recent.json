@@ -1,21 +1,21 @@
 {
- "generated_utc": "2026-12-14T15:07:37Z",
+ "generated_utc": "2026-12-14T15:17:46Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-14T15:02:33Z",
-  "elapsed_s": 304.6,
-  "new_count": 1,
-  "errors": 146,
+  "run_utc": "2026-12-14T15:12:43Z",
+  "elapsed_s": 303.3,
+  "new_count": 3,
+  "errors": 147,
   "blocked_families": [],
-  "skipped_out_of_time": 960,
+  "skipped_out_of_time": 959,
   "direct_boards_ok": 1762,
-  "direct_boards_errors": 146,
+  "direct_boards_errors": 147,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
-   "Commonwealth Fusion",
+   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -29,7 +29,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 721,
+   "postings": 720,
    "err": ""
   },
   {
@@ -57,7 +57,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 905,
+   "postings": 904,
    "err": ""
   },
   {
@@ -120,7 +120,7 @@
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 733,
+   "postings": 732,
    "err": ""
   },
   {
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -343,9 +343,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 75,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -371,9 +371,9 @@
   {
    "company": "Commonwealth Fusion",
    "ats": "lever",
-   "ok": false,
+   "ok": true,
    "postings": 137,
-   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"cfsenergy\"}: TimeoutError The read operation timed out"
+   "err": ""
   },
   {
    "company": "Decagon",
@@ -739,8 +739,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 178,
+ "count": 179,
  "items": [
+  {
+   "company": "State Street",
+   "title": "State Street Enterprise Risk Management - AI Risk Governance - Summer Internship 2027",
+   "location": "Boston, Massachusetts",
+   "tier": "C-",
+   "group": "2",
+   "crucial": false,
+   "group_label": "Group 2 (C- tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-statestreet-global-R-802324?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-14T15:12Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "2",
+   "published_utc": "2026-12-14T15:17Z",
+   "due_hour_utc": "2026-12-14T16:00Z",
+   "due_half_hour_utc": "2026-12-14T15:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-14T16:00Z"
+  },
+  {
+   "company": "Baxter International",
+   "title": "Intern, R&D Software",
+   "location": "Raleigh, North Carolina",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-baxter-baxter-JR-214588?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-14T15:12Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-14T15:17Z",
+   "due_hour_utc": "2026-12-14T16:00Z",
+   "due_half_hour_utc": "2026-12-14T15:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-14T16:00Z"
+  },
   {
    "company": "Thornton Tomasetti",
    "title": "Structrual Engineer Intern",
@@ -6100,40 +6160,40 @@
    "due_half_hour_utc": "2026-12-11T15:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-11T16:00Z"
-  },
+  }
+ ],
+ "backfill_count": 10,
+ "backfill": [
   {
-   "company": "Oshkosh",
-   "title": "Test & Development Engineering Intern",
-   "location": "Orrville, Ohio, United States",
+   "company": "Quest Analytics",
+   "title": "Data Engineer Intern - Summer 2027",
+   "location": "Overland Park, KS",
    "tier": "unrated",
    "group": "3",
    "crucial": false,
    "group_label": "Group 3 (smaller company)",
    "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-oshkoshcorporation-oshkosh-R49472?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-11T15:03Z",
+   "url": "https://jobs.lever.co/questanalytics/1ae59516-1e3c-4206-b9c5-9b6bf79b63c0",
+   "posted_utc": "2026-10-20T21:48Z",
+   "posted_hours_ago": 1313.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-14T15:12Z",
    "terms": [],
    "source": [
-    "zapply"
+    "direct:lever"
    ],
-   "eligibility": "unknown",
+   "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
    "dc_area": false,
    "critical": false,
    "section": "3",
-   "published_utc": "2026-12-11T15:08Z",
-   "due_hour_utc": "2026-12-11T16:00Z",
-   "due_half_hour_utc": "2026-12-11T15:30Z",
+   "published_utc": "2026-12-14T15:17Z",
+   "due_hour_utc": "2026-12-14T16:00Z",
+   "due_half_hour_utc": "2026-12-14T15:30Z",
    "fast": false,
-   "send_slot_utc": "2026-12-11T16:00Z"
-  }
- ],
- "backfill_count": 9,
- "backfill": [
+   "send_slot_utc": "2026-12-14T16:00Z"
+  },
   {
    "company": "Philips",
    "title": "Customer Order Intern (all genders)",
