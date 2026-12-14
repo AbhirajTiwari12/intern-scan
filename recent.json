@@ -1,22 +1,20 @@
 {
- "generated_utc": "2026-12-14T18:21:41Z",
+ "generated_utc": "2026-12-14T18:31:56Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-14T18:16:35Z",
-  "elapsed_s": 305.8,
-  "new_count": 2,
-  "errors": 143,
+  "run_utc": "2026-12-14T18:26:51Z",
+  "elapsed_s": 304.2,
+  "new_count": 5,
+  "errors": 144,
   "blocked_families": [],
-  "skipped_out_of_time": 968,
-  "direct_boards_ok": 1757,
-  "direct_boards_errors": 143,
+  "skipped_out_of_time": 963,
+  "direct_boards_ok": 1761,
+  "direct_boards_errors": 144,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
-   "Apple",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -58,15 +56,15 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 903,
+   "postings": 899,
    "err": ""
   },
   {
    "company": "Apple",
    "ats": "apple",
-   "ok": false,
+   "ok": true,
    "postings": 24,
-   "err": "direct:apple {\"ats\": \"apple\", \"slug\": \"apple\"}: TimeoutError The read operation timed out"
+   "err": ""
   },
   {
    "company": "D. E. Shaw",
@@ -310,7 +308,7 @@
    "company": "AMD",
    "ats": "jibe",
    "ok": true,
-   "postings": 4,
+   "postings": 5,
    "err": ""
   },
   {
@@ -325,7 +323,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -344,9 +342,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 76,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -485,7 +483,7 @@
    "company": "Mistral",
    "ats": "ashby",
    "ok": true,
-   "postings": 294,
+   "postings": 295,
    "err": ""
   },
   {
@@ -590,7 +588,7 @@
    "company": "Scale AI",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 164,
+   "postings": 163,
    "err": ""
   },
   {
@@ -674,7 +672,7 @@
    "company": "Zoox",
    "ats": "lever",
    "ok": true,
-   "postings": 259,
+   "postings": 260,
    "err": ""
   },
   {
@@ -740,8 +738,158 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 180,
+ "count": 184,
  "items": [
+  {
+   "company": "Mistral",
+   "title": "Applied Scientist  (Internship)",
+   "location": "San Francisco; Palo Alto; New York",
+   "tier": "B+",
+   "group": "top",
+   "crucial": true,
+   "group_label": "Top tier (B+ or above)",
+   "pursuing": false,
+   "url": "https://jobs.ashbyhq.com/mistral.ai/5aad1970-d552-4de6-a677-4ecee946508e",
+   "posted_utc": "2026-12-14T18:19Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-14T18:26Z",
+   "terms": [],
+   "source": [
+    "direct:ashby"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "top",
+   "published_utc": "2026-12-14T18:31Z",
+   "due_hour_utc": "2026-12-14T19:00Z",
+   "due_half_hour_utc": "2026-12-14T19:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-14T19:00Z"
+  },
+  {
+   "company": "Danaher",
+   "title": "Computer Systems Validation Intern",
+   "location": "Fargo, North Dakota, United States",
+   "tier": "C-",
+   "group": "2",
+   "crucial": false,
+   "group_label": "Group 2 (C- tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-danaher-danaherjobs-R1316905?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-14T18:26Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "2",
+   "published_utc": "2026-12-14T18:31Z",
+   "due_hour_utc": "2026-12-14T19:00Z",
+   "due_half_hour_utc": "2026-12-14T19:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-14T19:00Z"
+  },
+  {
+   "company": "Bloom Energy",
+   "title": "Production Control Intern",
+   "location": "Newark, Delaware",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-bloomenergy-bloomenergycareers-JR-26107?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-14T18:26Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-14T18:31Z",
+   "due_hour_utc": "2026-12-14T19:00Z",
+   "due_half_hour_utc": "2026-12-14T19:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-14T19:00Z"
+  },
+  {
+   "company": "Genentech",
+   "title": "2027 Summer Intern - AIBT CsCoE (Agentic AI for Drug Discovery)",
+   "location": "South San Francisco",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-131832?s=gh-awesome-ml-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-14T18:26Z",
+   "terms": [],
+   "source": [
+    "zapply-ml"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-14T18:31Z",
+   "due_hour_utc": "2026-12-14T19:00Z",
+   "due_half_hour_utc": "2026-12-14T19:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-14T19:00Z"
+  },
+  {
+   "company": "Warp Sciences",
+   "title": "Member of Technical Staff Intern, Post-Training",
+   "location": "South San Francisco",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.ashbyhq.com/warp-sciences/a84447d0-7c08-4000-a019-d6703ffbb2e9",
+   "posted_utc": "2026-12-14T18:26Z",
+   "posted_hours_ago": 0.0,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-14T18:26Z",
+   "terms": [],
+   "source": [
+    "direct:ashby"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-14T18:31Z",
+   "due_hour_utc": "2026-12-14T19:00Z",
+   "due_half_hour_utc": "2026-12-14T19:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-14T19:00Z"
+  },
   {
    "company": "Skydio",
    "title": "Computational Photography Intern",
@@ -6173,36 +6321,6 @@
    "published_utc": "2026-12-11T18:42Z",
    "due_hour_utc": "2026-12-11T19:00Z",
    "due_half_hour_utc": "2026-12-11T19:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-11T19:00Z"
-  },
-  {
-   "company": "CVS Health",
-   "title": "Medicare Business Analytics Corporate Internship \u2013 Summer 2027 (Undergraduate)",
-   "location": "CT - Hartford",
-   "tier": "G4",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1052378?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-11T18:17Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-11T18:22Z",
-   "due_hour_utc": "2026-12-11T19:00Z",
-   "due_half_hour_utc": "2026-12-11T18:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-11T19:00Z"
   }
