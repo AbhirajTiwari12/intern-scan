@@ -1,36 +1,12 @@
 {
- "run_utc": "2026-12-14T06:21:51Z",
- "elapsed_s": 304.3,
- "new_count": 1,
- "new": [
-  {
-   "company": "Medical Associates",
-   "title": "IT AI Development Intern",
-   "location": "Dubuque, IA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/1Zu?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-14T06:21Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-14T06:32:02Z",
+ "elapsed_s": 304.7,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 17934,
+   "items": 17932,
    "errors": 0
   },
   "zapply": {
@@ -75,7 +51,7 @@
   },
   "direct:greenhouse": {
    "ok": 501,
-   "items": 40316,
+   "items": 40313,
    "errors": 18
   },
   "direct:ashby": {
@@ -94,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 11,
-   "items": 687,
-   "errors": 99
+   "ok": 16,
+   "items": 1080,
+   "errors": 96
   },
   "direct:google": {
    "ok": 1,
@@ -124,13 +100,13 @@
    "errors": 5
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 472,
-   "errors": 0
+   "ok": 9,
+   "items": 416,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 2086,
+   "items": 2085,
    "errors": 4
   },
   "direct:amazon": {
@@ -145,7 +121,7 @@
   },
   "direct:avature": {
    "ok": 4,
-   "items": 78,
+   "items": 77,
    "errors": 0
   },
   "direct:oracle": {
@@ -164,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1123,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -185,30 +161,30 @@
   }
  },
  "blocked_families": [],
- "errors": 148,
+ "errors": 147,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 963,
+ "skipped_out_of_time": 961,
  "family_seconds": {
-  "workday": 1705,
-  "oracle": 146,
-  "lever": 94,
-  "icims": 70,
-  "ashby": 58,
-  "greenhouse": 57,
-  "jibe": 54,
-  "successfactors": 52,
-  "smartrecruiters": 48,
-  "bamboohr": 23,
-  "avature": 21,
-  "eightfold": 21,
+  "workday": 1712,
+  "oracle": 140,
+  "lever": 129,
+  "successfactors": 73,
+  "icims": 71,
+  "ashby": 60,
+  "greenhouse": 54,
+  "jibe": 53,
+  "eightfold": 49,
+  "smartrecruiters": 49,
+  "bamboohr": 22,
+  "avature": 19,
   "workable": 14,
   "rippling": 8,
-  "tiktok": 6,
-  "google": 3,
+  "tiktok": 4,
+  "google": 4,
+  "ibm": 2,
   "deshaw": 2,
-  "amazon": 2,
-  "ibm": 1,
+  "amazon": 1,
   "recruitee": 1,
   "talentbrew": 1,
   "apple": 0
