@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-14T11:33:04Z",
+ "generated_utc": "2026-12-14T11:43:13Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-14T11:28:00Z",
-  "elapsed_s": 304.2,
+  "run_utc": "2026-12-14T11:38:10Z",
+  "elapsed_s": 303.2,
   "new_count": 0,
-  "errors": 153,
+  "errors": 151,
   "blocked_families": [],
-  "skipped_out_of_time": 959,
-  "direct_boards_ok": 1756,
-  "direct_boards_errors": 153,
+  "skipped_out_of_time": 957,
+  "direct_boards_ok": 1760,
+  "direct_boards_errors": 151,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -589,7 +589,7 @@
    "company": "Scale AI",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 163,
+   "postings": 164,
    "err": ""
   },
   {
@@ -739,7 +739,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 178,
+ "count": 177,
  "items": [
   {
    "company": "WPP Media",
@@ -6100,36 +6100,6 @@
    "due_half_hour_utc": "2026-12-11T12:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-11T13:00Z"
-  },
-  {
-   "company": "Nokia",
-   "title": "Photonic Integrated Circuits Test Coop",
-   "location": "United States",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42065",
-   "posted_utc": "2026-12-10T12:00Z",
-   "posted_hours_ago": 23.5,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-11T11:29Z",
-   "terms": [],
-   "source": [
-    "direct:oracle"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-11T11:34Z",
-   "due_hour_utc": "2026-12-11T12:00Z",
-   "due_half_hour_utc": "2026-12-11T12:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-11T12:00Z"
   }
  ],
  "backfill_count": 9,
