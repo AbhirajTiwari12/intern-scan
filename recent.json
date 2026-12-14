@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-14T20:44:55Z",
+ "generated_utc": "2026-12-14T20:55:04Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-14T20:39:49Z",
+  "run_utc": "2026-12-14T20:49:58Z",
   "elapsed_s": 305.8,
-  "new_count": 2,
-  "errors": 130,
+  "new_count": 1,
+  "errors": 136,
   "blocked_families": [],
-  "skipped_out_of_time": 974,
-  "direct_boards_ok": 1764,
-  "direct_boards_errors": 130,
+  "skipped_out_of_time": 978,
+  "direct_boards_ok": 1754,
+  "direct_boards_errors": 136,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -141,14 +141,14 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2632,
+   "postings": 2633,
    "err": ""
   },
   {
    "company": "Applied Intuition",
    "ats": "ashby",
    "ok": true,
-   "postings": 257,
+   "postings": 254,
    "err": ""
   },
   {
@@ -204,7 +204,7 @@
    "company": "Google",
    "ats": "google",
    "ok": true,
-   "postings": 72,
+   "postings": 73,
    "err": ""
   },
   {
@@ -330,7 +330,7 @@
    "company": "Astranis",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 161,
+   "postings": 160,
    "err": ""
   },
   {
@@ -582,7 +582,7 @@
    "company": "Saronic",
    "ats": "ashby",
    "ok": true,
-   "postings": 324,
+   "postings": 321,
    "err": ""
   },
   {
@@ -596,7 +596,7 @@
    "company": "Sierra",
    "ats": "ashby",
    "ok": true,
-   "postings": 200,
+   "postings": 199,
    "err": ""
   },
   {
@@ -666,7 +666,7 @@
    "company": "Zipline",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 278,
+   "postings": 279,
    "err": ""
   },
   {
@@ -739,8 +739,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 186,
+ "count": 185,
  "items": [
+  {
+   "company": "Staples",
+   "title": "MarTech Software Engineer Intern",
+   "location": "Framingham, MA, United States",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/77119",
+   "posted_utc": "2026-12-14T12:00Z",
+   "posted_hours_ago": 8.8,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-14T20:49Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-14T20:55Z",
+   "due_hour_utc": "2026-12-14T21:00Z",
+   "due_half_hour_utc": "2026-12-14T21:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-14T21:00Z"
+  },
   {
    "company": "Intuit",
    "title": "Summer 2027: Design Technologist Intern",
@@ -6326,66 +6356,6 @@
    "due_half_hour_utc": "2026-12-11T21:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-11T22:00Z"
-  },
-  {
-   "company": "Antares",
-   "title": "Directed Energy Intern - Summer 2027",
-   "location": "Los Angeles",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jobs.ashbyhq.com/Antares/47ed8dfd-130d-4b5c-9e08-52b0152022c1",
-   "posted_utc": "2026-12-11T20:31Z",
-   "posted_hours_ago": 0.1,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-11T20:40Z",
-   "terms": [],
-   "source": [
-    "direct:ashby"
-   ],
-   "eligibility": "us_person",
-   "eligibility_note": "AR REQUIREMENTS To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-11T20:45Z",
-   "due_hour_utc": "2026-12-11T21:00Z",
-   "due_half_hour_utc": "2026-12-11T21:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-11T21:00Z"
-  },
-  {
-   "company": "Antares Nuclear",
-   "title": "Directed Energy Intern - Summer 2027",
-   "location": "Los Angeles",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jobs.ashbyhq.com/Antares/47ed8dfd-130d-4b5c-9e08-52b0152022c1",
-   "posted_utc": "2026-12-11T20:31Z",
-   "posted_hours_ago": 0.1,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-11T20:40Z",
-   "terms": [],
-   "source": [
-    "direct:ashby"
-   ],
-   "eligibility": "us_person",
-   "eligibility_note": "AR REQUIREMENTS To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-11T20:45Z",
-   "due_hour_utc": "2026-12-11T21:00Z",
-   "due_half_hour_utc": "2026-12-11T21:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-11T21:00Z"
   }
  ],
  "backfill_count": 20,
