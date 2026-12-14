@@ -1,8 +1,102 @@
 {
- "run_utc": "2026-12-14T13:50:59Z",
- "elapsed_s": 304.7,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-14T14:01:11Z",
+ "elapsed_s": 305.0,
+ "new_count": 3,
+ "new": [
+  {
+   "company": "Magna",
+   "title": "Initiativbewerbung - Working Students St. Valentin (m/w/x)",
+   "location": "St. Valentin, AT",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/St-Valentin-AT/Initiativbewerbung---Working-Students---m-w-x-_R00166305",
+   "posted_utc": "2026-12-14T08:01Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-14T14:01Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Franklin Electric",
+   "title": "Fall 2027 Mechanical Engineering Co-op",
+   "location": "Fort Wayne, Indiana; Madison, Wisconsin",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/pinpoint-franklin-electric-579556?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-14T14:01Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Franklin Electric",
+   "title": "Fall 2027 Lab Engineering Co-op (Mechanical/Electrical)",
+   "location": "Fort Wayne, Indiana",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/pinpoint-franklin-electric-579576?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-14T14:01Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Johns Hopkins APL",
+   "title": "2027 Internship - Quantum Computing Research Intern",
+   "location": "Laurel, Maryland, United States",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://studentcareers-jhuapl.icims.com/jobs/61483/login",
+   "posted_utc": "2026-12-14T13:59Z",
+   "posted_hours_ago": 0.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-14T14:01Z",
+   "terms": [],
+   "source": [
+    "direct:jibe"
+   ],
+   "eligibility": "citizen_or_clearance",
+   "eligibility_note": "rom and contribute to a team of researchers. Have a minimum overall GPA of 3.0/4.0. Are a U.S. citizen. U.S. citizenship is required to access APL's networks and facilities, subject to applica",
+   "citizen_heavy_company": true,
+   "dc_area": true,
+   "skip_reason": "posting requires U.S. citizenship or a clearance"
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,12 +145,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 40259,
+   "items": 40262,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16891,
+   "items": 16893,
    "errors": 16
   },
   "direct:apple": {
@@ -70,9 +164,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 18,
-   "items": 1033,
-   "errors": 88
+   "ok": 16,
+   "items": 922,
+   "errors": 84
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +184,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 138,
-   "items": 6653,
-   "errors": 4
+   "ok": 134,
+   "items": 6679,
+   "errors": 8
   },
   "direct:workable": {
    "ok": 79,
@@ -101,12 +195,12 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 473,
+   "items": 472,
    "errors": 0
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 2081,
+   "items": 2080,
    "errors": 4
   },
   "direct:amazon": {
@@ -164,29 +258,29 @@
  "errors": 140,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 967,
+ "skipped_out_of_time": 973,
  "family_seconds": {
-  "workday": 1750,
-  "lever": 329,
-  "oracle": 160,
-  "icims": 73,
-  "ashby": 66,
-  "greenhouse": 64,
-  "successfactors": 64,
-  "jibe": 48,
-  "eightfold": 42,
-  "smartrecruiters": 29,
-  "bamboohr": 25,
-  "avature": 19,
-  "workable": 14,
-  "rippling": 12,
-  "tiktok": 6,
-  "talentbrew": 3,
+  "workday": 1727,
+  "lever": 502,
+  "oracle": 159,
+  "successfactors": 102,
+  "greenhouse": 85,
+  "ashby": 65,
+  "jibe": 49,
+  "icims": 46,
+  "smartrecruiters": 30,
+  "bamboohr": 28,
+  "eightfold": 24,
+  "avature": 22,
+  "workable": 16,
+  "rippling": 14,
+  "ibm": 7,
+  "tiktok": 5,
+  "amazon": 4,
   "google": 3,
-  "amazon": 3,
+  "talentbrew": 2,
   "deshaw": 2,
   "recruitee": 1,
-  "ibm": 1,
   "apple": 1
  }
 }
