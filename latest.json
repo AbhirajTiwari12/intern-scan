@@ -1,34 +1,8 @@
 {
- "run_utc": "2026-12-14T00:04:50Z",
- "elapsed_s": 304.1,
- "new_count": 1,
- "new": [
-  {
-   "company": "Connelly Partners",
-   "title": "Data & Analytics Intern",
-   "location": "Boston, MA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://connellypartners.bamboohr.com/careers/223/",
-   "posted_utc": "2026-12-13T23:38Z",
-   "posted_hours_ago": 0.4,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-14T00:04Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-14T00:15:01Z",
+ "elapsed_s": 305.7,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -77,7 +51,7 @@
   },
   "direct:greenhouse": {
    "ok": 501,
-   "items": 40327,
+   "items": 40323,
    "errors": 18
   },
   "direct:ashby": {
@@ -96,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 16,
-   "items": 922,
-   "errors": 84
+   "ok": 32,
+   "items": 1541,
+   "errors": 59
   },
   "direct:google": {
    "ok": 1,
@@ -116,9 +90,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7059,
-   "errors": 3
+   "ok": 140,
+   "items": 7115,
+   "errors": 2
   },
   "direct:workable": {
    "ok": 79,
@@ -126,9 +100,9 @@
    "errors": 5
   },
   "direct:eightfold": {
-   "ok": 9,
-   "items": 464,
-   "errors": 1
+   "ok": 10,
+   "items": 473,
+   "errors": 0
   },
   "direct:rippling": {
    "ok": 61,
@@ -147,7 +121,7 @@
   },
   "direct:avature": {
    "ok": 4,
-   "items": 78,
+   "items": 77,
    "errors": 0
   },
   "direct:oracle": {
@@ -166,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1128,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -187,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 135,
+ "errors": 107,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 973,
+ "skipped_out_of_time": 982,
  "family_seconds": {
-  "workday": 1714,
-  "lever": 321,
-  "oracle": 123,
-  "greenhouse": 47,
-  "smartrecruiters": 46,
-  "successfactors": 45,
-  "ashby": 41,
-  "eightfold": 41,
-  "icims": 30,
-  "jibe": 25,
-  "avature": 14,
-  "bamboohr": 13,
+  "workday": 1787,
+  "greenhouse": 387,
+  "lever": 176,
+  "oracle": 125,
+  "smartrecruiters": 44,
+  "eightfold": 43,
+  "icims": 36,
+  "successfactors": 35,
+  "jibe": 24,
+  "ashby": 19,
+  "bamboohr": 14,
+  "avature": 13,
   "rippling": 12,
-  "ibm": 9,
-  "workable": 8,
-  "tiktok": 6,
-  "google": 3,
-  "deshaw": 2,
+  "workable": 7,
+  "tiktok": 4,
+  "ibm": 4,
+  "google": 2,
+  "deshaw": 1,
+  "talentbrew": 1,
   "recruitee": 1,
   "amazon": 1,
-  "talentbrew": 1,
-  "apple": 1
+  "apple": 0
  }
 }
