@@ -1,48 +1,50 @@
 {
- "run_utc": "2026-12-14T21:20:36Z",
- "elapsed_s": 303.5,
+ "run_utc": "2026-12-14T21:30:47Z",
+ "elapsed_s": 304.2,
  "new_count": 2,
  "new": [
   {
-   "company": "Amperesand",
-   "title": "Quality Engineering Internship Spring 2027",
-   "location": "Reno, Nevada, United States",
+   "company": "Sysco",
+   "title": "Software Dev Engineer Intern",
+   "location": "Sysco Corporate",
    "tier": "unrated",
    "group": "3",
    "crucial": false,
    "group_label": "Group 3 (smaller company)",
    "pursuing": false,
-   "url": "https://job-boards.greenhouse.io/amperesand/jobs/4548479009",
-   "posted_utc": "2026-12-14T21:12Z",
-   "posted_hours_ago": 0.1,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-14T21:20Z",
+   "url": "https://zapply.jobs/l/d/workday-sysco-syscocareers-R263660?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-14T21:30Z",
    "terms": [],
    "source": [
-    "direct:greenhouse"
+    "zapply"
    ],
-   "eligibility": "ok",
+   "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
    "dc_area": false
   },
   {
-   "company": "WSP",
-   "title": "Electrical Engineering Intern - Spring 2027",
-   "location": "Boston, MA, United States",
+   "company": "Keyfactor, Inc. Campus Recruiting",
+   "title": "Software Development Intern, Analytics & AI",
+   "location": "Remote, U.S.",
    "tier": "unrated",
-   "group": "4",
+   "group": "3",
    "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
+   "group_label": "Group 3 (smaller company)",
    "pursuing": false,
-   "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100894",
-   "posted_utc": "2026-12-14T12:00Z",
-   "posted_hours_ago": 9.3,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-14T21:20Z",
-   "terms": [],
+   "url": "https://job-boards.greenhouse.io/keyfactorinccampusrecruiting/jobs/6290647004",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-14T21:30Z",
+   "terms": [
+    "Not specified"
+   ],
    "source": [
-    "direct:oracle"
+    "applyguy"
    ],
    "eligibility": "unknown",
    "eligibility_note": "",
@@ -68,7 +70,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 348,
+   "items": 349,
    "errors": 0
   },
   "swejoblists": {
@@ -98,12 +100,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 40110,
+   "items": 40111,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16835,
+   "items": 16833,
    "errors": 16
   },
   "direct:apple": {
@@ -117,9 +119,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 21,
-   "items": 1094,
-   "errors": 85
+   "ok": 25,
+   "items": 1525,
+   "errors": 96
   },
   "direct:google": {
    "ok": 1,
@@ -138,7 +140,7 @@
   },
   "direct:lever": {
    "ok": 139,
-   "items": 7068,
+   "items": 7070,
    "errors": 3
   },
   "direct:workable": {
@@ -148,7 +150,7 @@
   },
   "direct:eightfold": {
    "ok": 9,
-   "items": 419,
+   "items": 410,
    "errors": 1
   },
   "direct:rippling": {
@@ -163,7 +165,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4383,
+   "items": 4385,
    "errors": 0
   },
   "direct:avature": {
@@ -173,7 +175,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4344,
+   "items": 4293,
    "errors": 0
   },
   "direct:tiktok": {
@@ -208,32 +210,32 @@
   }
  },
  "blocked_families": [],
- "errors": 137,
+ "errors": 148,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 967,
+ "skipped_out_of_time": 952,
  "family_seconds": {
-  "workday": 1781,
-  "lever": 311,
-  "greenhouse": 211,
-  "oracle": 134,
-  "successfactors": 119,
-  "icims": 63,
-  "ashby": 60,
+  "workday": 1777,
+  "successfactors": 176,
+  "oracle": 148,
+  "lever": 113,
+  "icims": 79,
+  "greenhouse": 70,
+  "ashby": 61,
   "eightfold": 56,
-  "jibe": 47,
+  "jibe": 49,
   "smartrecruiters": 27,
-  "bamboohr": 20,
+  "bamboohr": 26,
   "avature": 18,
-  "workable": 14,
-  "rippling": 9,
-  "tiktok": 6,
-  "ibm": 5,
+  "workable": 15,
+  "rippling": 13,
+  "tiktok": 4,
   "google": 3,
-  "talentbrew": 2,
+  "ibm": 2,
   "deshaw": 2,
-  "recruitee": 2,
-  "amazon": 2,
-  "apple": 0
+  "talentbrew": 1,
+  "amazon": 1,
+  "recruitee": 1,
+  "apple": 1
  }
 }
