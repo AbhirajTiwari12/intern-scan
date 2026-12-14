@@ -1,21 +1,20 @@
 {
- "generated_utc": "2026-12-14T20:24:35Z",
+ "generated_utc": "2026-12-14T20:34:44Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-14T20:19:29Z",
-  "elapsed_s": 305.7,
-  "new_count": 4,
-  "errors": 146,
+  "run_utc": "2026-12-14T20:29:40Z",
+  "elapsed_s": 303.3,
+  "new_count": 1,
+  "errors": 132,
   "blocked_families": [],
-  "skipped_out_of_time": 965,
-  "direct_boards_ok": 1757,
-  "direct_boards_errors": 146,
+  "skipped_out_of_time": 969,
+  "direct_boards_ok": 1767,
+  "direct_boards_errors": 132,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -141,7 +140,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2633,
+   "postings": 2632,
    "err": ""
   },
   {
@@ -204,7 +203,7 @@
    "company": "Google",
    "ats": "google",
    "ok": true,
-   "postings": 73,
+   "postings": 72,
    "err": ""
   },
   {
@@ -239,7 +238,7 @@
    "company": "Perplexity",
    "ats": "ashby",
    "ok": true,
-   "postings": 147,
+   "postings": 148,
    "err": ""
   },
   {
@@ -267,7 +266,7 @@
    "company": "Tenstorrent",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 137,
+   "postings": 138,
    "err": ""
   },
   {
@@ -316,7 +315,7 @@
    "company": "Apptronik",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 77,
+   "postings": 78,
    "err": ""
   },
   {
@@ -343,9 +342,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 76,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -582,7 +581,7 @@
    "company": "Saronic",
    "ats": "ashby",
    "ok": true,
-   "postings": 322,
+   "postings": 324,
    "err": ""
   },
   {
@@ -652,7 +651,7 @@
    "company": "Vercel",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 77,
+   "postings": 76,
    "err": ""
   },
   {
@@ -739,8 +738,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 189,
+ "count": 190,
  "items": [
+  {
+   "company": "onsemi",
+   "title": "Summer 2027 - Campaigns Support Intern",
+   "location": "Scottsdale, AZ, United States",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2507493",
+   "posted_utc": "2026-12-14T12:00Z",
+   "posted_hours_ago": 8.5,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-14T20:29Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-14T20:34Z",
+   "due_hour_utc": "2026-12-14T21:00Z",
+   "due_half_hour_utc": "2026-12-14T21:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-14T21:00Z"
+  },
   {
    "company": "ABB",
    "title": "Continuous Improvement Intern",
