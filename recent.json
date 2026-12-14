@@ -1,21 +1,20 @@
 {
- "generated_utc": "2026-12-14T16:39:38Z",
+ "generated_utc": "2026-12-14T16:49:50Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-14T16:34:32Z",
+  "run_utc": "2026-12-14T16:44:45Z",
   "elapsed_s": 305.6,
   "new_count": 1,
-  "errors": 148,
+  "errors": 143,
   "blocked_families": [],
-  "skipped_out_of_time": 962,
-  "direct_boards_ok": 1758,
-  "direct_boards_errors": 148,
+  "skipped_out_of_time": 966,
+  "direct_boards_ok": 1759,
+  "direct_boards_errors": 143,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -57,7 +56,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 904,
+   "postings": 907,
    "err": ""
   },
   {
@@ -78,7 +77,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 798,
+   "postings": 799,
    "err": ""
   },
   {
@@ -113,14 +112,14 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3495,
+   "postings": 3494,
    "err": ""
   },
   {
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 729,
+   "postings": 730,
    "err": ""
   },
   {
@@ -141,7 +140,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2632,
+   "postings": 2633,
    "err": ""
   },
   {
@@ -197,7 +196,7 @@
    "company": "Figma",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 149,
+   "postings": 150,
    "err": ""
   },
   {
@@ -267,7 +266,7 @@
    "company": "Tenstorrent",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 138,
+   "postings": 137,
    "err": ""
   },
   {
@@ -281,7 +280,7 @@
    "company": "1X",
    "ats": "ashby",
    "ok": true,
-   "postings": 131,
+   "postings": 132,
    "err": ""
   },
   {
@@ -343,9 +342,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 75,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -463,7 +462,7 @@
    "company": "Isomorphic Labs",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 38,
+   "postings": 37,
    "err": ""
   },
   {
@@ -519,7 +518,7 @@
    "company": "Old Mission",
    "ats": "ashby",
    "ok": true,
-   "postings": 38,
+   "postings": 37,
    "err": ""
   },
   {
@@ -582,7 +581,7 @@
    "company": "Saronic",
    "ats": "ashby",
    "ok": true,
-   "postings": 323,
+   "postings": 322,
    "err": ""
   },
   {
@@ -603,7 +602,7 @@
    "company": "Skydio",
    "ats": "ashby",
    "ok": true,
-   "postings": 189,
+   "postings": 188,
    "err": ""
   },
   {
@@ -741,6 +740,36 @@
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
  "count": 187,
  "items": [
+  {
+   "company": "Paccar",
+   "title": "Summer 2027 - Mechanical Design Engineer Intern ( Cab/Outerbody)",
+   "location": "",
+   "tier": "G4",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://jobs.paccar.com/job/Kirkland-Summer-2027-Mechanical-Design-Engineer-Intern-%28-CabOuterbody%29-WA-98033/1466032033/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-14T16:44Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-14T16:49Z",
+   "due_hour_utc": "2026-12-14T17:00Z",
+   "due_half_hour_utc": "2026-12-14T17:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-14T17:00Z"
+  },
   {
    "company": "RTX",
    "title": "Chemical Analysis Intern (Summer 2027) (On-Site)",
@@ -6378,36 +6407,6 @@
    "due_hour_utc": "2026-12-11T17:00Z",
    "due_half_hour_utc": "2026-12-11T17:00Z",
    "fast": true,
-   "send_slot_utc": "2026-12-11T17:00Z"
-  },
-  {
-   "company": "Nokia",
-   "title": "Optical Sensing Hardware Dev Co-Op",
-   "location": "United States",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42217",
-   "posted_utc": "2026-12-11T12:00Z",
-   "posted_hours_ago": 4.6,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-11T16:35Z",
-   "terms": [],
-   "source": [
-    "direct:oracle"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-11T16:40Z",
-   "due_hour_utc": "2026-12-11T17:00Z",
-   "due_half_hour_utc": "2026-12-11T17:00Z",
-   "fast": false,
    "send_slot_utc": "2026-12-11T17:00Z"
   }
  ],
