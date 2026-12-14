@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-14T05:51:15Z",
- "elapsed_s": 303.5,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-14T06:01:21Z",
+ "elapsed_s": 304.1,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "IBM",
+   "title": "[Semiconductors] Research Student Intern",
+   "location": "Multiple Cities",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=146540",
+   "posted_utc": "2026-12-14T12:00Z",
+   "posted_hours_ago": -6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-14T06:01Z",
+   "terms": [],
+   "source": [
+    "direct:ibm"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -16,7 +40,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 330,
+   "items": 331,
    "errors": 0
   },
   "applyguy": {
@@ -51,7 +75,7 @@
   },
   "direct:greenhouse": {
    "ok": 501,
-   "items": 40314,
+   "items": 40315,
    "errors": 18
   },
   "direct:ashby": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 16,
-   "items": 768,
-   "errors": 96
+   "ok": 22,
+   "items": 1141,
+   "errors": 75
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +114,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7106,
-   "errors": 3
+   "ok": 138,
+   "items": 7050,
+   "errors": 4
   },
   "direct:workable": {
    "ok": 79,
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1121,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 146,
+ "errors": 125,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 961,
+ "skipped_out_of_time": 976,
  "family_seconds": {
-  "workday": 1710,
-  "lever": 153,
-  "oracle": 135,
-  "successfactors": 72,
-  "ashby": 62,
-  "icims": 60,
-  "jibe": 46,
-  "greenhouse": 43,
-  "smartrecruiters": 36,
-  "eightfold": 29,
-  "bamboohr": 21,
-  "avature": 18,
-  "workable": 14,
-  "ibm": 8,
-  "rippling": 8,
-  "tiktok": 3,
+  "workday": 1726,
+  "lever": 413,
+  "oracle": 133,
+  "eightfold": 46,
+  "greenhouse": 44,
+  "ashby": 39,
+  "smartrecruiters": 32,
+  "icims": 30,
+  "successfactors": 30,
+  "jibe": 27,
+  "ibm": 15,
+  "avature": 14,
+  "bamboohr": 13,
+  "rippling": 11,
+  "workable": 7,
+  "tiktok": 6,
   "google": 3,
-  "deshaw": 1,
+  "deshaw": 2,
   "recruitee": 1,
-  "talentbrew": 1,
   "amazon": 1,
-  "apple": 0
+  "talentbrew": 1,
+  "apple": 1
  }
 }

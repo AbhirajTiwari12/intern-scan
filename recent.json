@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-14T05:56:19Z",
+ "generated_utc": "2026-12-14T06:06:25Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-14T05:51:15Z",
-  "elapsed_s": 303.5,
-  "new_count": 0,
-  "errors": 146,
+  "run_utc": "2026-12-14T06:01:21Z",
+  "elapsed_s": 304.1,
+  "new_count": 1,
+  "errors": 125,
   "blocked_families": [],
-  "skipped_out_of_time": 961,
-  "direct_boards_ok": 1761,
-  "direct_boards_errors": 146,
+  "skipped_out_of_time": 976,
+  "direct_boards_ok": 1767,
+  "direct_boards_errors": 125,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -197,7 +197,7 @@
    "company": "Figma",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 146,
+   "postings": 147,
    "err": ""
   },
   {
@@ -739,8 +739,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 188,
+ "count": 189,
  "items": [
+  {
+   "company": "IBM",
+   "title": "[Semiconductors] Research Student Intern",
+   "location": "Multiple Cities",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=146540",
+   "posted_utc": "2026-12-14T12:00Z",
+   "posted_hours_ago": -6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-14T06:01Z",
+   "terms": [],
+   "source": [
+    "direct:ibm"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-14T06:06Z",
+   "due_hour_utc": "2026-12-14T07:00Z",
+   "due_half_hour_utc": "2026-12-14T06:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-14T06:30Z"
+  },
   {
    "company": "Vizo Financial Corporate Credit Union",
    "title": "Software Development Intern",
