@@ -1,22 +1,21 @@
 {
- "generated_utc": "2026-12-14T14:06:16Z",
+ "generated_utc": "2026-12-14T14:16:40Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-14T14:01:11Z",
-  "elapsed_s": 305.0,
-  "new_count": 3,
-  "errors": 140,
+  "run_utc": "2026-12-14T14:11:36Z",
+  "elapsed_s": 303.4,
+  "new_count": 0,
+  "errors": 155,
   "blocked_families": [],
-  "skipped_out_of_time": 973,
-  "direct_boards_ok": 1755,
-  "direct_boards_errors": 140,
+  "skipped_out_of_time": 954,
+  "direct_boards_ok": 1759,
+  "direct_boards_errors": 155,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
    "Boston Dynamics",
-   "Commonwealth Fusion",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -58,7 +57,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 904,
+   "postings": 905,
    "err": ""
   },
   {
@@ -142,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2636,
+   "postings": 2635,
    "err": ""
   },
   {
@@ -372,9 +371,9 @@
   {
    "company": "Commonwealth Fusion",
    "ats": "lever",
-   "ok": false,
+   "ok": true,
    "postings": 138,
-   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"cfsenergy\"}: TimeoutError The read operation timed out"
+   "err": ""
   },
   {
    "company": "Decagon",
