@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-14T23:12:50Z",
- "elapsed_s": 304.1,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-14T23:23:00Z",
+ "elapsed_s": 303.1,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "AMETEK",
+   "title": "Orange AI Automation Intern CA 92865",
+   "location": "Orange, US",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/successfactors-ametek-1420689600?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-14T23:23Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -16,12 +40,12 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 330,
+   "items": 331,
    "errors": 0
   },
   "applyguy": {
    "ok": 1,
-   "items": 357,
+   "items": 354,
    "errors": 0
   },
   "swejoblists": {
@@ -51,12 +75,12 @@
   },
   "direct:greenhouse": {
    "ok": 482,
-   "items": 36134,
+   "items": 38765,
    "errors": 37
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16816,
+   "items": 16815,
    "errors": 16
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 17,
-   "items": 994,
-   "errors": 84
+   "ok": 21,
+   "items": 1115,
+   "errors": 92
   },
   "direct:google": {
    "ok": 1,
@@ -91,7 +115,7 @@
   },
   "direct:lever": {
    "ok": 139,
-   "items": 7094,
+   "items": 7096,
    "errors": 3
   },
   "direct:workable": {
@@ -126,7 +150,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4294,
+   "items": 4344,
    "errors": 0
   },
   "direct:tiktok": {
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1135,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 152,
+ "errors": 161,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 972,
+ "skipped_out_of_time": 960,
  "family_seconds": {
-  "workday": 1696,
-  "greenhouse": 369,
-  "oracle": 151,
-  "lever": 120,
-  "icims": 70,
-  "ashby": 69,
-  "successfactors": 63,
-  "jibe": 47,
-  "smartrecruiters": 29,
-  "eightfold": 25,
-  "bamboohr": 24,
-  "avature": 17,
-  "workable": 15,
+  "workday": 1700,
+  "greenhouse": 372,
+  "lever": 140,
+  "oracle": 126,
+  "successfactors": 57,
+  "ashby": 54,
+  "eightfold": 47,
+  "icims": 41,
+  "jibe": 39,
+  "smartrecruiters": 23,
+  "bamboohr": 18,
+  "avature": 15,
   "rippling": 13,
-  "tiktok": 5,
+  "workable": 11,
+  "tiktok": 8,
   "google": 3,
-  "ibm": 3,
-  "deshaw": 2,
+  "ibm": 2,
+  "deshaw": 1,
+  "talentbrew": 1,
   "amazon": 1,
   "recruitee": 1,
-  "talentbrew": 1,
   "apple": 1
  }
 }
