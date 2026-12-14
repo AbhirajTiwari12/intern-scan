@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-14T22:06:26Z",
+ "generated_utc": "2026-12-14T22:16:44Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-14T22:01:22Z",
-  "elapsed_s": 304.3,
-  "new_count": 0,
-  "errors": 136,
+  "run_utc": "2026-12-14T22:11:41Z",
+  "elapsed_s": 303.6,
+  "new_count": 2,
+  "errors": 144,
   "blocked_families": [],
-  "skipped_out_of_time": 977,
-  "direct_boards_ok": 1755,
-  "direct_boards_errors": 136,
+  "skipped_out_of_time": 965,
+  "direct_boards_ok": 1759,
+  "direct_boards_errors": 144,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -57,7 +57,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 902,
+   "postings": 903,
    "err": ""
   },
   {
@@ -141,14 +141,14 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2639,
+   "postings": 2638,
    "err": ""
   },
   {
    "company": "Applied Intuition",
    "ats": "ashby",
    "ok": true,
-   "postings": 253,
+   "postings": 249,
    "err": ""
   },
   {
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -400,7 +400,7 @@
    "company": "Figure",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 29,
+   "postings": 28,
    "err": ""
   },
   {
@@ -582,7 +582,7 @@
    "company": "Saronic",
    "ats": "ashby",
    "ok": true,
-   "postings": 318,
+   "postings": 317,
    "err": ""
   },
   {
@@ -687,7 +687,7 @@
    "company": "d_model",
    "ats": "ashby",
    "ok": true,
-   "postings": 1,
+   "postings": 0,
    "err": ""
   },
   {
@@ -739,8 +739,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 191,
+ "count": 193,
  "items": [
+  {
+   "company": "ASML",
+   "title": "Internship - Mechanical Install",
+   "location": "Austin, TX, USA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": true,
+   "url": "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00360213?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-14T22:11Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-14T22:16Z",
+   "due_hour_utc": "2026-12-14T23:00Z",
+   "due_half_hour_utc": "2026-12-14T22:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-14T22:30Z"
+  },
+  {
+   "company": "Generac",
+   "title": "2027 Summer Operations Training & Development Intern",
+   "location": "Trenton, SC - USA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-generac-external-JR19048?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-14T22:11Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-14T22:16Z",
+   "due_hour_utc": "2026-12-14T23:00Z",
+   "due_half_hour_utc": "2026-12-14T22:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-14T23:00Z"
+  },
   {
    "company": "Microsoft",
    "title": "Research Intern - Data Accelerator Pathfinding",
