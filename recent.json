@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-14T07:07:45Z",
+ "generated_utc": "2026-12-14T07:17:57Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-14T07:02:38Z",
-  "elapsed_s": 306.7,
-  "new_count": 1,
-  "errors": 147,
+  "run_utc": "2026-12-14T07:12:51Z",
+  "elapsed_s": 305.6,
+  "new_count": 0,
+  "errors": 319,
   "blocked_families": [],
-  "skipped_out_of_time": 955,
-  "direct_boards_ok": 1766,
-  "direct_boards_errors": 147,
+  "skipped_out_of_time": 954,
+  "direct_boards_ok": 1595,
+  "direct_boards_errors": 319,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -21,6 +21,7 @@
    "Google DeepMind",
    "Groq",
    "NVIDIA",
+   "SIG",
    "xAI"
   ]
  },
@@ -141,7 +142,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2634,
+   "postings": 2635,
    "err": ""
   },
   {
@@ -204,7 +205,7 @@
    "company": "Google",
    "ats": "google",
    "ok": true,
-   "postings": 74,
+   "postings": 73,
    "err": ""
   },
   {
@@ -252,9 +253,9 @@
   {
    "company": "SIG",
    "ats": "icims",
-   "ok": true,
+   "ok": false,
    "postings": 20,
-   "err": ""
+   "err": "direct:icims {\"ats\": \"icims\", \"host\": \"careers-sig.icims.com\"}: HTTPError HTTP Error 406: Not Acceptable"
   },
   {
    "company": "Tenstorrent",

@@ -1,36 +1,12 @@
 {
- "run_utc": "2026-12-14T07:02:38Z",
- "elapsed_s": 306.7,
- "new_count": 1,
- "new": [
-  {
-   "company": "Magna",
-   "title": "Intern",
-   "location": "Hefei City, Anhui, CN",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Hefei-City-Anhui-CN/Intern_R00273399",
-   "posted_utc": "2026-12-14T01:02Z",
-   "posted_hours_ago": 6.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-14T07:02Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-14T07:12:51Z",
+ "elapsed_s": 305.6,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 17932,
+   "items": 17933,
    "errors": 0
   },
   "zapply": {
@@ -40,12 +16,12 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 330,
+   "items": 331,
    "errors": 0
   },
   "applyguy": {
    "ok": 1,
-   "items": 354,
+   "items": 357,
    "errors": 0
   },
   "swejoblists": {
@@ -75,12 +51,12 @@
   },
   "direct:greenhouse": {
    "ok": 501,
-   "items": 40318,
+   "items": 40321,
    "errors": 18
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16898,
+   "items": 16900,
    "errors": 16
   },
   "direct:apple": {
@@ -94,19 +70,19 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 21,
-   "items": 1178,
-   "errors": 97
+   "ok": 20,
+   "items": 938,
+   "errors": 99
   },
   "direct:google": {
    "ok": 1,
-   "items": 74,
+   "items": 73,
    "errors": 0
   },
   "direct:icims": {
-   "ok": 167,
-   "items": 1122,
-   "errors": 2
+   "ok": 0,
+   "items": 0,
+   "errors": 169
   },
   "direct:jibe": {
    "ok": 81,
@@ -114,9 +90,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 138,
-   "items": 6662,
-   "errors": 4
+   "ok": 137,
+   "items": 6572,
+   "errors": 5
   },
   "direct:workable": {
    "ok": 79,
@@ -124,9 +100,9 @@
    "errors": 5
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 472,
-   "errors": 0
+   "ok": 9,
+   "items": 416,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 61,
@@ -164,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1123,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -185,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 147,
+ "errors": 319,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 955,
+ "skipped_out_of_time": 954,
  "family_seconds": {
-  "workday": 1796,
-  "lever": 268,
-  "oracle": 143,
-  "icims": 65,
-  "ashby": 60,
-  "successfactors": 59,
-  "greenhouse": 52,
+  "workday": 1815,
+  "lever": 278,
+  "oracle": 139,
+  "successfactors": 64,
+  "ashby": 62,
+  "greenhouse": 51,
   "jibe": 50,
-  "smartrecruiters": 40,
-  "eightfold": 31,
-  "avature": 19,
-  "bamboohr": 18,
-  "workable": 16,
+  "icims": 46,
+  "eightfold": 32,
+  "smartrecruiters": 27,
+  "bamboohr": 21,
+  "avature": 18,
+  "workable": 14,
   "rippling": 9,
-  "tiktok": 7,
+  "tiktok": 8,
   "google": 4,
-  "deshaw": 2,
-  "ibm": 2,
-  "recruitee": 2,
   "amazon": 2,
-  "talentbrew": 1,
+  "ibm": 2,
+  "deshaw": 2,
+  "talentbrew": 2,
+  "recruitee": 2,
   "apple": 1
  }
 }
