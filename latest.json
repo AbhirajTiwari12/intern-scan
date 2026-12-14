@@ -1,53 +1,30 @@
 {
- "run_utc": "2026-12-14T14:42:05Z",
- "elapsed_s": 303.1,
- "new_count": 2,
+ "run_utc": "2026-12-14T14:52:17Z",
+ "elapsed_s": 303.2,
+ "new_count": 1,
  "new": [
   {
-   "company": "IBM",
-   "title": "University Placement 2027-28 - Consulting Early Associate Internship (Industrial Placement Year)",
-   "location": "Multiple Cities",
+   "company": "Northrop Grumman",
+   "title": "2027 Software Engineer Intern - Baltimore MD",
+   "location": "United States-Maryland-Linthicum",
    "tier": "C",
    "group": "1",
    "crucial": false,
    "group_label": "Group 1 (B to C tier)",
    "pursuing": false,
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=149262",
-   "posted_utc": "2026-12-14T12:00Z",
-   "posted_hours_ago": 2.7,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-14T14:42Z",
-   "terms": [],
-   "source": [
-    "direct:ibm"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "Sanofi",
-   "title": "2027 Summer Co-op Large Molecule Research, Cambridge, MA",
-   "location": "Cambridge, Massachusetts",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/radancy-sanofi-47765000960?s=gh-internships-2027",
+   "url": "https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10264008?s=gh-internships-2027",
    "posted_utc": null,
    "posted_hours_ago": null,
    "posted_precision": "none",
-   "first_seen_utc": "2026-12-14T14:42Z",
+   "first_seen_utc": "2026-12-14T14:52Z",
    "terms": [],
    "source": [
     "zapply"
    ],
    "eligibility": "unknown",
    "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
+   "citizen_heavy_company": true,
+   "dc_area": true
   }
  ],
  "sources": {
@@ -63,7 +40,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 331,
+   "items": 330,
    "errors": 0
   },
   "applyguy": {
@@ -98,12 +75,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 40253,
+   "items": 40247,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16889,
+   "items": 16891,
    "errors": 16
   },
   "direct:apple": {
@@ -117,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 29,
-   "items": 1677,
-   "errors": 55
+   "ok": 24,
+   "items": 1326,
+   "errors": 77
   },
   "direct:google": {
    "ok": 1,
@@ -137,9 +114,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 132,
-   "items": 6876,
-   "errors": 10
+   "ok": 138,
+   "items": 6914,
+   "errors": 4
   },
   "direct:workable": {
    "ok": 79,
@@ -147,13 +124,13 @@
    "errors": 5
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 474,
-   "errors": 0
+   "ok": 9,
+   "items": 417,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 2079,
+   "items": 2078,
    "errors": 4
   },
   "direct:amazon": {
@@ -187,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1129,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -208,30 +185,30 @@
   }
  },
  "blocked_families": [],
- "errors": 113,
+ "errors": 129,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 989,
+ "skipped_out_of_time": 972,
  "family_seconds": {
-  "workday": 1661,
-  "lever": 443,
-  "oracle": 151,
-  "greenhouse": 70,
-  "successfactors": 59,
-  "ashby": 51,
-  "icims": 42,
-  "jibe": 41,
-  "eightfold": 35,
+  "workday": 1735,
+  "lever": 250,
+  "oracle": 147,
+  "greenhouse": 72,
+  "successfactors": 58,
+  "ashby": 50,
+  "icims": 45,
+  "jibe": 42,
+  "eightfold": 40,
   "smartrecruiters": 26,
   "bamboohr": 22,
-  "avature": 18,
-  "workable": 15,
+  "avature": 19,
   "rippling": 14,
-  "ibm": 6,
-  "tiktok": 5,
+  "workable": 13,
+  "tiktok": 6,
   "google": 2,
-  "deshaw": 1,
   "amazon": 1,
+  "ibm": 1,
+  "deshaw": 1,
   "recruitee": 1,
   "talentbrew": 1,
   "apple": 1
