@@ -1,20 +1,21 @@
 {
- "generated_utc": "2026-12-14T18:31:56Z",
+ "generated_utc": "2026-12-14T18:42:13Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-14T18:26:51Z",
-  "elapsed_s": 304.2,
-  "new_count": 5,
-  "errors": 144,
+  "run_utc": "2026-12-14T18:37:09Z",
+  "elapsed_s": 303.4,
+  "new_count": 7,
+  "errors": 185,
   "blocked_families": [],
-  "skipped_out_of_time": 963,
-  "direct_boards_ok": 1761,
-  "direct_boards_errors": 144,
+  "skipped_out_of_time": 971,
+  "direct_boards_ok": 1712,
+  "direct_boards_errors": 185,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -112,7 +113,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3490,
+   "postings": 3489,
    "err": ""
   },
   {
@@ -294,7 +295,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 181,
+   "postings": 180,
    "err": ""
   },
   {
@@ -323,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -342,9 +343,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 76,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -525,7 +526,7 @@
    "company": "Palantir",
    "ats": "lever",
    "ok": true,
-   "postings": 309,
+   "postings": 310,
    "err": ""
   },
   {
@@ -574,7 +575,7 @@
    "company": "Roblox",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 253,
+   "postings": 252,
    "err": ""
   },
   {
@@ -738,8 +739,100 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 184,
+ "count": 186,
  "items": [
+  {
+   "company": "Schweitzer Engineering Laboratories",
+   "title": "IT Technician Intern",
+   "location": "Indiana - West Lafayette",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-selinc-sel-2026-25247?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-14T18:37Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-14T18:42Z",
+   "due_hour_utc": "2026-12-14T19:00Z",
+   "due_half_hour_utc": "2026-12-14T19:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-14T19:00Z"
+  },
+  {
+   "company": "NetJets",
+   "title": "Software Engineer Intern",
+   "location": "Columbus, OH",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://netjets.jobs.hr.cloud.sap/us/job/Columbus-Software-Engineering-Intern-(NJUS)-OH-43219/1426878200/?ats=successfactors",
+   "posted_utc": "2026-12-14T18:21Z",
+   "posted_hours_ago": 0.3,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-14T18:37Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-14T18:42Z",
+   "due_hour_utc": "2026-12-14T19:00Z",
+   "due_half_hour_utc": "2026-12-14T19:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-14T19:00Z"
+  },
+  {
+   "company": "Johnson Controls",
+   "title": "Air Cooled Chiller Engineering Intern",
+   "location": "New Freedom-Pennsylvania-United...",
+   "tier": "G4",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-jci-jci-WD30287314?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-14T18:37Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-14T18:42Z",
+   "due_hour_utc": "2026-12-14T19:00Z",
+   "due_half_hour_utc": "2026-12-14T19:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-14T19:00Z"
+  },
   {
    "company": "Mistral",
    "title": "Applied Scientist  (Internship)",
@@ -6293,40 +6386,138 @@
    "due_half_hour_utc": "2026-12-11T19:00Z",
    "fast": false,
    "send_slot_utc": "2026-12-11T19:00Z"
-  },
+  }
+ ],
+ "backfill_count": 15,
+ "backfill": [
   {
-   "company": "SAIC",
-   "title": "SOC AI Cybersecurity Intern",
-   "location": "United States",
-   "tier": "C",
-   "group": "1",
+   "company": "Legence",
+   "title": "Software Development Intern - Summer 2027",
+   "location": "Long Beach, CA",
+   "tier": "unrated",
+   "group": "3",
    "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
+   "group_label": "Group 3 (smaller company)",
    "pursuing": false,
-   "url": "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619961",
-   "posted_utc": "2026-12-11T12:00Z",
-   "posted_hours_ago": 6.6,
+   "url": "https://jobs.dayforcehcm.com/en-US/legence/studentportal/jobs/35127",
+   "posted_utc": "2026-10-22T10:00Z",
+   "posted_hours_ago": 1280.6,
    "posted_precision": "exact",
-   "first_seen_utc": "2026-12-11T18:37Z",
-   "terms": [],
+   "first_seen_utc": "2026-12-14T18:37Z",
+   "terms": [
+    "Summer 2027"
+   ],
    "source": [
-    "direct:oracle"
+    "simplify"
    ],
    "eligibility": "unknown",
    "eligibility_note": "",
-   "citizen_heavy_company": true,
+   "citizen_heavy_company": false,
    "dc_area": false,
    "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-11T18:42Z",
-   "due_hour_utc": "2026-12-11T19:00Z",
-   "due_half_hour_utc": "2026-12-11T19:00Z",
+   "section": "3",
+   "published_utc": "2026-12-14T18:42Z",
+   "due_hour_utc": "2026-12-14T19:00Z",
+   "due_half_hour_utc": "2026-12-14T19:00Z",
    "fast": false,
-   "send_slot_utc": "2026-12-11T19:00Z"
-  }
- ],
- "backfill_count": 11,
- "backfill": [
+   "send_slot_utc": "2026-12-14T19:00Z"
+  },
+  {
+   "company": "Interactive Brokers",
+   "title": "Web Applications Intern",
+   "location": "Greenwich, CT",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL/jobs/2977",
+   "posted_utc": "2026-12-01T11:00Z",
+   "posted_hours_ago": 319.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-14T18:37Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-14T18:42Z",
+   "due_hour_utc": "2026-12-14T19:00Z",
+   "due_half_hour_utc": "2026-12-14T19:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-14T19:00Z"
+  },
+  {
+   "company": "Landmark Credit Union",
+   "title": "Data Analytics Intern",
+   "location": "Brookfield, WI",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.dayforcehcm.com/en-US/landmarkcu/CANDIDATEPORTAL/jobs/19382",
+   "posted_utc": "2026-12-10T06:00Z",
+   "posted_hours_ago": 108.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-14T18:37Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-14T18:42Z",
+   "due_hour_utc": "2026-12-14T19:00Z",
+   "due_half_hour_utc": "2026-12-14T19:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-14T19:00Z"
+  },
+  {
+   "company": "Indianapolis Colts",
+   "title": "Business Analytics Intern",
+   "location": "Indianapolis, IN",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.dayforcehcm.com/en-US/indianapoliscolts/CANDIDATEPORTAL/jobs/2221",
+   "posted_utc": "2026-12-11T05:00Z",
+   "posted_hours_ago": 85.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-14T18:37Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-14T18:42Z",
+   "due_hour_utc": "2026-12-14T19:00Z",
+   "due_half_hour_utc": "2026-12-14T19:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-14T19:00Z"
+  },
   {
    "company": "Aevius Labs",
    "title": "Research Intern - Applied Clinical Intelligence",
