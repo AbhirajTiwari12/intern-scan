@@ -1,21 +1,23 @@
 {
- "generated_utc": "2026-12-14T18:01:19Z",
+ "generated_utc": "2026-12-14T18:11:29Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-14T17:56:15Z",
-  "elapsed_s": 304.1,
-  "new_count": 2,
-  "errors": 124,
+  "run_utc": "2026-12-14T18:06:25Z",
+  "elapsed_s": 303.3,
+  "new_count": 3,
+  "errors": 145,
   "blocked_families": [],
-  "skipped_out_of_time": 977,
-  "direct_boards_ok": 1767,
-  "direct_boards_errors": 124,
+  "skipped_out_of_time": 967,
+  "direct_boards_ok": 1756,
+  "direct_boards_errors": 145,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
+   "GM",
    "Google DeepMind",
    "Groq",
    "NVIDIA",
@@ -27,7 +29,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 717,
+   "postings": 716,
    "err": ""
   },
   {
@@ -139,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2627,
+   "postings": 2628,
    "err": ""
   },
   {
@@ -160,7 +162,7 @@
    "company": "Cognition",
    "ats": "ashby",
    "ok": true,
-   "postings": 147,
+   "postings": 146,
    "err": ""
   },
   {
@@ -279,7 +281,7 @@
    "company": "1X",
    "ats": "ashby",
    "ok": true,
-   "postings": 134,
+   "postings": 135,
    "err": ""
   },
   {
@@ -322,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -341,9 +343,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 76,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -363,7 +365,7 @@
    "company": "Cohere",
    "ats": "ashby",
    "ok": true,
-   "postings": 115,
+   "postings": 114,
    "err": ""
   },
   {
@@ -433,7 +435,7 @@
    "company": "Hebbia",
    "ats": "ashby",
    "ok": true,
-   "postings": 23,
+   "postings": 24,
    "err": ""
   },
   {
@@ -566,7 +568,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 760,
+   "postings": 769,
    "err": ""
   },
   {
@@ -705,9 +707,9 @@
   {
    "company": "GM",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 152,
-   "err": ""
+   "err": "rs.wd5.myworkdayjobs.com\", \"site\": \"Careers_GM\", \"tenant\": \"generalmotors\"}: HTTPError HTTP Error 429: Too Many Requests"
   }
  ],
  "sections": [
@@ -737,8 +739,99 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 175,
+ "count": 178,
  "items": [
+  {
+   "company": "CIBC",
+   "title": "2027 Summer Intern Data Science and Reporting",
+   "location": "Chicago, IL",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-cibc-search-2620124?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-14T18:06Z",
+   "terms": [],
+   "source": [
+    "zapply",
+    "zapply-ml"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-14T18:11Z",
+   "due_hour_utc": "2026-12-14T19:00Z",
+   "due_half_hour_utc": "2026-12-14T18:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-14T19:00Z"
+  },
+  {
+   "company": "Graco",
+   "title": "Manufacturing Operation Technology Co-op (May- December 2027)",
+   "location": "Rogers, Minnesota, USA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-graco-graco-careers-R0023574?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-14T18:06Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-14T18:11Z",
+   "due_hour_utc": "2026-12-14T19:00Z",
+   "due_half_hour_utc": "2026-12-14T18:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-14T19:00Z"
+  },
+  {
+   "company": "Amgen",
+   "title": "Grad Intern Regulatory Science (Summer 2027)",
+   "location": "United States - Remote",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-amgen-careers-R-263714?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-14T18:06Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-14T18:11Z",
+   "due_hour_utc": "2026-12-14T19:00Z",
+   "due_half_hour_utc": "2026-12-14T18:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-14T19:00Z"
+  },
   {
    "company": "My 7 Elevenhr",
    "title": "Software Engineer Intern",
