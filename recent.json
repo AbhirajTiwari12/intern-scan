@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-14T16:09:02Z",
+ "generated_utc": "2026-12-14T16:19:12Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-14T16:03:59Z",
+  "run_utc": "2026-12-14T16:14:09Z",
   "elapsed_s": 303.5,
-  "new_count": 5,
-  "errors": 155,
+  "new_count": 4,
+  "errors": 187,
   "blocked_families": [],
-  "skipped_out_of_time": 966,
-  "direct_boards_ok": 1747,
-  "direct_boards_errors": 155,
+  "skipped_out_of_time": 975,
+  "direct_boards_ok": 1706,
+  "direct_boards_errors": 187,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -20,7 +20,9 @@
    "GM",
    "Google DeepMind",
    "Groq",
+   "Hugging Face",
    "NVIDIA",
+   "Palantir",
    "xAI"
   ]
  },
@@ -29,7 +31,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 720,
+   "postings": 719,
    "err": ""
   },
   {
@@ -120,7 +122,7 @@
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 730,
+   "postings": 729,
    "err": ""
   },
   {
@@ -176,7 +178,7 @@
    "company": "DRW",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 146,
+   "postings": 147,
    "err": ""
   },
   {
@@ -225,7 +227,7 @@
    "company": "Neuralink",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 80,
+   "postings": 81,
    "err": ""
   },
   {
@@ -295,7 +297,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 183,
+   "postings": 184,
    "err": ""
   },
   {
@@ -448,9 +450,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": true,
+   "ok": false,
    "postings": 2,
-   "err": ""
+   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Intrinsic",
@@ -525,9 +527,9 @@
   {
    "company": "Palantir",
    "ats": "lever",
-   "ok": true,
+   "ok": false,
    "postings": 309,
-   "err": ""
+   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"palantir\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Periodic Labs",
@@ -624,7 +626,7 @@
    "company": "Together AI",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 82,
+   "postings": 78,
    "err": ""
   },
   {
@@ -694,7 +696,7 @@
    "company": "Qualcomm",
    "ats": "eightfold",
    "ok": true,
-   "postings": 64,
+   "postings": 65,
    "err": ""
   },
   {
@@ -739,8 +741,103 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 187,
+ "count": 186,
  "items": [
+  {
+   "company": "Lockheed Martin",
+   "title": "Multifunctional IS Analyst - Intern",
+   "location": "Eielson AFB, AK, US",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477501057",
+   "posted_utc": "2026-12-14T15:53Z",
+   "posted_hours_ago": 0.4,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-14T16:14Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-14T16:19Z",
+   "due_hour_utc": "2026-12-14T17:00Z",
+   "due_half_hour_utc": "2026-12-14T16:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-14T16:30Z"
+  },
+  {
+   "company": "Global Partners",
+   "title": "Data Science Intern",
+   "location": "Newton, MA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Data-Science-Intern_R0032284",
+   "posted_utc": "2026-12-14T00:00Z",
+   "posted_hours_ago": 16.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-14T16:14Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-14T16:19Z",
+   "due_hour_utc": "2026-12-14T17:00Z",
+   "due_half_hour_utc": "2026-12-14T16:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-14T17:00Z"
+  },
+  {
+   "company": "BioMarin",
+   "title": "AI Data Scientist Intern",
+   "location": "Remote in USA; Remote United States",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.jobvite.com/biomarin/job/oPHcBfw3?nl=1&nl=1&fr=false",
+   "posted_utc": "2026-12-14T15:45Z",
+   "posted_hours_ago": 0.5,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-14T16:14Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify",
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-14T16:19Z",
+   "due_hour_utc": "2026-12-14T17:00Z",
+   "due_half_hour_utc": "2026-12-14T16:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-14T17:00Z"
+  },
   {
    "company": "Baxter International",
    "title": "Intern - Software Systems Engineer",
@@ -6284,116 +6381,26 @@
    "due_half_hour_utc": "2026-12-11T16:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-11T17:00Z"
-  },
+  }
+ ],
+ "backfill_count": 11,
+ "backfill": [
   {
-   "company": "KLA",
-   "title": "Reliability Intern",
-   "location": "Milpitas, CA",
-   "tier": "B-",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-kla-search-2642011?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-11T16:14Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-11T16:19Z",
-   "due_hour_utc": "2026-12-11T17:00Z",
-   "due_half_hour_utc": "2026-12-11T16:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-11T16:30Z"
-  },
-  {
-   "company": "Genentech",
-   "title": "2027 Fall Intern - Pharma Technical Development - Cell and Gene Therapy Process Development",
-   "location": "South San Francisco",
+   "company": "Aevius Labs",
+   "title": "Research Intern - Applied Clinical Intelligence",
+   "location": "Boston, MA; SF; NYC",
    "tier": "unrated",
    "group": "3",
    "crucial": false,
    "group_label": "Group 3 (smaller company)",
    "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-131874?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-11T16:14Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-11T16:19Z",
-   "due_hour_utc": "2026-12-11T17:00Z",
-   "due_half_hour_utc": "2026-12-11T16:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-11T17:00Z"
-  },
-  {
-   "company": "Passive Logic",
-   "title": "Embedded Systems Engineer Intern - Wireless Product",
-   "location": "Holladay, UT",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://passivelogic.teamtailor.com/jobs/8871193-embedded-system-engineer-intern-wireless-product?ats=teamtailor",
-   "posted_utc": "2026-12-11T09:11Z",
-   "posted_hours_ago": 7.1,
+   "url": "https://jobs.ashbyhq.com/aevius/717a22c0-0e2b-4427-8928-0c580ab85968/application?embed=true",
+   "posted_utc": "2026-12-10T00:00Z",
+   "posted_hours_ago": 112.2,
    "posted_precision": "exact",
-   "first_seen_utc": "2026-12-11T16:14Z",
+   "first_seen_utc": "2026-12-14T16:14Z",
    "terms": [
     "N/A"
-   ],
-   "source": [
-    "simplify",
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-11T16:19Z",
-   "due_hour_utc": "2026-12-11T17:00Z",
-   "due_half_hour_utc": "2026-12-11T16:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-11T17:00Z"
-  },
-  {
-   "company": "Genius Sports",
-   "title": "Engineering Intern",
-   "location": "NYC",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://boards.greenhouse.io/geniussports/jobs/7988854003",
-   "posted_utc": "2026-12-11T15:51Z",
-   "posted_hours_ago": 0.4,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-11T16:14Z",
-   "terms": [
-    "Summer 2027"
    ],
    "source": [
     "simplify"
@@ -6404,15 +6411,12 @@
    "dc_area": false,
    "critical": false,
    "section": "3",
-   "published_utc": "2026-12-11T16:19Z",
-   "due_hour_utc": "2026-12-11T17:00Z",
-   "due_half_hour_utc": "2026-12-11T16:30Z",
+   "published_utc": "2026-12-14T16:19Z",
+   "due_hour_utc": "2026-12-14T17:00Z",
+   "due_half_hour_utc": "2026-12-14T16:30Z",
    "fast": false,
-   "send_slot_utc": "2026-12-11T17:00Z"
-  }
- ],
- "backfill_count": 10,
- "backfill": [
+   "send_slot_utc": "2026-12-14T17:00Z"
+  },
   {
    "company": "Quest Analytics",
    "title": "Data Engineer Intern - Summer 2027",
