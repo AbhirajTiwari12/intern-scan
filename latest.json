@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-14T02:47:45Z",
- "elapsed_s": 303.1,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-14T02:57:53Z",
+ "elapsed_s": 304.4,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "The Clearing House",
+   "title": "Intern, RTP Tech",
+   "location": "North Carolina - Winston-Salem",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-theclearinghouse-theclearinghouse-JR100259?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-14T02:57Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,12 +75,12 @@
   },
   "direct:greenhouse": {
    "ok": 501,
-   "items": 40315,
+   "items": 40318,
    "errors": 18
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16903,
+   "items": 16904,
    "errors": 16
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 12,
-   "items": 733,
-   "errors": 93
+   "ok": 15,
+   "items": 1053,
+   "errors": 92
   },
   "direct:google": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 142,
+ "errors": 141,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 968,
+ "skipped_out_of_time": 966,
  "family_seconds": {
-  "workday": 1705,
-  "oracle": 131,
-  "lever": 113,
-  "greenhouse": 65,
-  "ashby": 46,
-  "smartrecruiters": 41,
-  "icims": 39,
-  "successfactors": 37,
-  "jibe": 36,
+  "workday": 1678,
+  "lever": 305,
+  "oracle": 124,
+  "greenhouse": 49,
+  "successfactors": 46,
+  "ashby": 45,
+  "icims": 31,
+  "jibe": 26,
   "eightfold": 25,
-  "bamboohr": 18,
-  "rippling": 16,
-  "avature": 15,
-  "workable": 11,
-  "tiktok": 6,
-  "google": 2,
+  "smartrecruiters": 22,
+  "bamboohr": 15,
+  "avature": 13,
+  "rippling": 13,
+  "workable": 8,
+  "tiktok": 5,
+  "google": 3,
+  "talentbrew": 2,
+  "deshaw": 2,
   "ibm": 2,
-  "recruitee": 2,
+  "recruitee": 1,
   "amazon": 1,
-  "deshaw": 1,
-  "talentbrew": 1,
   "apple": 1
  }
 }

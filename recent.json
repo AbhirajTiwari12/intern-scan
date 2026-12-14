@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-14T02:52:48Z",
+ "generated_utc": "2026-12-14T03:02:58Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-14T02:47:45Z",
-  "elapsed_s": 303.1,
-  "new_count": 0,
-  "errors": 142,
+  "run_utc": "2026-12-14T02:57:53Z",
+  "elapsed_s": 304.4,
+  "new_count": 1,
+  "errors": 141,
   "blocked_families": [],
-  "skipped_out_of_time": 968,
-  "direct_boards_ok": 1758,
-  "direct_boards_errors": 142,
+  "skipped_out_of_time": 966,
+  "direct_boards_ok": 1761,
+  "direct_boards_errors": 141,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -29,7 +29,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 718,
+   "postings": 719,
    "err": ""
   },
   {
@@ -57,7 +57,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 902,
+   "postings": 903,
    "err": ""
   },
   {
@@ -113,7 +113,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3483,
+   "postings": 3484,
    "err": ""
   },
   {
@@ -739,8 +739,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 187,
+ "count": 186,
  "items": [
+  {
+   "company": "The Clearing House",
+   "title": "Intern, RTP Tech",
+   "location": "North Carolina - Winston-Salem",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-theclearinghouse-theclearinghouse-JR100259?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-14T02:57Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-14T03:02Z",
+   "due_hour_utc": "2026-12-14T04:00Z",
+   "due_half_hour_utc": "2026-12-14T03:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-14T04:00Z"
+  },
   {
    "company": "Innovative Defense Technologies",
    "title": "IT Security Engineer Intern - JobID-0297",
@@ -6353,66 +6383,6 @@
    "due_half_hour_utc": "2026-12-11T03:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-11T04:00Z"
-  },
-  {
-   "company": "TikTok",
-   "title": "Machine Learning Engineer - Project Intern (Global Monetization Product and Technology) - 2027 Start",
-   "location": "San Jose, California, United States of America",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://lifeattiktok.com/search/7716921021072296245",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-11T02:49Z",
-   "terms": [],
-   "source": [
-    "direct:tiktok"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-11T02:54Z",
-   "due_hour_utc": "2026-12-11T03:00Z",
-   "due_half_hour_utc": "2026-12-11T03:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-11T03:00Z"
-  },
-  {
-   "company": "Amazon.com Services LLC",
-   "title": "Application-Specific Integrated Circut (ASIC) Engineer Intern - Summer 2027, Project Leo",
-   "location": "Redmond, WA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/amazon-8065efcb-6be2-427a-bfef-b8e57a07a0b0?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-11T02:49Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-11T02:54Z",
-   "due_hour_utc": "2026-12-11T03:00Z",
-   "due_half_hour_utc": "2026-12-11T03:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-11T03:00Z"
   }
  ],
  "backfill_count": 4,
