@@ -1,26 +1,27 @@
 {
- "run_utc": "2026-12-13T23:54:41Z",
- "elapsed_s": 305.7,
+ "run_utc": "2026-12-14T00:04:50Z",
+ "elapsed_s": 304.1,
  "new_count": 1,
  "new": [
   {
-   "company": "Amazon",
-   "title": "Applied Scientist Intern, Prime Air Flight Sciences \u2014 Vehicle Design, Modeling, & Test, Vehicle...",
-   "location": "Seattle, WA",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
+   "company": "Connelly Partners",
+   "title": "Data & Analytics Intern",
+   "location": "Boston, MA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
    "pursuing": false,
-   "url": "https://zapply.jobs/l/d/amazon-f3c67447-d6b9-456e-adf6-e08b7fd66e22?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-13T23:54Z",
-   "terms": [],
+   "url": "https://connellypartners.bamboohr.com/careers/223/",
+   "posted_utc": "2026-12-13T23:38Z",
+   "posted_hours_ago": 0.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-14T00:04Z",
+   "terms": [
+    "N/A"
+   ],
    "source": [
-    "zapply",
-    "zapply-ml"
+    "simplify"
    ],
    "eligibility": "unknown",
    "eligibility_note": "",
@@ -31,7 +32,7 @@
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 17937,
+   "items": 17938,
    "errors": 0
   },
   "zapply": {
@@ -56,7 +57,7 @@
   },
   "bigtech-apis": {
    "ok": 1,
-   "items": 824,
+   "items": 827,
    "errors": 0
   },
   "vanshb03": {
@@ -81,7 +82,7 @@
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16912,
+   "items": 16913,
    "errors": 16
   },
   "direct:apple": {
@@ -95,9 +96,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 18,
-   "items": 1076,
-   "errors": 85
+   "ok": 16,
+   "items": 922,
+   "errors": 84
   },
   "direct:google": {
    "ok": 1,
@@ -115,9 +116,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 140,
-   "items": 7115,
-   "errors": 2
+   "ok": 139,
+   "items": 7059,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 79,
@@ -125,9 +126,9 @@
    "errors": 5
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 473,
-   "errors": 0
+   "ok": 9,
+   "items": 464,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 61,
@@ -151,7 +152,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4348,
+   "items": 4347,
    "errors": 0
   },
   "direct:tiktok": {
@@ -186,32 +187,32 @@
   }
  },
  "blocked_families": [],
- "errors": 134,
+ "errors": 135,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 970,
+ "skipped_out_of_time": 973,
  "family_seconds": {
-  "workday": 1760,
-  "lever": 126,
+  "workday": 1714,
+  "lever": 321,
   "oracle": 123,
-  "ashby": 57,
-  "successfactors": 47,
-  "greenhouse": 45,
-  "smartrecruiters": 33,
-  "icims": 31,
-  "jibe": 28,
-  "eightfold": 23,
-  "bamboohr": 15,
-  "avature": 13,
-  "rippling": 13,
-  "workable": 7,
-  "google": 4,
-  "tiktok": 4,
-  "ibm": 3,
+  "greenhouse": 47,
+  "smartrecruiters": 46,
+  "successfactors": 45,
+  "ashby": 41,
+  "eightfold": 41,
+  "icims": 30,
+  "jibe": 25,
+  "avature": 14,
+  "bamboohr": 13,
+  "rippling": 12,
+  "ibm": 9,
+  "workable": 8,
+  "tiktok": 6,
+  "google": 3,
   "deshaw": 2,
-  "talentbrew": 1,
-  "amazon": 1,
   "recruitee": 1,
+  "amazon": 1,
+  "talentbrew": 1,
   "apple": 1
  }
 }
