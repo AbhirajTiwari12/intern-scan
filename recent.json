@@ -1,27 +1,28 @@
 {
- "generated_utc": "2026-12-14T13:04:54Z",
+ "generated_utc": "2026-12-14T13:15:17Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-14T12:59:50Z",
-  "elapsed_s": 304.2,
+  "run_utc": "2026-12-14T13:10:13Z",
+  "elapsed_s": 303.4,
   "new_count": 0,
-  "errors": 152,
+  "errors": 240,
   "blocked_families": [],
-  "skipped_out_of_time": 965,
-  "direct_boards_ok": 1751,
-  "direct_boards_errors": 152,
+  "skipped_out_of_time": 962,
+  "direct_boards_ok": 1666,
+  "direct_boards_errors": 240,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
    "Boston Dynamics",
+   "Commonwealth Fusion",
    "Cursor",
    "GM",
    "Google DeepMind",
    "Groq",
+   "Hugging Face",
    "NVIDIA",
-   "Qualcomm",
    "xAI"
   ]
  },
@@ -58,7 +59,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 902,
+   "postings": 904,
    "err": ""
   },
   {
@@ -79,7 +80,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 801,
+   "postings": 800,
    "err": ""
   },
   {
@@ -372,9 +373,9 @@
   {
    "company": "Commonwealth Fusion",
    "ats": "lever",
-   "ok": true,
+   "ok": false,
    "postings": 138,
-   "err": ""
+   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"cfsenergy\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Decagon",
@@ -449,9 +450,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": true,
+   "ok": false,
    "postings": 2,
-   "err": ""
+   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Intrinsic",
@@ -464,7 +465,7 @@
    "company": "Isomorphic Labs",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 39,
+   "postings": 38,
    "err": ""
   },
   {
@@ -569,7 +570,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 777,
+   "postings": 776,
    "err": ""
   },
   {
@@ -694,9 +695,9 @@
   {
    "company": "Qualcomm",
    "ats": "eightfold",
-   "ok": false,
+   "ok": true,
    "postings": 64,
-   "err": "direct:eightfold {\"ats\": \"eightfold\", \"slug\": \"qualcomm\"}: HTTPError HTTP Error 429: TOO MANY REQUESTS"
+   "err": ""
   },
   {
    "company": "Reliable Robotics",
