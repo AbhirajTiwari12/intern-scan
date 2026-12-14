@@ -1,32 +1,8 @@
 {
- "run_utc": "2026-12-14T05:00:07Z",
- "elapsed_s": 304.3,
- "new_count": 1,
- "new": [
-  {
-   "company": "ASML",
-   "title": "Internship- CS DUV Field Service Engineer",
-   "location": "Austin, TX, USA",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": true,
-   "url": "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00359936?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-14T05:00Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-14T05:10:17Z",
+ "elapsed_s": 304.1,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -75,12 +51,12 @@
   },
   "direct:greenhouse": {
    "ok": 501,
-   "items": 40318,
+   "items": 40319,
    "errors": 18
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16904,
+   "items": 16901,
    "errors": 16
   },
   "direct:apple": {
@@ -94,13 +70,13 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 23,
-   "items": 1235,
-   "errors": 100
+   "ok": 15,
+   "items": 1067,
+   "errors": 102
   },
   "direct:google": {
    "ok": 1,
-   "items": 73,
+   "items": 74,
    "errors": 0
   },
   "direct:icims": {
@@ -114,9 +90,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 136,
-   "items": 6475,
-   "errors": 6
+   "ok": 139,
+   "items": 7108,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 79,
@@ -145,12 +121,12 @@
   },
   "direct:avature": {
    "ok": 4,
-   "items": 77,
+   "items": 76,
    "errors": 0
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4348,
+   "items": 4345,
    "errors": 0
   },
   "direct:tiktok": {
@@ -164,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
-   "items": 1128,
-   "errors": 1
+   "ok": 58,
+   "items": 1121,
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -188,29 +164,29 @@
  "errors": 152,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 950,
+ "skipped_out_of_time": 956,
  "family_seconds": {
-  "workday": 1791,
-  "lever": 228,
-  "oracle": 157,
-  "greenhouse": 77,
-  "ashby": 52,
+  "workday": 1716,
+  "oracle": 134,
+  "lever": 113,
+  "greenhouse": 68,
+  "ashby": 56,
+  "successfactors": 52,
   "icims": 43,
-  "successfactors": 41,
-  "smartrecruiters": 39,
   "jibe": 38,
-  "eightfold": 30,
-  "bamboohr": 23,
+  "eightfold": 25,
+  "smartrecruiters": 25,
+  "bamboohr": 17,
   "avature": 16,
-  "workable": 14,
-  "rippling": 13,
+  "rippling": 12,
+  "workable": 11,
   "tiktok": 5,
   "google": 3,
-  "ibm": 3,
   "deshaw": 2,
-  "recruitee": 1,
-  "amazon": 1,
+  "ibm": 1,
   "talentbrew": 1,
+  "amazon": 1,
+  "recruitee": 1,
   "apple": 1
  }
 }
