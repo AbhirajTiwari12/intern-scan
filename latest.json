@@ -1,8 +1,55 @@
 {
- "run_utc": "2026-12-14T21:00:08Z",
+ "run_utc": "2026-12-14T21:10:18Z",
  "elapsed_s": 304.6,
- "new_count": 0,
- "new": [],
+ "new_count": 2,
+ "new": [
+  {
+   "company": "Parsons",
+   "title": "Computer Engineer Internship (Summer 2027)",
+   "location": "AL, Huntsville, R189637",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-parsons-search-R189637?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-14T21:10Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false
+  },
+  {
+   "company": "Northrop Grumman",
+   "title": "2027 Guidance Navigation Control Engineer Intern - Gilbert AZ",
+   "location": "United States-Arizona-Gilbert",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10264104?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-14T21:10Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -16,12 +63,12 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 331,
+   "items": 330,
    "errors": 0
   },
   "applyguy": {
    "ok": 1,
-   "items": 351,
+   "items": 348,
    "errors": 0
   },
   "swejoblists": {
@@ -50,13 +97,13 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 482,
-   "items": 38760,
-   "errors": 37
+   "ok": 481,
+   "items": 38753,
+   "errors": 38
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16826,
+   "items": 16836,
    "errors": 16
   },
   "direct:apple": {
@@ -70,9 +117,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 28,
-   "items": 1496,
-   "errors": 70
+   "ok": 13,
+   "items": 769,
+   "errors": 98
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +137,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 138,
-   "items": 6954,
-   "errors": 4
+   "ok": 139,
+   "items": 7070,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 79,
@@ -100,13 +147,13 @@
    "errors": 5
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 476,
-   "errors": 0
+   "ok": 9,
+   "items": 419,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 2062,
+   "items": 2063,
    "errors": 4
   },
   "direct:amazon": {
@@ -126,7 +173,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4293,
+   "items": 4294,
    "errors": 0
   },
   "direct:tiktok": {
@@ -161,32 +208,32 @@
   }
  },
  "blocked_families": [],
- "errors": 140,
+ "errors": 169,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 975,
+ "skipped_out_of_time": 962,
  "family_seconds": {
-  "workday": 1786,
-  "greenhouse": 358,
-  "lever": 238,
-  "oracle": 168,
-  "successfactors": 111,
-  "eightfold": 58,
-  "ashby": 44,
-  "jibe": 36,
-  "icims": 31,
-  "bamboohr": 31,
-  "smartrecruiters": 24,
-  "rippling": 16,
-  "avature": 16,
-  "workable": 10,
-  "tiktok": 5,
+  "workday": 1767,
+  "greenhouse": 348,
+  "lever": 195,
+  "oracle": 122,
+  "successfactors": 70,
+  "eightfold": 62,
+  "ashby": 46,
+  "icims": 32,
+  "jibe": 30,
+  "smartrecruiters": 22,
+  "bamboohr": 14,
+  "avature": 14,
+  "rippling": 14,
+  "workable": 8,
+  "tiktok": 3,
   "google": 3,
+  "ibm": 3,
   "deshaw": 2,
-  "talentbrew": 2,
+  "talentbrew": 1,
+  "apple": 1,
   "amazon": 1,
-  "ibm": 1,
-  "recruitee": 1,
-  "apple": 1
+  "recruitee": 1
  }
 }
