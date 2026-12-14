@@ -1,12 +1,38 @@
 {
- "run_utc": "2026-12-14T16:54:56Z",
- "elapsed_s": 303.4,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-14T17:05:16Z",
+ "elapsed_s": 303.5,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "City of Greeley",
+   "title": "AI Development and Testing Intern 2-3",
+   "location": "Greeley, CO",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://elvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2857",
+   "posted_utc": "2026-12-14T15:58Z",
+   "posted_hours_ago": 1.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-14T17:05Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 17936,
+   "items": 17941,
    "errors": 0
   },
   "zapply": {
@@ -51,12 +77,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 40222,
+   "items": 40217,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16871,
+   "items": 16866,
    "errors": 16
   },
   "direct:apple": {
@@ -70,9 +96,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 17,
-   "items": 1170,
-   "errors": 88
+   "ok": 13,
+   "items": 797,
+   "errors": 94
   },
   "direct:google": {
    "ok": 1,
@@ -90,23 +116,23 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7079,
-   "errors": 3
+   "ok": 136,
+   "items": 6948,
+   "errors": 6
   },
   "direct:workable": {
-   "ok": 79,
-   "items": 296,
-   "errors": 5
+   "ok": 31,
+   "items": 118,
+   "errors": 53
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 475,
+   "items": 476,
    "errors": 0
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 2074,
+   "items": 2070,
    "errors": 4
   },
   "direct:amazon": {
@@ -116,7 +142,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4388,
+   "items": 4387,
    "errors": 0
   },
   "direct:avature": {
@@ -140,9 +166,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1135,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +187,32 @@
   }
  },
  "blocked_families": [],
- "errors": 139,
+ "errors": 195,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 968,
+ "skipped_out_of_time": 966,
  "family_seconds": {
-  "workday": 1712,
-  "oracle": 136,
-  "lever": 120,
-  "ashby": 71,
-  "greenhouse": 70,
-  "successfactors": 63,
-  "icims": 49,
-  "eightfold": 45,
-  "jibe": 39,
-  "smartrecruiters": 25,
-  "bamboohr": 19,
-  "avature": 19,
+  "workable": 3910,
+  "workday": 1660,
+  "lever": 361,
+  "oracle": 129,
+  "successfactors": 47,
+  "eightfold": 44,
+  "greenhouse": 31,
+  "ashby": 30,
+  "smartrecruiters": 22,
+  "icims": 20,
+  "jibe": 19,
   "rippling": 14,
-  "workable": 13,
-  "tiktok": 6,
-  "google": 3,
+  "avature": 14,
+  "bamboohr": 12,
+  "ibm": 10,
+  "tiktok": 3,
+  "google": 2,
   "deshaw": 2,
-  "ibm": 2,
   "recruitee": 1,
-  "amazon": 1,
   "talentbrew": 1,
-  "apple": 1
+  "amazon": 1,
+  "apple": 0
  }
 }
