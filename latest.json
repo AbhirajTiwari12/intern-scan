@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-14T01:46:35Z",
- "elapsed_s": 304.3,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-14T01:56:47Z",
+ "elapsed_s": 305.7,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Austin Sensing Company",
+   "title": "Mechanical Engineering Intern",
+   "location": "Austin, TX",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/ashby-austinsensing-98c75a0c-6e91-4149-98cb-35ae653ce2b2?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-14T01:56Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -21,7 +45,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 354,
+   "items": 357,
    "errors": 0
   },
   "swejoblists": {
@@ -51,7 +75,7 @@
   },
   "direct:greenhouse": {
    "ok": 501,
-   "items": 40317,
+   "items": 40318,
    "errors": 18
   },
   "direct:ashby": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 11,
-   "items": 682,
-   "errors": 99
+   "ok": 25,
+   "items": 1324,
+   "errors": 89
   },
   "direct:google": {
    "ok": 1,
@@ -91,7 +115,7 @@
   },
   "direct:lever": {
    "ok": 139,
-   "items": 7109,
+   "items": 7108,
    "errors": 3
   },
   "direct:workable": {
@@ -101,7 +125,7 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 473,
+   "items": 472,
    "errors": 0
   },
   "direct:rippling": {
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1128,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 149,
+ "errors": 138,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 963,
+ "skipped_out_of_time": 959,
  "family_seconds": {
-  "workday": 1673,
-  "oracle": 131,
-  "lever": 88,
-  "greenhouse": 67,
-  "ashby": 58,
-  "successfactors": 55,
-  "icims": 39,
-  "jibe": 38,
-  "smartrecruiters": 36,
-  "eightfold": 20,
-  "bamboohr": 18,
-  "avature": 14,
-  "rippling": 13,
-  "workable": 11,
-  "tiktok": 6,
-  "google": 3,
+  "workday": 1809,
+  "oracle": 149,
+  "lever": 148,
+  "greenhouse": 80,
+  "ashby": 78,
+  "successfactors": 58,
+  "icims": 47,
+  "jibe": 40,
+  "smartrecruiters": 38,
+  "eightfold": 23,
+  "bamboohr": 22,
+  "avature": 16,
+  "rippling": 14,
+  "workable": 13,
+  "tiktok": 7,
+  "google": 4,
   "ibm": 2,
   "deshaw": 2,
   "amazon": 1,
-  "recruitee": 1,
   "talentbrew": 1,
+  "recruitee": 1,
   "apple": 1
  }
 }

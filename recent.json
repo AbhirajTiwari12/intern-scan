@@ -1,21 +1,20 @@
 {
- "generated_utc": "2026-12-14T01:51:39Z",
+ "generated_utc": "2026-12-14T02:01:53Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-14T01:46:35Z",
-  "elapsed_s": 304.3,
-  "new_count": 0,
-  "errors": 149,
+  "run_utc": "2026-12-14T01:56:47Z",
+  "elapsed_s": 305.7,
+  "new_count": 1,
+  "errors": 138,
   "blocked_families": [],
-  "skipped_out_of_time": 963,
-  "direct_boards_ok": 1756,
-  "direct_boards_errors": 149,
+  "skipped_out_of_time": 959,
+  "direct_boards_ok": 1771,
+  "direct_boards_errors": 138,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -324,7 +323,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -343,9 +342,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 75,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -739,8 +738,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 190,
+ "count": 189,
  "items": [
+  {
+   "company": "Austin Sensing Company",
+   "title": "Mechanical Engineering Intern",
+   "location": "Austin, TX",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/ashby-austinsensing-98c75a0c-6e91-4149-98cb-35ae653ce2b2?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-14T01:56Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-14T02:01Z",
+   "due_hour_utc": "2026-12-14T03:00Z",
+   "due_half_hour_utc": "2026-12-14T02:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-14T03:00Z"
+  },
   {
    "company": "M&T Bank",
    "title": "2027 Summer High School Technology Internship Program",
@@ -6443,66 +6472,6 @@
    "due_half_hour_utc": "2026-12-11T02:30Z",
    "fast": true,
    "send_slot_utc": "2026-12-11T02:30Z"
-  },
-  {
-   "company": "HPE",
-   "title": "Automation Engineering Intern",
-   "location": "Chippewa Falls, Wisconsin,...",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-hpe-jobsathpe-1213075?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-11T01:48Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-11T01:53Z",
-   "due_hour_utc": "2026-12-11T02:00Z",
-   "due_half_hour_utc": "2026-12-11T02:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-11T02:00Z"
-  },
-  {
-   "company": "GE",
-   "title": "GE Vernova GridOS Software Test Engineer - Intern - Summer 2027",
-   "location": "Atlanta",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-gevernova-vernova-externalsite-R5049907?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-11T01:48Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-11T01:53Z",
-   "due_hour_utc": "2026-12-11T02:00Z",
-   "due_half_hour_utc": "2026-12-11T02:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-11T02:00Z"
   }
  ],
  "backfill_count": 4,
