@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-15T11:06:20Z",
- "elapsed_s": 304.5,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-15T11:16:33Z",
+ "elapsed_s": 305.7,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Ericsson",
+   "title": "Verification Intern",
+   "location": "Austin, TX",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/21e?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-15T11:16Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -36,7 +60,7 @@
   },
   "vanshb03": {
    "ok": 1,
-   "items": 2361,
+   "items": 2362,
    "errors": 0
   },
   "speedyapply": {
@@ -50,9 +74,9 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 480,
-   "items": 38714,
-   "errors": 39
+   "ok": 500,
+   "items": 40090,
+   "errors": 19
   },
   "direct:ashby": {
    "ok": 388,
@@ -71,8 +95,8 @@
   },
   "direct:workday": {
    "ok": 14,
-   "items": 848,
-   "errors": 96
+   "items": 855,
+   "errors": 93
   },
   "direct:google": {
    "ok": 1,
@@ -101,7 +125,7 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 473,
+   "items": 474,
    "errors": 0
   },
   "direct:rippling": {
@@ -116,7 +140,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4282,
+   "items": 4281,
    "errors": 0
   },
   "direct:avature": {
@@ -131,7 +155,7 @@
   },
   "direct:tiktok": {
    "ok": 1,
-   "items": 111,
+   "items": 310,
    "errors": 0
   },
   "direct:talentbrew": {
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1131,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,31 +185,31 @@
   }
  },
  "blocked_families": [],
- "errors": 167,
+ "errors": 143,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 963,
+ "skipped_out_of_time": 966,
  "family_seconds": {
-  "workday": 1776,
-  "greenhouse": 351,
-  "lever": 187,
-  "oracle": 139,
-  "successfactors": 47,
-  "ashby": 39,
-  "eightfold": 33,
-  "jibe": 32,
-  "icims": 30,
-  "smartrecruiters": 23,
-  "avature": 15,
-  "bamboohr": 15,
-  "rippling": 14,
-  "workable": 10,
-  "tiktok": 9,
-  "google": 3,
-  "ibm": 2,
-  "talentbrew": 2,
-  "deshaw": 1,
+  "workday": 1729,
+  "lever": 208,
+  "greenhouse": 133,
+  "oracle": 130,
+  "ashby": 63,
+  "successfactors": 52,
+  "icims": 46,
+  "jibe": 40,
+  "smartrecruiters": 25,
+  "eightfold": 21,
+  "avature": 17,
+  "bamboohr": 17,
+  "rippling": 13,
+  "workable": 11,
+  "tiktok": 5,
+  "google": 4,
+  "deshaw": 2,
   "recruitee": 1,
+  "ibm": 1,
+  "talentbrew": 1,
   "amazon": 1,
   "apple": 1
  }
