@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-15T17:29:49Z",
+ "generated_utc": "2026-12-15T17:40:06Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-15T17:24:44Z",
-  "elapsed_s": 304.5,
-  "new_count": 1,
-  "errors": 132,
+  "run_utc": "2026-12-15T17:35:01Z",
+  "elapsed_s": 304.7,
+  "new_count": 3,
+  "errors": 155,
   "blocked_families": [],
-  "skipped_out_of_time": 976,
-  "direct_boards_ok": 1760,
-  "direct_boards_errors": 132,
+  "skipped_out_of_time": 969,
+  "direct_boards_ok": 1744,
+  "direct_boards_errors": 155,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -113,7 +113,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3500,
+   "postings": 3501,
    "err": ""
   },
   {
@@ -141,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2619,
+   "postings": 2618,
    "err": ""
   },
   {
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -442,7 +442,7 @@
    "company": "Helion",
    "ats": "ashby",
    "ok": true,
-   "postings": 57,
+   "postings": 58,
    "err": ""
   },
   {
@@ -739,8 +739,98 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 272,
+ "count": 275,
  "items": [
+  {
+   "company": "SWBC",
+   "title": "IT Intern - Business Continuity & Disaster Recovery (Spring 2027)",
+   "location": "San Antonio, TX",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-swbc-swbccareers-R0015917?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-15T17:35Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-15T17:40Z",
+   "due_hour_utc": "2026-12-15T18:00Z",
+   "due_half_hour_utc": "2026-12-15T18:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-15T18:00Z"
+  },
+  {
+   "company": "Bristol Myers Squibb",
+   "title": "Reference Standard and Critical Reagents Scientist Co-Op",
+   "location": "New Brunswick - NJ - US",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1609598?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-15T17:35Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-15T17:40Z",
+   "due_hour_utc": "2026-12-15T18:00Z",
+   "due_half_hour_utc": "2026-12-15T18:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-15T18:00Z"
+  },
+  {
+   "company": "Sherwin-Williams",
+   "title": "2027 Summer Engineering Co-Op - Garland, TX",
+   "location": "Garland, TX, United States",
+   "tier": "G4",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/oracle-sherwin-williams-2625117?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-15T17:35Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-15T17:40Z",
+   "due_hour_utc": "2026-12-15T18:00Z",
+   "due_half_hour_utc": "2026-12-15T18:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-15T18:00Z"
+  },
   {
    "company": "Lockheed Martin",
    "title": "Contracts Mgmt Asc - Intern",

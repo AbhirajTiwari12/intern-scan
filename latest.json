@@ -1,29 +1,75 @@
 {
- "run_utc": "2026-12-15T17:24:44Z",
- "elapsed_s": 304.5,
- "new_count": 1,
+ "run_utc": "2026-12-15T17:35:01Z",
+ "elapsed_s": 304.7,
+ "new_count": 3,
  "new": [
   {
-   "company": "Lockheed Martin",
-   "title": "Contracts Mgmt Asc - Intern",
-   "location": "Fort Worth, TX, US",
-   "tier": "C",
-   "group": "1",
+   "company": "SWBC",
+   "title": "IT Intern - Business Continuity & Disaster Recovery (Spring 2027)",
+   "location": "San Antonio, TX",
+   "tier": "unrated",
+   "group": "3",
    "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
+   "group_label": "Group 3 (smaller company)",
    "pursuing": false,
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478382779",
-   "posted_utc": "2026-12-15T16:52Z",
-   "posted_hours_ago": 0.5,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-15T17:24Z",
+   "url": "https://zapply.jobs/l/d/workday-swbc-swbccareers-R0015917?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-15T17:35Z",
    "terms": [],
    "source": [
-    "direct:eightfold"
+    "zapply"
    ],
    "eligibility": "unknown",
    "eligibility_note": "",
-   "citizen_heavy_company": true,
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Bristol Myers Squibb",
+   "title": "Reference Standard and Critical Reagents Scientist Co-Op",
+   "location": "New Brunswick - NJ - US",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1609598?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-15T17:35Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Sherwin-Williams",
+   "title": "2027 Summer Engineering Co-Op - Garland, TX",
+   "location": "Garland, TX, United States",
+   "tier": "G4",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/oracle-sherwin-williams-2625117?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-15T17:35Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
    "dc_area": false
   }
  ],
@@ -74,13 +120,13 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 500,
-   "items": 40057,
-   "errors": 19
+   "ok": 481,
+   "items": 38680,
+   "errors": 38
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16786,
+   "items": 16798,
    "errors": 16
   },
   "direct:apple": {
@@ -94,9 +140,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 16,
-   "items": 875,
-   "errors": 81
+   "ok": 18,
+   "items": 985,
+   "errors": 86
   },
   "direct:google": {
    "ok": 1,
@@ -125,12 +171,12 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 472,
+   "items": 469,
    "errors": 0
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 2070,
+   "items": 2071,
    "errors": 4
   },
   "direct:amazon": {
@@ -164,9 +210,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1137,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -175,7 +221,7 @@
   },
   "direct:bamboohr": {
    "ok": 47,
-   "items": 813,
+   "items": 814,
    "errors": 0
   },
   "direct:recruitee": {
@@ -185,32 +231,32 @@
   }
  },
  "blocked_families": [],
- "errors": 132,
+ "errors": 155,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 976,
+ "skipped_out_of_time": 969,
  "family_seconds": {
-  "workday": 1766,
-  "lever": 150,
-  "oracle": 144,
-  "successfactors": 112,
-  "icims": 73,
-  "greenhouse": 60,
-  "ashby": 60,
-  "jibe": 59,
-  "smartrecruiters": 27,
-  "bamboohr": 25,
+  "workday": 1764,
+  "greenhouse": 366,
+  "oracle": 191,
+  "lever": 113,
+  "icims": 75,
+  "ashby": 72,
+  "successfactors": 66,
+  "jibe": 55,
+  "smartrecruiters": 28,
+  "bamboohr": 23,
+  "eightfold": 22,
   "avature": 19,
-  "eightfold": 16,
   "workable": 15,
   "rippling": 10,
-  "tiktok": 5,
-  "apple": 3,
+  "ibm": 8,
+  "tiktok": 6,
   "google": 3,
-  "ibm": 2,
-  "talentbrew": 2,
   "deshaw": 2,
-  "amazon": 1,
-  "recruitee": 1
+  "talentbrew": 2,
+  "amazon": 2,
+  "recruitee": 1,
+  "apple": 0
  }
 }
