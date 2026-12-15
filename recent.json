@@ -1,21 +1,20 @@
 {
- "generated_utc": "2026-12-15T23:27:16Z",
+ "generated_utc": "2026-12-15T23:37:26Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-15T23:22:12Z",
-  "elapsed_s": 304.4,
-  "new_count": 1,
-  "errors": 137,
+  "run_utc": "2026-12-15T23:32:22Z",
+  "elapsed_s": 303.2,
+  "new_count": 2,
+  "errors": 154,
   "blocked_families": [],
-  "skipped_out_of_time": 987,
-  "direct_boards_ok": 1744,
-  "direct_boards_errors": 137,
+  "skipped_out_of_time": 971,
+  "direct_boards_ok": 1743,
+  "direct_boards_errors": 154,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -29,7 +28,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 720,
+   "postings": 722,
    "err": ""
   },
   {
@@ -324,7 +323,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -343,9 +342,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 76,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -428,7 +427,7 @@
    "company": "Harvey",
    "ats": "ashby",
    "ok": true,
-   "postings": 340,
+   "postings": 342,
    "err": ""
   },
   {
@@ -739,8 +738,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 346,
+ "count": 347,
  "items": [
+  {
+   "company": "Marmon Holdings",
+   "title": "Process Engineering Intern",
+   "location": "Mt. Pleasant, TX",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-marmon-marmon-internships-JR0000047380?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-15T23:32Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-15T23:37Z",
+   "due_hour_utc": "2026-12-16T00:00Z",
+   "due_half_hour_utc": "2026-12-16T00:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-16T00:00Z"
+  },
+  {
+   "company": "NREL",
+   "title": "Undergraduate/Graduate Intern (year-round) \u2013Chemical Engineering/Biomass conversion/Catalytic...",
+   "location": "Golden, CO",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-nrel-nlr-R14725?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-15T23:32Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-15T23:37Z",
+   "due_hour_utc": "2026-12-16T00:00Z",
+   "due_half_hour_utc": "2026-12-16T00:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-16T00:00Z"
+  },
   {
    "company": "CrowdStrike",
    "title": "Threat Intelligence Launch Intern (Summer 2027)",
@@ -11227,36 +11286,6 @@
    "due_half_hour_utc": "2026-12-13T01:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-13T02:00Z"
-  },
-  {
-   "company": "AMETEK",
-   "title": "Collegeville Winter Engineering Intern PA 19426",
-   "location": "Collegeville, US",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/successfactors-ametek-1457785100?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-12T23:30Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-12T23:35Z",
-   "due_hour_utc": "2026-12-13T00:00Z",
-   "due_half_hour_utc": "2026-12-13T00:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-13T00:00Z"
   }
  ],
  "backfill_count": 24,
