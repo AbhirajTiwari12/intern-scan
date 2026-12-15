@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-15T23:06:57Z",
+ "generated_utc": "2026-12-15T23:17:08Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-15T23:01:54Z",
+  "run_utc": "2026-12-15T23:12:04Z",
   "elapsed_s": 303.4,
-  "new_count": 2,
-  "errors": 166,
+  "new_count": 1,
+  "errors": 228,
   "blocked_families": [],
-  "skipped_out_of_time": 965,
-  "direct_boards_ok": 1737,
-  "direct_boards_errors": 166,
+  "skipped_out_of_time": 964,
+  "direct_boards_ok": 1676,
+  "direct_boards_errors": 228,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -20,6 +20,7 @@
    "GM",
    "Google DeepMind",
    "Groq",
+   "Hugging Face",
    "NVIDIA",
    "xAI"
   ]
@@ -29,7 +30,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 720,
+   "postings": 719,
    "err": ""
   },
   {
@@ -141,7 +142,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2609,
+   "postings": 2608,
    "err": ""
   },
   {
@@ -162,7 +163,7 @@
    "company": "Cognition",
    "ats": "ashby",
    "ok": true,
-   "postings": 153,
+   "postings": 154,
    "err": ""
   },
   {
@@ -393,7 +394,7 @@
    "company": "Etched",
    "ats": "ashby",
    "ok": true,
-   "postings": 125,
+   "postings": 126,
    "err": ""
   },
   {
@@ -448,15 +449,15 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": true,
+   "ok": false,
    "postings": 2,
-   "err": ""
+   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Intrinsic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 8,
+   "postings": 7,
    "err": ""
   },
   {
@@ -673,7 +674,7 @@
    "company": "Zoox",
    "ats": "lever",
    "ok": true,
-   "postings": 261,
+   "postings": 264,
    "err": ""
   },
   {
@@ -739,8 +740,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 344,
+ "count": 345,
  "items": [
+  {
+   "company": "Keysight",
+   "title": "Wireless Engineer, Intern",
+   "location": "Santa Rosa, California, United States",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://careers-keysight.icims.com/jobs/63504/login",
+   "posted_utc": "2026-12-15T23:07Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-15T23:12Z",
+   "terms": [],
+   "source": [
+    "direct:jibe"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-15T23:17Z",
+   "due_hour_utc": "2026-12-16T00:00Z",
+   "due_half_hour_utc": "2026-12-15T23:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-16T00:00Z"
+  },
   {
    "company": "Intel",
    "title": "Graduate Technical Intern - Foundry Construction Engineering",
