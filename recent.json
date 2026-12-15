@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-15T15:16:43Z",
+ "generated_utc": "2026-12-15T15:26:53Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-15T15:11:37Z",
-  "elapsed_s": 305.7,
-  "new_count": 1,
-  "errors": 143,
+  "run_utc": "2026-12-15T15:21:49Z",
+  "elapsed_s": 303.9,
+  "new_count": 0,
+  "errors": 156,
   "blocked_families": [],
   "skipped_out_of_time": 970,
-  "direct_boards_ok": 1755,
-  "direct_boards_errors": 143,
+  "direct_boards_ok": 1742,
+  "direct_boards_errors": 156,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -29,7 +29,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 717,
+   "postings": 715,
    "err": ""
   },
   {
@@ -57,7 +57,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 906,
+   "postings": 905,
    "err": ""
   },
   {
@@ -120,7 +120,7 @@
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 734,
+   "postings": 735,
    "err": ""
   },
   {
@@ -141,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2623,
+   "postings": 2622,
    "err": ""
   },
   {
@@ -197,7 +197,7 @@
    "company": "Figma",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 153,
+   "postings": 154,
    "err": ""
   },
   {
@@ -246,7 +246,7 @@
    "company": "Ramp",
    "ats": "ashby",
    "ok": true,
-   "postings": 187,
+   "postings": 185,
    "err": ""
   },
   {
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -540,7 +540,7 @@
    "company": "Point72",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 199,
+   "postings": 198,
    "err": ""
   },
   {
