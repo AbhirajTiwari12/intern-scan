@@ -1,22 +1,20 @@
 {
- "generated_utc": "2026-12-15T22:36:15Z",
+ "generated_utc": "2026-12-15T22:46:26Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-15T22:31:09Z",
-  "elapsed_s": 305.5,
-  "new_count": 0,
-  "errors": 169,
+  "run_utc": "2026-12-15T22:41:20Z",
+  "elapsed_s": 305.6,
+  "new_count": 1,
+  "errors": 150,
   "blocked_families": [],
-  "skipped_out_of_time": 962,
-  "direct_boards_ok": 1737,
-  "direct_boards_errors": 169,
+  "skipped_out_of_time": 966,
+  "direct_boards_ok": 1752,
+  "direct_boards_errors": 150,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
-   "Anduril",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -79,7 +77,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 784,
+   "postings": 785,
    "err": ""
   },
   {
@@ -141,9 +139,9 @@
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 2608,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"andurilindustries\"}: TimeoutError The read operation timed out"
+   "err": ""
   },
   {
    "company": "Applied Intuition",
@@ -275,7 +273,7 @@
    "company": "Waymo",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 327,
+   "postings": 324,
    "err": ""
   },
   {
@@ -296,7 +294,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 176,
+   "postings": 175,
    "err": ""
   },
   {
@@ -344,9 +342,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 76,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -429,7 +427,7 @@
    "company": "Harvey",
    "ats": "ashby",
    "ok": true,
-   "postings": 339,
+   "postings": 340,
    "err": ""
   },
   {
@@ -464,7 +462,7 @@
    "company": "Isomorphic Labs",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 37,
+   "postings": 38,
    "err": ""
   },
   {
@@ -667,7 +665,7 @@
    "company": "Zipline",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 279,
+   "postings": 278,
    "err": ""
   },
   {
@@ -740,8 +738,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 338,
+ "count": 339,
  "items": [
+  {
+   "company": "Bright Machines",
+   "title": "Robotics Engineering Intern",
+   "location": "Burlingame, California",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.lever.co/brightmachines/0e8e9262-0597-4068-ac9d-42d06664fff9",
+   "posted_utc": "2026-12-15T22:32Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-15T22:41Z",
+   "terms": [],
+   "source": [
+    "direct:lever"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-15T22:46Z",
+   "due_hour_utc": "2026-12-15T23:00Z",
+   "due_half_hour_utc": "2026-12-15T23:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-15T23:00Z"
+  },
   {
    "company": "NVIDIA",
    "title": "Applied Physics ML Research Intern - Summer 2027",
