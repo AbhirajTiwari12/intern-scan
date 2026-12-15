@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-15T19:32:34Z",
+ "generated_utc": "2026-12-15T19:42:49Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-15T19:27:31Z",
-  "elapsed_s": 303.5,
-  "new_count": 1,
-  "errors": 225,
+  "run_utc": "2026-12-15T19:37:43Z",
+  "elapsed_s": 305.7,
+  "new_count": 7,
+  "errors": 145,
   "blocked_families": [],
-  "skipped_out_of_time": 959,
-  "direct_boards_ok": 1684,
-  "direct_boards_errors": 225,
+  "skipped_out_of_time": 967,
+  "direct_boards_ok": 1756,
+  "direct_boards_errors": 145,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -20,7 +20,6 @@
    "GM",
    "Google DeepMind",
    "Groq",
-   "Hugging Face",
    "NVIDIA",
    "xAI"
   ]
@@ -30,7 +29,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 718,
+   "postings": 719,
    "err": ""
   },
   {
@@ -114,7 +113,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3518,
+   "postings": 3517,
    "err": ""
   },
   {
@@ -142,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2604,
+   "postings": 2603,
    "err": ""
   },
   {
@@ -325,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -366,7 +365,7 @@
    "company": "Cohere",
    "ats": "ashby",
    "ok": true,
-   "postings": 122,
+   "postings": 121,
    "err": ""
   },
   {
@@ -449,9 +448,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": false,
+   "ok": true,
    "postings": 2,
-   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Intrinsic",
@@ -590,7 +589,7 @@
    "company": "Scale AI",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 165,
+   "postings": 166,
    "err": ""
   },
   {
@@ -740,8 +739,230 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 298,
+ "count": 304,
  "items": [
+  {
+   "company": "Meta",
+   "title": "Research Science Intern - Optimization and ML",
+   "location": "Redmond, WA",
+   "tier": "A-",
+   "group": "top",
+   "crucial": true,
+   "group_label": "Top tier (B+ or above)",
+   "pursuing": false,
+   "url": "https://www.metacareers.com/jobs/1209043004893414",
+   "posted_utc": "2026-12-15T19:07Z",
+   "posted_hours_ago": 0.5,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-15T19:37Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-15T19:42Z",
+   "due_hour_utc": "2026-12-15T20:00Z",
+   "due_half_hour_utc": "2026-12-15T20:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-15T20:00Z"
+  },
+  {
+   "company": "Meta",
+   "title": "Optical Engineer Intern - AR Display Engines",
+   "location": "Redmond, WA",
+   "tier": "A-",
+   "group": "top",
+   "crucial": true,
+   "group_label": "Top tier (B+ or above)",
+   "pursuing": false,
+   "url": "https://www.metacareers.com/jobs/3579602805553049",
+   "posted_utc": "2026-12-15T19:07Z",
+   "posted_hours_ago": 0.5,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-15T19:37Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-15T19:42Z",
+   "due_hour_utc": "2026-12-15T20:00Z",
+   "due_half_hour_utc": "2026-12-15T20:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-15T20:00Z"
+  },
+  {
+   "company": "Meta",
+   "title": "Research Scientist Intern - Physical Foundational Model",
+   "location": "Redmond, WA",
+   "tier": "A-",
+   "group": "top",
+   "crucial": true,
+   "group_label": "Top tier (B+ or above)",
+   "pursuing": false,
+   "url": "https://www.metacareers.com/jobs/2220426085498247",
+   "posted_utc": "2026-12-15T19:07Z",
+   "posted_hours_ago": 0.5,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-15T19:37Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-15T19:42Z",
+   "due_hour_utc": "2026-12-15T20:00Z",
+   "due_half_hour_utc": "2026-12-15T20:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-15T20:00Z"
+  },
+  {
+   "company": "Silna Health",
+   "title": "Applied AI Engineer Intern",
+   "location": "NYC",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.ashbyhq.com/silnahealth.com/46da25e7-e7c7-48e2-9973-4df9fe1bcd5f/application?embed=true",
+   "posted_utc": "2026-12-15T00:00Z",
+   "posted_hours_ago": 19.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-15T19:37Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-15T19:42Z",
+   "due_hour_utc": "2026-12-15T20:00Z",
+   "due_half_hour_utc": "2026-12-15T20:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-15T20:00Z"
+  },
+  {
+   "company": "Lactalis",
+   "title": "Digital Assets Intern",
+   "location": "Buffalo, NY",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4735679",
+   "posted_utc": "2026-12-15T19:11Z",
+   "posted_hours_ago": 0.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-15T19:37Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-15T19:42Z",
+   "due_hour_utc": "2026-12-15T20:00Z",
+   "due_half_hour_utc": "2026-12-15T20:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-15T20:00Z"
+  },
+  {
+   "company": "Vantage MedTech",
+   "title": "Medical Device Electrical Engineer Intern",
+   "location": "Olathe, KS",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://vantagemedtech.applytojob.com/apply/P4u3hPOC6h/Medical-Device-Electrical-Engineer-Intern-Summer-2027-KS",
+   "posted_utc": "2026-12-15T19:12Z",
+   "posted_hours_ago": 0.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-15T19:37Z",
+   "terms": [
+    "Summer 2026"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-15T19:42Z",
+   "due_hour_utc": "2026-12-15T20:00Z",
+   "due_half_hour_utc": "2026-12-15T20:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-15T20:00Z"
+  },
+  {
+   "company": "Ralliant",
+   "title": "AI Product Quality & Innovation Intern (Summer 2027)",
+   "location": "Beaverton, OR, United States",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11333",
+   "posted_utc": "2026-12-15T12:00Z",
+   "posted_hours_ago": 7.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-15T19:37Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-15T19:42Z",
+   "due_hour_utc": "2026-12-15T20:00Z",
+   "due_half_hour_utc": "2026-12-15T20:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-15T20:00Z"
+  },
   {
    "company": "onsemi",
    "title": "Summer 2027 Mask Design Automation Intern",
@@ -9767,36 +9988,6 @@
    "due_half_hour_utc": "2026-12-12T20:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-12T21:00Z"
-  },
-  {
-   "company": "GE",
-   "title": "Engineering Intern - Power Conversion and Storage Summer 2027",
-   "location": "Findlay Township",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-gevernova-vernova-externalsite-R5061655?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-12T19:36Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-12T19:41Z",
-   "due_hour_utc": "2026-12-12T20:00Z",
-   "due_half_hour_utc": "2026-12-12T20:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-12T20:00Z"
   }
  ],
  "backfill_count": 24,
