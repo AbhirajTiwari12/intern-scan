@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-15T12:02:28Z",
+ "generated_utc": "2026-12-15T12:12:35Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-15T11:57:22Z",
-  "elapsed_s": 305.7,
+  "run_utc": "2026-12-15T12:07:32Z",
+  "elapsed_s": 303.2,
   "new_count": 0,
-  "errors": 156,
+  "errors": 131,
   "blocked_families": [],
-  "skipped_out_of_time": 960,
-  "direct_boards_ok": 1752,
-  "direct_boards_errors": 156,
+  "skipped_out_of_time": 970,
+  "direct_boards_ok": 1767,
+  "direct_boards_errors": 131,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -21,6 +21,7 @@
    "Google DeepMind",
    "Groq",
    "NVIDIA",
+   "Zoox",
    "xAI"
   ]
  },
@@ -295,7 +296,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 177,
+   "postings": 176,
    "err": ""
   },
   {
@@ -428,7 +429,7 @@
    "company": "Harvey",
    "ats": "ashby",
    "ok": true,
-   "postings": 339,
+   "postings": 340,
    "err": ""
   },
   {
@@ -672,9 +673,9 @@
   {
    "company": "Zoox",
    "ats": "lever",
-   "ok": true,
+   "ok": false,
    "postings": 260,
-   "err": ""
+   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"zoox\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "ASML",
