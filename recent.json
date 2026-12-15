@@ -1,20 +1,21 @@
 {
- "generated_utc": "2026-12-15T18:31:09Z",
+ "generated_utc": "2026-12-15T18:41:20Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-15T18:26:05Z",
-  "elapsed_s": 304.3,
-  "new_count": 0,
-  "errors": 160,
+  "run_utc": "2026-12-15T18:36:16Z",
+  "elapsed_s": 304.2,
+  "new_count": 2,
+  "errors": 169,
   "blocked_families": [],
-  "skipped_out_of_time": 972,
-  "direct_boards_ok": 1736,
-  "direct_boards_errors": 160,
+  "skipped_out_of_time": 959,
+  "direct_boards_ok": 1740,
+  "direct_boards_errors": 169,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -119,7 +120,7 @@
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 737,
+   "postings": 736,
    "err": ""
   },
   {
@@ -161,7 +162,7 @@
    "company": "Cognition",
    "ats": "ashby",
    "ok": true,
-   "postings": 156,
+   "postings": 155,
    "err": ""
   },
   {
@@ -342,9 +343,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 76,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -399,7 +400,7 @@
    "company": "Figure",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 29,
+   "postings": 28,
    "err": ""
   },
   {
@@ -483,7 +484,7 @@
    "company": "Mistral",
    "ats": "ashby",
    "ok": true,
-   "postings": 296,
+   "postings": 295,
    "err": ""
   },
   {
@@ -511,7 +512,7 @@
    "company": "Nuro",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 92,
+   "postings": 91,
    "err": ""
   },
   {
@@ -738,8 +739,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 287,
+ "count": 289,
  "items": [
+  {
+   "company": "ASML",
+   "title": "Internship - Industrial Engineer / Supply Chain",
+   "location": "San Diego, CA, USA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": true,
+   "url": "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00359463?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-15T18:36Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-15T18:41Z",
+   "due_hour_utc": "2026-12-15T19:00Z",
+   "due_half_hour_utc": "2026-12-15T19:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-15T19:00Z"
+  },
+  {
+   "company": "Synopsys",
+   "title": "Mechanical Solver Testing Summer 2027 Internship",
+   "location": "",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://synopsys.avature.net/careers/JobDetail/Mechanical-Solver-Testing-Intern-19907/19907",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-15T18:36Z",
+   "terms": [],
+   "source": [
+    "direct:avature"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-15T18:41Z",
+   "due_hour_utc": "2026-12-15T19:00Z",
+   "due_half_hour_utc": "2026-12-15T19:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-15T19:00Z"
+  },
   {
    "company": "Lockheed Martin",
    "title": "Flight Test Engineering Intern",

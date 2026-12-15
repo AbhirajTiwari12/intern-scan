@@ -1,8 +1,55 @@
 {
- "run_utc": "2026-12-15T18:26:05Z",
- "elapsed_s": 304.3,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-15T18:36:16Z",
+ "elapsed_s": 304.2,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "ASML",
+   "title": "Internship - Industrial Engineer / Supply Chain",
+   "location": "San Diego, CA, USA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": true,
+   "url": "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00359463?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-15T18:36Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Synopsys",
+   "title": "Mechanical Solver Testing Summer 2027 Internship",
+   "location": "",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://synopsys.avature.net/careers/JobDetail/Mechanical-Solver-Testing-Intern-19907/19907",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-15T18:36Z",
+   "terms": [],
+   "source": [
+    "direct:avature"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -50,13 +97,13 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 480,
-   "items": 38652,
-   "errors": 39
+   "ok": 481,
+   "items": 38645,
+   "errors": 38
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16790,
+   "items": 16786,
    "errors": 16
   },
   "direct:apple": {
@@ -71,8 +118,8 @@
   },
   "direct:workday": {
    "ok": 17,
-   "items": 916,
-   "errors": 84
+   "items": 987,
+   "errors": 97
   },
   "direct:google": {
    "ok": 1,
@@ -85,14 +132,14 @@
    "errors": 2
   },
   "direct:jibe": {
-   "ok": 77,
-   "items": 1381,
-   "errors": 4
+   "ok": 81,
+   "items": 1686,
+   "errors": 0
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7101,
-   "errors": 3
+   "ok": 138,
+   "items": 6990,
+   "errors": 4
   },
   "direct:workable": {
    "ok": 79,
@@ -136,12 +183,12 @@
   },
   "direct:talentbrew": {
    "ok": 1,
-   "items": 45,
+   "items": 44,
    "errors": 0
   },
   "direct:successfactors": {
    "ok": 58,
-   "items": 1137,
+   "items": 1138,
    "errors": 2
   },
   "direct:ibm": {
@@ -151,7 +198,7 @@
   },
   "direct:bamboohr": {
    "ok": 47,
-   "items": 812,
+   "items": 811,
    "errors": 0
   },
   "direct:recruitee": {
@@ -161,32 +208,32 @@
   }
  },
  "blocked_families": [],
- "errors": 160,
+ "errors": 169,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 972,
+ "skipped_out_of_time": 959,
  "family_seconds": {
-  "workday": 1802,
-  "greenhouse": 357,
-  "oracle": 150,
-  "lever": 119,
-  "successfactors": 98,
-  "icims": 72,
-  "ashby": 68,
-  "jibe": 44,
-  "eightfold": 30,
-  "smartrecruiters": 29,
-  "bamboohr": 24,
-  "avature": 21,
-  "workable": 16,
+  "workday": 1805,
+  "greenhouse": 349,
+  "lever": 255,
+  "oracle": 124,
+  "successfactors": 54,
+  "ashby": 46,
+  "eightfold": 36,
+  "icims": 34,
+  "jibe": 33,
+  "smartrecruiters": 22,
+  "avature": 16,
+  "bamboohr": 15,
   "rippling": 14,
-  "tiktok": 5,
+  "workable": 9,
+  "tiktok": 3,
   "google": 3,
-  "amazon": 2,
   "talentbrew": 2,
-  "deshaw": 2,
-  "ibm": 1,
+  "ibm": 2,
+  "deshaw": 1,
   "recruitee": 1,
+  "amazon": 1,
   "apple": 1
  }
 }
