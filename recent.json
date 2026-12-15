@@ -1,19 +1,20 @@
 {
- "generated_utc": "2026-12-15T02:21:13Z",
+ "generated_utc": "2026-12-15T02:31:26Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-15T02:16:09Z",
-  "elapsed_s": 303.6,
+  "run_utc": "2026-12-15T02:26:22Z",
+  "elapsed_s": 304.0,
   "new_count": 1,
-  "errors": 165,
+  "errors": 138,
   "blocked_families": [],
-  "skipped_out_of_time": 957,
-  "direct_boards_ok": 1746,
-  "direct_boards_errors": 165,
+  "skipped_out_of_time": 978,
+  "direct_boards_ok": 1752,
+  "direct_boards_errors": 138,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
+   "Anduril",
    "Arm",
    "Boston Dynamics",
    "Cursor",
@@ -78,7 +79,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 791,
+   "postings": 794,
    "err": ""
   },
   {
@@ -113,7 +114,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3499,
+   "postings": 3501,
    "err": ""
   },
   {
@@ -140,9 +141,9 @@
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 2627,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"andurilindustries\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Applied Intuition",
@@ -162,7 +163,7 @@
    "company": "Cognition",
    "ats": "ashby",
    "ok": true,
-   "postings": 154,
+   "postings": 155,
    "err": ""
   },
   {
@@ -589,7 +590,7 @@
    "company": "Scale AI",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 163,
+   "postings": 164,
    "err": ""
   },
   {
@@ -739,8 +740,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 204,
+ "count": 205,
  "items": [
+  {
+   "company": "Paccar",
+   "title": "Summer 2027 - Product Planning Intern",
+   "location": "",
+   "tier": "G4",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://jobs.paccar.com/job/Kirkland-Summer-2027-Product-Planning-Intern-WA-98033/1451437033/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-15T02:26Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-15T02:31Z",
+   "due_hour_utc": "2026-12-15T03:00Z",
+   "due_half_hour_utc": "2026-12-15T03:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-15T03:00Z"
+  },
   {
    "company": "WindBorne Systems",
    "title": "Electrical Engineering Intern (Sourcing/Manufacturing)",
