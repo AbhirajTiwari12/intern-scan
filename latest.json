@@ -1,6 +1,6 @@
 {
- "run_utc": "2026-12-15T12:07:32Z",
- "elapsed_s": 303.2,
+ "run_utc": "2026-12-15T12:17:55Z",
+ "elapsed_s": 303.4,
  "new_count": 0,
  "new": [],
  "sources": {
@@ -16,12 +16,12 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 331,
+   "items": 330,
    "errors": 0
   },
   "applyguy": {
    "ok": 1,
-   "items": 361,
+   "items": 359,
    "errors": 0
   },
   "swejoblists": {
@@ -50,9 +50,9 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 500,
-   "items": 40096,
-   "errors": 19
+   "ok": 481,
+   "items": 38720,
+   "errors": 38
   },
   "direct:ashby": {
    "ok": 388,
@@ -70,13 +70,13 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 24,
-   "items": 1002,
-   "errors": 79
+   "ok": 13,
+   "items": 791,
+   "errors": 93
   },
   "direct:google": {
    "ok": 1,
-   "items": 72,
+   "items": 71,
    "errors": 0
   },
   "direct:icims": {
@@ -90,9 +90,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 137,
-   "items": 6788,
-   "errors": 5
+   "ok": 139,
+   "items": 7098,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 79,
@@ -161,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 131,
+ "errors": 162,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 970,
+ "skipped_out_of_time": 967,
  "family_seconds": {
-  "workday": 1625,
-  "lever": 522,
-  "oracle": 135,
-  "greenhouse": 65,
-  "ashby": 52,
-  "eightfold": 51,
-  "successfactors": 47,
-  "icims": 41,
-  "jibe": 37,
-  "smartrecruiters": 23,
-  "bamboohr": 17,
-  "avature": 16,
-  "rippling": 13,
-  "workable": 10,
-  "tiktok": 6,
-  "ibm": 3,
-  "google": 2,
+  "workday": 1707,
+  "greenhouse": 334,
+  "oracle": 139,
+  "lever": 76,
+  "icims": 62,
+  "successfactors": 62,
+  "ashby": 56,
+  "jibe": 45,
+  "eightfold": 32,
+  "smartrecruiters": 29,
+  "bamboohr": 22,
+  "avature": 18,
+  "workable": 14,
+  "ibm": 11,
+  "rippling": 9,
+  "tiktok": 4,
+  "google": 3,
   "amazon": 1,
   "deshaw": 1,
   "recruitee": 1,
-  "apple": 1,
-  "talentbrew": 1
+  "talentbrew": 1,
+  "apple": 1
  }
 }
