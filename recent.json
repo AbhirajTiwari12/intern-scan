@@ -1,15 +1,15 @@
 {
- "generated_utc": "2026-12-15T06:05:34Z",
+ "generated_utc": "2026-12-15T06:15:44Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-15T06:00:29Z",
-  "elapsed_s": 304.8,
-  "new_count": 1,
+  "run_utc": "2026-12-15T06:10:40Z",
+  "elapsed_s": 304.0,
+  "new_count": 5,
   "errors": 140,
   "blocked_families": [],
-  "skipped_out_of_time": 969,
-  "direct_boards_ok": 1759,
+  "skipped_out_of_time": 965,
+  "direct_boards_ok": 1763,
   "direct_boards_errors": 140,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
@@ -120,7 +120,7 @@
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 735,
+   "postings": 734,
    "err": ""
   },
   {
@@ -428,7 +428,7 @@
    "company": "Harvey",
    "ats": "ashby",
    "ok": true,
-   "postings": 343,
+   "postings": 342,
    "err": ""
   },
   {
@@ -694,7 +694,7 @@
    "company": "Qualcomm",
    "ats": "eightfold",
    "ok": true,
-   "postings": 66,
+   "postings": 65,
    "err": ""
   },
   {
@@ -739,8 +739,136 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 239,
+ "count": 243,
  "items": [
+  {
+   "company": "Snap",
+   "title": "Software Engineer Intern - Summer 2027",
+   "location": "LA; NYC; Bellevue, WA; Sunnyvale, CA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI",
+   "posted_utc": "2026-12-14T00:00Z",
+   "posted_hours_ago": 30.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-15T06:10Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-15T06:15Z",
+   "due_hour_utc": "2026-12-15T07:00Z",
+   "due_half_hour_utc": "2026-12-15T06:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-15T06:30Z"
+  },
+  {
+   "company": "Snap",
+   "title": "Machine Learning Engineer Intern",
+   "location": "LA; Bellevue, WA; Sunnyvale, CA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Machine-Learning-Engineer-Intern--Summer-2027_H127SWEMLEI",
+   "posted_utc": "2026-12-14T00:00Z",
+   "posted_hours_ago": 30.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-15T06:10Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-15T06:15Z",
+   "due_hour_utc": "2026-12-15T07:00Z",
+   "due_half_hour_utc": "2026-12-15T06:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-15T06:30Z"
+  },
+  {
+   "company": "Infleqtion",
+   "title": "Software Engineer Intern",
+   "location": "Madison, WI; Boulder, CO",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://apply.workable.com/coldquanta/j/762CA7A812/apply",
+   "posted_utc": "2026-12-15T05:30Z",
+   "posted_hours_ago": 0.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-15T06:10Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-15T06:15Z",
+   "due_hour_utc": "2026-12-15T07:00Z",
+   "due_half_hour_utc": "2026-12-15T06:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-15T07:00Z"
+  },
+  {
+   "company": "Infleqtion",
+   "title": "Test Automation Engineer Intern",
+   "location": "Louisville, CO",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://apply.workable.com/coldquanta/j/22DA2E4F8D/apply",
+   "posted_utc": "2026-12-15T05:30Z",
+   "posted_hours_ago": 0.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-15T06:10Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-15T06:15Z",
+   "due_hour_utc": "2026-12-15T07:00Z",
+   "due_half_hour_utc": "2026-12-15T06:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-15T07:00Z"
+  },
   {
    "company": "IBM",
    "title": "Finance and Operations Intern - IBMP",
@@ -8012,8 +8140,40 @@
    "send_slot_utc": "2026-12-12T07:00Z"
   }
  ],
- "backfill_count": 25,
+ "backfill_count": 26,
  "backfill": [
+  {
+   "company": "TP-ICAP",
+   "title": "Business Management & Analytics Intern",
+   "location": "NYC",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/New-York/Liquidnet-Business-Management---Analytics-Summer-Internship_R6050",
+   "posted_utc": "2026-11-17T00:00Z",
+   "posted_hours_ago": 678.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-15T06:10Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-15T06:15Z",
+   "due_hour_utc": "2026-12-15T07:00Z",
+   "due_half_hour_utc": "2026-12-15T06:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-15T07:00Z"
+  },
   {
    "company": "York Space Systems",
    "title": "Flight Software Engineer Intern",
