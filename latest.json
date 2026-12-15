@@ -1,55 +1,8 @@
 {
- "run_utc": "2026-12-15T10:25:34Z",
- "elapsed_s": 303.1,
- "new_count": 2,
- "new": [
-  {
-   "company": "Parsons",
-   "title": "Intern",
-   "location": "",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://parsons.wd5.myworkdayjobs.com/search/job/FR---Marseille/Intern_R189552",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-15T10:25Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": true,
-   "dc_area": false
-  },
-  {
-   "company": "Parsons",
-   "title": "Co-op Trainee (Architect Engineering) (Saudi National)",
-   "location": "",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://parsons.wd5.myworkdayjobs.com/search/job/SA---Riyadh/Co-op-Trainee--Architect-Engineering---Saudi-National-_R189615",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-15T10:25Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": true,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-15T10:35:46Z",
+ "elapsed_s": 303.5,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -63,12 +16,12 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 331,
+   "items": 330,
    "errors": 0
   },
   "applyguy": {
    "ok": 1,
-   "items": 362,
+   "items": 358,
    "errors": 0
   },
   "swejoblists": {
@@ -98,7 +51,7 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 40094,
+   "items": 40091,
    "errors": 19
   },
   "direct:ashby": {
@@ -117,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 18,
-   "items": 1069,
-   "errors": 93
+   "ok": 19,
+   "items": 938,
+   "errors": 89
   },
   "direct:google": {
    "ok": 1,
@@ -187,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1131,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -208,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 143,
+ "errors": 140,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 962,
+ "skipped_out_of_time": 965,
  "family_seconds": {
-  "workday": 1753,
-  "greenhouse": 363,
-  "lever": 315,
-  "oracle": 149,
-  "icims": 69,
-  "successfactors": 61,
-  "jibe": 47,
-  "ashby": 45,
-  "smartrecruiters": 28,
-  "bamboohr": 23,
-  "eightfold": 19,
-  "avature": 17,
-  "workable": 14,
+  "workday": 1739,
+  "lever": 325,
+  "oracle": 127,
+  "greenhouse": 70,
+  "successfactors": 59,
+  "ashby": 50,
+  "icims": 41,
+  "jibe": 37,
+  "eightfold": 37,
+  "smartrecruiters": 24,
+  "bamboohr": 18,
+  "avature": 16,
   "rippling": 12,
-  "tiktok": 3,
-  "amazon": 3,
-  "ibm": 3,
-  "google": 2,
-  "recruitee": 2,
+  "workable": 10,
+  "tiktok": 5,
+  "google": 3,
+  "ibm": 2,
   "deshaw": 1,
-  "apple": 1,
-  "talentbrew": 1
+  "recruitee": 1,
+  "amazon": 1,
+  "talentbrew": 1,
+  "apple": 1
  }
 }
