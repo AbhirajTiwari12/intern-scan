@@ -1,12 +1,59 @@
 {
- "run_utc": "2026-12-15T00:54:44Z",
+ "run_utc": "2026-12-15T01:04:54Z",
  "elapsed_s": 305.7,
- "new_count": 0,
- "new": [],
+ "new_count": 2,
+ "new": [
+  {
+   "company": "Qualcomm",
+   "title": "Mixed Signal Mask Layout Engineering Intern",
+   "location": "Tijuana, B.C., MX",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": true,
+   "url": "https://qualcomm.eightfold.ai/careers/job/446722688335",
+   "posted_utc": "2026-12-14T00:00Z",
+   "posted_hours_ago": 25.1,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-15T01:04Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Qualcomm",
+   "title": "FY27 Intern - Qualcomm SoC Engineering Internship",
+   "location": "Tijuana, B.C., MX",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": true,
+   "url": "https://qualcomm.eightfold.ai/careers/job/446722688529",
+   "posted_utc": "2026-12-14T00:00Z",
+   "posted_hours_ago": 25.1,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-15T01:04Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18075,
+   "items": 18076,
    "errors": 0
   },
   "zapply": {
@@ -16,7 +63,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 331,
+   "items": 330,
    "errors": 0
   },
   "applyguy": {
@@ -56,7 +103,7 @@
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16824,
+   "items": 16828,
    "errors": 16
   },
   "direct:apple": {
@@ -70,9 +117,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 13,
-   "items": 807,
-   "errors": 92
+   "ok": 19,
+   "items": 1006,
+   "errors": 94
   },
   "direct:google": {
    "ok": 1,
@@ -91,7 +138,7 @@
   },
   "direct:lever": {
    "ok": 139,
-   "items": 7097,
+   "items": 7098,
    "errors": 3
   },
   "direct:workable": {
@@ -100,9 +147,9 @@
    "errors": 5
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 475,
-   "errors": 0
+   "ok": 9,
+   "items": 418,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 61,
@@ -116,7 +163,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4385,
+   "items": 4382,
    "errors": 0
   },
   "direct:avature": {
@@ -140,9 +187,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 57,
-   "items": 1109,
-   "errors": 3
+   "ok": 59,
+   "items": 1134,
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +208,32 @@
   }
  },
  "blocked_families": [],
- "errors": 144,
+ "errors": 145,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 968,
+ "skipped_out_of_time": 960,
  "family_seconds": {
-  "workday": 1717,
-  "oracle": 143,
-  "successfactors": 91,
-  "icims": 76,
-  "greenhouse": 70,
-  "ashby": 69,
-  "lever": 60,
-  "jibe": 54,
-  "smartrecruiters": 29,
-  "bamboohr": 24,
-  "eightfold": 20,
-  "avature": 18,
-  "workable": 15,
-  "rippling": 10,
-  "tiktok": 5,
-  "google": 4,
-  "ibm": 2,
+  "workday": 1808,
+  "lever": 140,
+  "oracle": 135,
+  "eightfold": 68,
+  "greenhouse": 49,
+  "ashby": 47,
+  "successfactors": 45,
+  "icims": 33,
+  "jibe": 26,
+  "smartrecruiters": 23,
+  "bamboohr": 15,
+  "avature": 14,
+  "rippling": 13,
+  "workable": 7,
+  "tiktok": 6,
+  "google": 3,
   "deshaw": 2,
+  "talentbrew": 2,
+  "ibm": 2,
   "amazon": 1,
-  "talentbrew": 1,
-  "recruitee": 1,
-  "apple": 0
+  "apple": 1,
+  "recruitee": 1
  }
 }
