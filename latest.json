@@ -1,12 +1,63 @@
 {
- "run_utc": "2026-12-15T15:21:49Z",
- "elapsed_s": 303.9,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-15T15:32:05Z",
+ "elapsed_s": 303.5,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "RFA Engineering",
+   "title": "Software Engineer Intern",
+   "location": "Dubuque, IA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=1037753a-6f29-4796-93b0-ca64925643cc",
+   "posted_utc": "2026-12-15T15:06Z",
+   "posted_hours_ago": 0.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-15T15:32Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Whisker",
+   "title": "Machine Learning Engineer Intern",
+   "location": "Auburn Hills, MI",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4734206",
+   "posted_utc": "2026-12-15T15:14Z",
+   "posted_hours_ago": 0.3,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-15T15:32Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18119,
+   "items": 18126,
    "errors": 0
   },
   "zapply": {
@@ -16,12 +67,12 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 331,
+   "items": 330,
    "errors": 0
   },
   "applyguy": {
    "ok": 1,
-   "items": 361,
+   "items": 362,
    "errors": 0
   },
   "swejoblists": {
@@ -51,12 +102,12 @@
   },
   "direct:greenhouse": {
    "ok": 481,
-   "items": 38690,
+   "items": 38701,
    "errors": 38
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16788,
+   "items": 16786,
    "errors": 16
   },
   "direct:apple": {
@@ -70,9 +121,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 18,
-   "items": 908,
-   "errors": 85
+   "ok": 15,
+   "items": 820,
+   "errors": 87
   },
   "direct:google": {
    "ok": 1,
@@ -81,17 +132,17 @@
   },
   "direct:icims": {
    "ok": 167,
-   "items": 1102,
+   "items": 1105,
    "errors": 2
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1692,
+   "items": 1691,
    "errors": 0
   },
   "direct:lever": {
    "ok": 137,
-   "items": 6591,
+   "items": 6969,
    "errors": 5
   },
   "direct:workable": {
@@ -100,9 +151,9 @@
    "errors": 5
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 472,
-   "errors": 0
+   "ok": 9,
+   "items": 415,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 61,
@@ -116,7 +167,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4281,
+   "items": 4282,
    "errors": 0
   },
   "direct:avature": {
@@ -140,9 +191,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1133,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -151,7 +202,7 @@
   },
   "direct:bamboohr": {
    "ok": 47,
-   "items": 813,
+   "items": 812,
    "errors": 0
   },
   "direct:recruitee": {
@@ -161,32 +212,32 @@
   }
  },
  "blocked_families": [],
- "errors": 156,
+ "errors": 160,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 970,
+ "skipped_out_of_time": 971,
  "family_seconds": {
-  "workday": 1703,
-  "greenhouse": 367,
-  "lever": 317,
+  "workday": 1684,
+  "lever": 413,
+  "greenhouse": 380,
   "oracle": 130,
+  "successfactors": 69,
+  "eightfold": 58,
   "ashby": 55,
-  "successfactors": 46,
-  "icims": 42,
+  "icims": 43,
   "jibe": 39,
-  "eightfold": 38,
   "smartrecruiters": 25,
-  "avature": 22,
+  "avature": 19,
   "bamboohr": 18,
   "rippling": 13,
   "workable": 12,
-  "tiktok": 4,
+  "tiktok": 7,
   "google": 3,
-  "apple": 3,
+  "talentbrew": 3,
+  "deshaw": 2,
   "ibm": 2,
-  "deshaw": 1,
   "amazon": 1,
-  "talentbrew": 1,
+  "apple": 1,
   "recruitee": 1
  }
 }
