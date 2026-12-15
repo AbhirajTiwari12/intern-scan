@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-15T01:20:11Z",
+ "generated_utc": "2026-12-15T01:30:20Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-15T01:15:06Z",
-  "elapsed_s": 305.4,
+  "run_utc": "2026-12-15T01:25:15Z",
+  "elapsed_s": 304.7,
   "new_count": 0,
-  "errors": 134,
+  "errors": 145,
   "blocked_families": [],
-  "skipped_out_of_time": 984,
-  "direct_boards_ok": 1750,
-  "direct_boards_errors": 134,
+  "skipped_out_of_time": 975,
+  "direct_boards_ok": 1748,
+  "direct_boards_errors": 145,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -113,7 +113,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3499,
+   "postings": 3498,
    "err": ""
   },
   {
@@ -141,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2627,
+   "postings": 2628,
    "err": ""
   },
   {
@@ -155,7 +155,7 @@
    "company": "Cerebras",
    "ats": "ashby",
    "ok": true,
-   "postings": 114,
+   "postings": 113,
    "err": ""
   },
   {
@@ -694,7 +694,7 @@
    "company": "Qualcomm",
    "ats": "eightfold",
    "ok": true,
-   "postings": 64,
+   "postings": 65,
    "err": ""
   },
   {
