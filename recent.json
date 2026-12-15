@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-15T19:22:14Z",
+ "generated_utc": "2026-12-15T19:32:34Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-15T19:17:10Z",
-  "elapsed_s": 304.1,
+  "run_utc": "2026-12-15T19:27:31Z",
+  "elapsed_s": 303.5,
   "new_count": 1,
-  "errors": 161,
+  "errors": 225,
   "blocked_families": [],
-  "skipped_out_of_time": 972,
-  "direct_boards_ok": 1735,
-  "direct_boards_errors": 161,
+  "skipped_out_of_time": 959,
+  "direct_boards_ok": 1684,
+  "direct_boards_errors": 225,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -20,6 +20,7 @@
    "GM",
    "Google DeepMind",
    "Groq",
+   "Hugging Face",
    "NVIDIA",
    "xAI"
   ]
@@ -78,7 +79,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 786,
+   "postings": 787,
    "err": ""
   },
   {
@@ -113,14 +114,14 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3514,
+   "postings": 3518,
    "err": ""
   },
   {
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 737,
+   "postings": 736,
    "err": ""
   },
   {
@@ -141,7 +142,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2605,
+   "postings": 2604,
    "err": ""
   },
   {
@@ -162,7 +163,7 @@
    "company": "Cognition",
    "ats": "ashby",
    "ok": true,
-   "postings": 156,
+   "postings": 155,
    "err": ""
   },
   {
@@ -448,9 +449,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": true,
+   "ok": false,
    "postings": 2,
-   "err": ""
+   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Intrinsic",
@@ -739,8 +740,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 297,
+ "count": 298,
  "items": [
+  {
+   "company": "onsemi",
+   "title": "Summer 2027 Mask Design Automation Intern",
+   "location": "Allen, TX, United States",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2507474",
+   "posted_utc": "2026-12-15T12:00Z",
+   "posted_hours_ago": 7.5,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-15T19:27Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-15T19:32Z",
+   "due_hour_utc": "2026-12-15T20:00Z",
+   "due_half_hour_utc": "2026-12-15T20:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-15T20:00Z"
+  },
   {
    "company": "TikTok",
    "title": "Creator Network Management Project Intern (TikTok LIVE-AMS) - 2027 Start",
