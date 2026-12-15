@@ -1,55 +1,8 @@
 {
- "run_utc": "2026-12-15T00:14:01Z",
- "elapsed_s": 304.7,
- "new_count": 2,
- "new": [
-  {
-   "company": "IBM",
-   "title": "IBV Summer Internship \u2013 Thought Leadership and Social Communications \u2013 2027",
-   "location": "Chicago, US",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=147378",
-   "posted_utc": "2026-12-14T12:00Z",
-   "posted_hours_ago": 12.2,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-15T00:14Z",
-   "terms": [],
-   "source": [
-    "direct:ibm"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "STARKEY DE M\u00c9XICO S.A. DE C.V.",
-   "title": "Software Engineer Intern",
-   "location": "Eden Prairie, MN",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/20u?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-15T00:14Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-15T00:24:11Z",
+ "elapsed_s": 304.2,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -98,7 +51,7 @@
   },
   "direct:greenhouse": {
    "ok": 482,
-   "items": 38747,
+   "items": 38743,
    "errors": 37
   },
   "direct:ashby": {
@@ -117,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 16,
-   "items": 1031,
-   "errors": 84
+   "ok": 20,
+   "items": 1095,
+   "errors": 77
   },
   "direct:google": {
    "ok": 1,
@@ -132,13 +85,13 @@
    "errors": 2
   },
   "direct:jibe": {
-   "ok": 81,
-   "items": 1695,
-   "errors": 0
+   "ok": 74,
+   "items": 1577,
+   "errors": 7
   },
   "direct:lever": {
    "ok": 138,
-   "items": 7021,
+   "items": 7054,
    "errors": 4
   },
   "direct:workable": {
@@ -147,9 +100,9 @@
    "errors": 5
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 475,
-   "errors": 0
+   "ok": 9,
+   "items": 410,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 61,
@@ -188,7 +141,7 @@
   },
   "direct:successfactors": {
    "ok": 58,
-   "items": 1135,
+   "items": 1110,
    "errors": 2
   },
   "direct:ibm": {
@@ -198,7 +151,7 @@
   },
   "direct:bamboohr": {
    "ok": 47,
-   "items": 810,
+   "items": 811,
    "errors": 0
   },
   "direct:recruitee": {
@@ -208,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 154,
+ "errors": 155,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 973,
+ "skipped_out_of_time": 976,
  "family_seconds": {
-  "workday": 1773,
-  "greenhouse": 366,
-  "lever": 151,
-  "oracle": 148,
-  "icims": 79,
-  "ashby": 76,
-  "successfactors": 66,
-  "jibe": 46,
-  "smartrecruiters": 29,
-  "eightfold": 26,
-  "bamboohr": 26,
-  "avature": 18,
-  "workable": 15,
+  "workday": 1784,
+  "greenhouse": 348,
+  "lever": 310,
+  "oracle": 137,
+  "successfactors": 67,
+  "ashby": 42,
+  "eightfold": 39,
+  "icims": 34,
+  "jibe": 25,
+  "smartrecruiters": 22,
+  "bamboohr": 14,
+  "avature": 14,
   "rippling": 13,
+  "workable": 8,
   "tiktok": 5,
   "google": 3,
   "ibm": 2,
   "deshaw": 2,
-  "amazon": 2,
-  "recruitee": 1,
   "talentbrew": 1,
+  "recruitee": 1,
+  "amazon": 1,
   "apple": 1
  }
 }
