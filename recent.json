@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-15T18:41:20Z",
+ "generated_utc": "2026-12-15T18:51:31Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-15T18:36:16Z",
-  "elapsed_s": 304.2,
+  "run_utc": "2026-12-15T18:46:28Z",
+  "elapsed_s": 303.4,
   "new_count": 2,
-  "errors": 169,
+  "errors": 137,
   "blocked_families": [],
-  "skipped_out_of_time": 959,
-  "direct_boards_ok": 1740,
-  "direct_boards_errors": 169,
+  "skipped_out_of_time": 978,
+  "direct_boards_ok": 1753,
+  "direct_boards_errors": 137,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -113,7 +113,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3506,
+   "postings": 3505,
    "err": ""
   },
   {
@@ -141,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2600,
+   "postings": 2602,
    "err": ""
   },
   {
@@ -162,7 +162,7 @@
    "company": "Cognition",
    "ats": "ashby",
    "ok": true,
-   "postings": 155,
+   "postings": 156,
    "err": ""
   },
   {
@@ -197,7 +197,7 @@
    "company": "Figma",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 154,
+   "postings": 153,
    "err": ""
   },
   {
@@ -324,13 +324,13 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 159,
+   "postings": 158,
    "err": ""
   },
   {
@@ -386,7 +386,7 @@
    "company": "Discord",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 27,
+   "postings": 28,
    "err": ""
   },
   {
@@ -666,7 +666,7 @@
    "company": "Zipline",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 279,
+   "postings": 278,
    "err": ""
   },
   {
@@ -739,8 +739,69 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 289,
+ "count": 291,
  "items": [
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - AI GPU Optimization for Inference",
+   "location": "Redmond, WA, US",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557138831",
+   "posted_utc": "2026-12-15T17:55Z",
+   "posted_hours_ago": 0.9,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-15T18:46Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-15T18:51Z",
+   "due_hour_utc": "2026-12-15T19:00Z",
+   "due_half_hour_utc": "2026-12-15T19:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-15T19:00Z"
+  },
+  {
+   "company": "Genentech",
+   "title": "2027 Summer Intern - CSCoE - AI for Drug Discovery - Machine Learning Infrastructure",
+   "location": "South San Francisco",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-130847?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-15T18:46Z",
+   "terms": [],
+   "source": [
+    "zapply",
+    "zapply-ml"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-15T18:51Z",
+   "due_hour_utc": "2026-12-15T19:00Z",
+   "due_half_hour_utc": "2026-12-15T19:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-15T19:00Z"
+  },
   {
    "company": "ASML",
    "title": "Internship - Industrial Engineer / Supply Chain",
