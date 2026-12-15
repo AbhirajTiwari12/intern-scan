@@ -1,20 +1,22 @@
 {
- "generated_utc": "2026-12-15T23:37:26Z",
+ "generated_utc": "2026-12-15T23:47:40Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-15T23:32:22Z",
-  "elapsed_s": 303.2,
-  "new_count": 2,
-  "errors": 154,
+  "run_utc": "2026-12-15T23:42:36Z",
+  "elapsed_s": 304.5,
+  "new_count": 1,
+  "errors": 152,
   "blocked_families": [],
-  "skipped_out_of_time": 971,
-  "direct_boards_ok": 1743,
-  "direct_boards_errors": 154,
+  "skipped_out_of_time": 963,
+  "direct_boards_ok": 1753,
+  "direct_boards_errors": 152,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
+   "Apple",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -62,9 +64,9 @@
   {
    "company": "Apple",
    "ats": "apple",
-   "ok": true,
+   "ok": false,
    "postings": 24,
-   "err": ""
+   "err": "direct:apple {\"ats\": \"apple\", \"slug\": \"apple\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "D. E. Shaw",
@@ -77,7 +79,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 785,
+   "postings": 784,
    "err": ""
   },
   {
@@ -112,7 +114,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3524,
+   "postings": 3523,
    "err": ""
   },
   {
@@ -161,7 +163,7 @@
    "company": "Cognition",
    "ats": "ashby",
    "ok": true,
-   "postings": 154,
+   "postings": 159,
    "err": ""
   },
   {
@@ -342,9 +344,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 76,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -504,7 +506,7 @@
    "company": "Notion",
    "ats": "ashby",
    "ok": true,
-   "postings": 172,
+   "postings": 171,
    "err": ""
   },
   {
@@ -581,7 +583,7 @@
    "company": "Saronic",
    "ats": "ashby",
    "ok": true,
-   "postings": 318,
+   "postings": 317,
    "err": ""
   },
   {
@@ -738,8 +740,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 347,
+ "count": 348,
  "items": [
+  {
+   "company": "Northrop Grumman",
+   "title": "2027 Mechanical Engineer Intern \u2013 Woodland Hills CA",
+   "location": "United...",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10249483?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-15T23:42Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-15T23:47Z",
+   "due_hour_utc": "2026-12-16T00:00Z",
+   "due_half_hour_utc": "2026-12-16T00:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-16T00:00Z"
+  },
   {
    "company": "Marmon Holdings",
    "title": "Process Engineering Intern",
