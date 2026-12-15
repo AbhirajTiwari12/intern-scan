@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-15T01:50:40Z",
+ "generated_utc": "2026-12-15T02:00:53Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-15T01:45:36Z",
-  "elapsed_s": 303.6,
+  "run_utc": "2026-12-15T01:55:48Z",
+  "elapsed_s": 304.4,
   "new_count": 0,
-  "errors": 123,
+  "errors": 131,
   "blocked_families": [],
-  "skipped_out_of_time": 966,
-  "direct_boards_ok": 1779,
-  "direct_boards_errors": 123,
+  "skipped_out_of_time": 983,
+  "direct_boards_ok": 1754,
+  "direct_boards_errors": 131,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -21,7 +21,6 @@
    "Google DeepMind",
    "Groq",
    "NVIDIA",
-   "SpaceX",
    "xAI"
   ]
  },
@@ -113,9 +112,9 @@
   {
    "company": "SpaceX",
    "ats": "greenhouse",
-   "ok": false,
-   "postings": 3497,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"spacex\"}: TimeoutError The read operation timed out"
+   "ok": true,
+   "postings": 3496,
+   "err": ""
   },
   {
    "company": "Stripe",
@@ -163,7 +162,7 @@
    "company": "Cognition",
    "ats": "ashby",
    "ok": true,
-   "postings": 153,
+   "postings": 154,
    "err": ""
   },
   {
@@ -198,7 +197,7 @@
    "company": "Figma",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 152,
+   "postings": 151,
    "err": ""
   },
   {
@@ -296,7 +295,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 178,
+   "postings": 177,
    "err": ""
   },
   {
@@ -325,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -485,7 +484,7 @@
    "company": "Mistral",
    "ats": "ashby",
    "ok": true,
-   "postings": 294,
+   "postings": 295,
    "err": ""
   },
   {
