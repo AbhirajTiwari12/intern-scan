@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-15T07:57:31Z",
+ "generated_utc": "2026-12-15T08:07:41Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-15T07:52:26Z",
-  "elapsed_s": 305.4,
+  "run_utc": "2026-12-15T08:02:37Z",
+  "elapsed_s": 304.6,
   "new_count": 0,
-  "errors": 167,
+  "errors": 134,
   "blocked_families": [],
-  "skipped_out_of_time": 957,
-  "direct_boards_ok": 1744,
-  "direct_boards_errors": 167,
+  "skipped_out_of_time": 971,
+  "direct_boards_ok": 1763,
+  "direct_boards_errors": 134,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -739,7 +739,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 240,
+ "count": 239,
  "items": [
   {
    "company": "Snap",
@@ -8018,39 +8018,9 @@
    "due_half_hour_utc": "2026-12-12T08:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-12T09:00Z"
-  },
-  {
-   "company": "Walmart",
-   "title": "Summer 2027 Corporate Intern: APD Automation Engineer - Masters",
-   "location": "Bentonville, AR",
-   "tier": "G4",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Bentonville-AR/Summer-2027-Corporate-Intern--APD-Automation-Engineer---Masters_R-2728213",
-   "posted_utc": "2026-12-12T01:52Z",
-   "posted_hours_ago": 6.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-12T07:52Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-12T07:58Z",
-   "due_hour_utc": "2026-12-12T08:00Z",
-   "due_half_hour_utc": "2026-12-12T08:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-12T08:00Z"
   }
  ],
- "backfill_count": 26,
+ "backfill_count": 25,
  "backfill": [
   {
    "company": "TP-ICAP",
@@ -8839,36 +8809,6 @@
    "due_half_hour_utc": "2026-12-12T11:00Z",
    "fast": false,
    "send_slot_utc": "2026-12-12T11:00Z"
-  },
-  {
-   "company": "Walmart",
-   "title": "(USA) Summer 2027 Corporate Intern:  Fulfillment and Automation Intern",
-   "location": "(USA) Together Building AR Bentonville Home Office",
-   "tier": "G4",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/XMLNAME--USA--Summer-2027-Corporate-Intern---Fulfillment-and-Automation-Intern_R-2725223",
-   "posted_utc": "2026-12-09T07:52Z",
-   "posted_hours_ago": 72.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-12T07:52Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-12T07:58Z",
-   "due_hour_utc": "2026-12-12T08:00Z",
-   "due_half_hour_utc": "2026-12-12T08:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-12T08:00Z"
   }
  ]
 }
