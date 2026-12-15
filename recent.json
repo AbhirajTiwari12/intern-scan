@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-15T16:59:07Z",
+ "generated_utc": "2026-12-15T17:09:19Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-15T16:54:01Z",
-  "elapsed_s": 305.6,
-  "new_count": 0,
-  "errors": 171,
+  "run_utc": "2026-12-15T17:04:15Z",
+  "elapsed_s": 304.1,
+  "new_count": 3,
+  "errors": 161,
   "blocked_families": [],
-  "skipped_out_of_time": 960,
-  "direct_boards_ok": 1737,
-  "direct_boards_errors": 171,
+  "skipped_out_of_time": 965,
+  "direct_boards_ok": 1742,
+  "direct_boards_errors": 161,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -29,7 +29,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 716,
+   "postings": 717,
    "err": ""
   },
   {
@@ -57,7 +57,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 906,
+   "postings": 905,
    "err": ""
   },
   {
@@ -78,7 +78,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 792,
+   "postings": 793,
    "err": ""
   },
   {
@@ -141,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2616,
+   "postings": 2618,
    "err": ""
   },
   {
@@ -267,7 +267,7 @@
    "company": "Tenstorrent",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 138,
+   "postings": 137,
    "err": ""
   },
   {
@@ -295,7 +295,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 176,
+   "postings": 175,
    "err": ""
   },
   {
@@ -337,7 +337,7 @@
    "company": "Aurora",
    "ats": "ashby",
    "ok": true,
-   "postings": 80,
+   "postings": 79,
    "err": ""
   },
   {
@@ -372,7 +372,7 @@
    "company": "Commonwealth Fusion",
    "ats": "lever",
    "ok": true,
-   "postings": 139,
+   "postings": 140,
    "err": ""
   },
   {
@@ -575,7 +575,7 @@
    "company": "Roblox",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 250,
+   "postings": 251,
    "err": ""
   },
   {
@@ -659,7 +659,7 @@
    "company": "Virtu",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 38,
+   "postings": 39,
    "err": ""
   },
   {
@@ -694,7 +694,7 @@
    "company": "Qualcomm",
    "ats": "eightfold",
    "ok": true,
-   "postings": 66,
+   "postings": 65,
    "err": ""
   },
   {
@@ -739,8 +739,99 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 265,
+ "count": 268,
  "items": [
+  {
+   "company": "Daimler Truck",
+   "title": "Supply Chain Artificial Intelligence & Digital Transformation Intern",
+   "location": "Portland, OR US",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-dtna-dtna-external-DT-21054?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-15T17:04Z",
+   "terms": [],
+   "source": [
+    "zapply",
+    "zapply-ml"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-15T17:09Z",
+   "due_hour_utc": "2026-12-15T18:00Z",
+   "due_half_hour_utc": "2026-12-15T17:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-15T18:00Z"
+  },
+  {
+   "company": "NREL",
+   "title": "Graduate Intern (One Year) Grid Planning Modeling",
+   "location": "Golden, CO",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-nrel-nlr-R14706?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-15T17:04Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-15T17:09Z",
+   "due_hour_utc": "2026-12-15T18:00Z",
+   "due_half_hour_utc": "2026-12-15T17:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-15T18:00Z"
+  },
+  {
+   "company": "Aerospace",
+   "title": "2027 Sensor Modeling and Simulation Engineer Grad Intern",
+   "location": "Chantilly, VA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-aero-external-R017482?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-15T17:04Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": true,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-15T17:09Z",
+   "due_hour_utc": "2026-12-15T18:00Z",
+   "due_half_hour_utc": "2026-12-15T17:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-15T18:00Z"
+  },
   {
    "company": "CrowdStrike",
    "title": "Rev Ops Launch Intern (Summer 2027)",
