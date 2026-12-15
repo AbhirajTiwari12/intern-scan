@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-14T23:58:43Z",
+ "generated_utc": "2026-12-15T00:08:52Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-14T23:53:38Z",
-  "elapsed_s": 305.4,
-  "new_count": 0,
-  "errors": 151,
+  "run_utc": "2026-12-15T00:03:48Z",
+  "elapsed_s": 303.9,
+  "new_count": 13,
+  "errors": 147,
   "blocked_families": [],
-  "skipped_out_of_time": 955,
-  "direct_boards_ok": 1762,
-  "direct_boards_errors": 151,
+  "skipped_out_of_time": 961,
+  "direct_boards_ok": 1760,
+  "direct_boards_errors": 147,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -106,14 +106,14 @@
    "company": "Physical Intelligence",
    "ats": "ashby",
    "ok": true,
-   "postings": 42,
+   "postings": 41,
    "err": ""
   },
   {
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3496,
+   "postings": 3497,
    "err": ""
   },
   {
@@ -141,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2629,
+   "postings": 2626,
    "err": ""
   },
   {
@@ -337,7 +337,7 @@
    "company": "Aurora",
    "ats": "ashby",
    "ok": true,
-   "postings": 81,
+   "postings": 80,
    "err": ""
   },
   {
@@ -739,8 +739,232 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 201,
+ "count": 208,
  "items": [
+  {
+   "company": "Synopsys",
+   "title": "AI Engineer Intern",
+   "location": "Sunnyvale, CA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://synopsys.avature.net/careers/JobDetail/20050",
+   "posted_utc": "2026-12-14T23:49Z",
+   "posted_hours_ago": 0.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-15T00:03Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-15T00:08Z",
+   "due_hour_utc": "2026-12-15T01:00Z",
+   "due_half_hour_utc": "2026-12-15T00:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-15T00:30Z"
+  },
+  {
+   "company": "Guardify",
+   "title": "Software Engineer Intern",
+   "location": "Omaha, NE",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://guardify.recruitee.com/o/software-engineering-intern-1",
+   "posted_utc": "2026-12-14T17:39Z",
+   "posted_hours_ago": 6.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-15T00:03Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-15T00:08Z",
+   "due_hour_utc": "2026-12-15T01:00Z",
+   "due_half_hour_utc": "2026-12-15T00:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-15T01:00Z"
+  },
+  {
+   "company": "DMC Engineering",
+   "title": "Test Systems Engineer Intern",
+   "location": "Seattle, WA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5510719008",
+   "posted_utc": "2026-12-14T23:03Z",
+   "posted_hours_ago": 1.0,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-15T00:03Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-15T00:08Z",
+   "due_hour_utc": "2026-12-15T01:00Z",
+   "due_half_hour_utc": "2026-12-15T00:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-15T01:00Z"
+  },
+  {
+   "company": "Atlas Copco Group",
+   "title": "Data Analytics Intern",
+   "location": "Rock Hill, SC",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://www.jobs.atlascopcogroup.com/job/Rock-Hill,-SC-Data-Analytics-Intern-Rock-Hill,-SC-Sout/1466037633/?ats=successfactors",
+   "posted_utc": "2026-12-14T23:30Z",
+   "posted_hours_ago": 0.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-15T00:03Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-15T00:08Z",
+   "due_hour_utc": "2026-12-15T01:00Z",
+   "due_half_hour_utc": "2026-12-15T00:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-15T01:00Z"
+  },
+  {
+   "company": "Zurich Insurance",
+   "title": "Senior AI Project Intern",
+   "location": "Chicago, IL; Schaumburg, IL",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://www.careers.zurich.com/job/Virtual-Zurich-Resilience-Solutions-Senior-AI-Project-Intern-IL/1380092957/?ats=successfactors",
+   "posted_utc": "2026-12-14T23:32Z",
+   "posted_hours_ago": 0.5,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-15T00:03Z",
+   "terms": [
+    "Winter 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-15T00:08Z",
+   "due_hour_utc": "2026-12-15T01:00Z",
+   "due_half_hour_utc": "2026-12-15T00:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-15T01:00Z"
+  },
+  {
+   "company": "Crocs",
+   "title": "Applied AI Intern",
+   "location": "Broomfield, CO",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://careers-crocsinc.jobs.hr.cloud.sap/job/Broomfield-Applied-AI-Intern-CO-80021/1458018500/?ats=successfactors",
+   "posted_utc": "2026-12-14T23:53Z",
+   "posted_hours_ago": 0.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-15T00:03Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-15T00:08Z",
+   "due_hour_utc": "2026-12-15T01:00Z",
+   "due_half_hour_utc": "2026-12-15T00:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-15T01:00Z"
+  },
+  {
+   "company": "Bombardier",
+   "title": "Software Engineer Intern",
+   "location": "Wichita, KS",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.bombardier.com/job/Wichita-Software-Engineering-Intern-(Year-round)-KS-67209/1459029933/?ats=successfactors",
+   "posted_utc": "2026-12-14T23:54Z",
+   "posted_hours_ago": 0.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-15T00:03Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-15T00:08Z",
+   "due_hour_utc": "2026-12-15T01:00Z",
+   "due_half_hour_utc": "2026-12-15T00:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-15T01:00Z"
+  },
   {
    "company": "Anduril",
    "title": "2027 Operational Support Specialist Intern",
@@ -6850,8 +7074,200 @@
    "send_slot_utc": "2026-12-12T01:00Z"
   }
  ],
- "backfill_count": 20,
+ "backfill_count": 26,
  "backfill": [
+  {
+   "company": "York Space Systems",
+   "title": "Flight Software Engineer Intern",
+   "location": "Greenwood Village, CO",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.dayforcehcm.com/en-US/yss/CANDIDATEPORTAL/jobs/3805",
+   "posted_utc": "2026-09-02T06:00Z",
+   "posted_hours_ago": 2490.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-15T00:03Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-15T00:08Z",
+   "due_hour_utc": "2026-12-15T01:00Z",
+   "due_half_hour_utc": "2026-12-15T00:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-15T01:00Z"
+  },
+  {
+   "company": "HiArc",
+   "title": "Electrical Engineer Intern",
+   "location": "Merrimack, NH",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.dayforcehcm.com/en-US/twentysixd/KMCAREERSITE/jobs/8496",
+   "posted_utc": "2026-09-15T04:00Z",
+   "posted_hours_ago": 2180.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-15T00:03Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-15T00:08Z",
+   "due_hour_utc": "2026-12-15T01:00Z",
+   "due_half_hour_utc": "2026-12-15T00:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-15T01:00Z"
+  },
+  {
+   "company": "York Space Systems",
+   "title": "Space Vehicle Electrical Engineer Intern",
+   "location": "Greenwood Village, CO",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.dayforcehcm.com/en-US/yss/CANDIDATEPORTAL/jobs/4730",
+   "posted_utc": "2026-11-06T07:00Z",
+   "posted_hours_ago": 929.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-15T00:03Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-15T00:08Z",
+   "due_hour_utc": "2026-12-15T01:00Z",
+   "due_half_hour_utc": "2026-12-15T00:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-15T01:00Z"
+  },
+  {
+   "company": "HiArc",
+   "title": "Software Engineering Intern",
+   "location": "Merrimack, NH",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.dayforcehcm.com/en-US/twentysixd/KMCAREERSITE/jobs/10123",
+   "posted_utc": "2026-11-11T05:00Z",
+   "posted_hours_ago": 811.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-15T00:03Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-15T00:08Z",
+   "due_hour_utc": "2026-12-15T01:00Z",
+   "due_half_hour_utc": "2026-12-15T00:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-15T01:00Z"
+  },
+  {
+   "company": "York Space Systems",
+   "title": "Ground Software Engineer Intern",
+   "location": "Greenwood Village, CO",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.dayforcehcm.com/en-US/yss/CANDIDATEPORTAL/jobs/4902",
+   "posted_utc": "2026-11-24T07:00Z",
+   "posted_hours_ago": 497.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-15T00:03Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-15T00:08Z",
+   "due_hour_utc": "2026-12-15T01:00Z",
+   "due_half_hour_utc": "2026-12-15T00:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-15T01:00Z"
+  },
+  {
+   "company": "CNX Resources",
+   "title": "AI Intern",
+   "location": "Canonsburg, PA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.dayforcehcm.com/en-US/cnx/cnxcandidateportal/jobs/1630",
+   "posted_utc": "2026-12-07T05:00Z",
+   "posted_hours_ago": 187.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-15T00:03Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-15T00:08Z",
+   "due_hour_utc": "2026-12-15T01:00Z",
+   "due_half_hour_utc": "2026-12-15T00:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-15T01:00Z"
+  },
   {
    "company": "Aspida",
    "title": "IT Intern",
