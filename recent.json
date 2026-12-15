@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-15T20:23:41Z",
+ "generated_utc": "2026-12-15T20:33:49Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-15T20:18:37Z",
-  "elapsed_s": 304.8,
+  "run_utc": "2026-12-15T20:28:45Z",
+  "elapsed_s": 303.2,
   "new_count": 1,
-  "errors": 122,
+  "errors": 167,
   "blocked_families": [],
-  "skipped_out_of_time": 980,
-  "direct_boards_ok": 1766,
-  "direct_boards_errors": 122,
+  "skipped_out_of_time": 973,
+  "direct_boards_ok": 1728,
+  "direct_boards_errors": 167,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -78,7 +78,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 785,
+   "postings": 784,
    "err": ""
   },
   {
@@ -603,7 +603,7 @@
    "company": "Skydio",
    "ats": "ashby",
    "ok": true,
-   "postings": 193,
+   "postings": 192,
    "err": ""
   },
   {
@@ -739,8 +739,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 314,
+ "count": 315,
  "items": [
+  {
+   "company": "Samsung",
+   "title": "2027 Summer Intern, Open Innovation, Visual Display Partnerships",
+   "location": "665 Clyde Avenue, Mountain View,  CA, USA",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8981435002",
+   "posted_utc": "2026-12-15T20:22Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-15T20:28Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-15T20:33Z",
+   "due_hour_utc": "2026-12-15T21:00Z",
+   "due_half_hour_utc": "2026-12-15T21:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-15T21:00Z"
+  },
   {
    "company": "General Dynamics",
    "title": "Cybersecurity Engineering Intern",
