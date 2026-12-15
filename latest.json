@@ -1,25 +1,48 @@
 {
- "run_utc": "2026-12-15T11:36:58Z",
- "elapsed_s": 304.1,
- "new_count": 1,
+ "run_utc": "2026-12-15T11:47:11Z",
+ "elapsed_s": 303.0,
+ "new_count": 2,
  "new": [
   {
-   "company": "Amazon",
-   "title": "2027 Software Dev Engineer Intern - Amman, Jordan \ud83c\udd95",
-   "location": "Amman, JOR",
-   "tier": "B",
+   "company": "Rockwell Automation",
+   "title": "Student Employee: Manufacturing Engineering",
+   "location": "East Setauket, New York, United States",
+   "tier": "C",
    "group": "1",
-   "crucial": true,
+   "crucial": false,
    "group_label": "Group 1 (B to C tier)",
    "pursuing": false,
-   "url": "https://www.amazon.jobs/en/jobs/10629217/2027-software-dev-engineer-intern-amman-jordan",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-15T11:36Z",
+   "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/East-Setauket-New-York-United-States/Student-Employee--Manufacturing-Engineering_R26-9447",
+   "posted_utc": "2026-12-14T05:47Z",
+   "posted_hours_ago": 30.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-15T11:47Z",
    "terms": [],
    "source": [
-    "bigtech-apis"
+    "direct:workday"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "IBM",
+   "title": "Hardware Engineer Intern",
+   "location": "Multiple Cities",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=148911",
+   "posted_utc": "2026-12-15T12:00Z",
+   "posted_hours_ago": -0.2,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-15T11:47Z",
+   "terms": [],
+   "source": [
+    "direct:ibm"
    ],
    "eligibility": "unknown",
    "eligibility_note": "",
@@ -74,19 +97,19 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 500,
-   "items": 40093,
-   "errors": 19
+   "ok": 481,
+   "items": 38726,
+   "errors": 38
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16802,
+   "items": 16800,
    "errors": 16
   },
   "direct:apple": {
-   "ok": 0,
-   "items": 0,
-   "errors": 1
+   "ok": 1,
+   "items": 24,
+   "errors": 0
   },
   "direct:deshaw": {
    "ok": 1,
@@ -94,9 +117,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 21,
-   "items": 1190,
-   "errors": 80
+   "ok": 25,
+   "items": 1430,
+   "errors": 78
   },
   "direct:google": {
    "ok": 1,
@@ -114,9 +137,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 138,
-   "items": 6854,
-   "errors": 4
+   "ok": 139,
+   "items": 7100,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 79,
@@ -124,9 +147,9 @@
    "errors": 5
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 473,
-   "errors": 0
+   "ok": 9,
+   "items": 463,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 61,
@@ -140,7 +163,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4279,
+   "items": 4278,
    "errors": 0
   },
   "direct:avature": {
@@ -150,7 +173,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4341,
+   "items": 4342,
    "errors": 0
   },
   "direct:tiktok": {
@@ -185,32 +208,32 @@
   }
  },
  "blocked_families": [],
- "errors": 132,
+ "errors": 148,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 972,
+ "skipped_out_of_time": 970,
  "family_seconds": {
-  "workday": 1755,
-  "lever": 207,
-  "oracle": 153,
-  "icims": 74,
-  "greenhouse": 59,
-  "ashby": 55,
-  "successfactors": 50,
-  "jibe": 49,
-  "smartrecruiters": 28,
-  "bamboohr": 25,
-  "apple": 20,
-  "eightfold": 19,
-  "avature": 18,
-  "workable": 15,
-  "rippling": 12,
-  "tiktok": 5,
+  "workday": 1710,
+  "greenhouse": 356,
+  "oracle": 151,
+  "lever": 110,
+  "icims": 70,
+  "successfactors": 57,
+  "ashby": 56,
+  "jibe": 50,
+  "eightfold": 40,
+  "smartrecruiters": 27,
+  "bamboohr": 24,
+  "avature": 19,
+  "workable": 14,
+  "rippling": 11,
+  "tiktok": 6,
+  "ibm": 3,
+  "amazon": 3,
   "google": 3,
-  "amazon": 2,
-  "ibm": 2,
   "deshaw": 2,
   "recruitee": 1,
-  "talentbrew": 1
+  "talentbrew": 1,
+  "apple": 1
  }
 }
