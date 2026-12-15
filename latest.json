@@ -1,78 +1,30 @@
 {
- "run_utc": "2026-12-15T18:46:28Z",
- "elapsed_s": 303.4,
- "new_count": 2,
+ "run_utc": "2026-12-15T18:56:49Z",
+ "elapsed_s": 303.6,
+ "new_count": 1,
  "new": [
   {
-   "company": "Microsoft",
-   "title": "Research Intern - AI GPU Optimization for Inference",
-   "location": "Redmond, WA, US",
-   "tier": "B",
+   "company": "Boeing",
+   "title": "Boeing ALVA Summer 2027 Engineering Internship Program (Paid)",
+   "location": "5 Locations",
+   "tier": "C",
    "group": "1",
-   "crucial": true,
+   "crucial": false,
    "group_label": "Group 1 (B to C tier)",
    "pursuing": false,
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557138831",
-   "posted_utc": "2026-12-15T17:55Z",
-   "posted_hours_ago": 0.9,
+   "url": "https://boeing.wd1.myworkdayjobs.com/INTERN/job/USA---Everett-WA/Boeing-ALVA-Summer-2027-Engineering-Internship-Program--Paid-_JR2026531081",
+   "posted_utc": "2026-12-15T12:56Z",
+   "posted_hours_ago": 6.0,
    "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-15T18:46Z",
+   "first_seen_utc": "2026-12-15T18:56Z",
    "terms": [],
    "source": [
-    "direct:eightfold"
+    "direct:workday"
    ],
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
    "dc_area": false
-  },
-  {
-   "company": "Genentech",
-   "title": "2027 Summer Intern - CSCoE - AI for Drug Discovery - Machine Learning Infrastructure",
-   "location": "South San Francisco",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-130847?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-15T18:46Z",
-   "terms": [],
-   "source": [
-    "zapply",
-    "zapply-ml"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "Castelion",
-   "title": "Intern, Flight Operations",
-   "location": "Torrance, CA",
-   "tier": "B",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://job-boards.greenhouse.io/castelioncorporation/jobs/4554739009",
-   "posted_utc": "2026-12-15T18:39Z",
-   "posted_hours_ago": 0.1,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-15T18:46Z",
-   "terms": [],
-   "source": [
-    "direct:greenhouse"
-   ],
-   "eligibility": "citizen_or_clearance",
-   "eligibility_note": "e may be contingent upon your ability to obtain and maintain the required U.S. Government security clearance or other government authorization, and to satisfy any citizenship or other eligibility re",
-   "citizen_heavy_company": true,
-   "dc_area": false,
-   "skip_reason": "posting requires U.S. citizenship or a clearance"
   }
  ],
  "sources": {
@@ -122,9 +74,9 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 487,
-   "items": 39569,
-   "errors": 32
+   "ok": 500,
+   "items": 40018,
+   "errors": 19
   },
   "direct:ashby": {
    "ok": 388,
@@ -142,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 22,
-   "items": 1237,
-   "errors": 73
+   "ok": 19,
+   "items": 980,
+   "errors": 101
   },
   "direct:google": {
    "ok": 1,
@@ -158,7 +110,7 @@
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1686,
+   "items": 1685,
    "errors": 0
   },
   "direct:lever": {
@@ -223,7 +175,7 @@
   },
   "direct:bamboohr": {
    "ok": 47,
-   "items": 811,
+   "items": 813,
    "errors": 0
   },
   "direct:recruitee": {
@@ -233,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 137,
+ "errors": 152,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 978,
+ "skipped_out_of_time": 953,
  "family_seconds": {
-  "workday": 1737,
-  "greenhouse": 376,
-  "jibe": 166,
-  "lever": 131,
-  "oracle": 130,
-  "successfactors": 59,
-  "ashby": 50,
-  "icims": 45,
-  "eightfold": 25,
-  "smartrecruiters": 23,
-  "bamboohr": 19,
-  "avature": 15,
-  "rippling": 14,
-  "workable": 12,
-  "tiktok": 8,
+  "workday": 1784,
+  "jibe": 237,
+  "oracle": 142,
+  "successfactors": 75,
+  "icims": 62,
+  "lever": 62,
+  "ashby": 54,
+  "greenhouse": 46,
+  "smartrecruiters": 28,
+  "bamboohr": 22,
+  "avature": 20,
+  "workable": 16,
+  "eightfold": 14,
+  "rippling": 9,
+  "tiktok": 5,
   "google": 3,
+  "talentbrew": 3,
   "ibm": 2,
+  "deshaw": 1,
   "recruitee": 1,
   "amazon": 1,
-  "talentbrew": 1,
-  "deshaw": 1,
-  "apple": 1
+  "apple": 0
  }
 }
