@@ -1,9 +1,39 @@
 {
- "generated_utc": "2026-12-15T18:10:46Z",
+ "generated_utc": "2026-12-15T18:20:57Z",
  "window_hours": 72,
  "rule": "Alert every row whose published_utc is after the last alert you sent (or, with no memory, in the 60 minutes before this run). published_utc is set once per posting, so a row never changes or comes back.",
  "count": 50,
  "items": [
+  {
+   "company": "Lockheed Martin",
+   "title": "Flight Test Engineering Intern",
+   "location": "MD,US",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477358272",
+   "posted_utc": "2026-12-15T18:02Z",
+   "posted_hours_ago": 0.2,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-15T18:15Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-15T18:20Z",
+   "due_hour_utc": "2026-12-15T19:00Z",
+   "due_half_hour_utc": "2026-12-15T18:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-15T18:30Z"
+  },
   {
    "company": "Intel",
    "title": "Facilities Services Undergraduate Intern",
@@ -1476,36 +1506,6 @@
    "due_half_hour_utc": "2026-12-12T20:00Z",
    "fast": true,
    "send_slot_utc": "2026-12-12T20:00Z"
-  },
-  {
-   "company": "GM",
-   "title": "2027 Summer Intern - Warehouse Operations Intern",
-   "location": "3 Locations",
-   "tier": "C+",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": true,
-   "url": "https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202619684?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-12T18:14Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-12T18:19Z",
-   "due_hour_utc": "2026-12-12T19:00Z",
-   "due_half_hour_utc": "2026-12-12T18:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-12T18:30Z"
   }
  ]
 }
