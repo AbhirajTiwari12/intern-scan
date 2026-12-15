@@ -1,12 +1,38 @@
 {
- "run_utc": "2026-12-15T10:35:46Z",
- "elapsed_s": 303.5,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-15T10:45:58Z",
+ "elapsed_s": 303.1,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Canyon AeroConnect",
+   "title": "Electronics Service Technician Intern - Electronics",
+   "location": "Prescott, AZ",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://canyonaeroconnect.bamboohr.com/careers/175/",
+   "posted_utc": "2026-11-17T10:45Z",
+   "posted_hours_ago": 672.0,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-15T10:45Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18116,
+   "items": 18117,
    "errors": 0
   },
   "zapply": {
@@ -21,7 +47,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 358,
+   "items": 361,
    "errors": 0
   },
   "swejoblists": {
@@ -50,9 +76,9 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 500,
-   "items": 40091,
-   "errors": 19
+   "ok": 482,
+   "items": 38722,
+   "errors": 37
   },
   "direct:ashby": {
    "ok": 388,
@@ -70,9 +96,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 19,
-   "items": 938,
-   "errors": 89
+   "ok": 14,
+   "items": 787,
+   "errors": 97
   },
   "direct:google": {
    "ok": 1,
@@ -101,7 +127,7 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 474,
+   "items": 473,
    "errors": 0
   },
   "direct:rippling": {
@@ -161,32 +187,32 @@
   }
  },
  "blocked_families": [],
- "errors": 140,
+ "errors": 166,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 965,
+ "skipped_out_of_time": 962,
  "family_seconds": {
-  "workday": 1739,
-  "lever": 325,
-  "oracle": 127,
-  "greenhouse": 70,
-  "successfactors": 59,
-  "ashby": 50,
+  "workday": 1681,
+  "lever": 384,
+  "greenhouse": 356,
+  "oracle": 126,
+  "successfactors": 58,
+  "ashby": 43,
   "icims": 41,
   "jibe": 37,
-  "eightfold": 37,
-  "smartrecruiters": 24,
-  "bamboohr": 18,
-  "avature": 16,
-  "rippling": 12,
+  "smartrecruiters": 23,
+  "avature": 21,
+  "eightfold": 20,
+  "bamboohr": 19,
+  "rippling": 13,
   "workable": 10,
-  "tiktok": 5,
-  "google": 3,
+  "tiktok": 7,
+  "google": 2,
   "ibm": 2,
+  "amazon": 2,
+  "recruitee": 2,
   "deshaw": 1,
-  "recruitee": 1,
-  "amazon": 1,
-  "talentbrew": 1,
-  "apple": 1
+  "apple": 1,
+  "talentbrew": 0
  }
 }
