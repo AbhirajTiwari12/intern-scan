@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-15T14:10:14Z",
- "elapsed_s": 304.2,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-15T14:20:28Z",
+ "elapsed_s": 302.9,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "ASML",
+   "title": "Internship - Sequence Engineer",
+   "location": "Wilton, CT, USA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": true,
+   "url": "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00360399?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-15T14:20Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -21,7 +45,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 361,
+   "items": 358,
    "errors": 0
   },
   "swejoblists": {
@@ -51,12 +75,12 @@
   },
   "direct:greenhouse": {
    "ok": 481,
-   "items": 38708,
+   "items": 38706,
    "errors": 38
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16802,
+   "items": 16796,
    "errors": 16
   },
   "direct:apple": {
@@ -70,13 +94,13 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 14,
-   "items": 743,
-   "errors": 93
+   "ok": 26,
+   "items": 1511,
+   "errors": 77
   },
   "direct:google": {
    "ok": 1,
-   "items": 66,
+   "items": 65,
    "errors": 0
   },
   "direct:icims": {
@@ -86,13 +110,13 @@
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1689,
+   "items": 1690,
    "errors": 0
   },
   "direct:lever": {
-   "ok": 138,
-   "items": 7041,
-   "errors": 4
+   "ok": 137,
+   "items": 6607,
+   "errors": 5
   },
   "direct:workable": {
    "ok": 79,
@@ -100,13 +124,13 @@
    "errors": 5
   },
   "direct:eightfold": {
-   "ok": 9,
-   "items": 415,
-   "errors": 1
+   "ok": 10,
+   "items": 472,
+   "errors": 0
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 2072,
+   "items": 2070,
    "errors": 4
   },
   "direct:amazon": {
@@ -151,7 +175,7 @@
   },
   "direct:bamboohr": {
    "ok": 47,
-   "items": 811,
+   "items": 812,
    "errors": 0
   },
   "direct:recruitee": {
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 164,
+ "errors": 148,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 966,
+ "skipped_out_of_time": 970,
  "family_seconds": {
-  "workday": 1726,
-  "greenhouse": 358,
-  "lever": 235,
-  "oracle": 147,
-  "eightfold": 97,
-  "icims": 70,
-  "successfactors": 60,
-  "jibe": 54,
-  "ashby": 41,
-  "smartrecruiters": 27,
+  "workday": 1788,
+  "greenhouse": 357,
+  "lever": 193,
+  "oracle": 164,
+  "icims": 74,
+  "successfactors": 52,
+  "jibe": 51,
+  "ashby": 45,
+  "eightfold": 34,
+  "smartrecruiters": 28,
   "bamboohr": 24,
-  "avature": 20,
-  "workable": 16,
-  "rippling": 9,
+  "avature": 19,
+  "workable": 14,
+  "rippling": 12,
   "tiktok": 5,
-  "google": 3,
-  "ibm": 2,
+  "google": 2,
   "amazon": 2,
-  "recruitee": 1,
+  "recruitee": 2,
+  "ibm": 2,
   "deshaw": 1,
-  "talentbrew": 1,
-  "apple": 1
+  "apple": 1,
+  "talentbrew": 1
  }
 }
