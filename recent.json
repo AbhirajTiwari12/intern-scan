@@ -1,20 +1,21 @@
 {
- "generated_utc": "2026-12-15T22:46:26Z",
+ "generated_utc": "2026-12-15T22:56:39Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-15T22:41:20Z",
-  "elapsed_s": 305.6,
-  "new_count": 1,
-  "errors": 150,
+  "run_utc": "2026-12-15T22:51:33Z",
+  "elapsed_s": 305.8,
+  "new_count": 3,
+  "errors": 124,
   "blocked_families": [],
-  "skipped_out_of_time": 966,
-  "direct_boards_ok": 1752,
-  "direct_boards_errors": 150,
+  "skipped_out_of_time": 972,
+  "direct_boards_ok": 1772,
+  "direct_boards_errors": 124,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -112,7 +113,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3521,
+   "postings": 3522,
    "err": ""
   },
   {
@@ -210,7 +211,7 @@
    "company": "IMC",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 139,
+   "postings": 138,
    "err": ""
   },
   {
@@ -280,7 +281,7 @@
    "company": "1X",
    "ats": "ashby",
    "ok": true,
-   "postings": 137,
+   "postings": 136,
    "err": ""
   },
   {
@@ -294,7 +295,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 175,
+   "postings": 172,
    "err": ""
   },
   {
@@ -342,9 +343,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 76,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -738,8 +739,98 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 339,
+ "count": 342,
  "items": [
+  {
+   "company": "NVIDIA",
+   "title": "Developer Relations Intern, Physical AI - Summer 2027",
+   "location": "US, CA, Santa Clara",
+   "tier": "A",
+   "group": "top",
+   "crucial": true,
+   "group_label": "Top tier (B+ or above)",
+   "pursuing": true,
+   "url": "https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2031603?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-15T22:51Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-15T22:56Z",
+   "due_hour_utc": "2026-12-15T23:00Z",
+   "due_half_hour_utc": "2026-12-15T23:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-15T23:00Z"
+  },
+  {
+   "company": "Symbotic",
+   "title": "Intern- Automation Maintenance Technician",
+   "location": "USA Manchester, PA",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Manchester-PA/Intern--Automation-Maintenance-Technician_R8790",
+   "posted_utc": "2026-12-15T16:51Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-15T22:51Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-15T22:56Z",
+   "due_hour_utc": "2026-12-15T23:00Z",
+   "due_half_hour_utc": "2026-12-15T23:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-15T23:00Z"
+  },
+  {
+   "company": "Conagra Brands",
+   "title": "R&D Intern - Summer 2027",
+   "location": "Omaha, Nebraska; Chicago, Illinois",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-conagrabrands-careers-us-Req-039360?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-15T22:51Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-15T22:56Z",
+   "due_hour_utc": "2026-12-15T23:00Z",
+   "due_half_hour_utc": "2026-12-15T23:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-15T23:00Z"
+  },
   {
    "company": "Bright Machines",
    "title": "Robotics Engineering Intern",
