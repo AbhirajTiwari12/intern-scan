@@ -1,32 +1,8 @@
 {
- "run_utc": "2026-12-15T16:23:16Z",
- "elapsed_s": 305.6,
- "new_count": 1,
- "new": [
-  {
-   "company": "Trinzic",
-   "title": "Mechanical Engineer Summer Intern",
-   "location": "Greenbelt, Maryland",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-trinzic-trinzic-careers-R3002124?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-15T16:23Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": true
-  }
- ],
+ "run_utc": "2026-12-15T16:33:38Z",
+ "elapsed_s": 303.4,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -40,7 +16,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 330,
+   "items": 331,
    "errors": 0
   },
   "applyguy": {
@@ -74,13 +50,13 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 481,
-   "items": 38696,
-   "errors": 38
+   "ok": 500,
+   "items": 40081,
+   "errors": 19
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16796,
+   "items": 16795,
    "errors": 16
   },
   "direct:apple": {
@@ -95,8 +71,8 @@
   },
   "direct:workday": {
    "ok": 16,
-   "items": 927,
-   "errors": 94
+   "items": 857,
+   "errors": 93
   },
   "direct:google": {
    "ok": 1,
@@ -105,7 +81,7 @@
   },
   "direct:icims": {
    "ok": 167,
-   "items": 1106,
+   "items": 1108,
    "errors": 2
   },
   "direct:jibe": {
@@ -114,9 +90,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 138,
-   "items": 6644,
-   "errors": 4
+   "ok": 137,
+   "items": 6984,
+   "errors": 5
   },
   "direct:workable": {
    "ok": 79,
@@ -124,13 +100,13 @@
    "errors": 5
   },
   "direct:eightfold": {
-   "ok": 9,
-   "items": 415,
-   "errors": 1
+   "ok": 10,
+   "items": 471,
+   "errors": 0
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 2074,
+   "items": 2070,
    "errors": 4
   },
   "direct:amazon": {
@@ -150,7 +126,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4340,
+   "items": 4341,
    "errors": 0
   },
   "direct:tiktok": {
@@ -165,7 +141,7 @@
   },
   "direct:successfactors": {
    "ok": 58,
-   "items": 1135,
+   "items": 1136,
    "errors": 2
   },
   "direct:ibm": {
@@ -185,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 166,
+ "errors": 146,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 963,
+ "skipped_out_of_time": 964,
  "family_seconds": {
-  "workday": 1708,
-  "greenhouse": 354,
-  "lever": 291,
-  "oracle": 139,
-  "successfactors": 96,
-  "icims": 65,
-  "ashby": 63,
-  "jibe": 52,
-  "eightfold": 33,
+  "workday": 1702,
+  "lever": 193,
+  "oracle": 136,
+  "successfactors": 92,
+  "icims": 72,
+  "jibe": 46,
+  "greenhouse": 46,
+  "ashby": 43,
   "smartrecruiters": 28,
-  "avature": 23,
-  "bamboohr": 20,
-  "workable": 15,
-  "rippling": 12,
-  "google": 4,
-  "tiktok": 3,
-  "talentbrew": 2,
-  "deshaw": 2,
-  "ibm": 2,
-  "recruitee": 2,
+  "avature": 24,
+  "eightfold": 22,
+  "bamboohr": 22,
+  "workable": 13,
+  "rippling": 9,
+  "tiktok": 4,
+  "talentbrew": 4,
+  "google": 3,
+  "ibm": 3,
   "amazon": 2,
-  "apple": 1
+  "deshaw": 1,
+  "recruitee": 1,
+  "apple": 0
  }
 }
