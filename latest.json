@@ -1,12 +1,61 @@
 {
- "run_utc": "2026-12-15T16:02:49Z",
- "elapsed_s": 303.3,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-15T16:13:02Z",
+ "elapsed_s": 304.4,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "Anduril",
+   "title": "2027 Program Manager Intern",
+   "location": "Honolulu, Hawaii, United States",
+   "tier": "A-",
+   "group": "top",
+   "crucial": true,
+   "group_label": "Top tier (B+ or above)",
+   "pursuing": false,
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5286702007?gh_jid=5286702007",
+   "posted_utc": "2026-12-15T16:10Z",
+   "posted_hours_ago": 0.0,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-15T16:13Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "us_person",
+   "eligibility_note": "e internship to continue academic studies for at least one quarter or semester. Must be a U.S. Person due to required access to U.S. export-controlled information or facilities; U.S. clearanc",
+   "citizen_heavy_company": true,
+   "dc_area": false
+  },
+  {
+   "company": "Ribbon",
+   "title": "Software Engineering Co-op - Cloud SaaS Applications",
+   "location": "Westford, MA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://vhr-genband.wd1.myworkdayjobs.com/ribboncareers/job/USA-MA-Westford/Software-Engineering-Co-op---Cloud-SaaS-Applications_REQ-2026-3090",
+   "posted_utc": "2026-12-15T00:00Z",
+   "posted_hours_ago": 16.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-15T16:13Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18126,
+   "items": 18134,
    "errors": 0
   },
   "zapply": {
@@ -21,7 +70,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 362,
+   "items": 358,
    "errors": 0
   },
   "swejoblists": {
@@ -36,7 +85,7 @@
   },
   "vanshb03": {
    "ok": 1,
-   "items": 2365,
+   "items": 2363,
    "errors": 0
   },
   "speedyapply": {
@@ -51,12 +100,12 @@
   },
   "direct:greenhouse": {
    "ok": 481,
-   "items": 38700,
+   "items": 38698,
    "errors": 38
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16786,
+   "items": 16791,
    "errors": 16
   },
   "direct:apple": {
@@ -70,9 +119,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 20,
-   "items": 1066,
-   "errors": 78
+   "ok": 12,
+   "items": 707,
+   "errors": 98
   },
   "direct:google": {
    "ok": 1,
@@ -80,18 +129,18 @@
    "errors": 0
   },
   "direct:icims": {
-   "ok": 166,
+   "ok": 167,
    "items": 1107,
-   "errors": 3
+   "errors": 2
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1693,
+   "items": 1694,
    "errors": 0
   },
   "direct:lever": {
    "ok": 139,
-   "items": 7099,
+   "items": 7100,
    "errors": 3
   },
   "direct:workable": {
@@ -101,12 +150,12 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 471,
+   "items": 472,
    "errors": 0
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 2073,
+   "items": 2074,
    "errors": 4
   },
   "direct:amazon": {
@@ -116,7 +165,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4282,
+   "items": 4283,
    "errors": 0
   },
   "direct:avature": {
@@ -161,32 +210,32 @@
   }
  },
  "blocked_families": [],
- "errors": 148,
+ "errors": 167,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 975,
+ "skipped_out_of_time": 963,
  "family_seconds": {
-  "workday": 1666,
-  "greenhouse": 353,
-  "lever": 219,
-  "oracle": 160,
-  "icims": 99,
-  "successfactors": 56,
-  "jibe": 51,
-  "ashby": 48,
-  "smartrecruiters": 32,
-  "eightfold": 26,
+  "workday": 1795,
+  "greenhouse": 363,
+  "oracle": 147,
+  "lever": 142,
+  "icims": 75,
+  "successfactors": 67,
+  "ashby": 56,
+  "jibe": 54,
+  "smartrecruiters": 28,
   "bamboohr": 24,
   "avature": 21,
-  "workable": 16,
-  "rippling": 13,
-  "ibm": 4,
-  "talentbrew": 3,
-  "tiktok": 3,
+  "eightfold": 15,
+  "workable": 14,
+  "rippling": 10,
+  "tiktok": 6,
   "google": 3,
-  "amazon": 2,
+  "talentbrew": 3,
+  "ibm": 3,
   "deshaw": 2,
   "recruitee": 2,
-  "apple": 1
+  "amazon": 1,
+  "apple": 0
  }
 }
