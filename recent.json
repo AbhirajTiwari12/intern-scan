@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-15T16:18:06Z",
+ "generated_utc": "2026-12-15T16:28:22Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-15T16:13:02Z",
-  "elapsed_s": 304.4,
-  "new_count": 2,
-  "errors": 167,
+  "run_utc": "2026-12-15T16:23:16Z",
+  "elapsed_s": 305.6,
+  "new_count": 1,
+  "errors": 166,
   "blocked_families": [],
   "skipped_out_of_time": 963,
-  "direct_boards_ok": 1738,
-  "direct_boards_errors": 167,
+  "direct_boards_ok": 1739,
+  "direct_boards_errors": 166,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -141,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2621,
+   "postings": 2622,
    "err": ""
   },
   {
@@ -155,7 +155,7 @@
    "company": "Cerebras",
    "ats": "ashby",
    "ok": true,
-   "postings": 114,
+   "postings": 113,
    "err": ""
   },
   {
@@ -554,7 +554,7 @@
    "company": "Reflection AI",
    "ats": "ashby",
    "ok": true,
-   "postings": 40,
+   "postings": 41,
    "err": ""
   },
   {
@@ -603,7 +603,7 @@
    "company": "Skydio",
    "ats": "ashby",
    "ok": true,
-   "postings": 193,
+   "postings": 192,
    "err": ""
   },
   {
@@ -739,8 +739,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 260,
+ "count": 261,
  "items": [
+  {
+   "company": "Trinzic",
+   "title": "Mechanical Engineer Summer Intern",
+   "location": "Greenbelt, Maryland",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-trinzic-trinzic-careers-R3002124?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-15T16:23Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": true,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-15T16:28Z",
+   "due_hour_utc": "2026-12-15T17:00Z",
+   "due_half_hour_utc": "2026-12-15T16:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-15T17:00Z"
+  },
   {
    "company": "Anduril",
    "title": "2027 Program Manager Intern",
