@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-15T11:26:47Z",
+ "run_utc": "2026-12-15T11:36:58Z",
  "elapsed_s": 304.1,
- "new_count": 0,
- "new": [],
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Amazon",
+   "title": "2027 Software Dev Engineer Intern - Amman, Jordan \ud83c\udd95",
+   "location": "Amman, JOR",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://www.amazon.jobs/en/jobs/10629217/2027-software-dev-engineer-intern-amman-jordan",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-15T11:36Z",
+   "terms": [],
+   "source": [
+    "bigtech-apis"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -31,7 +55,7 @@
   },
   "bigtech-apis": {
    "ok": 1,
-   "items": 825,
+   "items": 807,
    "errors": 0
   },
   "vanshb03": {
@@ -50,9 +74,9 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 482,
-   "items": 38726,
-   "errors": 37
+   "ok": 500,
+   "items": 40093,
+   "errors": 19
   },
   "direct:ashby": {
    "ok": 388,
@@ -60,9 +84,9 @@
    "errors": 16
   },
   "direct:apple": {
-   "ok": 1,
-   "items": 24,
-   "errors": 0
+   "ok": 0,
+   "items": 0,
+   "errors": 1
   },
   "direct:deshaw": {
    "ok": 1,
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 15,
-   "items": 938,
-   "errors": 91
+   "ok": 21,
+   "items": 1190,
+   "errors": 80
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +114,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7100,
-   "errors": 3
+   "ok": 138,
+   "items": 6854,
+   "errors": 4
   },
   "direct:workable": {
    "ok": 79,
@@ -101,12 +125,12 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 468,
+   "items": 473,
    "errors": 0
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 2071,
+   "items": 2072,
    "errors": 4
   },
   "direct:amazon": {
@@ -116,7 +140,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4278,
+   "items": 4279,
    "errors": 0
   },
   "direct:avature": {
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 159,
+ "errors": 132,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 967,
+ "skipped_out_of_time": 972,
  "family_seconds": {
-  "workday": 1725,
-  "greenhouse": 342,
-  "oracle": 122,
-  "lever": 116,
-  "eightfold": 46,
-  "ashby": 43,
-  "icims": 32,
-  "successfactors": 29,
-  "jibe": 27,
-  "smartrecruiters": 23,
-  "bamboohr": 16,
-  "avature": 15,
-  "rippling": 14,
-  "workable": 8,
-  "tiktok": 7,
+  "workday": 1755,
+  "lever": 207,
+  "oracle": 153,
+  "icims": 74,
+  "greenhouse": 59,
+  "ashby": 55,
+  "successfactors": 50,
+  "jibe": 49,
+  "smartrecruiters": 28,
+  "bamboohr": 25,
+  "apple": 20,
+  "eightfold": 19,
+  "avature": 18,
+  "workable": 15,
+  "rippling": 12,
+  "tiktok": 5,
   "google": 3,
-  "deshaw": 2,
+  "amazon": 2,
   "ibm": 2,
-  "talentbrew": 1,
+  "deshaw": 2,
   "recruitee": 1,
-  "amazon": 1,
-  "apple": 1
+  "talentbrew": 1
  }
 }
