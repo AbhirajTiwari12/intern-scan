@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-15T14:45:59Z",
+ "generated_utc": "2026-12-15T14:56:17Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-15T14:40:56Z",
-  "elapsed_s": 303.0,
-  "new_count": 0,
-  "errors": 148,
+  "run_utc": "2026-12-15T14:51:13Z",
+  "elapsed_s": 304.7,
+  "new_count": 3,
+  "errors": 152,
   "blocked_families": [],
-  "skipped_out_of_time": 974,
-  "direct_boards_ok": 1746,
-  "direct_boards_errors": 148,
+  "skipped_out_of_time": 977,
+  "direct_boards_ok": 1739,
+  "direct_boards_errors": 152,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -57,7 +57,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 907,
+   "postings": 906,
    "err": ""
   },
   {
@@ -78,7 +78,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 791,
+   "postings": 792,
    "err": ""
   },
   {
@@ -204,7 +204,7 @@
    "company": "Google",
    "ats": "google",
    "ok": true,
-   "postings": 61,
+   "postings": 62,
    "err": ""
   },
   {
@@ -568,7 +568,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 774,
+   "postings": 775,
    "err": ""
   },
   {
@@ -739,8 +739,98 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 244,
+ "count": 247,
  "items": [
+  {
+   "company": "Lockheed Martin",
+   "title": "Data Engineer- Intern",
+   "location": "Colorado Springs, CO, US; virtual two, co",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478360115",
+   "posted_utc": "2026-12-15T14:42Z",
+   "posted_hours_ago": 0.2,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-15T14:51Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-15T14:56Z",
+   "due_hour_utc": "2026-12-15T15:00Z",
+   "due_half_hour_utc": "2026-12-15T15:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-15T15:00Z"
+  },
+  {
+   "company": "Nidec",
+   "title": "Electrical Engineering Intern",
+   "location": "North...",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-nidec-nidec-R0018875?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-15T14:51Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-15T14:56Z",
+   "due_hour_utc": "2026-12-15T15:00Z",
+   "due_half_hour_utc": "2026-12-15T15:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-15T15:00Z"
+  },
+  {
+   "company": "Innovative Defense Technologies",
+   "title": "IT Security Engineer Intern",
+   "location": "San Diego, CA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/21i?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-15T14:51Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-15T14:56Z",
+   "due_hour_utc": "2026-12-15T15:00Z",
+   "due_half_hour_utc": "2026-12-15T15:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-15T15:00Z"
+  },
   {
    "company": "M&T Bank",
    "title": "2027 Corporate Summer Internship Program- Mortgage Servicing Analytics",
