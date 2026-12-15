@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-15T13:03:55Z",
+ "generated_utc": "2026-12-15T13:14:10Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-15T12:58:51Z",
+  "run_utc": "2026-12-15T13:09:06Z",
   "elapsed_s": 303.5,
   "new_count": 0,
-  "errors": 141,
+  "errors": 217,
   "blocked_families": [],
-  "skipped_out_of_time": 968,
-  "direct_boards_ok": 1759,
-  "direct_boards_errors": 141,
+  "skipped_out_of_time": 973,
+  "direct_boards_ok": 1678,
+  "direct_boards_errors": 217,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -20,7 +20,9 @@
    "GM",
    "Google DeepMind",
    "Groq",
+   "Hugging Face",
    "NVIDIA",
+   "Palantir",
    "xAI"
   ]
  },
@@ -141,7 +143,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2627,
+   "postings": 2626,
    "err": ""
   },
   {
@@ -204,7 +206,7 @@
    "company": "Google",
    "ats": "google",
    "ok": true,
-   "postings": 66,
+   "postings": 65,
    "err": ""
   },
   {
@@ -324,7 +326,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -448,9 +450,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": true,
+   "ok": false,
    "postings": 2,
-   "err": ""
+   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Intrinsic",
@@ -525,9 +527,9 @@
   {
    "company": "Palantir",
    "ats": "lever",
-   "ok": true,
+   "ok": false,
    "postings": 310,
-   "err": ""
+   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"palantir\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Periodic Labs",
