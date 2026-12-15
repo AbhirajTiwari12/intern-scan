@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-15T02:05:59Z",
- "elapsed_s": 303.1,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-15T02:16:09Z",
+ "elapsed_s": 303.6,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "WindBorne Systems",
+   "title": "Electrical Engineering Intern (Sourcing/Manufacturing)",
+   "location": "Redwood City, CA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.ashbyhq.com/windborne-systems/c75120d7-ff69-4492-9666-58365d6d083a",
+   "posted_utc": "2026-12-15T02:05Z",
+   "posted_hours_ago": 0.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-15T02:16Z",
+   "terms": [],
+   "source": [
+    "direct:ashby"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -36,7 +60,7 @@
   },
   "vanshb03": {
    "ok": 1,
-   "items": 2347,
+   "items": 2346,
    "errors": 0
   },
   "speedyapply": {
@@ -50,13 +74,13 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 483,
-   "items": 38752,
-   "errors": 36
+   "ok": 482,
+   "items": 38746,
+   "errors": 37
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16819,
+   "items": 16821,
    "errors": 16
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 16,
-   "items": 1014,
-   "errors": 89
+   "ok": 19,
+   "items": 1058,
+   "errors": 97
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +114,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 138,
-   "items": 7055,
-   "errors": 4
+   "ok": 139,
+   "items": 7096,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 79,
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1134,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 158,
+ "errors": 165,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 968,
+ "skipped_out_of_time": 957,
  "family_seconds": {
-  "workday": 1706,
-  "greenhouse": 360,
-  "lever": 215,
-  "oracle": 130,
-  "successfactors": 60,
-  "ashby": 50,
-  "icims": 42,
-  "jibe": 38,
+  "workday": 1776,
+  "greenhouse": 368,
+  "lever": 135,
+  "oracle": 131,
+  "ashby": 48,
+  "icims": 43,
+  "jibe": 42,
+  "successfactors": 39,
   "smartrecruiters": 24,
   "eightfold": 20,
-  "bamboohr": 19,
+  "bamboohr": 18,
   "avature": 15,
   "rippling": 13,
   "workable": 11,
-  "tiktok": 6,
+  "tiktok": 5,
   "google": 3,
+  "ibm": 3,
   "apple": 2,
   "deshaw": 2,
-  "ibm": 1,
-  "amazon": 1,
+  "talentbrew": 1,
   "recruitee": 1,
-  "talentbrew": 1
+  "amazon": 1
  }
 }

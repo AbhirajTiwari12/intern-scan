@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-15T02:11:02Z",
+ "generated_utc": "2026-12-15T02:21:13Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-15T02:05:59Z",
-  "elapsed_s": 303.1,
-  "new_count": 0,
-  "errors": 158,
+  "run_utc": "2026-12-15T02:16:09Z",
+  "elapsed_s": 303.6,
+  "new_count": 1,
+  "errors": 165,
   "blocked_families": [],
-  "skipped_out_of_time": 968,
-  "direct_boards_ok": 1742,
-  "direct_boards_errors": 158,
+  "skipped_out_of_time": 957,
+  "direct_boards_ok": 1746,
+  "direct_boards_errors": 165,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -57,7 +57,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 902,
+   "postings": 903,
    "err": ""
   },
   {
@@ -113,7 +113,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3498,
+   "postings": 3499,
    "err": ""
   },
   {
@@ -295,7 +295,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 177,
+   "postings": 176,
    "err": ""
   },
   {
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -739,8 +739,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 206,
+ "count": 204,
  "items": [
+  {
+   "company": "WindBorne Systems",
+   "title": "Electrical Engineering Intern (Sourcing/Manufacturing)",
+   "location": "Redwood City, CA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.ashbyhq.com/windborne-systems/c75120d7-ff69-4492-9666-58365d6d083a",
+   "posted_utc": "2026-12-15T02:05Z",
+   "posted_hours_ago": 0.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-15T02:16Z",
+   "terms": [],
+   "source": [
+    "direct:ashby"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-15T02:21Z",
+   "due_hour_utc": "2026-12-15T03:00Z",
+   "due_half_hour_utc": "2026-12-15T02:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-15T03:00Z"
+  },
   {
    "company": "Qualcomm",
    "title": "Mixed Signal Mask Layout Engineering Intern",
@@ -6918,96 +6948,6 @@
    "due_half_hour_utc": "2026-12-12T04:00Z",
    "fast": false,
    "send_slot_utc": "2026-12-12T04:00Z"
-  },
-  {
-   "company": "ZF",
-   "title": "Engineering Intern",
-   "location": "",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://jobs.zf.com/job/Marysville-Engineering-Intern-MI-48040/1457322533/",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-12T02:16Z",
-   "terms": [],
-   "source": [
-    "direct:successfactors"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-12T02:21Z",
-   "due_hour_utc": "2026-12-12T03:00Z",
-   "due_half_hour_utc": "2026-12-12T02:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-12T03:00Z"
-  },
-  {
-   "company": "Nestle",
-   "title": "Manufacturing Excellence Intern",
-   "location": "",
-   "tier": "G4",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://jobdetails.nestle.com/job/Eau-Claire-Manufacturing-Excellence-Intern-WI-54703/1457368333/",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-12T02:16Z",
-   "terms": [],
-   "source": [
-    "direct:successfactors"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-12T02:21Z",
-   "due_hour_utc": "2026-12-12T03:00Z",
-   "due_half_hour_utc": "2026-12-12T02:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-12T03:00Z"
-  },
-  {
-   "company": "Paccar",
-   "title": "Manufacturing Engineering Data Analytics Intern Summer 2027",
-   "location": "",
-   "tier": "G4",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://jobs.paccar.com/job/Columbus-Manufacturing-Engineering-Data-Analytics-Intern-Summer-2027-MS-39701/1457286233/",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-12T02:16Z",
-   "terms": [],
-   "source": [
-    "direct:successfactors"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-12T02:21Z",
-   "due_hour_utc": "2026-12-12T03:00Z",
-   "due_half_hour_utc": "2026-12-12T02:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-12T03:00Z"
   }
  ],
  "backfill_count": 25,
