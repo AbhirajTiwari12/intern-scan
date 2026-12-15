@@ -1,26 +1,26 @@
 {
- "generated_utc": "2026-12-15T11:52:14Z",
+ "generated_utc": "2026-12-15T12:02:28Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-15T11:47:11Z",
-  "elapsed_s": 303.0,
-  "new_count": 2,
-  "errors": 148,
+  "run_utc": "2026-12-15T11:57:22Z",
+  "elapsed_s": 305.7,
+  "new_count": 0,
+  "errors": 156,
   "blocked_families": [],
-  "skipped_out_of_time": 970,
-  "direct_boards_ok": 1750,
-  "direct_boards_errors": 148,
+  "skipped_out_of_time": 960,
+  "direct_boards_ok": 1752,
+  "direct_boards_errors": 156,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
    "Groq",
    "NVIDIA",
-   "Netflix",
    "xAI"
   ]
  },
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -343,9 +343,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 76,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -497,9 +497,9 @@
   {
    "company": "Netflix",
    "ats": "eightfold",
-   "ok": false,
+   "ok": true,
    "postings": 8,
-   "err": "{\"ats\": \"eightfold\", \"host\": \"explore.jobs.netflix.net\", \"slug\": \"netflix\"}: HTTPError HTTP Error 429: TOO MANY REQUESTS"
+   "err": ""
   },
   {
    "company": "Notion",
@@ -568,7 +568,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 774,
+   "postings": 773,
    "err": ""
   },
   {

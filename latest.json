@@ -1,55 +1,8 @@
 {
- "run_utc": "2026-12-15T11:47:11Z",
- "elapsed_s": 303.0,
- "new_count": 2,
- "new": [
-  {
-   "company": "Rockwell Automation",
-   "title": "Student Employee: Manufacturing Engineering",
-   "location": "East Setauket, New York, United States",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/East-Setauket-New-York-United-States/Student-Employee--Manufacturing-Engineering_R26-9447",
-   "posted_utc": "2026-12-14T05:47Z",
-   "posted_hours_ago": 30.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-15T11:47Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "IBM",
-   "title": "Hardware Engineer Intern",
-   "location": "Multiple Cities",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=148911",
-   "posted_utc": "2026-12-15T12:00Z",
-   "posted_hours_ago": -0.2,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-15T11:47Z",
-   "terms": [],
-   "source": [
-    "direct:ibm"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-15T11:57:22Z",
+ "elapsed_s": 305.7,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -68,7 +21,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 358,
+   "items": 361,
    "errors": 0
   },
   "swejoblists": {
@@ -97,9 +50,9 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 481,
-   "items": 38726,
-   "errors": 38
+   "ok": 496,
+   "items": 39857,
+   "errors": 23
   },
   "direct:ashby": {
    "ok": 388,
@@ -117,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 25,
-   "items": 1430,
-   "errors": 78
+   "ok": 13,
+   "items": 752,
+   "errors": 100
   },
   "direct:google": {
    "ok": 1,
@@ -138,22 +91,22 @@
   },
   "direct:lever": {
    "ok": 139,
-   "items": 7100,
+   "items": 7099,
    "errors": 3
   },
   "direct:workable": {
    "ok": 79,
-   "items": 293,
+   "items": 292,
    "errors": 5
   },
   "direct:eightfold": {
    "ok": 9,
-   "items": 463,
+   "items": 414,
    "errors": 1
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 2072,
+   "items": 2071,
    "errors": 4
   },
   "direct:amazon": {
@@ -163,7 +116,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4278,
+   "items": 4277,
    "errors": 0
   },
   "direct:avature": {
@@ -187,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1131,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -208,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 148,
+ "errors": 156,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 970,
+ "skipped_out_of_time": 960,
  "family_seconds": {
-  "workday": 1710,
-  "greenhouse": 356,
-  "oracle": 151,
-  "lever": 110,
-  "icims": 70,
-  "successfactors": 57,
-  "ashby": 56,
-  "jibe": 50,
-  "eightfold": 40,
-  "smartrecruiters": 27,
-  "bamboohr": 24,
-  "avature": 19,
-  "workable": 14,
-  "rippling": 11,
-  "tiktok": 6,
-  "ibm": 3,
-  "amazon": 3,
+  "workday": 1711,
+  "greenhouse": 339,
+  "lever": 159,
+  "oracle": 131,
+  "successfactors": 50,
+  "ashby": 49,
+  "eightfold": 34,
+  "icims": 28,
+  "jibe": 28,
+  "smartrecruiters": 23,
+  "bamboohr": 14,
+  "avature": 14,
+  "rippling": 14,
+  "workable": 9,
+  "ibm": 5,
+  "tiktok": 4,
   "google": 3,
   "deshaw": 2,
   "recruitee": 1,
+  "amazon": 1,
   "talentbrew": 1,
-  "apple": 1
+  "apple": 0
  }
 }
