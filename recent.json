@@ -1,23 +1,21 @@
 {
- "generated_utc": "2026-12-15T19:01:52Z",
+ "generated_utc": "2026-12-15T19:12:04Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-15T18:56:49Z",
-  "elapsed_s": 303.6,
-  "new_count": 1,
-  "errors": 152,
+  "run_utc": "2026-12-15T19:06:59Z",
+  "elapsed_s": 305.0,
+  "new_count": 4,
+  "errors": 135,
   "blocked_families": [],
-  "skipped_out_of_time": 953,
-  "direct_boards_ok": 1763,
-  "direct_boards_errors": 152,
+  "skipped_out_of_time": 977,
+  "direct_boards_ok": 1756,
+  "direct_boards_errors": 135,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
-   "GM",
    "Google DeepMind",
    "Groq",
    "NVIDIA",
@@ -113,14 +111,14 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3509,
+   "postings": 3514,
    "err": ""
   },
   {
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 735,
+   "postings": 736,
    "err": ""
   },
   {
@@ -141,7 +139,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2603,
+   "postings": 2605,
    "err": ""
   },
   {
@@ -343,9 +341,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 76,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -484,7 +482,7 @@
    "company": "Mistral",
    "ats": "ashby",
    "ok": true,
-   "postings": 295,
+   "postings": 294,
    "err": ""
   },
   {
@@ -561,7 +559,7 @@
    "company": "Replit",
    "ats": "ashby",
    "ok": true,
-   "postings": 34,
+   "postings": 33,
    "err": ""
   },
   {
@@ -603,7 +601,7 @@
    "company": "Skydio",
    "ats": "ashby",
    "ok": true,
-   "postings": 193,
+   "postings": 192,
    "err": ""
   },
   {
@@ -707,9 +705,9 @@
   {
    "company": "GM",
    "ats": "workday",
-   "ok": false,
-   "postings": 152,
-   "err": "rs.wd5.myworkdayjobs.com\", \"site\": \"Careers_GM\", \"tenant\": \"generalmotors\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "postings": 154,
+   "err": ""
   }
  ],
  "sections": [
@@ -739,8 +737,128 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 292,
+ "count": 296,
  "items": [
+  {
+   "company": "JPMorgan",
+   "title": "New Build Branch Manager Trainee - Pasadena Crossroads - Pasadena, Maryland",
+   "location": "Pasadena, MD, United States",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814021",
+   "posted_utc": "2026-12-15T12:00Z",
+   "posted_hours_ago": 7.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-15T19:06Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": true,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-15T19:12Z",
+   "due_hour_utc": "2026-12-15T20:00Z",
+   "due_half_hour_utc": "2026-12-15T19:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-15T19:30Z"
+  },
+  {
+   "company": "Philips",
+   "title": "Intern - R&D NPI Intern, Disposables \u2013 San Diego, CA \u2013 2027",
+   "location": "San Diego, California, United...",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-philips-jobs-and-careers-590830?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-15T19:06Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-15T19:12Z",
+   "due_hour_utc": "2026-12-15T20:00Z",
+   "due_half_hour_utc": "2026-12-15T19:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-15T20:00Z"
+  },
+  {
+   "company": "BorgWarner",
+   "title": "Engineering Intern - Powdered Metal Manfacturing",
+   "location": "Livonia - Michigan - USA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-borgwarner-borgwarner-careers-R2026-4874?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-15T19:06Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-15T19:12Z",
+   "due_hour_utc": "2026-12-15T20:00Z",
+   "due_half_hour_utc": "2026-12-15T19:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-15T20:00Z"
+  },
+  {
+   "company": "AbbVie",
+   "title": "2027 Combination Product Development Lab and Verification Intern",
+   "location": "North Chicago, IL, us",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017461776",
+   "posted_utc": "2026-12-15T19:05Z",
+   "posted_hours_ago": 0.0,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-15T19:06Z",
+   "terms": [],
+   "source": [
+    "direct:smartrecruiters"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-15T19:12Z",
+   "due_hour_utc": "2026-12-15T20:00Z",
+   "due_half_hour_utc": "2026-12-15T19:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-15T20:00Z"
+  },
   {
    "company": "Boeing",
    "title": "Boeing ALVA Summer 2027 Engineering Internship Program (Paid)",
