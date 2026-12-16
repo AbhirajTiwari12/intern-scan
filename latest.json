@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-16T07:21:21Z",
- "elapsed_s": 303.0,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-16T07:31:30Z",
+ "elapsed_s": 304.3,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "TikTok",
+   "title": "Category Management Project Intern (TikTok Shop - Operation Center) - 2026 Start (BS/MS)",
+   "location": "Seattle, Washington, United States of America",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://lifeattiktok.com/search/7574976818442078517",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-16T07:31Z",
+   "terms": [],
+   "source": [
+    "direct:tiktok"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -50,13 +74,13 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 491,
-   "items": 39710,
-   "errors": 28
+   "ok": 500,
+   "items": 39957,
+   "errors": 19
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16864,
+   "items": 16865,
    "errors": 16
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 18,
-   "items": 947,
-   "errors": 96
+   "ok": 11,
+   "items": 642,
+   "errors": 102
   },
   "direct:google": {
    "ok": 1,
@@ -101,7 +125,7 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 470,
+   "items": 468,
    "errors": 0
   },
   "direct:rippling": {
@@ -126,7 +150,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4332,
+   "items": 4333,
    "errors": 0
   },
   "direct:tiktok": {
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
-   "items": 1136,
-   "errors": 1
+   "ok": 57,
+   "items": 1111,
+   "errors": 3
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 155,
+ "errors": 154,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 959,
+ "skipped_out_of_time": 960,
  "family_seconds": {
-  "workday": 1721,
-  "greenhouse": 364,
-  "oracle": 139,
-  "successfactors": 98,
-  "icims": 73,
-  "jibe": 53,
-  "ashby": 51,
-  "lever": 51,
-  "smartrecruiters": 32,
-  "bamboohr": 23,
-  "avature": 19,
-  "eightfold": 14,
-  "workable": 14,
-  "rippling": 9,
-  "tiktok": 5,
-  "ibm": 3,
+  "workday": 1714,
+  "greenhouse": 207,
+  "lever": 162,
+  "oracle": 124,
+  "successfactors": 97,
+  "eightfold": 44,
+  "ashby": 43,
+  "icims": 32,
+  "jibe": 28,
+  "smartrecruiters": 25,
+  "bamboohr": 14,
+  "avature": 14,
+  "rippling": 13,
+  "workable": 8,
+  "ibm": 4,
+  "tiktok": 4,
   "google": 3,
-  "amazon": 2,
-  "deshaw": 1,
-  "recruitee": 1,
+  "deshaw": 2,
   "talentbrew": 1,
+  "amazon": 1,
+  "recruitee": 1,
   "apple": 1
  }
 }
