@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-16T14:24:45Z",
+ "generated_utc": "2026-12-16T14:35:00Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-16T14:19:41Z",
-  "elapsed_s": 304.4,
+  "run_utc": "2026-12-16T14:29:54Z",
+  "elapsed_s": 305.7,
   "new_count": 0,
-  "errors": 118,
+  "errors": 157,
   "blocked_families": [],
-  "skipped_out_of_time": 980,
-  "direct_boards_ok": 1770,
-  "direct_boards_errors": 118,
+  "skipped_out_of_time": 957,
+  "direct_boards_ok": 1754,
+  "direct_boards_errors": 157,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -20,6 +20,7 @@
    "GM",
    "Google DeepMind",
    "Groq",
+   "NVIDIA",
    "xAI"
   ]
  },
@@ -56,7 +57,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 903,
+   "postings": 904,
    "err": ""
   },
   {
@@ -77,7 +78,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 779,
+   "postings": 780,
    "err": ""
   },
   {
@@ -97,9 +98,9 @@
   {
    "company": "NVIDIA",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 266,
-   "err": ""
+   "err": "myworkdayjobs.com\", \"site\": \"NVIDIAExternalCareerSite\", \"tenant\": \"nvidia\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Physical Intelligence",
@@ -112,7 +113,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3442,
+   "postings": 3441,
    "err": ""
   },
   {
@@ -140,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2605,
+   "postings": 2606,
    "err": ""
   },
   {
@@ -273,7 +274,7 @@
    "company": "Waymo",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 321,
+   "postings": 320,
    "err": ""
   },
   {
@@ -294,7 +295,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 174,
+   "postings": 173,
    "err": ""
   },
   {
@@ -483,7 +484,7 @@
    "company": "Mistral",
    "ats": "ashby",
    "ok": true,
-   "postings": 292,
+   "postings": 293,
    "err": ""
   },
   {
@@ -567,7 +568,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 775,
+   "postings": 774,
    "err": ""
   },
   {
