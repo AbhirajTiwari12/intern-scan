@@ -1,53 +1,31 @@
 {
- "run_utc": "2026-12-16T14:50:22Z",
- "elapsed_s": 304.1,
- "new_count": 2,
+ "run_utc": "2026-12-16T15:00:37Z",
+ "elapsed_s": 305.7,
+ "new_count": 1,
  "new": [
   {
-   "company": "Nokia",
-   "title": "Nokia Bell Labs Thermal Research Intern",
-   "location": "United States",
+   "company": "Bloomberg Industry Group",
+   "title": "Data Analyst Intern",
+   "location": "Arlington, VA",
    "tier": "unrated",
-   "group": "4",
+   "group": "3",
    "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
+   "group_label": "Group 3 (smaller company)",
    "pursuing": false,
-   "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42821",
-   "posted_utc": "2026-12-16T12:00Z",
-   "posted_hours_ago": 2.8,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-16T14:50Z",
+   "url": "https://zapply.jobs/l/d/workday-bloomberg-bloombergindustrygroup-externa-145487?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-16T15:00Z",
    "terms": [],
    "source": [
-    "direct:oracle"
+    "zapply",
+    "zapply-ml"
    ],
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "Nokia",
-   "title": "Nokia Bell Labs RFIC Research Co-op",
-   "location": "United States",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42879",
-   "posted_utc": "2026-12-16T12:00Z",
-   "posted_hours_ago": 2.8,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-16T14:50Z",
-   "terms": [],
-   "source": [
-    "direct:oracle"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": true
   }
  ],
  "sources": {
@@ -98,7 +76,7 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 39925,
+   "items": 39912,
    "errors": 19
   },
   "direct:ashby": {
@@ -118,8 +96,8 @@
   },
   "direct:workday": {
    "ok": 13,
-   "items": 679,
-   "errors": 92
+   "items": 740,
+   "errors": 90
   },
   "direct:google": {
    "ok": 1,
@@ -137,9 +115,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 138,
-   "items": 6955,
-   "errors": 4
+   "ok": 136,
+   "items": 6455,
+   "errors": 6
   },
   "direct:workable": {
    "ok": 79,
@@ -148,7 +126,7 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 473,
+   "items": 474,
    "errors": 0
   },
   "direct:rippling": {
@@ -163,12 +141,12 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4289,
+   "items": 4284,
    "errors": 0
   },
   "direct:avature": {
    "ok": 4,
-   "items": 77,
+   "items": 76,
    "errors": 0
   },
   "direct:oracle": {
@@ -187,9 +165,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1135,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -198,7 +176,7 @@
   },
   "direct:bamboohr": {
    "ok": 47,
-   "items": 818,
+   "items": 817,
    "errors": 0
   },
   "direct:recruitee": {
@@ -208,32 +186,32 @@
   }
  },
  "blocked_families": [],
- "errors": 143,
+ "errors": 144,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 968,
+ "skipped_out_of_time": 970,
  "family_seconds": {
-  "workday": 1682,
-  "lever": 315,
-  "greenhouse": 282,
-  "oracle": 127,
-  "successfactors": 60,
-  "ashby": 54,
-  "eightfold": 44,
-  "jibe": 41,
-  "icims": 40,
-  "smartrecruiters": 30,
-  "bamboohr": 19,
+  "workday": 1693,
+  "lever": 311,
+  "oracle": 132,
+  "eightfold": 85,
+  "successfactors": 77,
+  "greenhouse": 49,
+  "ashby": 48,
+  "smartrecruiters": 35,
+  "icims": 34,
+  "jibe": 27,
   "avature": 18,
-  "workable": 13,
-  "rippling": 12,
-  "tiktok": 6,
-  "ibm": 6,
+  "bamboohr": 18,
+  "ibm": 16,
+  "rippling": 14,
+  "workable": 9,
+  "tiktok": 7,
   "google": 3,
   "deshaw": 2,
+  "amazon": 2,
   "talentbrew": 1,
-  "amazon": 1,
   "recruitee": 1,
-  "apple": 1
+  "apple": 0
  }
 }
