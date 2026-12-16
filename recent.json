@@ -1,19 +1,20 @@
 {
- "generated_utc": "2026-12-16T12:52:59Z",
+ "generated_utc": "2026-12-16T13:03:13Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-16T12:47:56Z",
-  "elapsed_s": 303.1,
-  "new_count": 0,
-  "errors": 160,
+  "run_utc": "2026-12-16T12:58:09Z",
+  "elapsed_s": 304.7,
+  "new_count": 1,
+  "errors": 156,
   "blocked_families": [],
   "skipped_out_of_time": 968,
-  "direct_boards_ok": 1740,
-  "direct_boards_errors": 160,
+  "direct_boards_ok": 1744,
+  "direct_boards_errors": 156,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
+   "Anduril",
    "Arm",
    "Boston Dynamics",
    "Cursor",
@@ -140,9 +141,9 @@
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 2613,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"andurilindustries\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Applied Intuition",
@@ -324,7 +325,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -739,8 +740,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 410,
+ "count": 411,
  "items": [
+  {
+   "company": "GE",
+   "title": "GE Aerospace Research - Mechanical Components and Systems Internship, 2027",
+   "location": "Niskayuna",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-geaerospace-ge-externalsite-R5044741?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-16T12:58Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-16T13:03Z",
+   "due_hour_utc": "2026-12-16T14:00Z",
+   "due_half_hour_utc": "2026-12-16T13:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-16T13:30Z"
+  },
   {
    "company": "HUD",
    "title": "Research Engineer Intern",

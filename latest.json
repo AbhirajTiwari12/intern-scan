@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-16T12:47:56Z",
- "elapsed_s": 303.1,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-16T12:58:09Z",
+ "elapsed_s": 304.7,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "GE",
+   "title": "GE Aerospace Research - Mechanical Components and Systems Internship, 2027",
+   "location": "Niskayuna",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-geaerospace-ge-externalsite-R5044741?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-16T12:58Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -16,7 +40,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 331,
+   "items": 330,
    "errors": 0
   },
   "applyguy": {
@@ -50,9 +74,9 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 481,
-   "items": 38580,
-   "errors": 38
+   "ok": 480,
+   "items": 35959,
+   "errors": 39
   },
   "direct:ashby": {
    "ok": 388,
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 14,
-   "items": 818,
-   "errors": 91
+   "ok": 19,
+   "items": 898,
+   "errors": 86
   },
   "direct:google": {
    "ok": 1,
@@ -101,7 +125,7 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 468,
+   "items": 470,
    "errors": 0
   },
   "direct:rippling": {
@@ -116,7 +140,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4287,
+   "items": 4289,
    "errors": 0
   },
   "direct:avature": {
@@ -126,7 +150,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4334,
+   "items": 4335,
    "errors": 0
   },
   "direct:tiktok": {
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 160,
+ "errors": 156,
  "baseline_sources": [],
  "baseline_boards": 0,
  "skipped_out_of_time": 968,
  "family_seconds": {
-  "workday": 1664,
-  "greenhouse": 345,
-  "lever": 260,
-  "oracle": 135,
-  "icims": 80,
-  "successfactors": 60,
-  "jibe": 54,
-  "ashby": 44,
-  "smartrecruiters": 29,
-  "bamboohr": 24,
-  "eightfold": 23,
-  "avature": 18,
-  "workable": 13,
-  "rippling": 9,
-  "tiktok": 7,
+  "workday": 1768,
+  "greenhouse": 372,
+  "oracle": 139,
+  "lever": 130,
+  "icims": 72,
+  "ashby": 64,
+  "jibe": 47,
+  "successfactors": 45,
+  "smartrecruiters": 34,
+  "bamboohr": 27,
+  "eightfold": 19,
+  "avature": 17,
+  "workable": 14,
+  "rippling": 12,
+  "tiktok": 5,
   "google": 3,
+  "ibm": 2,
   "amazon": 2,
-  "deshaw": 1,
-  "ibm": 1,
+  "deshaw": 2,
   "recruitee": 1,
   "talentbrew": 1,
-  "apple": 0
+  "apple": 1
  }
 }
