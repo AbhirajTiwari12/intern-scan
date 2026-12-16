@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-16T06:40:27Z",
- "elapsed_s": 304.2,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-16T06:50:41Z",
+ "elapsed_s": 304.6,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Johnson & Johnson",
+   "title": "Production Engineering Co-op",
+   "location": "Danvers, Massachusetts, United...",
+   "tier": "C-",
+   "group": "2",
+   "crucial": false,
+   "group_label": "Group 2 (C- tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-jj-jj-R-099226?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-16T06:50Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -16,12 +40,12 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 330,
+   "items": 331,
    "errors": 0
   },
   "applyguy": {
    "ok": 1,
-   "items": 366,
+   "items": 362,
    "errors": 0
   },
   "swejoblists": {
@@ -51,7 +75,7 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 40019,
+   "items": 40012,
    "errors": 19
   },
   "direct:ashby": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 10,
-   "items": 573,
-   "errors": 103
+   "ok": 18,
+   "items": 943,
+   "errors": 101
   },
   "direct:google": {
    "ok": 1,
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 57,
-   "items": 1111,
-   "errors": 3
+   "ok": 56,
+   "items": 1086,
+   "errors": 4
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,30 +185,30 @@
   }
  },
  "blocked_families": [],
- "errors": 155,
+ "errors": 154,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 960,
+ "skipped_out_of_time": 954,
  "family_seconds": {
-  "workday": 1692,
-  "lever": 263,
-  "greenhouse": 217,
-  "oracle": 147,
-  "successfactors": 72,
-  "eightfold": 59,
-  "ashby": 40,
-  "icims": 32,
-  "jibe": 26,
-  "smartrecruiters": 24,
-  "avature": 14,
-  "bamboohr": 14,
-  "rippling": 13,
-  "workable": 8,
-  "tiktok": 4,
-  "google": 3,
-  "deshaw": 1,
-  "ibm": 1,
-  "recruitee": 1,
+  "workday": 1729,
+  "oracle": 138,
+  "lever": 121,
+  "successfactors": 101,
+  "greenhouse": 74,
+  "ashby": 65,
+  "icims": 44,
+  "eightfold": 41,
+  "jibe": 40,
+  "smartrecruiters": 31,
+  "bamboohr": 21,
+  "avature": 17,
+  "rippling": 14,
+  "workable": 13,
+  "tiktok": 7,
+  "google": 4,
+  "deshaw": 2,
+  "ibm": 2,
+  "recruitee": 2,
   "talentbrew": 1,
   "amazon": 1,
   "apple": 1

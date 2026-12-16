@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-16T06:45:31Z",
+ "generated_utc": "2026-12-16T06:55:46Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-16T06:40:27Z",
-  "elapsed_s": 304.2,
-  "new_count": 0,
-  "errors": 155,
+  "run_utc": "2026-12-16T06:50:41Z",
+  "elapsed_s": 304.6,
+  "new_count": 1,
+  "errors": 154,
   "blocked_families": [],
-  "skipped_out_of_time": 960,
-  "direct_boards_ok": 1753,
-  "direct_boards_errors": 155,
+  "skipped_out_of_time": 954,
+  "direct_boards_ok": 1760,
+  "direct_boards_errors": 154,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -113,7 +113,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3518,
+   "postings": 3511,
    "err": ""
   },
   {
@@ -148,7 +148,7 @@
    "company": "Applied Intuition",
    "ats": "ashby",
    "ok": true,
-   "postings": 247,
+   "postings": 248,
    "err": ""
   },
   {
@@ -739,8 +739,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 403,
+ "count": 404,
  "items": [
+  {
+   "company": "Johnson & Johnson",
+   "title": "Production Engineering Co-op",
+   "location": "Danvers, Massachusetts, United...",
+   "tier": "C-",
+   "group": "2",
+   "crucial": false,
+   "group_label": "Group 2 (C- tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-jj-jj-R-099226?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-16T06:50Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "2",
+   "published_utc": "2026-12-16T06:55Z",
+   "due_hour_utc": "2026-12-16T07:00Z",
+   "due_half_hour_utc": "2026-12-16T07:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-16T07:00Z"
+  },
   {
    "company": "Foot Locker",
    "title": "GenAI & Automation Intern, Technology",
