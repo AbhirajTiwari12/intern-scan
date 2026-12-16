@@ -1,8 +1,78 @@
 {
- "run_utc": "2026-12-16T20:38:33Z",
- "elapsed_s": 303.5,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-16T20:48:43Z",
+ "elapsed_s": 304.8,
+ "new_count": 3,
+ "new": [
+  {
+   "company": "Samsung",
+   "title": "2027 Summer Intern, Speech Research (Voice Isolation)",
+   "location": "665 Clyde Avenue, Mountain View,  CA, USA",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8983715002",
+   "posted_utc": "2026-12-16T20:44Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-16T20:48Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "IBM",
+   "title": "SAP FI Functional Consultant Intern",
+   "location": "Ciudad Aut\u00f3noma De Buenos Aires, AR",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=149137",
+   "posted_utc": "2026-12-16T12:00Z",
+   "posted_hours_ago": 8.8,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-16T20:48Z",
+   "terms": [],
+   "source": [
+    "direct:ibm"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "CoBot",
+   "title": "Mechanical Engineer Intern \u2013 Rising Freshmen, Sophomores & Juniors",
+   "location": "Santa Clara",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/ashby-cobot-f4dc3335-555e-4b6e-9b47-5340cd8bafe1?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-16T20:48Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -21,7 +91,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 353,
+   "items": 356,
    "errors": 0
   },
   "swejoblists": {
@@ -51,12 +121,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 39913,
+   "items": 39914,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16885,
+   "items": 16884,
    "errors": 16
   },
   "direct:apple": {
@@ -70,9 +140,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 14,
-   "items": 832,
-   "errors": 94
+   "ok": 20,
+   "items": 1178,
+   "errors": 82
   },
   "direct:google": {
    "ok": 1,
@@ -91,13 +161,13 @@
   },
   "direct:lever": {
    "ok": 139,
-   "items": 7103,
+   "items": 7105,
    "errors": 3
   },
   "direct:workable": {
-   "ok": 41,
-   "items": 173,
-   "errors": 43
+   "ok": 79,
+   "items": 289,
+   "errors": 5
   },
   "direct:eightfold": {
    "ok": 10,
@@ -126,7 +196,7 @@
   },
   "direct:oracle": {
    "ok": 102,
-   "items": 4289,
+   "items": 4288,
    "errors": 1
   },
   "direct:tiktok": {
@@ -141,7 +211,7 @@
   },
   "direct:successfactors": {
    "ok": 58,
-   "items": 1134,
+   "items": 1135,
    "errors": 2
   },
   "direct:ibm": {
@@ -161,32 +231,32 @@
   }
  },
  "blocked_families": [],
- "errors": 184,
+ "errors": 134,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 965,
+ "skipped_out_of_time": 971,
  "family_seconds": {
-  "workable": 3568,
-  "workday": 1694,
-  "lever": 127,
-  "oracle": 112,
-  "successfactors": 45,
-  "ashby": 31,
-  "greenhouse": 28,
-  "eightfold": 24,
-  "smartrecruiters": 23,
-  "icims": 22,
-  "jibe": 18,
-  "avature": 13,
-  "rippling": 13,
-  "bamboohr": 12,
-  "ibm": 6,
-  "tiktok": 3,
+  "workday": 1748,
+  "lever": 288,
+  "oracle": 122,
+  "greenhouse": 53,
+  "successfactors": 52,
+  "ashby": 49,
+  "eightfold": 44,
+  "icims": 33,
+  "jibe": 29,
+  "smartrecruiters": 25,
+  "bamboohr": 17,
+  "avature": 14,
+  "rippling": 14,
+  "workable": 9,
+  "tiktok": 7,
   "google": 3,
+  "ibm": 3,
+  "deshaw": 2,
   "talentbrew": 2,
-  "deshaw": 1,
   "recruitee": 1,
   "amazon": 1,
-  "apple": 0
+  "apple": 1
  }
 }
