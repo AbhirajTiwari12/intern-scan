@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-16T21:44:50Z",
+ "generated_utc": "2026-12-16T21:54:58Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-16T21:39:45Z",
-  "elapsed_s": 304.3,
-  "new_count": 3,
-  "errors": 145,
+  "run_utc": "2026-12-16T21:49:55Z",
+  "elapsed_s": 303.2,
+  "new_count": 5,
+  "errors": 166,
   "blocked_families": [],
-  "skipped_out_of_time": 978,
-  "direct_boards_ok": 1745,
-  "direct_boards_errors": 145,
+  "skipped_out_of_time": 966,
+  "direct_boards_ok": 1736,
+  "direct_boards_errors": 166,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -29,7 +29,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 718,
+   "postings": 716,
    "err": ""
   },
   {
@@ -113,7 +113,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3456,
+   "postings": 3457,
    "err": ""
   },
   {
@@ -141,14 +141,14 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2614,
+   "postings": 2623,
    "err": ""
   },
   {
    "company": "Applied Intuition",
    "ats": "ashby",
    "ok": true,
-   "postings": 250,
+   "postings": 244,
    "err": ""
   },
   {
@@ -274,7 +274,7 @@
    "company": "Waymo",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 320,
+   "postings": 321,
    "err": ""
   },
   {
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -568,7 +568,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 774,
+   "postings": 775,
    "err": ""
   },
   {
@@ -673,7 +673,7 @@
    "company": "Zoox",
    "ats": "lever",
    "ok": true,
-   "postings": 264,
+   "postings": 266,
    "err": ""
   },
   {
@@ -739,8 +739,158 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 498,
+ "count": 503,
  "items": [
+  {
+   "company": "Microsoft",
+   "title": "Security Research Intern, SPEAR Team",
+   "location": "Redmond, WA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/232?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-16T21:49Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-16T21:54Z",
+   "due_hour_utc": "2026-12-16T22:00Z",
+   "due_half_hour_utc": "2026-12-16T22:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-16T22:00Z"
+  },
+  {
+   "company": "ABB",
+   "title": "Lean Challenge Manufacturing Intern - Summer 2027",
+   "location": "Selmer, Tennessee, USA",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-abb-external-career-page-JR00056233?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-16T21:49Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-16T21:54Z",
+   "due_hour_utc": "2026-12-16T22:00Z",
+   "due_half_hour_utc": "2026-12-16T22:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-16T22:00Z"
+  },
+  {
+   "company": "Genentech",
+   "title": "2027 Summer Intern - Computational Sciences Center of Excellence (CsCOE) - Analytics and...",
+   "location": "South San Francisco",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-132040?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-16T21:49Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-16T21:54Z",
+   "due_hour_utc": "2026-12-16T22:00Z",
+   "due_half_hour_utc": "2026-12-16T22:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-16T22:00Z"
+  },
+  {
+   "company": "Red Bull",
+   "title": "2027 Internship, Summer - Control Room Operations",
+   "location": "Harrison, NJ",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/sr-RedBull-744000167524060?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-16T21:49Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-16T21:54Z",
+   "due_hour_utc": "2026-12-16T22:00Z",
+   "due_half_hour_utc": "2026-12-16T22:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-16T22:00Z"
+  },
+  {
+   "company": "Institute for Building Technology and Safety",
+   "title": "AI Customer Contact Testing Intern",
+   "location": "Ashburn, VA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/231?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-16T21:49Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": true,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-16T21:54Z",
+   "due_hour_utc": "2026-12-16T22:00Z",
+   "due_half_hour_utc": "2026-12-16T22:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-16T22:00Z"
+  },
   {
    "company": "HPE",
    "title": "Supply Chain Order Manager Intern",
