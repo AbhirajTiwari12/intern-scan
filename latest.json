@@ -1,22 +1,47 @@
 {
- "run_utc": "2026-12-16T11:36:31Z",
- "elapsed_s": 305.7,
- "new_count": 1,
+ "run_utc": "2026-12-16T11:46:41Z",
+ "elapsed_s": 303.1,
+ "new_count": 2,
  "new": [
   {
+   "company": "Twenty-Six Defense",
+   "title": "Electrical Engineer Intern",
+   "location": "Roanoke, VA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.dayforcehcm.com/en-US/twentysixd/ESACAREERSITE/jobs/10753",
+   "posted_utc": "2026-12-15T05:00Z",
+   "posted_hours_ago": 30.8,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-16T11:46Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": true
+  },
+  {
    "company": "Nokia",
-   "title": "AI Driven Networks - PFE Internship Morocco",
+   "title": "Automation-Driven IP Networking - Internship Morocco PFE",
    "location": "Morocco",
    "tier": "unrated",
    "group": "4",
    "crucial": false,
    "group_label": "Group 4 (big non-tech company)",
    "pursuing": false,
-   "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42719",
+   "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42718",
    "posted_utc": "2026-12-16T12:00Z",
-   "posted_hours_ago": -0.4,
+   "posted_hours_ago": -0.2,
    "posted_precision": "exact",
-   "first_seen_utc": "2026-12-16T11:36Z",
+   "first_seen_utc": "2026-12-16T11:46Z",
    "terms": [],
    "source": [
     "direct:oracle"
@@ -30,7 +55,7 @@
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18199,
+   "items": 18202,
    "errors": 0
   },
   "zapply": {
@@ -75,12 +100,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 39958,
+   "items": 39961,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16876,
+   "items": 16875,
    "errors": 16
   },
   "direct:apple": {
@@ -94,9 +119,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 20,
-   "items": 1100,
-   "errors": 80
+   "ok": 17,
+   "items": 927,
+   "errors": 78
   },
   "direct:google": {
    "ok": 1,
@@ -115,7 +140,7 @@
   },
   "direct:lever": {
    "ok": 138,
-   "items": 6642,
+   "items": 6849,
    "errors": 4
   },
   "direct:workable": {
@@ -124,9 +149,9 @@
    "errors": 5
   },
   "direct:eightfold": {
-   "ok": 9,
-   "items": 414,
-   "errors": 1
+   "ok": 10,
+   "items": 471,
+   "errors": 0
   },
   "direct:rippling": {
    "ok": 61,
@@ -170,7 +195,7 @@
   },
   "direct:ibm": {
    "ok": 1,
-   "items": 199,
+   "items": 200,
    "errors": 0
   },
   "direct:bamboohr": {
@@ -185,32 +210,32 @@
   }
  },
  "blocked_families": [],
- "errors": 132,
+ "errors": 129,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 973,
+ "skipped_out_of_time": 978,
  "family_seconds": {
-  "workday": 1748,
-  "greenhouse": 357,
-  "lever": 266,
-  "oracle": 151,
-  "ashby": 77,
-  "icims": 77,
-  "successfactors": 52,
-  "jibe": 49,
-  "eightfold": 49,
-  "smartrecruiters": 30,
-  "bamboohr": 24,
-  "avature": 19,
-  "workable": 14,
+  "workday": 1708,
+  "lever": 335,
+  "oracle": 130,
+  "greenhouse": 65,
+  "icims": 51,
+  "ashby": 45,
+  "successfactors": 38,
+  "jibe": 37,
+  "eightfold": 29,
+  "smartrecruiters": 25,
+  "bamboohr": 16,
+  "avature": 15,
   "rippling": 12,
-  "tiktok": 5,
-  "ibm": 4,
-  "google": 4,
-  "amazon": 3,
-  "talentbrew": 2,
+  "workable": 10,
+  "tiktok": 6,
+  "google": 3,
   "deshaw": 2,
-  "recruitee": 2,
+  "amazon": 1,
+  "ibm": 1,
+  "talentbrew": 1,
+  "recruitee": 1,
   "apple": 1
  }
 }
