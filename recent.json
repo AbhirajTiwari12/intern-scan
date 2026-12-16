@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-16T00:28:20Z",
+ "generated_utc": "2026-12-16T00:38:33Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-16T00:23:17Z",
-  "elapsed_s": 303.2,
-  "new_count": 1,
-  "errors": 159,
+  "run_utc": "2026-12-16T00:33:27Z",
+  "elapsed_s": 305.7,
+  "new_count": 3,
+  "errors": 142,
   "blocked_families": [],
-  "skipped_out_of_time": 968,
-  "direct_boards_ok": 1741,
-  "direct_boards_errors": 159,
+  "skipped_out_of_time": 971,
+  "direct_boards_ok": 1755,
+  "direct_boards_errors": 142,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -113,7 +113,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3524,
+   "postings": 3525,
    "err": ""
   },
   {
@@ -141,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2609,
+   "postings": 2610,
    "err": ""
   },
   {
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -739,8 +739,98 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 358,
+ "count": 361,
  "items": [
+  {
+   "company": "ASML",
+   "title": "Internship - Diagnostics and Data Intelligence",
+   "location": "Austin, TX, USA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": true,
+   "url": "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00361195?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-16T00:33Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-16T00:38Z",
+   "due_hour_utc": "2026-12-16T01:00Z",
+   "due_half_hour_utc": "2026-12-16T01:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-16T01:00Z"
+  },
+  {
+   "company": "CoBot",
+   "title": "Mechanical Engineering Intern \u2013 Rising Freshmen, Sophomores & Juniors",
+   "location": "Santa Clara",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/ashby-cobot-f4dc3335-555e-4b6e-9b47-5340cd8bafe1?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-16T00:33Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-16T00:38Z",
+   "due_hour_utc": "2026-12-16T01:00Z",
+   "due_half_hour_utc": "2026-12-16T01:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-16T01:00Z"
+  },
+  {
+   "company": "CoBot",
+   "title": "Mechanical Engineer Intern, Design & Validation",
+   "location": "Santa Clara",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/ashby-cobot-55e5c261-148e-4447-b1e9-b0cdb4f3df9a?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-16T00:33Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-16T00:38Z",
+   "due_hour_utc": "2026-12-16T01:00Z",
+   "due_half_hour_utc": "2026-12-16T01:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-16T01:00Z"
+  },
   {
    "company": "CoBot",
    "title": "Mechanical Engineer Intern \u2014 Rising Senior",
