@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-16T19:52:12Z",
+ "generated_utc": "2026-12-16T20:02:26Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-16T19:47:06Z",
-  "elapsed_s": 305.7,
-  "new_count": 4,
-  "errors": 139,
+  "run_utc": "2026-12-16T19:57:21Z",
+  "elapsed_s": 304.2,
+  "new_count": 1,
+  "errors": 133,
   "blocked_families": [],
-  "skipped_out_of_time": 977,
-  "direct_boards_ok": 1752,
-  "direct_boards_errors": 139,
+  "skipped_out_of_time": 980,
+  "direct_boards_ok": 1755,
+  "direct_boards_errors": 133,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -603,7 +603,7 @@
    "company": "Skydio",
    "ats": "ashby",
    "ok": true,
-   "postings": 190,
+   "postings": 191,
    "err": ""
   },
   {
@@ -739,8 +739,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 468,
+ "count": 469,
  "items": [
+  {
+   "company": "Skydio",
+   "title": "Communications Intern",
+   "location": "San Mateo, California, United States",
+   "tier": "B+",
+   "group": "top",
+   "crucial": true,
+   "group_label": "Top tier (B+ or above)",
+   "pursuing": false,
+   "url": "https://jobs.ashbyhq.com/skydio/1aea0bdd-0aa0-4aa7-b472-dd849cb07408",
+   "posted_utc": "2026-12-16T19:51Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-16T19:57Z",
+   "terms": [],
+   "source": [
+    "direct:ashby"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "top",
+   "published_utc": "2026-12-16T20:02Z",
+   "due_hour_utc": "2026-12-16T21:00Z",
+   "due_half_hour_utc": "2026-12-16T20:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-16T20:30Z"
+  },
   {
    "company": "Samsung Research America Internship",
    "title": "2027 Summer Intern, Speech Research (ASR Interpretability)",
