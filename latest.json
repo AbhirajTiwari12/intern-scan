@@ -1,53 +1,31 @@
 {
- "run_utc": "2026-12-16T16:22:26Z",
- "elapsed_s": 304.3,
- "new_count": 2,
+ "run_utc": "2026-12-16T16:32:42Z",
+ "elapsed_s": 304.8,
+ "new_count": 0,
  "new": [
   {
-   "company": "Lockheed Martin",
-   "title": "Reliability Engineer Intern - N5",
-   "location": "Orlando, FL, US",
-   "tier": "C",
-   "group": "1",
+   "company": "Peraton",
+   "title": "Summer 2027 Business Information Technology Intern",
+   "location": "Reston, Virginia, United States",
+   "tier": "C-",
+   "group": "2",
    "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
+   "group_label": "Group 2 (C- tier)",
    "pursuing": false,
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477028575",
-   "posted_utc": "2026-12-16T15:52Z",
-   "posted_hours_ago": 0.5,
+   "url": "https://careers-peraton.icims.com/jobs/170088/login",
+   "posted_utc": "2026-12-16T16:27Z",
+   "posted_hours_ago": 0.1,
    "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-16T16:22Z",
+   "first_seen_utc": "2026-12-16T16:32Z",
    "terms": [],
    "source": [
-    "direct:eightfold"
+    "direct:jibe"
    ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
+   "eligibility": "citizen_or_clearance",
+   "eligibility_note": "owerPoint, MS Word, MS Visio. US Citizenship with ability to obtain/maintain a government security clearance. Desired Qualifications: Previous work experience through side projects or previous inter",
    "citizen_heavy_company": true,
-   "dc_area": false
-  },
-  {
-   "company": "Howmet Aerospace",
-   "title": "Engineer Intern",
-   "location": "Winsted, CT, United States",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/121213",
-   "posted_utc": "2026-12-16T12:00Z",
-   "posted_hours_ago": 4.4,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-16T16:22Z",
-   "terms": [],
-   "source": [
-    "direct:oracle"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
+   "dc_area": true,
+   "skip_reason": "posting requires U.S. citizenship or a clearance"
   }
  ],
  "sources": {
@@ -98,12 +76,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 39920,
+   "items": 39929,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16878,
+   "items": 16882,
    "errors": 16
   },
   "direct:apple": {
@@ -117,9 +95,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 17,
-   "items": 958,
-   "errors": 101
+   "ok": 22,
+   "items": 1213,
+   "errors": 79
   },
   "direct:google": {
    "ok": 1,
@@ -128,17 +106,17 @@
   },
   "direct:icims": {
    "ok": 167,
-   "items": 1098,
+   "items": 1097,
    "errors": 2
   },
   "direct:jibe": {
-   "ok": 81,
-   "items": 1678,
-   "errors": 0
+   "ok": 80,
+   "items": 1673,
+   "errors": 1
   },
   "direct:lever": {
    "ok": 139,
-   "items": 7090,
+   "items": 7086,
    "errors": 3
   },
   "direct:workable": {
@@ -148,12 +126,12 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 475,
+   "items": 474,
    "errors": 0
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 2065,
+   "items": 2071,
    "errors": 4
   },
   "direct:amazon": {
@@ -187,9 +165,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1133,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -198,7 +176,7 @@
   },
   "direct:bamboohr": {
    "ok": 47,
-   "items": 821,
+   "items": 820,
    "errors": 0
   },
   "direct:recruitee": {
@@ -208,32 +186,32 @@
   }
  },
  "blocked_families": [],
- "errors": 151,
+ "errors": 131,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 955,
+ "skipped_out_of_time": 972,
  "family_seconds": {
-  "workday": 1718,
-  "jibe": 214,
-  "greenhouse": 206,
-  "oracle": 148,
-  "lever": 99,
-  "successfactors": 72,
-  "icims": 64,
-  "ashby": 47,
-  "eightfold": 42,
-  "smartrecruiters": 31,
-  "bamboohr": 21,
-  "avature": 19,
-  "workable": 13,
-  "ibm": 10,
-  "rippling": 10,
+  "workday": 1756,
+  "lever": 190,
+  "oracle": 125,
+  "greenhouse": 65,
+  "successfactors": 52,
+  "eightfold": 50,
+  "ashby": 42,
+  "smartrecruiters": 33,
+  "icims": 32,
+  "jibe": 27,
+  "avature": 15,
+  "bamboohr": 13,
+  "rippling": 13,
+  "workable": 7,
   "tiktok": 4,
   "google": 3,
-  "talentbrew": 3,
-  "deshaw": 2,
-  "recruitee": 2,
+  "ibm": 2,
+  "deshaw": 1,
+  "recruitee": 1,
+  "talentbrew": 1,
   "amazon": 1,
-  "apple": 1
+  "apple": 0
  }
 }
