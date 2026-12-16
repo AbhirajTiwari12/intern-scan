@@ -1,8 +1,78 @@
 {
- "run_utc": "2026-12-16T09:03:32Z",
+ "run_utc": "2026-12-16T09:13:45Z",
  "elapsed_s": 304.2,
- "new_count": 0,
- "new": [],
+ "new_count": 3,
+ "new": [
+  {
+   "company": "Corning",
+   "title": "Working Student  - Technical Equipment Coordinator (m/f/d)",
+   "location": "",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://corningjobs.corning.com/job/Berlin-Working-Student-Technical-Equipment-Coordinator-%28mfd%29-10117/1451271900/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-16T09:13Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Smartsheet Job Ads",
+   "title": "Revenue Operations Analytics Intern",
+   "location": "Bellevue, WA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/22w?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-16T09:13Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Arizona Public Service",
+   "title": "Palo Verde Engineering Summer Internship (Mechanical/Chemical)",
+   "location": "",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://careers.aps.com/job/TONOPAH-Palo-Verde-Engineering-Summer-Internship-%28MechanicalChemical%29-AZ-85354/1422194400/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-16T09:13Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -36,7 +106,7 @@
   },
   "vanshb03": {
    "ok": 1,
-   "items": 2387,
+   "items": 2388,
    "errors": 0
   },
   "speedyapply": {
@@ -51,7 +121,7 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 39966,
+   "items": 39963,
    "errors": 19
   },
   "direct:ashby": {
@@ -70,13 +140,13 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 17,
-   "items": 913,
-   "errors": 94
+   "ok": 16,
+   "items": 902,
+   "errors": 90
   },
   "direct:google": {
    "ok": 1,
-   "items": 59,
+   "items": 60,
    "errors": 0
   },
   "direct:icims": {
@@ -90,9 +160,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 138,
-   "items": 7088,
-   "errors": 4
+   "ok": 139,
+   "items": 7096,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 79,
@@ -140,9 +210,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1136,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +231,32 @@
   }
  },
  "blocked_families": [],
- "errors": 145,
+ "errors": 141,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 962,
+ "skipped_out_of_time": 967,
  "family_seconds": {
-  "workday": 1702,
-  "lever": 348,
-  "greenhouse": 185,
-  "oracle": 131,
-  "icims": 42,
-  "successfactors": 39,
-  "eightfold": 36,
-  "jibe": 34,
-  "ashby": 33,
-  "smartrecruiters": 26,
-  "bamboohr": 16,
-  "avature": 15,
-  "rippling": 11,
-  "workable": 9,
-  "tiktok": 7,
-  "google": 2,
-  "ibm": 2,
+  "workday": 1712,
+  "oracle": 144,
+  "icims": 75,
+  "lever": 75,
+  "successfactors": 73,
+  "greenhouse": 58,
+  "ashby": 57,
+  "jibe": 55,
+  "smartrecruiters": 30,
+  "bamboohr": 24,
+  "eightfold": 18,
+  "avature": 17,
+  "workable": 14,
+  "rippling": 9,
+  "tiktok": 6,
+  "google": 3,
   "talentbrew": 2,
-  "deshaw": 1,
-  "recruitee": 1,
+  "ibm": 2,
+  "recruitee": 2,
+  "deshaw": 2,
   "amazon": 1,
-  "apple": 0
+  "apple": 1
  }
 }
