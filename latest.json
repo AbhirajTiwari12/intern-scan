@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-16T17:44:03Z",
- "elapsed_s": 304.7,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-16T17:54:17Z",
+ "elapsed_s": 303.7,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Standard Aero",
+   "title": "Engineering Intern (Metallurgical Engineering)",
+   "location": "Dallas, TX, United States",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10734",
+   "posted_utc": "2026-12-16T12:00Z",
+   "posted_hours_ago": 5.9,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-16T17:54Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -21,7 +45,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 358,
+   "items": 359,
    "errors": 0
   },
   "swejoblists": {
@@ -51,12 +75,12 @@
   },
   "direct:greenhouse": {
    "ok": 481,
-   "items": 38519,
+   "items": 38526,
    "errors": 38
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16883,
+   "items": 16884,
    "errors": 16
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 13,
-   "items": 793,
-   "errors": 88
+   "ok": 19,
+   "items": 1089,
+   "errors": 79
   },
   "direct:google": {
    "ok": 1,
@@ -86,13 +110,13 @@
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1683,
+   "items": 1682,
    "errors": 0
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7093,
-   "errors": 3
+   "ok": 138,
+   "items": 7053,
+   "errors": 4
   },
   "direct:workable": {
    "ok": 79,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 158,
+ "errors": 150,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 972,
+ "skipped_out_of_time": 975,
  "family_seconds": {
-  "workday": 1751,
-  "greenhouse": 357,
-  "lever": 211,
-  "oracle": 125,
-  "successfactors": 54,
-  "ashby": 51,
-  "icims": 43,
-  "jibe": 28,
-  "smartrecruiters": 26,
-  "eightfold": 25,
+  "workday": 1734,
+  "lever": 475,
+  "greenhouse": 382,
+  "oracle": 129,
+  "successfactors": 55,
+  "ashby": 55,
+  "eightfold": 49,
+  "icims": 42,
+  "jibe": 39,
+  "smartrecruiters": 27,
+  "bamboohr": 18,
   "avature": 16,
-  "bamboohr": 15,
-  "rippling": 14,
-  "workable": 8,
+  "rippling": 13,
+  "workable": 11,
   "tiktok": 4,
   "google": 3,
-  "talentbrew": 2,
-  "ibm": 2,
   "deshaw": 2,
+  "amazon": 2,
+  "ibm": 2,
   "recruitee": 1,
-  "amazon": 1,
+  "talentbrew": 1,
   "apple": 1
  }
 }
