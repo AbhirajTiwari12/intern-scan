@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-16T08:17:41Z",
+ "generated_utc": "2026-12-16T08:27:47Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-16T08:12:37Z",
-  "elapsed_s": 303.5,
+  "run_utc": "2026-12-16T08:22:44Z",
+  "elapsed_s": 303.1,
   "new_count": 0,
-  "errors": 155,
+  "errors": 163,
   "blocked_families": [],
-  "skipped_out_of_time": 955,
-  "direct_boards_ok": 1758,
-  "direct_boards_errors": 155,
+  "skipped_out_of_time": 967,
+  "direct_boards_ok": 1738,
+  "direct_boards_errors": 163,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -204,7 +204,7 @@
    "company": "Google",
    "ats": "google",
    "ok": true,
-   "postings": 59,
+   "postings": 60,
    "err": ""
   },
   {
@@ -267,7 +267,7 @@
    "company": "Tenstorrent",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 140,
+   "postings": 141,
    "err": ""
   },
   {
@@ -295,7 +295,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 172,
+   "postings": 173,
    "err": ""
   },
   {
@@ -568,7 +568,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 773,
+   "postings": 774,
    "err": ""
   },
   {
@@ -694,7 +694,7 @@
    "company": "Qualcomm",
    "ats": "eightfold",
    "ok": true,
-   "postings": 65,
+   "postings": 66,
    "err": ""
   },
   {
