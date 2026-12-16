@@ -1,26 +1,23 @@
 {
- "generated_utc": "2026-12-16T01:49:52Z",
+ "generated_utc": "2026-12-16T02:00:05Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-16T01:44:48Z",
-  "elapsed_s": 304.5,
-  "new_count": 0,
-  "errors": 164,
+  "run_utc": "2026-12-16T01:54:59Z",
+  "elapsed_s": 305.2,
+  "new_count": 3,
+  "errors": 121,
   "blocked_families": [],
-  "skipped_out_of_time": 965,
-  "direct_boards_ok": 1739,
-  "direct_boards_errors": 164,
+  "skipped_out_of_time": 985,
+  "direct_boards_ok": 1762,
+  "direct_boards_errors": 121,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
-   "GM",
    "Google DeepMind",
    "Groq",
-   "NVIDIA",
    "xAI"
   ]
  },
@@ -78,7 +75,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 789,
+   "postings": 788,
    "err": ""
   },
   {
@@ -98,9 +95,9 @@
   {
    "company": "NVIDIA",
    "ats": "workday",
-   "ok": false,
-   "postings": 247,
-   "err": "myworkdayjobs.com\", \"site\": \"NVIDIAExternalCareerSite\", \"tenant\": \"nvidia\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "postings": 246,
+   "err": ""
   },
   {
    "company": "Physical Intelligence",
@@ -113,7 +110,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3525,
+   "postings": 3527,
    "err": ""
   },
   {
@@ -162,7 +159,7 @@
    "company": "Cognition",
    "ats": "ashby",
    "ok": true,
-   "postings": 162,
+   "postings": 164,
    "err": ""
   },
   {
@@ -324,7 +321,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -343,9 +340,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 76,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -707,9 +704,9 @@
   {
    "company": "GM",
    "ats": "workday",
-   "ok": false,
-   "postings": 139,
-   "err": "rs.wd5.myworkdayjobs.com\", \"site\": \"Careers_GM\", \"tenant\": \"generalmotors\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "postings": 140,
+   "err": ""
   }
  ],
  "sections": [
@@ -739,8 +736,99 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 372,
+ "count": 375,
  "items": [
+  {
+   "company": "NVIDIA",
+   "title": "Industrial Automation and Simulation Intern, Omniverse Product Management - Summer 2027",
+   "location": "US, CA, Santa Clara",
+   "tier": "A",
+   "group": "top",
+   "crucial": true,
+   "group_label": "Top tier (B+ or above)",
+   "pursuing": true,
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Industrial-Automation-and-Simulation-Intern--Omniverse-Product-Management---Summer-2027_JR2030977",
+   "posted_utc": "2026-12-15T19:54Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-16T01:54Z",
+   "terms": [],
+   "source": [
+    "direct:workday",
+    "zapply"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-16T02:00Z",
+   "due_hour_utc": "2026-12-16T02:00Z",
+   "due_half_hour_utc": "2026-12-16T02:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-16T02:00Z"
+  },
+  {
+   "company": "NVIDIA",
+   "title": "AI Acceleration and Optimization Intern - 2027",
+   "location": "2 Locations",
+   "tier": "A",
+   "group": "top",
+   "crucial": true,
+   "group_label": "Top tier (B+ or above)",
+   "pursuing": true,
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Vietnam-Hanoi/AI-Acceleration-and-Optimization-Intern---2027_JR2031426",
+   "posted_utc": "2026-12-15T19:54Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-16T01:54Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-16T02:00Z",
+   "due_hour_utc": "2026-12-16T02:00Z",
+   "due_half_hour_utc": "2026-12-16T02:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-16T02:00Z"
+  },
+  {
+   "company": "Sephora",
+   "title": "eCommerce Engineering Intern",
+   "location": "San Francisco, CA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/21k?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-16T01:54Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-16T02:00Z",
+   "due_hour_utc": "2026-12-16T02:00Z",
+   "due_half_hour_utc": "2026-12-16T02:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-16T02:00Z"
+  },
   {
    "company": "Lucid",
    "title": "Intern, IT Applications Engineering, Summer 2027",
