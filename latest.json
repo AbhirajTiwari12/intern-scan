@@ -1,27 +1,73 @@
 {
- "run_utc": "2026-12-16T18:45:22Z",
- "elapsed_s": 304.3,
- "new_count": 1,
+ "run_utc": "2026-12-16T18:55:35Z",
+ "elapsed_s": 304.2,
+ "new_count": 3,
  "new": [
   {
-   "company": "Target",
-   "title": "Inventory Analyst Intern - Minneapolis, MN (Starting Summer, 2027)",
-   "location": "Minneapolis, MN",
-   "tier": "G4",
-   "group": "4",
+   "company": "Johnson & Johnson",
+   "title": "Materials Engineering Co-Op Summer 2027",
+   "location": "Jacksonville, Florida, United...",
+   "tier": "C-",
+   "group": "2",
    "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
+   "group_label": "Group 2 (C- tier)",
    "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-target-targetcareers-R0000450965?s=gh-internships-2027",
+   "url": "https://zapply.jobs/l/d/workday-jj-jj-R-101488?s=gh-internships-2027",
    "posted_utc": null,
    "posted_hours_ago": null,
    "posted_precision": "none",
-   "first_seen_utc": "2026-12-16T18:45Z",
+   "first_seen_utc": "2026-12-16T18:55Z",
    "terms": [],
    "source": [
     "zapply"
    ],
    "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "SAAZ Micro",
+   "title": "Engineering Intern",
+   "location": "Camarillo, California",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/bamboohr-saaz-56?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-16T18:55Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Allegiant Air",
+   "title": "Intern, Safety and Security - Summer 2027",
+   "location": "Las Vegas, NV",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.lever.co/allegiantair/e3de3667-7288-46b2-b004-f4777f75f6de",
+   "posted_utc": "2026-12-16T18:23Z",
+   "posted_hours_ago": 0.5,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-16T18:55Z",
+   "terms": [],
+   "source": [
+    "direct:lever"
+   ],
+   "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
    "dc_area": false
@@ -40,7 +86,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 332,
+   "items": 331,
    "errors": 0
   },
   "applyguy": {
@@ -80,7 +126,7 @@
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16891,
+   "items": 16886,
    "errors": 16
   },
   "direct:apple": {
@@ -94,9 +140,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 15,
-   "items": 866,
-   "errors": 100
+   "ok": 18,
+   "items": 1139,
+   "errors": 79
   },
   "direct:google": {
    "ok": 1,
@@ -105,18 +151,18 @@
   },
   "direct:icims": {
    "ok": 167,
-   "items": 1099,
+   "items": 1098,
    "errors": 2
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1678,
+   "items": 1677,
    "errors": 0
   },
   "direct:lever": {
-   "ok": 131,
-   "items": 6626,
-   "errors": 11
+   "ok": 139,
+   "items": 7088,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 79,
@@ -164,9 +210,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1132,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -180,37 +226,37 @@
   },
   "direct:recruitee": {
    "ok": 1,
-   "items": 189,
+   "items": 188,
    "errors": 0
   }
  },
  "blocked_families": [],
- "errors": 159,
+ "errors": 129,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 958,
+ "skipped_out_of_time": 976,
  "family_seconds": {
-  "workday": 1693,
-  "lever": 694,
-  "greenhouse": 164,
-  "oracle": 140,
-  "successfactors": 72,
-  "icims": 63,
-  "jibe": 50,
-  "eightfold": 49,
+  "workday": 1696,
+  "lever": 343,
+  "oracle": 136,
+  "greenhouse": 64,
   "ashby": 45,
-  "smartrecruiters": 30,
-  "bamboohr": 20,
-  "avature": 19,
-  "workable": 13,
-  "rippling": 10,
-  "tiktok": 4,
+  "successfactors": 43,
+  "icims": 42,
+  "jibe": 39,
+  "eightfold": 30,
+  "smartrecruiters": 26,
+  "bamboohr": 18,
+  "avature": 16,
+  "rippling": 13,
+  "workable": 12,
+  "tiktok": 6,
+  "ibm": 3,
   "google": 3,
-  "talentbrew": 3,
-  "ibm": 2,
   "deshaw": 2,
-  "recruitee": 1,
-  "amazon": 1,
+  "recruitee": 2,
+  "amazon": 2,
+  "talentbrew": 2,
   "apple": 1
  }
 }
