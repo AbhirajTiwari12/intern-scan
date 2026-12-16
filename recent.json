@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-16T21:24:29Z",
+ "generated_utc": "2026-12-16T21:34:44Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-16T21:19:24Z",
-  "elapsed_s": 304.5,
-  "new_count": 3,
-  "errors": 153,
+  "run_utc": "2026-12-16T21:29:41Z",
+  "elapsed_s": 303.5,
+  "new_count": 4,
+  "errors": 190,
   "blocked_families": [],
-  "skipped_out_of_time": 959,
-  "direct_boards_ok": 1756,
-  "direct_boards_errors": 153,
+  "skipped_out_of_time": 969,
+  "direct_boards_ok": 1709,
+  "direct_boards_errors": 190,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -29,7 +29,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 719,
+   "postings": 718,
    "err": ""
   },
   {
@@ -113,7 +113,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3457,
+   "postings": 3456,
    "err": ""
   },
   {
@@ -141,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2614,
+   "postings": 2616,
    "err": ""
   },
   {
@@ -274,7 +274,7 @@
    "company": "Waymo",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 321,
+   "postings": 320,
    "err": ""
   },
   {
@@ -309,7 +309,7 @@
    "company": "AMD",
    "ats": "jibe",
    "ok": true,
-   "postings": 7,
+   "postings": 6,
    "err": ""
   },
   {
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -540,7 +540,7 @@
    "company": "Point72",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 195,
+   "postings": 197,
    "err": ""
   },
   {
@@ -568,7 +568,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 779,
+   "postings": 774,
    "err": ""
   },
   {
@@ -739,8 +739,129 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 491,
+ "count": 495,
  "items": [
+  {
+   "company": "ASML",
+   "title": "Internship - Data Science & Computer Vision",
+   "location": "San Diego, CA, USA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": true,
+   "url": "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00361796?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-16T21:29Z",
+   "terms": [],
+   "source": [
+    "zapply",
+    "zapply-ml"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-16T21:34Z",
+   "due_hour_utc": "2026-12-16T22:00Z",
+   "due_half_hour_utc": "2026-12-16T22:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-16T22:00Z"
+  },
+  {
+   "company": "GE",
+   "title": "GE Vernova Steam Service Engineering Co-op - Spring 2027",
+   "location": "Richmond USA",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-gevernova-vernova-externalsite-R5061867?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-16T21:29Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-16T21:34Z",
+   "due_hour_utc": "2026-12-16T22:00Z",
+   "due_half_hour_utc": "2026-12-16T22:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-16T22:00Z"
+  },
+  {
+   "company": "Schneider Electric",
+   "title": "Software Engineer Intern",
+   "location": "Lake Forest, California, United States",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://careers-se.icims.com/jobs/149665/login",
+   "posted_utc": "2026-12-16T12:00Z",
+   "posted_hours_ago": 9.5,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-16T21:29Z",
+   "terms": [],
+   "source": [
+    "direct:jibe"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-16T21:34Z",
+   "due_hour_utc": "2026-12-16T22:00Z",
+   "due_half_hour_utc": "2026-12-16T22:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-16T22:00Z"
+  },
+  {
+   "company": "Genentech",
+   "title": "2027 Summer Intern - Data and Digital Catalysts",
+   "location": "South San Francisco",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-132043?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-16T21:29Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-16T21:34Z",
+   "due_hour_utc": "2026-12-16T22:00Z",
+   "due_half_hour_utc": "2026-12-16T22:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-16T22:00Z"
+  },
   {
    "company": "Anduril",
    "title": "2027 Software Engineer Intern - Connected Warfare",
