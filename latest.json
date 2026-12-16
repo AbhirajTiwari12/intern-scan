@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-16T13:18:33Z",
- "elapsed_s": 303.4,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-16T13:28:51Z",
+ "elapsed_s": 303.5,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Mayo Clinic",
+   "title": "Intern-Undergraduate",
+   "location": "Rochester, MN, United States",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/397857",
+   "posted_utc": "2026-12-16T12:00Z",
+   "posted_hours_ago": 1.5,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-16T13:28Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -50,9 +74,9 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 500,
-   "items": 39939,
-   "errors": 19
+   "ok": 482,
+   "items": 38558,
+   "errors": 37
   },
   "direct:ashby": {
    "ok": 388,
@@ -70,8 +94,8 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 14,
-   "items": 669,
+   "ok": 19,
+   "items": 1103,
    "errors": 93
   },
   "direct:google": {
@@ -91,7 +115,7 @@
   },
   "direct:lever": {
    "ok": 139,
-   "items": 7095,
+   "items": 7096,
    "errors": 3
   },
   "direct:workable": {
@@ -106,7 +130,7 @@
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 2069,
+   "items": 2067,
    "errors": 4
   },
   "direct:amazon": {
@@ -116,7 +140,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4292,
+   "items": 4291,
    "errors": 0
   },
   "direct:avature": {
@@ -126,7 +150,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4335,
+   "items": 4334,
    "errors": 0
   },
   "direct:tiktok": {
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
-   "items": 1136,
-   "errors": 2
+   "ok": 47,
+   "items": 911,
+   "errors": 13
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,28 +185,28 @@
   }
  },
  "blocked_families": [],
- "errors": 144,
+ "errors": 173,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 966,
+ "skipped_out_of_time": 961,
  "family_seconds": {
-  "workday": 1725,
-  "lever": 285,
-  "greenhouse": 143,
-  "oracle": 123,
-  "successfactors": 53,
-  "ashby": 34,
-  "icims": 26,
-  "jibe": 25,
-  "smartrecruiters": 24,
-  "eightfold": 21,
-  "avature": 16,
-  "bamboohr": 14,
+  "workday": 1684,
+  "greenhouse": 317,
+  "successfactors": 254,
+  "lever": 155,
+  "oracle": 110,
+  "ashby": 36,
+  "eightfold": 29,
+  "smartrecruiters": 26,
+  "icims": 21,
+  "jibe": 18,
+  "avature": 15,
+  "bamboohr": 13,
   "rippling": 12,
-  "tiktok": 8,
-  "workable": 7,
-  "ibm": 3,
-  "google": 2,
+  "workable": 8,
+  "tiktok": 5,
+  "google": 3,
+  "ibm": 2,
   "deshaw": 1,
   "recruitee": 1,
   "talentbrew": 1,
