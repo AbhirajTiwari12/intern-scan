@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-16T00:18:10Z",
+ "generated_utc": "2026-12-16T00:28:20Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-16T00:13:06Z",
-  "elapsed_s": 303.3,
-  "new_count": 6,
-  "errors": 174,
+  "run_utc": "2026-12-16T00:23:17Z",
+  "elapsed_s": 303.2,
+  "new_count": 1,
+  "errors": 159,
   "blocked_families": [],
-  "skipped_out_of_time": 959,
-  "direct_boards_ok": 1735,
-  "direct_boards_errors": 174,
+  "skipped_out_of_time": 968,
+  "direct_boards_ok": 1741,
+  "direct_boards_errors": 159,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -120,7 +120,7 @@
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 734,
+   "postings": 735,
    "err": ""
   },
   {
@@ -141,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2608,
+   "postings": 2609,
    "err": ""
   },
   {
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -442,7 +442,7 @@
    "company": "Helion",
    "ats": "ashby",
    "ok": true,
-   "postings": 58,
+   "postings": 59,
    "err": ""
   },
   {
@@ -739,8 +739,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 357,
+ "count": 358,
  "items": [
+  {
+   "company": "CoBot",
+   "title": "Mechanical Engineer Intern \u2014 Rising Senior",
+   "location": "Santa Clara",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/ashby-cobot-bf3aded4-d792-4ad1-b3c8-af21f642a494?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-16T00:23Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-16T00:28Z",
+   "due_hour_utc": "2026-12-16T01:00Z",
+   "due_half_hour_utc": "2026-12-16T00:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-16T01:00Z"
+  },
   {
    "company": "Meta",
    "title": "Optical Engineer Intern - Display Systems Engineering",
