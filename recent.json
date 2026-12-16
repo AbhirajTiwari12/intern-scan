@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-16T21:54:58Z",
+ "generated_utc": "2026-12-16T22:05:10Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-16T21:49:55Z",
+  "run_utc": "2026-12-16T22:00:07Z",
   "elapsed_s": 303.2,
-  "new_count": 5,
-  "errors": 166,
+  "new_count": 0,
+  "errors": 162,
   "blocked_families": [],
-  "skipped_out_of_time": 966,
-  "direct_boards_ok": 1736,
-  "direct_boards_errors": 166,
+  "skipped_out_of_time": 971,
+  "direct_boards_ok": 1735,
+  "direct_boards_errors": 162,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -21,6 +21,7 @@
    "Google DeepMind",
    "Groq",
    "NVIDIA",
+   "Qualcomm",
    "xAI"
   ]
  },
@@ -141,7 +142,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2623,
+   "postings": 2622,
    "err": ""
   },
   {
@@ -155,7 +156,7 @@
    "company": "Cerebras",
    "ats": "ashby",
    "ok": true,
-   "postings": 112,
+   "postings": 113,
    "err": ""
   },
   {
@@ -267,14 +268,14 @@
    "company": "Tenstorrent",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 144,
+   "postings": 143,
    "err": ""
   },
   {
    "company": "Waymo",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 321,
+   "postings": 322,
    "err": ""
   },
   {
@@ -295,7 +296,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 175,
+   "postings": 174,
    "err": ""
   },
   {
@@ -568,7 +569,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 775,
+   "postings": 776,
    "err": ""
   },
   {
@@ -693,9 +694,9 @@
   {
    "company": "Qualcomm",
    "ats": "eightfold",
-   "ok": true,
+   "ok": false,
    "postings": 66,
-   "err": ""
+   "err": "direct:eightfold {\"ats\": \"eightfold\", \"slug\": \"qualcomm\"}: HTTPError HTTP Error 429: TOO MANY REQUESTS"
   },
   {
    "company": "Reliable Robotics",

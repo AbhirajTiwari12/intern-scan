@@ -1,124 +1,8 @@
 {
- "run_utc": "2026-12-16T21:49:55Z",
+ "run_utc": "2026-12-16T22:00:07Z",
  "elapsed_s": 303.2,
- "new_count": 5,
- "new": [
-  {
-   "company": "Microsoft",
-   "title": "Security Research Intern, SPEAR Team",
-   "location": "Redmond, WA",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/232?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-16T21:49Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "ABB",
-   "title": "Lean Challenge Manufacturing Intern - Summer 2027",
-   "location": "Selmer, Tennessee, USA",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-abb-external-career-page-JR00056233?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-16T21:49Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "Genentech",
-   "title": "2027 Summer Intern - Computational Sciences Center of Excellence (CsCOE) - Analytics and...",
-   "location": "South San Francisco",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-132040?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-16T21:49Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "Red Bull",
-   "title": "2027 Internship, Summer - Control Room Operations",
-   "location": "Harrison, NJ",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/sr-RedBull-744000167524060?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-16T21:49Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "Institute for Building Technology and Safety",
-   "title": "AI Customer Contact Testing Intern",
-   "location": "Ashburn, VA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/231?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-16T21:49Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": true
-  }
- ],
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -132,7 +16,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 331,
+   "items": 332,
    "errors": 0
   },
   "applyguy": {
@@ -166,13 +50,13 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 482,
-   "items": 38538,
-   "errors": 37
+   "ok": 481,
+   "items": 38543,
+   "errors": 38
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16882,
+   "items": 16883,
    "errors": 16
   },
   "direct:apple": {
@@ -186,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 10,
-   "items": 603,
-   "errors": 97
+   "ok": 13,
+   "items": 756,
+   "errors": 89
   },
   "direct:google": {
    "ok": 1,
@@ -206,9 +90,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7119,
-   "errors": 3
+   "ok": 138,
+   "items": 6664,
+   "errors": 4
   },
   "direct:workable": {
    "ok": 79,
@@ -216,13 +100,13 @@
    "errors": 5
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 479,
-   "errors": 0
+   "ok": 9,
+   "items": 413,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 2046,
+   "items": 2050,
    "errors": 4
   },
   "direct:amazon": {
@@ -232,7 +116,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4276,
+   "items": 4275,
    "errors": 0
   },
   "direct:avature": {
@@ -242,7 +126,7 @@
   },
   "direct:oracle": {
    "ok": 102,
-   "items": 4289,
+   "items": 4288,
    "errors": 1
   },
   "direct:tiktok": {
@@ -256,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
-   "items": 1135,
-   "errors": 1
+   "ok": 58,
+   "items": 1136,
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -277,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 166,
+ "errors": 162,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 966,
+ "skipped_out_of_time": 971,
  "family_seconds": {
-  "workday": 1698,
-  "greenhouse": 333,
-  "lever": 177,
-  "oracle": 123,
-  "icims": 43,
-  "ashby": 42,
-  "eightfold": 40,
-  "successfactors": 35,
-  "jibe": 26,
-  "smartrecruiters": 25,
-  "bamboohr": 14,
-  "avature": 14,
-  "rippling": 14,
-  "workable": 9,
-  "tiktok": 7,
-  "ibm": 4,
+  "workday": 1708,
+  "lever": 385,
+  "greenhouse": 372,
+  "oracle": 134,
+  "successfactors": 89,
+  "eightfold": 49,
+  "jibe": 40,
+  "icims": 40,
+  "ashby": 37,
+  "smartrecruiters": 29,
+  "bamboohr": 25,
+  "avature": 16,
+  "rippling": 13,
+  "workable": 12,
+  "tiktok": 6,
   "google": 3,
+  "ibm": 2,
+  "talentbrew": 2,
   "deshaw": 2,
   "amazon": 1,
   "recruitee": 1,
-  "talentbrew": 1,
   "apple": 1
  }
 }
