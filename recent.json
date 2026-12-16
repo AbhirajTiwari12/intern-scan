@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-16T19:11:02Z",
+ "generated_utc": "2026-12-16T19:21:14Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-16T19:05:58Z",
-  "elapsed_s": 303.5,
-  "new_count": 3,
-  "errors": 168,
+  "run_utc": "2026-12-16T19:16:11Z",
+  "elapsed_s": 303.4,
+  "new_count": 0,
+  "errors": 159,
   "blocked_families": [],
-  "skipped_out_of_time": 962,
+  "skipped_out_of_time": 971,
   "direct_boards_ok": 1738,
-  "direct_boards_errors": 168,
+  "direct_boards_errors": 159,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -57,7 +57,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 906,
+   "postings": 905,
    "err": ""
   },
   {
@@ -141,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2612,
+   "postings": 2611,
    "err": ""
   },
   {
@@ -288,7 +288,7 @@
    "company": "Agility Robotics",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 59,
+   "postings": 60,
    "err": ""
   },
   {
@@ -540,7 +540,7 @@
    "company": "Point72",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 195,
+   "postings": 194,
    "err": ""
   },
   {
