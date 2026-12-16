@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-16T22:05:10Z",
+ "generated_utc": "2026-12-16T22:15:20Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-16T22:00:07Z",
-  "elapsed_s": 303.2,
+  "run_utc": "2026-12-16T22:10:17Z",
+  "elapsed_s": 303.1,
   "new_count": 0,
-  "errors": 162,
+  "errors": 171,
   "blocked_families": [],
-  "skipped_out_of_time": 971,
-  "direct_boards_ok": 1735,
-  "direct_boards_errors": 162,
+  "skipped_out_of_time": 958,
+  "direct_boards_ok": 1739,
+  "direct_boards_errors": 171,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -21,7 +21,6 @@
    "Google DeepMind",
    "Groq",
    "NVIDIA",
-   "Qualcomm",
    "xAI"
   ]
  },
@@ -114,14 +113,14 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3457,
+   "postings": 3458,
    "err": ""
   },
   {
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 736,
+   "postings": 738,
    "err": ""
   },
   {
@@ -401,7 +400,7 @@
    "company": "Figure",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 28,
+   "postings": 27,
    "err": ""
   },
   {
@@ -694,9 +693,9 @@
   {
    "company": "Qualcomm",
    "ats": "eightfold",
-   "ok": false,
+   "ok": true,
    "postings": 66,
-   "err": "direct:eightfold {\"ats\": \"eightfold\", \"slug\": \"qualcomm\"}: HTTPError HTTP Error 429: TOO MANY REQUESTS"
+   "err": ""
   },
   {
    "company": "Reliable Robotics",
