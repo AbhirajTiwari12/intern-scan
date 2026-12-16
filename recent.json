@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-16T08:07:23Z",
+ "generated_utc": "2026-12-16T08:17:41Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-16T08:02:20Z",
-  "elapsed_s": 303.4,
+  "run_utc": "2026-12-16T08:12:37Z",
+  "elapsed_s": 303.5,
   "new_count": 0,
-  "errors": 166,
+  "errors": 155,
   "blocked_families": [],
-  "skipped_out_of_time": 966,
-  "direct_boards_ok": 1736,
-  "direct_boards_errors": 166,
+  "skipped_out_of_time": 955,
+  "direct_boards_ok": 1758,
+  "direct_boards_errors": 155,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -71,14 +71,14 @@
    "company": "D. E. Shaw",
    "ats": "deshaw",
    "ok": true,
-   "postings": 96,
+   "postings": 97,
    "err": ""
   },
   {
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 783,
+   "postings": 782,
    "err": ""
   },
   {
@@ -120,7 +120,7 @@
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 736,
+   "postings": 735,
    "err": ""
   },
   {
@@ -204,7 +204,7 @@
    "company": "Google",
    "ats": "google",
    "ok": true,
-   "postings": 60,
+   "postings": 59,
    "err": ""
   },
   {
@@ -694,7 +694,7 @@
    "company": "Qualcomm",
    "ats": "eightfold",
    "ok": true,
-   "postings": 66,
+   "postings": 65,
    "err": ""
   },
   {
@@ -739,7 +739,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 404,
+ "count": 403,
  "items": [
   {
    "company": "TikTok",
@@ -12995,36 +12995,6 @@
    "due_half_hour_utc": "2026-12-13T12:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-13T13:00Z"
-  },
-  {
-   "company": "Westinghouse Electric Company",
-   "title": "Summer Intern - Fluid Systems",
-   "location": "",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Fluid-Systems-PA-16066/1440911600/",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-13T08:10Z",
-   "terms": [],
-   "source": [
-    "direct:successfactors"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-13T08:15Z",
-   "due_hour_utc": "2026-12-13T09:00Z",
-   "due_half_hour_utc": "2026-12-13T08:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-13T09:00Z"
   }
  ],
  "backfill_count": 25,
