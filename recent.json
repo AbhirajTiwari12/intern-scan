@@ -1,25 +1,27 @@
 {
- "generated_utc": "2026-12-16T17:59:21Z",
+ "generated_utc": "2026-12-16T18:09:34Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-16T17:54:17Z",
-  "elapsed_s": 303.7,
+  "run_utc": "2026-12-16T18:04:29Z",
+  "elapsed_s": 304.6,
   "new_count": 1,
-  "errors": 150,
+  "errors": 110,
   "blocked_families": [],
-  "skipped_out_of_time": 975,
-  "direct_boards_ok": 1743,
-  "direct_boards_errors": 150,
+  "skipped_out_of_time": 994,
+  "direct_boards_ok": 1764,
+  "direct_boards_errors": 110,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
    "Groq",
    "NVIDIA",
+   "Qualcomm",
    "xAI"
   ]
  },
@@ -28,7 +30,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 716,
+   "postings": 717,
    "err": ""
   },
   {
@@ -112,7 +114,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3455,
+   "postings": 3454,
    "err": ""
   },
   {
@@ -140,7 +142,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2607,
+   "postings": 2608,
    "err": ""
   },
   {
@@ -342,9 +344,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 76,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -371,7 +373,7 @@
    "company": "Commonwealth Fusion",
    "ats": "lever",
    "ok": true,
-   "postings": 142,
+   "postings": 143,
    "err": ""
   },
   {
@@ -539,7 +541,7 @@
    "company": "Point72",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 197,
+   "postings": 196,
    "err": ""
   },
   {
@@ -692,9 +694,9 @@
   {
    "company": "Qualcomm",
    "ats": "eightfold",
-   "ok": true,
+   "ok": false,
    "postings": 66,
-   "err": ""
+   "err": "direct:eightfold {\"ats\": \"eightfold\", \"slug\": \"qualcomm\"}: HTTPError HTTP Error 429: TOO MANY REQUESTS"
   },
   {
    "company": "Reliable Robotics",
@@ -738,8 +740,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 444,
+ "count": 445,
  "items": [
+  {
+   "company": "Eaton",
+   "title": "National Account Manager - Bussmann Broker Wholesale & Co-op Accounts",
+   "location": "Charlotte, NC, US; PA,US; Beachwood, OH, US; Lathrup Village, MI, US; Glendale Heights, IL, US; Smyrna, GA, US",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://eaton.eightfold.ai/careers/job/687239622185",
+   "posted_utc": "2026-12-16T17:18Z",
+   "posted_hours_ago": 0.8,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-16T18:04Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-16T18:09Z",
+   "due_hour_utc": "2026-12-16T19:00Z",
+   "due_half_hour_utc": "2026-12-16T18:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-16T19:00Z"
+  },
   {
    "company": "Standard Aero",
    "title": "Engineering Intern (Metallurgical Engineering)",
