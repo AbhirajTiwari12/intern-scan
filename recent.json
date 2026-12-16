@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-16T13:43:59Z",
+ "generated_utc": "2026-12-16T13:54:11Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-16T13:38:55Z",
-  "elapsed_s": 303.9,
+  "run_utc": "2026-12-16T13:49:05Z",
+  "elapsed_s": 305.5,
   "new_count": 0,
-  "errors": 162,
+  "errors": 172,
   "blocked_families": [],
-  "skipped_out_of_time": 968,
-  "direct_boards_ok": 1738,
-  "direct_boards_errors": 162,
+  "skipped_out_of_time": 957,
+  "direct_boards_ok": 1739,
+  "direct_boards_errors": 172,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -29,7 +29,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 716,
+   "postings": 715,
    "err": ""
   },
   {
