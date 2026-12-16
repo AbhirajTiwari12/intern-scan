@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-16T03:21:49Z",
+ "generated_utc": "2026-12-16T03:31:54Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-16T03:16:45Z",
-  "elapsed_s": 303.4,
-  "new_count": 2,
-  "errors": 226,
+  "run_utc": "2026-12-16T03:26:50Z",
+  "elapsed_s": 303.9,
+  "new_count": 4,
+  "errors": 145,
   "blocked_families": [],
-  "skipped_out_of_time": 966,
-  "direct_boards_ok": 1676,
-  "direct_boards_errors": 226,
+  "skipped_out_of_time": 962,
+  "direct_boards_ok": 1761,
+  "direct_boards_errors": 145,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -20,7 +20,6 @@
    "GM",
    "Google DeepMind",
    "Groq",
-   "Hugging Face",
    "NVIDIA",
    "xAI"
   ]
@@ -325,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -449,9 +448,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": false,
+   "ok": true,
    "postings": 2,
-   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Intrinsic",
@@ -740,8 +739,128 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 388,
+ "count": 392,
  "items": [
+  {
+   "company": "NVIDIA",
+   "title": "Marketing Communications Intern- Local AI Summer 2027",
+   "location": "US, CA, Santa Clara",
+   "tier": "A",
+   "group": "top",
+   "crucial": true,
+   "group_label": "Top tier (B+ or above)",
+   "pursuing": true,
+   "url": "https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2030499?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-16T03:26Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-16T03:31Z",
+   "due_hour_utc": "2026-12-16T04:00Z",
+   "due_half_hour_utc": "2026-12-16T04:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-16T04:00Z"
+  },
+  {
+   "company": "Mouser",
+   "title": "Software Development Engineer Intern",
+   "location": "Mansfield, TX",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/22c?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-16T03:26Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-16T03:31Z",
+   "due_hour_utc": "2026-12-16T04:00Z",
+   "due_half_hour_utc": "2026-12-16T04:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-16T04:00Z"
+  },
+  {
+   "company": "Mouser",
+   "title": "Systems Engineer Intern",
+   "location": "Mansfield, TX",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/22d?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-16T03:26Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-16T03:31Z",
+   "due_hour_utc": "2026-12-16T04:00Z",
+   "due_half_hour_utc": "2026-12-16T04:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-16T04:00Z"
+  },
+  {
+   "company": "Mouser",
+   "title": "Artificial Intelligence Development Intern",
+   "location": "Mansfield, TX",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/22e?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-16T03:26Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-16T03:31Z",
+   "due_hour_utc": "2026-12-16T04:00Z",
+   "due_half_hour_utc": "2026-12-16T04:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-16T04:00Z"
+  },
   {
    "company": "Vizo Financial Corporate Credit Union",
    "title": "PAID Software Development Intern - Summer 2027 - REMOTE - MUST RESIDE IN PA",
