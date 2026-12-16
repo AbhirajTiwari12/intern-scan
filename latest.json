@@ -1,32 +1,8 @@
 {
- "run_utc": "2026-12-16T06:50:41Z",
- "elapsed_s": 304.6,
- "new_count": 1,
- "new": [
-  {
-   "company": "Johnson & Johnson",
-   "title": "Production Engineering Co-op",
-   "location": "Danvers, Massachusetts, United...",
-   "tier": "C-",
-   "group": "2",
-   "crucial": false,
-   "group_label": "Group 2 (C- tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-jj-jj-R-099226?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-16T06:50Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-16T07:01:01Z",
+ "elapsed_s": 303.5,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -40,7 +16,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 331,
+   "items": 330,
    "errors": 0
   },
   "applyguy": {
@@ -75,7 +51,7 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 40012,
+   "items": 39989,
    "errors": 19
   },
   "direct:ashby": {
@@ -94,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 18,
-   "items": 943,
-   "errors": 101
+   "ok": 12,
+   "items": 813,
+   "errors": 95
   },
   "direct:google": {
    "ok": 1,
@@ -119,9 +95,9 @@
    "errors": 3
   },
   "direct:workable": {
-   "ok": 79,
-   "items": 292,
-   "errors": 5
+   "ok": 26,
+   "items": 113,
+   "errors": 58
   },
   "direct:eightfold": {
    "ok": 10,
@@ -130,7 +106,7 @@
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 2063,
+   "items": 2067,
    "errors": 4
   },
   "direct:amazon": {
@@ -140,7 +116,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4290,
+   "items": 4291,
    "errors": 0
   },
   "direct:avature": {
@@ -164,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 56,
-   "items": 1086,
-   "errors": 4
+   "ok": 47,
+   "items": 911,
+   "errors": 13
   },
   "direct:ibm": {
    "ok": 1,
@@ -185,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 154,
+ "errors": 210,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 954,
+ "skipped_out_of_time": 966,
  "family_seconds": {
-  "workday": 1729,
+  "workable": 3372,
+  "workday": 1659,
+  "successfactors": 306,
   "oracle": 138,
-  "lever": 121,
-  "successfactors": 101,
-  "greenhouse": 74,
-  "ashby": 65,
-  "icims": 44,
-  "eightfold": 41,
-  "jibe": 40,
-  "smartrecruiters": 31,
-  "bamboohr": 21,
+  "lever": 131,
+  "icims": 66,
+  "jibe": 49,
+  "eightfold": 49,
+  "greenhouse": 46,
+  "smartrecruiters": 45,
+  "ashby": 41,
+  "bamboohr": 22,
   "avature": 17,
-  "rippling": 14,
-  "workable": 13,
-  "tiktok": 7,
-  "google": 4,
-  "deshaw": 2,
-  "ibm": 2,
-  "recruitee": 2,
+  "ibm": 9,
+  "rippling": 8,
+  "tiktok": 5,
+  "google": 3,
+  "deshaw": 1,
   "talentbrew": 1,
+  "recruitee": 1,
   "amazon": 1,
-  "apple": 1
+  "apple": 0
  }
 }
