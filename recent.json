@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-16T21:14:15Z",
+ "generated_utc": "2026-12-16T21:24:29Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-16T21:09:09Z",
-  "elapsed_s": 305.8,
-  "new_count": 5,
-  "errors": 171,
+  "run_utc": "2026-12-16T21:19:24Z",
+  "elapsed_s": 304.5,
+  "new_count": 3,
+  "errors": 153,
   "blocked_families": [],
-  "skipped_out_of_time": 957,
-  "direct_boards_ok": 1740,
-  "direct_boards_errors": 171,
+  "skipped_out_of_time": 959,
+  "direct_boards_ok": 1756,
+  "direct_boards_errors": 153,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -78,14 +78,14 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 779,
+   "postings": 778,
    "err": ""
   },
   {
    "company": "Five Rings",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 21,
+   "postings": 22,
    "err": ""
   },
   {
@@ -106,7 +106,7 @@
    "company": "Physical Intelligence",
    "ats": "ashby",
    "ok": true,
-   "postings": 41,
+   "postings": 40,
    "err": ""
   },
   {
@@ -197,7 +197,7 @@
    "company": "Figma",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 153,
+   "postings": 154,
    "err": ""
   },
   {
@@ -407,7 +407,7 @@
    "company": "Figure",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 113,
+   "postings": 114,
    "err": ""
   },
   {
@@ -638,7 +638,7 @@
    "company": "Varda",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 117,
+   "postings": 118,
    "err": ""
   },
   {
@@ -739,8 +739,98 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 488,
+ "count": 491,
  "items": [
+  {
+   "company": "Anduril",
+   "title": "2027 Software Engineer Intern - Connected Warfare",
+   "location": "Washington, District of Columbia, United States",
+   "tier": "A-",
+   "group": "top",
+   "crucial": true,
+   "group_label": "Top tier (B+ or above)",
+   "pursuing": false,
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5275839007?gh_jid=5275839007",
+   "posted_utc": "2026-12-16T21:16Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-16T21:19Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "us_person",
+   "eligibility_note": "nship to continue academic studies for at least one quarter or semester. &nbsp; Must be a U.S. Person due to required access to U.S. export-controlled information or facilities; U.S. clearanc",
+   "citizen_heavy_company": true,
+   "dc_area": true,
+   "critical": false,
+   "section": "top",
+   "published_utc": "2026-12-16T21:24Z",
+   "due_hour_utc": "2026-12-16T22:00Z",
+   "due_half_hour_utc": "2026-12-16T21:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-16T21:30Z"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Security Research: Internship Opportunities, SPEAR Team",
+   "location": "Redmond, WA, US",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114594",
+   "posted_utc": "2026-12-16T21:00Z",
+   "posted_hours_ago": 0.3,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-16T21:19Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-16T21:24Z",
+   "due_hour_utc": "2026-12-16T22:00Z",
+   "due_half_hour_utc": "2026-12-16T21:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-16T21:30Z"
+  },
+  {
+   "company": "Samsung Research America Internship",
+   "title": "2027 Summer Intern, Speech Research (Voice Isolation)",
+   "location": "665 Clyde Avenue, Mountain...",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/greenhouse-samsungresearchamericainternship-8983715002?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-16T21:19Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-16T21:24Z",
+   "due_hour_utc": "2026-12-16T22:00Z",
+   "due_half_hour_utc": "2026-12-16T21:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-16T21:30Z"
+  },
   {
    "company": "Planet",
    "title": "Intern, Communications",
