@@ -1,8 +1,55 @@
 {
- "run_utc": "2026-12-16T05:39:18Z",
- "elapsed_s": 304.3,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-16T05:49:32Z",
+ "elapsed_s": 304.7,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "Adobe",
+   "title": "2027 Intern - Integrated GTM Strategy",
+   "location": "San Jose",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-adobe-external-experienced-R173508?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-16T05:49Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Collaborative Robotics",
+   "title": "SWE Intern - Platform",
+   "location": "Santa Clara, CA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.ashbyhq.com/cobot/e51cd317-2fa5-4f58-8bd7-e3cd1e6d1f8a",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-16T05:49Z",
+   "terms": [],
+   "source": [
+    "speedyapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -21,7 +68,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 364,
+   "items": 367,
    "errors": 0
   },
   "swejoblists": {
@@ -41,7 +88,7 @@
   },
   "speedyapply": {
    "ok": 1,
-   "items": 751,
+   "items": 742,
    "errors": 0
   },
   "hardware-daily": {
@@ -50,13 +97,13 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 494,
-   "items": 39866,
-   "errors": 25
+   "ok": 484,
+   "items": 39477,
+   "errors": 35
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16867,
+   "items": 16868,
    "errors": 16
   },
   "direct:apple": {
@@ -70,9 +117,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 12,
-   "items": 632,
-   "errors": 103
+   "ok": 18,
+   "items": 1024,
+   "errors": 93
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +137,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 138,
-   "items": 6907,
-   "errors": 4
+   "ok": 139,
+   "items": 7091,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 79,
@@ -100,13 +147,13 @@
    "errors": 5
   },
   "direct:eightfold": {
-   "ok": 9,
-   "items": 414,
-   "errors": 1
+   "ok": 10,
+   "items": 470,
+   "errors": 0
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 2063,
+   "items": 2064,
    "errors": 4
   },
   "direct:amazon": {
@@ -161,32 +208,32 @@
   }
  },
  "blocked_families": [],
- "errors": 162,
+ "errors": 160,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 958,
+ "skipped_out_of_time": 962,
  "family_seconds": {
-  "workday": 1720,
-  "greenhouse": 350,
-  "lever": 318,
-  "oracle": 127,
-  "successfactors": 51,
-  "ashby": 45,
-  "eightfold": 39,
-  "icims": 32,
-  "jibe": 26,
-  "smartrecruiters": 25,
-  "bamboohr": 15,
-  "avature": 14,
-  "rippling": 14,
-  "workable": 7,
-  "tiktok": 4,
+  "workday": 1809,
+  "greenhouse": 363,
+  "lever": 232,
+  "oracle": 143,
+  "icims": 71,
+  "successfactors": 71,
+  "ashby": 62,
+  "jibe": 49,
+  "eightfold": 33,
+  "smartrecruiters": 32,
+  "bamboohr": 26,
+  "avature": 18,
+  "workable": 15,
+  "rippling": 12,
+  "tiktok": 5,
   "google": 3,
+  "amazon": 2,
   "ibm": 2,
-  "talentbrew": 1,
-  "deshaw": 1,
-  "amazon": 1,
+  "deshaw": 2,
   "recruitee": 1,
+  "talentbrew": 1,
   "apple": 1
  }
 }
