@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-16T02:56:12Z",
- "elapsed_s": 305.5,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-16T03:06:24Z",
+ "elapsed_s": 304.2,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Synopsys",
+   "title": "AI Agent Evaluation Intern",
+   "location": "",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://synopsys.avature.net/careers/JobDetail/AI-Agent-Evaluation-Intern-20034/20034",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-16T03:06Z",
+   "terms": [],
+   "source": [
+    "direct:avature"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -50,13 +74,13 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 481,
-   "items": 38656,
-   "errors": 38
+   "ok": 485,
+   "items": 38947,
+   "errors": 34
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16840,
+   "items": 16843,
    "errors": 16
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 23,
-   "items": 1154,
-   "errors": 76
+   "ok": 20,
+   "items": 991,
+   "errors": 75
   },
   "direct:google": {
    "ok": 1,
@@ -91,7 +115,7 @@
   },
   "direct:lever": {
    "ok": 139,
-   "items": 7089,
+   "items": 7092,
    "errors": 3
   },
   "direct:workable": {
@@ -116,7 +140,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4290,
+   "items": 4289,
    "errors": 0
   },
   "direct:avature": {
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1139,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 146,
+ "errors": 140,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 974,
+ "skipped_out_of_time": 978,
  "family_seconds": {
-  "workday": 1811,
-  "greenhouse": 350,
-  "lever": 136,
-  "oracle": 123,
-  "ashby": 56,
-  "successfactors": 49,
-  "icims": 35,
-  "jibe": 27,
-  "smartrecruiters": 23,
-  "eightfold": 23,
-  "bamboohr": 15,
-  "rippling": 14,
-  "avature": 13,
-  "workable": 7,
-  "tiktok": 4,
-  "google": 4,
+  "workday": 1706,
+  "greenhouse": 351,
+  "oracle": 144,
+  "lever": 137,
+  "icims": 66,
+  "ashby": 65,
+  "successfactors": 50,
+  "jibe": 48,
+  "smartrecruiters": 34,
+  "eightfold": 25,
+  "bamboohr": 25,
+  "avature": 17,
+  "workable": 16,
+  "rippling": 13,
+  "tiktok": 6,
+  "ibm": 3,
+  "google": 3,
   "talentbrew": 3,
+  "amazon": 2,
   "deshaw": 2,
-  "ibm": 2,
-  "recruitee": 1,
-  "amazon": 1,
+  "recruitee": 2,
   "apple": 1
  }
 }
