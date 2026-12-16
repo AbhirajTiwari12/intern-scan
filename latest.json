@@ -1,71 +1,26 @@
 {
- "run_utc": "2026-12-16T20:48:43Z",
- "elapsed_s": 304.8,
- "new_count": 3,
+ "run_utc": "2026-12-16T20:58:53Z",
+ "elapsed_s": 305.7,
+ "new_count": 1,
  "new": [
   {
-   "company": "Samsung",
-   "title": "2027 Summer Intern, Speech Research (Voice Isolation)",
-   "location": "665 Clyde Avenue, Mountain View,  CA, USA",
-   "tier": "C+",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8983715002",
-   "posted_utc": "2026-12-16T20:44Z",
-   "posted_hours_ago": 0.1,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-16T20:48Z",
-   "terms": [],
-   "source": [
-    "direct:greenhouse"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "IBM",
-   "title": "SAP FI Functional Consultant Intern",
-   "location": "Ciudad Aut\u00f3noma De Buenos Aires, AR",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=149137",
-   "posted_utc": "2026-12-16T12:00Z",
-   "posted_hours_ago": 8.8,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-16T20:48Z",
-   "terms": [],
-   "source": [
-    "direct:ibm"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "CoBot",
-   "title": "Mechanical Engineer Intern \u2013 Rising Freshmen, Sophomores & Juniors",
-   "location": "Santa Clara",
+   "company": "TerraPower",
+   "title": "AI Developer Intern",
+   "location": "Bellevue, WA",
    "tier": "unrated",
    "group": "3",
    "crucial": false,
    "group_label": "Group 3 (smaller company)",
    "pursuing": false,
-   "url": "https://zapply.jobs/l/d/ashby-cobot-f4dc3335-555e-4b6e-9b47-5340cd8bafe1?s=gh-internships-2027",
+   "url": "https://zapply.jobs/l/d/greenhouse-terrapowerllc-4557005009?s=gh-internships-2027",
    "posted_utc": null,
    "posted_hours_ago": null,
    "posted_precision": "none",
-   "first_seen_utc": "2026-12-16T20:48Z",
+   "first_seen_utc": "2026-12-16T20:58Z",
    "terms": [],
    "source": [
-    "zapply"
+    "zapply",
+    "zapply-ml"
    ],
    "eligibility": "unknown",
    "eligibility_note": "",
@@ -86,7 +41,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 331,
+   "items": 332,
    "errors": 0
   },
   "applyguy": {
@@ -121,7 +76,7 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 39914,
+   "items": 39912,
    "errors": 19
   },
   "direct:ashby": {
@@ -140,8 +95,8 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 20,
-   "items": 1178,
+   "ok": 15,
+   "items": 809,
    "errors": 82
   },
   "direct:google": {
@@ -161,12 +116,12 @@
   },
   "direct:lever": {
    "ok": 139,
-   "items": 7105,
+   "items": 7107,
    "errors": 3
   },
   "direct:workable": {
    "ok": 79,
-   "items": 289,
+   "items": 290,
    "errors": 5
   },
   "direct:eightfold": {
@@ -176,7 +131,7 @@
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 2067,
+   "items": 2057,
    "errors": 4
   },
   "direct:amazon": {
@@ -186,7 +141,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4276,
+   "items": 4277,
    "errors": 0
   },
   "direct:avature": {
@@ -234,28 +189,28 @@
  "errors": 134,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 971,
+ "skipped_out_of_time": 976,
  "family_seconds": {
-  "workday": 1748,
-  "lever": 288,
+  "workday": 1789,
+  "lever": 238,
   "oracle": 122,
-  "greenhouse": 53,
-  "successfactors": 52,
-  "ashby": 49,
-  "eightfold": 44,
-  "icims": 33,
-  "jibe": 29,
-  "smartrecruiters": 25,
-  "bamboohr": 17,
+  "ashby": 51,
+  "successfactors": 46,
+  "greenhouse": 43,
+  "icims": 42,
+  "eightfold": 39,
+  "jibe": 27,
+  "smartrecruiters": 23,
+  "bamboohr": 14,
   "avature": 14,
-  "rippling": 14,
-  "workable": 9,
-  "tiktok": 7,
-  "google": 3,
-  "ibm": 3,
+  "rippling": 13,
+  "workable": 7,
+  "tiktok": 4,
+  "google": 4,
   "deshaw": 2,
-  "talentbrew": 2,
+  "ibm": 1,
   "recruitee": 1,
+  "talentbrew": 1,
   "amazon": 1,
   "apple": 1
  }

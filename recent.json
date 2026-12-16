@@ -1,15 +1,15 @@
 {
- "generated_utc": "2026-12-16T20:53:48Z",
+ "generated_utc": "2026-12-16T21:03:59Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-16T20:48:43Z",
-  "elapsed_s": 304.8,
-  "new_count": 3,
+  "run_utc": "2026-12-16T20:58:53Z",
+  "elapsed_s": 305.7,
+  "new_count": 1,
   "errors": 134,
   "blocked_families": [],
-  "skipped_out_of_time": 971,
-  "direct_boards_ok": 1763,
+  "skipped_out_of_time": 976,
+  "direct_boards_ok": 1758,
   "direct_boards_errors": 134,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
@@ -113,14 +113,14 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3458,
+   "postings": 3457,
    "err": ""
   },
   {
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 738,
+   "postings": 736,
    "err": ""
   },
   {
@@ -148,7 +148,7 @@
    "company": "Applied Intuition",
    "ats": "ashby",
    "ok": true,
-   "postings": 251,
+   "postings": 250,
    "err": ""
   },
   {
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -428,7 +428,7 @@
    "company": "Harvey",
    "ats": "ashby",
    "ok": true,
-   "postings": 337,
+   "postings": 338,
    "err": ""
   },
   {
@@ -526,7 +526,7 @@
    "company": "Palantir",
    "ats": "lever",
    "ok": true,
-   "postings": 309,
+   "postings": 311,
    "err": ""
   },
   {
@@ -666,14 +666,14 @@
    "company": "Zipline",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 279,
+   "postings": 278,
    "err": ""
   },
   {
    "company": "Zoox",
    "ats": "lever",
    "ok": true,
-   "postings": 264,
+   "postings": 263,
    "err": ""
   },
   {
@@ -739,8 +739,39 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 482,
+ "count": 483,
  "items": [
+  {
+   "company": "TerraPower",
+   "title": "AI Developer Intern",
+   "location": "Bellevue, WA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/greenhouse-terrapowerllc-4557005009?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-16T20:58Z",
+   "terms": [],
+   "source": [
+    "zapply",
+    "zapply-ml"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-16T21:03Z",
+   "due_hour_utc": "2026-12-16T22:00Z",
+   "due_half_hour_utc": "2026-12-16T21:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-16T22:00Z"
+  },
   {
    "company": "Samsung",
    "title": "2027 Summer Intern, Speech Research (Voice Isolation)",
