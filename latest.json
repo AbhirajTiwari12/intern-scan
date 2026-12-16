@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-16T12:07:04Z",
- "elapsed_s": 303.2,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-16T12:17:24Z",
+ "elapsed_s": 303.5,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "HUD",
+   "title": "Research Engineer Intern",
+   "location": "San Francisco, CA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/22y?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-16T12:17Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -36,7 +60,7 @@
   },
   "vanshb03": {
    "ok": 1,
-   "items": 2389,
+   "items": 2390,
    "errors": 0
   },
   "speedyapply": {
@@ -50,13 +74,13 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 481,
-   "items": 38577,
-   "errors": 38
+   "ok": 500,
+   "items": 39958,
+   "errors": 19
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16876,
+   "items": 16879,
    "errors": 16
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 14,
-   "items": 756,
-   "errors": 102
+   "ok": 10,
+   "items": 571,
+   "errors": 98
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +114,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 135,
-   "items": 7066,
-   "errors": 7
+   "ok": 139,
+   "items": 7094,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 79,
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1136,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 177,
+ "errors": 149,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 957,
+ "skipped_out_of_time": 965,
  "family_seconds": {
-  "workday": 1721,
-  "lever": 381,
-  "greenhouse": 350,
-  "oracle": 131,
-  "eightfold": 75,
-  "successfactors": 45,
-  "ashby": 39,
-  "icims": 33,
-  "smartrecruiters": 30,
-  "jibe": 26,
-  "rippling": 15,
-  "bamboohr": 15,
-  "avature": 15,
-  "workable": 9,
+  "workday": 1696,
+  "greenhouse": 329,
+  "lever": 172,
+  "oracle": 116,
+  "eightfold": 43,
+  "successfactors": 34,
+  "ashby": 33,
+  "smartrecruiters": 29,
+  "icims": 20,
+  "jibe": 17,
+  "bamboohr": 14,
+  "avature": 13,
+  "rippling": 13,
+  "workable": 7,
   "tiktok": 4,
-  "ibm": 3,
   "google": 2,
-  "talentbrew": 1,
+  "ibm": 2,
   "deshaw": 1,
+  "talentbrew": 1,
   "recruitee": 1,
   "amazon": 1,
-  "apple": 1
+  "apple": 0
  }
 }
