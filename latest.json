@@ -1,106 +1,8 @@
 {
- "run_utc": "2026-12-16T00:43:38Z",
- "elapsed_s": 305.8,
- "new_count": 4,
- "new": [
-  {
-   "company": "M&T Bank",
-   "title": "Mortgage Servicing Analytics Intern",
-   "location": "Amherst, NY",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/21V?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-16T00:43Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "Empire State Realty Trust",
-   "title": "AI Intern",
-   "location": "NYC; New York, NY",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jobs.lever.co/esrtreit/86ac6ccc-33d8-4130-8cf2-969a9a78c18d/apply",
-   "posted_utc": "2026-12-15T23:57Z",
-   "posted_hours_ago": 0.8,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-16T00:43Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify",
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "WPS Health Solutions",
-   "title": "Data Analyst Intern",
-   "location": "Madison, WI",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=9a7f02a8-b34f-4fe3-b231-f8e57cf7b7e8",
-   "posted_utc": "2026-12-16T00:01Z",
-   "posted_hours_ago": 0.7,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-16T00:43Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "GEICO",
-   "title": "Software and AI Intern",
-   "location": "Palo Alto, CA New York, NY Bethesda, MD",
-   "tier": "G4",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/222?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-16T00:43Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": true
-  }
- ],
+ "run_utc": "2026-12-16T00:53:59Z",
+ "elapsed_s": 303.5,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -148,13 +50,13 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 500,
-   "items": 40041,
-   "errors": 19
+   "ok": 482,
+   "items": 38669,
+   "errors": 37
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16823,
+   "items": 16824,
    "errors": 16
   },
   "direct:apple": {
@@ -168,13 +70,13 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 20,
-   "items": 980,
-   "errors": 80
+   "ok": 14,
+   "items": 832,
+   "errors": 91
   },
   "direct:google": {
    "ok": 1,
-   "items": 60,
+   "items": 59,
    "errors": 0
   },
   "direct:icims": {
@@ -184,12 +86,12 @@
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1679,
+   "items": 1680,
    "errors": 0
   },
   "direct:lever": {
    "ok": 139,
-   "items": 7087,
+   "items": 7089,
    "errors": 3
   },
   "direct:workable": {
@@ -198,9 +100,9 @@
    "errors": 5
   },
   "direct:eightfold": {
-   "ok": 9,
-   "items": 414,
-   "errors": 1
+   "ok": 10,
+   "items": 470,
+   "errors": 0
   },
   "direct:rippling": {
    "ok": 61,
@@ -238,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1139,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -259,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 131,
+ "errors": 160,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 973,
+ "skipped_out_of_time": 968,
  "family_seconds": {
-  "workday": 1725,
-  "lever": 243,
-  "oracle": 131,
-  "ashby": 57,
-  "eightfold": 45,
-  "greenhouse": 45,
-  "successfactors": 41,
-  "icims": 34,
-  "jibe": 27,
-  "smartrecruiters": 24,
-  "bamboohr": 15,
-  "rippling": 13,
-  "avature": 13,
-  "workable": 7,
-  "google": 4,
-  "tiktok": 4,
-  "ibm": 3,
-  "talentbrew": 2,
-  "deshaw": 2,
-  "amazon": 1,
+  "workday": 1699,
+  "greenhouse": 338,
+  "oracle": 132,
+  "successfactors": 77,
+  "icims": 65,
+  "ashby": 61,
+  "jibe": 46,
+  "lever": 40,
+  "smartrecruiters": 30,
+  "bamboohr": 24,
+  "avature": 17,
+  "eightfold": 15,
+  "workable": 14,
+  "rippling": 9,
+  "tiktok": 5,
+  "talentbrew": 3,
+  "google": 3,
+  "ibm": 2,
+  "apple": 2,
+  "deshaw": 1,
   "recruitee": 1,
-  "apple": 1
+  "amazon": 1
  }
 }

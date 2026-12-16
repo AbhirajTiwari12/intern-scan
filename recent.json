@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-16T00:48:44Z",
+ "generated_utc": "2026-12-16T00:59:03Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-16T00:43:38Z",
-  "elapsed_s": 305.8,
-  "new_count": 4,
-  "errors": 131,
+  "run_utc": "2026-12-16T00:53:59Z",
+  "elapsed_s": 303.5,
+  "new_count": 0,
+  "errors": 160,
   "blocked_families": [],
-  "skipped_out_of_time": 973,
-  "direct_boards_ok": 1764,
-  "direct_boards_errors": 131,
+  "skipped_out_of_time": 968,
+  "direct_boards_ok": 1740,
+  "direct_boards_errors": 160,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -29,7 +29,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 722,
+   "postings": 721,
    "err": ""
   },
   {
@@ -141,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2612,
+   "postings": 2613,
    "err": ""
   },
   {
@@ -204,7 +204,7 @@
    "company": "Google",
    "ats": "google",
    "ok": true,
-   "postings": 60,
+   "postings": 59,
    "err": ""
   },
   {
@@ -246,7 +246,7 @@
    "company": "Ramp",
    "ats": "ashby",
    "ok": true,
-   "postings": 184,
+   "postings": 185,
    "err": ""
   },
   {
@@ -309,7 +309,7 @@
    "company": "AMD",
    "ats": "jibe",
    "ok": true,
-   "postings": 5,
+   "postings": 6,
    "err": ""
   },
   {
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
