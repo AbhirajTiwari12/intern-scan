@@ -1,20 +1,19 @@
 {
- "generated_utc": "2026-12-16T13:03:13Z",
+ "generated_utc": "2026-12-16T13:13:31Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-16T12:58:09Z",
-  "elapsed_s": 304.7,
-  "new_count": 1,
-  "errors": 156,
+  "run_utc": "2026-12-16T13:08:25Z",
+  "elapsed_s": 305.6,
+  "new_count": 0,
+  "errors": 148,
   "blocked_families": [],
   "skipped_out_of_time": 968,
-  "direct_boards_ok": 1744,
-  "direct_boards_errors": 156,
+  "direct_boards_ok": 1752,
+  "direct_boards_errors": 148,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
-   "Anduril",
    "Arm",
    "Boston Dynamics",
    "Cursor",
@@ -58,7 +57,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 903,
+   "postings": 904,
    "err": ""
   },
   {
@@ -141,9 +140,9 @@
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "ok": false,
-   "postings": 2613,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"andurilindustries\"}: TimeoutError The read operation timed out"
+   "ok": true,
+   "postings": 2606,
+   "err": ""
   },
   {
    "company": "Applied Intuition",
@@ -212,7 +211,7 @@
    "company": "IMC",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 138,
+   "postings": 137,
    "err": ""
   },
   {
@@ -310,7 +309,7 @@
    "company": "AMD",
    "ats": "jibe",
    "ok": true,
-   "postings": 6,
+   "postings": 7,
    "err": ""
   },
   {
@@ -338,7 +337,7 @@
    "company": "Aurora",
    "ats": "ashby",
    "ok": true,
-   "postings": 78,
+   "postings": 77,
    "err": ""
   },
   {
