@@ -1,55 +1,8 @@
 {
- "run_utc": "2026-12-16T04:58:35Z",
- "elapsed_s": 306.2,
- "new_count": 2,
- "new": [
-  {
-   "company": "Corning",
-   "title": "Process Engineer Intern, OCS Shanghai",
-   "location": "",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://corningjobs.corning.com/job/Shanghai-Process-Engineer-Intern%2C-OCS-Shanghai-SH-201807/1459061600/",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-16T04:58Z",
-   "terms": [],
-   "source": [
-    "direct:successfactors"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "TJX",
-   "title": "Product Development Design Internship",
-   "location": "Framingham, Massachusetts",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/phenom-tjx-REQ180685?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-16T04:58Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-16T05:08:47Z",
+ "elapsed_s": 305.6,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -97,13 +50,13 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 500,
-   "items": 40031,
-   "errors": 19
+   "ok": 482,
+   "items": 38658,
+   "errors": 37
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16853,
+   "items": 16858,
    "errors": 16
   },
   "direct:apple": {
@@ -117,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 29,
-   "items": 1346,
-   "errors": 69
+   "ok": 12,
+   "items": 672,
+   "errors": 102
   },
   "direct:google": {
    "ok": 1,
@@ -163,7 +116,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4288,
+   "items": 4286,
    "errors": 0
   },
   "direct:avature": {
@@ -173,7 +126,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4336,
+   "items": 4332,
    "errors": 0
   },
   "direct:tiktok": {
@@ -188,7 +141,7 @@
   },
   "direct:successfactors": {
    "ok": 59,
-   "items": 1139,
+   "items": 1136,
    "errors": 1
   },
   "direct:ibm": {
@@ -208,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 119,
+ "errors": 170,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 975,
+ "skipped_out_of_time": 959,
  "family_seconds": {
-  "workday": 1793,
-  "greenhouse": 389,
-  "oracle": 141,
-  "lever": 125,
-  "ashby": 85,
-  "icims": 62,
-  "successfactors": 49,
-  "jibe": 46,
-  "eightfold": 46,
-  "smartrecruiters": 32,
-  "bamboohr": 26,
-  "rippling": 16,
-  "avature": 15,
+  "workday": 1720,
+  "greenhouse": 341,
+  "oracle": 134,
+  "lever": 90,
+  "successfactors": 69,
+  "icims": 65,
+  "ashby": 53,
+  "jibe": 51,
+  "smartrecruiters": 31,
+  "bamboohr": 20,
+  "avature": 18,
+  "eightfold": 17,
   "workable": 14,
-  "tiktok": 6,
+  "rippling": 10,
+  "tiktok": 5,
   "google": 4,
   "deshaw": 2,
   "amazon": 2,
   "ibm": 2,
+  "talentbrew": 2,
   "recruitee": 2,
-  "talentbrew": 1,
   "apple": 1
  }
 }
