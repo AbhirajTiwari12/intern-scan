@@ -1,8 +1,78 @@
 {
- "run_utc": "2026-12-16T22:10:17Z",
- "elapsed_s": 303.1,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-16T22:20:38Z",
+ "elapsed_s": 303.5,
+ "new_count": 3,
+ "new": [
+  {
+   "company": "Micron",
+   "title": "Physical Failure Analysis Technician - 6 Month Intern 2027",
+   "location": "Boise, ID - ID1",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-micron-external-JR114535?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-16T22:20Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "General Dynamics",
+   "title": "Cybersecurity Intern Engineer",
+   "location": "Huntsville, AL",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/233?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-16T22:20Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false
+  },
+  {
+   "company": "PTC",
+   "title": "Onshape Security Engineering Intern (Summer 2027)",
+   "location": "Boston, MA, USA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-ptc-ptc-JR113303?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-16T22:20Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -16,7 +86,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 332,
+   "items": 331,
    "errors": 0
   },
   "applyguy": {
@@ -36,7 +106,7 @@
   },
   "vanshb03": {
    "ok": 1,
-   "items": 2403,
+   "items": 2404,
    "errors": 0
   },
   "speedyapply": {
@@ -50,13 +120,13 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 481,
-   "items": 38548,
-   "errors": 38
+   "ok": 500,
+   "items": 39933,
+   "errors": 19
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16883,
+   "items": 16882,
    "errors": 16
   },
   "direct:apple": {
@@ -70,9 +140,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 15,
-   "items": 878,
-   "errors": 100
+   "ok": 16,
+   "items": 842,
+   "errors": 96
   },
   "direct:google": {
    "ok": 1,
@@ -81,7 +151,7 @@
   },
   "direct:icims": {
    "ok": 167,
-   "items": 1100,
+   "items": 1101,
    "errors": 2
   },
   "direct:jibe": {
@@ -90,9 +160,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7116,
-   "errors": 3
+   "ok": 138,
+   "items": 7047,
+   "errors": 4
   },
   "direct:workable": {
    "ok": 79,
@@ -126,12 +196,12 @@
   },
   "direct:oracle": {
    "ok": 102,
-   "items": 4286,
+   "items": 4287,
    "errors": 1
   },
   "direct:tiktok": {
    "ok": 1,
-   "items": 310,
+   "items": 311,
    "errors": 0
   },
   "direct:talentbrew": {
@@ -151,7 +221,7 @@
   },
   "direct:bamboohr": {
    "ok": 47,
-   "items": 818,
+   "items": 817,
    "errors": 0
   },
   "direct:recruitee": {
@@ -161,32 +231,32 @@
   }
  },
  "blocked_families": [],
- "errors": 171,
+ "errors": 149,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 958,
+ "skipped_out_of_time": 961,
  "family_seconds": {
-  "workday": 1696,
-  "greenhouse": 359,
-  "lever": 129,
-  "oracle": 124,
-  "successfactors": 60,
+  "workday": 1711,
+  "lever": 170,
+  "oracle": 128,
+  "successfactors": 67,
+  "icims": 64,
+  "jibe": 47,
+  "greenhouse": 44,
   "eightfold": 40,
-  "icims": 40,
-  "jibe": 34,
-  "ashby": 34,
-  "smartrecruiters": 27,
-  "avature": 15,
-  "bamboohr": 15,
-  "rippling": 12,
-  "workable": 8,
-  "tiktok": 4,
+  "ashby": 39,
+  "smartrecruiters": 31,
+  "bamboohr": 20,
+  "avature": 17,
+  "workable": 14,
+  "rippling": 9,
+  "tiktok": 5,
   "ibm": 3,
-  "google": 2,
-  "deshaw": 1,
-  "talentbrew": 1,
+  "talentbrew": 3,
+  "google": 3,
+  "deshaw": 2,
+  "recruitee": 2,
   "amazon": 1,
-  "recruitee": 1,
-  "apple": 1
+  "apple": 0
  }
 }
