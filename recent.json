@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-16T11:00:49Z",
+ "generated_utc": "2026-12-16T11:10:56Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-16T10:55:44Z",
-  "elapsed_s": 305.7,
-  "new_count": 0,
-  "errors": 147,
+  "run_utc": "2026-12-16T11:05:53Z",
+  "elapsed_s": 303.5,
+  "new_count": 1,
+  "errors": 148,
   "blocked_families": [],
-  "skipped_out_of_time": 960,
-  "direct_boards_ok": 1761,
-  "direct_boards_errors": 147,
+  "skipped_out_of_time": 978,
+  "direct_boards_ok": 1742,
+  "direct_boards_errors": 148,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -21,6 +21,7 @@
    "Google DeepMind",
    "Groq",
    "NVIDIA",
+   "Palantir",
    "xAI"
   ]
  },
@@ -120,7 +121,7 @@
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 734,
+   "postings": 735,
    "err": ""
   },
   {
@@ -525,9 +526,9 @@
   {
    "company": "Palantir",
    "ats": "lever",
-   "ok": true,
+   "ok": false,
    "postings": 311,
-   "err": ""
+   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"palantir\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Periodic Labs",
@@ -694,7 +695,7 @@
    "company": "Qualcomm",
    "ats": "eightfold",
    "ok": true,
-   "postings": 66,
+   "postings": 64,
    "err": ""
   },
   {
@@ -13179,8 +13180,40 @@
    "send_slot_utc": "2026-12-13T13:00Z"
   }
  ],
- "backfill_count": 26,
+ "backfill_count": 27,
  "backfill": [
+  {
+   "company": "Philo Labs",
+   "title": "Member of Technical Staff Intern",
+   "location": "SF",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.ashbyhq.com/philolabs/1b8fea9c-5a1c-48af-b201-1fdd6c3f88a8/application?embed=true",
+   "posted_utc": "2026-12-08T00:00Z",
+   "posted_hours_ago": 203.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-16T11:05Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-16T11:10Z",
+   "due_hour_utc": "2026-12-16T12:00Z",
+   "due_half_hour_utc": "2026-12-16T11:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-16T12:00Z"
+  },
   {
    "company": "Formlabs",
    "title": "Electrical Engineer Intern",

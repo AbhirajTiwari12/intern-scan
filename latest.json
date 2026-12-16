@@ -1,12 +1,38 @@
 {
- "run_utc": "2026-12-16T10:55:44Z",
- "elapsed_s": 305.7,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-16T11:05:53Z",
+ "elapsed_s": 303.5,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Philo Labs",
+   "title": "Member of Technical Staff Intern",
+   "location": "SF",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.ashbyhq.com/philolabs/1b8fea9c-5a1c-48af-b201-1fdd6c3f88a8/application?embed=true",
+   "posted_utc": "2026-12-08T00:00Z",
+   "posted_hours_ago": 203.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-16T11:05Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18197,
+   "items": 18199,
    "errors": 0
   },
   "zapply": {
@@ -21,7 +47,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 362,
+   "items": 358,
    "errors": 0
   },
   "swejoblists": {
@@ -50,13 +76,13 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 500,
-   "items": 39964,
-   "errors": 19
+   "ok": 482,
+   "items": 38583,
+   "errors": 37
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16869,
+   "items": 16872,
    "errors": 16
   },
   "direct:apple": {
@@ -70,9 +96,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 17,
-   "items": 844,
-   "errors": 96
+   "ok": 18,
+   "items": 869,
+   "errors": 77
   },
   "direct:google": {
    "ok": 1,
@@ -90,18 +116,18 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7097,
-   "errors": 3
+   "ok": 137,
+   "items": 6610,
+   "errors": 5
   },
   "direct:workable": {
-   "ok": 79,
-   "items": 291,
-   "errors": 5
+   "ok": 78,
+   "items": 281,
+   "errors": 6
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 471,
+   "items": 468,
    "errors": 0
   },
   "direct:rippling": {
@@ -116,7 +142,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4287,
+   "items": 4288,
    "errors": 0
   },
   "direct:avature": {
@@ -140,9 +166,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1136,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -151,7 +177,7 @@
   },
   "direct:bamboohr": {
    "ok": 47,
-   "items": 817,
+   "items": 818,
    "errors": 0
   },
   "direct:recruitee": {
@@ -161,28 +187,28 @@
   }
  },
  "blocked_families": [],
- "errors": 147,
+ "errors": 148,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 960,
+ "skipped_out_of_time": 978,
  "family_seconds": {
-  "workday": 1713,
-  "lever": 203,
-  "oracle": 129,
-  "greenhouse": 57,
-  "successfactors": 55,
-  "ashby": 52,
-  "icims": 45,
-  "jibe": 33,
-  "eightfold": 29,
-  "smartrecruiters": 25,
+  "workday": 1690,
+  "greenhouse": 358,
+  "lever": 329,
+  "oracle": 123,
+  "eightfold": 31,
+  "successfactors": 30,
+  "smartrecruiters": 29,
+  "ashby": 28,
+  "icims": 28,
+  "jibe": 26,
+  "workable": 24,
   "avature": 15,
-  "bamboohr": 15,
-  "rippling": 12,
-  "workable": 9,
-  "tiktok": 5,
-  "google": 3,
+  "bamboohr": 13,
+  "rippling": 13,
+  "tiktok": 4,
   "ibm": 3,
+  "google": 2,
   "deshaw": 2,
   "talentbrew": 1,
   "recruitee": 1,
