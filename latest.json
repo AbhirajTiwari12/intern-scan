@@ -1,34 +1,8 @@
 {
- "run_utc": "2026-12-16T09:44:20Z",
- "elapsed_s": 304.3,
- "new_count": 1,
- "new": [
-  {
-   "company": "Formlabs",
-   "title": "Electrical Engineer Intern",
-   "location": "Somerville, MA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://careers.formlabs.com/job/8148251/apply/?gh_jid=8148251",
-   "posted_utc": "2026-09-14T02:44Z",
-   "posted_hours_ago": 2239.0,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-16T09:44Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-16T09:54:31Z",
+ "elapsed_s": 303.1,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -76,13 +50,13 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 488,
-   "items": 39489,
-   "errors": 31
+   "ok": 481,
+   "items": 38541,
+   "errors": 38
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16867,
+   "items": 16869,
    "errors": 16
   },
   "direct:apple": {
@@ -96,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 13,
-   "items": 745,
-   "errors": 105
+   "ok": 27,
+   "items": 1132,
+   "errors": 66
   },
   "direct:google": {
    "ok": 1,
@@ -117,7 +91,7 @@
   },
   "direct:lever": {
    "ok": 139,
-   "items": 7093,
+   "items": 7091,
    "errors": 3
   },
   "direct:workable": {
@@ -142,7 +116,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4287,
+   "items": 4288,
    "errors": 0
   },
   "direct:avature": {
@@ -166,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1136,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -187,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 167,
+ "errors": 136,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 955,
+ "skipped_out_of_time": 980,
  "family_seconds": {
-  "workday": 1713,
-  "greenhouse": 361,
-  "oracle": 138,
-  "icims": 73,
-  "lever": 67,
-  "ashby": 60,
-  "successfactors": 54,
-  "jibe": 53,
-  "smartrecruiters": 29,
-  "bamboohr": 23,
-  "avature": 17,
-  "eightfold": 15,
-  "workable": 14,
-  "rippling": 9,
+  "workday": 1781,
+  "greenhouse": 366,
+  "oracle": 128,
+  "lever": 116,
+  "successfactors": 59,
+  "ashby": 53,
+  "jibe": 42,
+  "icims": 41,
+  "eightfold": 29,
+  "smartrecruiters": 26,
+  "bamboohr": 18,
+  "avature": 16,
+  "rippling": 12,
+  "workable": 11,
   "tiktok": 6,
   "google": 3,
-  "deshaw": 2,
+  "ibm": 2,
   "amazon": 2,
-  "ibm": 1,
+  "deshaw": 2,
   "recruitee": 1,
-  "talentbrew": 1,
-  "apple": 0
+  "apple": 1,
+  "talentbrew": 1
  }
 }
