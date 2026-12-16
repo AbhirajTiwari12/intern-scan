@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-16T21:03:59Z",
+ "generated_utc": "2026-12-16T21:14:15Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-16T20:58:53Z",
-  "elapsed_s": 305.7,
-  "new_count": 1,
-  "errors": 134,
+  "run_utc": "2026-12-16T21:09:09Z",
+  "elapsed_s": 305.8,
+  "new_count": 5,
+  "errors": 171,
   "blocked_families": [],
-  "skipped_out_of_time": 976,
-  "direct_boards_ok": 1758,
-  "direct_boards_errors": 134,
+  "skipped_out_of_time": 957,
+  "direct_boards_ok": 1740,
+  "direct_boards_errors": 171,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -29,7 +29,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 720,
+   "postings": 719,
    "err": ""
   },
   {
@@ -78,7 +78,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 780,
+   "postings": 779,
    "err": ""
   },
   {
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -512,7 +512,7 @@
    "company": "Nuro",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 91,
+   "postings": 90,
    "err": ""
   },
   {
@@ -526,7 +526,7 @@
    "company": "Palantir",
    "ats": "lever",
    "ok": true,
-   "postings": 311,
+   "postings": 312,
    "err": ""
   },
   {
@@ -575,7 +575,7 @@
    "company": "Roblox",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 255,
+   "postings": 253,
    "err": ""
   },
   {
@@ -739,8 +739,158 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 483,
+ "count": 488,
  "items": [
+  {
+   "company": "Planet",
+   "title": "Intern, Communications",
+   "location": "San Francisco, CA",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458370",
+   "posted_utc": "2026-12-16T21:08Z",
+   "posted_hours_ago": 0.0,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-16T21:09Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "us_person",
+   "eligibility_note": "ons has been received. For this reason, we recommend applying as soon as you are able to. EAR/ITAR Requirements: This position requires access to export-controlled information, and as",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-16T21:14Z",
+   "due_hour_utc": "2026-12-16T22:00Z",
+   "due_half_hour_utc": "2026-12-16T21:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-16T22:00Z"
+  },
+  {
+   "company": "Lockheed Martin",
+   "title": "Software Engineer (Cyber) - Intern",
+   "location": "MD,US",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478571656",
+   "posted_utc": "2026-12-16T20:55Z",
+   "posted_hours_ago": 0.2,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-16T21:09Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-16T21:14Z",
+   "due_hour_utc": "2026-12-16T22:00Z",
+   "due_half_hour_utc": "2026-12-16T21:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-16T21:30Z"
+  },
+  {
+   "company": "Boston Scientific",
+   "title": "Urology Biostatistics Intern",
+   "location": "Maple Grove, MN, US",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://bostonscientific.eightfold.ai/careers/job/563602814129935",
+   "posted_utc": "2026-12-16T21:04Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-16T21:09Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-16T21:14Z",
+   "due_hour_utc": "2026-12-16T22:00Z",
+   "due_half_hour_utc": "2026-12-16T21:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-16T22:00Z"
+  },
+  {
+   "company": "Collaborative Robotics",
+   "title": "SWE Intern - Agentic Robotics - Graduate",
+   "location": "Santa Clara, CA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.ashbyhq.com/cobot/dccda7eb-ecb0-4b68-ad18-cc974c6904a5",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-16T21:09Z",
+   "terms": [],
+   "source": [
+    "speedyapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-16T21:14Z",
+   "due_hour_utc": "2026-12-16T22:00Z",
+   "due_half_hour_utc": "2026-12-16T21:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-16T22:00Z"
+  },
+  {
+   "company": "Reliance Matrix",
+   "title": "Software Engineering Co-Op",
+   "location": "Philadelphia, PA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://rsli.wd503.myworkdayjobs.com/en-US/rsli-confidential/job/Philadelphia-PA/Software-Engineering-Co-Op_R6932",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-16T21:09Z",
+   "terms": [],
+   "source": [
+    "speedyapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-16T21:14Z",
+   "due_hour_utc": "2026-12-16T22:00Z",
+   "due_half_hour_utc": "2026-12-16T21:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-16T22:00Z"
+  },
   {
    "company": "TerraPower",
    "title": "AI Developer Intern",
