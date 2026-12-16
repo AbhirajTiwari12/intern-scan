@@ -1,12 +1,38 @@
 {
- "run_utc": "2026-12-16T09:54:31Z",
- "elapsed_s": 303.1,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-16T10:04:42Z",
+ "elapsed_s": 304.2,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "AMETEK",
+   "title": "Electrical Engineer Intern",
+   "location": "Franklin, MA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.ametek.com/job/Franklin-Electrical-Engineering-Intern-MA-02038/1458447100/?ats=successfactors",
+   "posted_utc": "2026-12-15T02:53Z",
+   "posted_hours_ago": 31.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-16T10:04Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18192,
+   "items": 18194,
    "errors": 0
   },
   "zapply": {
@@ -50,9 +76,9 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 481,
-   "items": 38541,
-   "errors": 38
+   "ok": 500,
+   "items": 39957,
+   "errors": 19
   },
   "direct:ashby": {
    "ok": 388,
@@ -70,9 +96,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 27,
-   "items": 1132,
-   "errors": 66
+   "ok": 13,
+   "items": 744,
+   "errors": 98
   },
   "direct:google": {
    "ok": 1,
@@ -106,7 +132,7 @@
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 2070,
+   "items": 2069,
    "errors": 4
   },
   "direct:amazon": {
@@ -140,9 +166,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1136,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +187,32 @@
   }
  },
  "blocked_families": [],
- "errors": 136,
+ "errors": 148,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 980,
+ "skipped_out_of_time": 962,
  "family_seconds": {
-  "workday": 1781,
-  "greenhouse": 366,
-  "oracle": 128,
-  "lever": 116,
-  "successfactors": 59,
-  "ashby": 53,
-  "jibe": 42,
-  "icims": 41,
-  "eightfold": 29,
-  "smartrecruiters": 26,
-  "bamboohr": 18,
+  "workday": 1677,
+  "lever": 161,
+  "oracle": 123,
+  "greenhouse": 49,
+  "ashby": 46,
+  "smartrecruiters": 34,
+  "icims": 31,
+  "jibe": 28,
+  "successfactors": 28,
+  "eightfold": 24,
   "avature": 16,
-  "rippling": 12,
-  "workable": 11,
-  "tiktok": 6,
+  "bamboohr": 15,
+  "rippling": 14,
+  "workable": 8,
+  "tiktok": 4,
   "google": 3,
   "ibm": 2,
-  "amazon": 2,
   "deshaw": 2,
+  "talentbrew": 1,
+  "amazon": 1,
   "recruitee": 1,
-  "apple": 1,
-  "talentbrew": 1
+  "apple": 1
  }
 }
