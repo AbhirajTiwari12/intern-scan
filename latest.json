@@ -1,33 +1,8 @@
 {
- "run_utc": "2026-12-16T15:00:37Z",
- "elapsed_s": 305.7,
- "new_count": 1,
- "new": [
-  {
-   "company": "Bloomberg Industry Group",
-   "title": "Data Analyst Intern",
-   "location": "Arlington, VA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-bloomberg-bloombergindustrygroup-externa-145487?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-16T15:00Z",
-   "terms": [],
-   "source": [
-    "zapply",
-    "zapply-ml"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": true
-  }
- ],
+ "run_utc": "2026-12-16T15:10:53Z",
+ "elapsed_s": 304.7,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -75,13 +50,13 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 500,
-   "items": 39912,
-   "errors": 19
+   "ok": 482,
+   "items": 38529,
+   "errors": 37
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16877,
+   "items": 16876,
    "errors": 16
   },
   "direct:apple": {
@@ -95,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 13,
-   "items": 740,
-   "errors": 90
+   "ok": 11,
+   "items": 570,
+   "errors": 96
   },
   "direct:google": {
    "ok": 1,
@@ -111,17 +86,17 @@
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1681,
+   "items": 1680,
    "errors": 0
   },
   "direct:lever": {
-   "ok": 136,
-   "items": 6455,
-   "errors": 6
+   "ok": 139,
+   "items": 7097,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 79,
-   "items": 291,
+   "items": 292,
    "errors": 5
   },
   "direct:eightfold": {
@@ -141,7 +116,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4284,
+   "items": 4282,
    "errors": 0
   },
   "direct:avature": {
@@ -176,7 +151,7 @@
   },
   "direct:bamboohr": {
    "ok": 47,
-   "items": 817,
+   "items": 818,
    "errors": 0
   },
   "direct:recruitee": {
@@ -186,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 144,
+ "errors": 165,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 970,
+ "skipped_out_of_time": 966,
  "family_seconds": {
-  "workday": 1693,
-  "lever": 311,
-  "oracle": 132,
-  "eightfold": 85,
-  "successfactors": 77,
-  "greenhouse": 49,
-  "ashby": 48,
-  "smartrecruiters": 35,
-  "icims": 34,
-  "jibe": 27,
-  "avature": 18,
-  "bamboohr": 18,
-  "ibm": 16,
-  "rippling": 14,
-  "workable": 9,
-  "tiktok": 7,
-  "google": 3,
-  "deshaw": 2,
+  "workday": 1728,
+  "greenhouse": 330,
+  "lever": 207,
+  "oracle": 137,
+  "successfactors": 76,
+  "icims": 66,
+  "ashby": 60,
+  "jibe": 53,
+  "eightfold": 34,
+  "smartrecruiters": 32,
+  "bamboohr": 21,
+  "avature": 20,
+  "workable": 13,
+  "rippling": 10,
+  "tiktok": 4,
+  "google": 4,
+  "ibm": 2,
+  "talentbrew": 2,
   "amazon": 2,
-  "talentbrew": 1,
-  "recruitee": 1,
-  "apple": 0
+  "recruitee": 2,
+  "deshaw": 2,
+  "apple": 1
  }
 }
