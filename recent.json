@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-16T18:40:14Z",
+ "generated_utc": "2026-12-16T18:50:26Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-16T18:35:08Z",
-  "elapsed_s": 305.6,
+  "run_utc": "2026-12-16T18:45:22Z",
+  "elapsed_s": 304.3,
   "new_count": 1,
-  "errors": 173,
+  "errors": 159,
   "blocked_families": [],
-  "skipped_out_of_time": 962,
-  "direct_boards_ok": 1733,
-  "direct_boards_errors": 173,
+  "skipped_out_of_time": 958,
+  "direct_boards_ok": 1751,
+  "direct_boards_errors": 159,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -29,7 +29,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 718,
+   "postings": 717,
    "err": ""
   },
   {
@@ -57,7 +57,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 907,
+   "postings": 908,
    "err": ""
   },
   {
@@ -113,7 +113,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3453,
+   "postings": 3455,
    "err": ""
   },
   {
@@ -141,14 +141,14 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2606,
+   "postings": 2608,
    "err": ""
   },
   {
    "company": "Applied Intuition",
    "ats": "ashby",
    "ok": true,
-   "postings": 248,
+   "postings": 250,
    "err": ""
   },
   {
@@ -267,14 +267,14 @@
    "company": "Tenstorrent",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 142,
+   "postings": 143,
    "err": ""
   },
   {
    "company": "Waymo",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 321,
+   "postings": 322,
    "err": ""
   },
   {
@@ -491,14 +491,14 @@
    "company": "Modal",
    "ats": "ashby",
    "ok": true,
-   "postings": 66,
+   "postings": 64,
    "err": ""
   },
   {
    "company": "Netflix",
    "ats": "eightfold",
    "ok": true,
-   "postings": 8,
+   "postings": 9,
    "err": ""
   },
   {
@@ -568,14 +568,14 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 780,
+   "postings": 779,
    "err": ""
   },
   {
    "company": "Roblox",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 256,
+   "postings": 255,
    "err": ""
   },
   {
@@ -739,8 +739,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 449,
+ "count": 450,
  "items": [
+  {
+   "company": "Target",
+   "title": "Inventory Analyst Intern - Minneapolis, MN (Starting Summer, 2027)",
+   "location": "Minneapolis, MN",
+   "tier": "G4",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-target-targetcareers-R0000450965?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-16T18:45Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-16T18:50Z",
+   "due_hour_utc": "2026-12-16T19:00Z",
+   "due_half_hour_utc": "2026-12-16T19:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-16T19:00Z"
+  },
   {
    "company": "HF Sinclair",
    "title": "Intern, Construction - Project Controls",
