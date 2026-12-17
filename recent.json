@@ -1,22 +1,21 @@
 {
- "generated_utc": "2026-12-17T20:06:29Z",
+ "generated_utc": "2026-12-17T20:16:45Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-17T20:01:23Z",
-  "elapsed_s": 305.1,
-  "new_count": 3,
-  "errors": 405,
+  "run_utc": "2026-12-17T20:11:41Z",
+  "elapsed_s": 304.2,
+  "new_count": 5,
+  "errors": 394,
   "blocked_families": [],
-  "skipped_out_of_time": 958,
-  "direct_boards_ok": 1505,
-  "direct_boards_errors": 405,
+  "skipped_out_of_time": 963,
+  "direct_boards_ok": 1511,
+  "direct_boards_errors": 394,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -59,7 +58,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 896,
+   "postings": 891,
    "err": ""
   },
   {
@@ -80,7 +79,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 775,
+   "postings": 774,
    "err": ""
   },
   {
@@ -143,14 +142,14 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2642,
+   "postings": 2641,
    "err": ""
   },
   {
    "company": "Applied Intuition",
    "ats": "ashby",
    "ok": true,
-   "postings": 243,
+   "postings": 244,
    "err": ""
   },
   {
@@ -297,7 +296,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 181,
+   "postings": 182,
    "err": ""
   },
   {
@@ -326,7 +325,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -345,9 +344,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
-   "postings": 75,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "postings": 76,
+   "err": ""
   },
   {
    "company": "Brex",
@@ -395,7 +394,7 @@
    "company": "Etched",
    "ats": "ashby",
    "ok": true,
-   "postings": 129,
+   "postings": 130,
    "err": ""
   },
   {
@@ -416,7 +415,7 @@
    "company": "Glean",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 109,
+   "postings": 108,
    "err": ""
   },
   {
@@ -741,8 +740,160 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 519,
+ "count": 524,
  "items": [
+  {
+   "company": "Planet",
+   "title": "Intern, Edge AI",
+   "location": "San Francisco, CA",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458821",
+   "posted_utc": "2026-12-17T20:09Z",
+   "posted_hours_ago": 0.0,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-17T20:11Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "us_person",
+   "eligibility_note": "ons has been received. For this reason, we recommend applying as soon as you are able to. EAR/ITAR Requirements: This position requires access to export-controlled information, and as",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-17T20:16Z",
+   "due_hour_utc": "2026-12-17T21:00Z",
+   "due_half_hour_utc": "2026-12-17T20:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-17T21:00Z"
+  },
+  {
+   "company": "Honeywell",
+   "title": "Cybersecurity Data Engineering & AI/Analytics Intern",
+   "location": "Charlotte, NC, United States",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/156200",
+   "posted_utc": "2026-12-17T12:00Z",
+   "posted_hours_ago": 8.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-17T20:11Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-17T20:16Z",
+   "due_hour_utc": "2026-12-17T21:00Z",
+   "due_half_hour_utc": "2026-12-17T20:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-17T20:30Z"
+  },
+  {
+   "company": "Genentech",
+   "title": "2027 Fall Intern - Pharma Technical Development - Analytical Development \u2013 Wet/Dry Lab",
+   "location": "South San Francisco",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-132465?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-17T20:11Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-17T20:16Z",
+   "due_hour_utc": "2026-12-17T21:00Z",
+   "due_half_hour_utc": "2026-12-17T20:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-17T21:00Z"
+  },
+  {
+   "company": "Kontoor Brands",
+   "title": "Data Science Intern - Demand Planning",
+   "location": "Greensboro, NC",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern---Data-Scientist--Demand-Planning_R-20261216-0011",
+   "posted_utc": "2026-12-17T00:00Z",
+   "posted_hours_ago": 20.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-17T20:11Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-17T20:16Z",
+   "due_hour_utc": "2026-12-17T21:00Z",
+   "due_half_hour_utc": "2026-12-17T20:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-17T21:00Z"
+  },
+  {
+   "company": "Scout Motors",
+   "title": "Kettering Co-Op, Engineering",
+   "location": "Novi, Michigan, United States",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/scoutmotors/jobs/5330065007",
+   "posted_utc": "2026-12-17T20:12Z",
+   "posted_hours_ago": -0.0,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-17T20:11Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-17T20:16Z",
+   "due_hour_utc": "2026-12-17T21:00Z",
+   "due_half_hour_utc": "2026-12-17T20:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-17T21:00Z"
+  },
   {
    "company": "RTX",
    "title": "Networking Research Graduate Intern (Onsite)",
