@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-17T07:02:11Z",
- "elapsed_s": 305.6,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-17T07:12:23Z",
+ "elapsed_s": 304.6,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Adobe",
+   "title": "2027 Intern - Design Research",
+   "location": "San Jose",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-adobe-external-experienced-R173610?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-17T07:12Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -16,12 +40,12 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 332,
+   "items": 331,
    "errors": 0
   },
   "applyguy": {
    "ok": 1,
-   "items": 349,
+   "items": 346,
    "errors": 0
   },
   "swejoblists": {
@@ -36,7 +60,7 @@
   },
   "vanshb03": {
    "ok": 1,
-   "items": 2416,
+   "items": 2417,
    "errors": 0
   },
   "speedyapply": {
@@ -50,13 +74,13 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 481,
-   "items": 38655,
-   "errors": 38
+   "ok": 499,
+   "items": 40031,
+   "errors": 20
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16884,
+   "items": 16885,
    "errors": 16
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 17,
-   "items": 880,
-   "errors": 97
+   "ok": 15,
+   "items": 1005,
+   "errors": 101
   },
   "direct:google": {
    "ok": 1,
@@ -86,7 +110,7 @@
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1673,
+   "items": 1674,
    "errors": 0
   },
   "direct:lever": {
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 169,
+ "errors": 155,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 959,
+ "skipped_out_of_time": 957,
  "family_seconds": {
-  "workday": 1778,
-  "greenhouse": 354,
-  "lever": 223,
-  "oracle": 138,
-  "successfactors": 71,
-  "icims": 63,
-  "ashby": 55,
-  "jibe": 53,
-  "smartrecruiters": 34,
-  "bamboohr": 21,
-  "avature": 19,
-  "eightfold": 16,
-  "workable": 13,
-  "rippling": 10,
-  "ibm": 6,
-  "tiktok": 4,
-  "google": 4,
-  "amazon": 2,
+  "workday": 1702,
+  "greenhouse": 356,
+  "lever": 344,
+  "oracle": 137,
+  "successfactors": 72,
+  "icims": 72,
+  "ashby": 56,
+  "jibe": 54,
+  "smartrecruiters": 32,
+  "bamboohr": 22,
+  "avature": 17,
+  "eightfold": 15,
+  "workable": 14,
+  "tiktok": 9,
+  "rippling": 8,
+  "google": 3,
   "deshaw": 2,
-  "recruitee": 2,
+  "ibm": 1,
   "talentbrew": 1,
-  "apple": 1
+  "amazon": 1,
+  "recruitee": 1,
+  "apple": 0
  }
 }
