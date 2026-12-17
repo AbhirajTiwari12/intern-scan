@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-17T13:46:18Z",
+ "generated_utc": "2026-12-17T13:56:27Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-17T13:41:14Z",
-  "elapsed_s": 303.9,
+  "run_utc": "2026-12-17T13:51:23Z",
+  "elapsed_s": 303.8,
   "new_count": 0,
-  "errors": 167,
+  "errors": 149,
   "blocked_families": [],
-  "skipped_out_of_time": 965,
-  "direct_boards_ok": 1736,
-  "direct_boards_errors": 167,
+  "skipped_out_of_time": 970,
+  "direct_boards_ok": 1749,
+  "direct_boards_errors": 149,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -484,7 +484,7 @@
    "company": "Mistral",
    "ats": "ashby",
    "ok": true,
-   "postings": 296,
+   "postings": 295,
    "err": ""
   },
   {
@@ -568,7 +568,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 772,
+   "postings": 773,
    "err": ""
   },
   {
