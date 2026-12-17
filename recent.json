@@ -1,21 +1,20 @@
 {
- "generated_utc": "2026-12-17T21:59:23Z",
+ "generated_utc": "2026-12-17T22:10:00Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-17T21:54:18Z",
-  "elapsed_s": 304.4,
-  "new_count": 0,
-  "errors": 383,
+  "run_utc": "2026-12-17T22:04:57Z",
+  "elapsed_s": 303.3,
+  "new_count": 1,
+  "errors": 416,
   "blocked_families": [],
-  "skipped_out_of_time": 974,
-  "direct_boards_ok": 1511,
-  "direct_boards_errors": 383,
+  "skipped_out_of_time": 961,
+  "direct_boards_ok": 1491,
+  "direct_boards_errors": 416,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
-   "Anduril",
    "Arm",
    "Boston Dynamics",
    "Cursor",
@@ -24,6 +23,7 @@
    "Groq",
    "NVIDIA",
    "SIG",
+   "SpaceX",
    "xAI"
   ]
  },
@@ -60,7 +60,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 887,
+   "postings": 884,
    "err": ""
   },
   {
@@ -81,7 +81,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 766,
+   "postings": 765,
    "err": ""
   },
   {
@@ -115,9 +115,9 @@
   {
    "company": "SpaceX",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 3561,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"spacex\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Stripe",
@@ -143,9 +143,9 @@
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 2641,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"andurilindustries\"}: TimeoutError The read operation timed out"
+   "err": ""
   },
   {
    "company": "Applied Intuition",
@@ -592,7 +592,7 @@
    "company": "Scale AI",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 156,
+   "postings": 155,
    "err": ""
   },
   {
@@ -697,7 +697,7 @@
    "company": "Qualcomm",
    "ats": "eightfold",
    "ok": true,
-   "postings": 65,
+   "postings": 66,
    "err": ""
   },
   {
@@ -742,8 +742,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 509,
+ "count": 510,
  "items": [
+  {
+   "company": "Lockheed Martin",
+   "title": "Electrical Engineer (Power Design) - Intern",
+   "location": "Liverpool, NY, US",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477871472",
+   "posted_utc": "2026-12-17T21:29Z",
+   "posted_hours_ago": 0.6,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-17T22:04Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-17T22:10Z",
+   "due_hour_utc": "2026-12-17T23:00Z",
+   "due_half_hour_utc": "2026-12-17T22:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-17T22:30Z"
+  },
   {
    "company": "Rocket Companies",
    "title": "Marketing Application Developer Intern - Summer 2027",
