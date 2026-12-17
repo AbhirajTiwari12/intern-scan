@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-17T16:31:49Z",
+ "generated_utc": "2026-12-17T16:42:04Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-17T16:26:45Z",
-  "elapsed_s": 303.9,
+  "run_utc": "2026-12-17T16:37:00Z",
+  "elapsed_s": 304.4,
   "new_count": 1,
-  "errors": 382,
+  "errors": 392,
   "blocked_families": [],
-  "skipped_out_of_time": 975,
-  "direct_boards_ok": 1511,
-  "direct_boards_errors": 382,
+  "skipped_out_of_time": 971,
+  "direct_boards_ok": 1505,
+  "direct_boards_errors": 392,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -115,14 +115,14 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3567,
+   "postings": 3568,
    "err": ""
   },
   {
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 737,
+   "postings": 738,
    "err": ""
   },
   {
@@ -143,7 +143,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2627,
+   "postings": 2626,
    "err": ""
   },
   {
@@ -269,7 +269,7 @@
    "company": "Tenstorrent",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 143,
+   "postings": 142,
    "err": ""
   },
   {
@@ -297,7 +297,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 180,
+   "postings": 179,
    "err": ""
   },
   {
@@ -339,7 +339,7 @@
    "company": "Aurora",
    "ats": "ashby",
    "ok": true,
-   "postings": 81,
+   "postings": 82,
    "err": ""
   },
   {
@@ -743,6 +743,36 @@
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
  "count": 530,
  "items": [
+  {
+   "company": "Quantum Space",
+   "title": "Engineering Intern (Spring 2027)",
+   "location": "Tulsa, OK",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/greenhouse-quantumspacellc-4551277009?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-17T16:37Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-17T16:42Z",
+   "due_hour_utc": "2026-12-17T17:00Z",
+   "due_half_hour_utc": "2026-12-17T17:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-17T17:00Z"
+  },
   {
    "company": "Genentech",
    "title": "2027 Summer Intern / Co-Op - AI Evaluation and Test Engineering (Operational Intelligence)",
@@ -16810,36 +16840,6 @@
    "due_hour_utc": "2026-12-14T17:00Z",
    "due_half_hour_utc": "2026-12-14T17:00Z",
    "fast": false,
-   "send_slot_utc": "2026-12-14T17:00Z"
-  },
-  {
-   "company": "RTX",
-   "title": "Chemical Analysis Intern (Summer 2027) (On-Site)",
-   "location": "AZ-TUCSON-M02",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01893966?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-14T16:34Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": true,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-14T16:39Z",
-   "due_hour_utc": "2026-12-14T17:00Z",
-   "due_half_hour_utc": "2026-12-14T17:00Z",
-   "fast": true,
    "send_slot_utc": "2026-12-14T17:00Z"
   }
  ],
