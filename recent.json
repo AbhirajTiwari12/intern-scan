@@ -1,27 +1,27 @@
 {
- "generated_utc": "2026-12-17T19:15:22Z",
+ "generated_utc": "2026-12-17T19:25:37Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-17T19:10:18Z",
-  "elapsed_s": 304.5,
-  "new_count": 0,
-  "errors": 392,
+  "run_utc": "2026-12-17T19:20:33Z",
+  "elapsed_s": 303.6,
+  "new_count": 1,
+  "errors": 402,
   "blocked_families": [],
-  "skipped_out_of_time": 963,
-  "direct_boards_ok": 1513,
-  "direct_boards_errors": 392,
+  "skipped_out_of_time": 965,
+  "direct_boards_ok": 1501,
+  "direct_boards_errors": 402,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
    "Groq",
    "NVIDIA",
-   "Qualcomm",
    "SIG",
    "xAI"
   ]
@@ -59,7 +59,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 896,
+   "postings": 894,
    "err": ""
   },
   {
@@ -143,7 +143,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2628,
+   "postings": 2638,
    "err": ""
   },
   {
@@ -248,7 +248,7 @@
    "company": "Ramp",
    "ats": "ashby",
    "ok": true,
-   "postings": 184,
+   "postings": 183,
    "err": ""
   },
   {
@@ -332,22 +332,22 @@
    "company": "Astranis",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 159,
+   "postings": 155,
    "err": ""
   },
   {
    "company": "Aurora",
    "ats": "ashby",
    "ok": true,
-   "postings": 82,
+   "postings": 80,
    "err": ""
   },
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 75,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -591,14 +591,14 @@
    "company": "Scale AI",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 157,
+   "postings": 156,
    "err": ""
   },
   {
    "company": "Sierra",
    "ats": "ashby",
    "ok": true,
-   "postings": 198,
+   "postings": 197,
    "err": ""
   },
   {
@@ -695,9 +695,9 @@
   {
    "company": "Qualcomm",
    "ats": "eightfold",
-   "ok": false,
+   "ok": true,
    "postings": 66,
-   "err": "direct:eightfold {\"ats\": \"eightfold\", \"slug\": \"qualcomm\"}: HTTPError HTTP Error 429: TOO MANY REQUESTS"
+   "err": ""
   },
   {
    "company": "Reliable Robotics",
@@ -741,8 +741,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 521,
+ "count": 522,
  "items": [
+  {
+   "company": "Oracle",
+   "title": "Financial Analyst Intern-One Finance",
+   "location": "Nashville, TN, United States",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354646",
+   "posted_utc": "2026-12-17T12:00Z",
+   "posted_hours_ago": 7.3,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-17T19:20Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-17T19:25Z",
+   "due_hour_utc": "2026-12-17T20:00Z",
+   "due_half_hour_utc": "2026-12-17T19:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-17T19:30Z"
+  },
   {
    "company": "Amgen",
    "title": "Undergrad Co-op Engineering",

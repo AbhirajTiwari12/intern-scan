@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-17T19:10:18Z",
- "elapsed_s": 304.5,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-17T19:20:33Z",
+ "elapsed_s": 303.6,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Oracle",
+   "title": "Financial Analyst Intern-One Finance",
+   "location": "Nashville, TN, United States",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354646",
+   "posted_utc": "2026-12-17T12:00Z",
+   "posted_hours_ago": 7.3,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-17T19:20Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -16,7 +40,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 330,
+   "items": 331,
    "errors": 0
   },
   "applyguy": {
@@ -31,7 +55,7 @@
   },
   "bigtech-apis": {
    "ok": 1,
-   "items": 791,
+   "items": 796,
    "errors": 0
   },
   "vanshb03": {
@@ -51,12 +75,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 40070,
+   "items": 40066,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 387,
-   "items": 16858,
+   "items": 16852,
    "errors": 17
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 22,
-   "items": 992,
-   "errors": 88
+   "ok": 13,
+   "items": 606,
+   "errors": 95
   },
   "direct:google": {
    "ok": 1,
@@ -90,18 +114,18 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 137,
-   "items": 7030,
-   "errors": 5
+   "ok": 135,
+   "items": 6822,
+   "errors": 7
   },
   "direct:workable": {
    "ok": 78,
-   "items": 280,
+   "items": 279,
    "errors": 6
   },
   "direct:eightfold": {
    "ok": 9,
-   "items": 411,
+   "items": 422,
    "errors": 1
   },
   "direct:rippling": {
@@ -126,12 +150,12 @@
   },
   "direct:oracle": {
    "ok": 102,
-   "items": 4277,
+   "items": 4278,
    "errors": 1
   },
   "direct:tiktok": {
    "ok": 1,
-   "items": 310,
+   "items": 311,
    "errors": 0
   },
   "direct:talentbrew": {
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1136,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 392,
+ "errors": 402,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 963,
+ "skipped_out_of_time": 965,
  "family_seconds": {
-  "jibe": 4754,
-  "workday": 1781,
-  "icims": 1717,
-  "lever": 324,
-  "oracle": 145,
-  "ashby": 73,
-  "greenhouse": 63,
-  "successfactors": 59,
-  "eightfold": 43,
-  "smartrecruiters": 33,
-  "bamboohr": 24,
+  "jibe": 4693,
+  "icims": 1711,
+  "workday": 1657,
+  "lever": 263,
+  "oracle": 140,
+  "successfactors": 73,
+  "greenhouse": 55,
+  "ashby": 53,
+  "eightfold": 28,
+  "smartrecruiters": 28,
+  "bamboohr": 22,
   "avature": 21,
-  "workable": 15,
-  "rippling": 13,
-  "tiktok": 6,
-  "talentbrew": 4,
+  "workable": 14,
+  "rippling": 8,
+  "tiktok": 5,
   "google": 3,
+  "recruitee": 2,
+  "talentbrew": 2,
   "deshaw": 2,
-  "amazon": 2,
-  "recruitee": 1,
-  "apple": 1,
-  "ibm": 1
+  "amazon": 1,
+  "ibm": 1,
+  "apple": 0
  }
 }
