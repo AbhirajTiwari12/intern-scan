@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-17T18:44:40Z",
+ "generated_utc": "2026-12-17T18:54:52Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-17T18:39:36Z",
-  "elapsed_s": 304.0,
-  "new_count": 3,
-  "errors": 397,
+  "run_utc": "2026-12-17T18:49:46Z",
+  "elapsed_s": 305.4,
+  "new_count": 0,
+  "errors": 405,
   "blocked_families": [],
-  "skipped_out_of_time": 969,
-  "direct_boards_ok": 1502,
-  "direct_boards_errors": 397,
+  "skipped_out_of_time": 964,
+  "direct_boards_ok": 1499,
+  "direct_boards_errors": 405,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -22,6 +22,7 @@
    "Google DeepMind",
    "Groq",
    "NVIDIA",
+   "Palantir",
    "SIG",
    "xAI"
   ]
@@ -31,7 +32,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 718,
+   "postings": 719,
    "err": ""
   },
   {
@@ -115,7 +116,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3556,
+   "postings": 3558,
    "err": ""
   },
   {
@@ -143,7 +144,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2627,
+   "postings": 2628,
    "err": ""
   },
   {
@@ -248,7 +249,7 @@
    "company": "Ramp",
    "ats": "ashby",
    "ok": true,
-   "postings": 183,
+   "postings": 184,
    "err": ""
   },
   {
@@ -297,7 +298,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 175,
+   "postings": 178,
    "err": ""
   },
   {
@@ -332,7 +333,7 @@
    "company": "Astranis",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 160,
+   "postings": 159,
    "err": ""
   },
   {
@@ -402,7 +403,7 @@
    "company": "Figure",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 27,
+   "postings": 26,
    "err": ""
   },
   {
@@ -527,9 +528,9 @@
   {
    "company": "Palantir",
    "ats": "lever",
-   "ok": true,
+   "ok": false,
    "postings": 314,
-   "err": ""
+   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"palantir\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Periodic Labs",
@@ -577,7 +578,7 @@
    "company": "Roblox",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 253,
+   "postings": 252,
    "err": ""
   },
   {
@@ -741,7 +742,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 531,
+ "count": 528,
  "items": [
   {
    "company": "TerraPower",
@@ -16780,96 +16781,6 @@
    "due_half_hour_utc": "2026-12-14T19:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-14T20:00Z"
-  },
-  {
-   "company": "GE",
-   "title": "Government Affairs & Policy Intern",
-   "location": "DC02",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-gehc-gehc-externalsite-R4051010?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-14T18:47Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-14T18:52Z",
-   "due_hour_utc": "2026-12-14T19:00Z",
-   "due_half_hour_utc": "2026-12-14T19:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-14T19:00Z"
-  },
-  {
-   "company": "Amentum",
-   "title": "Medical Services Manager Intern (Skillbridge)",
-   "location": "TX-El Paso",
-   "tier": "C-",
-   "group": "2",
-   "crucial": false,
-   "group_label": "Group 2 (C- tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-pae-amentum-careers-R0178048?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-14T18:47Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": true,
-   "dc_area": false,
-   "critical": false,
-   "section": "2",
-   "published_utc": "2026-12-14T18:52Z",
-   "due_hour_utc": "2026-12-14T19:00Z",
-   "due_half_hour_utc": "2026-12-14T19:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-14T19:00Z"
-  },
-  {
-   "company": "Paccar",
-   "title": "Summer 2027 - Advanced Manufacturing Engineer Intern 1",
-   "location": "",
-   "tier": "G4",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://jobs.paccar.com/job/Kirkland-Summer-2027-Advanced-Manufacturing-Engineer-Intern-1-WA-98033/1466059433/",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-14T18:47Z",
-   "terms": [],
-   "source": [
-    "direct:successfactors"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-14T18:52Z",
-   "due_hour_utc": "2026-12-14T19:00Z",
-   "due_half_hour_utc": "2026-12-14T19:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-14T19:00Z"
   }
  ],
  "backfill_count": 31,
