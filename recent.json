@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-17T14:38:08Z",
+ "generated_utc": "2026-12-17T14:48:22Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-17T14:33:04Z",
-  "elapsed_s": 304.3,
-  "new_count": 2,
-  "errors": 162,
+  "run_utc": "2026-12-17T14:43:16Z",
+  "elapsed_s": 305.5,
+  "new_count": 0,
+  "errors": 170,
   "blocked_families": [],
-  "skipped_out_of_time": 961,
-  "direct_boards_ok": 1745,
-  "direct_boards_errors": 162,
+  "skipped_out_of_time": 964,
+  "direct_boards_ok": 1734,
+  "direct_boards_errors": 170,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -141,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2628,
+   "postings": 2629,
    "err": ""
   },
   {
@@ -463,7 +463,7 @@
    "company": "Isomorphic Labs",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 39,
+   "postings": 38,
    "err": ""
   },
   {
@@ -568,7 +568,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 775,
+   "postings": 776,
    "err": ""
   },
   {
@@ -739,7 +739,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 547,
+ "count": 545,
  "items": [
   {
    "company": "The New York Times",
@@ -17302,66 +17302,6 @@
    "due_hour_utc": "2026-12-14T15:00Z",
    "due_half_hour_utc": "2026-12-14T15:00Z",
    "fast": true,
-   "send_slot_utc": "2026-12-14T15:00Z"
-  },
-  {
-   "company": "IBM",
-   "title": "University Placement 2027-28 - Consulting Early Associate Internship (Industrial Placement Year)",
-   "location": "Multiple Cities",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=149262",
-   "posted_utc": "2026-12-14T12:00Z",
-   "posted_hours_ago": 2.7,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-14T14:42Z",
-   "terms": [],
-   "source": [
-    "direct:ibm"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-14T14:47Z",
-   "due_hour_utc": "2026-12-14T15:00Z",
-   "due_half_hour_utc": "2026-12-14T15:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-14T15:00Z"
-  },
-  {
-   "company": "Sanofi",
-   "title": "2027 Summer Co-op Large Molecule Research, Cambridge, MA",
-   "location": "Cambridge, Massachusetts",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/radancy-sanofi-47765000960?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-14T14:42Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-14T14:47Z",
-   "due_hour_utc": "2026-12-14T15:00Z",
-   "due_half_hour_utc": "2026-12-14T15:00Z",
-   "fast": false,
    "send_slot_utc": "2026-12-14T15:00Z"
   }
  ],
