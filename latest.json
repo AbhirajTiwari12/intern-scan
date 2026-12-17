@@ -1,12 +1,12 @@
 {
- "run_utc": "2026-12-17T09:25:51Z",
+ "run_utc": "2026-12-17T09:36:02Z",
  "elapsed_s": 304.3,
  "new_count": 0,
  "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18269,
+   "items": 18267,
    "errors": 0
   },
   "zapply": {
@@ -50,13 +50,13 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 482,
-   "items": 38662,
-   "errors": 37
+   "ok": 481,
+   "items": 38657,
+   "errors": 38
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16887,
+   "items": 16884,
    "errors": 16
   },
   "direct:apple": {
@@ -70,8 +70,8 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 11,
-   "items": 669,
+   "ok": 22,
+   "items": 1300,
    "errors": 96
   },
   "direct:google": {
@@ -86,13 +86,13 @@
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1681,
+   "items": 1682,
    "errors": 0
   },
   "direct:lever": {
-   "ok": 139,
+   "ok": 138,
    "items": 7126,
-   "errors": 3
+   "errors": 4
   },
   "direct:workable": {
    "ok": 78,
@@ -121,7 +121,7 @@
   },
   "direct:avature": {
    "ok": 4,
-   "items": 76,
+   "items": 75,
    "errors": 0
   },
   "direct:oracle": {
@@ -140,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1136,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,27 +161,27 @@
   }
  },
  "blocked_families": [],
- "errors": 166,
+ "errors": 169,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 966,
+ "skipped_out_of_time": 955,
  "family_seconds": {
-  "workday": 1718,
-  "greenhouse": 338,
-  "lever": 177,
-  "oracle": 129,
-  "ashby": 44,
-  "icims": 34,
+  "workday": 1760,
+  "greenhouse": 359,
+  "lever": 165,
+  "oracle": 140,
+  "icims": 72,
+  "successfactors": 69,
+  "jibe": 54,
+  "ashby": 45,
   "eightfold": 32,
-  "successfactors": 28,
-  "jibe": 27,
-  "smartrecruiters": 26,
-  "bamboohr": 14,
-  "avature": 14,
-  "rippling": 12,
-  "workable": 7,
-  "ibm": 6,
-  "tiktok": 4,
+  "smartrecruiters": 28,
+  "bamboohr": 22,
+  "avature": 18,
+  "workable": 12,
+  "ibm": 11,
+  "rippling": 9,
+  "tiktok": 6,
   "google": 3,
   "deshaw": 2,
   "recruitee": 1,
