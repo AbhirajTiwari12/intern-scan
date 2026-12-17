@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-17T16:00:04Z",
+ "generated_utc": "2026-12-17T16:11:25Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-17T15:54:59Z",
-  "elapsed_s": 305.6,
+  "run_utc": "2026-12-17T16:06:22Z",
+  "elapsed_s": 303.4,
   "new_count": 1,
-  "errors": 169,
+  "errors": 330,
   "blocked_families": [],
-  "skipped_out_of_time": 965,
-  "direct_boards_ok": 1734,
-  "direct_boards_errors": 169,
+  "skipped_out_of_time": 967,
+  "direct_boards_ok": 1571,
+  "direct_boards_errors": 330,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -20,8 +20,9 @@
    "GM",
    "Google DeepMind",
    "Groq",
+   "Hugging Face",
    "NVIDIA",
-   "SpaceX",
+   "SIG",
    "xAI"
   ]
  },
@@ -113,9 +114,9 @@
   {
    "company": "SpaceX",
    "ats": "greenhouse",
-   "ok": false,
-   "postings": 3563,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"spacex\"}: TimeoutError The read operation timed out"
+   "ok": true,
+   "postings": 3567,
+   "err": ""
   },
   {
    "company": "Stripe",
@@ -253,9 +254,9 @@
   {
    "company": "SIG",
    "ats": "icims",
-   "ok": true,
+   "ok": false,
    "postings": 20,
-   "err": ""
+   "err": "direct:icims {\"ats\": \"icims\", \"host\": \"careers-sig.icims.com\"}: HTTPError HTTP Error 520: Unknown"
   },
   {
    "company": "Tenstorrent",
@@ -296,7 +297,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 177,
+   "postings": 178,
    "err": ""
   },
   {
@@ -325,7 +326,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -449,9 +450,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": true,
+   "ok": false,
    "postings": 2,
-   "err": ""
+   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Intrinsic",
@@ -492,7 +493,7 @@
    "company": "Modal",
    "ats": "ashby",
    "ok": true,
-   "postings": 64,
+   "postings": 65,
    "err": ""
   },
   {
@@ -740,8 +741,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 539,
+ "count": 535,
  "items": [
+  {
+   "company": "Genentech",
+   "title": "2027 Fall Intern \u2013 Pharma Technical Development \u2013 Analytical Development (Wet-Lab)",
+   "location": "South San Francisco",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-132174?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-17T16:06Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-17T16:11Z",
+   "due_hour_utc": "2026-12-17T17:00Z",
+   "due_half_hour_utc": "2026-12-17T16:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-17T17:00Z"
+  },
   {
    "company": "Draper",
    "title": "Contested Environment Integration & Test Intern",
@@ -16961,157 +16992,6 @@
    "critical": false,
    "section": "3",
    "published_utc": "2026-12-14T16:19Z",
-   "due_hour_utc": "2026-12-14T17:00Z",
-   "due_half_hour_utc": "2026-12-14T16:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-14T17:00Z"
-  },
-  {
-   "company": "Baxter International",
-   "title": "Intern - Software Systems Engineer",
-   "location": "Raleigh, North Carolina",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-baxter-baxter-JR-214592?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-14T16:03Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-14T16:09Z",
-   "due_hour_utc": "2026-12-14T17:00Z",
-   "due_half_hour_utc": "2026-12-14T16:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-14T17:00Z"
-  },
-  {
-   "company": "Baxter International",
-   "title": "Intern - Commercial Analytics",
-   "location": "Deerfield, Illinois",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-baxter-baxter-JR-214598?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-14T16:03Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-14T16:09Z",
-   "due_hour_utc": "2026-12-14T17:00Z",
-   "due_half_hour_utc": "2026-12-14T16:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-14T17:00Z"
-  },
-  {
-   "company": "Genentech",
-   "title": "2027 Summer Machine Learning Scientist Intern - AI for Drug Discovery (AIDD)",
-   "location": "South San Francisco",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-130852?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-14T16:03Z",
-   "terms": [],
-   "source": [
-    "zapply",
-    "zapply-ml"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-14T16:09Z",
-   "due_hour_utc": "2026-12-14T17:00Z",
-   "due_half_hour_utc": "2026-12-14T16:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-14T17:00Z"
-  },
-  {
-   "company": "Genentech",
-   "title": "2027 Summer Intern - Genentech gRED Computational Sciences - Center of Excellence",
-   "location": "South San Francisco",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-131742?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-14T16:03Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-14T16:09Z",
-   "due_hour_utc": "2026-12-14T17:00Z",
-   "due_half_hour_utc": "2026-12-14T16:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-14T17:00Z"
-  },
-  {
-   "company": "Aerospace",
-   "title": "2027 Enterprise Performance Modeling and Simulation Graduate Intern",
-   "location": "Colorado Springs, CO",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-aero-external-R016942?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-14T16:03Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-14T16:09Z",
    "due_hour_utc": "2026-12-14T17:00Z",
    "due_half_hour_utc": "2026-12-14T16:30Z",
    "fast": false,
