@@ -1,26 +1,27 @@
 {
- "generated_utc": "2026-12-17T16:11:25Z",
+ "generated_utc": "2026-12-17T16:21:37Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-17T16:06:22Z",
-  "elapsed_s": 303.4,
-  "new_count": 1,
-  "errors": 330,
+  "run_utc": "2026-12-17T16:16:34Z",
+  "elapsed_s": 303.8,
+  "new_count": 0,
+  "errors": 371,
   "blocked_families": [],
-  "skipped_out_of_time": 967,
-  "direct_boards_ok": 1571,
-  "direct_boards_errors": 330,
+  "skipped_out_of_time": 985,
+  "direct_boards_ok": 1512,
+  "direct_boards_errors": 371,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
+   "AMD",
    "ASML",
+   "Apple",
    "Arm",
    "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
    "Groq",
-   "Hugging Face",
    "NVIDIA",
    "SIG",
    "xAI"
@@ -65,9 +66,9 @@
   {
    "company": "Apple",
    "ats": "apple",
-   "ok": true,
+   "ok": false,
    "postings": 24,
-   "err": ""
+   "err": "direct:apple {\"ats\": \"apple\", \"slug\": \"apple\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "D. E. Shaw",
@@ -80,7 +81,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 778,
+   "postings": 773,
    "err": ""
   },
   {
@@ -297,7 +298,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 178,
+   "postings": 179,
    "err": ""
   },
   {
@@ -310,9 +311,9 @@
   {
    "company": "AMD",
    "ats": "jibe",
-   "ok": true,
+   "ok": false,
    "postings": 14,
-   "err": ""
+   "err": "direct:jibe {\"ats\": \"jibe\", \"host\": \"careers.amd.com\"}: URLError <urlopen error timed out>"
   },
   {
    "company": "Apptronik",
@@ -450,9 +451,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": false,
+   "ok": true,
    "postings": 2,
-   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Intrinsic",
@@ -741,7 +742,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 535,
+ "count": 532,
  "items": [
   {
    "company": "Genentech",
@@ -16901,104 +16902,9 @@
    "due_half_hour_utc": "2026-12-14T16:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-14T17:00Z"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "Multifunctional IS Analyst - Intern",
-   "location": "Eielson AFB, AK, US",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477501057",
-   "posted_utc": "2026-12-14T15:53Z",
-   "posted_hours_ago": 0.4,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-14T16:14Z",
-   "terms": [],
-   "source": [
-    "direct:eightfold"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": true,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-14T16:19Z",
-   "due_hour_utc": "2026-12-14T17:00Z",
-   "due_half_hour_utc": "2026-12-14T16:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-14T16:30Z"
-  },
-  {
-   "company": "Global Partners",
-   "title": "Data Science Intern",
-   "location": "Newton, MA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Data-Science-Intern_R0032284",
-   "posted_utc": "2026-12-14T00:00Z",
-   "posted_hours_ago": 16.2,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-14T16:14Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-14T16:19Z",
-   "due_hour_utc": "2026-12-14T17:00Z",
-   "due_half_hour_utc": "2026-12-14T16:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-14T17:00Z"
-  },
-  {
-   "company": "BioMarin",
-   "title": "AI Data Scientist Intern",
-   "location": "Remote in USA; Remote United States",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jobs.jobvite.com/biomarin/job/oPHcBfw3?nl=1&nl=1&fr=false",
-   "posted_utc": "2026-12-14T15:45Z",
-   "posted_hours_ago": 0.5,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-14T16:14Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify",
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-14T16:19Z",
-   "due_hour_utc": "2026-12-14T17:00Z",
-   "due_half_hour_utc": "2026-12-14T16:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-14T17:00Z"
   }
  ],
- "backfill_count": 34,
+ "backfill_count": 33,
  "backfill": [
   {
    "company": "Amazon",
@@ -18041,38 +17947,6 @@
    "due_half_hour_utc": "2026-12-14T19:00Z",
    "fast": false,
    "send_slot_utc": "2026-12-14T19:00Z"
-  },
-  {
-   "company": "Aevius Labs",
-   "title": "Research Intern - Applied Clinical Intelligence",
-   "location": "Boston, MA; SF; NYC",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jobs.ashbyhq.com/aevius/717a22c0-0e2b-4427-8928-0c580ab85968/application?embed=true",
-   "posted_utc": "2026-12-10T00:00Z",
-   "posted_hours_ago": 112.2,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-14T16:14Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-14T16:19Z",
-   "due_hour_utc": "2026-12-14T17:00Z",
-   "due_half_hour_utc": "2026-12-14T16:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-14T17:00Z"
   }
  ]
 }
