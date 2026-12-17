@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-17T01:39:43Z",
+ "generated_utc": "2026-12-17T01:49:57Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-17T01:34:39Z",
-  "elapsed_s": 304.2,
-  "new_count": 0,
-  "errors": 136,
+  "run_utc": "2026-12-17T01:44:52Z",
+  "elapsed_s": 304.5,
+  "new_count": 1,
+  "errors": 159,
   "blocked_families": [],
-  "skipped_out_of_time": 971,
-  "direct_boards_ok": 1761,
-  "direct_boards_errors": 136,
+  "skipped_out_of_time": 970,
+  "direct_boards_ok": 1739,
+  "direct_boards_errors": 159,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -141,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2626,
+   "postings": 2625,
    "err": ""
   },
   {
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -505,7 +505,7 @@
    "company": "Notion",
    "ats": "ashby",
    "ok": true,
-   "postings": 170,
+   "postings": 171,
    "err": ""
   },
   {
@@ -739,8 +739,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 535,
+ "count": 536,
  "items": [
+  {
+   "company": "Eversource Energy",
+   "title": "2027 Summer: Engineering Intern, Protection & Controls (NH)",
+   "location": "Manchester, NH",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-eversource-externalsite-R-032769?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-17T01:44Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-17T01:49Z",
+   "due_hour_utc": "2026-12-17T02:00Z",
+   "due_half_hour_utc": "2026-12-17T02:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-17T02:00Z"
+  },
   {
    "company": "Analog Devices",
    "title": "Finance and Analytics AI Intern",

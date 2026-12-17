@@ -1,12 +1,36 @@
 {
- "run_utc": "2026-12-17T01:34:39Z",
- "elapsed_s": 304.2,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-17T01:44:52Z",
+ "elapsed_s": 304.5,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Eversource Energy",
+   "title": "2027 Summer: Engineering Intern, Protection & Controls (NH)",
+   "location": "Manchester, NH",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-eversource-externalsite-R-032769?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-17T01:44Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18206,
+   "items": 18203,
    "errors": 0
   },
   "zapply": {
@@ -50,13 +74,13 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 500,
-   "items": 39997,
-   "errors": 19
+   "ok": 482,
+   "items": 38593,
+   "errors": 37
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16878,
+   "items": 16880,
    "errors": 16
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 18,
-   "items": 1222,
-   "errors": 84
+   "ok": 14,
+   "items": 826,
+   "errors": 89
   },
   "direct:google": {
    "ok": 1,
@@ -161,31 +185,31 @@
   }
  },
  "blocked_families": [],
- "errors": 136,
+ "errors": 159,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 971,
+ "skipped_out_of_time": 970,
  "family_seconds": {
-  "workday": 1689,
-  "oracle": 126,
-  "lever": 102,
-  "greenhouse": 65,
-  "successfactors": 61,
+  "workday": 1715,
+  "greenhouse": 338,
+  "lever": 159,
+  "oracle": 139,
+  "icims": 63,
   "ashby": 52,
-  "eightfold": 43,
-  "jibe": 40,
-  "icims": 39,
-  "smartrecruiters": 25,
-  "bamboohr": 17,
-  "avature": 15,
-  "rippling": 12,
-  "workable": 10,
-  "tiktok": 6,
+  "successfactors": 51,
+  "jibe": 51,
+  "smartrecruiters": 28,
+  "bamboohr": 21,
+  "eightfold": 21,
+  "avature": 17,
+  "workable": 13,
+  "rippling": 10,
+  "tiktok": 4,
   "google": 3,
-  "ibm": 3,
-  "deshaw": 2,
+  "ibm": 2,
   "talentbrew": 2,
-  "recruitee": 1,
+  "deshaw": 2,
+  "recruitee": 2,
   "amazon": 1,
   "apple": 1
  }
