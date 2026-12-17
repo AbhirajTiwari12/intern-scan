@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-17T06:46:53Z",
+ "generated_utc": "2026-12-17T06:57:03Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-17T06:41:49Z",
+  "run_utc": "2026-12-17T06:51:58Z",
   "elapsed_s": 304.5,
   "new_count": 0,
-  "errors": 169,
+  "errors": 155,
   "blocked_families": [],
-  "skipped_out_of_time": 968,
-  "direct_boards_ok": 1731,
-  "direct_boards_errors": 169,
+  "skipped_out_of_time": 971,
+  "direct_boards_ok": 1742,
+  "direct_boards_errors": 155,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -78,7 +78,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 773,
+   "postings": 772,
    "err": ""
   },
   {
@@ -92,7 +92,7 @@
    "company": "Jump Trading",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 58,
+   "postings": 59,
    "err": ""
   },
   {
@@ -218,7 +218,7 @@
    "company": "Jump",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 58,
+   "postings": 59,
    "err": ""
   },
   {
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -739,7 +739,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 541,
+ "count": 540,
  "items": [
   {
    "company": "Royal Bank of Canada",
@@ -17153,39 +17153,9 @@
    "due_half_hour_utc": "2026-12-14T07:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-14T08:00Z"
-  },
-  {
-   "company": "Philips",
-   "title": "Key Account Intern (all genders)",
-   "location": "Warszawa",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Warszawa/Key-Account-Intern--all-genders-_592831",
-   "posted_utc": "2026-12-12T06:52Z",
-   "posted_hours_ago": 48.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-14T06:52Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-14T06:57Z",
-   "due_hour_utc": "2026-12-14T07:00Z",
-   "due_half_hour_utc": "2026-12-14T07:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-14T07:00Z"
   }
  ],
- "backfill_count": 32,
+ "backfill_count": 27,
  "backfill": [
   {
    "company": "IBM",
@@ -18036,156 +18006,6 @@
    "due_half_hour_utc": "2026-12-14T15:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-14T16:00Z"
-  },
-  {
-   "company": "Philips",
-   "title": "Customer Order Intern (all genders)",
-   "location": "Lodz",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Lodz/Customer-Order-Intern--all-genders-_595578",
-   "posted_utc": "2026-12-05T06:52Z",
-   "posted_hours_ago": 216.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-14T06:52Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-14T06:57Z",
-   "due_hour_utc": "2026-12-14T07:00Z",
-   "due_half_hour_utc": "2026-12-14T07:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-14T07:00Z"
-  },
-  {
-   "company": "Philips",
-   "title": "Order Fulfillment Intern (all genders)",
-   "location": "Lodz",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Lodz/Order-Fulfillment-Intern--all-genders-_596375-1",
-   "posted_utc": "2026-12-05T06:52Z",
-   "posted_hours_ago": 216.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-14T06:52Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-14T06:57Z",
-   "due_hour_utc": "2026-12-14T07:00Z",
-   "due_half_hour_utc": "2026-12-14T07:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-14T07:00Z"
-  },
-  {
-   "company": "Philips",
-   "title": "Site Planning Intern (all genders)",
-   "location": "Lodz",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Lodz/Site-Planning-Intern--all-genders-_596778",
-   "posted_utc": "2026-12-09T06:52Z",
-   "posted_hours_ago": 120.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-14T06:52Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-14T06:57Z",
-   "due_hour_utc": "2026-12-14T07:00Z",
-   "due_half_hour_utc": "2026-12-14T07:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-14T07:00Z"
-  },
-  {
-   "company": "Philips",
-   "title": "Internship - People Function PD",
-   "location": "Best",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Best/Internship---People-Function-PD_596534",
-   "posted_utc": "2026-12-10T06:52Z",
-   "posted_hours_ago": 96.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-14T06:52Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-14T06:57Z",
-   "due_hour_utc": "2026-12-14T07:00Z",
-   "due_half_hour_utc": "2026-12-14T07:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-14T07:00Z"
-  },
-  {
-   "company": "Philips",
-   "title": "Molding Intern: Automated vision for molding",
-   "location": "Drachten",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Drachten/Molding-Intern--Automated-vision-for-molding_596592",
-   "posted_utc": "2026-12-10T06:52Z",
-   "posted_hours_ago": 96.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-14T06:52Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-14T06:57Z",
-   "due_hour_utc": "2026-12-14T07:00Z",
-   "due_half_hour_utc": "2026-12-14T07:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-14T07:00Z"
   }
  ]
 }
