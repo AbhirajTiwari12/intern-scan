@@ -1,12 +1,38 @@
 {
- "run_utc": "2026-12-17T19:30:46Z",
- "elapsed_s": 305.1,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-17T19:41:00Z",
+ "elapsed_s": 305.4,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Synopsys",
+   "title": "Simulation and Analysis Design Intern",
+   "location": "Canonsburg, PA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://synopsys.avature.net/careers/JobDetail/20126",
+   "posted_utc": "2026-12-17T19:09Z",
+   "posted_hours_ago": 0.5,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-17T19:41Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18285,
+   "items": 18297,
    "errors": 0
   },
   "zapply": {
@@ -51,12 +77,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 40068,
+   "items": 40067,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 387,
-   "items": 16851,
+   "items": 16849,
    "errors": 17
   },
   "direct:apple": {
@@ -70,9 +96,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 14,
-   "items": 717,
-   "errors": 95
+   "ok": 18,
+   "items": 861,
+   "errors": 98
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +116,9 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 137,
-   "items": 6928,
-   "errors": 5
+   "ok": 138,
+   "items": 7067,
+   "errors": 4
   },
   "direct:workable": {
    "ok": 78,
@@ -106,7 +132,7 @@
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 2036,
+   "items": 2037,
    "errors": 4
   },
   "direct:amazon": {
@@ -116,7 +142,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4269,
+   "items": 4268,
    "errors": 0
   },
   "direct:avature": {
@@ -126,12 +152,12 @@
   },
   "direct:oracle": {
    "ok": 102,
-   "items": 4279,
+   "items": 4278,
    "errors": 1
   },
   "direct:tiktok": {
    "ok": 1,
-   "items": 310,
+   "items": 311,
    "errors": 0
   },
   "direct:talentbrew": {
@@ -161,32 +187,32 @@
   }
  },
  "blocked_families": [],
- "errors": 399,
+ "errors": 401,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 964,
+ "skipped_out_of_time": 957,
  "family_seconds": {
-  "jibe": 4692,
-  "icims": 1706,
-  "workday": 1702,
-  "lever": 240,
-  "oracle": 131,
-  "successfactors": 62,
-  "greenhouse": 51,
-  "ashby": 46,
-  "eightfold": 31,
-  "smartrecruiters": 23,
-  "avature": 16,
-  "bamboohr": 15,
-  "rippling": 11,
-  "workable": 9,
-  "google": 3,
-  "tiktok": 3,
+  "jibe": 4689,
+  "workday": 1795,
+  "icims": 1699,
+  "oracle": 135,
+  "lever": 128,
+  "successfactors": 67,
+  "ashby": 50,
+  "greenhouse": 48,
+  "smartrecruiters": 28,
+  "bamboohr": 22,
+  "avature": 19,
+  "eightfold": 17,
+  "workable": 13,
+  "rippling": 9,
+  "tiktok": 4,
+  "google": 4,
   "deshaw": 2,
-  "talentbrew": 2,
-  "amazon": 1,
   "recruitee": 1,
+  "amazon": 1,
   "ibm": 1,
+  "talentbrew": 1,
   "apple": 1
  }
 }
