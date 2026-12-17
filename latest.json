@@ -1,12 +1,38 @@
 {
- "run_utc": "2026-12-17T11:28:42Z",
- "elapsed_s": 303.2,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-17T11:38:53Z",
+ "elapsed_s": 305.6,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Steelhead Technologies",
+   "title": "Software Engineer Co-op",
+   "location": "Calumet, MI",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://ats.rippling.com/steelhead-technologies-inc/jobs/00cf1198-1670-4fb0-a5b9-aa2a744e4fe0",
+   "posted_utc": "2026-12-17T11:23Z",
+   "posted_hours_ago": 0.3,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-17T11:38Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18272,
+   "items": 18273,
    "errors": 0
   },
   "zapply": {
@@ -21,7 +47,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 345,
+   "items": 348,
    "errors": 0
   },
   "swejoblists": {
@@ -50,9 +76,9 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 500,
-   "items": 40089,
-   "errors": 19
+   "ok": 482,
+   "items": 38681,
+   "errors": 37
   },
   "direct:ashby": {
    "ok": 388,
@@ -70,9 +96,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 18,
-   "items": 1031,
-   "errors": 92
+   "ok": 17,
+   "items": 1008,
+   "errors": 86
   },
   "direct:google": {
    "ok": 1,
@@ -86,7 +112,7 @@
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1681,
+   "items": 1682,
    "errors": 0
   },
   "direct:lever": {
@@ -96,12 +122,12 @@
   },
   "direct:workable": {
    "ok": 78,
-   "items": 278,
+   "items": 279,
    "errors": 6
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 477,
+   "items": 478,
    "errors": 0
   },
   "direct:rippling": {
@@ -161,32 +187,32 @@
   }
  },
  "blocked_families": [],
- "errors": 145,
+ "errors": 157,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 963,
+ "skipped_out_of_time": 970,
  "family_seconds": {
-  "workday": 1717,
-  "oracle": 127,
-  "lever": 94,
-  "greenhouse": 70,
-  "successfactors": 57,
-  "eightfold": 46,
-  "ashby": 42,
-  "icims": 41,
-  "jibe": 41,
-  "smartrecruiters": 25,
-  "bamboohr": 17,
-  "avature": 15,
-  "rippling": 12,
-  "workable": 10,
-  "tiktok": 5,
+  "workday": 1716,
+  "greenhouse": 343,
+  "lever": 132,
+  "oracle": 122,
+  "ashby": 61,
+  "successfactors": 45,
+  "icims": 31,
+  "eightfold": 28,
+  "jibe": 27,
+  "smartrecruiters": 24,
+  "avature": 16,
+  "bamboohr": 14,
+  "rippling": 13,
+  "workable": 7,
+  "tiktok": 7,
+  "google": 4,
   "ibm": 3,
-  "google": 2,
-  "deshaw": 2,
-  "recruitee": 1,
+  "deshaw": 3,
   "amazon": 1,
   "talentbrew": 1,
+  "recruitee": 1,
   "apple": 1
  }
 }
