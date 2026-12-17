@@ -1,8 +1,55 @@
 {
- "run_utc": "2026-12-17T18:49:46Z",
- "elapsed_s": 305.4,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-17T18:59:58Z",
+ "elapsed_s": 303.1,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "Amgen",
+   "title": "Undergrad Co-op Engineering",
+   "location": "California - Thousand Oaks",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-amgen-careers-R-264802?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-17T18:59Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Vulcan Elements",
+   "title": "Controls Engineering Intern",
+   "location": "Benson, North Carolina",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://swejoblists.com/jobs/controls-engineering-intern-vulcan-elements-53713?utm_source=github&utm_medium=readme&utm_campaign=internships",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-17T18:59Z",
+   "terms": [],
+   "source": [
+    "swejoblists"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -16,12 +63,12 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 331,
+   "items": 330,
    "errors": 0
   },
   "applyguy": {
    "ok": 1,
-   "items": 347,
+   "items": 344,
    "errors": 0
   },
   "swejoblists": {
@@ -51,12 +98,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 40075,
+   "items": 40072,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 387,
-   "items": 16857,
+   "items": 16858,
    "errors": 17
   },
   "direct:apple": {
@@ -71,8 +118,8 @@
   },
   "direct:workday": {
    "ok": 11,
-   "items": 668,
-   "errors": 98
+   "items": 669,
+   "errors": 95
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +137,9 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 133,
-   "items": 6373,
-   "errors": 9
+   "ok": 136,
+   "items": 6939,
+   "errors": 6
   },
   "direct:workable": {
    "ok": 78,
@@ -100,9 +147,9 @@
    "errors": 6
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 479,
-   "errors": 0
+   "ok": 9,
+   "items": 413,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 61,
@@ -116,12 +163,12 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4270,
+   "items": 4268,
    "errors": 0
   },
   "direct:avature": {
    "ok": 4,
-   "items": 78,
+   "items": 79,
    "errors": 0
   },
   "direct:oracle": {
@@ -131,7 +178,7 @@
   },
   "direct:tiktok": {
    "ok": 1,
-   "items": 310,
+   "items": 311,
    "errors": 0
   },
   "direct:talentbrew": {
@@ -140,9 +187,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1137,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -151,7 +198,7 @@
   },
   "direct:bamboohr": {
    "ok": 47,
-   "items": 829,
+   "items": 828,
    "errors": 0
   },
   "direct:recruitee": {
@@ -161,32 +208,32 @@
   }
  },
  "blocked_families": [],
- "errors": 405,
+ "errors": 401,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 964,
+ "skipped_out_of_time": 967,
  "family_seconds": {
-  "jibe": 4751,
-  "workday": 1714,
-  "icims": 1709,
-  "lever": 395,
-  "oracle": 126,
-  "ashby": 47,
-  "greenhouse": 39,
-  "successfactors": 38,
-  "eightfold": 25,
-  "smartrecruiters": 23,
-  "avature": 16,
-  "bamboohr": 14,
+  "jibe": 4753,
+  "icims": 1713,
+  "workday": 1639,
+  "lever": 340,
+  "oracle": 137,
+  "greenhouse": 105,
+  "successfactors": 64,
+  "ashby": 37,
+  "eightfold": 37,
+  "smartrecruiters": 27,
+  "bamboohr": 21,
+  "avature": 19,
+  "workable": 12,
   "rippling": 12,
-  "workable": 7,
-  "recruitee": 5,
-  "google": 3,
-  "tiktok": 3,
-  "talentbrew": 2,
-  "deshaw": 2,
+  "tiktok": 5,
+  "google": 2,
+  "deshaw": 1,
+  "talentbrew": 1,
   "amazon": 1,
-  "ibm": 1,
-  "apple": 1
+  "recruitee": 1,
+  "apple": 1,
+  "ibm": 0
  }
 }

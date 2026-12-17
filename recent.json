@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-17T18:54:52Z",
+ "generated_utc": "2026-12-17T19:05:01Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-17T18:49:46Z",
-  "elapsed_s": 305.4,
-  "new_count": 0,
-  "errors": 405,
+  "run_utc": "2026-12-17T18:59:58Z",
+  "elapsed_s": 303.1,
+  "new_count": 2,
+  "errors": 401,
   "blocked_families": [],
-  "skipped_out_of_time": 964,
-  "direct_boards_ok": 1499,
-  "direct_boards_errors": 405,
+  "skipped_out_of_time": 967,
+  "direct_boards_ok": 1500,
+  "direct_boards_errors": 401,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -22,7 +22,7 @@
    "Google DeepMind",
    "Groq",
    "NVIDIA",
-   "Palantir",
+   "Qualcomm",
    "SIG",
    "xAI"
   ]
@@ -116,7 +116,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3558,
+   "postings": 3559,
    "err": ""
   },
   {
@@ -528,9 +528,9 @@
   {
    "company": "Palantir",
    "ats": "lever",
-   "ok": false,
+   "ok": true,
    "postings": 314,
-   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"palantir\"}: TimeoutError The read operation timed out"
+   "err": ""
   },
   {
    "company": "Periodic Labs",
@@ -696,9 +696,9 @@
   {
    "company": "Qualcomm",
    "ats": "eightfold",
-   "ok": true,
+   "ok": false,
    "postings": 66,
-   "err": ""
+   "err": "direct:eightfold {\"ats\": \"eightfold\", \"slug\": \"qualcomm\"}: HTTPError HTTP Error 429: TOO MANY REQUESTS"
   },
   {
    "company": "Reliable Robotics",
@@ -744,6 +744,66 @@
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
  "count": 528,
  "items": [
+  {
+   "company": "Amgen",
+   "title": "Undergrad Co-op Engineering",
+   "location": "California - Thousand Oaks",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-amgen-careers-R-264802?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-17T18:59Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-17T19:05Z",
+   "due_hour_utc": "2026-12-17T20:00Z",
+   "due_half_hour_utc": "2026-12-17T19:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-17T20:00Z"
+  },
+  {
+   "company": "Vulcan Elements",
+   "title": "Controls Engineering Intern",
+   "location": "Benson, North Carolina",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://swejoblists.com/jobs/controls-engineering-intern-vulcan-elements-53713?utm_source=github&utm_medium=readme&utm_campaign=internships",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-17T18:59Z",
+   "terms": [],
+   "source": [
+    "swejoblists"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-17T19:05Z",
+   "due_hour_utc": "2026-12-17T20:00Z",
+   "due_half_hour_utc": "2026-12-17T19:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-17T20:00Z"
+  },
   {
    "company": "TerraPower",
    "title": "AI Analyst Intern",
@@ -16717,66 +16777,6 @@
    "critical": false,
    "section": "3",
    "published_utc": "2026-12-14T19:12Z",
-   "due_hour_utc": "2026-12-14T20:00Z",
-   "due_half_hour_utc": "2026-12-14T19:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-14T20:00Z"
-  },
-  {
-   "company": "ABB",
-   "title": "Quality Intern",
-   "location": "USA, NJ, Hackettstown",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-abb-external-career-page-JR00052688?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-14T18:57Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-14T19:02Z",
-   "due_hour_utc": "2026-12-14T20:00Z",
-   "due_half_hour_utc": "2026-12-14T19:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-14T20:00Z"
-  },
-  {
-   "company": "ABB",
-   "title": "Manufacturing Engineering Intern",
-   "location": "USA, AR, Jonesboro",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-abb-external-career-page-JR00052686?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-14T18:57Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-14T19:02Z",
    "due_hour_utc": "2026-12-14T20:00Z",
    "due_half_hour_utc": "2026-12-14T19:30Z",
    "fast": false,
