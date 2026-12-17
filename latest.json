@@ -1,25 +1,48 @@
 {
- "run_utc": "2026-12-17T21:13:01Z",
- "elapsed_s": 303.3,
- "new_count": 1,
+ "run_utc": "2026-12-17T21:23:27Z",
+ "elapsed_s": 303.4,
+ "new_count": 2,
  "new": [
   {
-   "company": "Immuta",
-   "title": "Platform & Site Reliability Engineering Internship - Summer 2027",
-   "location": "Columbus, OH",
+   "company": "Amentum",
+   "title": "Propulsion Structures Summer Intern",
+   "location": "AL-Huntsville",
+   "tier": "C-",
+   "group": "2",
+   "crucial": false,
+   "group_label": "Group 2 (C- tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-pae-amentum-careers-R0178777?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-17T21:23Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false
+  },
+  {
+   "company": "Prophet",
+   "title": "Software Engineer Intern \u2014 AI Foundry & Digital Growth",
+   "location": "New York",
    "tier": "unrated",
    "group": "3",
    "crucial": false,
    "group_label": "Group 3 (smaller company)",
    "pursuing": false,
-   "url": "https://jobs.lever.co/immuta/3c4cb235-6138-4a50-add2-666a5216427e",
-   "posted_utc": "2026-09-09T19:47Z",
-   "posted_hours_ago": 2377.4,
+   "url": "https://job-boards.greenhouse.io/prophet/jobs/4765482005",
+   "posted_utc": "2026-12-17T21:24Z",
+   "posted_hours_ago": -0.0,
    "posted_precision": "exact",
-   "first_seen_utc": "2026-12-17T21:13Z",
+   "first_seen_utc": "2026-12-17T21:23Z",
    "terms": [],
    "source": [
-    "direct:lever"
+    "direct:greenhouse"
    ],
    "eligibility": "ok",
    "eligibility_note": "",
@@ -40,7 +63,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 331,
+   "items": 330,
    "errors": 0
   },
   "applyguy": {
@@ -75,12 +98,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 40074,
+   "items": 40071,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 387,
-   "items": 16846,
+   "items": 16848,
    "errors": 17
   },
   "direct:apple": {
@@ -94,8 +117,8 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 16,
-   "items": 781,
+   "ok": 13,
+   "items": 721,
    "errors": 95
   },
   "direct:google": {
@@ -114,9 +137,9 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 137,
-   "items": 6968,
-   "errors": 5
+   "ok": 138,
+   "items": 7119,
+   "errors": 4
   },
   "direct:workable": {
    "ok": 78,
@@ -124,9 +147,9 @@
    "errors": 6
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 478,
-   "errors": 0
+   "ok": 9,
+   "items": 423,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 61,
@@ -140,12 +163,12 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4268,
+   "items": 4269,
    "errors": 0
   },
   "direct:avature": {
    "ok": 4,
-   "items": 78,
+   "items": 79,
    "errors": 0
   },
   "direct:oracle": {
@@ -155,18 +178,18 @@
   },
   "direct:tiktok": {
    "ok": 1,
-   "items": 310,
+   "items": 311,
    "errors": 0
   },
   "direct:talentbrew": {
-   "ok": 1,
-   "items": 45,
-   "errors": 0
+   "ok": 0,
+   "items": 0,
+   "errors": 1
   },
   "direct:successfactors": {
-   "ok": 48,
-   "items": 911,
-   "errors": 12
+   "ok": 58,
+   "items": 1136,
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -185,32 +208,32 @@
   }
  },
  "blocked_families": [],
- "errors": 409,
+ "errors": 400,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 962,
+ "skipped_out_of_time": 965,
  "family_seconds": {
   "jibe": 4567,
   "icims": 1700,
-  "workday": 1695,
-  "successfactors": 339,
-  "lever": 181,
-  "oracle": 129,
+  "workday": 1689,
+  "workable": 736,
+  "lever": 182,
+  "oracle": 131,
+  "successfactors": 73,
+  "ashby": 54,
   "greenhouse": 43,
-  "ashby": 42,
+  "eightfold": 38,
   "smartrecruiters": 28,
-  "eightfold": 23,
   "bamboohr": 21,
-  "avature": 18,
-  "workable": 13,
+  "avature": 17,
   "rippling": 8,
-  "tiktok": 3,
-  "amazon": 3,
+  "tiktok": 4,
   "google": 3,
-  "deshaw": 1,
-  "recruitee": 1,
+  "recruitee": 2,
+  "deshaw": 2,
   "talentbrew": 1,
   "ibm": 1,
+  "amazon": 1,
   "apple": 0
  }
 }
