@@ -1,8 +1,55 @@
 {
- "run_utc": "2026-12-17T13:00:22Z",
- "elapsed_s": 304.3,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-17T13:10:35Z",
+ "elapsed_s": 304.8,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "Goldman Sachs",
+   "title": "2027, Americas, Returnship Program, Dallas, Operations, Seasonal Intern",
+   "location": "Dallas, TX, United States",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/191693",
+   "posted_utc": "2026-12-17T12:00Z",
+   "posted_hours_ago": 1.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-17T13:10Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "WSP",
+   "title": "Power Distribution Intern",
+   "location": "Raleigh, NC, United States",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-26874",
+   "posted_utc": "2026-12-17T12:00Z",
+   "posted_hours_ago": 1.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-17T13:10Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -50,13 +97,13 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 481,
-   "items": 38682,
-   "errors": 38
+   "ok": 500,
+   "items": 40094,
+   "errors": 19
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16888,
+   "items": 16887,
    "errors": 16
   },
   "direct:apple": {
@@ -70,9 +117,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 15,
-   "items": 904,
-   "errors": 94
+   "ok": 23,
+   "items": 1077,
+   "errors": 97
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +137,9 @@
    "errors": 0
   },
   "direct:lever": {
-   "ok": 138,
-   "items": 6855,
-   "errors": 4
+   "ok": 136,
+   "items": 6389,
+   "errors": 6
   },
   "direct:workable": {
    "ok": 78,
@@ -100,13 +147,13 @@
    "errors": 6
   },
   "direct:eightfold": {
-   "ok": 8,
-   "items": 414,
-   "errors": 2
+   "ok": 10,
+   "items": 479,
+   "errors": 0
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 2048,
+   "items": 2047,
    "errors": 4
   },
   "direct:amazon": {
@@ -131,7 +178,7 @@
   },
   "direct:tiktok": {
    "ok": 1,
-   "items": 311,
+   "items": 310,
    "errors": 0
   },
   "direct:talentbrew": {
@@ -161,32 +208,32 @@
   }
  },
  "blocked_families": [],
- "errors": 169,
+ "errors": 153,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 964,
+ "skipped_out_of_time": 953,
  "family_seconds": {
-  "workday": 1784,
-  "greenhouse": 366,
-  "lever": 359,
-  "oracle": 152,
-  "successfactors": 81,
-  "icims": 74,
-  "jibe": 53,
-  "eightfold": 49,
-  "ashby": 47,
-  "smartrecruiters": 37,
-  "bamboohr": 34,
-  "avature": 20,
-  "workable": 15,
-  "rippling": 8,
+  "workday": 1696,
+  "lever": 512,
+  "oracle": 146,
+  "successfactors": 66,
+  "icims": 62,
+  "jibe": 50,
+  "greenhouse": 47,
+  "ashby": 45,
+  "eightfold": 40,
+  "smartrecruiters": 31,
+  "bamboohr": 21,
+  "avature": 19,
+  "workable": 13,
+  "rippling": 9,
   "tiktok": 5,
-  "ibm": 4,
   "google": 3,
+  "talentbrew": 3,
+  "ibm": 2,
   "deshaw": 2,
-  "amazon": 1,
+  "amazon": 2,
   "recruitee": 1,
-  "talentbrew": 1,
   "apple": 0
  }
 }
