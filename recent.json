@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-17T02:41:19Z",
+ "generated_utc": "2026-12-17T02:51:31Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-17T02:36:15Z",
-  "elapsed_s": 304.2,
-  "new_count": 0,
-  "errors": 153,
+  "run_utc": "2026-12-17T02:46:27Z",
+  "elapsed_s": 304.3,
+  "new_count": 3,
+  "errors": 142,
   "blocked_families": [],
-  "skipped_out_of_time": 976,
-  "direct_boards_ok": 1739,
-  "direct_boards_errors": 153,
+  "skipped_out_of_time": 969,
+  "direct_boards_ok": 1757,
+  "direct_boards_errors": 142,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -21,7 +21,6 @@
    "Google DeepMind",
    "Groq",
    "NVIDIA",
-   "Qualcomm",
    "xAI"
   ]
  },
@@ -114,7 +113,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3511,
+   "postings": 3516,
    "err": ""
   },
   {
@@ -296,7 +295,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 177,
+   "postings": 176,
    "err": ""
   },
   {
@@ -694,9 +693,9 @@
   {
    "company": "Qualcomm",
    "ats": "eightfold",
-   "ok": false,
+   "ok": true,
    "postings": 66,
-   "err": "direct:eightfold {\"ats\": \"eightfold\", \"slug\": \"qualcomm\"}: HTTPError HTTP Error 429: TOO MANY REQUESTS"
+   "err": ""
   },
   {
    "company": "Reliable Robotics",
@@ -742,6 +741,102 @@
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
  "count": 541,
  "items": [
+  {
+   "company": "Tesla",
+   "title": "Software Engineer Intern - Service Engineering Toolbox Team",
+   "location": "Palo Alto, CA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": true,
+   "url": "https://www.tesla.com/careers/search/job/293239",
+   "posted_utc": "2026-12-17T02:07Z",
+   "posted_hours_ago": 0.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-17T02:46Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-17T02:51Z",
+   "due_hour_utc": "2026-12-17T03:00Z",
+   "due_half_hour_utc": "2026-12-17T03:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-17T03:00Z"
+  },
+  {
+   "company": "Tesla",
+   "title": "Machine Learning Software Engineer Intern - Information Security",
+   "location": "Bellevue, WA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": true,
+   "url": "https://www.tesla.com/careers/search/job/293242",
+   "posted_utc": "2026-12-17T02:07Z",
+   "posted_hours_ago": 0.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-17T02:46Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-17T02:51Z",
+   "due_hour_utc": "2026-12-17T03:00Z",
+   "due_half_hour_utc": "2026-12-17T03:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-17T03:00Z"
+  },
+  {
+   "company": "Smartsheet",
+   "title": "Software Engineer Intern - Create, Onboarding & Learning Team",
+   "location": "Bellevue, WA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8497149",
+   "posted_utc": "2026-12-16T23:15Z",
+   "posted_hours_ago": 3.5,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-17T02:46Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-17T02:51Z",
+   "due_hour_utc": "2026-12-17T03:00Z",
+   "due_half_hour_utc": "2026-12-17T03:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-17T03:00Z"
+  },
   {
    "company": "EY",
    "title": "Student Experience Coordinator",
@@ -17088,96 +17183,6 @@
    "due_half_hour_utc": "2026-12-14T03:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-14T04:00Z"
-  },
-  {
-   "company": "Innovative Defense Technologies",
-   "title": "IT Security Engineer Intern - JobID-0297",
-   "location": "San Diego, Suite 200, California",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/pinpoint-idtus-588043?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-14T02:37Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-14T02:42Z",
-   "due_hour_utc": "2026-12-14T03:00Z",
-   "due_half_hour_utc": "2026-12-14T03:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-14T03:00Z"
-  },
-  {
-   "company": "RaceTrac",
-   "title": "Architecture & Design Intern",
-   "location": "200 Galleria Parkway SE Suite...",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-racetrac-ssc-R10021032?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-14T02:37Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-14T02:42Z",
-   "due_hour_utc": "2026-12-14T03:00Z",
-   "due_half_hour_utc": "2026-12-14T03:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-14T03:00Z"
-  },
-  {
-   "company": "TTM Technologies",
-   "title": "2027 Summer Intern (Chemical Engineer)",
-   "location": "Forest Grove, OR",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-ttmtech-jobs-R19593?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-14T02:37Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-14T02:42Z",
-   "due_hour_utc": "2026-12-14T03:00Z",
-   "due_half_hour_utc": "2026-12-14T03:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-14T03:00Z"
   }
  ],
  "backfill_count": 31,

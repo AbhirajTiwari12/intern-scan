@@ -1,12 +1,88 @@
 {
- "run_utc": "2026-12-17T02:36:15Z",
- "elapsed_s": 304.2,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-17T02:46:27Z",
+ "elapsed_s": 304.3,
+ "new_count": 3,
+ "new": [
+  {
+   "company": "Tesla",
+   "title": "Software Engineer Intern - Service Engineering Toolbox Team",
+   "location": "Palo Alto, CA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": true,
+   "url": "https://www.tesla.com/careers/search/job/293239",
+   "posted_utc": "2026-12-17T02:07Z",
+   "posted_hours_ago": 0.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-17T02:46Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Tesla",
+   "title": "Machine Learning Software Engineer Intern - Information Security",
+   "location": "Bellevue, WA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": true,
+   "url": "https://www.tesla.com/careers/search/job/293242",
+   "posted_utc": "2026-12-17T02:07Z",
+   "posted_hours_ago": 0.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-17T02:46Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Smartsheet",
+   "title": "Software Engineer Intern - Create, Onboarding & Learning Team",
+   "location": "Bellevue, WA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8497149",
+   "posted_utc": "2026-12-16T23:15Z",
+   "posted_hours_ago": 3.5,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-17T02:46Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18204,
+   "items": 18211,
    "errors": 0
   },
   "zapply": {
@@ -50,13 +126,13 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 481,
-   "items": 38630,
-   "errors": 38
+   "ok": 500,
+   "items": 40040,
+   "errors": 19
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16877,
+   "items": 16880,
    "errors": 16
   },
   "direct:apple": {
@@ -70,9 +146,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 18,
-   "items": 989,
-   "errors": 79
+   "ok": 16,
+   "items": 814,
+   "errors": 88
   },
   "direct:google": {
    "ok": 1,
@@ -86,7 +162,7 @@
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1674,
+   "items": 1673,
    "errors": 0
   },
   "direct:lever": {
@@ -100,9 +176,9 @@
    "errors": 6
   },
   "direct:eightfold": {
-   "ok": 8,
-   "items": 358,
-   "errors": 2
+   "ok": 9,
+   "items": 424,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 61,
@@ -161,32 +237,32 @@
   }
  },
  "blocked_families": [],
- "errors": 153,
+ "errors": 142,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 976,
+ "skipped_out_of_time": 969,
  "family_seconds": {
-  "workday": 1776,
-  "greenhouse": 345,
-  "lever": 172,
-  "oracle": 135,
-  "successfactors": 56,
-  "eightfold": 52,
-  "ashby": 43,
-  "icims": 31,
-  "jibe": 26,
-  "smartrecruiters": 22,
-  "bamboohr": 14,
-  "avature": 14,
+  "workday": 1712,
+  "greenhouse": 295,
+  "oracle": 148,
+  "lever": 131,
+  "icims": 84,
+  "successfactors": 64,
+  "ashby": 63,
+  "jibe": 49,
+  "eightfold": 39,
+  "smartrecruiters": 30,
+  "bamboohr": 26,
+  "avature": 18,
+  "workable": 15,
   "rippling": 12,
-  "tiktok": 8,
-  "workable": 8,
+  "tiktok": 5,
+  "ibm": 3,
   "google": 3,
-  "ibm": 2,
+  "amazon": 2,
   "deshaw": 2,
+  "recruitee": 2,
   "talentbrew": 1,
-  "amazon": 1,
-  "recruitee": 1,
   "apple": 1
  }
 }
