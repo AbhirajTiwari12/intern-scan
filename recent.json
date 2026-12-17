@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-17T15:49:51Z",
+ "generated_utc": "2026-12-17T16:00:04Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-17T15:44:46Z",
-  "elapsed_s": 304.6,
-  "new_count": 0,
-  "errors": 166,
+  "run_utc": "2026-12-17T15:54:59Z",
+  "elapsed_s": 305.6,
+  "new_count": 1,
+  "errors": 169,
   "blocked_families": [],
-  "skipped_out_of_time": 964,
-  "direct_boards_ok": 1738,
-  "direct_boards_errors": 166,
+  "skipped_out_of_time": 965,
+  "direct_boards_ok": 1734,
+  "direct_boards_errors": 169,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -58,7 +58,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 893,
+   "postings": 894,
    "err": ""
   },
   {
@@ -142,7 +142,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2626,
+   "postings": 2628,
    "err": ""
   },
   {
@@ -325,7 +325,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -429,7 +429,7 @@
    "company": "Harvey",
    "ats": "ashby",
    "ok": true,
-   "postings": 331,
+   "postings": 326,
    "err": ""
   },
   {
@@ -576,7 +576,7 @@
    "company": "Roblox",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 255,
+   "postings": 254,
    "err": ""
   },
   {
@@ -653,7 +653,7 @@
    "company": "Vercel",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 78,
+   "postings": 79,
    "err": ""
   },
   {
@@ -17118,8 +17118,38 @@
    "send_slot_utc": "2026-12-14T17:00Z"
   }
  ],
- "backfill_count": 33,
+ "backfill_count": 34,
  "backfill": [
+  {
+   "company": "Amazon",
+   "title": "Technical Program Manager Intern 2027",
+   "location": "Seattle, Washington, USA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://www.amazon.jobs/en/jobs/10589099/technical-program-manager-intern-2027",
+   "posted_utc": "2026-10-26T12:00Z",
+   "posted_hours_ago": 1251.9,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-17T15:54Z",
+   "terms": [],
+   "source": [
+    "direct:amazon"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-17T16:00Z",
+   "due_hour_utc": "2026-12-17T16:00Z",
+   "due_half_hour_utc": "2026-12-17T16:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-17T16:00Z"
+  },
   {
    "company": "WSP",
    "title": "Intelligent Grid Solutions Intern",
