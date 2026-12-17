@@ -1,20 +1,21 @@
 {
- "generated_utc": "2026-12-17T11:03:02Z",
+ "generated_utc": "2026-12-17T11:13:15Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-17T10:57:59Z",
-  "elapsed_s": 303.0,
+  "run_utc": "2026-12-17T11:08:11Z",
+  "elapsed_s": 304.5,
   "new_count": 0,
-  "errors": 153,
+  "errors": 137,
   "blocked_families": [],
-  "skipped_out_of_time": 960,
+  "skipped_out_of_time": 976,
   "direct_boards_ok": 1755,
-  "direct_boards_errors": 153,
+  "direct_boards_errors": 137,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -203,7 +204,7 @@
    "company": "Google",
    "ats": "google",
    "ok": true,
-   "postings": 62,
+   "postings": 63,
    "err": ""
   },
   {
@@ -342,9 +343,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 75,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -738,7 +739,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 540,
+ "count": 539,
  "items": [
   {
    "company": "GreenLancer",
@@ -17120,36 +17121,6 @@
    "due_half_hour_utc": "2026-12-14T14:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-14T15:00Z"
-  },
-  {
-   "company": "WPP Media",
-   "title": "WPP Media Graduate Internship: Performance and Programmatic",
-   "location": "Beirut, Lebanon",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://job-boards.greenhouse.io/wppmedia/jobs/5509664008",
-   "posted_utc": "2026-12-14T11:00Z",
-   "posted_hours_ago": 0.1,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-14T11:07Z",
-   "terms": [],
-   "source": [
-    "direct:greenhouse"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-14T11:12Z",
-   "due_hour_utc": "2026-12-14T12:00Z",
-   "due_half_hour_utc": "2026-12-14T11:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-14T12:00Z"
   }
  ],
  "backfill_count": 34,
