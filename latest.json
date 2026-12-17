@@ -1,12 +1,36 @@
 {
- "run_utc": "2026-12-17T03:06:56Z",
- "elapsed_s": 303.4,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-17T03:17:31Z",
+ "elapsed_s": 303.5,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Smartsheet Job Ads",
+   "title": "Software Engineer Intern, Create, Onboarding & Learning Team",
+   "location": "Bellevue, WA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/23s?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-17T03:17Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18211,
+   "items": 18221,
    "errors": 0
   },
   "zapply": {
@@ -16,7 +40,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 332,
+   "items": 331,
    "errors": 0
   },
   "applyguy": {
@@ -36,7 +60,7 @@
   },
   "vanshb03": {
    "ok": 1,
-   "items": 2421,
+   "items": 2422,
    "errors": 0
   },
   "speedyapply": {
@@ -50,9 +74,9 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 481,
-   "items": 35116,
-   "errors": 38
+   "ok": 500,
+   "items": 40059,
+   "errors": 19
   },
   "direct:ashby": {
    "ok": 388,
@@ -71,8 +95,8 @@
   },
   "direct:workday": {
    "ok": 12,
-   "items": 716,
-   "errors": 92
+   "items": 720,
+   "errors": 91
   },
   "direct:google": {
    "ok": 1,
@@ -80,18 +104,18 @@
    "errors": 0
   },
   "direct:icims": {
-   "ok": 167,
-   "items": 1103,
-   "errors": 2
+   "ok": 3,
+   "items": 21,
+   "errors": 166
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1674,
+   "items": 1673,
    "errors": 0
   },
   "direct:lever": {
    "ok": 138,
-   "items": 7126,
+   "items": 7046,
    "errors": 4
   },
   "direct:workable": {
@@ -120,13 +144,13 @@
    "errors": 0
   },
   "direct:avature": {
-   "ok": 3,
-   "items": 56,
-   "errors": 1
+   "ok": 4,
+   "items": 76,
+   "errors": 0
   },
   "direct:oracle": {
    "ok": 102,
-   "items": 4286,
+   "items": 4287,
    "errors": 1
   },
   "direct:tiktok": {
@@ -145,9 +169,9 @@
    "errors": 1
   },
   "direct:ibm": {
-   "ok": 1,
-   "items": 200,
-   "errors": 0
+   "ok": 0,
+   "items": 0,
+   "errors": 1
   },
   "direct:bamboohr": {
    "ok": 47,
@@ -161,30 +185,30 @@
   }
  },
  "blocked_families": [],
- "errors": 165,
+ "errors": 309,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 969,
+ "skipped_out_of_time": 970,
  "family_seconds": {
-  "workday": 1687,
-  "greenhouse": 355,
-  "oracle": 130,
-  "lever": 116,
-  "successfactors": 72,
-  "icims": 62,
-  "ashby": 52,
-  "jibe": 45,
-  "avature": 31,
-  "smartrecruiters": 29,
-  "bamboohr": 21,
-  "eightfold": 14,
+  "workday": 1708,
+  "greenhouse": 208,
+  "lever": 162,
+  "oracle": 131,
+  "successfactors": 64,
+  "ashby": 53,
+  "jibe": 47,
+  "icims": 46,
+  "smartrecruiters": 30,
+  "bamboohr": 18,
+  "eightfold": 17,
+  "avature": 17,
   "workable": 13,
-  "tiktok": 9,
   "rippling": 8,
+  "tiktok": 5,
   "google": 3,
   "ibm": 2,
+  "talentbrew": 2,
   "deshaw": 2,
-  "talentbrew": 1,
   "recruitee": 1,
   "amazon": 1,
   "apple": 0
