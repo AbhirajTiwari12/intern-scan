@@ -1,20 +1,21 @@
 {
- "generated_utc": "2026-12-17T21:49:14Z",
+ "generated_utc": "2026-12-17T21:59:23Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-17T21:44:11Z",
-  "elapsed_s": 303.3,
-  "new_count": 1,
-  "errors": 415,
+  "run_utc": "2026-12-17T21:54:18Z",
+  "elapsed_s": 304.4,
+  "new_count": 0,
+  "errors": 383,
   "blocked_families": [],
-  "skipped_out_of_time": 954,
-  "direct_boards_ok": 1499,
-  "direct_boards_errors": 415,
+  "skipped_out_of_time": 974,
+  "direct_boards_ok": 1511,
+  "direct_boards_errors": 383,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
+   "Anduril",
    "Arm",
    "Boston Dynamics",
    "Cursor",
@@ -80,7 +81,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 772,
+   "postings": 766,
    "err": ""
   },
   {
@@ -94,7 +95,7 @@
    "company": "Jump Trading",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 57,
+   "postings": 58,
    "err": ""
   },
   {
@@ -142,9 +143,9 @@
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 2641,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"andurilindustries\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Applied Intuition",
@@ -220,7 +221,7 @@
    "company": "Jump",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 57,
+   "postings": 58,
    "err": ""
   },
   {
@@ -283,7 +284,7 @@
    "company": "1X",
    "ats": "ashby",
    "ok": true,
-   "postings": 138,
+   "postings": 139,
    "err": ""
   },
   {
@@ -326,7 +327,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -675,7 +676,7 @@
    "company": "Zoox",
    "ats": "lever",
    "ok": true,
-   "postings": 274,
+   "postings": 275,
    "err": ""
   },
   {
@@ -696,7 +697,7 @@
    "company": "Qualcomm",
    "ats": "eightfold",
    "ok": true,
-   "postings": 66,
+   "postings": 65,
    "err": ""
   },
   {
@@ -741,7 +742,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 514,
+ "count": 509,
  "items": [
   {
    "company": "Rocket Companies",
@@ -16208,156 +16209,6 @@
    "due_half_hour_utc": "2026-12-14T22:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-14T23:00Z"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Research Intern - Data Accelerator Pathfinding",
-   "location": "Hillsboro, OR, US; Mountain View, CA, US",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557138196",
-   "posted_utc": "2026-12-14T21:41Z",
-   "posted_hours_ago": 0.2,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-14T21:51Z",
-   "terms": [],
-   "source": [
-    "direct:eightfold"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-14T21:56Z",
-   "due_hour_utc": "2026-12-14T22:00Z",
-   "due_half_hour_utc": "2026-12-14T22:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-14T22:00Z"
-  },
-  {
-   "company": "Oshkosh",
-   "title": "Supplier Quality Engineer Intern",
-   "location": "Oshkosh, Wisconsin, United States",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-oshkoshcorporation-oshkosh-R50855?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-14T21:51Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-14T21:56Z",
-   "due_hour_utc": "2026-12-14T22:00Z",
-   "due_half_hour_utc": "2026-12-14T22:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-14T22:00Z"
-  },
-  {
-   "company": "Keyfactor",
-   "title": "Software Development Intern, Analytics & AI",
-   "location": "Remote United States",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/207?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-14T21:51Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-14T21:56Z",
-   "due_hour_utc": "2026-12-14T22:00Z",
-   "due_half_hour_utc": "2026-12-14T22:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-14T22:00Z"
-  },
-  {
-   "company": "Heron Power",
-   "title": "Intern, Software Engineering, Connected Systems",
-   "location": "Scotts Valley",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jobs.ashbyhq.com/heron-power/db650c10-6375-4fdf-a246-6e32f47c819f",
-   "posted_utc": "2026-12-14T21:46Z",
-   "posted_hours_ago": 0.1,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-14T21:51Z",
-   "terms": [],
-   "source": [
-    "direct:ashby"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-14T21:56Z",
-   "due_hour_utc": "2026-12-14T22:00Z",
-   "due_half_hour_utc": "2026-12-14T22:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-14T22:00Z"
-  },
-  {
-   "company": "Constellation Energy",
-   "title": "Summer 2027 Engineering Intern - NMP",
-   "location": "Oswego, New York, United States",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://careers-constellationenergy.icims.com/jobs/138663/login",
-   "posted_utc": "2026-12-14T21:50Z",
-   "posted_hours_ago": 0.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-14T21:51Z",
-   "terms": [],
-   "source": [
-    "direct:jibe"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-14T21:56Z",
-   "due_hour_utc": "2026-12-14T22:00Z",
-   "due_half_hour_utc": "2026-12-14T22:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-14T22:00Z"
   }
  ],
  "backfill_count": 27,
