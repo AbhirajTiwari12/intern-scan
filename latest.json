@@ -1,8 +1,55 @@
 {
- "run_utc": "2026-12-17T14:22:51Z",
- "elapsed_s": 303.4,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-17T14:33:04Z",
+ "elapsed_s": 304.3,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "The New York Times",
+   "title": "Cybersecurity Intern",
+   "location": "New York, NY",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4765079005",
+   "posted_utc": "2026-12-17T14:32Z",
+   "posted_hours_ago": 0.0,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-17T14:33Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Vertiv",
+   "title": "AI Intern (January 2027)",
+   "location": "Huntsville, AL, United States",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20293061",
+   "posted_utc": "2026-12-17T12:00Z",
+   "posted_hours_ago": 2.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-17T14:33Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -50,13 +97,13 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 482,
-   "items": 38686,
-   "errors": 37
+   "ok": 481,
+   "items": 38688,
+   "errors": 38
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16879,
+   "items": 16882,
    "errors": 16
   },
   "direct:apple": {
@@ -70,9 +117,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 11,
-   "items": 664,
-   "errors": 95
+   "ok": 22,
+   "items": 1068,
+   "errors": 90
   },
   "direct:google": {
    "ok": 1,
@@ -86,13 +133,13 @@
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1680,
+   "items": 1677,
    "errors": 0
   },
   "direct:lever": {
-   "ok": 133,
-   "items": 6481,
-   "errors": 9
+   "ok": 139,
+   "items": 7120,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 78,
@@ -116,7 +163,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4275,
+   "items": 4274,
    "errors": 0
   },
   "direct:avature": {
@@ -126,7 +173,7 @@
   },
   "direct:oracle": {
    "ok": 102,
-   "items": 4279,
+   "items": 4278,
    "errors": 1
   },
   "direct:tiktok": {
@@ -161,31 +208,31 @@
   }
  },
  "blocked_families": [],
- "errors": 172,
+ "errors": 162,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 967,
+ "skipped_out_of_time": 961,
  "family_seconds": {
-  "workday": 1695,
-  "lever": 530,
-  "greenhouse": 331,
-  "oracle": 127,
-  "successfactors": 84,
-  "icims": 62,
-  "ashby": 46,
-  "jibe": 46,
-  "smartrecruiters": 30,
-  "eightfold": 22,
-  "bamboohr": 21,
-  "avature": 20,
+  "workday": 1735,
+  "greenhouse": 359,
+  "lever": 162,
+  "oracle": 140,
+  "successfactors": 74,
+  "icims": 70,
+  "jibe": 54,
+  "ashby": 41,
+  "smartrecruiters": 29,
+  "ibm": 25,
+  "avature": 24,
+  "bamboohr": 23,
+  "eightfold": 16,
   "workable": 15,
-  "ibm": 9,
-  "rippling": 8,
-  "tiktok": 5,
+  "rippling": 9,
+  "tiktok": 6,
   "google": 3,
   "deshaw": 2,
-  "recruitee": 1,
   "talentbrew": 1,
+  "recruitee": 1,
   "amazon": 1,
   "apple": 0
  }
