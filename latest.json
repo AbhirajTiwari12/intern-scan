@@ -1,8 +1,55 @@
 {
- "run_utc": "2026-12-17T22:15:04Z",
- "elapsed_s": 305.4,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-17T22:25:22Z",
+ "elapsed_s": 304.1,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "Caterpillar",
+   "title": "Caterpillar Indonesia Batam - Internship Program 2027",
+   "location": "Batam, Kepulauan Riau",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Batam-Kepulauan-Riau/Caterpillar-Indonesia-Batam---Internship-Program-2027_R0000408991",
+   "posted_utc": "2026-12-17T16:25Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-17T22:25Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Genentech",
+   "title": "2027 Fall Intern - Pharma Technical Development \u2013 Pilot Plant",
+   "location": "South San Francisco",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-132451?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-17T22:25Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -16,12 +63,12 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 331,
+   "items": 330,
    "errors": 0
   },
   "applyguy": {
    "ok": 1,
-   "items": 343,
+   "items": 346,
    "errors": 0
   },
   "swejoblists": {
@@ -36,7 +83,7 @@
   },
   "vanshb03": {
    "ok": 1,
-   "items": 2421,
+   "items": 2422,
    "errors": 0
   },
   "speedyapply": {
@@ -51,12 +98,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 40058,
+   "items": 40055,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 387,
-   "items": 16857,
+   "items": 16855,
    "errors": 17
   },
   "direct:apple": {
@@ -70,9 +117,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 17,
-   "items": 1063,
-   "errors": 84
+   "ok": 25,
+   "items": 1380,
+   "errors": 76
   },
   "direct:google": {
    "ok": 1,
@@ -101,7 +148,7 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 477,
+   "items": 478,
    "errors": 0
   },
   "direct:rippling": {
@@ -140,9 +187,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1136,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +208,32 @@
   }
  },
  "blocked_families": [],
- "errors": 385,
+ "errors": 378,
  "baseline_sources": [],
  "baseline_boards": 0,
  "skipped_out_of_time": 972,
  "family_seconds": {
-  "jibe": 4572,
-  "workday": 1775,
-  "icims": 1674,
-  "lever": 266,
-  "oracle": 128,
-  "eightfold": 73,
-  "ashby": 45,
-  "greenhouse": 44,
-  "successfactors": 34,
-  "smartrecruiters": 24,
-  "avature": 15,
-  "bamboohr": 15,
-  "rippling": 12,
-  "workable": 7,
-  "tiktok": 4,
-  "google": 4,
+  "jibe": 4575,
+  "workday": 1761,
+  "icims": 1708,
+  "oracle": 151,
+  "lever": 111,
+  "successfactors": 64,
+  "greenhouse": 54,
+  "ashby": 54,
+  "smartrecruiters": 29,
+  "bamboohr": 26,
+  "avature": 17,
+  "eightfold": 17,
+  "workable": 14,
+  "rippling": 11,
+  "tiktok": 7,
+  "google": 3,
   "talentbrew": 2,
   "deshaw": 2,
-  "recruitee": 1,
   "amazon": 1,
-  "ibm": 1,
-  "apple": 1
+  "recruitee": 1,
+  "apple": 1,
+  "ibm": 1
  }
 }
