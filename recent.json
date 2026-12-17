@@ -1,21 +1,20 @@
 {
- "generated_utc": "2026-12-17T15:08:53Z",
+ "generated_utc": "2026-12-17T15:19:06Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-17T15:03:50Z",
-  "elapsed_s": 303.5,
-  "new_count": 1,
-  "errors": 148,
+  "run_utc": "2026-12-17T15:14:00Z",
+  "elapsed_s": 305.4,
+  "new_count": 0,
+  "errors": 171,
   "blocked_families": [],
-  "skipped_out_of_time": 969,
-  "direct_boards_ok": 1751,
-  "direct_boards_errors": 148,
+  "skipped_out_of_time": 956,
+  "direct_boards_ok": 1741,
+  "direct_boards_errors": 171,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -50,7 +49,7 @@
    "company": "Jane Street",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 217,
+   "postings": 216,
    "err": ""
   },
   {
@@ -141,7 +140,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2629,
+   "postings": 2627,
    "err": ""
   },
   {
@@ -324,7 +323,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -343,9 +342,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 75,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -491,7 +490,7 @@
    "company": "Modal",
    "ats": "ashby",
    "ok": true,
-   "postings": 65,
+   "postings": 64,
    "err": ""
   },
   {
@@ -739,7 +738,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 546,
+ "count": 544,
  "items": [
   {
    "company": "WSP",
@@ -17273,69 +17272,9 @@
    "due_half_hour_utc": "2026-12-14T15:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-14T16:00Z"
-  },
-  {
-   "company": "State Street",
-   "title": "State Street Enterprise Risk Management - AI Risk Governance - Summer Internship 2027",
-   "location": "Boston, Massachusetts",
-   "tier": "C-",
-   "group": "2",
-   "crucial": false,
-   "group_label": "Group 2 (C- tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-statestreet-global-R-802324?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-14T15:12Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "2",
-   "published_utc": "2026-12-14T15:17Z",
-   "due_hour_utc": "2026-12-14T16:00Z",
-   "due_half_hour_utc": "2026-12-14T15:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-14T16:00Z"
-  },
-  {
-   "company": "Baxter International",
-   "title": "Intern, R&D Software",
-   "location": "Raleigh, North Carolina",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-baxter-baxter-JR-214588?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-14T15:12Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-14T15:17Z",
-   "due_hour_utc": "2026-12-14T16:00Z",
-   "due_half_hour_utc": "2026-12-14T15:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-14T16:00Z"
   }
  ],
- "backfill_count": 34,
+ "backfill_count": 33,
  "backfill": [
   {
    "company": "WSP",
@@ -18380,36 +18319,6 @@
    "due_half_hour_utc": "2026-12-14T16:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-14T17:00Z"
-  },
-  {
-   "company": "Quest Analytics",
-   "title": "Data Engineer Intern - Summer 2027",
-   "location": "Overland Park, KS",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jobs.lever.co/questanalytics/1ae59516-1e3c-4206-b9c5-9b6bf79b63c0",
-   "posted_utc": "2026-10-20T21:48Z",
-   "posted_hours_ago": 1313.4,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-14T15:12Z",
-   "terms": [],
-   "source": [
-    "direct:lever"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-14T15:17Z",
-   "due_hour_utc": "2026-12-14T16:00Z",
-   "due_half_hour_utc": "2026-12-14T15:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-14T16:00Z"
   }
  ]
 }
