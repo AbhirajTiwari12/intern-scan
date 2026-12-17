@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-17T21:38:40Z",
+ "generated_utc": "2026-12-17T21:49:14Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-17T21:33:37Z",
+  "run_utc": "2026-12-17T21:44:11Z",
   "elapsed_s": 303.3,
-  "new_count": 0,
-  "errors": 400,
+  "new_count": 1,
+  "errors": 415,
   "blocked_families": [],
-  "skipped_out_of_time": 959,
-  "direct_boards_ok": 1509,
-  "direct_boards_errors": 400,
+  "skipped_out_of_time": 954,
+  "direct_boards_ok": 1499,
+  "direct_boards_errors": 415,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -45,7 +45,7 @@
    "company": "Hudson River Trading",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 80,
+   "postings": 81,
    "err": ""
   },
   {
@@ -80,7 +80,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 773,
+   "postings": 772,
    "err": ""
   },
   {
@@ -326,7 +326,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -507,7 +507,7 @@
    "company": "Notion",
    "ats": "ashby",
    "ok": true,
-   "postings": 170,
+   "postings": 171,
    "err": ""
   },
   {
@@ -654,7 +654,7 @@
    "company": "Vercel",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 80,
+   "postings": 81,
    "err": ""
   },
   {
@@ -696,7 +696,7 @@
    "company": "Qualcomm",
    "ats": "eightfold",
    "ok": true,
-   "postings": 65,
+   "postings": 66,
    "err": ""
   },
   {
@@ -741,8 +741,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 516,
+ "count": 514,
  "items": [
+  {
+   "company": "Rocket Companies",
+   "title": "Marketing Application Developer Intern - Summer 2027",
+   "location": "Detroit, MI",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-quickenloans-rocket-careers-R-084398?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-17T21:44Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-17T21:49Z",
+   "due_hour_utc": "2026-12-17T22:00Z",
+   "due_half_hour_utc": "2026-12-17T22:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-17T22:00Z"
+  },
   {
    "company": "Amentum",
    "title": "Propulsion Structures Summer Intern",
@@ -16324,96 +16354,6 @@
    "critical": false,
    "section": "4",
    "published_utc": "2026-12-14T21:56Z",
-   "due_hour_utc": "2026-12-14T22:00Z",
-   "due_half_hour_utc": "2026-12-14T22:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-14T22:00Z"
-  },
-  {
-   "company": "ASML",
-   "title": "Internship - CS EUV Sustaining",
-   "location": "Austin, TX, USA",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": true,
-   "url": "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00360153?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-14T21:41Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-14T21:46Z",
-   "due_hour_utc": "2026-12-14T22:00Z",
-   "due_half_hour_utc": "2026-12-14T22:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-14T22:00Z"
-  },
-  {
-   "company": "Leidos",
-   "title": "Technician Intern",
-   "location": "Remote, US",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-leidos-external-R-00199153?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-14T21:41Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": true,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-14T21:46Z",
-   "due_hour_utc": "2026-12-14T22:00Z",
-   "due_half_hour_utc": "2026-12-14T22:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-14T22:00Z"
-  },
-  {
-   "company": "BorgWarner",
-   "title": "Manufacturing Process Engineering Intern (Year-Round)",
-   "location": "Kokomo Technical",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-borgwarner-borgwarner-careers-R2026-4913?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-14T21:41Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-14T21:46Z",
    "due_hour_utc": "2026-12-14T22:00Z",
    "due_half_hour_utc": "2026-12-14T22:00Z",
    "fast": false,
