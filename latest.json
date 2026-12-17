@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-17T16:16:34Z",
- "elapsed_s": 303.8,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-17T16:26:45Z",
+ "elapsed_s": 303.9,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Genentech",
+   "title": "2027 Summer Intern / Co-Op - AI Evaluation and Test Engineering (Operational Intelligence)",
+   "location": "South San Francisco",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-132329?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-17T16:26Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -16,7 +40,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 332,
+   "items": 331,
    "errors": 0
   },
   "applyguy": {
@@ -51,18 +75,18 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 40103,
+   "items": 40109,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16869,
+   "items": 16866,
    "errors": 16
   },
   "direct:apple": {
-   "ok": 0,
-   "items": 0,
-   "errors": 1
+   "ok": 1,
+   "items": 24,
+   "errors": 0
   },
   "direct:deshaw": {
    "ok": 1,
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 20,
-   "items": 718,
-   "errors": 68
+   "ok": 17,
+   "items": 763,
+   "errors": 81
   },
   "direct:google": {
    "ok": 1,
@@ -91,7 +115,7 @@
   },
   "direct:lever": {
    "ok": 138,
-   "items": 7107,
+   "items": 7041,
    "errors": 4
   },
   "direct:workable": {
@@ -131,7 +155,7 @@
   },
   "direct:tiktok": {
    "ok": 1,
-   "items": 311,
+   "items": 310,
    "errors": 0
   },
   "direct:talentbrew": {
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
-   "items": 1134,
-   "errors": 2
+   "ok": 59,
+   "items": 1135,
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 371,
+ "errors": 382,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 985,
+ "skipped_out_of_time": 975,
  "family_seconds": {
-  "jibe": 4753,
-  "workday": 1705,
-  "lever": 217,
-  "oracle": 144,
-  "greenhouse": 77,
-  "successfactors": 60,
-  "ashby": 50,
-  "eightfold": 49,
-  "icims": 34,
-  "smartrecruiters": 30,
+  "jibe": 4754,
+  "workday": 1761,
+  "lever": 297,
+  "oracle": 146,
+  "greenhouse": 71,
+  "successfactors": 66,
+  "ashby": 51,
+  "eightfold": 50,
+  "icims": 37,
+  "smartrecruiters": 27,
   "bamboohr": 22,
-  "apple": 21,
   "avature": 18,
   "workable": 14,
-  "rippling": 12,
-  "tiktok": 5,
+  "rippling": 13,
+  "tiktok": 6,
   "google": 3,
-  "talentbrew": 2,
-  "amazon": 2,
   "deshaw": 2,
-  "recruitee": 1,
-  "ibm": 1
+  "recruitee": 2,
+  "amazon": 1,
+  "ibm": 1,
+  "apple": 1,
+  "talentbrew": 1
  }
 }
