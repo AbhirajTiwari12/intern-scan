@@ -1,12 +1,38 @@
 {
- "run_utc": "2026-12-17T10:27:23Z",
+ "run_utc": "2026-12-17T10:37:40Z",
  "elapsed_s": 303.5,
- "new_count": 0,
- "new": [],
+ "new_count": 1,
+ "new": [
+  {
+   "company": "GreenLancer",
+   "title": "Software Engineer Intern - Summer 2027 Internship",
+   "location": "Detroit, MI",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://ats.rippling.com/greenlancer/jobs/2881d279-dd39-48d8-a046-e970829c6bdc",
+   "posted_utc": "2026-12-17T10:21Z",
+   "posted_hours_ago": 0.3,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-17T10:37Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18269,
+   "items": 18270,
    "errors": 0
   },
   "zapply": {
@@ -21,7 +47,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 349,
+   "items": 345,
    "errors": 0
   },
   "swejoblists": {
@@ -50,13 +76,13 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 481,
-   "items": 38672,
-   "errors": 38
+   "ok": 500,
+   "items": 40085,
+   "errors": 19
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16888,
+   "items": 16885,
    "errors": 16
   },
   "direct:apple": {
@@ -70,9 +96,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 14,
-   "items": 710,
-   "errors": 99
+   "ok": 13,
+   "items": 735,
+   "errors": 93
   },
   "direct:google": {
    "ok": 1,
@@ -95,9 +121,9 @@
    "errors": 3
   },
   "direct:workable": {
-   "ok": 78,
-   "items": 278,
-   "errors": 6
+   "ok": 0,
+   "items": 0,
+   "errors": 84
   },
   "direct:eightfold": {
    "ok": 10,
@@ -121,7 +147,7 @@
   },
   "direct:avature": {
    "ok": 4,
-   "items": 77,
+   "items": 76,
    "errors": 0
   },
   "direct:oracle": {
@@ -131,7 +157,7 @@
   },
   "direct:tiktok": {
    "ok": 1,
-   "items": 311,
+   "items": 310,
    "errors": 0
   },
   "direct:talentbrew": {
@@ -140,9 +166,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
-   "items": 1136,
-   "errors": 2
+   "ok": 47,
+   "items": 911,
+   "errors": 13
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +187,32 @@
   }
  },
  "blocked_families": [],
- "errors": 171,
+ "errors": 235,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 960,
+ "skipped_out_of_time": 967,
  "family_seconds": {
-  "workday": 1779,
-  "greenhouse": 353,
-  "lever": 154,
-  "oracle": 127,
-  "successfactors": 69,
-  "ashby": 63,
-  "icims": 61,
-  "jibe": 46,
-  "smartrecruiters": 28,
-  "bamboohr": 20,
-  "avature": 19,
-  "eightfold": 15,
-  "workable": 13,
-  "rippling": 8,
-  "tiktok": 5,
-  "google": 3,
+  "workable": 5046,
+  "workday": 1758,
+  "successfactors": 252,
+  "lever": 142,
+  "oracle": 133,
+  "eightfold": 50,
+  "ashby": 30,
+  "greenhouse": 28,
+  "smartrecruiters": 22,
+  "jibe": 21,
+  "icims": 20,
+  "avature": 13,
+  "rippling": 12,
+  "bamboohr": 11,
+  "tiktok": 4,
+  "google": 2,
   "ibm": 2,
-  "talentbrew": 2,
   "deshaw": 1,
   "recruitee": 1,
   "amazon": 1,
+  "talentbrew": 1,
   "apple": 0
  }
 }
