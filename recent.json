@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-17T23:22:07Z",
+ "generated_utc": "2026-12-17T23:32:37Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-17T23:17:04Z",
+  "run_utc": "2026-12-17T23:27:34Z",
   "elapsed_s": 303.3,
   "new_count": 0,
-  "errors": 404,
+  "errors": 488,
   "blocked_families": [],
-  "skipped_out_of_time": 956,
-  "direct_boards_ok": 1508,
-  "direct_boards_errors": 404,
+  "skipped_out_of_time": 958,
+  "direct_boards_ok": 1422,
+  "direct_boards_errors": 488,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -21,6 +21,7 @@
    "GM",
    "Google DeepMind",
    "Groq",
+   "Hugging Face",
    "NVIDIA",
    "SIG",
    "xAI"
@@ -31,7 +32,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 721,
+   "postings": 720,
    "err": ""
   },
   {
@@ -276,7 +277,7 @@
    "company": "Waymo",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 322,
+   "postings": 321,
    "err": ""
   },
   {
@@ -326,7 +327,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -339,7 +340,7 @@
    "company": "Aurora",
    "ats": "ashby",
    "ok": true,
-   "postings": 80,
+   "postings": 79,
    "err": ""
   },
   {
@@ -367,7 +368,7 @@
    "company": "Cohere",
    "ats": "ashby",
    "ok": true,
-   "postings": 128,
+   "postings": 129,
    "err": ""
   },
   {
@@ -450,9 +451,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": true,
+   "ok": false,
    "postings": 2,
-   "err": ""
+   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Intrinsic",
@@ -577,7 +578,7 @@
    "company": "Roblox",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 251,
+   "postings": 252,
    "err": ""
   },
   {
@@ -741,7 +742,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 516,
+ "count": 515,
  "items": [
   {
    "company": "Genentech",
@@ -16386,36 +16387,6 @@
    "published_utc": "2026-12-14T23:48Z",
    "due_hour_utc": "2026-12-15T00:00Z",
    "due_half_hour_utc": "2026-12-15T00:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-15T00:00Z"
-  },
-  {
-   "company": "AMETEK",
-   "title": "Orange AI Automation Intern CA 92865",
-   "location": "Orange, US",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/successfactors-ametek-1420689600?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-14T23:23Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-14T23:28Z",
-   "due_hour_utc": "2026-12-15T00:00Z",
-   "due_half_hour_utc": "2026-12-14T23:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-15T00:00Z"
   }
