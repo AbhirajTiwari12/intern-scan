@@ -1,30 +1,28 @@
 {
- "generated_utc": "2026-12-17T17:22:54Z",
+ "generated_utc": "2026-12-17T17:33:06Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-17T17:17:50Z",
-  "elapsed_s": 304.3,
-  "new_count": 0,
-  "errors": 403,
+  "run_utc": "2026-12-17T17:28:02Z",
+  "elapsed_s": 304.0,
+  "new_count": 2,
+  "errors": 395,
   "blocked_families": [],
-  "skipped_out_of_time": 953,
-  "direct_boards_ok": 1512,
-  "direct_boards_errors": 403,
+  "skipped_out_of_time": 969,
+  "direct_boards_ok": 1504,
+  "direct_boards_errors": 395,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
    "Arm",
    "Boston Dynamics",
-   "Commonwealth Fusion",
    "Cursor",
    "GM",
    "Google DeepMind",
    "Groq",
    "NVIDIA",
    "SIG",
-   "Zoox",
    "xAI"
   ]
  },
@@ -145,7 +143,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2628,
+   "postings": 2629,
    "err": ""
   },
   {
@@ -258,7 +256,7 @@
    "ats": "icims",
    "ok": false,
    "postings": 20,
-   "err": "direct:icims {\"ats\": \"icims\", \"host\": \"careers-sig.icims.com\"}: HTTPError HTTP Error 520: Unknown"
+   "err": "direct:icims {\"ats\": \"icims\", \"host\": \"careers-sig.icims.com\"}: HTTPError HTTP Error 504: Gateway Time-out"
   },
   {
    "company": "Tenstorrent",
@@ -278,7 +276,7 @@
    "company": "Waymo",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 323,
+   "postings": 324,
    "err": ""
   },
   {
@@ -375,9 +373,9 @@
   {
    "company": "Commonwealth Fusion",
    "ats": "lever",
-   "ok": false,
+   "ok": true,
    "postings": 143,
-   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"cfsenergy\"}: TimeoutError The read operation timed out"
+   "err": ""
   },
   {
    "company": "Decagon",
@@ -565,14 +563,14 @@
    "company": "Replit",
    "ats": "ashby",
    "ok": true,
-   "postings": 34,
+   "postings": 33,
    "err": ""
   },
   {
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 779,
+   "postings": 781,
    "err": ""
   },
   {
@@ -676,9 +674,9 @@
   {
    "company": "Zoox",
    "ats": "lever",
-   "ok": false,
-   "postings": 271,
-   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"zoox\"}: TimeoutError The read operation timed out"
+   "ok": true,
+   "postings": 272,
+   "err": ""
   },
   {
    "company": "ASML",
@@ -743,8 +741,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 528,
+ "count": 527,
  "items": [
+  {
+   "company": "Applied Materials",
+   "title": "2027 Environmental, Health and Safety / Product Safety Intern (Bachelors/Masters - Multiple...",
+   "location": "Santa Clara,CA",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-amat-external-R2635955?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-17T17:28Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-17T17:33Z",
+   "due_hour_utc": "2026-12-17T18:00Z",
+   "due_half_hour_utc": "2026-12-17T18:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-17T18:00Z"
+  },
   {
    "company": "Quantum Space",
    "title": "Engineering Intern (Spring 2027)",
@@ -16721,70 +16749,40 @@
    "due_half_hour_utc": "2026-12-14T18:00Z",
    "fast": false,
    "send_slot_utc": "2026-12-14T18:00Z"
-  },
+  }
+ ],
+ "backfill_count": 34,
+ "backfill": [
   {
-   "company": "Amazon",
-   "title": "Aerospace Manufacturing Engineer Intern - Summer 2027",
-   "location": "Kirkland, Washington, USA",
-   "tier": "B",
+   "company": "IBM",
+   "title": "Quantum Error Correction Theory Intern - 2027",
+   "location": "Yorktown Heights, US",
+   "tier": "C",
    "group": "1",
-   "crucial": true,
+   "crucial": false,
    "group_label": "Group 1 (B to C tier)",
    "pursuing": false,
-   "url": "https://www.amazon.jobs/en/jobs/10628401/aerospace-manufacturing-engineer-intern-summer-2027",
-   "posted_utc": "2026-12-14T12:00Z",
-   "posted_hours_ago": 5.4,
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=131910",
+   "posted_utc": "2026-09-21T12:00Z",
+   "posted_hours_ago": 2093.5,
    "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-14T17:25Z",
+   "first_seen_utc": "2026-12-17T17:28Z",
    "terms": [],
    "source": [
-    "direct:amazon"
-   ],
-   "eligibility": "us_person",
-   "eligibility_note": "Requirement: Due to applicable export control laws and regulations, candidates must be a U.S. citizen or national, U.S. permanent resident (i.e., current Green Card holder), or lawfully admit",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-14T17:30Z",
-   "due_hour_utc": "2026-12-14T18:00Z",
-   "due_half_hour_utc": "2026-12-14T17:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-14T17:30Z"
-  },
-  {
-   "company": "Deloitte",
-   "title": "NYJCC/CUNY PMO Support Intern - Package and Technology Enablement",
-   "location": "",
-   "tier": "C-",
-   "group": "2",
-   "crucial": false,
-   "group_label": "Group 2 (C- tier)",
-   "pursuing": false,
-   "url": "https://apply.deloitte.com/en_US/careers/JobDetail/NYJCC-CUNY-PMO-Support-Intern-Package-and-Technology-Enablement/370142",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-14T17:25Z",
-   "terms": [],
-   "source": [
-    "direct:avature"
+    "direct:ibm"
    ],
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
    "dc_area": false,
-   "critical": false,
-   "section": "2",
-   "published_utc": "2026-12-14T17:30Z",
-   "due_hour_utc": "2026-12-14T18:00Z",
-   "due_half_hour_utc": "2026-12-14T17:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-14T18:00Z"
-  }
- ],
- "backfill_count": 33,
- "backfill": [
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-17T17:33Z",
+   "due_hour_utc": "2026-12-17T18:00Z",
+   "due_half_hour_utc": "2026-12-17T18:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-17T18:00Z"
+  },
   {
    "company": "Amazon",
    "title": "Technical Program Manager Intern 2027",
