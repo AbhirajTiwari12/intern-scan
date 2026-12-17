@@ -1,12 +1,38 @@
 {
- "run_utc": "2026-12-17T09:56:23Z",
- "elapsed_s": 305.7,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-17T10:06:37Z",
+ "elapsed_s": 304.0,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "WSP",
+   "title": "Intelligent Grid Solutions Intern",
+   "location": "Houston, TX",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-27043",
+   "posted_utc": "2026-12-15T02:42Z",
+   "posted_hours_ago": 55.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-17T10:06Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18267,
+   "items": 18269,
    "errors": 0
   },
   "zapply": {
@@ -50,9 +76,9 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 481,
-   "items": 38663,
-   "errors": 38
+   "ok": 500,
+   "items": 40082,
+   "errors": 19
   },
   "direct:ashby": {
    "ok": 388,
@@ -70,9 +96,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 19,
-   "items": 1114,
-   "errors": 76
+   "ok": 22,
+   "items": 1159,
+   "errors": 82
   },
   "direct:google": {
    "ok": 1,
@@ -85,9 +111,9 @@
    "errors": 2
   },
   "direct:jibe": {
-   "ok": 81,
-   "items": 1681,
-   "errors": 0
+   "ok": 80,
+   "items": 1677,
+   "errors": 1
   },
   "direct:lever": {
    "ok": 139,
@@ -116,7 +142,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4273,
+   "items": 4274,
    "errors": 0
   },
   "direct:avature": {
@@ -126,7 +152,7 @@
   },
   "direct:oracle": {
    "ok": 102,
-   "items": 4279,
+   "items": 4278,
    "errors": 1
   },
   "direct:tiktok": {
@@ -140,9 +166,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 56,
-   "items": 1091,
-   "errors": 4
+   "ok": 58,
+   "items": 1136,
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +187,32 @@
   }
  },
  "blocked_families": [],
- "errors": 150,
+ "errors": 136,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 978,
+ "skipped_out_of_time": 969,
  "family_seconds": {
-  "workday": 1732,
-  "greenhouse": 339,
-  "lever": 167,
-  "oracle": 128,
-  "successfactors": 83,
-  "ashby": 48,
-  "icims": 30,
-  "jibe": 28,
-  "smartrecruiters": 26,
-  "eightfold": 25,
+  "workday": 1652,
+  "lever": 204,
+  "oracle": 130,
+  "successfactors": 52,
+  "greenhouse": 51,
+  "ashby": 39,
+  "eightfold": 38,
+  "jibe": 33,
+  "smartrecruiters": 29,
+  "icims": 28,
   "avature": 15,
   "bamboohr": 14,
-  "rippling": 12,
-  "workable": 7,
-  "tiktok": 5,
+  "rippling": 13,
+  "workable": 10,
+  "tiktok": 7,
   "google": 3,
-  "deshaw": 2,
+  "talentbrew": 2,
   "ibm": 2,
+  "amazon": 2,
+  "deshaw": 1,
   "recruitee": 1,
-  "talentbrew": 1,
-  "amazon": 1,
   "apple": 1
  }
 }
