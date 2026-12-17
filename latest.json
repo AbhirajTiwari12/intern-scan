@@ -1,12 +1,86 @@
 {
- "run_utc": "2026-12-17T23:27:34Z",
- "elapsed_s": 303.3,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-17T23:37:49Z",
+ "elapsed_s": 304.5,
+ "new_count": 3,
+ "new": [
+  {
+   "company": "Meta",
+   "title": "Research Scientist Intern - Multimodal Sensor Foundation Models",
+   "location": "Burlingame, CA",
+   "tier": "A-",
+   "group": "top",
+   "crucial": true,
+   "group_label": "Top tier (B+ or above)",
+   "pursuing": false,
+   "url": "https://www.metacareers.com/jobs/1559676779328422",
+   "posted_utc": "2026-12-17T23:12Z",
+   "posted_hours_ago": 0.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-17T23:37Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Skyworks",
+   "title": "AI Engineering Co-op",
+   "location": "United States",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://swejoblists.com/jobs/ai-engineering-co-op-skyworks-53751?utm_source=github&utm_medium=readme&utm_campaign=internships",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-17T23:37Z",
+   "terms": [],
+   "source": [
+    "swejoblists"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Jain Global",
+   "title": "Commodities Quantitative Research Extern Intern",
+   "location": "London, UK; Houston, TX",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jainglobal.wd5.myworkdayjobs.com/ExternalSite/job/Houston-Texas/Commodities-Extern_JR100684",
+   "posted_utc": "2026-12-17T00:00Z",
+   "posted_hours_ago": 23.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-17T23:37Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18264,
+   "items": 18269,
    "errors": 0
   },
   "zapply": {
@@ -21,7 +95,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 346,
+   "items": 343,
    "errors": 0
   },
   "swejoblists": {
@@ -51,12 +125,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 40055,
+   "items": 40052,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 387,
-   "items": 16861,
+   "items": 16864,
    "errors": 17
   },
   "direct:apple": {
@@ -70,9 +144,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 17,
-   "items": 805,
-   "errors": 98
+   "ok": 19,
+   "items": 1103,
+   "errors": 104
   },
   "direct:google": {
    "ok": 1,
@@ -95,18 +169,18 @@
    "errors": 3
   },
   "direct:workable": {
-   "ok": 0,
-   "items": 0,
-   "errors": 84
+   "ok": 78,
+   "items": 279,
+   "errors": 6
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 478,
-   "errors": 0
+   "ok": 9,
+   "items": 422,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 2031,
+   "items": 2035,
    "errors": 4
   },
   "direct:amazon": {
@@ -131,7 +205,7 @@
   },
   "direct:tiktok": {
    "ok": 1,
-   "items": 311,
+   "items": 310,
    "errors": 0
   },
   "direct:talentbrew": {
@@ -140,9 +214,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 48,
-   "items": 912,
-   "errors": 12
+   "ok": 59,
+   "items": 1137,
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +235,32 @@
   }
  },
  "blocked_families": [],
- "errors": 488,
+ "errors": 406,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 958,
+ "skipped_out_of_time": 950,
  "family_seconds": {
-  "workable": 5051,
-  "jibe": 4536,
-  "workday": 1706,
-  "icims": 1701,
-  "successfactors": 262,
-  "oracle": 130,
-  "lever": 81,
-  "ashby": 51,
-  "greenhouse": 43,
-  "eightfold": 30,
+  "jibe": 4534,
+  "workday": 1800,
+  "icims": 1678,
+  "lever": 139,
+  "oracle": 139,
+  "successfactors": 56,
+  "greenhouse": 46,
+  "ashby": 42,
+  "eightfold": 31,
   "smartrecruiters": 27,
   "bamboohr": 22,
   "avature": 17,
-  "rippling": 8,
-  "tiktok": 5,
+  "workable": 12,
+  "rippling": 9,
+  "tiktok": 6,
   "google": 3,
-  "recruitee": 2,
   "deshaw": 2,
-  "talentbrew": 1,
+  "amazon": 2,
+  "recruitee": 1,
   "ibm": 1,
-  "amazon": 1,
+  "talentbrew": 1,
   "apple": 1
  }
 }
