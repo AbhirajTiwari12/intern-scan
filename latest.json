@@ -1,8 +1,55 @@
 {
- "run_utc": "2026-12-17T14:43:16Z",
- "elapsed_s": 305.5,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-17T14:53:32Z",
+ "elapsed_s": 303.5,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "Amgen",
+   "title": "Undergrad Intern \u2013 Regulatory Science Automation Associate (Summer 2027)",
+   "location": "United States - Remote",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-amgen-careers-R-263617?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-17T14:53Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Republic Finance",
+   "title": "DevOps & AI Engineer Intern",
+   "location": "Plano, Texas, United States",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://apply2-republicfinance.icims.com/jobs/17533/login",
+   "posted_utc": "2026-12-17T14:45Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-17T14:53Z",
+   "terms": [],
+   "source": [
+    "direct:jibe"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -50,13 +97,13 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 481,
-   "items": 38682,
-   "errors": 38
+   "ok": 500,
+   "items": 40093,
+   "errors": 19
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16881,
+   "items": 16884,
    "errors": 16
   },
   "direct:apple": {
@@ -71,8 +118,8 @@
   },
   "direct:workday": {
    "ok": 12,
-   "items": 769,
-   "errors": 97
+   "items": 697,
+   "errors": 91
   },
   "direct:google": {
    "ok": 1,
@@ -91,22 +138,22 @@
   },
   "direct:lever": {
    "ok": 139,
-   "items": 7123,
+   "items": 7124,
    "errors": 3
   },
   "direct:workable": {
-   "ok": 78,
-   "items": 279,
-   "errors": 6
+   "ok": 5,
+   "items": 20,
+   "errors": 79
   },
   "direct:eightfold": {
    "ok": 9,
-   "items": 424,
+   "items": 423,
    "errors": 1
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 2049,
+   "items": 2050,
    "errors": 4
   },
   "direct:amazon": {
@@ -126,7 +173,7 @@
   },
   "direct:oracle": {
    "ok": 102,
-   "items": 4278,
+   "items": 4277,
    "errors": 1
   },
   "direct:tiktok": {
@@ -140,9 +187,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
-   "items": 1135,
-   "errors": 2
+   "ok": 47,
+   "items": 910,
+   "errors": 13
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +208,32 @@
   }
  },
  "blocked_families": [],
- "errors": 170,
+ "errors": 229,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 964,
+ "skipped_out_of_time": 970,
  "family_seconds": {
-  "workday": 1696,
-  "greenhouse": 359,
-  "lever": 143,
-  "oracle": 130,
-  "successfactors": 57,
-  "ashby": 53,
-  "icims": 44,
-  "eightfold": 43,
-  "jibe": 35,
-  "smartrecruiters": 23,
-  "avature": 17,
-  "bamboohr": 15,
+  "workable": 4828,
+  "workday": 1681,
+  "lever": 304,
+  "successfactors": 257,
+  "oracle": 115,
+  "eightfold": 44,
+  "ashby": 32,
+  "icims": 29,
+  "greenhouse": 28,
+  "jibe": 26,
+  "smartrecruiters": 21,
+  "avature": 15,
+  "bamboohr": 12,
   "rippling": 12,
-  "workable": 9,
-  "tiktok": 4,
-  "google": 3,
-  "talentbrew": 2,
-  "ibm": 2,
-  "deshaw": 2,
-  "amazon": 1,
+  "ibm": 4,
+  "tiktok": 3,
+  "google": 2,
+  "deshaw": 1,
   "recruitee": 1,
-  "apple": 1
+  "talentbrew": 1,
+  "amazon": 1,
+  "apple": 0
  }
 }
