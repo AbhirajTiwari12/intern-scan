@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-17T09:41:07Z",
+ "generated_utc": "2026-12-17T09:51:21Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-17T09:36:02Z",
-  "elapsed_s": 304.3,
+  "run_utc": "2026-12-17T09:46:15Z",
+  "elapsed_s": 305.7,
   "new_count": 0,
-  "errors": 169,
+  "errors": 159,
   "blocked_families": [],
-  "skipped_out_of_time": 955,
-  "direct_boards_ok": 1744,
-  "direct_boards_errors": 169,
+  "skipped_out_of_time": 966,
+  "direct_boards_ok": 1743,
+  "direct_boards_errors": 159,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -204,7 +204,7 @@
    "company": "Google",
    "ats": "google",
    "ok": true,
-   "postings": 61,
+   "postings": 62,
    "err": ""
   },
   {
@@ -484,7 +484,7 @@
    "company": "Mistral",
    "ats": "ashby",
    "ok": true,
-   "postings": 295,
+   "postings": 296,
    "err": ""
   },
   {
