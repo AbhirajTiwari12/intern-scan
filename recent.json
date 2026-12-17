@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-17T15:29:19Z",
+ "generated_utc": "2026-12-17T15:39:38Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-17T15:24:16Z",
-  "elapsed_s": 303.5,
-  "new_count": 0,
-  "errors": 167,
+  "run_utc": "2026-12-17T15:34:32Z",
+  "elapsed_s": 305.6,
+  "new_count": 2,
+  "errors": 172,
   "blocked_families": [],
-  "skipped_out_of_time": 968,
-  "direct_boards_ok": 1733,
-  "direct_boards_errors": 167,
+  "skipped_out_of_time": 951,
+  "direct_boards_ok": 1745,
+  "direct_boards_errors": 172,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -21,6 +21,7 @@
    "Google DeepMind",
    "Groq",
    "NVIDIA",
+   "SpaceX",
    "xAI"
   ]
  },
@@ -57,7 +58,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 895,
+   "postings": 894,
    "err": ""
   },
   {
@@ -112,9 +113,9 @@
   {
    "company": "SpaceX",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 3563,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"spacex\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Stripe",
@@ -197,7 +198,7 @@
    "company": "Figma",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 155,
+   "postings": 157,
    "err": ""
   },
   {
@@ -324,7 +325,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -484,7 +485,7 @@
    "company": "Mistral",
    "ats": "ashby",
    "ok": true,
-   "postings": 295,
+   "postings": 294,
    "err": ""
   },
   {
@@ -739,8 +740,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 543,
+ "count": 544,
  "items": [
+  {
+   "company": "Draper",
+   "title": "Contested Environment Integration & Test Intern",
+   "location": "Cambridge, MA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-draper-draper-careers-JR003275?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-17T15:34Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-17T15:39Z",
+   "due_hour_utc": "2026-12-17T16:00Z",
+   "due_half_hour_utc": "2026-12-17T16:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-17T16:00Z"
+  },
+  {
+   "company": "WSP",
+   "title": "Transmission Line Engineering Intern",
+   "location": "Madison, WI, United States",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-26781",
+   "posted_utc": "2026-12-17T12:00Z",
+   "posted_hours_ago": 3.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-17T15:34Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-17T15:39Z",
+   "due_hour_utc": "2026-12-17T16:00Z",
+   "due_half_hour_utc": "2026-12-17T16:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-17T16:00Z"
+  },
   {
    "company": "WSP",
    "title": "Substation Engineering Intern",
@@ -17209,36 +17270,6 @@
    "critical": false,
    "section": "4",
    "published_utc": "2026-12-14T15:48Z",
-   "due_hour_utc": "2026-12-14T16:00Z",
-   "due_half_hour_utc": "2026-12-14T16:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-14T16:00Z"
-  },
-  {
-   "company": "Nestle",
-   "title": "Intern",
-   "location": "",
-   "tier": "G4",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://jobdetails.nestle.com/job/JURONG-Intern-619625/1465735133/",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-14T15:33Z",
-   "terms": [],
-   "source": [
-    "direct:successfactors"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-14T15:38Z",
    "due_hour_utc": "2026-12-14T16:00Z",
    "due_half_hour_utc": "2026-12-14T16:00Z",
    "fast": false,
