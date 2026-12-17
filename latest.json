@@ -1,8 +1,78 @@
 {
- "run_utc": "2026-12-17T20:22:02Z",
- "elapsed_s": 303.4,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-17T20:32:08Z",
+ "elapsed_s": 303.9,
+ "new_count": 3,
+ "new": [
+  {
+   "company": "Teledyne",
+   "title": "Mechanical Engineering Intern",
+   "location": "Miamisburg, OH",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-flir-flircareers-REQ35562?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-17T20:32Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Lockheed Martin",
+   "title": "Exploration Program Finance Intern",
+   "location": "Littleton, CO, US",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477973156",
+   "posted_utc": "2026-12-17T20:05Z",
+   "posted_hours_ago": 0.4,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-17T20:32Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false
+  },
+  {
+   "company": "Genentech",
+   "title": "2027 Fall Intern - Pharma Technical Development - Cell Therapy Analytical Development...",
+   "location": "South San Francisco",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-132620?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-17T20:32Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,12 +121,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 40080,
+   "items": 40066,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 387,
-   "items": 16844,
+   "items": 16842,
    "errors": 17
   },
   "direct:apple": {
@@ -70,9 +140,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 28,
-   "items": 1545,
-   "errors": 79
+   "ok": 22,
+   "items": 1009,
+   "errors": 93
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +160,9 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 138,
-   "items": 7025,
-   "errors": 4
+   "ok": 139,
+   "items": 7132,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 78,
@@ -101,12 +171,12 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 477,
+   "items": 478,
    "errors": 0
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 2037,
+   "items": 2035,
    "errors": 4
   },
   "direct:amazon": {
@@ -116,7 +186,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4268,
+   "items": 4267,
    "errors": 0
   },
   "direct:avature": {
@@ -140,9 +210,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1136,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +231,32 @@
   }
  },
  "blocked_families": [],
- "errors": 381,
+ "errors": 395,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 966,
+ "skipped_out_of_time": 958,
  "family_seconds": {
-  "jibe": 4566,
-  "icims": 1697,
-  "workday": 1643,
-  "lever": 240,
-  "oracle": 114,
-  "successfactors": 41,
-  "ashby": 30,
-  "greenhouse": 29,
-  "smartrecruiters": 22,
-  "eightfold": 21,
-  "avature": 14,
-  "rippling": 12,
-  "bamboohr": 12,
-  "workable": 8,
-  "tiktok": 3,
-  "google": 2,
-  "talentbrew": 1,
-  "amazon": 1,
+  "jibe": 4573,
+  "workday": 1767,
+  "icims": 1717,
+  "lever": 159,
+  "oracle": 134,
+  "greenhouse": 67,
+  "successfactors": 53,
+  "ashby": 53,
+  "eightfold": 31,
+  "smartrecruiters": 26,
+  "bamboohr": 19,
+  "avature": 16,
+  "rippling": 14,
+  "workable": 13,
+  "tiktok": 5,
+  "google": 3,
   "deshaw": 1,
   "recruitee": 1,
+  "talentbrew": 1,
   "ibm": 1,
+  "amazon": 1,
   "apple": 1
  }
 }

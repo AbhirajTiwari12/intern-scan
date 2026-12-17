@@ -1,21 +1,22 @@
 {
- "generated_utc": "2026-12-17T20:27:05Z",
+ "generated_utc": "2026-12-17T20:37:12Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-17T20:22:02Z",
-  "elapsed_s": 303.4,
-  "new_count": 0,
-  "errors": 381,
+  "run_utc": "2026-12-17T20:32:08Z",
+  "elapsed_s": 303.9,
+  "new_count": 3,
+  "errors": 395,
   "blocked_families": [],
-  "skipped_out_of_time": 966,
-  "direct_boards_ok": 1521,
-  "direct_boards_errors": 381,
+  "skipped_out_of_time": 958,
+  "direct_boards_ok": 1515,
+  "direct_boards_errors": 395,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -58,7 +59,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 892,
+   "postings": 887,
    "err": ""
   },
   {
@@ -114,7 +115,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3560,
+   "postings": 3559,
    "err": ""
   },
   {
@@ -142,7 +143,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2642,
+   "postings": 2640,
    "err": ""
   },
   {
@@ -325,7 +326,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -344,9 +345,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 76,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -569,7 +570,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 778,
+   "postings": 776,
    "err": ""
   },
   {
@@ -740,8 +741,98 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 520,
+ "count": 522,
  "items": [
+  {
+   "company": "Teledyne",
+   "title": "Mechanical Engineering Intern",
+   "location": "Miamisburg, OH",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-flir-flircareers-REQ35562?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-17T20:32Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-17T20:37Z",
+   "due_hour_utc": "2026-12-17T21:00Z",
+   "due_half_hour_utc": "2026-12-17T21:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-17T21:00Z"
+  },
+  {
+   "company": "Lockheed Martin",
+   "title": "Exploration Program Finance Intern",
+   "location": "Littleton, CO, US",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477973156",
+   "posted_utc": "2026-12-17T20:05Z",
+   "posted_hours_ago": 0.4,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-17T20:32Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-17T20:37Z",
+   "due_hour_utc": "2026-12-17T21:00Z",
+   "due_half_hour_utc": "2026-12-17T21:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-17T21:00Z"
+  },
+  {
+   "company": "Genentech",
+   "title": "2027 Fall Intern - Pharma Technical Development - Cell Therapy Analytical Development...",
+   "location": "South San Francisco",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-132620?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-17T20:32Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-17T20:37Z",
+   "due_hour_utc": "2026-12-17T21:00Z",
+   "due_half_hour_utc": "2026-12-17T21:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-17T21:00Z"
+  },
   {
    "company": "Planet",
    "title": "Intern, Edge AI",
@@ -16503,36 +16594,6 @@
    "critical": false,
    "section": "1",
    "published_utc": "2026-12-14T20:44Z",
-   "due_hour_utc": "2026-12-14T21:00Z",
-   "due_half_hour_utc": "2026-12-14T21:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-14T21:00Z"
-  },
-  {
-   "company": "onsemi",
-   "title": "Summer 2027 - Campaigns Support Intern",
-   "location": "Scottsdale, AZ, United States",
-   "tier": "C+",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2507493",
-   "posted_utc": "2026-12-14T12:00Z",
-   "posted_hours_ago": 8.5,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-14T20:29Z",
-   "terms": [],
-   "source": [
-    "direct:oracle"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-14T20:34Z",
    "due_hour_utc": "2026-12-14T21:00Z",
    "due_half_hour_utc": "2026-12-14T21:00Z",
    "fast": false,
