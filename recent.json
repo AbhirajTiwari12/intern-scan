@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-17T18:03:49Z",
+ "generated_utc": "2026-12-17T18:13:56Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-17T17:58:46Z",
-  "elapsed_s": 303.3,
-  "new_count": 5,
-  "errors": 407,
+  "run_utc": "2026-12-17T18:08:52Z",
+  "elapsed_s": 304.7,
+  "new_count": 3,
+  "errors": 393,
   "blocked_families": [],
-  "skipped_out_of_time": 962,
-  "direct_boards_ok": 1499,
-  "direct_boards_errors": 407,
+  "skipped_out_of_time": 971,
+  "direct_boards_ok": 1504,
+  "direct_boards_errors": 393,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -122,7 +122,7 @@
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 740,
+   "postings": 742,
    "err": ""
   },
   {
@@ -143,7 +143,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2630,
+   "postings": 2626,
    "err": ""
   },
   {
@@ -297,7 +297,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 179,
+   "postings": 177,
    "err": ""
   },
   {
@@ -326,7 +326,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -374,7 +374,7 @@
    "company": "Commonwealth Fusion",
    "ats": "lever",
    "ok": true,
-   "postings": 143,
+   "postings": 142,
    "err": ""
   },
   {
@@ -591,7 +591,7 @@
    "company": "Scale AI",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 160,
+   "postings": 161,
    "err": ""
   },
   {
@@ -741,8 +741,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 536,
+ "count": 535,
  "items": [
+  {
+   "company": "Stripe",
+   "title": "Finance & Strategy Intern",
+   "location": "San Francisco, New York",
+   "tier": "A",
+   "group": "top",
+   "crucial": true,
+   "group_label": "Top tier (B+ or above)",
+   "pursuing": false,
+   "url": "https://stripe.com/jobs/search?gh_jid=8496305",
+   "posted_utc": "2026-12-17T18:01Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-17T18:08Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "top",
+   "published_utc": "2026-12-17T18:13Z",
+   "due_hour_utc": "2026-12-17T19:00Z",
+   "due_half_hour_utc": "2026-12-17T18:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-17T18:30Z"
+  },
+  {
+   "company": "Planet",
+   "title": "Intern, Radiometry Software Engineering - Calibration & Validation",
+   "location": "San Francisco, CA",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8496900",
+   "posted_utc": "2026-12-17T18:02Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-17T18:08Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "us_person",
+   "eligibility_note": "ons has been received. For this reason, we recommend applying as soon as you are able to. EAR/ITAR Requirements: This position requires access to export-controlled information, and as",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-17T18:13Z",
+   "due_hour_utc": "2026-12-17T19:00Z",
+   "due_half_hour_utc": "2026-12-17T18:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-17T19:00Z"
+  },
   {
    "company": "Taleo Social Sourcing",
    "title": "Software Development Intern",
@@ -16932,101 +16992,40 @@
    "due_half_hour_utc": "2026-12-14T18:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-14T19:00Z"
-  },
-  {
-   "company": "CIBC",
-   "title": "2027 Summer Intern Data Science and Reporting",
-   "location": "Chicago, IL",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-cibc-search-2620124?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-14T18:06Z",
-   "terms": [],
-   "source": [
-    "zapply",
-    "zapply-ml"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-14T18:11Z",
-   "due_hour_utc": "2026-12-14T19:00Z",
-   "due_half_hour_utc": "2026-12-14T18:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-14T19:00Z"
-  },
-  {
-   "company": "Graco",
-   "title": "Manufacturing Operation Technology Co-op (May- December 2027)",
-   "location": "Rogers, Minnesota, USA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-graco-graco-careers-R0023574?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-14T18:06Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-14T18:11Z",
-   "due_hour_utc": "2026-12-14T19:00Z",
-   "due_half_hour_utc": "2026-12-14T18:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-14T19:00Z"
-  },
-  {
-   "company": "Amgen",
-   "title": "Grad Intern Regulatory Science (Summer 2027)",
-   "location": "United States - Remote",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-amgen-careers-R-263714?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-14T18:06Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-14T18:11Z",
-   "due_hour_utc": "2026-12-14T19:00Z",
-   "due_half_hour_utc": "2026-12-14T18:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-14T19:00Z"
   }
  ],
- "backfill_count": 34,
+ "backfill_count": 35,
  "backfill": [
+  {
+   "company": "Formlabs",
+   "title": "Print Pipeline Software Intern (Summer 2027)",
+   "location": "Somerville, MA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/formlabsinternships/jobs/8223362",
+   "posted_utc": "2026-09-28T17:04Z",
+   "posted_hours_ago": 1921.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-17T18:08Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-17T18:13Z",
+   "due_hour_utc": "2026-12-17T19:00Z",
+   "due_half_hour_utc": "2026-12-17T18:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-17T19:00Z"
+  },
   {
    "company": "IBM",
    "title": "Quantum Error Correction Theory Intern - 2027",
