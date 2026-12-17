@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-17T20:37:12Z",
+ "generated_utc": "2026-12-17T20:47:24Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-17T20:32:08Z",
+  "run_utc": "2026-12-17T20:42:19Z",
   "elapsed_s": 303.9,
-  "new_count": 3,
-  "errors": 395,
+  "new_count": 1,
+  "errors": 402,
   "blocked_families": [],
-  "skipped_out_of_time": 958,
-  "direct_boards_ok": 1515,
-  "direct_boards_errors": 395,
+  "skipped_out_of_time": 962,
+  "direct_boards_ok": 1504,
+  "direct_boards_errors": 402,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -115,7 +115,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3559,
+   "postings": 3560,
    "err": ""
   },
   {
@@ -143,7 +143,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2640,
+   "postings": 2639,
    "err": ""
   },
   {
@@ -326,7 +326,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -486,7 +486,7 @@
    "company": "Mistral",
    "ats": "ashby",
    "ok": true,
-   "postings": 291,
+   "postings": 292,
    "err": ""
   },
   {
@@ -577,7 +577,7 @@
    "company": "Roblox",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 252,
+   "postings": 251,
    "err": ""
   },
   {
@@ -741,8 +741,40 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 522,
+ "count": 521,
  "items": [
+  {
+   "company": "Paccar",
+   "title": "Software Development Intern",
+   "location": "McKinney, TX",
+   "tier": "G4",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://jobs.paccar.com/job/McKinney-Software-Development-Summer-2027-TX-75069/1467454833/?ats=successfactors",
+   "posted_utc": "2026-12-17T19:57Z",
+   "posted_hours_ago": 0.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-17T20:42Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-17T20:47Z",
+   "due_hour_utc": "2026-12-17T21:00Z",
+   "due_half_hour_utc": "2026-12-17T21:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-17T21:00Z"
+  },
   {
    "company": "Teledyne",
    "title": "Mechanical Engineering Intern",
@@ -16534,66 +16566,6 @@
    "critical": false,
    "section": "4",
    "published_utc": "2026-12-14T20:55Z",
-   "due_hour_utc": "2026-12-14T21:00Z",
-   "due_half_hour_utc": "2026-12-14T21:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-14T21:00Z"
-  },
-  {
-   "company": "Intuit",
-   "title": "Summer 2027: Design Technologist Intern",
-   "location": "Mountain View, California",
-   "tier": "C+",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-design-technologist-intern/27595/104608918912",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-14T20:39Z",
-   "terms": [],
-   "source": [
-    "direct:talentbrew"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-14T20:44Z",
-   "due_hour_utc": "2026-12-14T21:00Z",
-   "due_half_hour_utc": "2026-12-14T21:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-14T21:00Z"
-  },
-  {
-   "company": "Philips",
-   "title": "Intern - Regulatory Affairs - Minneapolis, MN \u2013 Summer 2027",
-   "location": "Plymouth, Minnesota, United States",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-philips-jobs-and-careers-592496?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-14T20:39Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-14T20:44Z",
    "due_hour_utc": "2026-12-14T21:00Z",
    "due_half_hour_utc": "2026-12-14T21:00Z",
    "fast": false,

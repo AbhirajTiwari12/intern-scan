@@ -1,71 +1,27 @@
 {
- "run_utc": "2026-12-17T20:32:08Z",
+ "run_utc": "2026-12-17T20:42:19Z",
  "elapsed_s": 303.9,
- "new_count": 3,
+ "new_count": 1,
  "new": [
   {
-   "company": "Teledyne",
-   "title": "Mechanical Engineering Intern",
-   "location": "Miamisburg, OH",
-   "tier": "C",
-   "group": "1",
+   "company": "Paccar",
+   "title": "Software Development Intern",
+   "location": "McKinney, TX",
+   "tier": "G4",
+   "group": "4",
    "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
+   "group_label": "Group 4 (big non-tech company)",
    "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-flir-flircareers-REQ35562?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-17T20:32Z",
-   "terms": [],
-   "source": [
-    "zapply"
+   "url": "https://jobs.paccar.com/job/McKinney-Software-Development-Summer-2027-TX-75069/1467454833/?ats=successfactors",
+   "posted_utc": "2026-12-17T19:57Z",
+   "posted_hours_ago": 0.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-17T20:42Z",
+   "terms": [
+    "Summer 2027"
    ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "Exploration Program Finance Intern",
-   "location": "Littleton, CO, US",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477973156",
-   "posted_utc": "2026-12-17T20:05Z",
-   "posted_hours_ago": 0.4,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-17T20:32Z",
-   "terms": [],
    "source": [
-    "direct:eightfold"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": true,
-   "dc_area": false
-  },
-  {
-   "company": "Genentech",
-   "title": "2027 Fall Intern - Pharma Technical Development - Cell Therapy Analytical Development...",
-   "location": "South San Francisco",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-132620?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-17T20:32Z",
-   "terms": [],
-   "source": [
-    "zapply"
+    "simplify"
    ],
    "eligibility": "unknown",
    "eligibility_note": "",
@@ -76,7 +32,7 @@
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18307,
+   "items": 18311,
    "errors": 0
   },
   "zapply": {
@@ -86,12 +42,12 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 330,
+   "items": 331,
    "errors": 0
   },
   "applyguy": {
    "ok": 1,
-   "items": 343,
+   "items": 346,
    "errors": 0
   },
   "swejoblists": {
@@ -121,12 +77,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 40066,
+   "items": 40060,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 387,
-   "items": 16842,
+   "items": 16839,
    "errors": 17
   },
   "direct:apple": {
@@ -140,9 +96,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 22,
-   "items": 1009,
-   "errors": 93
+   "ok": 10,
+   "items": 546,
+   "errors": 101
   },
   "direct:google": {
    "ok": 1,
@@ -161,7 +117,7 @@
   },
   "direct:lever": {
    "ok": 139,
-   "items": 7132,
+   "items": 7129,
    "errors": 3
   },
   "direct:workable": {
@@ -196,7 +152,7 @@
   },
   "direct:oracle": {
    "ok": 102,
-   "items": 4280,
+   "items": 4281,
    "errors": 1
   },
   "direct:tiktok": {
@@ -206,13 +162,13 @@
   },
   "direct:talentbrew": {
    "ok": 1,
-   "items": 44,
+   "items": 45,
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1136,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -231,32 +187,32 @@
   }
  },
  "blocked_families": [],
- "errors": 395,
+ "errors": 402,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 958,
+ "skipped_out_of_time": 962,
  "family_seconds": {
   "jibe": 4573,
-  "workday": 1767,
-  "icims": 1717,
-  "lever": 159,
-  "oracle": 134,
-  "greenhouse": 67,
-  "successfactors": 53,
-  "ashby": 53,
-  "eightfold": 31,
-  "smartrecruiters": 26,
-  "bamboohr": 19,
-  "avature": 16,
-  "rippling": 14,
+  "workday": 1730,
+  "icims": 1710,
+  "oracle": 145,
+  "lever": 73,
+  "successfactors": 56,
+  "greenhouse": 53,
+  "ashby": 49,
+  "smartrecruiters": 27,
+  "bamboohr": 23,
+  "eightfold": 22,
+  "avature": 18,
   "workable": 13,
+  "rippling": 9,
   "tiktok": 5,
   "google": 3,
-  "deshaw": 1,
-  "recruitee": 1,
-  "talentbrew": 1,
+  "talentbrew": 2,
+  "amazon": 2,
+  "recruitee": 2,
+  "deshaw": 2,
   "ibm": 1,
-  "amazon": 1,
-  "apple": 1
+  "apple": 0
  }
 }
