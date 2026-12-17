@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-17T12:29:51Z",
- "elapsed_s": 303.5,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-17T12:39:57Z",
+ "elapsed_s": 305.6,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Mayo Clinic",
+   "title": "Intern - IT Supplier Management - Hybrid",
+   "location": "Rochester, MN, United States",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/398117",
+   "posted_utc": "2026-12-17T12:00Z",
+   "posted_hours_ago": 0.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-17T12:39Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,7 +75,7 @@
   },
   "direct:greenhouse": {
    "ok": 482,
-   "items": 38680,
+   "items": 38678,
    "errors": 37
   },
   "direct:ashby": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 11,
-   "items": 635,
-   "errors": 92
+   "ok": 12,
+   "items": 760,
+   "errors": 100
   },
   "direct:google": {
    "ok": 1,
@@ -86,7 +110,7 @@
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1683,
+   "items": 1681,
    "errors": 0
   },
   "direct:lever": {
@@ -116,7 +140,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4273,
+   "items": 4274,
    "errors": 0
   },
   "direct:avature": {
@@ -131,7 +155,7 @@
   },
   "direct:tiktok": {
    "ok": 1,
-   "items": 309,
+   "items": 311,
    "errors": 0
   },
   "direct:talentbrew": {
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 163,
+ "errors": 171,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 970,
+ "skipped_out_of_time": 961,
  "family_seconds": {
-  "workday": 1711,
-  "greenhouse": 321,
-  "lever": 189,
-  "oracle": 117,
-  "successfactors": 46,
-  "eightfold": 36,
-  "smartrecruiters": 33,
-  "ashby": 31,
-  "jibe": 20,
-  "icims": 20,
-  "avature": 13,
-  "bamboohr": 13,
-  "rippling": 12,
-  "workable": 7,
-  "tiktok": 5,
-  "google": 3,
+  "workday": 1727,
+  "greenhouse": 341,
+  "lever": 266,
+  "oracle": 131,
+  "successfactors": 56,
+  "ashby": 51,
+  "icims": 45,
+  "jibe": 33,
+  "smartrecruiters": 25,
+  "eightfold": 21,
+  "avature": 16,
+  "bamboohr": 15,
+  "rippling": 11,
+  "workable": 9,
+  "tiktok": 4,
+  "ibm": 4,
+  "google": 4,
   "deshaw": 2,
-  "ibm": 2,
-  "recruitee": 1,
   "amazon": 1,
+  "recruitee": 1,
   "talentbrew": 1,
-  "apple": 1
+  "apple": 0
  }
 }
