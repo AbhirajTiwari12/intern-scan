@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-17T04:33:49Z",
+ "generated_utc": "2026-12-17T04:44:16Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-17T04:28:44Z",
-  "elapsed_s": 305.7,
+  "run_utc": "2026-12-17T04:39:13Z",
+  "elapsed_s": 303.5,
   "new_count": 0,
-  "errors": 176,
+  "errors": 174,
   "blocked_families": [],
-  "skipped_out_of_time": 961,
-  "direct_boards_ok": 1731,
-  "direct_boards_errors": 176,
+  "skipped_out_of_time": 957,
+  "direct_boards_ok": 1737,
+  "direct_boards_errors": 174,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -78,7 +78,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 777,
+   "postings": 776,
    "err": ""
   },
   {
@@ -211,7 +211,7 @@
    "company": "IMC",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 138,
+   "postings": 137,
    "err": ""
   },
   {
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -428,7 +428,7 @@
    "company": "Harvey",
    "ats": "ashby",
    "ok": true,
-   "postings": 334,
+   "postings": 333,
    "err": ""
   },
   {
@@ -568,7 +568,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 777,
+   "postings": 778,
    "err": ""
   },
   {
