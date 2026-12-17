@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-17T00:07:40Z",
+ "generated_utc": "2026-12-17T00:17:55Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-17T00:02:37Z",
-  "elapsed_s": 303.2,
-  "new_count": 0,
-  "errors": 138,
+  "run_utc": "2026-12-17T00:12:50Z",
+  "elapsed_s": 304.4,
+  "new_count": 6,
+  "errors": 139,
   "blocked_families": [],
-  "skipped_out_of_time": 972,
-  "direct_boards_ok": 1758,
-  "direct_boards_errors": 138,
+  "skipped_out_of_time": 970,
+  "direct_boards_ok": 1759,
+  "direct_boards_errors": 139,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -29,7 +29,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 718,
+   "postings": 719,
    "err": ""
   },
   {
@@ -78,7 +78,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 777,
+   "postings": 778,
    "err": ""
   },
   {
@@ -113,14 +113,14 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3474,
+   "postings": 3477,
    "err": ""
   },
   {
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 737,
+   "postings": 738,
    "err": ""
   },
   {
@@ -337,7 +337,7 @@
    "company": "Aurora",
    "ats": "ashby",
    "ok": true,
-   "postings": 79,
+   "postings": 80,
    "err": ""
   },
   {
@@ -351,7 +351,7 @@
    "company": "Brex",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 273,
+   "postings": 274,
    "err": ""
   },
   {
@@ -739,8 +739,196 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 522,
+ "count": 527,
  "items": [
+  {
+   "company": "ASML",
+   "title": "E-Beam Inspection Algorithm Intern",
+   "location": "San Jose, CA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": true,
+   "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship---E-Beam-Inspection-Algorithm_J-00360937",
+   "posted_utc": "2026-12-16T00:00Z",
+   "posted_hours_ago": 24.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-17T00:12Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-17T00:17Z",
+   "due_hour_utc": "2026-12-17T01:00Z",
+   "due_half_hour_utc": "2026-12-17T00:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-17T00:30Z"
+  },
+  {
+   "company": "Synopsys",
+   "title": "S&D Design Intern - Computational Geometry",
+   "location": "Boulder, CO",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://synopsys.avature.net/careers/JobDetail/20125",
+   "posted_utc": "2026-12-16T23:52Z",
+   "posted_hours_ago": 0.3,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-17T00:12Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-17T00:17Z",
+   "due_hour_utc": "2026-12-17T01:00Z",
+   "due_half_hour_utc": "2026-12-17T00:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-17T00:30Z"
+  },
+  {
+   "company": "Baxter International",
+   "title": "Digital Applications Software Systems Intern",
+   "location": "Raleigh, NC",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/23c?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-17T00:12Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-17T00:17Z",
+   "due_hour_utc": "2026-12-17T01:00Z",
+   "due_half_hour_utc": "2026-12-17T00:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-17T01:00Z"
+  },
+  {
+   "company": "RLI",
+   "title": "Data Scientist Intern",
+   "location": "Peoria, IL",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://wd1.myworkdaysite.com/recruiting/rlicorp/RLI_Corp_Careers/job/Peoria-IL/Data-Scientist-Intern---Peoria--IL--Summer-2027-_R1935",
+   "posted_utc": "2026-12-16T00:00Z",
+   "posted_hours_ago": 24.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-17T00:12Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-17T00:17Z",
+   "due_hour_utc": "2026-12-17T01:00Z",
+   "due_half_hour_utc": "2026-12-17T00:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-17T01:00Z"
+  },
+  {
+   "company": "Clorox",
+   "title": "Data Analytics Intern",
+   "location": "Spring Hill, KS",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://clorox.wd1.myworkdayjobs.com/InviteClorox/job/Spring-Hill-KS---USA/Data-Analytics-Intern--Part-time-days-_JR24283",
+   "posted_utc": "2026-12-16T00:00Z",
+   "posted_hours_ago": 24.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-17T00:12Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-17T00:17Z",
+   "due_hour_utc": "2026-12-17T01:00Z",
+   "due_half_hour_utc": "2026-12-17T00:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-17T01:00Z"
+  },
+  {
+   "company": "Amperesand",
+   "title": "Reliability Engineering Internship Spring 2027",
+   "location": "Reno, Nevada, United States",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/amperesand/jobs/4557421009",
+   "posted_utc": "2026-12-17T00:07Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-17T00:12Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-17T00:17Z",
+   "due_hour_utc": "2026-12-17T01:00Z",
+   "due_half_hour_utc": "2026-12-17T00:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-17T01:00Z"
+  },
   {
    "company": "Synopsys",
    "title": "Summer 2027: R&D Software Engineering (GPU) Internship",
@@ -16564,38 +16752,6 @@
    "due_half_hour_utc": "2026-12-14T02:00Z",
    "fast": false,
    "send_slot_utc": "2026-12-14T02:00Z"
-  },
-  {
-   "company": "Connelly Partners",
-   "title": "Data & Analytics Intern",
-   "location": "Boston, MA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://connellypartners.bamboohr.com/careers/223/",
-   "posted_utc": "2026-12-13T23:38Z",
-   "posted_hours_ago": 0.4,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-14T00:04Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-14T00:09Z",
-   "due_hour_utc": "2026-12-14T01:00Z",
-   "due_half_hour_utc": "2026-12-14T00:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-14T01:00Z"
   }
  ],
  "backfill_count": 30,
