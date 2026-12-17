@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-17T17:33:06Z",
+ "generated_utc": "2026-12-17T17:43:20Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-17T17:28:02Z",
-  "elapsed_s": 304.0,
-  "new_count": 2,
-  "errors": 395,
+  "run_utc": "2026-12-17T17:38:17Z",
+  "elapsed_s": 303.3,
+  "new_count": 4,
+  "errors": 401,
   "blocked_families": [],
-  "skipped_out_of_time": 969,
-  "direct_boards_ok": 1504,
-  "direct_boards_errors": 395,
+  "skipped_out_of_time": 961,
+  "direct_boards_ok": 1506,
+  "direct_boards_errors": 401,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -59,7 +59,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 895,
+   "postings": 896,
    "err": ""
   },
   {
@@ -269,7 +269,7 @@
    "company": "Tenstorrent",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 143,
+   "postings": 144,
    "err": ""
   },
   {
@@ -290,7 +290,7 @@
    "company": "Agility Robotics",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 60,
+   "postings": 59,
    "err": ""
   },
   {
@@ -381,7 +381,7 @@
    "company": "Decagon",
    "ats": "ashby",
    "ok": true,
-   "postings": 90,
+   "postings": 89,
    "err": ""
   },
   {
@@ -570,7 +570,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 781,
+   "postings": 780,
    "err": ""
   },
   {
@@ -741,8 +741,134 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 527,
+ "count": 531,
  "items": [
+  {
+   "company": "Planet",
+   "title": "Intern, Employee Experience",
+   "location": "San Francisco, CA",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458605",
+   "posted_utc": "2026-12-17T17:29Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-17T17:38Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "us_person",
+   "eligibility_note": "ons has been received. For this reason, we recommend applying as soon as you are able to. EAR/ITAR Requirements: This position requires access to export-controlled information, and as",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-17T17:43Z",
+   "due_hour_utc": "2026-12-17T18:00Z",
+   "due_half_hour_utc": "2026-12-17T18:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-17T18:00Z"
+  },
+  {
+   "company": "Honeywell",
+   "title": "Full Stack Software Engineer Co-op",
+   "location": "Atlanta, GA",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159306",
+   "posted_utc": "2026-12-17T17:11Z",
+   "posted_hours_ago": 0.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-17T17:38Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-17T17:43Z",
+   "due_hour_utc": "2026-12-17T18:00Z",
+   "due_half_hour_utc": "2026-12-17T18:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-17T18:00Z"
+  },
+  {
+   "company": "Camping World",
+   "title": "Junior AI Engineer Intern",
+   "location": "Chicago, IL",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Chicago-IL/Junior-AI-Engineering-Intern_26_09290",
+   "posted_utc": "2026-12-17T00:00Z",
+   "posted_hours_ago": 17.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-17T17:38Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-17T17:43Z",
+   "due_hour_utc": "2026-12-17T18:00Z",
+   "due_half_hour_utc": "2026-12-17T18:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-17T18:00Z"
+  },
+  {
+   "company": "Global Partners",
+   "title": "Data Engineer Intern",
+   "location": "Newton, MA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Data-Engineering-Intern_R0032318",
+   "posted_utc": "2026-12-17T00:00Z",
+   "posted_hours_ago": 17.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-17T17:38Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-17T17:43Z",
+   "due_hour_utc": "2026-12-17T18:00Z",
+   "due_half_hour_utc": "2026-12-17T18:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-17T18:00Z"
+  },
   {
    "company": "Applied Materials",
    "title": "2027 Environmental, Health and Safety / Product Safety Intern (Bachelors/Masters - Multiple...",
