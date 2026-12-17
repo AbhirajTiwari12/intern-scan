@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-17T01:19:20Z",
+ "generated_utc": "2026-12-17T01:29:34Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-17T01:14:16Z",
-  "elapsed_s": 304.2,
-  "new_count": 0,
-  "errors": 154,
+  "run_utc": "2026-12-17T01:24:28Z",
+  "elapsed_s": 305.7,
+  "new_count": 1,
+  "errors": 149,
   "blocked_families": [],
-  "skipped_out_of_time": 977,
-  "direct_boards_ok": 1737,
-  "direct_boards_errors": 154,
+  "skipped_out_of_time": 958,
+  "direct_boards_ok": 1761,
+  "direct_boards_errors": 149,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "ASML",
@@ -57,7 +57,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 904,
+   "postings": 903,
    "err": ""
   },
   {
@@ -113,7 +113,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3482,
+   "postings": 3479,
    "err": ""
   },
   {
@@ -324,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -666,7 +666,7 @@
    "company": "Zipline",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 277,
+   "postings": 276,
    "err": ""
   },
   {
@@ -739,8 +739,39 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 535,
+ "count": 536,
  "items": [
+  {
+   "company": "Analog Devices",
+   "title": "Finance and Analytics AI Intern",
+   "location": "US, MA, Wilmington",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-analogdevices-external-R2610082?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-17T01:24Z",
+   "terms": [],
+   "source": [
+    "zapply",
+    "zapply-ml"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-17T01:29Z",
+   "due_hour_utc": "2026-12-17T02:00Z",
+   "due_half_hour_utc": "2026-12-17T01:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-17T01:30Z"
+  },
   {
    "company": "Antares",
    "title": "Systems Engineering Intern - Summer 2027",

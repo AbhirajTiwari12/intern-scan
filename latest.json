@@ -1,8 +1,33 @@
 {
- "run_utc": "2026-12-17T01:14:16Z",
- "elapsed_s": 304.2,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-17T01:24:28Z",
+ "elapsed_s": 305.7,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Analog Devices",
+   "title": "Finance and Analytics AI Intern",
+   "location": "US, MA, Wilmington",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-analogdevices-external-R2610082?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-17T01:24Z",
+   "terms": [],
+   "source": [
+    "zapply",
+    "zapply-ml"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -16,7 +41,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 332,
+   "items": 331,
    "errors": 0
   },
   "applyguy": {
@@ -50,9 +75,9 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 481,
-   "items": 38593,
-   "errors": 38
+   "ok": 500,
+   "items": 39994,
+   "errors": 19
   },
   "direct:ashby": {
    "ok": 388,
@@ -70,9 +95,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 14,
-   "items": 826,
-   "errors": 82
+   "ok": 19,
+   "items": 1097,
+   "errors": 96
   },
   "direct:google": {
    "ok": 1,
@@ -91,7 +116,7 @@
   },
   "direct:lever": {
    "ok": 139,
-   "items": 7125,
+   "items": 7124,
    "errors": 3
   },
   "direct:workable": {
@@ -161,32 +186,32 @@
   }
  },
  "blocked_families": [],
- "errors": 154,
+ "errors": 149,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 977,
+ "skipped_out_of_time": 958,
  "family_seconds": {
-  "workday": 1701,
-  "greenhouse": 353,
-  "lever": 201,
-  "oracle": 129,
-  "successfactors": 49,
-  "ashby": 43,
-  "eightfold": 32,
-  "icims": 29,
-  "jibe": 26,
-  "smartrecruiters": 26,
-  "bamboohr": 14,
-  "avature": 13,
-  "rippling": 13,
-  "workable": 8,
-  "tiktok": 4,
+  "workday": 1730,
+  "greenhouse": 250,
+  "oracle": 147,
+  "lever": 109,
+  "ashby": 80,
+  "icims": 71,
+  "successfactors": 66,
+  "jibe": 46,
+  "eightfold": 43,
+  "smartrecruiters": 31,
+  "bamboohr": 24,
+  "avature": 16,
+  "workable": 14,
+  "rippling": 14,
+  "tiktok": 8,
+  "ibm": 4,
   "google": 3,
+  "amazon": 2,
   "talentbrew": 2,
-  "ibm": 2,
   "deshaw": 2,
-  "amazon": 1,
-  "recruitee": 1,
+  "recruitee": 2,
   "apple": 1
  }
 }
