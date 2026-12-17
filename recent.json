@@ -1,15 +1,15 @@
 {
- "generated_utc": "2026-12-17T21:28:31Z",
+ "generated_utc": "2026-12-17T21:38:40Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-17T21:23:27Z",
-  "elapsed_s": 303.4,
-  "new_count": 2,
+  "run_utc": "2026-12-17T21:33:37Z",
+  "elapsed_s": 303.3,
+  "new_count": 0,
   "errors": 400,
   "blocked_families": [],
-  "skipped_out_of_time": 965,
-  "direct_boards_ok": 1503,
+  "skipped_out_of_time": 959,
+  "direct_boards_ok": 1509,
   "direct_boards_errors": 400,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
@@ -80,7 +80,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 774,
+   "postings": 773,
    "err": ""
   },
   {
@@ -122,7 +122,7 @@
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 744,
+   "postings": 743,
    "err": ""
   },
   {
@@ -143,7 +143,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2638,
+   "postings": 2641,
    "err": ""
   },
   {
@@ -297,7 +297,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 180,
+   "postings": 179,
    "err": ""
   },
   {
@@ -409,7 +409,7 @@
    "company": "Figure",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 117,
+   "postings": 116,
    "err": ""
   },
   {
@@ -430,7 +430,7 @@
    "company": "Harvey",
    "ats": "ashby",
    "ok": true,
-   "postings": 319,
+   "postings": 318,
    "err": ""
   },
   {
@@ -696,7 +696,7 @@
    "company": "Qualcomm",
    "ats": "eightfold",
    "ok": true,
-   "postings": 66,
+   "postings": 65,
    "err": ""
   },
   {
@@ -741,7 +741,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 518,
+ "count": 516,
  "items": [
   {
    "company": "Amentum",
@@ -16414,68 +16414,6 @@
    "critical": false,
    "section": "3",
    "published_utc": "2026-12-14T21:46Z",
-   "due_hour_utc": "2026-12-14T22:00Z",
-   "due_half_hour_utc": "2026-12-14T22:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-14T22:00Z"
-  },
-  {
-   "company": "Sysco",
-   "title": "Software Dev Engineer Intern",
-   "location": "Sysco Corporate",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-sysco-syscocareers-R263660?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-14T21:30Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-14T21:35Z",
-   "due_hour_utc": "2026-12-14T22:00Z",
-   "due_half_hour_utc": "2026-12-14T22:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-14T22:00Z"
-  },
-  {
-   "company": "Keyfactor, Inc. Campus Recruiting",
-   "title": "Software Development Intern, Analytics & AI",
-   "location": "Remote, U.S.",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://job-boards.greenhouse.io/keyfactorinccampusrecruiting/jobs/6290647004",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-14T21:30Z",
-   "terms": [
-    "Not specified"
-   ],
-   "source": [
-    "applyguy"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-14T21:35Z",
    "due_hour_utc": "2026-12-14T22:00Z",
    "due_half_hour_utc": "2026-12-14T22:00Z",
    "fast": false,
