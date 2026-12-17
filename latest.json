@@ -1,101 +1,8 @@
 {
- "run_utc": "2026-12-17T02:15:33Z",
- "elapsed_s": 304.2,
- "new_count": 4,
- "new": [
-  {
-   "company": "EY",
-   "title": "Student Experience Coordinator",
-   "location": "",
-   "tier": "C-",
-   "group": "2",
-   "crucial": false,
-   "group_label": "Group 2 (C- tier)",
-   "pursuing": false,
-   "url": "https://careers.ey.com/ey/job/Taguig-Student-Experience-Coordinator-1634/1449264633/",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-17T02:15Z",
-   "terms": [],
-   "source": [
-    "direct:successfactors"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "Eversource Energy",
-   "title": "2027 Summer: Engineering Intern, Asset Management",
-   "location": "Hartford, CT",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-eversource-externalsite-R-032637?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-17T02:15Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "Eversource Energy",
-   "title": "2027 Summer: Engineering Intern, Reliability & Resiliency Planning",
-   "location": "Westwood, MA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-eversource-externalsite-R-032768?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-17T02:15Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "Paccar",
-   "title": "Summer 2027 -  Electrical Design Engineer Intern",
-   "location": "",
-   "tier": "G4",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://jobs.paccar.com/job/Kirkland-Summer-2027-Electrical-Design-Engineer-Intern-WA-98033/1449527533/",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-17T02:15Z",
-   "terms": [],
-   "source": [
-    "direct:successfactors"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-17T02:26:05Z",
+ "elapsed_s": 303.4,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -109,12 +16,12 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 332,
+   "items": 331,
    "errors": 0
   },
   "applyguy": {
    "ok": 1,
-   "items": 348,
+   "items": 345,
    "errors": 0
   },
   "swejoblists": {
@@ -143,13 +50,13 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 500,
-   "items": 40024,
-   "errors": 19
+   "ok": 481,
+   "items": 38623,
+   "errors": 38
   },
   "direct:ashby": {
    "ok": 388,
-   "items": 16879,
+   "items": 16877,
    "errors": 16
   },
   "direct:apple": {
@@ -163,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 11,
-   "items": 677,
-   "errors": 99
+   "ok": 15,
+   "items": 948,
+   "errors": 105
   },
   "direct:google": {
    "ok": 1,
@@ -179,13 +86,13 @@
   },
   "direct:jibe": {
    "ok": 81,
-   "items": 1674,
+   "items": 1673,
    "errors": 0
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7124,
-   "errors": 3
+   "ok": 138,
+   "items": 6673,
+   "errors": 4
   },
   "direct:workable": {
    "ok": 78,
@@ -254,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 152,
+ "errors": 178,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 963,
+ "skipped_out_of_time": 953,
  "family_seconds": {
-  "workday": 1702,
-  "greenhouse": 156,
-  "oracle": 140,
-  "lever": 117,
-  "icims": 80,
-  "successfactors": 73,
-  "jibe": 56,
-  "ashby": 47,
-  "eightfold": 36,
-  "smartrecruiters": 29,
-  "bamboohr": 21,
-  "avature": 17,
+  "workday": 1794,
+  "greenhouse": 347,
+  "oracle": 129,
+  "lever": 129,
+  "successfactors": 78,
+  "ashby": 65,
+  "icims": 62,
+  "jibe": 47,
+  "smartrecruiters": 30,
+  "bamboohr": 19,
+  "avature": 16,
+  "eightfold": 14,
   "workable": 13,
   "rippling": 8,
   "tiktok": 5,
   "google": 3,
-  "ibm": 3,
-  "deshaw": 2,
-  "talentbrew": 2,
+  "ibm": 2,
   "recruitee": 2,
-  "amazon": 2,
+  "talentbrew": 2,
+  "deshaw": 1,
+  "amazon": 1,
   "apple": 0
  }
 }
