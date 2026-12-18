@@ -1,12 +1,38 @@
 {
- "run_utc": "2026-12-18T02:33:15Z",
- "elapsed_s": 303.3,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-18T02:43:26Z",
+ "elapsed_s": 304.0,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Prosper Global",
+   "title": "Geospatial Analytics & Mapping Intern",
+   "location": "Remote in USA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.jobvite.com/prosperglobal/job/ojieBfwa?nl=1&nl=1&fr=false",
+   "posted_utc": "2026-12-18T02:06Z",
+   "posted_hours_ago": 0.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-18T02:43Z",
+   "terms": [
+    "Winter 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18288,
+   "items": 18290,
    "errors": 0
   },
   "zapply": {
@@ -16,12 +42,12 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 331,
+   "items": 330,
    "errors": 0
   },
   "applyguy": {
    "ok": 1,
-   "items": 336,
+   "items": 337,
    "errors": 0
   },
   "swejoblists": {
@@ -70,9 +96,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 14,
-   "items": 765,
-   "errors": 86
+   "ok": 11,
+   "items": 620,
+   "errors": 85
   },
   "direct:google": {
    "ok": 1,
@@ -100,13 +126,13 @@
    "errors": 6
   },
   "direct:eightfold": {
-   "ok": 9,
-   "items": 424,
-   "errors": 1
+   "ok": 10,
+   "items": 480,
+   "errors": 0
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 2026,
+   "items": 2025,
    "errors": 4
   },
   "direct:amazon": {
@@ -126,7 +152,7 @@
   },
   "direct:oracle": {
    "ok": 102,
-   "items": 4286,
+   "items": 4287,
    "errors": 1
   },
   "direct:tiktok": {
@@ -140,9 +166,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 48,
-   "items": 912,
-   "errors": 12
+   "ok": 58,
+   "items": 1137,
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +187,32 @@
   }
  },
  "blocked_families": [],
- "errors": 399,
+ "errors": 387,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 973,
+ "skipped_out_of_time": 977,
  "family_seconds": {
-  "jibe": 4527,
-  "workday": 1709,
-  "icims": 1697,
-  "successfactors": 236,
-  "lever": 179,
-  "oracle": 125,
-  "eightfold": 41,
-  "ashby": 29,
-  "greenhouse": 28,
-  "smartrecruiters": 21,
-  "bamboohr": 12,
-  "avature": 12,
-  "rippling": 11,
-  "workable": 6,
+  "jibe": 4536,
+  "icims": 1707,
+  "workday": 1648,
+  "lever": 155,
+  "oracle": 118,
+  "greenhouse": 49,
+  "eightfold": 48,
+  "successfactors": 42,
+  "ashby": 37,
+  "smartrecruiters": 22,
+  "bamboohr": 15,
+  "avature": 14,
+  "rippling": 13,
+  "workable": 7,
   "tiktok": 4,
   "google": 3,
-  "deshaw": 1,
-  "recruitee": 1,
-  "talentbrew": 1,
+  "deshaw": 2,
   "amazon": 1,
-  "ibm": 1,
-  "apple": 0
+  "talentbrew": 1,
+  "recruitee": 1,
+  "apple": 1,
+  "ibm": 1
  }
 }
