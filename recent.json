@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-18T00:24:24Z",
+ "generated_utc": "2026-12-18T00:34:38Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-18T00:19:21Z",
-  "elapsed_s": 303.3,
+  "run_utc": "2026-12-18T00:29:35Z",
+  "elapsed_s": 303.2,
   "new_count": 1,
-  "errors": 409,
+  "errors": 399,
   "blocked_families": [],
-  "skipped_out_of_time": 961,
-  "direct_boards_ok": 1498,
-  "direct_boards_errors": 409,
+  "skipped_out_of_time": 967,
+  "direct_boards_ok": 1502,
+  "direct_boards_errors": 399,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -22,6 +22,7 @@
    "Google DeepMind",
    "Groq",
    "NVIDIA",
+   "Qualcomm",
    "SIG",
    "xAI"
   ]
@@ -59,7 +60,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 883,
+   "postings": 886,
    "err": ""
   },
   {
@@ -150,7 +151,7 @@
    "company": "Applied Intuition",
    "ats": "ashby",
    "ok": true,
-   "postings": 243,
+   "postings": 241,
    "err": ""
   },
   {
@@ -283,7 +284,7 @@
    "company": "1X",
    "ats": "ashby",
    "ok": true,
-   "postings": 138,
+   "postings": 139,
    "err": ""
   },
   {
@@ -297,7 +298,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 180,
+   "postings": 179,
    "err": ""
   },
   {
@@ -430,7 +431,7 @@
    "company": "Harvey",
    "ats": "ashby",
    "ok": true,
-   "postings": 317,
+   "postings": 318,
    "err": ""
   },
   {
@@ -500,14 +501,14 @@
    "company": "Netflix",
    "ats": "eightfold",
    "ok": true,
-   "postings": 10,
+   "postings": 11,
    "err": ""
   },
   {
    "company": "Notion",
    "ats": "ashby",
    "ok": true,
-   "postings": 171,
+   "postings": 172,
    "err": ""
   },
   {
@@ -577,7 +578,7 @@
    "company": "Roblox",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 250,
+   "postings": 251,
    "err": ""
   },
   {
@@ -640,7 +641,7 @@
    "company": "Varda",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 117,
+   "postings": 118,
    "err": ""
   },
   {
@@ -695,9 +696,9 @@
   {
    "company": "Qualcomm",
    "ats": "eightfold",
-   "ok": true,
+   "ok": false,
    "postings": 66,
-   "err": ""
+   "err": "direct:eightfold {\"ats\": \"eightfold\", \"slug\": \"qualcomm\"}: HTTPError HTTP Error 429: TOO MANY REQUESTS"
   },
   {
    "company": "Reliable Robotics",
@@ -741,8 +742,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 506,
+ "count": 507,
  "items": [
+  {
+   "company": "Roblox",
+   "title": "[2027] Analytics Data Product Intern",
+   "location": "San Mateo, CA, United States",
+   "tier": "B+",
+   "group": "top",
+   "crucial": true,
+   "group_label": "Top tier (B+ or above)",
+   "pursuing": false,
+   "url": "https://careers.roblox.com/jobs/8347779?gh_jid=8347779",
+   "posted_utc": "2026-12-18T00:23Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-18T00:29Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "top",
+   "published_utc": "2026-12-18T00:34Z",
+   "due_hour_utc": "2026-12-18T01:00Z",
+   "due_half_hour_utc": "2026-12-18T01:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-18T01:00Z"
+  },
   {
    "company": "Dominion Energy",
    "title": "Data Platform Engineer Intern",
