@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-18T00:13:54Z",
+ "generated_utc": "2026-12-18T00:24:24Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-18T00:08:51Z",
-  "elapsed_s": 303.4,
-  "new_count": 3,
-  "errors": 404,
+  "run_utc": "2026-12-18T00:19:21Z",
+  "elapsed_s": 303.3,
+  "new_count": 1,
+  "errors": 409,
   "blocked_families": [],
-  "skipped_out_of_time": 954,
-  "direct_boards_ok": 1510,
-  "direct_boards_errors": 404,
+  "skipped_out_of_time": 961,
+  "direct_boards_ok": 1498,
+  "direct_boards_errors": 409,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -80,7 +80,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 765,
+   "postings": 762,
    "err": ""
   },
   {
@@ -115,7 +115,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3572,
+   "postings": 3573,
    "err": ""
   },
   {
@@ -143,7 +143,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2642,
+   "postings": 2641,
    "err": ""
   },
   {
@@ -283,14 +283,14 @@
    "company": "1X",
    "ats": "ashby",
    "ok": true,
-   "postings": 139,
+   "postings": 138,
    "err": ""
   },
   {
    "company": "Agility Robotics",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 59,
+   "postings": 58,
    "err": ""
   },
   {
@@ -640,7 +640,7 @@
    "company": "Varda",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 118,
+   "postings": 117,
    "err": ""
   },
   {
@@ -741,8 +741,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 507,
+ "count": 506,
  "items": [
+  {
+   "company": "Dominion Energy",
+   "title": "Data Platform Engineer Intern",
+   "location": "Richmond, VA",
+   "tier": "G4",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/245?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-18T00:19Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": true,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-18T00:24Z",
+   "due_hour_utc": "2026-12-18T01:00Z",
+   "due_half_hour_utc": "2026-12-18T00:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-18T01:00Z"
+  },
   {
    "company": "ASML",
    "title": "Internship - Production Engineer: Contamination Control",
@@ -16055,66 +16085,6 @@
    "published_utc": "2026-12-15T00:39Z",
    "due_hour_utc": "2026-12-15T01:00Z",
    "due_half_hour_utc": "2026-12-15T01:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-15T01:00Z"
-  },
-  {
-   "company": "IBM",
-   "title": "IBV Summer Internship \u2013 Thought Leadership and Social Communications \u2013 2027",
-   "location": "Chicago, US",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=147378",
-   "posted_utc": "2026-12-14T12:00Z",
-   "posted_hours_ago": 12.2,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-15T00:14Z",
-   "terms": [],
-   "source": [
-    "direct:ibm"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-15T00:19Z",
-   "due_hour_utc": "2026-12-15T01:00Z",
-   "due_half_hour_utc": "2026-12-15T00:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-15T00:30Z"
-  },
-  {
-   "company": "STARKEY DE M\u00c9XICO S.A. DE C.V.",
-   "title": "Software Engineer Intern",
-   "location": "Eden Prairie, MN",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/20u?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-15T00:14Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-15T00:19Z",
-   "due_hour_utc": "2026-12-15T01:00Z",
-   "due_half_hour_utc": "2026-12-15T00:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-15T01:00Z"
   }
