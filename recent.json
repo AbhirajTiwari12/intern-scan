@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-18T16:39:19Z",
+ "generated_utc": "2026-12-18T16:49:56Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-18T16:34:15Z",
-  "elapsed_s": 304.5,
-  "new_count": 1,
-  "errors": 371,
+  "run_utc": "2026-12-18T16:44:53Z",
+  "elapsed_s": 303.4,
+  "new_count": 3,
+  "errors": 476,
   "blocked_families": [],
-  "skipped_out_of_time": 982,
-  "direct_boards_ok": 1515,
-  "direct_boards_errors": 371,
+  "skipped_out_of_time": 972,
+  "direct_boards_ok": 1420,
+  "direct_boards_errors": 476,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -20,6 +20,7 @@
    "GM",
    "Google DeepMind",
    "Groq",
+   "Hugging Face",
    "NVIDIA",
    "SIG",
    "xAI"
@@ -79,7 +80,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 752,
+   "postings": 753,
    "err": ""
   },
   {
@@ -121,7 +122,7 @@
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 740,
+   "postings": 741,
    "err": ""
   },
   {
@@ -142,7 +143,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2633,
+   "postings": 2634,
    "err": ""
   },
   {
@@ -156,7 +157,7 @@
    "company": "Cerebras",
    "ats": "ashby",
    "ok": true,
-   "postings": 112,
+   "postings": 107,
    "err": ""
   },
   {
@@ -240,7 +241,7 @@
    "company": "Perplexity",
    "ats": "ashby",
    "ok": true,
-   "postings": 152,
+   "postings": 153,
    "err": ""
   },
   {
@@ -275,7 +276,7 @@
    "company": "Waymo",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 321,
+   "postings": 320,
    "err": ""
   },
   {
@@ -296,7 +297,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 182,
+   "postings": 181,
    "err": ""
   },
   {
@@ -449,9 +450,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": true,
+   "ok": false,
    "postings": 0,
-   "err": ""
+   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Intrinsic",
@@ -695,7 +696,7 @@
    "company": "Qualcomm",
    "ats": "eightfold",
    "ok": true,
-   "postings": 65,
+   "postings": 66,
    "err": ""
   },
   {
@@ -740,8 +741,100 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 484,
+ "count": 483,
  "items": [
+  {
+   "company": "Lucid",
+   "title": "AME Intern - Powertrain",
+   "location": "Phoenix, AZ",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://lucidmotors.com/careers/search/5290822007?gh_jid=5290822007",
+   "posted_utc": "2026-12-18T16:43Z",
+   "posted_hours_ago": 0.0,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-18T16:44Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-18T16:49Z",
+   "due_hour_utc": "2026-12-18T17:00Z",
+   "due_half_hour_utc": "2026-12-18T17:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-18T17:00Z"
+  },
+  {
+   "company": "Crane Co.",
+   "title": "Mechanical Engineer Intern",
+   "location": "Saddle Brook, New Jersey",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Saddle-Brook-New-Jersey/Mechanical-Engineer-Intern_JR102780-1?utm_source=zapply",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-18T16:44Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-18T16:49Z",
+   "due_hour_utc": "2026-12-18T17:00Z",
+   "due_half_hour_utc": "2026-12-18T17:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-18T17:00Z"
+  },
+  {
+   "company": "Medical Associates Clinic & Health Plans",
+   "title": "IT AI Development Intern",
+   "location": "Dubuque, IA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.jobvite.com/mahealthcare/job/oxadBfwf?nl=1&nl=1&fr=false",
+   "posted_utc": "2026-12-18T16:04Z",
+   "posted_hours_ago": 0.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-18T16:44Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-18T16:49Z",
+   "due_hour_utc": "2026-12-18T17:00Z",
+   "due_half_hour_utc": "2026-12-18T17:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-18T17:00Z"
+  },
   {
    "company": "Qualcomm",
    "title": "FY27 Intern - Machine Learning & Embedded Systems Engineering Intern - 6 months, Salzburg",
@@ -15319,126 +15412,6 @@
    "due_half_hour_utc": "2026-12-15T17:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-15T18:00Z"
-  },
-  {
-   "company": "CrowdStrike",
-   "title": "Rev Ops Launch Intern (Summer 2027)",
-   "location": "USA - Sunnyvale, CA",
-   "tier": "B-",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-crowdstrike-crowdstrikecareers-R30625?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-15T16:43Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-15T16:48Z",
-   "due_hour_utc": "2026-12-15T17:00Z",
-   "due_half_hour_utc": "2026-12-15T17:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-15T17:00Z"
-  },
-  {
-   "company": "GE",
-   "title": "SUMMER INTERN CORES AND CASTINGS - 2",
-   "location": "Schenectady",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-gevernova-vernova-externalsite-R5061806?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-15T16:43Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-15T16:48Z",
-   "due_hour_utc": "2026-12-15T17:00Z",
-   "due_half_hour_utc": "2026-12-15T17:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-15T17:00Z"
-  },
-  {
-   "company": "GE",
-   "title": "Product Management Leadership Program - Summer Internship",
-   "location": "Schenectady",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-gevernova-vernova-externalsite-R5061936?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-15T16:43Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-15T16:48Z",
-   "due_hour_utc": "2026-12-15T17:00Z",
-   "due_half_hour_utc": "2026-12-15T17:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-15T17:00Z"
-  },
-  {
-   "company": "Trane",
-   "title": "Controls Engineer Co-op",
-   "location": "Grand Rapids, Michigan",
-   "tier": "G4",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-tranetechnologies-trane-technologies-car-JR-21542?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-15T16:43Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-15T16:48Z",
-   "due_hour_utc": "2026-12-15T17:00Z",
-   "due_half_hour_utc": "2026-12-15T17:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-15T17:00Z"
   }
  ],
  "backfill_count": 23,
