@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-18T22:40:42Z",
+ "generated_utc": "2026-12-18T22:51:06Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-18T22:35:39Z",
-  "elapsed_s": 303.0,
+  "run_utc": "2026-12-18T22:46:00Z",
+  "elapsed_s": 305.4,
   "new_count": 1,
-  "errors": 392,
+  "errors": 399,
   "blocked_families": [],
-  "skipped_out_of_time": 971,
-  "direct_boards_ok": 1505,
-  "direct_boards_errors": 392,
+  "skipped_out_of_time": 965,
+  "direct_boards_ok": 1504,
+  "direct_boards_errors": 399,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -115,7 +115,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3584,
+   "postings": 3583,
    "err": ""
   },
   {
@@ -297,7 +297,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 191,
+   "postings": 188,
    "err": ""
   },
   {
@@ -500,7 +500,7 @@
    "company": "Netflix",
    "ats": "eightfold",
    "ok": true,
-   "postings": 12,
+   "postings": 11,
    "err": ""
   },
   {
@@ -598,7 +598,7 @@
    "company": "Sierra",
    "ats": "ashby",
    "ok": true,
-   "postings": 195,
+   "postings": 191,
    "err": ""
   },
   {
@@ -743,6 +743,36 @@
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
  "count": 489,
  "items": [
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - AI Systems Architecture & Codesign",
+   "location": "Mountain View, CA, US; Redmond, WA, US",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557140508",
+   "posted_utc": "2026-12-18T22:06Z",
+   "posted_hours_ago": 0.7,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-18T22:46Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-18T22:51Z",
+   "due_hour_utc": "2026-12-18T23:00Z",
+   "due_half_hour_utc": "2026-12-18T23:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-18T23:00Z"
+  },
   {
    "company": "Evolv Technologies Inc.",
    "title": "Front-End Software Engineering Intern (Summer 27')",
@@ -15561,36 +15591,6 @@
    "critical": false,
    "section": "3",
    "published_utc": "2026-12-15T22:56Z",
-   "due_hour_utc": "2026-12-15T23:00Z",
-   "due_half_hour_utc": "2026-12-15T23:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-15T23:00Z"
-  },
-  {
-   "company": "Bright Machines",
-   "title": "Robotics Engineering Intern",
-   "location": "Burlingame, California",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jobs.lever.co/brightmachines/0e8e9262-0597-4068-ac9d-42d06664fff9",
-   "posted_utc": "2026-12-15T22:32Z",
-   "posted_hours_ago": 0.1,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-15T22:41Z",
-   "terms": [],
-   "source": [
-    "direct:lever"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-15T22:46Z",
    "due_hour_utc": "2026-12-15T23:00Z",
    "due_half_hour_utc": "2026-12-15T23:00Z",
    "fast": false,
