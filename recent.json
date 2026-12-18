@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-18T21:39:13Z",
+ "generated_utc": "2026-12-18T21:49:27Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-18T21:34:10Z",
-  "elapsed_s": 303.1,
+  "run_utc": "2026-12-18T21:44:24Z",
+  "elapsed_s": 303.0,
   "new_count": 1,
-  "errors": 381,
+  "errors": 388,
   "blocked_families": [],
-  "skipped_out_of_time": 975,
-  "direct_boards_ok": 1512,
-  "direct_boards_errors": 381,
+  "skipped_out_of_time": 974,
+  "direct_boards_ok": 1506,
+  "direct_boards_errors": 388,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -115,7 +115,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3581,
+   "postings": 3582,
    "err": ""
   },
   {
@@ -143,7 +143,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2632,
+   "postings": 2633,
    "err": ""
   },
   {
@@ -297,7 +297,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 188,
+   "postings": 189,
    "err": ""
   },
   {
@@ -326,7 +326,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -353,21 +353,21 @@
    "company": "Brex",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 274,
+   "postings": 278,
    "err": ""
   },
   {
    "company": "Character.AI",
    "ats": "ashby",
    "ok": true,
-   "postings": 10,
+   "postings": 9,
    "err": ""
   },
   {
    "company": "Cohere",
    "ats": "ashby",
    "ok": true,
-   "postings": 132,
+   "postings": 133,
    "err": ""
   },
   {
@@ -570,7 +570,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 754,
+   "postings": 752,
    "err": ""
   },
   {
@@ -668,7 +668,7 @@
    "company": "Zipline",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 277,
+   "postings": 276,
    "err": ""
   },
   {
@@ -696,7 +696,7 @@
    "company": "Qualcomm",
    "ats": "eightfold",
    "ok": true,
-   "postings": 65,
+   "postings": 66,
    "err": ""
   },
   {
@@ -743,6 +743,36 @@
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
  "count": 497,
  "items": [
+  {
+   "company": "tarte cosmetics",
+   "title": "Spring 2027 Digital Design Internship",
+   "location": "New York, New York, United States",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://apply.workable.com/tarte-inc/j/2BEEC9E089/",
+   "posted_utc": "2026-12-18T00:00Z",
+   "posted_hours_ago": 21.7,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-18T21:44Z",
+   "terms": [],
+   "source": [
+    "direct:workable"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-18T21:49Z",
+   "due_hour_utc": "2026-12-18T22:00Z",
+   "due_half_hour_utc": "2026-12-18T22:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-18T22:00Z"
+  },
   {
    "company": "Ambiq",
    "title": "MCU Software Security Intern",
@@ -15801,38 +15831,6 @@
    "due_hour_utc": "2026-12-15T22:00Z",
    "due_half_hour_utc": "2026-12-15T22:00Z",
    "fast": true,
-   "send_slot_utc": "2026-12-15T22:00Z"
-  },
-  {
-   "company": "Hypertherm",
-   "title": "Graduate Intern - Software Security",
-   "location": "Kent, WA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://hypertherm.wd503.myworkdayjobs.com/hypertherm-careers/job/Kent-WA/Graduate-Intern---Software-Security_R4136",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-15T21:40Z",
-   "terms": [
-    "Not specified"
-   ],
-   "source": [
-    "applyguy"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-15T21:45Z",
-   "due_hour_utc": "2026-12-15T22:00Z",
-   "due_half_hour_utc": "2026-12-15T22:00Z",
-   "fast": false,
    "send_slot_utc": "2026-12-15T22:00Z"
   }
  ],
