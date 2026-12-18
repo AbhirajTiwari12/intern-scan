@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-18T18:22:23Z",
+ "generated_utc": "2026-12-18T18:32:52Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-18T18:17:19Z",
-  "elapsed_s": 304.4,
-  "new_count": 4,
-  "errors": 394,
+  "run_utc": "2026-12-18T18:27:49Z",
+  "elapsed_s": 303.3,
+  "new_count": 6,
+  "errors": 463,
   "blocked_families": [],
-  "skipped_out_of_time": 970,
-  "direct_boards_ok": 1504,
-  "direct_boards_errors": 394,
+  "skipped_out_of_time": 956,
+  "direct_boards_ok": 1449,
+  "direct_boards_errors": 463,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -31,7 +31,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 720,
+   "postings": 722,
    "err": ""
   },
   {
@@ -122,7 +122,7 @@
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 743,
+   "postings": 742,
    "err": ""
   },
   {
@@ -143,7 +143,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2634,
+   "postings": 2633,
    "err": ""
   },
   {
@@ -199,7 +199,7 @@
    "company": "Figma",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 154,
+   "postings": 153,
    "err": ""
   },
   {
@@ -297,7 +297,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 184,
+   "postings": 185,
    "err": ""
   },
   {
@@ -326,7 +326,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -339,7 +339,7 @@
    "company": "Aurora",
    "ats": "ashby",
    "ok": true,
-   "postings": 81,
+   "postings": 82,
    "err": ""
   },
   {
@@ -577,7 +577,7 @@
    "company": "Roblox",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 254,
+   "postings": 253,
    "err": ""
   },
   {
@@ -675,7 +675,7 @@
    "company": "Zoox",
    "ats": "lever",
    "ok": true,
-   "postings": 274,
+   "postings": 273,
    "err": ""
   },
   {
@@ -741,8 +741,188 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 479,
+ "count": 485,
  "items": [
+  {
+   "company": "IBM",
+   "title": "Atlantic Consulting Intern (May 2027 - 4 Months)",
+   "location": "Bedford, CA",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=148466",
+   "posted_utc": "2026-12-18T12:00Z",
+   "posted_hours_ago": 6.5,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-18T18:27Z",
+   "terms": [],
+   "source": [
+    "direct:ibm"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-18T18:32Z",
+   "due_hour_utc": "2026-12-18T19:00Z",
+   "due_half_hour_utc": "2026-12-18T19:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-18T19:00Z"
+  },
+  {
+   "company": "IBM",
+   "title": "Enterprise Strategy Consultant Intern (May 2027 - 4 Months Term)",
+   "location": "Multiple Cities",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=149025",
+   "posted_utc": "2026-12-18T12:00Z",
+   "posted_hours_ago": 6.5,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-18T18:27Z",
+   "terms": [],
+   "source": [
+    "direct:ibm"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-18T18:32Z",
+   "due_hour_utc": "2026-12-18T19:00Z",
+   "due_half_hour_utc": "2026-12-18T19:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-18T19:00Z"
+  },
+  {
+   "company": "IBM",
+   "title": "AI & Automation Consultant Intern / Stagiaire conseiller en IA et automatisation",
+   "location": "Multiple Cities",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=148799",
+   "posted_utc": "2026-12-18T12:00Z",
+   "posted_hours_ago": 6.5,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-18T18:27Z",
+   "terms": [],
+   "source": [
+    "direct:ibm"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-18T18:32Z",
+   "due_hour_utc": "2026-12-18T19:00Z",
+   "due_half_hour_utc": "2026-12-18T19:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-18T19:00Z"
+  },
+  {
+   "company": "IBM",
+   "title": "X-Force Incident Response Consultant Intern (May 2027 - 4 Months)",
+   "location": "Multiple Cities",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=149307",
+   "posted_utc": "2026-12-18T12:00Z",
+   "posted_hours_ago": 6.5,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-18T18:27Z",
+   "terms": [],
+   "source": [
+    "direct:ibm"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-18T18:32Z",
+   "due_hour_utc": "2026-12-18T19:00Z",
+   "due_half_hour_utc": "2026-12-18T19:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-18T19:00Z"
+  },
+  {
+   "company": "Disney",
+   "title": "AI Software Engineering Intern",
+   "location": "Orlando, FL",
+   "tier": "G4",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/24Y?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-18T18:27Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-18T18:32Z",
+   "due_hour_utc": "2026-12-18T19:00Z",
+   "due_half_hour_utc": "2026-12-18T19:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-18T19:00Z"
+  },
+  {
+   "company": "Arcadis",
+   "title": "Electrical Engineer Intern",
+   "location": "Columbus, OH, United States",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/46832",
+   "posted_utc": "2026-12-18T12:00Z",
+   "posted_hours_ago": 6.5,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-18T18:27Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-18T18:32Z",
+   "due_hour_utc": "2026-12-18T19:00Z",
+   "due_half_hour_utc": "2026-12-18T19:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-18T19:00Z"
+  },
   {
    "company": "Western Digital",
    "title": "Summer 2027 Intern - Signal Processing Engineer",
