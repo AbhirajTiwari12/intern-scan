@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-18T14:56:31Z",
+ "generated_utc": "2026-12-18T15:06:48Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-18T14:51:27Z",
-  "elapsed_s": 304.0,
+  "run_utc": "2026-12-18T15:01:43Z",
+  "elapsed_s": 305.2,
   "new_count": 0,
-  "errors": 395,
+  "errors": 399,
   "blocked_families": [],
-  "skipped_out_of_time": 970,
-  "direct_boards_ok": 1503,
-  "direct_boards_errors": 395,
+  "skipped_out_of_time": 967,
+  "direct_boards_ok": 1502,
+  "direct_boards_errors": 399,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -22,7 +22,6 @@
    "Google DeepMind",
    "Groq",
    "NVIDIA",
-   "Qualcomm",
    "SIG",
    "xAI"
   ]
@@ -179,7 +178,7 @@
    "company": "DRW",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 142,
+   "postings": 143,
    "err": ""
   },
   {
@@ -327,7 +326,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -340,7 +339,7 @@
    "company": "Aurora",
    "ats": "ashby",
    "ok": true,
-   "postings": 79,
+   "postings": 80,
    "err": ""
   },
   {
@@ -368,7 +367,7 @@
    "company": "Cohere",
    "ats": "ashby",
    "ok": true,
-   "postings": 130,
+   "postings": 131,
    "err": ""
   },
   {
@@ -431,7 +430,7 @@
    "company": "Harvey",
    "ats": "ashby",
    "ok": true,
-   "postings": 319,
+   "postings": 320,
    "err": ""
   },
   {
@@ -662,7 +661,7 @@
    "company": "Virtu",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 40,
+   "postings": 39,
    "err": ""
   },
   {
@@ -696,9 +695,9 @@
   {
    "company": "Qualcomm",
    "ats": "eightfold",
-   "ok": false,
+   "ok": true,
    "postings": 66,
-   "err": "direct:eightfold {\"ats\": \"eightfold\", \"slug\": \"qualcomm\"}: HTTPError HTTP Error 429: TOO MANY REQUESTS"
+   "err": ""
   },
   {
    "company": "Reliable Robotics",
@@ -742,7 +741,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 483,
+ "count": 480,
  "items": [
   {
    "company": "Mercedes-Benz in the UK",
@@ -15314,96 +15313,6 @@
    "critical": false,
    "section": "4",
    "published_utc": "2026-12-15T15:16Z",
-   "due_hour_utc": "2026-12-15T16:00Z",
-   "due_half_hour_utc": "2026-12-15T15:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-15T16:00Z"
-  },
-  {
-   "company": "Texas Instruments",
-   "title": "Applications Engineering Intern",
-   "location": "Dallas, TX, United States",
-   "tier": "B-",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017537",
-   "posted_utc": "2026-12-15T12:00Z",
-   "posted_hours_ago": 3.0,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-15T15:01Z",
-   "terms": [],
-   "source": [
-    "direct:oracle"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-15T15:06Z",
-   "due_hour_utc": "2026-12-15T16:00Z",
-   "due_half_hour_utc": "2026-12-15T15:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-15T15:30Z"
-  },
-  {
-   "company": "Morgan Stanley",
-   "title": "PWM Intern",
-   "location": "Denver, CO, US",
-   "tier": "C+",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://morganstanley.eightfold.ai/careers/job/549801919001",
-   "posted_utc": "2026-12-15T00:00Z",
-   "posted_hours_ago": 15.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-15T15:01Z",
-   "terms": [],
-   "source": [
-    "direct:eightfold"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-15T15:06Z",
-   "due_hour_utc": "2026-12-15T16:00Z",
-   "due_half_hour_utc": "2026-12-15T15:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-15T16:00Z"
-  },
-  {
-   "company": "Plains GP Holdings",
-   "title": "Intern, Cybersecurity and Risk",
-   "location": "Houston, TX",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-plains-plains-R0015348?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-15T15:01Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-15T15:06Z",
    "due_hour_utc": "2026-12-15T16:00Z",
    "due_half_hour_utc": "2026-12-15T15:30Z",
    "fast": false,
