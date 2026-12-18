@@ -1,21 +1,22 @@
 {
- "generated_utc": "2026-12-18T01:05:21Z",
+ "generated_utc": "2026-12-18T01:15:37Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-18T01:00:16Z",
-  "elapsed_s": 304.3,
-  "new_count": 0,
-  "errors": 354,
+  "run_utc": "2026-12-18T01:10:32Z",
+  "elapsed_s": 304.9,
+  "new_count": 1,
+  "errors": 405,
   "blocked_families": [],
-  "skipped_out_of_time": 992,
-  "direct_boards_ok": 1522,
-  "direct_boards_errors": 354,
+  "skipped_out_of_time": 961,
+  "direct_boards_ok": 1502,
+  "direct_boards_errors": 405,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -114,7 +115,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3572,
+   "postings": 3574,
    "err": ""
   },
   {
@@ -344,9 +345,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 75,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -492,7 +493,7 @@
    "company": "Modal",
    "ats": "ashby",
    "ok": true,
-   "postings": 65,
+   "postings": 66,
    "err": ""
   },
   {
@@ -740,8 +741,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 502,
+ "count": 501,
  "items": [
+  {
+   "company": "Micron",
+   "title": "Process Engineer Intern - VMEC",
+   "location": "Manassas, VA - Fab 6",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-micron-external-JR116718?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-18T01:10Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": true,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-18T01:15Z",
+   "due_hour_utc": "2026-12-18T02:00Z",
+   "due_half_hour_utc": "2026-12-18T01:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-18T01:30Z"
+  },
   {
    "company": "Lozier",
    "title": "Enterprise Analytics Intern",
@@ -15902,66 +15933,6 @@
    "due_half_hour_utc": "2026-12-15T02:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-15T03:00Z"
-  },
-  {
-   "company": "Qualcomm",
-   "title": "Mixed Signal Mask Layout Engineering Intern",
-   "location": "Tijuana, B.C., MX",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": true,
-   "url": "https://qualcomm.eightfold.ai/careers/job/446722688335",
-   "posted_utc": "2026-12-14T00:00Z",
-   "posted_hours_ago": 25.1,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-15T01:04Z",
-   "terms": [],
-   "source": [
-    "direct:eightfold"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-15T01:10Z",
-   "due_hour_utc": "2026-12-15T02:00Z",
-   "due_half_hour_utc": "2026-12-15T01:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-15T01:30Z"
-  },
-  {
-   "company": "Qualcomm",
-   "title": "FY27 Intern - Qualcomm SoC Engineering Internship",
-   "location": "Tijuana, B.C., MX",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": true,
-   "url": "https://qualcomm.eightfold.ai/careers/job/446722688529",
-   "posted_utc": "2026-12-14T00:00Z",
-   "posted_hours_ago": 25.1,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-15T01:04Z",
-   "terms": [],
-   "source": [
-    "direct:eightfold"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-15T01:10Z",
-   "due_hour_utc": "2026-12-15T02:00Z",
-   "due_half_hour_utc": "2026-12-15T01:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-15T01:30Z"
   }
  ],
  "backfill_count": 24,

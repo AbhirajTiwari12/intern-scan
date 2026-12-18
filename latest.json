@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-18T01:00:16Z",
- "elapsed_s": 304.3,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-18T01:10:32Z",
+ "elapsed_s": 304.9,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Micron",
+   "title": "Process Engineer Intern - VMEC",
+   "location": "Manassas, VA - Fab 6",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-micron-external-JR116718?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-18T01:10Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": true
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -21,7 +45,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 335,
+   "items": 333,
    "errors": 0
   },
   "swejoblists": {
@@ -51,12 +75,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 40048,
+   "items": 40053,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 387,
-   "items": 16864,
+   "items": 16866,
    "errors": 17
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 29,
-   "items": 1509,
-   "errors": 52
+   "ok": 13,
+   "items": 701,
+   "errors": 99
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +114,9 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 138,
-   "items": 7099,
-   "errors": 4
+   "ok": 136,
+   "items": 6869,
+   "errors": 6
   },
   "direct:workable": {
    "ok": 78,
@@ -100,9 +124,9 @@
    "errors": 6
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 480,
-   "errors": 0
+   "ok": 9,
+   "items": 424,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 61,
@@ -121,7 +145,7 @@
   },
   "direct:avature": {
    "ok": 4,
-   "items": 78,
+   "items": 77,
    "errors": 0
   },
   "direct:oracle": {
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1137,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,31 +185,31 @@
   }
  },
  "blocked_families": [],
- "errors": 354,
+ "errors": 405,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 992,
+ "skipped_out_of_time": 961,
  "family_seconds": {
-  "jibe": 4479,
-  "workday": 1782,
-  "icims": 1709,
-  "lever": 254,
-  "oracle": 137,
-  "eightfold": 65,
-  "greenhouse": 60,
-  "ashby": 59,
-  "successfactors": 40,
-  "smartrecruiters": 34,
-  "bamboohr": 19,
-  "avature": 14,
-  "rippling": 13,
-  "workable": 11,
+  "jibe": 4539,
+  "icims": 1719,
+  "workday": 1691,
+  "lever": 252,
+  "oracle": 145,
+  "successfactors": 78,
+  "ashby": 70,
+  "greenhouse": 62,
+  "smartrecruiters": 30,
+  "eightfold": 30,
+  "bamboohr": 23,
+  "avature": 17,
+  "workable": 14,
+  "rippling": 8,
   "tiktok": 7,
   "google": 4,
+  "talentbrew": 3,
   "deshaw": 2,
+  "recruitee": 2,
   "amazon": 1,
-  "talentbrew": 1,
-  "recruitee": 1,
   "ibm": 1,
   "apple": 1
  }
