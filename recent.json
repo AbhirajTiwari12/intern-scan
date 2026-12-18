@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-18T05:23:11Z",
+ "generated_utc": "2026-12-18T05:33:27Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-18T05:18:08Z",
-  "elapsed_s": 303.1,
-  "new_count": 0,
-  "errors": 393,
+  "run_utc": "2026-12-18T05:28:22Z",
+  "elapsed_s": 304.5,
+  "new_count": 1,
+  "errors": 394,
   "blocked_families": [],
-  "skipped_out_of_time": 969,
-  "direct_boards_ok": 1506,
-  "direct_boards_errors": 393,
+  "skipped_out_of_time": 966,
+  "direct_boards_ok": 1508,
+  "direct_boards_errors": 394,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -115,7 +115,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3576,
+   "postings": 3578,
    "err": ""
   },
   {
@@ -741,7 +741,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 485,
+ "count": 484,
  "items": [
   {
    "company": "Echodyne",
@@ -15423,40 +15423,40 @@
    "due_half_hour_utc": "2026-12-15T06:00Z",
    "fast": true,
    "send_slot_utc": "2026-12-15T06:00Z"
-  },
+  }
+ ],
+ "backfill_count": 25,
+ "backfill": [
   {
-   "company": "University of South Florida",
-   "title": "Cybersecurity Analyst Student Assistant Intern",
-   "location": "Tampa, FL",
-   "tier": "unrated",
-   "group": "3",
+   "company": "IBM",
+   "title": "Portfolio Development Intern 2027",
+   "location": "New York, US",
+   "tier": "C",
+   "group": "1",
    "crucial": false,
-   "group_label": "Group 3 (smaller company)",
+   "group_label": "Group 1 (B to C tier)",
    "pursuing": false,
-   "url": "https://go.vansh.nyc/216?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-15T05:19Z",
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=130098",
+   "posted_utc": "2026-09-14T12:00Z",
+   "posted_hours_ago": 2273.5,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-18T05:28Z",
    "terms": [],
    "source": [
-    "vanshb03"
+    "direct:ibm"
    ],
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
    "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-15T05:24Z",
-   "due_hour_utc": "2026-12-15T06:00Z",
-   "due_half_hour_utc": "2026-12-15T05:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-15T06:00Z"
-  }
- ],
- "backfill_count": 24,
- "backfill": [
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-18T05:33Z",
+   "due_hour_utc": "2026-12-18T06:00Z",
+   "due_half_hour_utc": "2026-12-18T06:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-18T06:00Z"
+  },
   {
    "company": "Airbus",
    "title": "#Discover I 2027-2028 Airbus Cadiz Programme Management (VSM) Internship",

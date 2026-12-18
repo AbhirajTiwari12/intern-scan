@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-18T05:18:08Z",
- "elapsed_s": 303.1,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-18T05:28:22Z",
+ "elapsed_s": 304.5,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "IBM",
+   "title": "Portfolio Development Intern 2027",
+   "location": "New York, US",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=130098",
+   "posted_utc": "2026-09-14T12:00Z",
+   "posted_hours_ago": 2273.5,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-18T05:28Z",
+   "terms": [],
+   "source": [
+    "direct:ibm"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -21,7 +45,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 333,
+   "items": 335,
    "errors": 0
   },
   "swejoblists": {
@@ -51,7 +75,7 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 40047,
+   "items": 40051,
    "errors": 19
   },
   "direct:ashby": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 13,
-   "items": 813,
-   "errors": 91
+   "ok": 14,
+   "items": 842,
+   "errors": 93
   },
   "direct:google": {
    "ok": 1,
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
-   "items": 1135,
-   "errors": 2
+   "ok": 59,
+   "items": 1136,
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 393,
+ "errors": 394,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 969,
+ "skipped_out_of_time": 966,
  "family_seconds": {
-  "jibe": 4540,
-  "icims": 1711,
-  "workday": 1684,
-  "oracle": 145,
-  "lever": 80,
-  "successfactors": 76,
-  "ashby": 58,
-  "greenhouse": 58,
-  "smartrecruiters": 28,
-  "eightfold": 24,
-  "bamboohr": 23,
-  "avature": 17,
-  "workable": 13,
-  "rippling": 8,
-  "tiktok": 8,
+  "jibe": 4536,
+  "workday": 1698,
+  "icims": 1651,
+  "oracle": 144,
+  "lever": 123,
+  "greenhouse": 51,
+  "successfactors": 48,
+  "ashby": 43,
+  "eightfold": 34,
+  "smartrecruiters": 23,
+  "bamboohr": 15,
+  "avature": 13,
+  "rippling": 13,
+  "workable": 8,
+  "tiktok": 4,
   "google": 3,
-  "deshaw": 2,
+  "deshaw": 1,
   "recruitee": 1,
-  "ibm": 1,
-  "amazon": 1,
   "talentbrew": 1,
-  "apple": 0
+  "amazon": 1,
+  "ibm": 1,
+  "apple": 1
  }
 }
