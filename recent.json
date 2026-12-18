@@ -1,22 +1,21 @@
 {
- "generated_utc": "2026-12-18T20:06:11Z",
+ "generated_utc": "2026-12-18T20:16:28Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-18T20:01:07Z",
-  "elapsed_s": 304.1,
-  "new_count": 2,
-  "errors": 400,
+  "run_utc": "2026-12-18T20:11:23Z",
+  "elapsed_s": 304.7,
+  "new_count": 5,
+  "errors": 398,
   "blocked_families": [],
-  "skipped_out_of_time": 962,
-  "direct_boards_ok": 1506,
-  "direct_boards_errors": 400,
+  "skipped_out_of_time": 965,
+  "direct_boards_ok": 1505,
+  "direct_boards_errors": 398,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -31,7 +30,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 722,
+   "postings": 723,
    "err": ""
   },
   {
@@ -115,7 +114,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3573,
+   "postings": 3574,
    "err": ""
   },
   {
@@ -206,7 +205,7 @@
    "company": "Google",
    "ats": "google",
    "ok": true,
-   "postings": 61,
+   "postings": 60,
    "err": ""
   },
   {
@@ -297,7 +296,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 184,
+   "postings": 188,
    "err": ""
   },
   {
@@ -332,7 +331,7 @@
    "company": "Astranis",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 142,
+   "postings": 143,
    "err": ""
   },
   {
@@ -345,9 +344,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 73,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -584,7 +583,7 @@
    "company": "Saronic",
    "ats": "ashby",
    "ok": true,
-   "postings": 323,
+   "postings": 324,
    "err": ""
   },
   {
@@ -675,7 +674,7 @@
    "company": "Zoox",
    "ats": "lever",
    "ok": true,
-   "postings": 272,
+   "postings": 273,
    "err": ""
   },
   {
@@ -743,6 +742,162 @@
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
  "count": 494,
  "items": [
+  {
+   "company": "Peak Energy",
+   "title": "Cell Test Engineer Intern (Spring 2027 - Jan/Feb 2027 start)",
+   "location": "Broomfield, Colorado",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/peakenergy/jobs/5331353007?utm_source=zapply",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-18T20:11Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-18T20:16Z",
+   "due_hour_utc": "2026-12-18T21:00Z",
+   "due_half_hour_utc": "2026-12-18T20:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-18T21:00Z"
+  },
+  {
+   "company": "MillerKnoll",
+   "title": "Product Data Intern",
+   "location": "Holland, MI",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://millerknoll.wd1.myworkdayjobs.com/MillerKnoll/job/MI---Holland/Product-Data-Quality-Intern_JR110189-1",
+   "posted_utc": "2026-12-18T00:00Z",
+   "posted_hours_ago": 20.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-18T20:11Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-18T20:16Z",
+   "due_hour_utc": "2026-12-18T21:00Z",
+   "due_half_hour_utc": "2026-12-18T20:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-18T21:00Z"
+  },
+  {
+   "company": "MillerKnoll",
+   "title": "AI Solutions Engineering Intern",
+   "location": "Holland, MI",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://millerknoll.wd1.myworkdayjobs.com/MillerKnoll/job/MI---Holland/AI-Solutions-Engineering-Intern_JR110132-2",
+   "posted_utc": "2026-12-18T00:00Z",
+   "posted_hours_ago": 20.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-18T20:11Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-18T20:16Z",
+   "due_hour_utc": "2026-12-18T21:00Z",
+   "due_half_hour_utc": "2026-12-18T20:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-18T21:00Z"
+  },
+  {
+   "company": "Group 1001",
+   "title": "Quantitative Analysis Intern",
+   "location": "Stamford, CT",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://group1001wd.wd5.myworkdayjobs.com/careers/job/Stamford-Connecticut/Quantitative-Analysis-Intern_R26_0627-1",
+   "posted_utc": "2026-12-18T00:00Z",
+   "posted_hours_ago": 20.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-18T20:11Z",
+   "terms": [
+    "Spring 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-18T20:16Z",
+   "due_hour_utc": "2026-12-18T21:00Z",
+   "due_half_hour_utc": "2026-12-18T20:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-18T21:00Z"
+  },
+  {
+   "company": "Eulerity",
+   "title": "Forward Deployed Engineer Intern",
+   "location": "New York, New York",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/eulerity/jobs/4737533006",
+   "posted_utc": "2026-12-18T20:01Z",
+   "posted_hours_ago": 0.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-18T20:11Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-18T20:16Z",
+   "due_hour_utc": "2026-12-18T21:00Z",
+   "due_half_hour_utc": "2026-12-18T20:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-18T21:00Z"
+  },
   {
    "company": "AMETEK",
    "title": "Woodstock Manufacturing Engineering Intern NY 12498",
@@ -15574,164 +15729,6 @@
    "critical": false,
    "section": "1",
    "published_utc": "2026-12-15T20:23Z",
-   "due_hour_utc": "2026-12-15T21:00Z",
-   "due_half_hour_utc": "2026-12-15T20:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-15T21:00Z"
-  },
-  {
-   "company": "Air Space Intelligence",
-   "title": "Software Engineer Intern",
-   "location": "Boston, MA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jobs.ashbyhq.com/airspace-intelligence.com/210a7893-d9e1-4f75-9efb-cbe7879ed018/application?embed=true",
-   "posted_utc": "2026-12-15T00:00Z",
-   "posted_hours_ago": 20.1,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-15T20:08Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-15T20:13Z",
-   "due_hour_utc": "2026-12-15T21:00Z",
-   "due_half_hour_utc": "2026-12-15T20:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-15T21:00Z"
-  },
-  {
-   "company": "Businessolver",
-   "title": "Software Engineer Intern",
-   "location": "Remote in USA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://www.businessolver.com/careers/openings/?gh_jid=8487756",
-   "posted_utc": "2026-12-15T16:36Z",
-   "posted_hours_ago": 3.5,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-15T20:08Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-15T20:13Z",
-   "due_hour_utc": "2026-12-15T21:00Z",
-   "due_half_hour_utc": "2026-12-15T20:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-15T21:00Z"
-  },
-  {
-   "company": "Corcept Therapeutics",
-   "title": "Data Science & Engineering Intern - Market Planning & Operations",
-   "location": "Redwood City, CA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://www.corcept.com/careers/current-opportunities/?gh_jid=6290310004",
-   "posted_utc": "2026-12-15T17:22Z",
-   "posted_hours_ago": 2.8,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-15T20:08Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-15T20:13Z",
-   "due_hour_utc": "2026-12-15T21:00Z",
-   "due_half_hour_utc": "2026-12-15T20:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-15T21:00Z"
-  },
-  {
-   "company": "Metropolitan Transportation Authority",
-   "title": "Open Data Engineer Intern",
-   "location": "NYC",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jobs.jobvite.com/metropolitantransportationauthority/job/otDdBfwE?nl=1&nl=1&fr=false",
-   "posted_utc": "2026-12-15T19:47Z",
-   "posted_hours_ago": 0.3,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-15T20:08Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-15T20:13Z",
-   "due_hour_utc": "2026-12-15T21:00Z",
-   "due_half_hour_utc": "2026-12-15T20:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-15T21:00Z"
-  },
-  {
-   "company": "Manulife",
-   "title": "Summer Intern 2027 - Fixed Income Intern",
-   "location": "Boston, Massachusetts",
-   "tier": "G4",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-manulife-mfcjh-jobs-JR26120326?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-15T20:08Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-15T20:13Z",
    "due_hour_utc": "2026-12-15T21:00Z",
    "due_half_hour_utc": "2026-12-15T20:30Z",
    "fast": false,
