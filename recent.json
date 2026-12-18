@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-18T23:21:54Z",
+ "generated_utc": "2026-12-18T23:32:20Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-18T23:16:49Z",
-  "elapsed_s": 304.0,
+  "run_utc": "2026-12-18T23:27:17Z",
+  "elapsed_s": 303.3,
   "new_count": 0,
-  "errors": 399,
+  "errors": 452,
   "blocked_families": [],
-  "skipped_out_of_time": 963,
-  "direct_boards_ok": 1506,
-  "direct_boards_errors": 399,
+  "skipped_out_of_time": 979,
+  "direct_boards_ok": 1437,
+  "direct_boards_errors": 452,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -21,6 +21,7 @@
    "GM",
    "Google DeepMind",
    "Groq",
+   "Hugging Face",
    "NVIDIA",
    "SIG",
    "xAI"
@@ -80,7 +81,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 749,
+   "postings": 748,
    "err": ""
   },
   {
@@ -326,7 +327,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -353,7 +354,7 @@
    "company": "Brex",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 280,
+   "postings": 281,
    "err": ""
   },
   {
@@ -402,7 +403,7 @@
    "company": "Figure",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 26,
+   "postings": 25,
    "err": ""
   },
   {
@@ -450,9 +451,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": true,
+   "ok": false,
    "postings": 0,
-   "err": ""
+   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Intrinsic",
@@ -640,7 +641,7 @@
    "company": "Varda",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 115,
+   "postings": 117,
    "err": ""
   },
   {
@@ -696,7 +697,7 @@
    "company": "Qualcomm",
    "ats": "eightfold",
    "ok": true,
-   "postings": 65,
+   "postings": 66,
    "err": ""
   },
   {
@@ -741,7 +742,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 485,
+ "count": 484,
  "items": [
   {
    "company": "Evolve Technology",
@@ -15445,36 +15446,6 @@
    "published_utc": "2026-12-15T23:37Z",
    "due_hour_utc": "2026-12-16T00:00Z",
    "due_half_hour_utc": "2026-12-16T00:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-16T00:00Z"
-  },
-  {
-   "company": "CrowdStrike",
-   "title": "Threat Intelligence Launch Intern (Summer 2027)",
-   "location": "USA - Arlington, VA",
-   "tier": "B-",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Arlington-VA/Threat-Intelligence-Launch-Intern--Summer-2027-_R30616",
-   "posted_utc": "2026-12-15T17:22Z",
-   "posted_hours_ago": 6.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-15T23:22Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": true,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-15T23:27Z",
-   "due_hour_utc": "2026-12-16T00:00Z",
-   "due_half_hour_utc": "2026-12-15T23:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-16T00:00Z"
   }
