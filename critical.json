@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-18T18:53:23Z",
+ "generated_utc": "2026-12-18T19:03:52Z",
  "window_hours": 72,
  "rule": "Alert every row whose published_utc is after the last alert you sent (or, with no memory, in the 60 minutes before this run). published_utc is set once per posting, so a row never changes or comes back.",
- "count": 117,
+ "count": 116,
  "items": [
   {
    "company": "ASML",
@@ -3515,36 +3515,6 @@
    "critical": true,
    "section": "critical",
    "published_utc": "2026-12-15T19:12Z",
-   "due_hour_utc": "2026-12-15T20:00Z",
-   "due_half_hour_utc": "2026-12-15T19:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-15T19:30Z"
-  },
-  {
-   "company": "Boeing",
-   "title": "Boeing ALVA Summer 2027 Engineering Internship Program (Paid)",
-   "location": "5 Locations",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://boeing.wd1.myworkdayjobs.com/INTERN/job/USA---Everett-WA/Boeing-ALVA-Summer-2027-Engineering-Internship-Program--Paid-_JR2026531081",
-   "posted_utc": "2026-12-15T12:56Z",
-   "posted_hours_ago": 6.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-15T18:56Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-15T19:01Z",
    "due_hour_utc": "2026-12-15T20:00Z",
    "due_half_hour_utc": "2026-12-15T19:30Z",
    "fast": true,
