@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-18T17:20:41Z",
+ "generated_utc": "2026-12-18T17:30:54Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-18T17:15:37Z",
-  "elapsed_s": 304.5,
-  "new_count": 2,
-  "errors": 388,
+  "run_utc": "2026-12-18T17:25:50Z",
+  "elapsed_s": 303.3,
+  "new_count": 1,
+  "errors": 397,
   "blocked_families": [],
-  "skipped_out_of_time": 973,
-  "direct_boards_ok": 1507,
-  "direct_boards_errors": 388,
+  "skipped_out_of_time": 960,
+  "direct_boards_ok": 1511,
+  "direct_boards_errors": 397,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -59,7 +59,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 901,
+   "postings": 902,
    "err": ""
   },
   {
@@ -115,14 +115,14 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3579,
+   "postings": 3578,
    "err": ""
   },
   {
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 741,
+   "postings": 742,
    "err": ""
   },
   {
@@ -297,7 +297,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 181,
+   "postings": 180,
    "err": ""
   },
   {
@@ -381,7 +381,7 @@
    "company": "Decagon",
    "ats": "ashby",
    "ok": true,
-   "postings": 89,
+   "postings": 88,
    "err": ""
   },
   {
@@ -743,6 +743,36 @@
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
  "count": 480,
  "items": [
+  {
+   "company": "Pacific Fusion",
+   "title": "Summer 2027 Pulsed Power Engineering Internship",
+   "location": "Los Lunas, NM",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/pacificfusion/jobs/4556920009",
+   "posted_utc": "2026-12-18T17:26Z",
+   "posted_hours_ago": -0.0,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-18T17:25Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "us_person",
+   "eligibility_note": "is provided only to individuals who are classified as 'U.S. Persons.'This status includes U.S. citizens, U.S. nationals, lawful permanent residents (green card holders), and asylees and refuge",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-18T17:30Z",
+   "due_hour_utc": "2026-12-18T18:00Z",
+   "due_half_hour_utc": "2026-12-18T17:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-18T18:00Z"
+  },
   {
    "company": "Micron",
    "title": "Intern - Product Applications Engineer",
@@ -15291,36 +15321,6 @@
    "due_half_hour_utc": "2026-12-15T18:00Z",
    "fast": false,
    "send_slot_utc": "2026-12-15T18:00Z"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "Contracts Mgmt Asc - Intern",
-   "location": "Fort Worth, TX, US",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478382779",
-   "posted_utc": "2026-12-15T16:52Z",
-   "posted_hours_ago": 0.5,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-15T17:24Z",
-   "terms": [],
-   "source": [
-    "direct:eightfold"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": true,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-15T17:29Z",
-   "due_hour_utc": "2026-12-15T18:00Z",
-   "due_half_hour_utc": "2026-12-15T17:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-15T17:30Z"
   }
  ],
  "backfill_count": 23,
