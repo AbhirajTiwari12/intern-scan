@@ -1,21 +1,22 @@
 {
- "generated_utc": "2026-12-18T21:18:32Z",
+ "generated_utc": "2026-12-18T21:28:59Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-18T21:13:28Z",
-  "elapsed_s": 303.8,
+  "run_utc": "2026-12-18T21:23:55Z",
+  "elapsed_s": 303.3,
   "new_count": 1,
-  "errors": 380,
+  "errors": 393,
   "blocked_families": [],
-  "skipped_out_of_time": 972,
-  "direct_boards_ok": 1516,
-  "direct_boards_errors": 380,
+  "skipped_out_of_time": 969,
+  "direct_boards_ok": 1506,
+  "direct_boards_errors": 393,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -30,7 +31,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 726,
+   "postings": 727,
    "err": ""
   },
   {
@@ -142,7 +143,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2634,
+   "postings": 2632,
    "err": ""
   },
   {
@@ -344,9 +345,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 73,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -569,7 +570,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 759,
+   "postings": 755,
    "err": ""
   },
   {
@@ -740,8 +741,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 497,
+ "count": 496,
  "items": [
+  {
+   "company": "Paccar",
+   "title": "Summer 2027 - Advanced Manufacturing Engineer Intern 2",
+   "location": "",
+   "tier": "G4",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://jobs.paccar.com/job/Kirkland-Summer-2027-Advanced-Manufacturing-Engineer-Intern-2-WA-98033/1467979933/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-18T21:23Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-18T21:28Z",
+   "due_hour_utc": "2026-12-18T22:00Z",
+   "due_half_hour_utc": "2026-12-18T21:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-18T22:00Z"
+  },
   {
    "company": "Synopsys",
    "title": "Summer 2027 Technical Sales Internship",
@@ -15771,66 +15802,6 @@
    "published_utc": "2026-12-15T21:45Z",
    "due_hour_utc": "2026-12-15T22:00Z",
    "due_half_hour_utc": "2026-12-15T22:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-15T22:00Z"
-  },
-  {
-   "company": "Micron",
-   "title": "Intern - TSE, DRAM",
-   "location": "Boise, ID - Main Site",
-   "tier": "C+",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-micron-external-JR120137?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-15T21:19Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-15T21:24Z",
-   "due_hour_utc": "2026-12-15T22:00Z",
-   "due_half_hour_utc": "2026-12-15T21:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-15T21:30Z"
-  },
-  {
-   "company": "Nokia",
-   "title": "TRX Engineer Co-op",
-   "location": "United States",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42616",
-   "posted_utc": "2026-12-15T12:00Z",
-   "posted_hours_ago": 9.3,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-15T21:19Z",
-   "terms": [],
-   "source": [
-    "direct:oracle"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-15T21:24Z",
-   "due_hour_utc": "2026-12-15T22:00Z",
-   "due_half_hour_utc": "2026-12-15T21:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-15T22:00Z"
   }
