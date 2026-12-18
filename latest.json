@@ -1,12 +1,86 @@
 {
- "run_utc": "2026-12-18T03:24:26Z",
- "elapsed_s": 304.4,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-18T03:34:56Z",
+ "elapsed_s": 303.3,
+ "new_count": 3,
+ "new": [
+  {
+   "company": "Motorola Solutions",
+   "title": "Intern - Applications Engineer I - Software (Spring 2027)",
+   "location": "Los Angeles, CA",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-motorolasolutions-careers-R71752?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-18T03:34Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Lux Aeterna",
+   "title": "Software Engineer Intern - Ground & Operations",
+   "location": "Denver, CO",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://luxaeterna.applytojob.com/apply/ooNs6gfpcW/Summer-Internship-Software-Engineering-Intern-Ground-Operations",
+   "posted_utc": "2026-12-18T03:07Z",
+   "posted_hours_ago": 0.5,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-18T03:34Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Lux Aeterna",
+   "title": "Electrical Engineer Intern",
+   "location": "Denver, CO",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://luxaeterna.applytojob.com/apply/jKU5tMYH31/Summer-Internship-Electrical-Engineer",
+   "posted_utc": "2026-12-18T03:07Z",
+   "posted_hours_ago": 0.5,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-18T03:34Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18297,
+   "items": 18299,
    "errors": 0
   },
   "zapply": {
@@ -16,12 +90,12 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 328,
+   "items": 330,
    "errors": 0
   },
   "applyguy": {
    "ok": 1,
-   "items": 338,
+   "items": 335,
    "errors": 0
   },
   "swejoblists": {
@@ -51,7 +125,7 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 40042,
+   "items": 40043,
    "errors": 19
   },
   "direct:ashby": {
@@ -70,13 +144,13 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 21,
-   "items": 1165,
-   "errors": 86
+   "ok": 11,
+   "items": 622,
+   "errors": 94
   },
   "direct:google": {
    "ok": 1,
-   "items": 63,
+   "items": 62,
    "errors": 0
   },
   "direct:icims": {
@@ -90,9 +164,9 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 138,
-   "items": 7129,
-   "errors": 4
+   "ok": 139,
+   "items": 7143,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 78,
@@ -135,14 +209,14 @@
    "errors": 0
   },
   "direct:talentbrew": {
-   "ok": 1,
-   "items": 45,
-   "errors": 0
+   "ok": 0,
+   "items": 0,
+   "errors": 1
   },
   "direct:successfactors": {
-   "ok": 58,
-   "items": 1137,
-   "errors": 2
+   "ok": 47,
+   "items": 912,
+   "errors": 13
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +235,32 @@
   }
  },
  "blocked_families": [],
- "errors": 389,
+ "errors": 408,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 966,
+ "skipped_out_of_time": 968,
  "family_seconds": {
-  "jibe": 4536,
-  "workday": 1799,
-  "icims": 1706,
-  "lever": 158,
-  "oracle": 126,
-  "successfactors": 46,
-  "greenhouse": 43,
-  "ashby": 40,
-  "eightfold": 39,
-  "smartrecruiters": 25,
-  "bamboohr": 16,
-  "avature": 14,
-  "rippling": 12,
-  "workable": 8,
+  "jibe": 4532,
+  "workday": 1709,
+  "icims": 1701,
+  "successfactors": 276,
+  "oracle": 130,
+  "lever": 125,
+  "ashby": 52,
+  "greenhouse": 44,
+  "eightfold": 40,
+  "smartrecruiters": 27,
+  "bamboohr": 20,
+  "avature": 16,
+  "workable": 13,
+  "rippling": 8,
   "tiktok": 5,
-  "google": 3,
-  "talentbrew": 2,
+  "google": 2,
   "deshaw": 2,
+  "recruitee": 1,
+  "talentbrew": 1,
   "apple": 1,
   "amazon": 1,
-  "recruitee": 1,
   "ibm": 1
  }
 }
