@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-18T01:57:00Z",
+ "generated_utc": "2026-12-18T02:07:17Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-18T01:51:56Z",
-  "elapsed_s": 303.3,
-  "new_count": 0,
-  "errors": 404,
+  "run_utc": "2026-12-18T02:02:13Z",
+  "elapsed_s": 304.3,
+  "new_count": 2,
+  "errors": 407,
   "blocked_families": [],
-  "skipped_out_of_time": 957,
-  "direct_boards_ok": 1507,
-  "direct_boards_errors": 404,
+  "skipped_out_of_time": 961,
+  "direct_boards_ok": 1500,
+  "direct_boards_errors": 407,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -59,7 +59,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 889,
+   "postings": 890,
    "err": ""
   },
   {
@@ -143,7 +143,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2642,
+   "postings": 2639,
    "err": ""
   },
   {
@@ -326,7 +326,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -741,8 +741,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 502,
+ "count": 504,
  "items": [
+  {
+   "company": "ASML",
+   "title": "Internship - Production Engineer",
+   "location": "Wilton, CT, USA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": true,
+   "url": "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00360696?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-18T02:02Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-18T02:07Z",
+   "due_hour_utc": "2026-12-18T03:00Z",
+   "due_half_hour_utc": "2026-12-18T02:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-18T02:30Z"
+  },
+  {
+   "company": "Santander",
+   "title": "2027 Technology Risk Management Summer Intern",
+   "location": "Dallas",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-santander-santandercareers-Req1642709?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-18T02:02Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-18T02:07Z",
+   "due_hour_utc": "2026-12-18T03:00Z",
+   "due_half_hour_utc": "2026-12-18T02:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-18T03:00Z"
+  },
   {
    "company": "Pika",
    "title": "Growth Analytics Intern, Applied AI",

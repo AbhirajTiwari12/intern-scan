@@ -1,8 +1,55 @@
 {
- "run_utc": "2026-12-18T01:51:56Z",
- "elapsed_s": 303.3,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-18T02:02:13Z",
+ "elapsed_s": 304.3,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "ASML",
+   "title": "Internship - Production Engineer",
+   "location": "Wilton, CT, USA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": true,
+   "url": "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00360696?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-18T02:02Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Santander",
+   "title": "2027 Technology Risk Management Summer Intern",
+   "location": "Dallas",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://zapply.jobs/l/d/workday-santander-santandercareers-Req1642709?s=gh-internships-2027",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-18T02:02Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,12 +98,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 40054,
+   "items": 40051,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 387,
-   "items": 16868,
+   "items": 16869,
    "errors": 17
   },
   "direct:apple": {
@@ -70,8 +117,8 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 16,
-   "items": 873,
+   "ok": 12,
+   "items": 680,
    "errors": 100
   },
   "direct:google": {
@@ -90,9 +137,9 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 138,
-   "items": 6953,
-   "errors": 4
+   "ok": 139,
+   "items": 7142,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 78,
@@ -125,9 +172,9 @@
    "errors": 0
   },
   "direct:oracle": {
-   "ok": 102,
-   "items": 4286,
-   "errors": 1
+   "ok": 97,
+   "items": 4039,
+   "errors": 6
   },
   "direct:tiktok": {
    "ok": 1,
@@ -140,9 +187,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1137,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +208,32 @@
   }
  },
  "blocked_families": [],
- "errors": 404,
+ "errors": 407,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 957,
+ "skipped_out_of_time": 961,
  "family_seconds": {
-  "jibe": 4533,
-  "icims": 1705,
-  "workday": 1690,
-  "oracle": 135,
-  "lever": 110,
-  "successfactors": 72,
-  "ashby": 55,
-  "greenhouse": 47,
-  "eightfold": 35,
-  "smartrecruiters": 26,
-  "bamboohr": 22,
-  "avature": 16,
+  "jibe": 4537,
+  "workday": 1710,
+  "icims": 1701,
+  "oracle": 378,
+  "lever": 247,
+  "successfactors": 60,
+  "greenhouse": 54,
+  "ashby": 40,
+  "smartrecruiters": 31,
+  "eightfold": 28,
+  "bamboohr": 21,
+  "avature": 17,
   "workable": 13,
-  "rippling": 8,
+  "rippling": 9,
   "tiktok": 6,
   "google": 3,
-  "amazon": 2,
+  "ibm": 2,
   "deshaw": 2,
-  "talentbrew": 2,
+  "amazon": 1,
   "recruitee": 1,
-  "ibm": 1,
+  "talentbrew": 1,
   "apple": 1
  }
 }
