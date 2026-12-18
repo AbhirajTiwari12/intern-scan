@@ -1,12 +1,113 @@
 {
- "run_utc": "2026-12-18T03:03:55Z",
- "elapsed_s": 304.0,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-18T03:14:11Z",
+ "elapsed_s": 304.1,
+ "new_count": 4,
+ "new": [
+  {
+   "company": "Tesla",
+   "title": "Software Engineer Intern - Module Infrastructure, Terafab",
+   "location": "Austin, TX",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": true,
+   "url": "https://www.tesla.com/careers/search/job/293401",
+   "posted_utc": "2026-12-18T02:38Z",
+   "posted_hours_ago": 0.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-18T03:14Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Tesla",
+   "title": "Software Engineer Intern - Cell Data Engineering",
+   "location": "Palo Alto, CA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": true,
+   "url": "https://www.tesla.com/careers/search/job/293227",
+   "posted_utc": "2026-12-18T02:38Z",
+   "posted_hours_ago": 0.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-18T03:14Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Tesla",
+   "title": "Mobile Applications Intern - Automated Diagnostics",
+   "location": "Palo Alto, CA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": true,
+   "url": "https://www.tesla.com/careers/search/job/292512",
+   "posted_utc": "2026-12-18T02:40Z",
+   "posted_hours_ago": 0.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-18T03:14Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Corsair",
+   "title": "Data Scientist Intern",
+   "location": "Milpitas, CA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9061",
+   "posted_utc": "2026-12-18T02:42Z",
+   "posted_hours_ago": 0.5,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-18T03:14Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18290,
+   "items": 18297,
    "errors": 0
   },
   "zapply": {
@@ -16,12 +117,12 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 330,
+   "items": 328,
    "errors": 0
   },
   "applyguy": {
    "ok": 1,
-   "items": 337,
+   "items": 335,
    "errors": 0
   },
   "swejoblists": {
@@ -51,7 +152,7 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 40044,
+   "items": 40045,
    "errors": 19
   },
   "direct:ashby": {
@@ -70,9 +171,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 16,
-   "items": 818,
-   "errors": 92
+   "ok": 18,
+   "items": 1076,
+   "errors": 98
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +191,9 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7143,
-   "errors": 3
+   "ok": 137,
+   "items": 6853,
+   "errors": 5
   },
   "direct:workable": {
    "ok": 78,
@@ -161,32 +262,32 @@
   }
  },
  "blocked_families": [],
- "errors": 393,
+ "errors": 401,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 965,
+ "skipped_out_of_time": 957,
  "family_seconds": {
-  "jibe": 4538,
-  "icims": 1717,
-  "workday": 1665,
-  "oracle": 139,
-  "greenhouse": 88,
-  "lever": 81,
-  "successfactors": 62,
-  "ashby": 43,
-  "smartrecruiters": 28,
-  "bamboohr": 24,
-  "avature": 21,
-  "eightfold": 19,
-  "workable": 14,
-  "rippling": 8,
-  "tiktok": 5,
+  "jibe": 4536,
+  "workday": 1698,
+  "icims": 1663,
+  "lever": 247,
+  "oracle": 137,
+  "successfactors": 60,
+  "greenhouse": 47,
+  "ashby": 40,
+  "eightfold": 34,
+  "smartrecruiters": 29,
+  "bamboohr": 22,
+  "avature": 17,
+  "workable": 12,
+  "rippling": 10,
+  "tiktok": 6,
   "google": 3,
-  "amazon": 3,
   "deshaw": 2,
-  "recruitee": 1,
-  "talentbrew": 1,
+  "recruitee": 2,
+  "amazon": 2,
   "ibm": 1,
+  "talentbrew": 1,
   "apple": 1
  }
 }
