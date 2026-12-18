@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-18T21:49:27Z",
+ "generated_utc": "2026-12-18T21:59:45Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-18T21:44:24Z",
-  "elapsed_s": 303.0,
-  "new_count": 1,
-  "errors": 388,
+  "run_utc": "2026-12-18T21:54:41Z",
+  "elapsed_s": 304.0,
+  "new_count": 0,
+  "errors": 393,
   "blocked_families": [],
-  "skipped_out_of_time": 974,
-  "direct_boards_ok": 1506,
-  "direct_boards_errors": 388,
+  "skipped_out_of_time": 970,
+  "direct_boards_ok": 1505,
+  "direct_boards_errors": 393,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -115,7 +115,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3582,
+   "postings": 3583,
    "err": ""
   },
   {
@@ -143,7 +143,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2633,
+   "postings": 2634,
    "err": ""
   },
   {
@@ -297,7 +297,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 189,
+   "postings": 191,
    "err": ""
   },
   {
@@ -367,7 +367,7 @@
    "company": "Cohere",
    "ats": "ashby",
    "ok": true,
-   "postings": 133,
+   "postings": 134,
    "err": ""
   },
   {
@@ -402,7 +402,7 @@
    "company": "Figure",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 27,
+   "postings": 28,
    "err": ""
   },
   {
@@ -437,7 +437,7 @@
    "company": "Hebbia",
    "ats": "ashby",
    "ok": true,
-   "postings": 26,
+   "postings": 25,
    "err": ""
   },
   {
@@ -514,7 +514,7 @@
    "company": "Nuro",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 91,
+   "postings": 92,
    "err": ""
   },
   {
@@ -577,7 +577,7 @@
    "company": "Roblox",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 257,
+   "postings": 258,
    "err": ""
   },
   {
@@ -741,7 +741,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 497,
+ "count": 496,
  "items": [
   {
    "company": "tarte cosmetics",
@@ -15801,37 +15801,6 @@
    "due_half_hour_utc": "2026-12-15T22:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-15T23:00Z"
-  },
-  {
-   "company": "Adobe",
-   "title": "2027 Intern - Research Scientist/Engineer",
-   "location": "Seattle",
-   "tier": "B-",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-adobe-external-experienced-R173210?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-15T21:50Z",
-   "terms": [],
-   "source": [
-    "zapply",
-    "zapply-ml"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-15T21:55Z",
-   "due_hour_utc": "2026-12-15T22:00Z",
-   "due_half_hour_utc": "2026-12-15T22:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-15T22:00Z"
   }
  ],
  "backfill_count": 25,
