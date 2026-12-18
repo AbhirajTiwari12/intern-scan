@@ -1,80 +1,8 @@
 {
- "run_utc": "2026-12-18T16:44:53Z",
- "elapsed_s": 303.4,
- "new_count": 3,
- "new": [
-  {
-   "company": "Lucid",
-   "title": "AME Intern - Powertrain",
-   "location": "Phoenix, AZ",
-   "tier": "B-",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://lucidmotors.com/careers/search/5290822007?gh_jid=5290822007",
-   "posted_utc": "2026-12-18T16:43Z",
-   "posted_hours_ago": 0.0,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-18T16:44Z",
-   "terms": [],
-   "source": [
-    "direct:greenhouse"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "Crane Co.",
-   "title": "Mechanical Engineer Intern",
-   "location": "Saddle Brook, New Jersey",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Saddle-Brook-New-Jersey/Mechanical-Engineer-Intern_JR102780-1?utm_source=zapply",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-18T16:44Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "Medical Associates Clinic & Health Plans",
-   "title": "IT AI Development Intern",
-   "location": "Dubuque, IA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jobs.jobvite.com/mahealthcare/job/oxadBfwf?nl=1&nl=1&fr=false",
-   "posted_utc": "2026-12-18T16:04Z",
-   "posted_hours_ago": 0.7,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-18T16:44Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-18T16:55:06Z",
+ "elapsed_s": 304.1,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -88,7 +16,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 330,
+   "items": 329,
    "errors": 0
   },
   "applyguy": {
@@ -108,7 +36,7 @@
   },
   "vanshb03": {
    "ok": 1,
-   "items": 2447,
+   "items": 2448,
    "errors": 0
   },
   "speedyapply": {
@@ -123,12 +51,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 40053,
+   "items": 40058,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 387,
-   "items": 16866,
+   "items": 16863,
    "errors": 17
   },
   "direct:apple": {
@@ -142,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 18,
-   "items": 961,
-   "errors": 83
+   "ok": 15,
+   "items": 773,
+   "errors": 76
   },
   "direct:google": {
    "ok": 1,
@@ -162,14 +90,14 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 137,
-   "items": 7058,
-   "errors": 5
+   "ok": 138,
+   "items": 7134,
+   "errors": 4
   },
   "direct:workable": {
-   "ok": 0,
-   "items": 0,
-   "errors": 84
+   "ok": 78,
+   "items": 273,
+   "errors": 6
   },
   "direct:eightfold": {
    "ok": 10,
@@ -212,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 47,
-   "items": 914,
-   "errors": 13
+   "ok": 58,
+   "items": 1139,
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -233,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 476,
+ "errors": 379,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 972,
+ "skipped_out_of_time": 982,
  "family_seconds": {
-  "workable": 5051,
-  "jibe": 4473,
-  "icims": 1699,
-  "workday": 1677,
-  "successfactors": 278,
-  "lever": 197,
+  "jibe": 4414,
+  "icims": 1712,
+  "workday": 1667,
+  "lever": 298,
   "oracle": 135,
-  "ashby": 55,
-  "greenhouse": 48,
-  "eightfold": 37,
-  "smartrecruiters": 29,
-  "bamboohr": 28,
-  "avature": 19,
-  "rippling": 8,
-  "tiktok": 4,
+  "successfactors": 46,
+  "greenhouse": 45,
+  "ashby": 43,
+  "eightfold": 30,
+  "smartrecruiters": 24,
+  "avature": 17,
+  "bamboohr": 15,
+  "rippling": 13,
+  "workable": 8,
+  "tiktok": 3,
   "google": 3,
   "deshaw": 2,
-  "talentbrew": 1,
+  "talentbrew": 2,
   "recruitee": 1,
   "amazon": 1,
-  "ibm": 1,
-  "apple": 0
+  "apple": 1,
+  "ibm": 1
  }
 }
