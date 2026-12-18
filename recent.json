@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-18T19:24:25Z",
+ "generated_utc": "2026-12-18T19:35:26Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-18T19:19:22Z",
-  "elapsed_s": 303.1,
-  "new_count": 8,
-  "errors": 397,
+  "run_utc": "2026-12-18T19:30:22Z",
+  "elapsed_s": 303.6,
+  "new_count": 6,
+  "errors": 390,
   "blocked_families": [],
-  "skipped_out_of_time": 961,
-  "direct_boards_ok": 1510,
-  "direct_boards_errors": 397,
+  "skipped_out_of_time": 970,
+  "direct_boards_ok": 1508,
+  "direct_boards_errors": 390,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -59,7 +59,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 903,
+   "postings": 904,
    "err": ""
   },
   {
@@ -143,7 +143,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2632,
+   "postings": 2633,
    "err": ""
   },
   {
@@ -227,7 +227,7 @@
    "company": "Neuralink",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 79,
+   "postings": 78,
    "err": ""
   },
   {
@@ -326,13 +326,13 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 145,
+   "postings": 144,
    "err": ""
   },
   {
@@ -416,7 +416,7 @@
    "company": "Glean",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 114,
+   "postings": 113,
    "err": ""
   },
   {
@@ -486,7 +486,7 @@
    "company": "Mistral",
    "ats": "ashby",
    "ok": true,
-   "postings": 293,
+   "postings": 294,
    "err": ""
   },
   {
@@ -577,7 +577,7 @@
    "company": "Roblox",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 253,
+   "postings": 255,
    "err": ""
   },
   {
@@ -619,14 +619,14 @@
    "company": "Thinking Machines",
    "ats": "ashby",
    "ok": true,
-   "postings": 55,
+   "postings": 54,
    "err": ""
   },
   {
    "company": "Together AI",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 82,
+   "postings": 81,
    "err": ""
   },
   {
@@ -696,7 +696,7 @@
    "company": "Qualcomm",
    "ats": "eightfold",
    "ok": true,
-   "postings": 66,
+   "postings": 65,
    "err": ""
   },
   {
@@ -741,8 +741,188 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 495,
+ "count": 500,
  "items": [
+  {
+   "company": "Synopsys",
+   "title": "Summer 2027: R&D Intern - AI-Driven FPGA",
+   "location": "",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://synopsys.avature.net/careers/JobDetail/Summer-2027-R-D-Intern-AI-Driven-FPGA-20005/20005",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-18T19:30Z",
+   "terms": [],
+   "source": [
+    "direct:avature"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-18T19:35Z",
+   "due_hour_utc": "2026-12-18T20:00Z",
+   "due_half_hour_utc": "2026-12-18T20:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-18T20:00Z"
+  },
+  {
+   "company": "Synopsys",
+   "title": "R&D Software Engineering Intern",
+   "location": "",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://synopsys.avature.net/careers/JobDetail/R-D-Software-Engineering-Intern-20156/20156",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-18T19:30Z",
+   "terms": [],
+   "source": [
+    "direct:avature"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-18T19:35Z",
+   "due_hour_utc": "2026-12-18T20:00Z",
+   "due_half_hour_utc": "2026-12-18T20:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-18T20:00Z"
+  },
+  {
+   "company": "Planet",
+   "title": "Intern, RF Engineer",
+   "location": "San Francisco, CA",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458221",
+   "posted_utc": "2026-12-18T19:24Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-18T19:30Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "us_person",
+   "eligibility_note": "ons has been received. For this reason, we recommend applying as soon as you are able to. EAR/ITAR Requirements: This position requires access to export-controlled information, and as",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-18T19:35Z",
+   "due_hour_utc": "2026-12-18T20:00Z",
+   "due_half_hour_utc": "2026-12-18T20:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-18T20:00Z"
+  },
+  {
+   "company": "Paccar",
+   "title": "Summer Internship 2027 - Customer Field Test Engineer",
+   "location": "",
+   "tier": "G4",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Customer-Field-Test-Engineer-WA-98273-9671/1467957233/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-18T19:30Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-18T19:35Z",
+   "due_hour_utc": "2026-12-18T20:00Z",
+   "due_half_hour_utc": "2026-12-18T20:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-18T20:00Z"
+  },
+  {
+   "company": "Paccar",
+   "title": "Summer Internship 2027 - Customer Field Test Engineer 1",
+   "location": "",
+   "tier": "G4",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Customer-Field-Test-Engineer-1-WA-98273-9671/1467957333/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-18T19:30Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-18T19:35Z",
+   "due_hour_utc": "2026-12-18T20:00Z",
+   "due_half_hour_utc": "2026-12-18T20:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-18T20:00Z"
+  },
+  {
+   "company": "Savannah River National Laboratory",
+   "title": "Global Security ASPIRE Engineer Undergraduate Intern",
+   "location": "Aiken, SC, United States",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2268",
+   "posted_utc": "2026-12-18T12:00Z",
+   "posted_hours_ago": 7.5,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-18T19:30Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-18T19:35Z",
+   "due_hour_utc": "2026-12-18T20:00Z",
+   "due_half_hour_utc": "2026-12-18T20:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-18T20:00Z"
+  },
   {
    "company": "Apple",
    "title": "Internship - Data Science and Evaluation Methods, Siri Agentic Evaluation \ud83c\udd95",
@@ -15740,36 +15920,6 @@
    "critical": false,
    "section": "4",
    "published_utc": "2026-12-15T19:42Z",
-   "due_hour_utc": "2026-12-15T20:00Z",
-   "due_half_hour_utc": "2026-12-15T20:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-15T20:00Z"
-  },
-  {
-   "company": "onsemi",
-   "title": "Summer 2027 Mask Design Automation Intern",
-   "location": "Allen, TX, United States",
-   "tier": "C+",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2507474",
-   "posted_utc": "2026-12-15T12:00Z",
-   "posted_hours_ago": 7.5,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-15T19:27Z",
-   "terms": [],
-   "source": [
-    "direct:oracle"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-15T19:32Z",
    "due_hour_utc": "2026-12-15T20:00Z",
    "due_half_hour_utc": "2026-12-15T20:00Z",
    "fast": false,
