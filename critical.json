@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-18T17:41:02Z",
+ "generated_utc": "2026-12-18T17:51:19Z",
  "window_hours": 72,
  "rule": "Alert every row whose published_utc is after the last alert you sent (or, with no memory, in the 60 minutes before this run). published_utc is set once per posting, so a row never changes or comes back.",
- "count": 118,
+ "count": 116,
  "items": [
   {
    "company": "Micron",
@@ -3519,66 +3519,6 @@
    "due_half_hour_utc": "2026-12-15T18:30Z",
    "fast": true,
    "send_slot_utc": "2026-12-15T18:30Z"
-  },
-  {
-   "company": "IBM",
-   "title": "SW Developer Intern | Enterprise Platform-as-a-Service - Austin, TX - 2027",
-   "location": "Austin, US",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=131195",
-   "posted_utc": "2026-12-15T12:00Z",
-   "posted_hours_ago": 5.8,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-15T17:45Z",
-   "terms": [],
-   "source": [
-    "direct:ibm"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-15T17:50Z",
-   "due_hour_utc": "2026-12-15T18:00Z",
-   "due_half_hour_utc": "2026-12-15T18:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-15T18:00Z"
-  },
-  {
-   "company": "IBM",
-   "title": "Internship - AI Performance on IBM Z (f/m/x)",
-   "location": "Ehningen, DE",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=149477",
-   "posted_utc": "2026-12-15T12:00Z",
-   "posted_hours_ago": 5.8,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-15T17:45Z",
-   "terms": [],
-   "source": [
-    "direct:ibm"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-15T17:50Z",
-   "due_hour_utc": "2026-12-15T18:00Z",
-   "due_half_hour_utc": "2026-12-15T18:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-15T18:00Z"
   }
  ]
 }
