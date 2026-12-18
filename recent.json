@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-18T22:30:30Z",
+ "generated_utc": "2026-12-18T22:40:42Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-18T22:25:26Z",
-  "elapsed_s": 304.0,
+  "run_utc": "2026-12-18T22:35:39Z",
+  "elapsed_s": 303.0,
   "new_count": 1,
-  "errors": 394,
+  "errors": 392,
   "blocked_families": [],
-  "skipped_out_of_time": 973,
-  "direct_boards_ok": 1501,
-  "direct_boards_errors": 394,
+  "skipped_out_of_time": 971,
+  "direct_boards_ok": 1505,
+  "direct_boards_errors": 392,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -80,7 +80,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 748,
+   "postings": 749,
    "err": ""
   },
   {
@@ -577,7 +577,7 @@
    "company": "Roblox",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 259,
+   "postings": 260,
    "err": ""
   },
   {
@@ -741,8 +741,40 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 488,
+ "count": 489,
  "items": [
+  {
+   "company": "Evolv Technologies Inc.",
+   "title": "Front-End Software Engineering Intern (Summer 27')",
+   "location": "Waltham, MA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://apply.workable.com/evolv-technology/j/164E81E772/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-18T22:35Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "applyguy"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-18T22:40Z",
+   "due_hour_utc": "2026-12-18T23:00Z",
+   "due_half_hour_utc": "2026-12-18T23:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-18T23:00Z"
+  },
   {
    "company": "Element Biosciences",
    "title": "Software Automation Test Intern",
