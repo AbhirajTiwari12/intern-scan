@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-18T19:35:26Z",
+ "generated_utc": "2026-12-18T19:45:40Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-18T19:30:22Z",
-  "elapsed_s": 303.6,
-  "new_count": 6,
-  "errors": 390,
+  "run_utc": "2026-12-18T19:40:36Z",
+  "elapsed_s": 303.1,
+  "new_count": 4,
+  "errors": 392,
   "blocked_families": [],
-  "skipped_out_of_time": 970,
-  "direct_boards_ok": 1508,
-  "direct_boards_errors": 390,
+  "skipped_out_of_time": 965,
+  "direct_boards_ok": 1511,
+  "direct_boards_errors": 392,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -31,7 +31,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 722,
+   "postings": 721,
    "err": ""
   },
   {
@@ -143,7 +143,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2633,
+   "postings": 2635,
    "err": ""
   },
   {
@@ -332,7 +332,7 @@
    "company": "Astranis",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 144,
+   "postings": 142,
    "err": ""
   },
   {
@@ -556,7 +556,7 @@
    "company": "Reflection AI",
    "ats": "ashby",
    "ok": true,
-   "postings": 41,
+   "postings": 40,
    "err": ""
   },
   {
@@ -577,7 +577,7 @@
    "company": "Roblox",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 255,
+   "postings": 256,
    "err": ""
   },
   {
@@ -696,7 +696,7 @@
    "company": "Qualcomm",
    "ats": "eightfold",
    "ok": true,
-   "postings": 65,
+   "postings": 66,
    "err": ""
   },
   {
@@ -741,8 +741,102 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 500,
+ "count": 496,
  "items": [
+  {
+   "company": "Qualcomm",
+   "title": "FY27 Intern - OPTEE-based Drivers in Kinibi OS - 6 months, Sophia",
+   "location": "Provence-Alpes-C\u00f4te d'Azur,FR",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": true,
+   "url": "https://qualcomm.eightfold.ai/careers/job/446722815219",
+   "posted_utc": "2026-12-18T00:00Z",
+   "posted_hours_ago": 19.7,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-18T19:40Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-18T19:45Z",
+   "due_hour_utc": "2026-12-18T20:00Z",
+   "due_half_hour_utc": "2026-12-18T20:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-18T20:00Z"
+  },
+  {
+   "company": "Synopsys",
+   "title": "S&A Mechanical Intern",
+   "location": "Canonsburg, PA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://synopsys.avature.net/careers/JobDetail/20122",
+   "posted_utc": "2026-12-18T19:22Z",
+   "posted_hours_ago": 0.3,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-18T19:40Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-18T19:45Z",
+   "due_hour_utc": "2026-12-18T20:00Z",
+   "due_half_hour_utc": "2026-12-18T20:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-18T20:00Z"
+  },
+  {
+   "company": "Micron",
+   "title": "SSD Firmware Intern",
+   "location": "San Jose, CA",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---SSD-Firmware_JR120703",
+   "posted_utc": "2026-12-18T00:00Z",
+   "posted_hours_ago": 19.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-18T19:40Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-18T19:45Z",
+   "due_hour_utc": "2026-12-18T20:00Z",
+   "due_half_hour_utc": "2026-12-18T20:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-18T20:00Z"
+  },
   {
    "company": "Synopsys",
    "title": "Summer 2027: R&D Intern - AI-Driven FPGA",
@@ -15702,213 +15796,24 @@
    "due_half_hour_utc": "2026-12-15T20:00Z",
    "fast": false,
    "send_slot_utc": "2026-12-15T20:00Z"
-  },
+  }
+ ],
+ "backfill_count": 24,
+ "backfill": [
   {
-   "company": "Meta",
-   "title": "Research Science Intern - Optimization and ML",
-   "location": "Redmond, WA",
-   "tier": "A-",
-   "group": "top",
-   "crucial": true,
-   "group_label": "Top tier (B+ or above)",
-   "pursuing": false,
-   "url": "https://www.metacareers.com/jobs/1209043004893414",
-   "posted_utc": "2026-12-15T19:07Z",
-   "posted_hours_ago": 0.5,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-15T19:37Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-15T19:42Z",
-   "due_hour_utc": "2026-12-15T20:00Z",
-   "due_half_hour_utc": "2026-12-15T20:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-15T20:00Z"
-  },
-  {
-   "company": "Meta",
-   "title": "Optical Engineer Intern - AR Display Engines",
-   "location": "Redmond, WA",
-   "tier": "A-",
-   "group": "top",
-   "crucial": true,
-   "group_label": "Top tier (B+ or above)",
-   "pursuing": false,
-   "url": "https://www.metacareers.com/jobs/3579602805553049",
-   "posted_utc": "2026-12-15T19:07Z",
-   "posted_hours_ago": 0.5,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-15T19:37Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-15T19:42Z",
-   "due_hour_utc": "2026-12-15T20:00Z",
-   "due_half_hour_utc": "2026-12-15T20:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-15T20:00Z"
-  },
-  {
-   "company": "Meta",
-   "title": "Research Scientist Intern - Physical Foundational Model",
-   "location": "Redmond, WA",
-   "tier": "A-",
-   "group": "top",
-   "crucial": true,
-   "group_label": "Top tier (B+ or above)",
-   "pursuing": false,
-   "url": "https://www.metacareers.com/jobs/2220426085498247",
-   "posted_utc": "2026-12-15T19:07Z",
-   "posted_hours_ago": 0.5,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-15T19:37Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-15T19:42Z",
-   "due_hour_utc": "2026-12-15T20:00Z",
-   "due_half_hour_utc": "2026-12-15T20:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-15T20:00Z"
-  },
-  {
-   "company": "Silna Health",
-   "title": "Applied AI Engineer Intern",
-   "location": "NYC",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jobs.ashbyhq.com/silnahealth.com/46da25e7-e7c7-48e2-9973-4df9fe1bcd5f/application?embed=true",
-   "posted_utc": "2026-12-15T00:00Z",
-   "posted_hours_ago": 19.6,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-15T19:37Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-15T19:42Z",
-   "due_hour_utc": "2026-12-15T20:00Z",
-   "due_half_hour_utc": "2026-12-15T20:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-15T20:00Z"
-  },
-  {
-   "company": "Lactalis",
-   "title": "Digital Assets Intern",
-   "location": "Buffalo, NY",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4735679",
-   "posted_utc": "2026-12-15T19:11Z",
-   "posted_hours_ago": 0.4,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-15T19:37Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-15T19:42Z",
-   "due_hour_utc": "2026-12-15T20:00Z",
-   "due_half_hour_utc": "2026-12-15T20:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-15T20:00Z"
-  },
-  {
-   "company": "Vantage MedTech",
-   "title": "Medical Device Electrical Engineer Intern",
-   "location": "Olathe, KS",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://vantagemedtech.applytojob.com/apply/P4u3hPOC6h/Medical-Device-Electrical-Engineer-Intern-Summer-2027-KS",
-   "posted_utc": "2026-12-15T19:12Z",
-   "posted_hours_ago": 0.4,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-15T19:37Z",
-   "terms": [
-    "Summer 2026"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-15T19:42Z",
-   "due_hour_utc": "2026-12-15T20:00Z",
-   "due_half_hour_utc": "2026-12-15T20:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-15T20:00Z"
-  },
-  {
-   "company": "Ralliant",
-   "title": "AI Product Quality & Innovation Intern (Summer 2027)",
-   "location": "Beaverton, OR, United States",
+   "company": "Nokia",
+   "title": "NBL Opto-Electronic Integration Research Coop",
+   "location": "United States",
    "tier": "unrated",
    "group": "4",
    "crucial": false,
    "group_label": "Group 4 (big non-tech company)",
    "pursuing": false,
-   "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11333",
-   "posted_utc": "2026-12-15T12:00Z",
-   "posted_hours_ago": 7.6,
+   "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42824",
+   "posted_utc": "2026-12-16T12:00Z",
+   "posted_hours_ago": 55.7,
    "posted_precision": "exact",
-   "first_seen_utc": "2026-12-15T19:37Z",
+   "first_seen_utc": "2026-12-18T19:40Z",
    "terms": [],
    "source": [
     "direct:oracle"
@@ -15919,15 +15824,12 @@
    "dc_area": false,
    "critical": false,
    "section": "4",
-   "published_utc": "2026-12-15T19:42Z",
-   "due_hour_utc": "2026-12-15T20:00Z",
-   "due_half_hour_utc": "2026-12-15T20:00Z",
+   "published_utc": "2026-12-18T19:45Z",
+   "due_hour_utc": "2026-12-18T20:00Z",
+   "due_half_hour_utc": "2026-12-18T20:00Z",
    "fast": false,
-   "send_slot_utc": "2026-12-15T20:00Z"
-  }
- ],
- "backfill_count": 23,
- "backfill": [
+   "send_slot_utc": "2026-12-18T20:00Z"
+  },
   {
    "company": "IBM",
    "title": "Portfolio Development Intern 2027",
