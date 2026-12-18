@@ -1,25 +1,48 @@
 {
- "run_utc": "2026-12-18T20:21:47Z",
- "elapsed_s": 303.3,
- "new_count": 1,
+ "run_utc": "2026-12-18T20:32:26Z",
+ "elapsed_s": 303.4,
+ "new_count": 2,
  "new": [
   {
-   "company": "Caterpillar",
-   "title": "High School Trainee - Technical Manufacturing",
-   "location": "Griffin, Georgia",
-   "tier": "C",
+   "company": "Virtu",
+   "title": "Internship \u2013 Site Reliability Engineer",
+   "location": "New York",
+   "tier": "B+",
+   "group": "top",
+   "crucial": true,
+   "group_label": "Top tier (B+ or above)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/virtu/jobs/6440066002",
+   "posted_utc": "2022-10-13T18:07Z",
+   "posted_hours_ago": 36650.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-18T20:32Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Goldman Sachs",
+   "title": "2027 | Americas | Returnship Program | New York City Area | Internal Audit, Technology Audit | Seasonal Intern",
+   "location": "New York, NY, United States",
+   "tier": "C+",
    "group": "1",
    "crucial": false,
    "group_label": "Group 1 (B to C tier)",
    "pursuing": false,
-   "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Griffin-Georgia/High-School-Trainee---Technical-Manufacturing_R0000410471",
-   "posted_utc": "2026-12-18T14:21Z",
-   "posted_hours_ago": 6.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-18T20:21Z",
+   "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/191829",
+   "posted_utc": "2026-12-18T12:00Z",
+   "posted_hours_ago": 8.5,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-18T20:32Z",
    "terms": [],
    "source": [
-    "direct:workday"
+    "direct:oracle"
    ],
    "eligibility": "unknown",
    "eligibility_note": "",
@@ -74,13 +97,13 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 499,
-   "items": 40011,
-   "errors": 20
+   "ok": 500,
+   "items": 40072,
+   "errors": 19
   },
   "direct:ashby": {
    "ok": 387,
-   "items": 16867,
+   "items": 16870,
    "errors": 17
   },
   "direct:apple": {
@@ -94,9 +117,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 15,
-   "items": 823,
-   "errors": 76
+   "ok": 14,
+   "items": 738,
+   "errors": 89
   },
   "direct:google": {
    "ok": 1,
@@ -115,7 +138,7 @@
   },
   "direct:lever": {
    "ok": 139,
-   "items": 7154,
+   "items": 7155,
    "errors": 3
   },
   "direct:workable": {
@@ -140,7 +163,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4273,
+   "items": 4270,
    "errors": 0
   },
   "direct:avature": {
@@ -155,7 +178,7 @@
   },
   "direct:tiktok": {
    "ok": 1,
-   "items": 310,
+   "items": 311,
    "errors": 0
   },
   "direct:talentbrew": {
@@ -164,9 +187,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
-   "items": 1141,
-   "errors": 2
+   "ok": 47,
+   "items": 916,
+   "errors": 13
   },
   "direct:ibm": {
    "ok": 1,
@@ -185,32 +208,32 @@
   }
  },
  "blocked_families": [],
- "errors": 379,
+ "errors": 402,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 982,
+ "skipped_out_of_time": 970,
  "family_seconds": {
-  "jibe": 4350,
-  "icims": 1696,
-  "workday": 1668,
-  "lever": 143,
-  "oracle": 115,
-  "successfactors": 68,
-  "greenhouse": 46,
-  "eightfold": 30,
-  "ashby": 30,
-  "smartrecruiters": 21,
-  "avature": 15,
-  "rippling": 12,
-  "bamboohr": 12,
-  "workable": 7,
-  "tiktok": 3,
-  "google": 2,
-  "ibm": 1,
-  "talentbrew": 1,
+  "jibe": 4352,
+  "icims": 1701,
+  "workday": 1687,
+  "successfactors": 281,
+  "oracle": 134,
+  "ashby": 54,
+  "lever": 49,
+  "greenhouse": 45,
+  "eightfold": 32,
+  "smartrecruiters": 27,
+  "bamboohr": 19,
+  "avature": 18,
+  "workable": 13,
+  "rippling": 8,
+  "tiktok": 5,
+  "google": 3,
   "deshaw": 1,
-  "recruitee": 1,
   "amazon": 1,
+  "recruitee": 1,
+  "talentbrew": 1,
+  "ibm": 1,
   "apple": 0
  }
 }
