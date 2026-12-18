@@ -1,8 +1,78 @@
 {
- "run_utc": "2026-12-18T16:55:06Z",
- "elapsed_s": 304.1,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-18T17:05:20Z",
+ "elapsed_s": 303.0,
+ "new_count": 3,
+ "new": [
+  {
+   "company": "Synopsys",
+   "title": "Model Context Protocol for AI-Driven Sensor Simulation Internship",
+   "location": "",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://synopsys.avature.net/careers/JobDetail/Model-Context-Protocol-for-AI-Driven-Sensor-Simulation-Internship-19898/19898",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-18T17:05Z",
+   "terms": [],
+   "source": [
+    "direct:avature"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Shield AI",
+   "title": "Summer 2027 - Flight Test Engineering Intern - 001",
+   "location": "Dallas, TX, US",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://jobs.ashbyhq.com/shield/7fba650d-8b90-4a60-a4f1-13e09126d12f",
+   "posted_utc": "2026-12-18T17:02Z",
+   "posted_hours_ago": 0.0,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-18T17:05Z",
+   "terms": [],
+   "source": [
+    "direct:ashby"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false
+  },
+  {
+   "company": "Shield",
+   "title": "Summer 2027 - Flight Test Engineering Intern - 001",
+   "location": "Dallas, TX, US",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.ashbyhq.com/shield/7fba650d-8b90-4a60-a4f1-13e09126d12f",
+   "posted_utc": "2026-12-18T17:02Z",
+   "posted_hours_ago": 0.0,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-18T17:05Z",
+   "terms": [],
+   "source": [
+    "direct:ashby"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,12 +121,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 40058,
+   "items": 40051,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 387,
-   "items": 16863,
+   "items": 16849,
    "errors": 17
   },
   "direct:apple": {
@@ -70,9 +140,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 15,
-   "items": 773,
-   "errors": 76
+   "ok": 14,
+   "items": 833,
+   "errors": 87
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +160,9 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 138,
-   "items": 7134,
-   "errors": 4
+   "ok": 137,
+   "items": 6949,
+   "errors": 5
   },
   "direct:workable": {
    "ok": 78,
@@ -100,9 +170,9 @@
    "errors": 6
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 474,
-   "errors": 0
+   "ok": 9,
+   "items": 418,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 61,
@@ -116,7 +186,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4275,
+   "items": 4276,
    "errors": 0
   },
   "direct:avature": {
@@ -161,32 +231,32 @@
   }
  },
  "blocked_families": [],
- "errors": 379,
+ "errors": 392,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 982,
+ "skipped_out_of_time": 972,
  "family_seconds": {
-  "jibe": 4414,
+  "jibe": 4421,
   "icims": 1712,
-  "workday": 1667,
-  "lever": 298,
-  "oracle": 135,
-  "successfactors": 46,
-  "greenhouse": 45,
-  "ashby": 43,
-  "eightfold": 30,
-  "smartrecruiters": 24,
-  "avature": 17,
-  "bamboohr": 15,
+  "workday": 1686,
+  "lever": 368,
+  "oracle": 154,
+  "greenhouse": 74,
+  "eightfold": 71,
+  "successfactors": 54,
+  "ashby": 47,
+  "smartrecruiters": 30,
+  "bamboohr": 23,
+  "avature": 19,
+  "workable": 14,
   "rippling": 13,
-  "workable": 8,
-  "tiktok": 3,
-  "google": 3,
+  "tiktok": 5,
+  "google": 2,
   "deshaw": 2,
-  "talentbrew": 2,
-  "recruitee": 1,
   "amazon": 1,
-  "apple": 1,
-  "ibm": 1
+  "recruitee": 1,
+  "talentbrew": 1,
+  "ibm": 1,
+  "apple": 1
  }
 }
