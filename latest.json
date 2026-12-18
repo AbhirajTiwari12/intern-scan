@@ -1,8 +1,101 @@
 {
- "run_utc": "2026-12-18T15:52:56Z",
- "elapsed_s": 304.4,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-18T16:03:12Z",
+ "elapsed_s": 304.5,
+ "new_count": 4,
+ "new": [
+  {
+   "company": "Synopsys",
+   "title": "Master Thesis internship | A Physically Unclonable Function (PUF)",
+   "location": "",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://synopsys.avature.net/careers/JobDetail/Intern-Co-Op-NOVA-FCT-Master-Thesis-20117/20117",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-18T16:03Z",
+   "terms": [],
+   "source": [
+    "direct:avature"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Synopsys",
+   "title": "Master Thesis internship | LC VCO gain calibration",
+   "location": "",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://synopsys.avature.net/careers/JobDetail/Intern-Co-Op-NOVA-FCT-Master-Thesis-20116/20116",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-18T16:03Z",
+   "terms": [],
+   "source": [
+    "direct:avature"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Synopsys",
+   "title": "Master Thesis internship | A multi-mode ring oscillator complementary temperature compensator circuit",
+   "location": "",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://synopsys.avature.net/careers/JobDetail/Intern-Co-Op-NOVA-FCT-Master-Thesis-20115/20115",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-18T16:03Z",
+   "terms": [],
+   "source": [
+    "direct:avature"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Synopsys",
+   "title": "Master Thesis internship | Design and Implementation of a Self-Cascoded Folded Cascode Amplifier for LDO Applications",
+   "location": "",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://synopsys.avature.net/careers/JobDetail/Intern-Co-Op-NOVA-FCT-Master-Thesis-20114/20114",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-18T16:03Z",
+   "terms": [],
+   "source": [
+    "direct:avature"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,13 +144,13 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 40042,
+   "items": 40041,
    "errors": 19
   },
   "direct:ashby": {
-   "ok": 387,
-   "items": 16878,
-   "errors": 17
+   "ok": 386,
+   "items": 16865,
+   "errors": 18
   },
   "direct:apple": {
    "ok": 1,
@@ -70,9 +163,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 22,
-   "items": 1141,
-   "errors": 81
+   "ok": 18,
+   "items": 924,
+   "errors": 83
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +183,9 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7143,
-   "errors": 3
+   "ok": 132,
+   "items": 6621,
+   "errors": 10
   },
   "direct:workable": {
    "ok": 78,
@@ -100,13 +193,13 @@
    "errors": 6
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 475,
-   "errors": 0
+   "ok": 9,
+   "items": 418,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 2018,
+   "items": 2020,
    "errors": 4
   },
   "direct:amazon": {
@@ -121,7 +214,7 @@
   },
   "direct:avature": {
    "ok": 4,
-   "items": 78,
+   "items": 76,
    "errors": 0
   },
   "direct:oracle": {
@@ -161,31 +254,31 @@
   }
  },
  "blocked_families": [],
- "errors": 383,
+ "errors": 394,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 970,
+ "skipped_out_of_time": 972,
  "family_seconds": {
   "jibe": 4535,
-  "workday": 1808,
-  "icims": 1677,
-  "oracle": 152,
-  "lever": 139,
+  "icims": 1711,
+  "workday": 1704,
+  "lever": 403,
+  "ashby": 357,
+  "oracle": 130,
+  "smartrecruiters": 93,
+  "greenhouse": 64,
+  "eightfold": 56,
   "successfactors": 55,
-  "greenhouse": 46,
-  "eightfold": 42,
-  "ashby": 41,
-  "smartrecruiters": 25,
-  "bamboohr": 19,
-  "avature": 17,
-  "rippling": 13,
-  "workable": 8,
-  "tiktok": 4,
+  "bamboohr": 55,
+  "workable": 29,
+  "avature": 18,
+  "rippling": 11,
+  "tiktok": 8,
   "google": 3,
-  "talentbrew": 2,
   "deshaw": 2,
-  "recruitee": 1,
+  "talentbrew": 1,
   "amazon": 1,
+  "recruitee": 1,
   "apple": 1,
   "ibm": 1
  }
