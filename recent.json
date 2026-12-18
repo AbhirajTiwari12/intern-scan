@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-18T17:30:54Z",
+ "generated_utc": "2026-12-18T17:41:02Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-18T17:25:50Z",
+  "run_utc": "2026-12-18T17:35:59Z",
   "elapsed_s": 303.3,
-  "new_count": 1,
-  "errors": 397,
+  "new_count": 2,
+  "errors": 383,
   "blocked_families": [],
-  "skipped_out_of_time": 960,
-  "direct_boards_ok": 1511,
-  "direct_boards_errors": 397,
+  "skipped_out_of_time": 972,
+  "direct_boards_ok": 1513,
+  "direct_boards_errors": 383,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -22,6 +22,7 @@
    "Google DeepMind",
    "Groq",
    "NVIDIA",
+   "Qualcomm",
    "SIG",
    "xAI"
   ]
@@ -59,7 +60,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 902,
+   "postings": 903,
    "err": ""
   },
   {
@@ -143,7 +144,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2635,
+   "postings": 2634,
    "err": ""
   },
   {
@@ -269,7 +270,7 @@
    "company": "Tenstorrent",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 140,
+   "postings": 141,
    "err": ""
   },
   {
@@ -297,7 +298,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 180,
+   "postings": 182,
    "err": ""
   },
   {
@@ -332,14 +333,14 @@
    "company": "Astranis",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 148,
+   "postings": 147,
    "err": ""
   },
   {
    "company": "Aurora",
    "ats": "ashby",
    "ok": true,
-   "postings": 80,
+   "postings": 81,
    "err": ""
   },
   {
@@ -486,7 +487,7 @@
    "company": "Mistral",
    "ats": "ashby",
    "ok": true,
-   "postings": 292,
+   "postings": 293,
    "err": ""
   },
   {
@@ -500,7 +501,7 @@
    "company": "Netflix",
    "ats": "eightfold",
    "ok": true,
-   "postings": 11,
+   "postings": 12,
    "err": ""
   },
   {
@@ -695,9 +696,9 @@
   {
    "company": "Qualcomm",
    "ats": "eightfold",
-   "ok": true,
+   "ok": false,
    "postings": 66,
-   "err": ""
+   "err": "direct:eightfold {\"ats\": \"eightfold\", \"slug\": \"qualcomm\"}: HTTPError HTTP Error 429: TOO MANY REQUESTS"
   },
   {
    "company": "Reliable Robotics",
@@ -741,8 +742,70 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 480,
+ "count": 479,
  "items": [
+  {
+   "company": "Verkada",
+   "title": "Product Design Mechanical Engineer (Summer Co-op)",
+   "location": "San Mateo, CA United States",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/verkada/jobs/5326620007",
+   "posted_utc": "2026-12-18T17:34Z",
+   "posted_hours_ago": 0.0,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-18T17:35Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-18T17:41Z",
+   "due_hour_utc": "2026-12-18T18:00Z",
+   "due_half_hour_utc": "2026-12-18T18:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-18T18:00Z"
+  },
+  {
+   "company": "Investure",
+   "title": "Software Engineer Intern Summer 2027",
+   "location": "Charlottesville, VA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://investure.bamboohr.com/careers/87",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-18T17:35Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "applyguy"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": true,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-18T17:41Z",
+   "due_hour_utc": "2026-12-18T18:00Z",
+   "due_half_hour_utc": "2026-12-18T18:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-18T18:00Z"
+  },
   {
    "company": "Pacific Fusion",
    "title": "Summer 2027 Pulsed Power Engineering Internship",
@@ -15227,96 +15290,6 @@
    "critical": false,
    "section": "3",
    "published_utc": "2026-12-15T17:50Z",
-   "due_hour_utc": "2026-12-15T18:00Z",
-   "due_half_hour_utc": "2026-12-15T18:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-15T18:00Z"
-  },
-  {
-   "company": "SWBC",
-   "title": "IT Intern - Business Continuity & Disaster Recovery (Spring 2027)",
-   "location": "San Antonio, TX",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-swbc-swbccareers-R0015917?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-15T17:35Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-15T17:40Z",
-   "due_hour_utc": "2026-12-15T18:00Z",
-   "due_half_hour_utc": "2026-12-15T18:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-15T18:00Z"
-  },
-  {
-   "company": "Bristol Myers Squibb",
-   "title": "Reference Standard and Critical Reagents Scientist Co-Op",
-   "location": "New Brunswick - NJ - US",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1609598?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-15T17:35Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-15T17:40Z",
-   "due_hour_utc": "2026-12-15T18:00Z",
-   "due_half_hour_utc": "2026-12-15T18:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-15T18:00Z"
-  },
-  {
-   "company": "Sherwin-Williams",
-   "title": "2027 Summer Engineering Co-Op - Garland, TX",
-   "location": "Garland, TX, United States",
-   "tier": "G4",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/oracle-sherwin-williams-2625117?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-15T17:35Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-15T17:40Z",
    "due_hour_utc": "2026-12-15T18:00Z",
    "due_half_hour_utc": "2026-12-15T18:00Z",
    "fast": false,
