@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-18T11:40:39Z",
+ "generated_utc": "2026-12-18T11:51:10Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-18T11:35:34Z",
-  "elapsed_s": 304.6,
+  "run_utc": "2026-12-18T11:46:06Z",
+  "elapsed_s": 303.3,
   "new_count": 0,
-  "errors": 389,
+  "errors": 476,
   "blocked_families": [],
-  "skipped_out_of_time": 965,
-  "direct_boards_ok": 1514,
-  "direct_boards_errors": 389,
+  "skipped_out_of_time": 961,
+  "direct_boards_ok": 1431,
+  "direct_boards_errors": 476,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -21,6 +21,7 @@
    "GM",
    "Google DeepMind",
    "Groq",
+   "Hugging Face",
    "NVIDIA",
    "SIG",
    "xAI"
@@ -143,7 +144,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2639,
+   "postings": 2640,
    "err": ""
   },
   {
@@ -326,7 +327,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -450,9 +451,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": true,
+   "ok": false,
    "postings": 0,
-   "err": ""
+   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Intrinsic",
@@ -570,7 +571,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 761,
+   "postings": 762,
    "err": ""
   },
   {
@@ -741,7 +742,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 486,
+ "count": 485,
  "items": [
   {
    "company": "Corning",
@@ -15463,36 +15464,6 @@
    "critical": true,
    "section": "critical",
    "published_utc": "2026-12-15T11:52Z",
-   "due_hour_utc": "2026-12-15T12:00Z",
-   "due_half_hour_utc": "2026-12-15T12:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-15T12:00Z"
-  },
-  {
-   "company": "Amazon",
-   "title": "2027 Software Dev Engineer Intern - Amman, Jordan \ud83c\udd95",
-   "location": "Amman, JOR",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://www.amazon.jobs/en/jobs/10629217/2027-software-dev-engineer-intern-amman-jordan",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-15T11:36Z",
-   "terms": [],
-   "source": [
-    "bigtech-apis"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-15T11:42Z",
    "due_hour_utc": "2026-12-15T12:00Z",
    "due_half_hour_utc": "2026-12-15T12:00Z",
    "fast": true,

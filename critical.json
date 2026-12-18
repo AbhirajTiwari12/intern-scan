@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-18T11:40:39Z",
+ "generated_utc": "2026-12-18T11:51:10Z",
  "window_hours": 72,
  "rule": "Alert every row whose published_utc is after the last alert you sent (or, with no memory, in the 60 minutes before this run). published_utc is set once per posting, so a row never changes or comes back.",
- "count": 117,
+ "count": 116,
  "items": [
   {
    "company": "Tesla",
@@ -3515,36 +3515,6 @@
    "critical": true,
    "section": "critical",
    "published_utc": "2026-12-15T11:52Z",
-   "due_hour_utc": "2026-12-15T12:00Z",
-   "due_half_hour_utc": "2026-12-15T12:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-15T12:00Z"
-  },
-  {
-   "company": "Amazon",
-   "title": "2027 Software Dev Engineer Intern - Amman, Jordan \ud83c\udd95",
-   "location": "Amman, JOR",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://www.amazon.jobs/en/jobs/10629217/2027-software-dev-engineer-intern-amman-jordan",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-15T11:36Z",
-   "terms": [],
-   "source": [
-    "bigtech-apis"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-15T11:42Z",
    "due_hour_utc": "2026-12-15T12:00Z",
    "due_half_hour_utc": "2026-12-15T12:00Z",
    "fast": true,
