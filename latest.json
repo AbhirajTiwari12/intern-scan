@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-18T16:23:59Z",
- "elapsed_s": 303.3,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-18T16:34:15Z",
+ "elapsed_s": 304.5,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Qualcomm",
+   "title": "FY27 Intern - Machine Learning & Embedded Systems Engineering Intern - 6 months, Salzburg",
+   "location": "Salzburg, Salzburg, AT",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": true,
+   "url": "https://qualcomm.eightfold.ai/careers/job/446722788318",
+   "posted_utc": "2026-12-18T00:00Z",
+   "posted_hours_ago": 16.6,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-18T16:34Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -16,7 +40,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 330,
+   "items": 329,
    "errors": 0
   },
   "applyguy": {
@@ -51,12 +75,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 40037,
+   "items": 40044,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 387,
-   "items": 16871,
+   "items": 16874,
    "errors": 17
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 14,
-   "items": 604,
-   "errors": 94
+   "ok": 22,
+   "items": 1208,
+   "errors": 69
   },
   "direct:google": {
    "ok": 1,
@@ -90,23 +114,23 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 137,
-   "items": 6638,
-   "errors": 5
+   "ok": 138,
+   "items": 7124,
+   "errors": 4
   },
   "direct:workable": {
-   "ok": 0,
-   "items": 0,
-   "errors": 84
+   "ok": 78,
+   "items": 273,
+   "errors": 6
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 475,
+   "items": 474,
    "errors": 0
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 2021,
+   "items": 2020,
    "errors": 4
   },
   "direct:amazon": {
@@ -116,7 +140,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4270,
+   "items": 4268,
    "errors": 0
   },
   "direct:avature": {
@@ -126,7 +150,7 @@
   },
   "direct:oracle": {
    "ok": 102,
-   "items": 4293,
+   "items": 4243,
    "errors": 1
   },
   "direct:tiktok": {
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1139,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -151,7 +175,7 @@
   },
   "direct:bamboohr": {
    "ok": 47,
-   "items": 826,
+   "items": 827,
    "errors": 0
   },
   "direct:recruitee": {
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 476,
+ "errors": 371,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 965,
+ "skipped_out_of_time": 982,
  "family_seconds": {
-  "workable": 5052,
-  "jibe": 4531,
-  "workday": 1714,
-  "icims": 1700,
-  "lever": 206,
-  "oracle": 140,
-  "successfactors": 72,
-  "ashby": 62,
-  "greenhouse": 47,
-  "smartrecruiters": 29,
-  "bamboohr": 22,
+  "jibe": 4476,
+  "icims": 1717,
+  "workday": 1713,
+  "lever": 241,
+  "oracle": 151,
+  "greenhouse": 76,
+  "ashby": 60,
+  "successfactors": 58,
+  "eightfold": 42,
+  "smartrecruiters": 31,
+  "bamboohr": 27,
   "avature": 18,
-  "eightfold": 16,
-  "rippling": 8,
-  "tiktok": 4,
+  "workable": 14,
+  "rippling": 13,
+  "tiktok": 6,
   "google": 3,
+  "deshaw": 2,
   "talentbrew": 2,
-  "ibm": 2,
-  "recruitee": 2,
-  "deshaw": 1,
   "amazon": 1,
-  "apple": 0
+  "ibm": 1,
+  "recruitee": 1,
+  "apple": 1
  }
 }

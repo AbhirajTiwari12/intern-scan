@@ -1,27 +1,25 @@
 {
- "generated_utc": "2026-12-18T16:29:03Z",
+ "generated_utc": "2026-12-18T16:39:19Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-18T16:23:59Z",
-  "elapsed_s": 303.3,
-  "new_count": 0,
-  "errors": 476,
+  "run_utc": "2026-12-18T16:34:15Z",
+  "elapsed_s": 304.5,
+  "new_count": 1,
+  "errors": 371,
   "blocked_families": [],
-  "skipped_out_of_time": 965,
-  "direct_boards_ok": 1427,
-  "direct_boards_errors": 476,
+  "skipped_out_of_time": 982,
+  "direct_boards_ok": 1515,
+  "direct_boards_errors": 371,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
    "Groq",
-   "Hugging Face",
    "NVIDIA",
    "SIG",
    "xAI"
@@ -81,7 +79,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 751,
+   "postings": 752,
    "err": ""
   },
   {
@@ -116,7 +114,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3578,
+   "postings": 3579,
    "err": ""
   },
   {
@@ -158,7 +156,7 @@
    "company": "Cerebras",
    "ats": "ashby",
    "ok": true,
-   "postings": 113,
+   "postings": 112,
    "err": ""
   },
   {
@@ -327,7 +325,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -346,9 +344,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
-   "postings": 75,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "postings": 73,
+   "err": ""
   },
   {
    "company": "Brex",
@@ -451,9 +449,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": false,
+   "ok": true,
    "postings": 0,
-   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Intrinsic",
@@ -571,7 +569,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 760,
+   "postings": 759,
    "err": ""
   },
   {
@@ -697,7 +695,7 @@
    "company": "Qualcomm",
    "ats": "eightfold",
    "ok": true,
-   "postings": 66,
+   "postings": 65,
    "err": ""
   },
   {
@@ -742,8 +740,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 483,
+ "count": 484,
  "items": [
+  {
+   "company": "Qualcomm",
+   "title": "FY27 Intern - Machine Learning & Embedded Systems Engineering Intern - 6 months, Salzburg",
+   "location": "Salzburg, Salzburg, AT",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": true,
+   "url": "https://qualcomm.eightfold.ai/careers/job/446722788318",
+   "posted_utc": "2026-12-18T00:00Z",
+   "posted_hours_ago": 16.6,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-18T16:34Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-18T16:39Z",
+   "due_hour_utc": "2026-12-18T17:00Z",
+   "due_half_hour_utc": "2026-12-18T17:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-18T17:00Z"
+  },
   {
    "company": "Sompo International Holdings",
    "title": "Data Governance Intern - Insurance Operations Team",
