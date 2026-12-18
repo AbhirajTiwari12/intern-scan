@@ -1,36 +1,12 @@
 {
- "run_utc": "2026-12-18T14:30:57Z",
- "elapsed_s": 305.4,
- "new_count": 1,
- "new": [
-  {
-   "company": "Mercedes-Benz in the UK",
-   "title": "Software Developer Intern",
-   "location": "San Jose, CA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/24J?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-18T14:30Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-18T14:41:14Z",
+ "elapsed_s": 304.1,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18323,
+   "items": 18321,
    "errors": 0
   },
   "zapply": {
@@ -75,7 +51,7 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 40045,
+   "items": 40042,
    "errors": 19
   },
   "direct:ashby": {
@@ -94,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 13,
-   "items": 725,
-   "errors": 99
+   "ok": 15,
+   "items": 1035,
+   "errors": 85
   },
   "direct:google": {
    "ok": 1,
@@ -114,9 +90,9 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 137,
-   "items": 7123,
-   "errors": 5
+   "ok": 139,
+   "items": 7146,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 78,
@@ -124,13 +100,13 @@
    "errors": 6
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 475,
-   "errors": 0
+   "ok": 9,
+   "items": 418,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 2014,
+   "items": 2015,
    "errors": 4
   },
   "direct:amazon": {
@@ -145,7 +121,7 @@
   },
   "direct:avature": {
    "ok": 4,
-   "items": 77,
+   "items": 78,
    "errors": 0
   },
   "direct:oracle": {
@@ -185,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 403,
+ "errors": 388,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 961,
+ "skipped_out_of_time": 973,
  "family_seconds": {
-  "jibe": 4535,
-  "workday": 1775,
-  "icims": 1709,
-  "lever": 372,
-  "oracle": 141,
-  "successfactors": 69,
-  "ashby": 51,
-  "greenhouse": 43,
-  "smartrecruiters": 26,
-  "eightfold": 24,
-  "avature": 16,
-  "bamboohr": 16,
-  "rippling": 12,
-  "workable": 8,
-  "tiktok": 3,
+  "jibe": 4536,
+  "icims": 1710,
+  "workday": 1655,
+  "oracle": 148,
+  "lever": 107,
+  "successfactors": 88,
+  "greenhouse": 55,
+  "ashby": 46,
+  "eightfold": 36,
+  "smartrecruiters": 28,
+  "bamboohr": 26,
+  "avature": 22,
+  "workable": 14,
+  "rippling": 8,
+  "tiktok": 5,
   "google": 3,
   "deshaw": 2,
-  "talentbrew": 1,
-  "amazon": 1,
   "recruitee": 1,
-  "apple": 1,
-  "ibm": 1
+  "amazon": 1,
+  "talentbrew": 1,
+  "ibm": 1,
+  "apple": 0
  }
 }
