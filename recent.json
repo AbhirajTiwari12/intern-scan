@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-18T01:36:16Z",
+ "generated_utc": "2026-12-18T01:46:25Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-18T01:31:12Z",
-  "elapsed_s": 303.3,
-  "new_count": 1,
-  "errors": 437,
+  "run_utc": "2026-12-18T01:41:22Z",
+  "elapsed_s": 303.0,
+  "new_count": 0,
+  "errors": 389,
   "blocked_families": [],
-  "skipped_out_of_time": 970,
-  "direct_boards_ok": 1461,
-  "direct_boards_errors": 437,
+  "skipped_out_of_time": 968,
+  "direct_boards_ok": 1511,
+  "direct_boards_errors": 389,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -31,7 +31,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 721,
+   "postings": 722,
    "err": ""
   },
   {
@@ -59,7 +59,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 887,
+   "postings": 889,
    "err": ""
   },
   {
@@ -150,7 +150,7 @@
    "company": "Applied Intuition",
    "ats": "ashby",
    "ok": true,
-   "postings": 241,
+   "postings": 242,
    "err": ""
   },
   {
@@ -395,7 +395,7 @@
    "company": "Etched",
    "ats": "ashby",
    "ok": true,
-   "postings": 130,
+   "postings": 129,
    "err": ""
   },
   {

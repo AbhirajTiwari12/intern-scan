@@ -1,36 +1,12 @@
 {
- "run_utc": "2026-12-18T01:31:12Z",
- "elapsed_s": 303.3,
- "new_count": 1,
- "new": [
-  {
-   "company": "Pika",
-   "title": "Growth Analytics Intern, Applied AI",
-   "location": "Palo Alto HQ",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jobs.ashbyhq.com/pika/07a2b29b-2b3e-49ab-8faf-83a63b796153",
-   "posted_utc": "2026-12-18T01:30Z",
-   "posted_hours_ago": 0.0,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-18T01:31Z",
-   "terms": [],
-   "source": [
-    "direct:ashby"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-18T01:41:22Z",
+ "elapsed_s": 303.0,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18295,
+   "items": 18288,
    "errors": 0
   },
   "zapply": {
@@ -75,12 +51,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 40060,
+   "items": 40061,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 387,
-   "items": 16866,
+   "items": 16867,
    "errors": 17
   },
   "direct:apple": {
@@ -94,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 12,
-   "items": 614,
-   "errors": 91
+   "ok": 18,
+   "items": 965,
+   "errors": 87
   },
   "direct:google": {
    "ok": 1,
@@ -114,14 +90,14 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 137,
-   "items": 7047,
-   "errors": 5
+   "ok": 139,
+   "items": 7142,
+   "errors": 3
   },
   "direct:workable": {
-   "ok": 36,
-   "items": 148,
-   "errors": 48
+   "ok": 78,
+   "items": 279,
+   "errors": 6
   },
   "direct:eightfold": {
    "ok": 10,
@@ -145,7 +121,7 @@
   },
   "direct:avature": {
    "ok": 4,
-   "items": 78,
+   "items": 77,
    "errors": 0
   },
   "direct:oracle": {
@@ -185,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 437,
+ "errors": 389,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 970,
+ "skipped_out_of_time": 968,
  "family_seconds": {
-  "jibe": 4532,
-  "workable": 2767,
-  "icims": 1687,
-  "workday": 1682,
-  "lever": 266,
-  "oracle": 125,
-  "successfactors": 49,
-  "eightfold": 39,
-  "ashby": 28,
-  "greenhouse": 28,
-  "smartrecruiters": 23,
-  "bamboohr": 14,
-  "avature": 12,
+  "jibe": 4536,
+  "workday": 1761,
+  "icims": 1716,
+  "lever": 164,
+  "oracle": 128,
+  "greenhouse": 73,
+  "successfactors": 61,
+  "ashby": 46,
+  "eightfold": 36,
+  "smartrecruiters": 24,
+  "bamboohr": 19,
+  "avature": 14,
   "rippling": 12,
-  "tiktok": 3,
-  "google": 3,
-  "deshaw": 1,
-  "talentbrew": 1,
-  "ibm": 1,
+  "workable": 10,
+  "tiktok": 5,
+  "talentbrew": 2,
+  "google": 2,
   "recruitee": 1,
+  "deshaw": 1,
   "amazon": 1,
-  "apple": 0
+  "ibm": 1,
+  "apple": 1
  }
 }
