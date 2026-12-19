@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-19T21:23:16Z",
- "elapsed_s": 304.0,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-19T21:33:33Z",
+ "elapsed_s": 303.2,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Propio",
+   "title": "AI Engineering Intern",
+   "location": "Overland Park, KS",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/268?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-19T21:33Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -31,12 +55,12 @@
   },
   "bigtech-apis": {
    "ok": 1,
-   "items": 790,
+   "items": 794,
    "errors": 0
   },
   "vanshb03": {
    "ok": 1,
-   "items": 2487,
+   "items": 2497,
    "errors": 0
   },
   "speedyapply": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 17,
-   "items": 990,
-   "errors": 92
+   "ok": 18,
+   "items": 957,
+   "errors": 89
   },
   "direct:google": {
    "ok": 1,
@@ -100,9 +124,9 @@
    "errors": 6
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 470,
-   "errors": 0
+   "ok": 9,
+   "items": 413,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 61,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 393,
+ "errors": 391,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 964,
+ "skipped_out_of_time": 966,
  "family_seconds": {
-  "jibe": 4295,
-  "workday": 1704,
-  "icims": 1674,
-  "oracle": 139,
-  "lever": 86,
-  "successfactors": 51,
-  "greenhouse": 47,
-  "ashby": 37,
-  "eightfold": 35,
-  "smartrecruiters": 27,
-  "bamboohr": 22,
+  "jibe": 4300,
+  "workday": 1739,
+  "icims": 1730,
+  "oracle": 143,
+  "lever": 105,
+  "greenhouse": 85,
+  "ashby": 73,
+  "eightfold": 66,
+  "successfactors": 61,
+  "smartrecruiters": 31,
+  "bamboohr": 24,
   "avature": 16,
+  "rippling": 14,
   "workable": 13,
-  "rippling": 9,
   "tiktok": 4,
-  "google": 3,
-  "deshaw": 2,
+  "google": 2,
+  "amazon": 2,
+  "deshaw": 1,
   "recruitee": 1,
-  "amazon": 1,
   "talentbrew": 1,
-  "apple": 1,
-  "ibm": 0
+  "ibm": 1,
+  "apple": 1
  }
 }
