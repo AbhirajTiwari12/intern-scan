@@ -1,6 +1,6 @@
 {
- "run_utc": "2026-12-19T09:23:25Z",
- "elapsed_s": 305.0,
+ "run_utc": "2026-12-19T09:33:59Z",
+ "elapsed_s": 303.3,
  "new_count": 0,
  "new": [],
  "sources": {
@@ -51,7 +51,7 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 40056,
+   "items": 40055,
    "errors": 19
   },
   "direct:ashby": {
@@ -70,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 14,
-   "items": 766,
-   "errors": 101
+   "ok": 17,
+   "items": 986,
+   "errors": 99
   },
   "direct:google": {
    "ok": 1,
@@ -95,9 +95,9 @@
    "errors": 3
   },
   "direct:workable": {
-   "ok": 78,
-   "items": 273,
-   "errors": 6
+   "ok": 0,
+   "items": 0,
+   "errors": 84
   },
   "direct:eightfold": {
    "ok": 10,
@@ -125,9 +125,9 @@
    "errors": 0
   },
   "direct:oracle": {
-   "ok": 87,
-   "items": 3648,
-   "errors": 16
+   "ok": 96,
+   "items": 4048,
+   "errors": 7
   },
   "direct:tiktok": {
    "ok": 1,
@@ -140,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
-   "items": 1139,
-   "errors": 2
+   "ok": 47,
+   "items": 914,
+   "errors": 13
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 419,
+ "errors": 497,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 958,
+ "skipped_out_of_time": 957,
  "family_seconds": {
-  "jibe": 4299,
-  "icims": 1731,
-  "workday": 1716,
-  "oracle": 380,
-  "lever": 127,
-  "greenhouse": 96,
-  "successfactors": 74,
-  "ashby": 71,
-  "eightfold": 31,
-  "smartrecruiters": 29,
-  "bamboohr": 22,
-  "avature": 16,
-  "rippling": 14,
-  "workable": 13,
-  "tiktok": 6,
+  "workable": 5050,
+  "jibe": 4294,
+  "workday": 1764,
+  "icims": 1700,
+  "successfactors": 275,
+  "oracle": 232,
+  "lever": 79,
+  "ashby": 56,
+  "greenhouse": 44,
+  "smartrecruiters": 28,
+  "bamboohr": 20,
+  "avature": 18,
+  "eightfold": 16,
+  "rippling": 8,
+  "tiktok": 4,
   "google": 3,
-  "amazon": 2,
-  "deshaw": 2,
   "recruitee": 2,
+  "deshaw": 1,
   "talentbrew": 1,
-  "apple": 1,
-  "ibm": 1
+  "amazon": 1,
+  "ibm": 0,
+  "apple": 0
  }
 }
