@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-19T01:25:08Z",
+ "generated_utc": "2026-12-19T01:35:24Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-19T01:20:02Z",
-  "elapsed_s": 305.5,
-  "new_count": 1,
-  "errors": 403,
+  "run_utc": "2026-12-19T01:30:19Z",
+  "elapsed_s": 305.4,
+  "new_count": 0,
+  "errors": 394,
   "blocked_families": [],
-  "skipped_out_of_time": 961,
-  "direct_boards_ok": 1504,
-  "direct_boards_errors": 403,
+  "skipped_out_of_time": 966,
+  "direct_boards_ok": 1508,
+  "direct_boards_errors": 394,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -430,7 +430,7 @@
    "company": "Harvey",
    "ats": "ashby",
    "ok": true,
-   "postings": 318,
+   "postings": 316,
    "err": ""
   },
   {
@@ -15365,7 +15365,7 @@
    "send_slot_utc": "2026-12-16T02:00Z"
   }
  ],
- "backfill_count": 26,
+ "backfill_count": 25,
  "backfill": [
   {
    "company": "Axon",
@@ -16134,36 +16134,6 @@
    "due_half_hour_utc": "2026-12-16T10:00Z",
    "fast": false,
    "send_slot_utc": "2026-12-16T10:00Z"
-  },
-  {
-   "company": "Medpace",
-   "title": "Business Intelligence Internship - Insights & Analytics - Summer 2027",
-   "location": "Cincinnati, Ohio, United States",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://uscareers-medpace.icims.com/jobs/13558/login",
-   "posted_utc": "2026-11-24T17:50Z",
-   "posted_hours_ago": 511.6,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-16T01:24Z",
-   "terms": [],
-   "source": [
-    "direct:jibe"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-16T01:29Z",
-   "due_hour_utc": "2026-12-16T02:00Z",
-   "due_half_hour_utc": "2026-12-16T01:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-16T02:00Z"
   }
  ]
 }
