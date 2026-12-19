@@ -1,21 +1,22 @@
 {
- "generated_utc": "2026-12-19T17:31:50Z",
+ "generated_utc": "2026-12-19T17:42:09Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-19T17:26:45Z",
-  "elapsed_s": 304.4,
-  "new_count": 5,
-  "errors": 373,
+  "run_utc": "2026-12-19T17:37:03Z",
+  "elapsed_s": 305.5,
+  "new_count": 0,
+  "errors": 381,
   "blocked_families": [],
-  "skipped_out_of_time": 977,
-  "direct_boards_ok": 1518,
-  "direct_boards_errors": 373,
+  "skipped_out_of_time": 979,
+  "direct_boards_ok": 1508,
+  "direct_boards_errors": 381,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -344,9 +345,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 73,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -13422,7 +13423,7 @@
    "send_slot_utc": "2026-12-16T18:00Z"
   }
  ],
- "backfill_count": 24,
+ "backfill_count": 23,
  "backfill": [
   {
    "company": "Faculte",
@@ -14127,36 +14128,6 @@
    "due_half_hour_utc": "2026-12-16T20:30Z",
    "fast": true,
    "send_slot_utc": "2026-12-16T20:30Z"
-  },
-  {
-   "company": "IBM",
-   "title": "Quantum Hardware EDA & Circuit Design Intern - 2027",
-   "location": "Yorktown Heights, US",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=131901",
-   "posted_utc": "2026-09-26T12:00Z",
-   "posted_hours_ago": 1949.6,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-16T17:33Z",
-   "terms": [],
-   "source": [
-    "direct:ibm"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-16T17:38Z",
-   "due_hour_utc": "2026-12-16T18:00Z",
-   "due_half_hour_utc": "2026-12-16T18:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-16T18:00Z"
   }
  ]
 }
