@@ -1,21 +1,22 @@
 {
- "generated_utc": "2026-12-19T02:36:49Z",
+ "generated_utc": "2026-12-19T02:47:24Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-19T02:31:45Z",
-  "elapsed_s": 304.4,
-  "new_count": 1,
-  "errors": 385,
+  "run_utc": "2026-12-19T02:42:20Z",
+  "elapsed_s": 303.3,
+  "new_count": 0,
+  "errors": 410,
   "blocked_families": [],
-  "skipped_out_of_time": 967,
-  "direct_boards_ok": 1516,
-  "direct_boards_errors": 385,
+  "skipped_out_of_time": 960,
+  "direct_boards_ok": 1498,
+  "direct_boards_errors": 410,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -344,9 +345,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 73,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -740,7 +741,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 474,
+ "count": 471,
  "items": [
   {
    "company": "Qualcomm",
@@ -15054,102 +15055,6 @@
    "due_hour_utc": "2026-12-16T03:00Z",
    "due_half_hour_utc": "2026-12-16T03:00Z",
    "fast": true,
-   "send_slot_utc": "2026-12-16T03:00Z"
-  },
-  {
-   "company": "Collaborative Robotics",
-   "title": "AI Research Engineer Intern",
-   "location": "Seattle, WA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jobs.ashbyhq.com/cobot/4ebb8088-8efe-4944-b8fd-08747ef7db27/application?embed=true",
-   "posted_utc": "2026-12-16T00:00Z",
-   "posted_hours_ago": 2.6,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-16T02:35Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-16T02:40Z",
-   "due_hour_utc": "2026-12-16T03:00Z",
-   "due_half_hour_utc": "2026-12-16T03:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-16T03:00Z"
-  },
-  {
-   "company": "Collaborative Robotics",
-   "title": "Software Engineer Intern - Rising Senior Undergraduate - Agentic Robotics",
-   "location": "Santa Clara, CA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jobs.ashbyhq.com/cobot/413b33ca-8093-484e-9fc7-a434ed1e2686/application?embed=true",
-   "posted_utc": "2026-12-16T00:00Z",
-   "posted_hours_ago": 2.6,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-16T02:35Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-16T02:40Z",
-   "due_hour_utc": "2026-12-16T03:00Z",
-   "due_half_hour_utc": "2026-12-16T03:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-16T03:00Z"
-  },
-  {
-   "company": "Collaborative Robotics",
-   "title": "Software Engineer Intern - Autonomy",
-   "location": "Santa Clara, CA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jobs.ashbyhq.com/cobot/bd756ea5-7cd6-4c43-b9ea-2fc3bce3cca0/application?embed=true",
-   "posted_utc": "2026-12-16T00:00Z",
-   "posted_hours_ago": 2.6,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-16T02:35Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-16T02:40Z",
-   "due_hour_utc": "2026-12-16T03:00Z",
-   "due_half_hour_utc": "2026-12-16T03:00Z",
-   "fast": false,
    "send_slot_utc": "2026-12-16T03:00Z"
   }
  ],

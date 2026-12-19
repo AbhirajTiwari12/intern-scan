@@ -1,32 +1,8 @@
 {
- "run_utc": "2026-12-19T02:31:45Z",
- "elapsed_s": 304.4,
- "new_count": 1,
- "new": [
-  {
-   "company": "Qualcomm",
-   "title": "Support Engineering Intern",
-   "location": "Tijuana, B.C., MX",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": true,
-   "url": "https://qualcomm.eightfold.ai/careers/job/446722818022",
-   "posted_utc": "2026-12-18T00:00Z",
-   "posted_hours_ago": 26.5,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-19T02:31Z",
-   "terms": [],
-   "source": [
-    "direct:eightfold"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-19T02:42:20Z",
+ "elapsed_s": 303.3,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -40,7 +16,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 329,
+   "items": 330,
    "errors": 0
   },
   "applyguy": {
@@ -75,7 +51,7 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 40066,
+   "items": 40065,
    "errors": 19
   },
   "direct:ashby": {
@@ -94,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 23,
-   "items": 1082,
-   "errors": 83
+   "ok": 16,
+   "items": 903,
+   "errors": 97
   },
   "direct:google": {
    "ok": 1,
@@ -164,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
-   "items": 1141,
-   "errors": 2
+   "ok": 47,
+   "items": 916,
+   "errors": 13
   },
   "direct:ibm": {
    "ok": 1,
@@ -185,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 385,
+ "errors": 410,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 967,
+ "skipped_out_of_time": 960,
  "family_seconds": {
-  "jibe": 4294,
-  "workday": 1711,
-  "icims": 1706,
-  "lever": 238,
-  "oracle": 130,
-  "successfactors": 57,
-  "greenhouse": 48,
-  "ashby": 38,
-  "smartrecruiters": 25,
-  "eightfold": 20,
-  "bamboohr": 18,
-  "avature": 14,
-  "rippling": 13,
-  "workable": 8,
-  "tiktok": 5,
+  "jibe": 4292,
+  "icims": 1700,
+  "workday": 1693,
+  "successfactors": 274,
+  "oracle": 128,
+  "lever": 95,
+  "ashby": 57,
+  "greenhouse": 45,
+  "smartrecruiters": 27,
+  "bamboohr": 22,
+  "avature": 16,
+  "eightfold": 15,
+  "workable": 13,
+  "rippling": 8,
+  "tiktok": 4,
   "google": 3,
   "deshaw": 2,
-  "talentbrew": 2,
-  "amazon": 1,
+  "talentbrew": 1,
   "recruitee": 1,
   "ibm": 1,
-  "apple": 1
+  "amazon": 1,
+  "apple": 0
  }
 }
