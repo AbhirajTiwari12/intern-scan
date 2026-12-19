@@ -1,21 +1,22 @@
 {
- "generated_utc": "2026-12-19T00:44:05Z",
+ "generated_utc": "2026-12-19T00:54:17Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-19T00:39:02Z",
-  "elapsed_s": 302.9,
-  "new_count": 4,
-  "errors": 408,
+  "run_utc": "2026-12-19T00:49:13Z",
+  "elapsed_s": 303.4,
+  "new_count": 1,
+  "errors": 388,
   "blocked_families": [],
-  "skipped_out_of_time": 964,
-  "direct_boards_ok": 1496,
-  "direct_boards_errors": 408,
+  "skipped_out_of_time": 972,
+  "direct_boards_ok": 1508,
+  "direct_boards_errors": 388,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -275,7 +276,7 @@
    "company": "Waymo",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 316,
+   "postings": 315,
    "err": ""
   },
   {
@@ -344,9 +345,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 73,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -569,7 +570,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 753,
+   "postings": 754,
    "err": ""
   },
   {
@@ -667,7 +668,7 @@
    "company": "Zipline",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 266,
+   "postings": 263,
    "err": ""
   },
   {
@@ -740,8 +741,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 490,
+ "count": 487,
  "items": [
+  {
+   "company": "Leidos",
+   "title": "Technical Writing and Knowledge Management Intern",
+   "location": "6314 Remote/Teleworker US",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Technical-Writing-and-Knowledge-Management-Intern_R-00198791",
+   "posted_utc": "2026-12-18T18:49Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-19T00:49Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-19T00:54Z",
+   "due_hour_utc": "2026-12-19T01:00Z",
+   "due_half_hour_utc": "2026-12-19T01:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-19T01:00Z"
+  },
   {
    "company": "Impulse Space",
    "title": "Accounting Internship (Summer 2027)",
@@ -15512,131 +15543,6 @@
    "due_half_hour_utc": "2026-12-16T01:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-16T02:00Z"
-  },
-  {
-   "company": "M&T Bank",
-   "title": "Mortgage Servicing Analytics Intern",
-   "location": "Amherst, NY",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/21V?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-16T00:43Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-16T00:48Z",
-   "due_hour_utc": "2026-12-16T01:00Z",
-   "due_half_hour_utc": "2026-12-16T01:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-16T01:00Z"
-  },
-  {
-   "company": "Empire State Realty Trust",
-   "title": "AI Intern",
-   "location": "NYC; New York, NY",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jobs.lever.co/esrtreit/86ac6ccc-33d8-4130-8cf2-969a9a78c18d/apply",
-   "posted_utc": "2026-12-15T23:57Z",
-   "posted_hours_ago": 0.8,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-16T00:43Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify",
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-16T00:48Z",
-   "due_hour_utc": "2026-12-16T01:00Z",
-   "due_half_hour_utc": "2026-12-16T01:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-16T01:00Z"
-  },
-  {
-   "company": "WPS Health Solutions",
-   "title": "Data Analyst Intern",
-   "location": "Madison, WI",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=9a7f02a8-b34f-4fe3-b231-f8e57cf7b7e8",
-   "posted_utc": "2026-12-16T00:01Z",
-   "posted_hours_ago": 0.7,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-16T00:43Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-16T00:48Z",
-   "due_hour_utc": "2026-12-16T01:00Z",
-   "due_half_hour_utc": "2026-12-16T01:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-16T01:00Z"
-  },
-  {
-   "company": "GEICO",
-   "title": "Software and AI Intern",
-   "location": "Palo Alto, CA New York, NY Bethesda, MD",
-   "tier": "G4",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/222?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-16T00:43Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": true,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-16T00:48Z",
-   "due_hour_utc": "2026-12-16T01:00Z",
-   "due_half_hour_utc": "2026-12-16T01:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-16T01:00Z"
   }
  ],
  "backfill_count": 26,
