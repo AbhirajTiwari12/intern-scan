@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-19T20:05:58Z",
+ "generated_utc": "2026-12-19T20:16:15Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-19T20:00:55Z",
-  "elapsed_s": 303.4,
+  "run_utc": "2026-12-19T20:11:10Z",
+  "elapsed_s": 304.0,
   "new_count": 0,
-  "errors": 402,
+  "errors": 394,
   "blocked_families": [],
-  "skipped_out_of_time": 970,
-  "direct_boards_ok": 1496,
-  "direct_boards_errors": 402,
+  "skipped_out_of_time": 969,
+  "direct_boards_ok": 1505,
+  "direct_boards_errors": 394,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -326,7 +326,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -741,7 +741,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 392,
+ "count": 388,
  "items": [
   {
    "company": "Setpoint Medical Corporation",
@@ -12539,137 +12539,9 @@
    "due_half_hour_utc": "2026-12-16T20:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-16T21:00Z"
-  },
-  {
-   "company": "Alexion",
-   "title": "Statistical Programming Intern",
-   "location": "Boston, MA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://astrazeneca.wd3.myworkdayjobs.com/alexion/job/US---Boston---MA/Summer-2027-Statistical-Programming-Intern_R-266761",
-   "posted_utc": "2026-12-16T00:00Z",
-   "posted_hours_ago": 20.1,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-16T20:07Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-16T20:12Z",
-   "due_hour_utc": "2026-12-16T21:00Z",
-   "due_half_hour_utc": "2026-12-16T20:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-16T21:00Z"
-  },
-  {
-   "company": "UTA",
-   "title": "Data Reporting and Analytics Intern",
-   "location": "Salt Lake City, UT",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://rideuta.wd12.myworkdayjobs.com/uta/job/Salt-Lake-City-UT/Data-Reporting-and-Analytics-Intern_26-820",
-   "posted_utc": "2026-12-16T00:00Z",
-   "posted_hours_ago": 20.1,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-16T20:07Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-16T20:12Z",
-   "due_hour_utc": "2026-12-16T21:00Z",
-   "due_half_hour_utc": "2026-12-16T20:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-16T21:00Z"
-  },
-  {
-   "company": "Port Authority NY NJ",
-   "title": "Summer Intern - Data Analytics & Digital Products",
-   "location": "NYC",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jobs.jobvite.com/panynj/job/ok3dBfwV?nl=1&nl=1&fr=false",
-   "posted_utc": "2026-12-16T19:39Z",
-   "posted_hours_ago": 0.5,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-16T20:07Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-16T20:12Z",
-   "due_hour_utc": "2026-12-16T21:00Z",
-   "due_half_hour_utc": "2026-12-16T20:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-16T21:00Z"
-  },
-  {
-   "company": "SAAZ Micro",
-   "title": "Engineer Intern",
-   "location": "Camarillo, CA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://saaz.bamboohr.com/careers/56/",
-   "posted_utc": "2026-12-16T19:50Z",
-   "posted_hours_ago": 0.3,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-16T20:07Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-16T20:12Z",
-   "due_hour_utc": "2026-12-16T21:00Z",
-   "due_half_hour_utc": "2026-12-16T20:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-16T21:00Z"
   }
  ],
- "backfill_count": 23,
+ "backfill_count": 22,
  "backfill": [
   {
    "company": "Faculte",
@@ -13344,36 +13216,6 @@
    "due_half_hour_utc": "2026-12-17T00:00Z",
    "fast": true,
    "send_slot_utc": "2026-12-17T00:00Z"
-  },
-  {
-   "company": "Zipline",
-   "title": "Mechanical Engineer Intern (Summer 2027)",
-   "location": "South San Francisco, California, USA",
-   "tier": "B+",
-   "group": "top",
-   "crucial": true,
-   "group_label": "Top tier (B+ or above)",
-   "pursuing": false,
-   "url": "https://www.zipline.com/open-roles/7866071003?gh_jid=7866071003",
-   "posted_utc": "2026-08-18T16:31Z",
-   "posted_hours_ago": 2883.6,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-16T20:07Z",
-   "terms": [],
-   "source": [
-    "direct:greenhouse"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "top",
-   "published_utc": "2026-12-16T20:12Z",
-   "due_hour_utc": "2026-12-16T21:00Z",
-   "due_half_hour_utc": "2026-12-16T20:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-16T20:30Z"
   }
  ]
 }
