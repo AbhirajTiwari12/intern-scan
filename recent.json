@@ -1,27 +1,25 @@
 {
- "generated_utc": "2026-12-19T21:18:02Z",
+ "generated_utc": "2026-12-19T21:28:20Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-19T21:12:59Z",
-  "elapsed_s": 303.3,
+  "run_utc": "2026-12-19T21:23:16Z",
+  "elapsed_s": 304.0,
   "new_count": 0,
-  "errors": 491,
+  "errors": 393,
   "blocked_families": [],
-  "skipped_out_of_time": 956,
-  "direct_boards_ok": 1421,
-  "direct_boards_errors": 491,
+  "skipped_out_of_time": 964,
+  "direct_boards_ok": 1511,
+  "direct_boards_errors": 393,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
    "Groq",
-   "Hugging Face",
    "NVIDIA",
    "SIG",
    "xAI"
@@ -144,7 +142,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2642,
+   "postings": 2644,
    "err": ""
   },
   {
@@ -346,9 +344,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 73,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -451,9 +449,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": false,
+   "ok": true,
    "postings": 0,
-   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Intrinsic",
@@ -742,7 +740,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 374,
+ "count": 371,
  "items": [
   {
    "company": "T-Mobile",
@@ -12028,96 +12026,6 @@
    "due_half_hour_utc": "2026-12-16T22:00Z",
    "fast": false,
    "send_slot_utc": "2026-12-16T22:00Z"
-  },
-  {
-   "company": "Anduril",
-   "title": "2027 Software Engineer Intern - Connected Warfare",
-   "location": "Washington, District of Columbia, United States",
-   "tier": "A-",
-   "group": "top",
-   "crucial": true,
-   "group_label": "Top tier (B+ or above)",
-   "pursuing": false,
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5275839007?gh_jid=5275839007",
-   "posted_utc": "2026-12-16T21:16Z",
-   "posted_hours_ago": 0.1,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-16T21:19Z",
-   "terms": [],
-   "source": [
-    "direct:greenhouse"
-   ],
-   "eligibility": "us_person",
-   "eligibility_note": "nship to continue academic studies for at least one quarter or semester. &nbsp; Must be a U.S. Person due to required access to U.S. export-controlled information or facilities; U.S. clearanc",
-   "citizen_heavy_company": true,
-   "dc_area": true,
-   "critical": false,
-   "section": "top",
-   "published_utc": "2026-12-16T21:24Z",
-   "due_hour_utc": "2026-12-16T22:00Z",
-   "due_half_hour_utc": "2026-12-16T21:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-16T21:30Z"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Security Research: Internship Opportunities, SPEAR Team",
-   "location": "Redmond, WA, US",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114594",
-   "posted_utc": "2026-12-16T21:00Z",
-   "posted_hours_ago": 0.3,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-16T21:19Z",
-   "terms": [],
-   "source": [
-    "direct:eightfold"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-16T21:24Z",
-   "due_hour_utc": "2026-12-16T22:00Z",
-   "due_half_hour_utc": "2026-12-16T21:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-16T21:30Z"
-  },
-  {
-   "company": "Samsung Research America Internship",
-   "title": "2027 Summer Intern, Speech Research (Voice Isolation)",
-   "location": "665 Clyde Avenue, Mountain...",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/greenhouse-samsungresearchamericainternship-8983715002?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-16T21:19Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-16T21:24Z",
-   "due_hour_utc": "2026-12-16T22:00Z",
-   "due_half_hour_utc": "2026-12-16T21:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-16T21:30Z"
   }
  ],
  "backfill_count": 22,
