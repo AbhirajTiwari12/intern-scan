@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-19T02:42:20Z",
+ "run_utc": "2026-12-19T02:52:34Z",
  "elapsed_s": 303.3,
- "new_count": 0,
- "new": [],
+ "new_count": 1,
+ "new": [
+  {
+   "company": "IBM",
+   "title": "Intern SAP AI and Process Automation Specialist \u2013 2027",
+   "location": "Bedford, CA",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=146962",
+   "posted_utc": "2026-12-18T12:00Z",
+   "posted_hours_ago": 14.9,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-19T02:52Z",
+   "terms": [],
+   "source": [
+    "direct:ibm"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -16,12 +40,12 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 330,
+   "items": 329,
    "errors": 0
   },
   "applyguy": {
    "ok": 1,
-   "items": 336,
+   "items": 338,
    "errors": 0
   },
   "swejoblists": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 16,
-   "items": 903,
-   "errors": 97
+   "ok": 15,
+   "items": 964,
+   "errors": 93
   },
   "direct:google": {
    "ok": 1,
@@ -100,9 +124,9 @@
    "errors": 6
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 473,
-   "errors": 0
+   "ok": 9,
+   "items": 416,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 61,
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 47,
-   "items": 916,
-   "errors": 13
+   "ok": 58,
+   "items": 1141,
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 410,
+ "errors": 396,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 960,
+ "skipped_out_of_time": 965,
  "family_seconds": {
-  "jibe": 4292,
-  "icims": 1700,
-  "workday": 1693,
-  "successfactors": 274,
-  "oracle": 128,
-  "lever": 95,
-  "ashby": 57,
-  "greenhouse": 45,
-  "smartrecruiters": 27,
-  "bamboohr": 22,
-  "avature": 16,
-  "eightfold": 15,
-  "workable": 13,
-  "rippling": 8,
-  "tiktok": 4,
+  "jibe": 4297,
+  "icims": 1714,
+  "workday": 1695,
+  "oracle": 132,
+  "lever": 102,
+  "greenhouse": 65,
+  "successfactors": 59,
+  "ashby": 41,
+  "eightfold": 35,
+  "smartrecruiters": 24,
+  "bamboohr": 18,
+  "avature": 14,
+  "rippling": 11,
+  "workable": 10,
+  "tiktok": 5,
   "google": 3,
-  "deshaw": 2,
-  "talentbrew": 1,
-  "recruitee": 1,
-  "ibm": 1,
   "amazon": 1,
-  "apple": 0
+  "deshaw": 1,
+  "recruitee": 1,
+  "talentbrew": 1,
+  "apple": 1,
+  "ibm": 0
  }
 }
