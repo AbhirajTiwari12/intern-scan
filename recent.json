@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-19T04:10:05Z",
+ "generated_utc": "2026-12-19T04:20:29Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-19T04:05:00Z",
-  "elapsed_s": 304.0,
-  "new_count": 0,
-  "errors": 381,
+  "run_utc": "2026-12-19T04:15:25Z",
+  "elapsed_s": 304.2,
+  "new_count": 3,
+  "errors": 464,
   "blocked_families": [],
-  "skipped_out_of_time": 976,
-  "direct_boards_ok": 1511,
-  "direct_boards_errors": 381,
+  "skipped_out_of_time": 969,
+  "direct_boards_ok": 1435,
+  "direct_boards_errors": 464,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -21,6 +21,7 @@
    "GM",
    "Google DeepMind",
    "Groq",
+   "Hugging Face",
    "NVIDIA",
    "SIG",
    "xAI"
@@ -367,7 +368,7 @@
    "company": "Cohere",
    "ats": "ashby",
    "ok": true,
-   "postings": 134,
+   "postings": 135,
    "err": ""
   },
   {
@@ -450,9 +451,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": true,
+   "ok": false,
    "postings": 0,
-   "err": ""
+   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Intrinsic",
@@ -741,8 +742,98 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 464,
+ "count": 467,
  "items": [
+  {
+   "company": "Airbus",
+   "title": "#DISCOVER I 2027-2028 TECHNOLOGY PARTNERSHIPS INTERN",
+   "location": "Getafe Area",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe-Area/XMLNAME--DISCOVER-I-2027-2028-TECHNOLOGY-PARTNERSHIPS-INTERN_JR10457370",
+   "posted_utc": "2026-12-18T22:15Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-19T04:15Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-19T04:20Z",
+   "due_hour_utc": "2026-12-19T05:00Z",
+   "due_half_hour_utc": "2026-12-19T04:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-19T05:00Z"
+  },
+  {
+   "company": "Airbus",
+   "title": "Intern in Dynamic Systems (f/m)",
+   "location": "Lodz",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Lodz/Intern-in-Dynamic-Systems--f-m-_JR10467152",
+   "posted_utc": "2026-12-18T22:15Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-19T04:15Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-19T04:20Z",
+   "due_hour_utc": "2026-12-19T05:00Z",
+   "due_half_hour_utc": "2026-12-19T04:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-19T05:00Z"
+  },
+  {
+   "company": "Airbus",
+   "title": "IT Supporter Trainee",
+   "location": "Copenhagen",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Copenhagen/IT-Supporter-Trainee_JR10467505",
+   "posted_utc": "2026-12-18T22:15Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-19T04:15Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-19T04:20Z",
+   "due_hour_utc": "2026-12-19T05:00Z",
+   "due_half_hour_utc": "2026-12-19T04:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-19T05:00Z"
+  },
   {
    "company": "TikTok",
    "title": "Business Analyst - Intern (GBS) - 2027 Start",

@@ -1,8 +1,78 @@
 {
- "run_utc": "2026-12-19T04:05:00Z",
- "elapsed_s": 304.0,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-19T04:15:25Z",
+ "elapsed_s": 304.2,
+ "new_count": 3,
+ "new": [
+  {
+   "company": "Airbus",
+   "title": "#DISCOVER I 2027-2028 TECHNOLOGY PARTNERSHIPS INTERN",
+   "location": "Getafe Area",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe-Area/XMLNAME--DISCOVER-I-2027-2028-TECHNOLOGY-PARTNERSHIPS-INTERN_JR10457370",
+   "posted_utc": "2026-12-18T22:15Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-19T04:15Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Airbus",
+   "title": "Intern in Dynamic Systems (f/m)",
+   "location": "Lodz",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Lodz/Intern-in-Dynamic-Systems--f-m-_JR10467152",
+   "posted_utc": "2026-12-18T22:15Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-19T04:15Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Airbus",
+   "title": "IT Supporter Trainee",
+   "location": "Copenhagen",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Copenhagen/IT-Supporter-Trainee_JR10467505",
+   "posted_utc": "2026-12-18T22:15Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-19T04:15Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -16,12 +86,12 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 329,
+   "items": 330,
    "errors": 0
   },
   "applyguy": {
    "ok": 1,
-   "items": 336,
+   "items": 335,
    "errors": 0
   },
   "swejoblists": {
@@ -51,12 +121,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 40064,
+   "items": 40063,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 387,
-   "items": 16869,
+   "items": 16870,
    "errors": 17
   },
   "direct:apple": {
@@ -70,9 +140,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 18,
-   "items": 1189,
-   "errors": 79
+   "ok": 21,
+   "items": 1142,
+   "errors": 83
   },
   "direct:google": {
    "ok": 1,
@@ -90,14 +160,14 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7143,
-   "errors": 3
+   "ok": 138,
+   "items": 7028,
+   "errors": 4
   },
   "direct:workable": {
-   "ok": 78,
-   "items": 272,
-   "errors": 6
+   "ok": 0,
+   "items": 0,
+   "errors": 84
   },
   "direct:eightfold": {
    "ok": 10,
@@ -161,32 +231,32 @@
   }
  },
  "blocked_families": [],
- "errors": 381,
+ "errors": 464,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 976,
+ "skipped_out_of_time": 969,
  "family_seconds": {
-  "jibe": 4296,
-  "workday": 1715,
-  "icims": 1707,
-  "lever": 169,
-  "oracle": 160,
-  "eightfold": 49,
-  "greenhouse": 44,
-  "ashby": 40,
-  "smartrecruiters": 39,
-  "successfactors": 29,
-  "avature": 14,
-  "bamboohr": 13,
-  "rippling": 13,
-  "workable": 7,
+  "workable": 5051,
+  "jibe": 4293,
+  "workday": 1686,
+  "icims": 1650,
+  "oracle": 161,
+  "lever": 110,
+  "successfactors": 55,
+  "ashby": 45,
+  "greenhouse": 42,
+  "smartrecruiters": 34,
+  "eightfold": 32,
+  "bamboohr": 20,
+  "avature": 17,
+  "rippling": 8,
   "tiktok": 5,
   "google": 3,
-  "deshaw": 2,
-  "recruitee": 1,
+  "deshaw": 1,
   "talentbrew": 1,
+  "recruitee": 1,
   "ibm": 1,
   "amazon": 1,
-  "apple": 1
+  "apple": 0
  }
 }
