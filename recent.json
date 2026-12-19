@@ -1,22 +1,21 @@
 {
- "generated_utc": "2026-12-18T23:52:53Z",
+ "generated_utc": "2026-12-19T00:03:09Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-18T23:47:49Z",
-  "elapsed_s": 304.0,
-  "new_count": 5,
-  "errors": 396,
+  "run_utc": "2026-12-18T23:58:04Z",
+  "elapsed_s": 305.2,
+  "new_count": 0,
+  "errors": 407,
   "blocked_families": [],
-  "skipped_out_of_time": 962,
+  "skipped_out_of_time": 951,
   "direct_boards_ok": 1510,
-  "direct_boards_errors": 396,
+  "direct_boards_errors": 407,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -115,7 +114,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3584,
+   "postings": 3585,
    "err": ""
   },
   {
@@ -143,7 +142,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2635,
+   "postings": 2636,
    "err": ""
   },
   {
@@ -241,7 +240,7 @@
    "company": "Perplexity",
    "ats": "ashby",
    "ok": true,
-   "postings": 153,
+   "postings": 152,
    "err": ""
   },
   {
@@ -345,9 +344,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 73,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -430,7 +429,7 @@
    "company": "Harvey",
    "ats": "ashby",
    "ok": true,
-   "postings": 317,
+   "postings": 318,
    "err": ""
   },
   {
@@ -528,7 +527,7 @@
    "company": "Palantir",
    "ats": "lever",
    "ok": true,
-   "postings": 314,
+   "postings": 315,
    "err": ""
   },
   {
@@ -703,7 +702,7 @@
    "company": "Reliable Robotics",
    "ats": "ashby",
    "ok": true,
-   "postings": 67,
+   "postings": 66,
    "err": ""
   },
   {
