@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-19T18:44:00Z",
+ "generated_utc": "2026-12-19T18:54:15Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-19T18:38:57Z",
-  "elapsed_s": 303.1,
+  "run_utc": "2026-12-19T18:49:11Z",
+  "elapsed_s": 304.1,
   "new_count": 0,
-  "errors": 382,
+  "errors": 394,
   "blocked_families": [],
-  "skipped_out_of_time": 977,
-  "direct_boards_ok": 1509,
-  "direct_boards_errors": 382,
+  "skipped_out_of_time": 970,
+  "direct_boards_ok": 1504,
+  "direct_boards_errors": 394,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -59,7 +59,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 907,
+   "postings": 906,
    "err": ""
   },
   {
@@ -326,7 +326,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -741,7 +741,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 411,
+ "count": 410,
  "items": [
   {
    "company": "Teleflex",
@@ -13207,36 +13207,6 @@
    "critical": false,
    "section": "3",
    "published_utc": "2026-12-16T19:00Z",
-   "due_hour_utc": "2026-12-16T19:00Z",
-   "due_half_hour_utc": "2026-12-16T19:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-16T19:00Z"
-  },
-  {
-   "company": "Target",
-   "title": "Inventory Analyst Intern - Minneapolis, MN (Starting Summer, 2027)",
-   "location": "Minneapolis, MN",
-   "tier": "G4",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-target-targetcareers-R0000450965?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-16T18:45Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-16T18:50Z",
    "due_hour_utc": "2026-12-16T19:00Z",
    "due_half_hour_utc": "2026-12-16T19:00Z",
    "fast": false,
