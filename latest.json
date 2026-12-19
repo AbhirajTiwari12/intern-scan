@@ -1,12 +1,12 @@
 {
- "run_utc": "2026-12-19T14:32:02Z",
- "elapsed_s": 304.1,
+ "run_utc": "2026-12-19T14:42:30Z",
+ "elapsed_s": 303.4,
  "new_count": 0,
  "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18365,
+   "items": 18357,
    "errors": 0
   },
   "zapply": {
@@ -56,7 +56,7 @@
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16868,
+   "items": 16869,
    "errors": 18
   },
   "direct:apple": {
@@ -70,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 26,
-   "items": 1513,
-   "errors": 74
+   "ok": 14,
+   "items": 852,
+   "errors": 95
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +90,9 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 138,
-   "items": 7038,
-   "errors": 4
+   "ok": 139,
+   "items": 7144,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 78,
@@ -131,7 +131,7 @@
   },
   "direct:tiktok": {
    "ok": 1,
-   "items": 310,
+   "items": 311,
    "errors": 0
   },
   "direct:talentbrew": {
@@ -140,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1139,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 376,
+ "errors": 397,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 973,
+ "skipped_out_of_time": 964,
  "family_seconds": {
-  "jibe": 4300,
-  "icims": 1714,
-  "workday": 1650,
-  "oracle": 141,
-  "lever": 137,
-  "greenhouse": 86,
-  "successfactors": 58,
-  "ashby": 55,
-  "smartrecruiters": 28,
-  "eightfold": 26,
-  "bamboohr": 23,
+  "jibe": 4294,
+  "workday": 1781,
+  "icims": 1700,
+  "oracle": 131,
+  "successfactors": 72,
+  "ashby": 49,
+  "greenhouse": 44,
+  "lever": 43,
+  "eightfold": 34,
+  "smartrecruiters": 26,
+  "bamboohr": 22,
   "avature": 17,
   "workable": 13,
   "rippling": 8,
-  "tiktok": 6,
+  "tiktok": 4,
   "google": 3,
   "recruitee": 2,
-  "deshaw": 2,
+  "deshaw": 1,
+  "talentbrew": 1,
   "amazon": 1,
   "ibm": 1,
-  "talentbrew": 1,
   "apple": 0
  }
 }
