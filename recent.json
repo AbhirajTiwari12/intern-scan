@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-19T13:56:07Z",
+ "generated_utc": "2026-12-19T14:06:23Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-19T13:51:02Z",
-  "elapsed_s": 304.3,
-  "new_count": 1,
-  "errors": 405,
+  "run_utc": "2026-12-19T14:01:16Z",
+  "elapsed_s": 306.4,
+  "new_count": 0,
+  "errors": 404,
   "blocked_families": [],
-  "skipped_out_of_time": 960,
-  "direct_boards_ok": 1503,
-  "direct_boards_errors": 405,
+  "skipped_out_of_time": 963,
+  "direct_boards_ok": 1501,
+  "direct_boards_errors": 404,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -22,6 +22,7 @@
    "Google DeepMind",
    "Groq",
    "NVIDIA",
+   "Netflix",
    "SIG",
    "xAI"
   ]
@@ -499,9 +500,9 @@
   {
    "company": "Netflix",
    "ats": "eightfold",
-   "ok": true,
+   "ok": false,
    "postings": 12,
-   "err": ""
+   "err": "{\"ats\": \"eightfold\", \"host\": \"explore.jobs.netflix.net\", \"slug\": \"netflix\"}: HTTPError HTTP Error 429: TOO MANY REQUESTS"
   },
   {
    "company": "Notion",
