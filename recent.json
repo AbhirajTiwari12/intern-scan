@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-19T08:37:01Z",
+ "generated_utc": "2026-12-19T08:47:10Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-19T08:31:56Z",
-  "elapsed_s": 305.5,
+  "run_utc": "2026-12-19T08:42:07Z",
+  "elapsed_s": 302.8,
   "new_count": 0,
-  "errors": 418,
+  "errors": 415,
   "blocked_families": [],
-  "skipped_out_of_time": 942,
-  "direct_boards_ok": 1508,
-  "direct_boards_errors": 418,
+  "skipped_out_of_time": 949,
+  "direct_boards_ok": 1504,
+  "direct_boards_errors": 415,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -122,7 +122,7 @@
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 742,
+   "postings": 741,
    "err": ""
   },
   {
@@ -326,7 +326,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -347,7 +347,7 @@
    "ats": "workday",
    "ok": false,
    "postings": 73,
-   "err": ".com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: JSONDecodeError Expecting value: line 1 column 1 (char 0)"
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -711,7 +711,7 @@
    "ats": "workday",
    "ok": false,
    "postings": 141,
-   "err": "rs.wd5.myworkdayjobs.com\", \"site\": \"Careers_GM\", \"tenant\": \"generalmotors\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "ayjobs.com\", \"site\": \"Careers_GM\", \"tenant\": \"generalmotors\"}: JSONDecodeError Expecting value: line 1 column 1 (char 0)"
   }
  ],
  "sections": [
@@ -741,7 +741,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 460,
+ "count": 459,
  "items": [
   {
    "company": "JPMorgan",
@@ -14694,36 +14694,6 @@
    "due_half_hour_utc": "2026-12-16T09:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-16T10:00Z"
-  },
-  {
-   "company": "Crane Co.",
-   "title": "Test Engineering Intern (Electrical Test)",
-   "location": "Burbank, California",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-cranecompany-careers-JR103012?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-16T08:32Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-16T08:38Z",
-   "due_hour_utc": "2026-12-16T09:00Z",
-   "due_half_hour_utc": "2026-12-16T09:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-16T09:00Z"
   }
  ],
  "backfill_count": 25,
