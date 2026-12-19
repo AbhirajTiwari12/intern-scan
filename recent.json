@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-19T22:40:18Z",
+ "generated_utc": "2026-12-19T22:50:35Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-19T22:35:14Z",
-  "elapsed_s": 304.1,
+  "run_utc": "2026-12-19T22:45:30Z",
+  "elapsed_s": 304.5,
   "new_count": 0,
-  "errors": 398,
+  "errors": 401,
   "blocked_families": [],
-  "skipped_out_of_time": 963,
-  "direct_boards_ok": 1507,
-  "direct_boards_errors": 398,
+  "skipped_out_of_time": 954,
+  "direct_boards_ok": 1513,
+  "direct_boards_errors": 401,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -23,6 +23,7 @@
    "Groq",
    "NVIDIA",
    "SIG",
+   "Zoox",
    "xAI"
   ]
  },
@@ -326,7 +327,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -674,9 +675,9 @@
   {
    "company": "Zoox",
    "ats": "lever",
-   "ok": true,
+   "ok": false,
    "postings": 272,
-   "err": ""
+   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"zoox\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "ASML",
@@ -741,7 +742,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 356,
+ "count": 355,
  "items": [
   {
    "company": "Propio",
@@ -11545,36 +11546,6 @@
    "due_hour_utc": "2026-12-16T23:00Z",
    "due_half_hour_utc": "2026-12-16T23:00Z",
    "fast": false,
-   "send_slot_utc": "2026-12-16T23:00Z"
-  },
-  {
-   "company": "Honeywell",
-   "title": "User Experience Design Intern (Bachelor's)",
-   "location": "Atlanta, GA, United States",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159357",
-   "posted_utc": "2026-12-16T12:00Z",
-   "posted_hours_ago": 10.7,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-16T22:41Z",
-   "terms": [],
-   "source": [
-    "direct:oracle"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-16T22:46Z",
-   "due_hour_utc": "2026-12-16T23:00Z",
-   "due_half_hour_utc": "2026-12-16T23:00Z",
-   "fast": true,
    "send_slot_utc": "2026-12-16T23:00Z"
   }
  ],
