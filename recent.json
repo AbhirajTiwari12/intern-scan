@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-19T07:25:03Z",
+ "generated_utc": "2026-12-19T07:35:16Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-19T07:19:57Z",
-  "elapsed_s": 305.5,
+  "run_utc": "2026-12-19T07:30:10Z",
+  "elapsed_s": 305.4,
   "new_count": 0,
-  "errors": 433,
+  "errors": 478,
   "blocked_families": [],
-  "skipped_out_of_time": 934,
-  "direct_boards_ok": 1501,
-  "direct_boards_errors": 433,
+  "skipped_out_of_time": 896,
+  "direct_boards_ok": 1494,
+  "direct_boards_errors": 478,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -102,7 +102,7 @@
    "ats": "workday",
    "ok": false,
    "postings": 266,
-   "err": "myworkdayjobs.com\", \"site\": \"NVIDIAExternalCareerSite\", \"tenant\": \"nvidia\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "com\", \"site\": \"NVIDIAExternalCareerSite\", \"tenant\": \"nvidia\"}: JSONDecodeError Expecting value: line 1 column 1 (char 0)"
   },
   {
    "company": "Physical Intelligence",
