@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-19T00:13:21Z",
+ "generated_utc": "2026-12-19T00:23:38Z",
  "window_hours": 72,
  "rule": "Alert every row whose published_utc is after the last alert you sent (or, with no memory, in the 60 minutes before this run). published_utc is set once per posting, so a row never changes or comes back.",
- "count": 120,
+ "count": 118,
  "items": [
   {
    "company": "Amazon",
@@ -3584,70 +3584,6 @@
    "due_half_hour_utc": "2026-12-16T01:00Z",
    "fast": true,
    "send_slot_utc": "2026-12-16T01:00Z"
-  },
-  {
-   "company": "Meta",
-   "title": "Optical Engineer Intern - Display Systems Engineering",
-   "location": "Redmond, WA",
-   "tier": "A-",
-   "group": "top",
-   "crucial": true,
-   "group_label": "Top tier (B+ or above)",
-   "pursuing": false,
-   "url": "https://www.metacareers.com/jobs/1468763265366666",
-   "posted_utc": "2026-12-15T23:41Z",
-   "posted_hours_ago": 0.5,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-16T00:13Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-16T00:18Z",
-   "due_hour_utc": "2026-12-16T01:00Z",
-   "due_half_hour_utc": "2026-12-16T00:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-16T00:30Z"
-  },
-  {
-   "company": "Meta",
-   "title": "Research Intern - Machine Perception for Input and Interaction",
-   "location": "Sunnyvale, CA",
-   "tier": "A-",
-   "group": "top",
-   "crucial": true,
-   "group_label": "Top tier (B+ or above)",
-   "pursuing": false,
-   "url": "https://www.metacareers.com/jobs/2621256928341063",
-   "posted_utc": "2026-12-15T23:41Z",
-   "posted_hours_ago": 0.5,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-16T00:13Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-16T00:18Z",
-   "due_hour_utc": "2026-12-16T01:00Z",
-   "due_half_hour_utc": "2026-12-16T00:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-16T00:30Z"
   }
  ]
 }

@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-19T00:13:21Z",
+ "generated_utc": "2026-12-19T00:23:38Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-19T00:08:18Z",
-  "elapsed_s": 303.1,
-  "new_count": 4,
-  "errors": 392,
+  "run_utc": "2026-12-19T00:18:34Z",
+  "elapsed_s": 304.4,
+  "new_count": 0,
+  "errors": 397,
   "blocked_families": [],
-  "skipped_out_of_time": 969,
+  "skipped_out_of_time": 964,
   "direct_boards_ok": 1507,
-  "direct_boards_errors": 392,
+  "direct_boards_errors": 397,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -31,7 +31,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 727,
+   "postings": 728,
    "err": ""
   },
   {
@@ -80,7 +80,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 747,
+   "postings": 746,
    "err": ""
   },
   {
@@ -297,7 +297,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 188,
+   "postings": 189,
    "err": ""
   },
   {
@@ -395,7 +395,7 @@
    "company": "Etched",
    "ats": "ashby",
    "ok": true,
-   "postings": 130,
+   "postings": 129,
    "err": ""
   },
   {
@@ -605,7 +605,7 @@
    "company": "Skydio",
    "ats": "ashby",
    "ok": true,
-   "postings": 196,
+   "postings": 197,
    "err": ""
   },
   {
@@ -741,7 +741,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 496,
+ "count": 490,
  "items": [
   {
    "company": "Amazon",
@@ -15631,198 +15631,6 @@
    "critical": false,
    "section": "3",
    "published_utc": "2026-12-16T00:28Z",
-   "due_hour_utc": "2026-12-16T01:00Z",
-   "due_half_hour_utc": "2026-12-16T00:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-16T01:00Z"
-  },
-  {
-   "company": "Meta",
-   "title": "Optical Engineer Intern - Display Systems Engineering",
-   "location": "Redmond, WA",
-   "tier": "A-",
-   "group": "top",
-   "crucial": true,
-   "group_label": "Top tier (B+ or above)",
-   "pursuing": false,
-   "url": "https://www.metacareers.com/jobs/1468763265366666",
-   "posted_utc": "2026-12-15T23:41Z",
-   "posted_hours_ago": 0.5,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-16T00:13Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-16T00:18Z",
-   "due_hour_utc": "2026-12-16T01:00Z",
-   "due_half_hour_utc": "2026-12-16T00:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-16T00:30Z"
-  },
-  {
-   "company": "Meta",
-   "title": "Research Intern - Machine Perception for Input and Interaction",
-   "location": "Sunnyvale, CA",
-   "tier": "A-",
-   "group": "top",
-   "crucial": true,
-   "group_label": "Top tier (B+ or above)",
-   "pursuing": false,
-   "url": "https://www.metacareers.com/jobs/2621256928341063",
-   "posted_utc": "2026-12-15T23:41Z",
-   "posted_hours_ago": 0.5,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-16T00:13Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-16T00:18Z",
-   "due_hour_utc": "2026-12-16T01:00Z",
-   "due_half_hour_utc": "2026-12-16T00:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-16T00:30Z"
-  },
-  {
-   "company": "Angi",
-   "title": "AI Data Engineering Intern",
-   "location": "Remote in USA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jobs.ashbyhq.com/angi/e8e186ed-5d32-4783-9c6a-7d5ad706a531/application?embed=true",
-   "posted_utc": "2026-12-15T00:00Z",
-   "posted_hours_ago": 24.2,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-16T00:13Z",
-   "terms": [
-    "Winter 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-16T00:18Z",
-   "due_hour_utc": "2026-12-16T01:00Z",
-   "due_half_hour_utc": "2026-12-16T00:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-16T01:00Z"
-  },
-  {
-   "company": "Neptune Medical",
-   "title": "FPGA and Embedded Vision Engineer Co-op",
-   "location": "Burlingame, CA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://job-boards.greenhouse.io/neptunemedical/jobs/4764895005",
-   "posted_utc": "2026-12-15T22:41Z",
-   "posted_hours_ago": 1.5,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-16T00:13Z",
-   "terms": [
-    "Winter 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-16T00:18Z",
-   "due_hour_utc": "2026-12-16T01:00Z",
-   "due_half_hour_utc": "2026-12-16T00:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-16T01:00Z"
-  },
-  {
-   "company": "nLIGHT",
-   "title": "Electrical Engineering Intern",
-   "location": "Camas, WA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jobs.jobvite.com/nlight/job/oYfaBfwI?nl=1&nl=1&fr=false",
-   "posted_utc": "2026-12-15T23:39Z",
-   "posted_hours_ago": 0.6,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-16T00:13Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-16T00:18Z",
-   "due_hour_utc": "2026-12-16T01:00Z",
-   "due_half_hour_utc": "2026-12-16T00:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-16T01:00Z"
-  },
-  {
-   "company": "Allen Lund Company",
-   "title": "Data Integrity Intern",
-   "location": "Orlando, FL",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://allenlundcompany.applytojob.com/apply/S220lDsYIg/Data-Integrity-Intern",
-   "posted_utc": "2026-12-15T23:49Z",
-   "posted_hours_ago": 0.4,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-16T00:13Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-16T00:18Z",
    "due_hour_utc": "2026-12-16T01:00Z",
    "due_half_hour_utc": "2026-12-16T00:30Z",
    "fast": false,
