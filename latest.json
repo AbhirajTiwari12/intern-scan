@@ -1,12 +1,38 @@
 {
- "run_utc": "2026-12-19T03:02:54Z",
- "elapsed_s": 305.4,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-19T03:13:09Z",
+ "elapsed_s": 304.1,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Redwood Research",
+   "title": "Empirical Research Intern",
+   "location": "Berkeley, CA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.ashbyhq.com/redwoodresearch/15c935f7-bdd3-4a58-aa6d-3686e85f8b24/application?embed=true",
+   "posted_utc": "2026-12-19T00:00Z",
+   "posted_hours_ago": 3.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-19T03:13Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18362,
+   "items": 18364,
    "errors": 0
   },
   "zapply": {
@@ -21,7 +47,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 337,
+   "items": 336,
    "errors": 0
   },
   "swejoblists": {
@@ -70,9 +96,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 11,
-   "items": 716,
-   "errors": 97
+   "ok": 16,
+   "items": 840,
+   "errors": 88
   },
   "direct:google": {
    "ok": 1,
@@ -140,9 +166,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1141,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,31 +187,31 @@
   }
  },
  "blocked_families": [],
- "errors": 422,
+ "errors": 414,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 965,
+ "skipped_out_of_time": 969,
  "family_seconds": {
-  "jibe": 4296,
-  "workday": 1713,
-  "icims": 1710,
-  "oracle": 502,
-  "lever": 240,
-  "greenhouse": 51,
-  "ashby": 49,
-  "successfactors": 40,
-  "smartrecruiters": 35,
-  "eightfold": 24,
-  "bamboohr": 15,
+  "jibe": 4295,
+  "workday": 1674,
+  "icims": 1668,
+  "oracle": 497,
+  "lever": 128,
+  "greenhouse": 66,
+  "successfactors": 64,
+  "ashby": 47,
+  "smartrecruiters": 28,
+  "eightfold": 20,
+  "bamboohr": 17,
   "avature": 15,
   "rippling": 11,
-  "workable": 8,
-  "tiktok": 5,
-  "google": 4,
-  "deshaw": 2,
+  "workable": 10,
+  "tiktok": 4,
+  "google": 3,
+  "talentbrew": 1,
+  "deshaw": 1,
   "amazon": 1,
   "recruitee": 1,
-  "talentbrew": 1,
   "ibm": 1,
   "apple": 1
  }
