@@ -1,8 +1,78 @@
 {
- "run_utc": "2026-12-19T02:01:04Z",
- "elapsed_s": 304.2,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-19T02:11:17Z",
+ "elapsed_s": 305.4,
+ "new_count": 3,
+ "new": [
+  {
+   "company": "ZF",
+   "title": "Digitalization Intern",
+   "location": "",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://jobs.zf.com/job/Juarez-Digitalization-Intern/1459441033/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-19T02:11Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Paccar",
+   "title": "310T Heavy Diesel Apprentice 1",
+   "location": "",
+   "tier": "G4",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://jobs.paccar.com/job/Mississauga-310T-Heavy-Diesel-Apprentice-1-ON/1450506833/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-19T02:11Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Zurich Insurance",
+   "title": "Credit Research Intern",
+   "location": "",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://www.careers.zurich.com/job/Barcelona-Credit-Research-Intern/1375558957/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-19T02:11Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,12 +121,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 40062,
+   "items": 40065,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 387,
-   "items": 16870,
+   "items": 16871,
    "errors": 17
   },
   "direct:apple": {
@@ -70,9 +140,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 40,
-   "items": 2613,
-   "errors": 69
+   "ok": 22,
+   "items": 1115,
+   "errors": 76
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +160,9 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 137,
-   "items": 7090,
-   "errors": 5
+   "ok": 139,
+   "items": 7143,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 78,
@@ -125,9 +195,9 @@
    "errors": 0
   },
   "direct:oracle": {
-   "ok": 99,
-   "items": 4140,
-   "errors": 4
+   "ok": 101,
+   "items": 4240,
+   "errors": 2
   },
   "direct:tiktok": {
    "ok": 1,
@@ -151,7 +221,7 @@
   },
   "direct:bamboohr": {
    "ok": 47,
-   "items": 827,
+   "items": 826,
    "errors": 0
   },
   "direct:recruitee": {
@@ -161,32 +231,32 @@
   }
  },
  "blocked_families": [],
- "errors": 377,
+ "errors": 380,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 964,
+ "skipped_out_of_time": 975,
  "family_seconds": {
-  "jibe": 4241,
-  "workday": 1715,
-  "icims": 1683,
-  "lever": 356,
-  "oracle": 178,
-  "successfactors": 59,
-  "ashby": 52,
-  "eightfold": 49,
-  "greenhouse": 47,
-  "smartrecruiters": 27,
-  "bamboohr": 15,
+  "jibe": 4294,
+  "icims": 1710,
+  "workday": 1665,
+  "lever": 250,
+  "oracle": 146,
+  "ashby": 51,
+  "greenhouse": 46,
+  "eightfold": 44,
+  "successfactors": 42,
+  "smartrecruiters": 24,
+  "bamboohr": 14,
   "avature": 14,
   "rippling": 12,
-  "workable": 10,
-  "tiktok": 6,
+  "workable": 7,
+  "tiktok": 4,
   "google": 3,
   "deshaw": 2,
-  "ibm": 1,
-  "talentbrew": 1,
-  "recruitee": 1,
+  "talentbrew": 2,
   "amazon": 1,
+  "recruitee": 1,
+  "ibm": 1,
   "apple": 1
  }
 }
