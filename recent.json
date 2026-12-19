@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-19T01:14:51Z",
+ "generated_utc": "2026-12-19T01:25:08Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-19T01:09:46Z",
+  "run_utc": "2026-12-19T01:20:02Z",
   "elapsed_s": 305.5,
   "new_count": 1,
-  "errors": 373,
+  "errors": 403,
   "blocked_families": [],
-  "skipped_out_of_time": 979,
-  "direct_boards_ok": 1516,
-  "direct_boards_errors": 373,
+  "skipped_out_of_time": 961,
+  "direct_boards_ok": 1504,
+  "direct_boards_errors": 403,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -22,7 +22,6 @@
    "Google DeepMind",
    "Groq",
    "NVIDIA",
-   "Netflix",
    "SIG",
    "xAI"
   ]
@@ -144,7 +143,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2641,
+   "postings": 2642,
    "err": ""
   },
   {
@@ -500,9 +499,9 @@
   {
    "company": "Netflix",
    "ats": "eightfold",
-   "ok": false,
+   "ok": true,
    "postings": 12,
-   "err": "{\"ats\": \"eightfold\", \"host\": \"explore.jobs.netflix.net\", \"slug\": \"netflix\"}: HTTPError HTTP Error 429: TOO MANY REQUESTS"
+   "err": ""
   },
   {
    "company": "Notion",
@@ -744,6 +743,36 @@
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
  "count": 481,
  "items": [
+  {
+   "company": "Generac",
+   "title": "Intern IT - Desk Support",
+   "location": "Waukesha, WI - USA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://generac.wd5.myworkdayjobs.com/External/job/Waukesha-WI---USA/Intern-IT---Desk-Support_JR19287?utm_source=zapply",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-19T01:20Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-19T01:25Z",
+   "due_hour_utc": "2026-12-19T02:00Z",
+   "due_half_hour_utc": "2026-12-19T01:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-19T02:00Z"
+  },
   {
    "company": "Cloudflare",
    "title": "Intern Program Manager (12 month contract)",
@@ -15332,36 +15361,6 @@
    "published_utc": "2026-12-16T02:00Z",
    "due_hour_utc": "2026-12-16T02:00Z",
    "due_half_hour_utc": "2026-12-16T02:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-16T02:00Z"
-  },
-  {
-   "company": "Lucid",
-   "title": "Intern, IT Applications Engineering, Summer 2027",
-   "location": "Newark, CA",
-   "tier": "B-",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://lucidmotors.com/careers/search/5290760007?gh_jid=5290760007",
-   "posted_utc": "2026-12-16T01:08Z",
-   "posted_hours_ago": 0.1,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-16T01:14Z",
-   "terms": [],
-   "source": [
-    "direct:greenhouse"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-16T01:19Z",
-   "due_hour_utc": "2026-12-16T02:00Z",
-   "due_half_hour_utc": "2026-12-16T01:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-16T02:00Z"
   }
