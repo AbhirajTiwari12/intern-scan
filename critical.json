@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-19T23:00:50Z",
+ "generated_utc": "2026-12-19T23:11:11Z",
  "window_hours": 72,
  "rule": "Alert every row whose published_utc is after the last alert you sent (or, with no memory, in the 60 minutes before this run). published_utc is set once per posting, so a row never changes or comes back.",
- "count": 81,
+ "count": 79,
  "items": [
   {
    "company": "JPMorgan",
@@ -2410,66 +2410,6 @@
    "due_half_hour_utc": "2026-12-17T00:00Z",
    "fast": true,
    "send_slot_utc": "2026-12-17T00:00Z"
-  },
-  {
-   "company": "Synopsys",
-   "title": "R&D Engineering Intern",
-   "location": "Sunnyvale",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://swejoblists.com/jobs/r-d-engineering-intern-synopsys-53583?utm_source=github&utm_medium=readme&utm_campaign=internships",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-16T23:01Z",
-   "terms": [],
-   "source": [
-    "swejoblists"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-16T23:06Z",
-   "due_hour_utc": "2026-12-17T00:00Z",
-   "due_half_hour_utc": "2026-12-16T23:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-16T23:30Z"
-  },
-  {
-   "company": "Analog Devices",
-   "title": "Corporate Development Intern (M&A)",
-   "location": "US, MA, Wilmington",
-   "tier": "B-",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/workday-analogdevices-external-R2610080?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-16T23:01Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-16T23:06Z",
-   "due_hour_utc": "2026-12-17T00:00Z",
-   "due_half_hour_utc": "2026-12-16T23:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-16T23:30Z"
   }
  ]
 }
