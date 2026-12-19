@@ -1,8 +1,124 @@
 {
- "run_utc": "2026-12-19T17:16:30Z",
- "elapsed_s": 305.5,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-19T17:26:45Z",
+ "elapsed_s": 304.4,
+ "new_count": 5,
+ "new": [
+  {
+   "company": "Teleflex",
+   "title": "Software Engineering Intern",
+   "location": "Morrisville, NC",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/25V?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-19T17:26Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "PKFOD",
+   "title": "Cybersecurity Intern",
+   "location": "New York, NY",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/25W?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-19T17:26Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Corbion",
+   "title": "Data Lab Intern",
+   "location": "Lenexa, KS",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/25Y?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-19T17:26Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Atlas Oil",
+   "title": "AI Projects Intern",
+   "location": "Houston, TX",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/25X?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-19T17:26Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Applied Visions & Software Design Solutions",
+   "title": "Embedded Systems Engineering Intern",
+   "location": "Pittsburgh, PA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/25U?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-19T17:26Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -31,12 +147,12 @@
   },
   "bigtech-apis": {
    "ok": 1,
-   "items": 792,
+   "items": 790,
    "errors": 0
   },
   "vanshb03": {
    "ok": 1,
-   "items": 2482,
+   "items": 2487,
    "errors": 0
   },
   "speedyapply": {
@@ -56,7 +172,7 @@
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16854,
+   "items": 16864,
    "errors": 18
   },
   "direct:apple": {
@@ -70,9 +186,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 19,
-   "items": 1286,
-   "errors": 81
+   "ok": 26,
+   "items": 1478,
+   "errors": 70
   },
   "direct:google": {
    "ok": 1,
@@ -100,9 +216,9 @@
    "errors": 6
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 470,
-   "errors": 0
+   "ok": 9,
+   "items": 413,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 61,
@@ -140,9 +256,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1139,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +277,32 @@
   }
  },
  "blocked_families": [],
- "errors": 382,
+ "errors": 373,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 973,
+ "skipped_out_of_time": 977,
  "family_seconds": {
-  "jibe": 4297,
-  "workday": 1801,
-  "icims": 1713,
-  "oracle": 131,
-  "lever": 113,
-  "greenhouse": 64,
-  "ashby": 61,
-  "successfactors": 43,
-  "eightfold": 32,
-  "smartrecruiters": 25,
-  "bamboohr": 16,
-  "avature": 15,
+  "jibe": 4294,
+  "workday": 1789,
+  "icims": 1706,
+  "oracle": 150,
+  "lever": 123,
+  "successfactors": 47,
+  "greenhouse": 44,
+  "ashby": 38,
+  "eightfold": 34,
+  "smartrecruiters": 23,
+  "bamboohr": 18,
+  "avature": 14,
   "rippling": 12,
-  "workable": 11,
-  "tiktok": 3,
+  "workable": 7,
+  "tiktok": 5,
   "google": 3,
   "deshaw": 2,
-  "recruitee": 1,
-  "talentbrew": 1,
-  "ibm": 1,
   "amazon": 1,
+  "recruitee": 1,
+  "ibm": 1,
+  "talentbrew": 1,
   "apple": 1
  }
 }
