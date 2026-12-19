@@ -1,8 +1,34 @@
 {
- "run_utc": "2026-12-19T19:30:00Z",
- "elapsed_s": 304.0,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-19T19:40:14Z",
+ "elapsed_s": 302.9,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Setpoint Medical Corporation",
+   "title": "Software/Firmware Engineering Internship/Co-Op",
+   "location": "Valencia, CA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746318",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-19T19:40Z",
+   "terms": [
+    "Co-op"
+   ],
+   "source": [
+    "applyguy"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -16,7 +42,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 330,
+   "items": 329,
    "errors": 0
   },
   "applyguy": {
@@ -70,9 +96,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 26,
-   "items": 1620,
-   "errors": 71
+   "ok": 30,
+   "items": 1770,
+   "errors": 68
   },
   "direct:google": {
    "ok": 1,
@@ -131,7 +157,7 @@
   },
   "direct:tiktok": {
    "ok": 1,
-   "items": 310,
+   "items": 311,
    "errors": 0
   },
   "direct:talentbrew": {
@@ -140,9 +166,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1139,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,31 +187,31 @@
   }
  },
  "blocked_families": [],
- "errors": 373,
+ "errors": 369,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 976,
+ "skipped_out_of_time": 975,
  "family_seconds": {
   "jibe": 4296,
-  "workday": 1746,
-  "icims": 1709,
-  "lever": 244,
-  "oracle": 125,
-  "greenhouse": 48,
-  "successfactors": 43,
-  "ashby": 40,
-  "eightfold": 35,
-  "smartrecruiters": 28,
-  "bamboohr": 15,
-  "rippling": 13,
-  "avature": 13,
-  "workable": 8,
-  "tiktok": 5,
+  "icims": 1715,
+  "workday": 1680,
+  "oracle": 137,
+  "lever": 107,
+  "greenhouse": 73,
+  "ashby": 55,
+  "successfactors": 46,
+  "eightfold": 38,
+  "smartrecruiters": 29,
+  "bamboohr": 22,
+  "avature": 16,
+  "workable": 12,
+  "rippling": 12,
+  "tiktok": 7,
   "google": 3,
-  "deshaw": 2,
+  "amazon": 1,
+  "deshaw": 1,
   "recruitee": 1,
   "ibm": 1,
-  "amazon": 1,
   "talentbrew": 1,
   "apple": 1
  }
