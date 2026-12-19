@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-19T11:27:11Z",
- "elapsed_s": 305.4,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-19T11:37:25Z",
+ "elapsed_s": 304.0,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "AMETEK",
+   "title": "Aurora Manufacturing Engineer Spring Intern IL 60504",
+   "location": "Aurora, US",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.ametek.com/job/Aurora-Manufacturing-Engineer-Spring-Intern-IL-60504/1452079200/?utm_source=zapply",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-19T11:37Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 21,
-   "items": 1128,
-   "errors": 91
+   "ok": 18,
+   "items": 1099,
+   "errors": 85
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +114,9 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7144,
-   "errors": 3
+   "ok": 138,
+   "items": 7037,
+   "errors": 4
   },
   "direct:workable": {
    "ok": 78,
@@ -125,13 +149,13 @@
    "errors": 0
   },
   "direct:oracle": {
-   "ok": 82,
-   "items": 3619,
-   "errors": 21
+   "ok": 103,
+   "items": 4336,
+   "errors": 0
   },
   "direct:tiktok": {
    "ok": 1,
-   "items": 311,
+   "items": 310,
    "errors": 0
   },
   "direct:talentbrew": {
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 414,
+ "errors": 388,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 961,
+ "skipped_out_of_time": 970,
  "family_seconds": {
-  "jibe": 4299,
-  "workday": 1808,
-  "icims": 1708,
-  "oracle": 363,
-  "lever": 78,
-  "successfactors": 62,
-  "ashby": 59,
-  "greenhouse": 58,
-  "smartrecruiters": 32,
-  "bamboohr": 23,
-  "eightfold": 18,
-  "avature": 17,
-  "workable": 14,
-  "rippling": 12,
-  "tiktok": 5,
-  "google": 4,
-  "amazon": 2,
+  "jibe": 4298,
+  "icims": 1712,
+  "workday": 1669,
+  "oracle": 144,
+  "lever": 121,
+  "greenhouse": 64,
+  "successfactors": 63,
+  "ashby": 52,
+  "smartrecruiters": 24,
+  "eightfold": 21,
+  "bamboohr": 17,
+  "avature": 15,
+  "rippling": 11,
+  "workable": 10,
+  "tiktok": 4,
+  "google": 3,
   "deshaw": 2,
-  "recruitee": 2,
-  "apple": 1,
+  "recruitee": 1,
+  "amazon": 1,
   "talentbrew": 1,
-  "ibm": 1
+  "ibm": 1,
+  "apple": 1
  }
 }
