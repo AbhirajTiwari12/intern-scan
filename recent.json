@@ -1,22 +1,21 @@
 {
- "generated_utc": "2026-12-19T02:26:36Z",
+ "generated_utc": "2026-12-19T02:36:49Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-19T02:21:31Z",
-  "elapsed_s": 305.4,
-  "new_count": 0,
-  "errors": 391,
+  "run_utc": "2026-12-19T02:31:45Z",
+  "elapsed_s": 304.4,
+  "new_count": 1,
+  "errors": 385,
   "blocked_families": [],
-  "skipped_out_of_time": 969,
-  "direct_boards_ok": 1508,
-  "direct_boards_errors": 391,
+  "skipped_out_of_time": 967,
+  "direct_boards_ok": 1516,
+  "direct_boards_errors": 385,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -326,7 +325,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -345,9 +344,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 73,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -696,7 +695,7 @@
    "company": "Qualcomm",
    "ats": "eightfold",
    "ok": true,
-   "postings": 65,
+   "postings": 66,
    "err": ""
   },
   {
@@ -743,6 +742,36 @@
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
  "count": 474,
  "items": [
+  {
+   "company": "Qualcomm",
+   "title": "Support Engineering Intern",
+   "location": "Tijuana, B.C., MX",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": true,
+   "url": "https://qualcomm.eightfold.ai/careers/job/446722818022",
+   "posted_utc": "2026-12-18T00:00Z",
+   "posted_hours_ago": 26.5,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-19T02:31Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-19T02:36Z",
+   "due_hour_utc": "2026-12-19T03:00Z",
+   "due_half_hour_utc": "2026-12-19T03:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-19T03:00Z"
+  },
   {
    "company": "ZF",
    "title": "Digitalization Intern",
@@ -15120,36 +15149,6 @@
    "published_utc": "2026-12-16T02:40Z",
    "due_hour_utc": "2026-12-16T03:00Z",
    "due_half_hour_utc": "2026-12-16T03:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-16T03:00Z"
-  },
-  {
-   "company": "ASSA ABLOY",
-   "title": "Intern Mobility Engineer",
-   "location": "",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://assaabloy.jobs2web.com/job/Stockholm-Intern-Mobility-Engineer-SE-117-59/1457914433/",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-16T02:25Z",
-   "terms": [],
-   "source": [
-    "direct:successfactors"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-16T02:30Z",
-   "due_hour_utc": "2026-12-16T03:00Z",
-   "due_half_hour_utc": "2026-12-16T02:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-16T03:00Z"
   }
