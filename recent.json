@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-20T18:34:22Z",
+ "generated_utc": "2026-12-20T18:44:38Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-20T18:29:18Z",
-  "elapsed_s": 303.3,
+  "run_utc": "2026-12-20T18:39:34Z",
+  "elapsed_s": 304.1,
   "new_count": 0,
-  "errors": 486,
+  "errors": 392,
   "blocked_families": [],
-  "skipped_out_of_time": 962,
-  "direct_boards_ok": 1420,
-  "direct_boards_errors": 486,
+  "skipped_out_of_time": 969,
+  "direct_boards_ok": 1507,
+  "direct_boards_errors": 392,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -21,7 +21,6 @@
    "GM",
    "Google DeepMind",
    "Groq",
-   "Hugging Face",
    "NVIDIA",
    "SIG",
    "xAI"
@@ -451,9 +450,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": false,
+   "ok": true,
    "postings": 0,
-   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Intrinsic",
@@ -742,7 +741,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 270,
+ "count": 267,
  "items": [
   {
    "company": "Spectrum Brands",
@@ -8876,96 +8875,6 @@
    "due_half_hour_utc": "2026-12-17T19:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-17T20:00Z"
-  },
-  {
-   "company": "TerraPower",
-   "title": "AI Analyst Intern",
-   "location": "Bellevue, WA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://zapply.jobs/l/d/greenhouse-terrapowerllc-4535287009?s=gh-awesome-ml-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-17T18:39Z",
-   "terms": [],
-   "source": [
-    "zapply-ml"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-17T18:44Z",
-   "due_hour_utc": "2026-12-17T19:00Z",
-   "due_half_hour_utc": "2026-12-17T19:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-17T19:00Z"
-  },
-  {
-   "company": "Nokia",
-   "title": "Bell Labs Applied AI/ML Research Solutions Intern",
-   "location": "United States",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42941",
-   "posted_utc": "2026-12-17T12:00Z",
-   "posted_hours_ago": 6.7,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-17T18:39Z",
-   "terms": [],
-   "source": [
-    "direct:oracle"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-17T18:44Z",
-   "due_hour_utc": "2026-12-17T19:00Z",
-   "due_half_hour_utc": "2026-12-17T19:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-17T19:00Z"
-  },
-  {
-   "company": "Vertiv",
-   "title": "Electrical Engineering Intern (Spring/Winter 2027)",
-   "location": "United States",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20293044",
-   "posted_utc": "2026-12-17T12:00Z",
-   "posted_hours_ago": 6.7,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-17T18:39Z",
-   "terms": [],
-   "source": [
-    "direct:oracle"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-17T18:44Z",
-   "due_hour_utc": "2026-12-17T19:00Z",
-   "due_half_hour_utc": "2026-12-17T19:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-17T19:00Z"
   }
  ],
  "backfill_count": 9,
