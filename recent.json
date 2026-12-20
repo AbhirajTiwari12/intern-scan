@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-20T21:08:17Z",
+ "generated_utc": "2026-12-20T21:18:32Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-20T21:03:13Z",
+  "run_utc": "2026-12-20T21:13:28Z",
   "elapsed_s": 304.0,
   "new_count": 0,
-  "errors": 402,
+  "errors": 392,
   "blocked_families": [],
-  "skipped_out_of_time": 956,
-  "direct_boards_ok": 1510,
-  "direct_boards_errors": 402,
+  "skipped_out_of_time": 970,
+  "direct_boards_ok": 1506,
+  "direct_boards_errors": 392,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -8361,7 +8361,7 @@
    "send_slot_utc": "2026-12-17T22:00Z"
   }
  ],
- "backfill_count": 9,
+ "backfill_count": 8,
  "backfill": [
   {
    "company": "Faculte",
@@ -8602,36 +8602,6 @@
    "due_half_hour_utc": "2026-12-17T23:00Z",
    "fast": false,
    "send_slot_utc": "2026-12-17T23:00Z"
-  },
-  {
-   "company": "Immuta",
-   "title": "Platform & Site Reliability Engineering Internship - Summer 2027",
-   "location": "Columbus, OH",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jobs.lever.co/immuta/3c4cb235-6138-4a50-add2-666a5216427e",
-   "posted_utc": "2026-09-09T19:47Z",
-   "posted_hours_ago": 2377.4,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-17T21:13Z",
-   "terms": [],
-   "source": [
-    "direct:lever"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-17T21:18Z",
-   "due_hour_utc": "2026-12-17T22:00Z",
-   "due_half_hour_utc": "2026-12-17T21:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-17T22:00Z"
   }
  ]
 }
