@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-20T15:49:48Z",
+ "generated_utc": "2026-12-20T16:00:00Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-20T15:44:43Z",
-  "elapsed_s": 305.8,
+  "run_utc": "2026-12-20T15:54:56Z",
+  "elapsed_s": 304.4,
   "new_count": 0,
-  "errors": 392,
+  "errors": 379,
   "blocked_families": [],
-  "skipped_out_of_time": 970,
-  "direct_boards_ok": 1506,
-  "direct_boards_errors": 392,
+  "skipped_out_of_time": 976,
+  "direct_boards_ok": 1513,
+  "direct_boards_errors": 379,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -326,7 +326,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -9513,7 +9513,7 @@
    "send_slot_utc": "2026-12-17T17:00Z"
   }
  ],
- "backfill_count": 12,
+ "backfill_count": 11,
  "backfill": [
   {
    "company": "Faculte",
@@ -9844,36 +9844,6 @@
    "due_half_hour_utc": "2026-12-17T18:00Z",
    "fast": true,
    "send_slot_utc": "2026-12-17T18:00Z"
-  },
-  {
-   "company": "Amazon",
-   "title": "Technical Program Manager Intern 2027",
-   "location": "Seattle, Washington, USA",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://www.amazon.jobs/en/jobs/10589099/technical-program-manager-intern-2027",
-   "posted_utc": "2026-10-26T12:00Z",
-   "posted_hours_ago": 1251.9,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-17T15:54Z",
-   "terms": [],
-   "source": [
-    "direct:amazon"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-17T16:00Z",
-   "due_hour_utc": "2026-12-17T16:00Z",
-   "due_half_hour_utc": "2026-12-17T16:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-17T16:00Z"
   }
  ]
 }
