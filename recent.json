@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-20T19:35:53Z",
+ "generated_utc": "2026-12-20T19:46:12Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-20T19:30:49Z",
-  "elapsed_s": 304.2,
+  "run_utc": "2026-12-20T19:41:06Z",
+  "elapsed_s": 305.3,
   "new_count": 0,
-  "errors": 400,
+  "errors": 394,
   "blocked_families": [],
-  "skipped_out_of_time": 958,
-  "direct_boards_ok": 1510,
-  "direct_boards_errors": 400,
+  "skipped_out_of_time": 968,
+  "direct_boards_ok": 1506,
+  "direct_boards_errors": 394,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -741,7 +741,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 264,
+ "count": 263,
  "items": [
   {
    "company": "Spectrum Brands",
@@ -8752,38 +8752,6 @@
    "due_hour_utc": "2026-12-17T20:00Z",
    "due_half_hour_utc": "2026-12-17T20:00Z",
    "fast": false,
-   "send_slot_utc": "2026-12-17T20:00Z"
-  },
-  {
-   "company": "Synopsys",
-   "title": "Simulation and Analysis Design Intern",
-   "location": "Canonsburg, PA",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://synopsys.avature.net/careers/JobDetail/20126",
-   "posted_utc": "2026-12-17T19:09Z",
-   "posted_hours_ago": 0.5,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-17T19:41Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-17T19:46Z",
-   "due_hour_utc": "2026-12-17T20:00Z",
-   "due_half_hour_utc": "2026-12-17T20:00Z",
-   "fast": true,
    "send_slot_utc": "2026-12-17T20:00Z"
   }
  ],
