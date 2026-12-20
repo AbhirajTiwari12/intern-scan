@@ -1,22 +1,21 @@
 {
- "generated_utc": "2026-12-20T02:07:03Z",
+ "generated_utc": "2026-12-20T02:17:18Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-20T02:01:58Z",
-  "elapsed_s": 305.5,
+  "run_utc": "2026-12-20T02:12:13Z",
+  "elapsed_s": 305.3,
   "new_count": 0,
-  "errors": 399,
+  "errors": 368,
   "blocked_families": [],
-  "skipped_out_of_time": 962,
-  "direct_boards_ok": 1507,
-  "direct_boards_errors": 399,
+  "skipped_out_of_time": 972,
+  "direct_boards_ok": 1528,
+  "direct_boards_errors": 368,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -326,7 +325,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -345,9 +344,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 73,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -741,7 +740,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 325,
+ "count": 322,
  "items": [
   {
    "company": "Code Metal",
@@ -10541,96 +10540,6 @@
    "due_half_hour_utc": "2026-12-17T02:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-17T03:00Z"
-  },
-  {
-   "company": "NVIDIA",
-   "title": "Advanced Cooling Research Intern, Data Center Engineering - Summer 2027",
-   "location": "CA Santa Clara",
-   "tier": "A",
-   "group": "top",
-   "crucial": true,
-   "group_label": "Top tier (B+ or above)",
-   "pursuing": true,
-   "url": "https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2031616?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-17T02:05Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-17T02:10Z",
-   "due_hour_utc": "2026-12-17T03:00Z",
-   "due_half_hour_utc": "2026-12-17T02:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-17T02:30Z"
-  },
-  {
-   "company": "NVIDIA",
-   "title": "Surrogate Modeling Intern, AI Thermals, Fluids and Materials - Summer 2027",
-   "location": "CA Santa Clara",
-   "tier": "A",
-   "group": "top",
-   "crucial": true,
-   "group_label": "Top tier (B+ or above)",
-   "pursuing": true,
-   "url": "https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2031670?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-17T02:05Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-17T02:10Z",
-   "due_hour_utc": "2026-12-17T03:00Z",
-   "due_half_hour_utc": "2026-12-17T02:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-17T02:30Z"
-  },
-  {
-   "company": "NVIDIA",
-   "title": "AI Factory Digital Twin Intern - Summer 2027",
-   "location": "CA Santa Clara",
-   "tier": "A",
-   "group": "top",
-   "crucial": true,
-   "group_label": "Top tier (B+ or above)",
-   "pursuing": true,
-   "url": "https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2031587?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-17T02:05Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-17T02:10Z",
-   "due_hour_utc": "2026-12-17T03:00Z",
-   "due_half_hour_utc": "2026-12-17T02:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-17T02:30Z"
   }
  ],
  "backfill_count": 20,
