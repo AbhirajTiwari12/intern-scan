@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-20T01:20:54Z",
- "elapsed_s": 304.0,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-20T01:31:08Z",
+ "elapsed_s": 303.6,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Code Metal",
+   "title": "Research Intern, Formal Methods",
+   "location": "Boston, MA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/26d?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-20T01:31Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -36,7 +60,7 @@
   },
   "vanshb03": {
    "ok": 1,
-   "items": 2497,
+   "items": 2499,
    "errors": 0
   },
   "speedyapply": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 15,
-   "items": 866,
-   "errors": 102
+   "ok": 18,
+   "items": 1057,
+   "errors": 84
   },
   "direct:google": {
    "ok": 1,
@@ -131,7 +155,7 @@
   },
   "direct:tiktok": {
    "ok": 1,
-   "items": 310,
+   "items": 311,
    "errors": 0
   },
   "direct:talentbrew": {
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 404,
+ "errors": 386,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 956,
+ "skipped_out_of_time": 971,
  "family_seconds": {
-  "jibe": 4298,
-  "icims": 1710,
-  "workday": 1710,
-  "oracle": 136,
-  "lever": 82,
-  "successfactors": 65,
-  "greenhouse": 56,
-  "ashby": 44,
-  "smartrecruiters": 32,
-  "bamboohr": 23,
-  "eightfold": 21,
-  "avature": 17,
-  "workable": 13,
-  "rippling": 8,
+  "jibe": 4296,
+  "icims": 1712,
+  "workday": 1683,
+  "lever": 141,
+  "oracle": 126,
+  "greenhouse": 66,
+  "successfactors": 54,
+  "ashby": 46,
+  "eightfold": 24,
+  "smartrecruiters": 24,
+  "bamboohr": 15,
+  "avature": 15,
+  "rippling": 12,
+  "workable": 11,
   "tiktok": 5,
   "google": 3,
   "deshaw": 2,
-  "amazon": 1,
-  "recruitee": 1,
+  "amazon": 2,
   "talentbrew": 1,
   "ibm": 1,
-  "apple": 0
+  "recruitee": 1,
+  "apple": 1
  }
 }
