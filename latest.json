@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-20T09:03:02Z",
- "elapsed_s": 302.9,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-20T09:13:14Z",
+ "elapsed_s": 304.0,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Corning",
+   "title": "Innovations Engineering Co-op",
+   "location": "",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://corningjobs.corning.com/job/Corning-Innovations-Engineering-Co-op-NY-14831/1443027200/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-20T09:13Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -16,7 +40,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 329,
+   "items": 330,
    "errors": 0
   },
   "applyguy": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 20,
-   "items": 1093,
-   "errors": 86
+   "ok": 14,
+   "items": 961,
+   "errors": 87
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +114,9 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7141,
-   "errors": 3
+   "ok": 138,
+   "items": 7079,
+   "errors": 4
   },
   "direct:workable": {
    "ok": 78,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 388,
+ "errors": 390,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 967,
+ "skipped_out_of_time": 972,
  "family_seconds": {
   "jibe": 4296,
-  "icims": 1711,
-  "workday": 1667,
-  "lever": 139,
+  "workday": 1745,
+  "icims": 1667,
+  "lever": 251,
   "oracle": 133,
-  "greenhouse": 66,
-  "successfactors": 51,
-  "smartrecruiters": 50,
-  "ashby": 50,
-  "eightfold": 37,
-  "bamboohr": 18,
-  "avature": 15,
-  "rippling": 11,
-  "workable": 11,
-  "tiktok": 5,
+  "greenhouse": 46,
+  "successfactors": 45,
+  "ashby": 36,
+  "smartrecruiters": 24,
+  "eightfold": 22,
+  "bamboohr": 14,
+  "avature": 13,
+  "rippling": 12,
+  "workable": 7,
+  "tiktok": 4,
   "google": 3,
-  "amazon": 1,
+  "talentbrew": 1,
   "deshaw": 1,
+  "amazon": 1,
   "recruitee": 1,
   "ibm": 1,
-  "apple": 1,
-  "talentbrew": 1
+  "apple": 0
  }
 }
