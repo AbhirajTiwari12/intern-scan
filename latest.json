@@ -1,8 +1,55 @@
 {
- "run_utc": "2026-12-20T02:12:13Z",
- "elapsed_s": 305.3,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-20T02:22:32Z",
+ "elapsed_s": 303.3,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "ZF",
+   "title": "Intern",
+   "location": "",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://jobs.zf.com/job/Sumar%C3%A9-Intern-13180-901/1450835133/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-20T02:22Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "ZF",
+   "title": "Intern Manufacturing",
+   "location": "",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://jobs.zf.com/job/Santa-Rosa-Jauregui-Intern-Manufacturing-Quer-76220/1450914233/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-20T02:22Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -21,7 +68,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 320,
+   "items": 319,
    "errors": 0
   },
   "swejoblists": {
@@ -70,9 +117,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 34,
-   "items": 1910,
-   "errors": 67
+   "ok": 19,
+   "items": 1056,
+   "errors": 85
   },
   "direct:google": {
    "ok": 1,
@@ -125,13 +172,13 @@
    "errors": 0
   },
   "direct:oracle": {
-   "ok": 103,
-   "items": 4335,
-   "errors": 0
+   "ok": 101,
+   "items": 4281,
+   "errors": 2
   },
   "direct:tiktok": {
    "ok": 1,
-   "items": 311,
+   "items": 310,
    "errors": 0
   },
   "direct:talentbrew": {
@@ -140,9 +187,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1139,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +208,32 @@
   }
  },
  "blocked_families": [],
- "errors": 368,
+ "errors": 389,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 972,
+ "skipped_out_of_time": 969,
  "family_seconds": {
-  "jibe": 4299,
-  "workday": 1802,
-  "icims": 1729,
-  "oracle": 138,
-  "lever": 111,
-  "greenhouse": 86,
-  "ashby": 75,
-  "successfactors": 55,
-  "smartrecruiters": 36,
-  "eightfold": 31,
-  "bamboohr": 24,
-  "avature": 15,
-  "rippling": 14,
+  "jibe": 4295,
+  "workday": 1738,
+  "icims": 1701,
+  "oracle": 166,
+  "successfactors": 74,
+  "ashby": 53,
+  "greenhouse": 42,
+  "lever": 37,
+  "smartrecruiters": 28,
+  "bamboohr": 19,
+  "avature": 16,
+  "eightfold": 14,
   "workable": 13,
-  "tiktok": 7,
+  "rippling": 8,
+  "tiktok": 5,
   "google": 3,
-  "amazon": 2,
-  "deshaw": 2,
+  "deshaw": 1,
   "recruitee": 1,
+  "amazon": 1,
+  "ibm": 1,
   "talentbrew": 1,
-  "apple": 1,
-  "ibm": 1
+  "apple": 0
  }
 }
