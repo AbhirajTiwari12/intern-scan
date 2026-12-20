@@ -1,55 +1,8 @@
 {
- "run_utc": "2026-12-20T21:24:02Z",
- "elapsed_s": 303.4,
- "new_count": 2,
- "new": [
-  {
-   "company": "SPX Technologies",
-   "title": "IT Intern",
-   "location": "United States",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/26t?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-20T21:24Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "Indiana Department of Correction",
-   "title": "Governor's Intern, Office of Data and Analytics",
-   "location": "United States",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/26s?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-20T21:24Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-20T21:34:18Z",
+ "elapsed_s": 304.1,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -98,7 +51,7 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 40022,
+   "items": 40023,
    "errors": 19
   },
   "direct:ashby": {
@@ -117,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 13,
-   "items": 778,
-   "errors": 86
+   "ok": 14,
+   "items": 759,
+   "errors": 92
   },
   "direct:google": {
    "ok": 1,
@@ -178,7 +131,7 @@
   },
   "direct:tiktok": {
    "ok": 1,
-   "items": 310,
+   "items": 311,
    "errors": 0
   },
   "direct:talentbrew": {
@@ -208,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 388,
+ "errors": 394,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 974,
+ "skipped_out_of_time": 967,
  "family_seconds": {
-  "jibe": 4293,
-  "workday": 1668,
-  "oracle": 131,
-  "successfactors": 68,
-  "lever": 57,
+  "jibe": 4300,
+  "workday": 1708,
+  "lever": 192,
+  "oracle": 140,
+  "successfactors": 73,
+  "greenhouse": 62,
   "ashby": 53,
-  "greenhouse": 43,
-  "eightfold": 40,
-  "smartrecruiters": 32,
-  "bamboohr": 20,
-  "avature": 16,
-  "workable": 14,
+  "smartrecruiters": 28,
+  "bamboohr": 22,
+  "eightfold": 19,
+  "avature": 17,
+  "workable": 13,
+  "icims": 12,
   "rippling": 8,
-  "tiktok": 4,
+  "tiktok": 5,
   "google": 3,
-  "recruitee": 2,
   "deshaw": 2,
-  "icims": 1,
-  "talentbrew": 1,
-  "ibm": 1,
+  "recruitee": 1,
   "amazon": 1,
+  "ibm": 1,
+  "talentbrew": 1,
   "apple": 1
  }
 }
