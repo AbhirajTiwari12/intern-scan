@@ -1,22 +1,21 @@
 {
- "generated_utc": "2026-12-20T00:44:31Z",
+ "generated_utc": "2026-12-20T00:54:48Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-20T00:39:28Z",
-  "elapsed_s": 303.3,
+  "run_utc": "2026-12-20T00:49:44Z",
+  "elapsed_s": 304.5,
   "new_count": 0,
-  "errors": 401,
+  "errors": 381,
   "blocked_families": [],
-  "skipped_out_of_time": 958,
-  "direct_boards_ok": 1509,
-  "direct_boards_errors": 401,
+  "skipped_out_of_time": 972,
+  "direct_boards_ok": 1515,
+  "direct_boards_errors": 381,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -326,7 +325,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -345,9 +344,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 73,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -741,7 +740,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 333,
+ "count": 329,
  "items": [
   {
    "company": "Propio",
@@ -10752,133 +10751,9 @@
    "due_half_hour_utc": "2026-12-17T01:00Z",
    "fast": false,
    "send_slot_utc": "2026-12-17T01:00Z"
-  },
-  {
-   "company": "NVIDIA",
-   "title": "Technical Marketing Engineering Intern, OpenShell for Robotics on Jetson - Summer 2027",
-   "location": "US, CA, Santa Clara",
-   "tier": "A",
-   "group": "top",
-   "crucial": true,
-   "group_label": "Top tier (B+ or above)",
-   "pursuing": true,
-   "url": "https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2031938?s=gh-internships-2027",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-17T00:43Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-17T00:48Z",
-   "due_hour_utc": "2026-12-17T01:00Z",
-   "due_half_hour_utc": "2026-12-17T01:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-17T01:00Z"
-  },
-  {
-   "company": "Thales",
-   "title": "INTERNSHIP - Modernizing an E-Government Portal with Full-Stack Development and DevOps",
-   "location": "Praha",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Praha/INTERNSHIP---Modernizing-an-E-Government-Portal-with-Full-Stack-Development-and-DevOps_R0351904",
-   "posted_utc": "2026-12-16T18:43Z",
-   "posted_hours_ago": 6.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-17T00:43Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-17T00:48Z",
-   "due_hour_utc": "2026-12-17T01:00Z",
-   "due_half_hour_utc": "2026-12-17T01:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-17T01:00Z"
-  },
-  {
-   "company": "WPS Health Solutions",
-   "title": "Data & AI Governance Analyst Intern",
-   "location": "Madison, WI",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=63d9146b-6588-450f-9b4f-10dd8fc1bdfc",
-   "posted_utc": "2026-12-17T00:02Z",
-   "posted_hours_ago": 0.7,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-17T00:43Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-17T00:48Z",
-   "due_hour_utc": "2026-12-17T01:00Z",
-   "due_half_hour_utc": "2026-12-17T01:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-17T01:00Z"
-  },
-  {
-   "company": "University of Phoenix",
-   "title": "Data Engineer Intern",
-   "location": "Remote in USA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://uop.avature.net/careers/JobDetail/26122",
-   "posted_utc": "2026-12-17T00:03Z",
-   "posted_hours_ago": 0.7,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-17T00:43Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-17T00:48Z",
-   "due_hour_utc": "2026-12-17T01:00Z",
-   "due_half_hour_utc": "2026-12-17T01:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-17T01:00Z"
   }
  ],
- "backfill_count": 21,
+ "backfill_count": 20,
  "backfill": [
   {
    "company": "Faculte",
@@ -11493,36 +11368,6 @@
    "due_half_hour_utc": "2026-12-17T06:00Z",
    "fast": true,
    "send_slot_utc": "2026-12-17T06:00Z"
-  },
-  {
-   "company": "Thales",
-   "title": "Internship / Graduation assignment: Software & Real-Time 3D Visualization",
-   "location": "Hengelo",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Hengelo/Internship---Graduation-assignment--Software---Real-Time-3D-Visualization_R0350520",
-   "posted_utc": "2026-12-04T00:43Z",
-   "posted_hours_ago": 312.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-17T00:43Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-17T00:48Z",
-   "due_hour_utc": "2026-12-17T01:00Z",
-   "due_half_hour_utc": "2026-12-17T01:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-17T01:00Z"
   }
  ]
 }
