@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-20T11:41:55Z",
+ "generated_utc": "2026-12-20T11:52:12Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-20T11:36:51Z",
-  "elapsed_s": 303.3,
+  "run_utc": "2026-12-20T11:47:06Z",
+  "elapsed_s": 305.6,
   "new_count": 0,
-  "errors": 390,
+  "errors": 402,
   "blocked_families": [],
-  "skipped_out_of_time": 973,
+  "skipped_out_of_time": 961,
   "direct_boards_ok": 1505,
-  "direct_boards_errors": 390,
+  "direct_boards_errors": 402,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -297,7 +297,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 189,
+   "postings": 190,
    "err": ""
   },
   {
@@ -741,7 +741,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 303,
+ "count": 302,
  "items": [
   {
    "company": "AMETEK",
@@ -9931,38 +9931,6 @@
    "due_half_hour_utc": "2026-12-17T12:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-17T13:00Z"
-  },
-  {
-   "company": "Steelhead Technologies",
-   "title": "Software Engineer Co-op",
-   "location": "Calumet, MI",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://ats.rippling.com/steelhead-technologies-inc/jobs/00cf1198-1670-4fb0-a5b9-aa2a744e4fe0",
-   "posted_utc": "2026-12-17T11:23Z",
-   "posted_hours_ago": 0.3,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-17T11:38Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-17T11:43Z",
-   "due_hour_utc": "2026-12-17T12:00Z",
-   "due_half_hour_utc": "2026-12-17T12:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-17T12:00Z"
   }
  ],
  "backfill_count": 12,
