@@ -1,12 +1,63 @@
 {
- "run_utc": "2026-12-21T15:56:15Z",
- "elapsed_s": 303.4,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-21T16:06:53Z",
+ "elapsed_s": 303.3,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "Motional",
+   "title": "Engineer Intern - Infrastructure, Data Foundry",
+   "location": "Pittsburgh, PA",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://motional.com/open-positions/?gh_jid=8238599003#/8238599003",
+   "posted_utc": "2026-12-21T14:32Z",
+   "posted_hours_ago": 1.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-21T16:06Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Applied Research Associates",
+   "title": "Computational Science Intern",
+   "location": "Alexandria, VA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=c27d8e27-8e18-47dc-a1a7-b25422f553fa",
+   "posted_utc": "2026-12-21T15:33Z",
+   "posted_hours_ago": 0.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-21T16:06Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": true
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18265,
+   "items": 18275,
    "errors": 0
   },
   "zapply": {
@@ -51,12 +102,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 39978,
+   "items": 39970,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16800,
+   "items": 16801,
    "errors": 18
   },
   "direct:apple": {
@@ -70,9 +121,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 19,
-   "items": 1136,
-   "errors": 83
+   "ok": 13,
+   "items": 784,
+   "errors": 87
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +141,9 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7107,
-   "errors": 3
+   "ok": 137,
+   "items": 6496,
+   "errors": 5
   },
   "direct:workable": {
    "ok": 78,
@@ -106,7 +157,7 @@
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 1963,
+   "items": 1961,
    "errors": 4
   },
   "direct:amazon": {
@@ -116,7 +167,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4254,
+   "items": 4253,
    "errors": 0
   },
   "direct:avature": {
@@ -126,12 +177,12 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4318,
+   "items": 4319,
    "errors": 0
   },
   "direct:tiktok": {
    "ok": 1,
-   "items": 311,
+   "items": 310,
    "errors": 0
   },
   "direct:talentbrew": {
@@ -140,9 +191,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
-   "items": 1138,
-   "errors": 2
+   "ok": 48,
+   "items": 914,
+   "errors": 12
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +212,32 @@
   }
  },
  "blocked_families": [],
- "errors": 385,
+ "errors": 401,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 971,
+ "skipped_out_of_time": 973,
  "family_seconds": {
-  "jibe": 4297,
-  "workday": 1637,
-  "oracle": 153,
-  "lever": 141,
-  "greenhouse": 64,
-  "ashby": 58,
-  "successfactors": 56,
-  "eightfold": 38,
-  "smartrecruiters": 25,
-  "bamboohr": 17,
-  "avature": 15,
-  "rippling": 12,
-  "workable": 12,
-  "icims": 10,
+  "jibe": 4292,
+  "workday": 1654,
+  "successfactors": 265,
+  "lever": 209,
+  "oracle": 131,
+  "ashby": 61,
+  "greenhouse": 43,
+  "smartrecruiters": 31,
+  "eightfold": 24,
+  "bamboohr": 21,
+  "avature": 18,
+  "workable": 14,
+  "rippling": 8,
   "tiktok": 5,
+  "deshaw": 3,
   "google": 3,
-  "amazon": 2,
-  "deshaw": 1,
+  "talentbrew": 2,
+  "icims": 2,
   "recruitee": 1,
   "ibm": 1,
-  "talentbrew": 1,
+  "amazon": 1,
   "apple": 1
  }
 }
