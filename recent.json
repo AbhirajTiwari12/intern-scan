@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-21T22:12:28Z",
+ "generated_utc": "2026-12-21T22:22:57Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-21T22:07:23Z",
-  "elapsed_s": 304.5,
+  "run_utc": "2026-12-21T22:17:53Z",
+  "elapsed_s": 303.3,
   "new_count": 1,
-  "errors": 400,
+  "errors": 490,
   "blocked_families": [],
-  "skipped_out_of_time": 961,
-  "direct_boards_ok": 1507,
-  "direct_boards_errors": 400,
+  "skipped_out_of_time": 959,
+  "direct_boards_ok": 1419,
+  "direct_boards_errors": 490,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -21,6 +21,7 @@
    "GM",
    "Google DeepMind",
    "Groq",
+   "Hugging Face",
    "NVIDIA",
    "SIG",
    "xAI"
@@ -66,7 +67,7 @@
    "company": "Apple",
    "ats": "apple",
    "ok": true,
-   "postings": 24,
+   "postings": 25,
    "err": ""
   },
   {
@@ -143,7 +144,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2645,
+   "postings": 2644,
    "err": ""
   },
   {
@@ -326,7 +327,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -450,9 +451,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": true,
+   "ok": false,
    "postings": 0,
-   "err": ""
+   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Intrinsic",
@@ -741,8 +742,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 152,
+ "count": 153,
  "items": [
+  {
+   "company": "Apple",
+   "title": "ESCI Safer Design & Manufacturing Intern",
+   "location": "Cupertino, United States of America",
+   "tier": "B+",
+   "group": "top",
+   "crucial": true,
+   "group_label": "Top tier (B+ or above)",
+   "pursuing": false,
+   "url": "https://jobs.apple.com/en-us/details/200683925/esci-safer-design-manufacturing-intern",
+   "posted_utc": "2026-12-21T22:10Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-21T22:17Z",
+   "terms": [],
+   "source": [
+    "direct:apple"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-21T22:22Z",
+   "due_hour_utc": "2026-12-21T23:00Z",
+   "due_half_hour_utc": "2026-12-21T22:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-21T22:30Z"
+  },
   {
    "company": "Microchip",
    "title": "Intern-Engineering (Product Validation)",
