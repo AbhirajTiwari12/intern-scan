@@ -1,8 +1,55 @@
 {
- "run_utc": "2026-12-21T15:15:17Z",
- "elapsed_s": 303.3,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-21T15:25:30Z",
+ "elapsed_s": 303.9,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "Applied Research Associates",
+   "title": "Data Science Intern",
+   "location": "Alexandria, VA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/26D?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-21T15:25Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": true
+  },
+  {
+   "company": "Westinghouse Electric Company",
+   "title": "Summer Intern - Advanced Sensors",
+   "location": "",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://careers.westinghousenuclear.com/job/Pittsburgh-Summer-Intern-Advanced-Sensors-PA-15122/1460307700/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-21T15:25Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -16,12 +63,12 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 330,
+   "items": 329,
    "errors": 0
   },
   "applyguy": {
    "ok": 1,
-   "items": 318,
+   "items": 319,
    "errors": 0
   },
   "swejoblists": {
@@ -36,7 +83,7 @@
   },
   "vanshb03": {
    "ok": 1,
-   "items": 2514,
+   "items": 2515,
    "errors": 0
   },
   "speedyapply": {
@@ -51,12 +98,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 39989,
+   "items": 39988,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16808,
+   "items": 16805,
    "errors": 18
   },
   "direct:apple": {
@@ -70,9 +117,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 13,
-   "items": 728,
-   "errors": 88
+   "ok": 23,
+   "items": 1122,
+   "errors": 76
   },
   "direct:google": {
    "ok": 1,
@@ -91,7 +138,7 @@
   },
   "direct:lever": {
    "ok": 138,
-   "items": 7091,
+   "items": 7092,
    "errors": 4
   },
   "direct:workable": {
@@ -116,7 +163,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4254,
+   "items": 4255,
    "errors": 0
   },
   "direct:avature": {
@@ -125,9 +172,9 @@
    "errors": 0
   },
   "direct:oracle": {
-   "ok": 103,
-   "items": 4318,
-   "errors": 0
+   "ok": 101,
+   "items": 4239,
+   "errors": 2
   },
   "direct:tiktok": {
    "ok": 1,
@@ -140,9 +187,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 48,
-   "items": 913,
-   "errors": 12
+   "ok": 58,
+   "items": 1138,
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +208,32 @@
   }
  },
  "blocked_families": [],
- "errors": 401,
+ "errors": 381,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 972,
+ "skipped_out_of_time": 974,
  "family_seconds": {
   "jibe": 4294,
-  "workday": 1700,
-  "successfactors": 274,
-  "lever": 221,
-  "oracle": 144,
-  "ashby": 54,
-  "greenhouse": 44,
-  "smartrecruiters": 28,
+  "workday": 1698,
+  "lever": 242,
+  "oracle": 170,
+  "successfactors": 49,
+  "greenhouse": 47,
+  "ashby": 42,
   "eightfold": 23,
-  "bamboohr": 22,
-  "avature": 18,
-  "workable": 15,
-  "rippling": 8,
-  "icims": 4,
+  "smartrecruiters": 23,
+  "avature": 17,
+  "bamboohr": 16,
+  "rippling": 13,
+  "icims": 11,
+  "workable": 8,
   "tiktok": 4,
   "google": 3,
+  "talentbrew": 2,
   "deshaw": 2,
   "recruitee": 1,
-  "ibm": 1,
-  "talentbrew": 1,
   "amazon": 1,
+  "ibm": 1,
   "apple": 1
  }
 }
