@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-21T22:22:57Z",
+ "generated_utc": "2026-12-21T22:33:15Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-21T22:17:53Z",
-  "elapsed_s": 303.3,
+  "run_utc": "2026-12-21T22:28:10Z",
+  "elapsed_s": 304.5,
   "new_count": 1,
-  "errors": 490,
+  "errors": 392,
   "blocked_families": [],
-  "skipped_out_of_time": 959,
-  "direct_boards_ok": 1419,
-  "direct_boards_errors": 490,
+  "skipped_out_of_time": 955,
+  "direct_boards_ok": 1521,
+  "direct_boards_errors": 392,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -21,7 +21,6 @@
    "GM",
    "Google DeepMind",
    "Groq",
-   "Hugging Face",
    "NVIDIA",
    "SIG",
    "xAI"
@@ -32,7 +31,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 725,
+   "postings": 723,
    "err": ""
   },
   {
@@ -144,7 +143,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2644,
+   "postings": 2640,
    "err": ""
   },
   {
@@ -158,7 +157,7 @@
    "company": "Cerebras",
    "ats": "ashby",
    "ok": true,
-   "postings": 109,
+   "postings": 108,
    "err": ""
   },
   {
@@ -277,7 +276,7 @@
    "company": "Waymo",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 310,
+   "postings": 311,
    "err": ""
   },
   {
@@ -451,9 +450,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": false,
+   "ok": true,
    "postings": 0,
-   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Intrinsic",
@@ -744,6 +743,38 @@
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
  "count": 153,
  "items": [
+  {
+   "company": "Element Biosciences",
+   "title": "Software Development Intern",
+   "location": "San Diego, CA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/elementbiosciences/jobs/6293648004",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-21T22:28Z",
+   "terms": [
+    "Not specified"
+   ],
+   "source": [
+    "applyguy"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-21T22:33Z",
+   "due_hour_utc": "2026-12-21T23:00Z",
+   "due_half_hour_utc": "2026-12-21T23:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-21T23:00Z"
+  },
   {
    "company": "Apple",
    "title": "ESCI Safer Design & Manufacturing Intern",
@@ -5366,38 +5397,6 @@
    "published_utc": "2026-12-18T22:40Z",
    "due_hour_utc": "2026-12-18T23:00Z",
    "due_half_hour_utc": "2026-12-18T23:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-18T23:00Z"
-  },
-  {
-   "company": "Element Biosciences",
-   "title": "Software Automation Test Intern",
-   "location": "San Diego, CA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://job-boards.greenhouse.io/elementbiosciences/jobs/6293645004",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-18T22:25Z",
-   "terms": [
-    "Not specified"
-   ],
-   "source": [
-    "applyguy"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-18T22:30Z",
-   "due_hour_utc": "2026-12-18T23:00Z",
-   "due_half_hour_utc": "2026-12-18T22:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-18T23:00Z"
   }
