@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-21T02:07:36Z",
+ "generated_utc": "2026-12-21T02:17:52Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-21T02:02:32Z",
-  "elapsed_s": 304.1,
+  "run_utc": "2026-12-21T02:12:48Z",
+  "elapsed_s": 304.0,
   "new_count": 0,
-  "errors": 399,
+  "errors": 375,
   "blocked_families": [],
-  "skipped_out_of_time": 964,
-  "direct_boards_ok": 1505,
-  "direct_boards_errors": 399,
+  "skipped_out_of_time": 973,
+  "direct_boards_ok": 1520,
+  "direct_boards_errors": 375,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -19,6 +19,7 @@
    "Boston Dynamics",
    "Cursor",
    "GM",
+   "Google",
    "Google DeepMind",
    "Groq",
    "NVIDIA",
@@ -205,9 +206,9 @@
   {
    "company": "Google",
    "ats": "google",
-   "ok": true,
+   "ok": false,
    "postings": 60,
-   "err": ""
+   "err": "irect:google {\"ats\": \"google\", \"slug\": \"google\"}: URLError <urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   {
    "company": "IMC",
