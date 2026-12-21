@@ -1,27 +1,25 @@
 {
- "generated_utc": "2026-12-21T21:30:53Z",
+ "generated_utc": "2026-12-21T21:41:10Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-21T21:25:49Z",
-  "elapsed_s": 303.8,
-  "new_count": 2,
-  "errors": 400,
+  "run_utc": "2026-12-21T21:36:05Z",
+  "elapsed_s": 304.7,
+  "new_count": 5,
+  "errors": 347,
   "blocked_families": [],
-  "skipped_out_of_time": 959,
-  "direct_boards_ok": 1509,
-  "direct_boards_errors": 400,
+  "skipped_out_of_time": 978,
+  "direct_boards_ok": 1543,
+  "direct_boards_errors": 347,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
    "Groq",
-   "NVIDIA",
    "SIG",
    "xAI"
   ]
@@ -100,9 +98,9 @@
   {
    "company": "NVIDIA",
    "ats": "workday",
-   "ok": false,
-   "postings": 265,
-   "err": "myworkdayjobs.com\", \"site\": \"NVIDIAExternalCareerSite\", \"tenant\": \"nvidia\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "postings": 264,
+   "err": ""
   },
   {
    "company": "Physical Intelligence",
@@ -122,7 +120,7 @@
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 732,
+   "postings": 733,
    "err": ""
   },
   {
@@ -143,7 +141,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2645,
+   "postings": 2647,
    "err": ""
   },
   {
@@ -326,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -345,9 +343,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 75,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -741,8 +739,160 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 145,
+ "count": 149,
  "items": [
+  {
+   "company": "NVIDIA",
+   "title": "Treasury Accounting AI Solution Engineer Intern - Summer 2027",
+   "location": "US, CA, Santa Clara",
+   "tier": "A",
+   "group": "top",
+   "crucial": true,
+   "group_label": "Top tier (B+ or above)",
+   "pursuing": true,
+   "url": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Treasury-Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2031589?utm_source=zapply",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-21T21:36Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-21T21:41Z",
+   "due_hour_utc": "2026-12-21T22:00Z",
+   "due_half_hour_utc": "2026-12-21T22:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-21T22:00Z"
+  },
+  {
+   "company": "Fidelity",
+   "title": "2027 Targeted Interns",
+   "location": "10 Locations",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://fmr.wd1.myworkdayjobs.com/targeted/job/Boston-MA/XMLNAME-2027-Targeted-Interns_2134169",
+   "posted_utc": "2026-12-21T15:36Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-21T21:36Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-21T21:41Z",
+   "due_hour_utc": "2026-12-21T22:00Z",
+   "due_half_hour_utc": "2026-12-21T22:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-21T22:00Z"
+  },
+  {
+   "company": "Eaton",
+   "title": "Operations 2027 Summer Intern",
+   "location": "Asheville, NC, US",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://eaton.eightfold.ai/careers/job/687240737875",
+   "posted_utc": "2026-12-21T21:05Z",
+   "posted_hours_ago": 0.5,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-21T21:36Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-21T21:41Z",
+   "due_hour_utc": "2026-12-21T22:00Z",
+   "due_half_hour_utc": "2026-12-21T22:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-21T22:00Z"
+  },
+  {
+   "company": "Eaton",
+   "title": "EHS Summer 2027 Intern",
+   "location": "Asheville, NC, US",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://eaton.eightfold.ai/careers/job/687240739496",
+   "posted_utc": "2026-12-21T21:13Z",
+   "posted_hours_ago": 0.4,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-21T21:36Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-21T21:41Z",
+   "due_hour_utc": "2026-12-21T22:00Z",
+   "due_half_hour_utc": "2026-12-21T22:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-21T22:00Z"
+  },
+  {
+   "company": "Reid Petroleum Corp",
+   "title": "Software Development Paid Internship",
+   "location": "Lockport, NY",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4712052",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-21T21:36Z",
+   "terms": [
+    "Not specified"
+   ],
+   "source": [
+    "applyguy"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-21T21:41Z",
+   "due_hour_utc": "2026-12-21T22:00Z",
+   "due_half_hour_utc": "2026-12-21T22:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-21T22:00Z"
+  },
   {
    "company": "Genentech",
    "title": "2027 Summer Intern - Center for Advanced Light Microscopy, Research Pathology",
@@ -5123,36 +5273,6 @@
    "critical": false,
    "section": "3",
    "published_utc": "2026-12-18T21:49Z",
-   "due_hour_utc": "2026-12-18T22:00Z",
-   "due_half_hour_utc": "2026-12-18T22:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-18T22:00Z"
-  },
-  {
-   "company": "Ambiq",
-   "title": "MCU Software Security Intern",
-   "location": "Austin, TX",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/25b?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-18T21:34Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-18T21:39Z",
    "due_hour_utc": "2026-12-18T22:00Z",
    "due_half_hour_utc": "2026-12-18T22:00Z",
    "fast": false,
