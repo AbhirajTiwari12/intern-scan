@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-21T15:30:34Z",
+ "generated_utc": "2026-12-21T15:40:52Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-21T15:25:30Z",
-  "elapsed_s": 303.9,
-  "new_count": 2,
-  "errors": 381,
+  "run_utc": "2026-12-21T15:35:47Z",
+  "elapsed_s": 304.5,
+  "new_count": 0,
+  "errors": 406,
   "blocked_families": [],
-  "skipped_out_of_time": 974,
-  "direct_boards_ok": 1513,
-  "direct_boards_errors": 381,
+  "skipped_out_of_time": 961,
+  "direct_boards_ok": 1501,
+  "direct_boards_errors": 406,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -115,7 +115,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3583,
+   "postings": 3582,
    "err": ""
   },
   {
@@ -136,14 +136,14 @@
    "company": "XTX Markets",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 8,
+   "postings": 9,
    "err": ""
   },
   {
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2644,
+   "postings": 2643,
    "err": ""
   },
   {
@@ -157,7 +157,7 @@
    "company": "Cerebras",
    "ats": "ashby",
    "ok": true,
-   "postings": 109,
+   "postings": 110,
    "err": ""
   },
   {
@@ -178,7 +178,7 @@
    "company": "DRW",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 143,
+   "postings": 142,
    "err": ""
   },
   {
@@ -326,7 +326,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -381,7 +381,7 @@
    "company": "Decagon",
    "ats": "ashby",
    "ok": true,
-   "postings": 87,
+   "postings": 86,
    "err": ""
   },
   {
