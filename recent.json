@@ -1,22 +1,21 @@
 {
- "generated_utc": "2026-12-21T14:59:27Z",
+ "generated_utc": "2026-12-21T15:09:47Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-21T14:54:24Z",
-  "elapsed_s": 303.1,
+  "run_utc": "2026-12-21T15:04:43Z",
+  "elapsed_s": 304.5,
   "new_count": 0,
-  "errors": 390,
+  "errors": 382,
   "blocked_families": [],
-  "skipped_out_of_time": 969,
-  "direct_boards_ok": 1509,
-  "direct_boards_errors": 390,
+  "skipped_out_of_time": 973,
+  "direct_boards_ok": 1513,
+  "direct_boards_errors": 382,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -213,7 +212,7 @@
    "company": "IMC",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 139,
+   "postings": 140,
    "err": ""
   },
   {
@@ -290,7 +289,7 @@
    "company": "Agility Robotics",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 58,
+   "postings": 59,
    "err": ""
   },
   {
@@ -326,7 +325,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -345,9 +344,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
-   "postings": 73,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "postings": 75,
+   "err": ""
   },
   {
    "company": "Brex",
@@ -367,7 +366,7 @@
    "company": "Cohere",
    "ats": "ashby",
    "ok": true,
-   "postings": 136,
+   "postings": 137,
    "err": ""
   },
   {
@@ -430,7 +429,7 @@
    "company": "Harvey",
    "ats": "ashby",
    "ok": true,
-   "postings": 319,
+   "postings": 318,
    "err": ""
   },
   {
@@ -570,7 +569,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 745,
+   "postings": 742,
    "err": ""
   },
   {
