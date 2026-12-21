@@ -1,22 +1,21 @@
 {
- "generated_utc": "2026-12-21T20:49:31Z",
+ "generated_utc": "2026-12-21T20:59:48Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-21T20:44:27Z",
-  "elapsed_s": 303.1,
-  "new_count": 5,
-  "errors": 398,
+  "run_utc": "2026-12-21T20:54:44Z",
+  "elapsed_s": 304.2,
+  "new_count": 0,
+  "errors": 358,
   "blocked_families": [],
-  "skipped_out_of_time": 962,
-  "direct_boards_ok": 1508,
-  "direct_boards_errors": 398,
+  "skipped_out_of_time": 977,
+  "direct_boards_ok": 1533,
+  "direct_boards_errors": 358,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -115,7 +114,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3599,
+   "postings": 3603,
    "err": ""
   },
   {
@@ -143,7 +142,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2646,
+   "postings": 2647,
    "err": ""
   },
   {
@@ -326,7 +325,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -345,9 +344,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 75,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -741,7 +740,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 151,
+ "count": 146,
  "items": [
   {
    "company": "GlobalFoundries",
@@ -5187,160 +5186,6 @@
    "due_half_hour_utc": "2026-12-18T21:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-18T22:00Z"
-  },
-  {
-   "company": "Apex",
-   "title": "Software Engineering (FPGA) Internship (Summer 2027)",
-   "location": "Los Angeles",
-   "tier": "B-",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://jobs.ashbyhq.com/apex-technology-inc/67d59485-3586-43cf-9889-65e0b7615064",
-   "posted_utc": "2026-12-18T20:42Z",
-   "posted_hours_ago": 0.2,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-18T20:52Z",
-   "terms": [],
-   "source": [
-    "direct:ashby"
-   ],
-   "eligibility": "us_person",
-   "eligibility_note": "be eligible for this role, applicants must either (1) qualify as a U.S. Person, meaning a U.S. citizen or national, a lawful permanent resident (green card holder), a refugee admitted under 8",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-18T20:57Z",
-   "due_hour_utc": "2026-12-18T21:00Z",
-   "due_half_hour_utc": "2026-12-18T21:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-18T21:00Z"
-  },
-  {
-   "company": "Allegion",
-   "title": "Summer Intern \u2013 Mechanical Engineer \u2013 Indianapolis, IN",
-   "location": "Indianapolis, IN - Hague Rd",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://allegion.wd5.myworkdayjobs.com/careers/job/Indianapolis-IN---Hague-Rd/Summer-Intern---Mechanical-Engineer---Golden--CO_JR37455-2?utm_source=zapply",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-18T20:52Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-18T20:57Z",
-   "due_hour_utc": "2026-12-18T21:00Z",
-   "due_half_hour_utc": "2026-12-18T21:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-18T21:00Z"
-  },
-  {
-   "company": "Genentech",
-   "title": "2027 Summer Intern - Drug Metabolism and Pharmacokinetics (DMPK) in vitro ADME and PK Modeling",
-   "location": "South San Francisco",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Drug-Metabolism-and-Pharmacokinetics--DMPK--in-vitro-ADME-and-PK-Modeling_202612-131329?utm_source=zapply",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-18T20:52Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-18T20:57Z",
-   "due_hour_utc": "2026-12-18T21:00Z",
-   "due_half_hour_utc": "2026-12-18T21:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-18T21:00Z"
-  },
-  {
-   "company": "Ambiq Micro, Inc.",
-   "title": "MCU Software Security Summer Intern",
-   "location": "Austin, TX",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469944009",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-18T20:52Z",
-   "terms": [
-    "Summer"
-   ],
-   "source": [
-    "applyguy"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-18T20:57Z",
-   "due_hour_utc": "2026-12-18T21:00Z",
-   "due_half_hour_utc": "2026-12-18T21:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-18T21:00Z"
-  },
-  {
-   "company": "Rubrik Job Board",
-   "title": "Software Engineering Intern, Summer 2027",
-   "location": "Palo Alto, CA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://www.rubrik.com/company/careers/departments/job.8187334?gh_jid=8187334",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-18T20:52Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "applyguy"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-18T20:57Z",
-   "due_hour_utc": "2026-12-18T21:00Z",
-   "due_half_hour_utc": "2026-12-18T21:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-18T21:00Z"
   }
  ],
  "backfill_count": 4,
