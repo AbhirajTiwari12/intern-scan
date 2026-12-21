@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-21T05:32:49Z",
+ "generated_utc": "2026-12-21T05:43:04Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-21T05:27:45Z",
-  "elapsed_s": 303.2,
+  "run_utc": "2026-12-21T05:38:00Z",
+  "elapsed_s": 304.1,
   "new_count": 0,
-  "errors": 503,
+  "errors": 397,
   "blocked_families": [],
   "skipped_out_of_time": 962,
-  "direct_boards_ok": 1403,
-  "direct_boards_errors": 503,
+  "direct_boards_ok": 1509,
+  "direct_boards_errors": 397,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -416,7 +416,7 @@
    "company": "Glean",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 112,
+   "postings": 113,
    "err": ""
   },
   {
@@ -430,7 +430,7 @@
    "company": "Harvey",
    "ats": "ashby",
    "ok": true,
-   "postings": 317,
+   "postings": 320,
    "err": ""
   },
   {
@@ -6986,7 +6986,7 @@
    "send_slot_utc": "2026-12-18T12:00Z"
   }
  ],
- "backfill_count": 5,
+ "backfill_count": 4,
  "backfill": [
   {
    "company": "Faculte",
@@ -7107,36 +7107,6 @@
    "due_half_hour_utc": "2026-12-18T20:00Z",
    "fast": false,
    "send_slot_utc": "2026-12-18T20:00Z"
-  },
-  {
-   "company": "IBM",
-   "title": "Portfolio Development Intern 2027",
-   "location": "New York, US",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=130098",
-   "posted_utc": "2026-09-14T12:00Z",
-   "posted_hours_ago": 2273.5,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-18T05:28Z",
-   "terms": [],
-   "source": [
-    "direct:ibm"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-18T05:33Z",
-   "due_hour_utc": "2026-12-18T06:00Z",
-   "due_half_hour_utc": "2026-12-18T06:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-18T06:00Z"
   }
  ]
 }
