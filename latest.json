@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-21T19:01:59Z",
- "elapsed_s": 303.8,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-21T19:12:15Z",
+ "elapsed_s": 304.1,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Lockheed Martin",
+   "title": "Electrical Engineering (Electronics) Intern",
+   "location": "Orlando, FL, US",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478561980",
+   "posted_utc": "2026-12-21T18:54Z",
+   "posted_hours_ago": 0.3,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-21T19:12Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,12 +75,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 39954,
+   "items": 39961,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16823,
+   "items": 16821,
    "errors": 18
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 19,
-   "items": 1130,
-   "errors": 92
+   "ok": 16,
+   "items": 843,
+   "errors": 91
   },
   "direct:google": {
    "ok": 1,
@@ -91,7 +115,7 @@
   },
   "direct:lever": {
    "ok": 139,
-   "items": 7101,
+   "items": 7102,
    "errors": 3
   },
   "direct:workable": {
@@ -100,13 +124,13 @@
    "errors": 6
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 472,
-   "errors": 0
+   "ok": 9,
+   "items": 415,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 1962,
+   "items": 1958,
    "errors": 4
   },
   "direct:amazon": {
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1137,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,31 +185,31 @@
   }
  },
  "blocked_families": [],
- "errors": 394,
+ "errors": 393,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 962,
+ "skipped_out_of_time": 966,
  "family_seconds": {
   "jibe": 4236,
-  "workday": 1770,
-  "lever": 199,
-  "oracle": 131,
-  "greenhouse": 65,
-  "successfactors": 62,
-  "ashby": 50,
-  "eightfold": 47,
-  "smartrecruiters": 29,
-  "talentbrew": 23,
+  "workday": 1680,
+  "lever": 288,
+  "oracle": 135,
+  "greenhouse": 63,
+  "ashby": 63,
+  "successfactors": 57,
+  "eightfold": 36,
+  "smartrecruiters": 25,
   "bamboohr": 19,
-  "avature": 17,
+  "avature": 16,
   "rippling": 12,
-  "icims": 12,
   "workable": 11,
-  "tiktok": 5,
+  "icims": 9,
+  "tiktok": 6,
   "google": 3,
   "deshaw": 2,
-  "amazon": 1,
+  "talentbrew": 1,
   "recruitee": 1,
+  "amazon": 1,
   "ibm": 1,
   "apple": 1
  }
