@@ -1,32 +1,8 @@
 {
- "run_utc": "2026-12-21T13:32:04Z",
- "elapsed_s": 303.4,
- "new_count": 1,
- "new": [
-  {
-   "company": "Legrand",
-   "title": "Mechanical Engineer Intern",
-   "location": "Concord, NC, United States",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2322",
-   "posted_utc": "2026-12-21T12:00Z",
-   "posted_hours_ago": 1.5,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-21T13:32Z",
-   "terms": [],
-   "source": [
-    "direct:oracle"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-21T13:42:21Z",
+ "elapsed_s": 305.4,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -75,12 +51,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 39974,
+   "items": 39972,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16867,
+   "items": 16863,
    "errors": 18
   },
   "direct:apple": {
@@ -95,8 +71,8 @@
   },
   "direct:workday": {
    "ok": 20,
-   "items": 1234,
-   "errors": 81
+   "items": 1125,
+   "errors": 91
   },
   "direct:google": {
    "ok": 1,
@@ -115,7 +91,7 @@
   },
   "direct:lever": {
    "ok": 136,
-   "items": 6447,
+   "items": 6539,
    "errors": 6
   },
   "direct:workable": {
@@ -130,7 +106,7 @@
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 1971,
+   "items": 1973,
    "errors": 4
   },
   "direct:amazon": {
@@ -140,7 +116,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4257,
+   "items": 4258,
    "errors": 0
   },
   "direct:avature": {
@@ -155,7 +131,7 @@
   },
   "direct:tiktok": {
    "ok": 1,
-   "items": 310,
+   "items": 311,
    "errors": 0
   },
   "direct:talentbrew": {
@@ -164,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1137,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -185,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 385,
+ "errors": 396,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 972,
+ "skipped_out_of_time": 962,
  "family_seconds": {
-  "jibe": 4296,
-  "workday": 1690,
-  "lever": 303,
-  "oracle": 136,
-  "greenhouse": 64,
-  "successfactors": 57,
-  "ashby": 54,
-  "eightfold": 40,
-  "smartrecruiters": 24,
+  "jibe": 4295,
+  "workday": 1763,
+  "lever": 283,
+  "oracle": 134,
+  "successfactors": 66,
+  "ashby": 49,
+  "greenhouse": 46,
+  "eightfold": 34,
+  "smartrecruiters": 29,
   "bamboohr": 19,
-  "avature": 16,
-  "rippling": 12,
-  "icims": 11,
-  "workable": 11,
-  "tiktok": 3,
-  "google": 3,
-  "amazon": 2,
-  "deshaw": 1,
-  "recruitee": 1,
-  "ibm": 1,
+  "avature": 17,
+  "workable": 13,
+  "rippling": 9,
+  "icims": 6,
+  "google": 4,
+  "tiktok": 4,
+  "deshaw": 2,
+  "recruitee": 2,
+  "amazon": 1,
   "talentbrew": 1,
-  "apple": 1
+  "apple": 1,
+  "ibm": 1
  }
 }
