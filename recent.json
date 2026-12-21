@@ -1,22 +1,21 @@
 {
- "generated_utc": "2026-12-21T22:53:55Z",
+ "generated_utc": "2026-12-21T23:04:13Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-21T22:48:51Z",
-  "elapsed_s": 303.3,
-  "new_count": 0,
-  "errors": 383,
+  "run_utc": "2026-12-21T22:59:07Z",
+  "elapsed_s": 305.5,
+  "new_count": 2,
+  "errors": 391,
   "blocked_families": [],
-  "skipped_out_of_time": 973,
-  "direct_boards_ok": 1512,
-  "direct_boards_errors": 383,
+  "skipped_out_of_time": 970,
+  "direct_boards_ok": 1507,
+  "direct_boards_errors": 391,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -31,7 +30,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 723,
+   "postings": 725,
    "err": ""
   },
   {
@@ -115,7 +114,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3609,
+   "postings": 3607,
    "err": ""
   },
   {
@@ -143,7 +142,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2640,
+   "postings": 2638,
    "err": ""
   },
   {
@@ -297,7 +296,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 193,
+   "postings": 194,
    "err": ""
   },
   {
@@ -345,9 +344,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 75,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -570,7 +569,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 731,
+   "postings": 735,
    "err": ""
   },
   {
@@ -741,8 +740,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 151,
+ "count": 152,
  "items": [
+  {
+   "company": "Lockheed Martin",
+   "title": "Computer Vision Summer Intern",
+   "location": "Littleton, CO, US",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478412396",
+   "posted_utc": "2026-12-21T22:51Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-21T22:59Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-21T23:04Z",
+   "due_hour_utc": "2026-12-22T00:00Z",
+   "due_half_hour_utc": "2026-12-21T23:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-21T23:30Z"
+  },
+  {
+   "company": "Entergy",
+   "title": "Summer 2027, Student Intern (Data Scientist/Engineering)",
+   "location": "",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://jobs.entergy.com/job/New-Orleans-Summer-2027%2C-Student-Intern-%28Data-ScientistEngineering%29-Loui/1460543600/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-21T22:59Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-21T23:04Z",
+   "due_hour_utc": "2026-12-22T00:00Z",
+   "due_half_hour_utc": "2026-12-21T23:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-22T00:00Z"
+  },
   {
    "company": "Element Biosciences",
    "title": "Software Development Intern",
@@ -5303,36 +5362,6 @@
    "critical": false,
    "section": "3",
    "published_utc": "2026-12-18T23:11Z",
-   "due_hour_utc": "2026-12-19T00:00Z",
-   "due_half_hour_utc": "2026-12-18T23:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-19T00:00Z"
-  },
-  {
-   "company": "Idaho National Laboratory",
-   "title": "Automated Spectrum Test System Development (ASPECT 2.0) Intern",
-   "location": "Idaho Falls, ID",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/25j?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-18T22:56Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-18T23:01Z",
    "due_hour_utc": "2026-12-19T00:00Z",
    "due_half_hour_utc": "2026-12-18T23:30Z",
    "fast": false,

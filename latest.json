@@ -1,8 +1,55 @@
 {
- "run_utc": "2026-12-21T22:48:51Z",
- "elapsed_s": 303.3,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-21T22:59:07Z",
+ "elapsed_s": 305.5,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "Lockheed Martin",
+   "title": "Computer Vision Summer Intern",
+   "location": "Littleton, CO, US",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478412396",
+   "posted_utc": "2026-12-21T22:51Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-21T22:59Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false
+  },
+  {
+   "company": "Entergy",
+   "title": "Summer 2027, Student Intern (Data Scientist/Engineering)",
+   "location": "",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://jobs.entergy.com/job/New-Orleans-Summer-2027%2C-Student-Intern-%28Data-ScientistEngineering%29-Loui/1460543600/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-21T22:59Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,12 +98,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 39998,
+   "items": 39996,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16804,
+   "items": 16801,
    "errors": 18
   },
   "direct:apple": {
@@ -70,9 +117,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 19,
-   "items": 1053,
-   "errors": 81
+   "ok": 13,
+   "items": 787,
+   "errors": 90
   },
   "direct:google": {
    "ok": 1,
@@ -91,7 +138,7 @@
   },
   "direct:lever": {
    "ok": 139,
-   "items": 7122,
+   "items": 7125,
    "errors": 3
   },
   "direct:workable": {
@@ -106,7 +153,7 @@
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 1945,
+   "items": 1949,
    "errors": 4
   },
   "direct:amazon": {
@@ -140,9 +187,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1139,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -151,7 +198,7 @@
   },
   "direct:bamboohr": {
    "ok": 47,
-   "items": 811,
+   "items": 812,
    "errors": 0
   },
   "direct:recruitee": {
@@ -161,32 +208,32 @@
   }
  },
  "blocked_families": [],
- "errors": 383,
+ "errors": 391,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 973,
+ "skipped_out_of_time": 970,
  "family_seconds": {
-  "jibe": 4107,
-  "workday": 1783,
-  "lever": 144,
-  "oracle": 121,
-  "successfactors": 49,
-  "eightfold": 41,
-  "ashby": 31,
-  "greenhouse": 30,
-  "smartrecruiters": 20,
-  "avature": 13,
-  "rippling": 12,
-  "bamboohr": 11,
-  "tiktok": 7,
-  "icims": 6,
-  "workable": 6,
-  "google": 2,
-  "deshaw": 1,
-  "recruitee": 1,
+  "jibe": 4117,
+  "workday": 1712,
+  "lever": 191,
+  "oracle": 130,
+  "greenhouse": 72,
+  "ashby": 61,
+  "successfactors": 46,
+  "smartrecruiters": 29,
+  "eightfold": 22,
+  "bamboohr": 19,
+  "avature": 15,
+  "rippling": 13,
+  "icims": 13,
+  "workable": 12,
+  "tiktok": 6,
+  "google": 4,
+  "deshaw": 2,
   "amazon": 1,
   "talentbrew": 1,
+  "recruitee": 1,
   "ibm": 1,
-  "apple": 0
+  "apple": 1
  }
 }
