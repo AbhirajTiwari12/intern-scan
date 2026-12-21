@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-21T00:24:04Z",
+ "generated_utc": "2026-12-21T00:34:18Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-21T00:18:58Z",
-  "elapsed_s": 305.4,
+  "run_utc": "2026-12-21T00:29:13Z",
+  "elapsed_s": 304.2,
   "new_count": 0,
-  "errors": 473,
+  "errors": 400,
   "blocked_families": [],
-  "skipped_out_of_time": 968,
-  "direct_boards_ok": 1427,
-  "direct_boards_errors": 473,
+  "skipped_out_of_time": 961,
+  "direct_boards_ok": 1507,
+  "direct_boards_errors": 400,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -21,7 +21,6 @@
    "GM",
    "Google DeepMind",
    "Groq",
-   "Hugging Face",
    "NVIDIA",
    "SIG",
    "xAI"
@@ -165,7 +164,7 @@
    "company": "Cognition",
    "ats": "ashby",
    "ok": true,
-   "postings": 182,
+   "postings": 181,
    "err": ""
   },
   {
@@ -451,9 +450,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": false,
+   "ok": true,
    "postings": 0,
-   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Intrinsic",
@@ -742,7 +741,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 219,
+ "count": 218,
  "items": [
   {
    "company": "SPX Technologies",
@@ -7392,36 +7391,6 @@
    "due_hour_utc": "2026-12-18T01:00Z",
    "due_half_hour_utc": "2026-12-18T01:00Z",
    "fast": false,
-   "send_slot_utc": "2026-12-18T01:00Z"
-  },
-  {
-   "company": "Roblox",
-   "title": "[2027] Analytics Data Product Intern",
-   "location": "San Mateo, CA, United States",
-   "tier": "B+",
-   "group": "top",
-   "crucial": true,
-   "group_label": "Top tier (B+ or above)",
-   "pursuing": false,
-   "url": "https://careers.roblox.com/jobs/8347779?gh_jid=8347779",
-   "posted_utc": "2026-12-18T00:23Z",
-   "posted_hours_ago": 0.1,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-18T00:29Z",
-   "terms": [],
-   "source": [
-    "direct:greenhouse"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "top",
-   "published_utc": "2026-12-18T00:34Z",
-   "due_hour_utc": "2026-12-18T01:00Z",
-   "due_half_hour_utc": "2026-12-18T01:00Z",
-   "fast": true,
    "send_slot_utc": "2026-12-18T01:00Z"
   }
  ],
