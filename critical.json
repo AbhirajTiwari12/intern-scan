@@ -1,9 +1,39 @@
 {
- "generated_utc": "2026-12-21T16:32:30Z",
+ "generated_utc": "2026-12-21T16:42:42Z",
  "window_hours": 72,
  "rule": "Alert every row whose published_utc is after the last alert you sent (or, with no memory, in the 60 minutes before this run). published_utc is set once per posting, so a row never changes or comes back.",
  "count": 44,
  "items": [
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - Algorithms for Inference Acceleration",
+   "location": "Mountain View, CA, US",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557141678",
+   "posted_utc": "2026-12-21T16:05Z",
+   "posted_hours_ago": 0.5,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-21T16:37Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-21T16:42Z",
+   "due_hour_utc": "2026-12-21T17:00Z",
+   "due_half_hour_utc": "2026-12-21T17:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-21T17:00Z"
+  },
   {
    "company": "Micron",
    "title": "Equipment Engineer Intern - VMEC",
@@ -1309,36 +1339,6 @@
    "due_half_hour_utc": "2026-12-18T17:30Z",
    "fast": true,
    "send_slot_utc": "2026-12-18T17:30Z"
-  },
-  {
-   "company": "Qualcomm",
-   "title": "FY27 Intern - Machine Learning & Embedded Systems Engineering Intern - 6 months, Salzburg",
-   "location": "Salzburg, Salzburg, AT",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": true,
-   "url": "https://qualcomm.eightfold.ai/careers/job/446722788318",
-   "posted_utc": "2026-12-18T00:00Z",
-   "posted_hours_ago": 16.6,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-18T16:34Z",
-   "terms": [],
-   "source": [
-    "direct:eightfold"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-18T16:39Z",
-   "due_hour_utc": "2026-12-18T17:00Z",
-   "due_half_hour_utc": "2026-12-18T17:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-18T17:00Z"
   }
  ]
 }
