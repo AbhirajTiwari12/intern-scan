@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-21T10:57:22Z",
- "elapsed_s": 303.4,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-21T11:07:36Z",
+ "elapsed_s": 303.1,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Zurich Insurance",
+   "title": "Working student Data Science & AI (60%-80%) 12 months",
+   "location": "",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://www.careers.zurich.com/job/Z%C3%BCrich-Working-student-Data-Science-&amp;-AI-%2860-80%29-12-months/1380709257/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-21T11:07Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,12 +75,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 39979,
+   "items": 39980,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16871,
+   "items": 16870,
    "errors": 18
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 18,
-   "items": 962,
-   "errors": 88
+   "ok": 16,
+   "items": 896,
+   "errors": 86
   },
   "direct:google": {
    "ok": 1,
@@ -91,7 +115,7 @@
   },
   "direct:lever": {
    "ok": 138,
-   "items": 6678,
+   "items": 6636,
    "errors": 4
   },
   "direct:workable": {
@@ -101,7 +125,7 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 472,
+   "items": 471,
    "errors": 0
   },
   "direct:rippling": {
@@ -126,12 +150,12 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4327,
+   "items": 4325,
    "errors": 0
   },
   "direct:tiktok": {
    "ok": 1,
-   "items": 310,
+   "items": 311,
    "errors": 0
   },
   "direct:talentbrew": {
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1135,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 391,
+ "errors": 388,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 967,
+ "skipped_out_of_time": 971,
  "family_seconds": {
-  "jibe": 4297,
-  "workday": 1781,
-  "lever": 163,
-  "oracle": 128,
-  "greenhouse": 65,
-  "successfactors": 57,
-  "ashby": 51,
-  "smartrecruiters": 24,
-  "eightfold": 22,
+  "jibe": 4298,
+  "workday": 1717,
+  "lever": 177,
+  "oracle": 127,
+  "greenhouse": 69,
+  "successfactors": 50,
+  "ashby": 48,
+  "smartrecruiters": 26,
+  "eightfold": 26,
   "bamboohr": 18,
-  "avature": 15,
-  "icims": 14,
-  "rippling": 11,
-  "workable": 11,
-  "tiktok": 4,
+  "avature": 16,
+  "icims": 12,
+  "workable": 12,
+  "rippling": 12,
+  "tiktok": 7,
   "google": 3,
   "deshaw": 2,
   "recruitee": 1,
   "amazon": 1,
-  "talentbrew": 1,
+  "apple": 1,
   "ibm": 1,
-  "apple": 1
+  "talentbrew": 1
  }
 }
