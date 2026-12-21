@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-21T03:09:04Z",
+ "generated_utc": "2026-12-21T03:19:15Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-21T03:03:59Z",
-  "elapsed_s": 304.6,
-  "new_count": 1,
-  "errors": 390,
+  "run_utc": "2026-12-21T03:14:12Z",
+  "elapsed_s": 303.0,
+  "new_count": 0,
+  "errors": 386,
   "blocked_families": [],
-  "skipped_out_of_time": 961,
-  "direct_boards_ok": 1517,
-  "direct_boards_errors": 390,
+  "skipped_out_of_time": 968,
+  "direct_boards_ok": 1514,
+  "direct_boards_errors": 386,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -326,7 +326,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -741,7 +741,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 211,
+ "count": 207,
  "items": [
   {
    "company": "Synopsys",
@@ -7046,134 +7046,6 @@
    "published_utc": "2026-12-18T03:39Z",
    "due_hour_utc": "2026-12-18T04:00Z",
    "due_half_hour_utc": "2026-12-18T04:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-18T04:00Z"
-  },
-  {
-   "company": "Tesla",
-   "title": "Software Engineer Intern - Module Infrastructure, Terafab",
-   "location": "Austin, TX",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": true,
-   "url": "https://www.tesla.com/careers/search/job/293401",
-   "posted_utc": "2026-12-18T02:38Z",
-   "posted_hours_ago": 0.6,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-18T03:14Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-18T03:19Z",
-   "due_hour_utc": "2026-12-18T04:00Z",
-   "due_half_hour_utc": "2026-12-18T03:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-18T03:30Z"
-  },
-  {
-   "company": "Tesla",
-   "title": "Software Engineer Intern - Cell Data Engineering",
-   "location": "Palo Alto, CA",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": true,
-   "url": "https://www.tesla.com/careers/search/job/293227",
-   "posted_utc": "2026-12-18T02:38Z",
-   "posted_hours_ago": 0.6,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-18T03:14Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-18T03:19Z",
-   "due_hour_utc": "2026-12-18T04:00Z",
-   "due_half_hour_utc": "2026-12-18T03:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-18T03:30Z"
-  },
-  {
-   "company": "Tesla",
-   "title": "Mobile Applications Intern - Automated Diagnostics",
-   "location": "Palo Alto, CA",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": true,
-   "url": "https://www.tesla.com/careers/search/job/292512",
-   "posted_utc": "2026-12-18T02:40Z",
-   "posted_hours_ago": 0.6,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-18T03:14Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-18T03:19Z",
-   "due_hour_utc": "2026-12-18T04:00Z",
-   "due_half_hour_utc": "2026-12-18T03:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-18T03:30Z"
-  },
-  {
-   "company": "Corsair",
-   "title": "Data Scientist Intern",
-   "location": "Milpitas, CA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9061",
-   "posted_utc": "2026-12-18T02:42Z",
-   "posted_hours_ago": 0.5,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-18T03:14Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-18T03:19Z",
-   "due_hour_utc": "2026-12-18T04:00Z",
-   "due_half_hour_utc": "2026-12-18T03:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-18T04:00Z"
   }
