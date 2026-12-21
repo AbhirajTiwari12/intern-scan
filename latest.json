@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-21T09:45:21Z",
+ "run_utc": "2026-12-21T09:55:36Z",
  "elapsed_s": 304.0,
- "new_count": 0,
- "new": [],
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Eaton",
+   "title": "Project Engineer Intern",
+   "location": "Vantaa, Uusimaa, FI",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://eaton.eightfold.ai/careers/job/687240731031",
+   "posted_utc": "2026-12-21T09:33Z",
+   "posted_hours_ago": 0.4,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-21T09:55Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -21,7 +45,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 322,
+   "items": 321,
    "errors": 0
   },
   "swejoblists": {
@@ -51,7 +75,7 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 39980,
+   "items": 39978,
    "errors": 19
   },
   "direct:ashby": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 14,
-   "items": 704,
-   "errors": 88
+   "ok": 15,
+   "items": 897,
+   "errors": 96
   },
   "direct:google": {
    "ok": 1,
@@ -91,7 +115,7 @@
   },
   "direct:lever": {
    "ok": 139,
-   "items": 7136,
+   "items": 7134,
    "errors": 3
   },
   "direct:workable": {
@@ -126,12 +150,12 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4326,
+   "items": 4327,
    "errors": 0
   },
   "direct:tiktok": {
    "ok": 1,
-   "items": 311,
+   "items": 310,
    "errors": 0
   },
   "direct:talentbrew": {
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 389,
+ "errors": 397,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 971,
+ "skipped_out_of_time": 962,
  "family_seconds": {
   "jibe": 4294,
-  "workday": 1715,
-  "lever": 233,
-  "oracle": 136,
-  "greenhouse": 47,
-  "eightfold": 42,
-  "ashby": 38,
-  "successfactors": 32,
+  "workday": 1704,
+  "lever": 192,
+  "oracle": 122,
+  "greenhouse": 40,
+  "ashby": 33,
+  "eightfold": 31,
+  "successfactors": 29,
   "smartrecruiters": 23,
-  "avature": 14,
-  "bamboohr": 14,
+  "bamboohr": 15,
+  "avature": 13,
   "rippling": 12,
-  "icims": 10,
+  "icims": 11,
   "workable": 7,
   "tiktok": 5,
   "google": 3,
-  "deshaw": 2,
-  "ibm": 1,
+  "deshaw": 1,
   "recruitee": 1,
-  "amazon": 1,
   "talentbrew": 1,
-  "apple": 1
+  "amazon": 1,
+  "ibm": 1,
+  "apple": 0
  }
 }
