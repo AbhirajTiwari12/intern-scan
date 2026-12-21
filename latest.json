@@ -1,12 +1,59 @@
 {
- "run_utc": "2026-12-21T15:35:47Z",
- "elapsed_s": 304.5,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-21T15:46:00Z",
+ "elapsed_s": 303.3,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "IBM",
+   "title": "Data Engineering Internship \ud83c\udd95",
+   "location": "Casablanca, Morocco",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=149636",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-21T15:46Z",
+   "terms": [],
+   "source": [
+    "bigtech-apis"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Genentech",
+   "title": "2027 Summer Intern - Roche/Genentech AI for Drug Discovery, Small Molecule Team",
+   "location": "South San Francisco",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Roche-Genentech-AI-for-Drug-Discovery--Small-Molecule-Team_202612-132649-1?utm_source=zapply",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-21T15:46Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18262,
+   "items": 18265,
    "errors": 0
   },
   "zapply": {
@@ -21,7 +68,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 318,
+   "items": 319,
    "errors": 0
   },
   "swejoblists": {
@@ -31,7 +78,7 @@
   },
   "bigtech-apis": {
    "ok": 1,
-   "items": 789,
+   "items": 800,
    "errors": 0
   },
   "vanshb03": {
@@ -51,12 +98,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 39978,
+   "items": 39968,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16803,
+   "items": 16802,
    "errors": 18
   },
   "direct:apple": {
@@ -70,8 +117,8 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 20,
-   "items": 885,
+   "ok": 10,
+   "items": 655,
    "errors": 92
   },
   "direct:google": {
@@ -90,13 +137,13 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 138,
-   "items": 7069,
-   "errors": 4
+   "ok": 137,
+   "items": 6945,
+   "errors": 5
   },
   "direct:workable": {
    "ok": 78,
-   "items": 273,
+   "items": 274,
    "errors": 6
   },
   "direct:eightfold": {
@@ -131,7 +178,7 @@
   },
   "direct:tiktok": {
    "ok": 1,
-   "items": 310,
+   "items": 311,
    "errors": 0
   },
   "direct:talentbrew": {
@@ -140,9 +187,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 47,
-   "items": 913,
-   "errors": 13
+   "ok": 58,
+   "items": 1138,
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -151,42 +198,42 @@
   },
   "direct:bamboohr": {
    "ok": 47,
-   "items": 822,
+   "items": 821,
    "errors": 0
   },
   "direct:recruitee": {
    "ok": 1,
-   "items": 187,
+   "items": 186,
    "errors": 0
   }
  },
  "blocked_families": [],
- "errors": 406,
+ "errors": 396,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 961,
+ "skipped_out_of_time": 971,
  "family_seconds": {
   "jibe": 4297,
-  "workday": 1749,
-  "successfactors": 263,
-  "lever": 224,
-  "oracle": 148,
-  "greenhouse": 78,
-  "ashby": 65,
-  "eightfold": 44,
-  "smartrecruiters": 29,
-  "bamboohr": 22,
-  "avature": 19,
-  "workable": 13,
-  "rippling": 12,
-  "icims": 12,
-  "tiktok": 5,
-  "google": 4,
-  "deshaw": 2,
-  "talentbrew": 2,
-  "amazon": 1,
-  "ibm": 1,
+  "workday": 1733,
+  "lever": 387,
+  "oracle": 137,
+  "greenhouse": 65,
+  "successfactors": 59,
+  "ashby": 50,
+  "eightfold": 33,
+  "smartrecruiters": 27,
+  "bamboohr": 17,
+  "avature": 16,
+  "rippling": 13,
+  "icims": 13,
+  "workable": 12,
+  "tiktok": 3,
+  "google": 3,
   "recruitee": 1,
+  "deshaw": 1,
+  "ibm": 1,
+  "amazon": 1,
+  "talentbrew": 1,
   "apple": 1
  }
 }
