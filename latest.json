@@ -1,34 +1,8 @@
 {
- "run_utc": "2026-12-21T11:38:15Z",
- "elapsed_s": 304.1,
- "new_count": 1,
- "new": [
-  {
-   "company": "Metrea",
-   "title": "Engineer Co-op",
-   "location": "Victor, NY",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://www.metrea.aero/careers/jobs/apply?gh_jid=4488685009",
-   "posted_utc": "2026-11-20T18:56Z",
-   "posted_hours_ago": 736.7,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-21T11:38Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-21T11:48:33Z",
+ "elapsed_s": 305.5,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -82,7 +56,7 @@
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16869,
+   "items": 16867,
    "errors": 18
   },
   "direct:apple": {
@@ -96,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 16,
-   "items": 842,
-   "errors": 75
+   "ok": 26,
+   "items": 1561,
+   "errors": 76
   },
   "direct:google": {
    "ok": 1,
@@ -117,7 +91,7 @@
   },
   "direct:lever": {
    "ok": 138,
-   "items": 7126,
+   "items": 7019,
    "errors": 4
   },
   "direct:workable": {
@@ -157,7 +131,7 @@
   },
   "direct:tiktok": {
    "ok": 1,
-   "items": 311,
+   "items": 310,
    "errors": 0
   },
   "direct:talentbrew": {
@@ -167,13 +141,13 @@
   },
   "direct:successfactors": {
    "ok": 59,
-   "items": 1135,
+   "items": 1137,
    "errors": 1
   },
   "direct:ibm": {
-   "ok": 1,
-   "items": 193,
-   "errors": 0
+   "ok": 0,
+   "items": 0,
+   "errors": 1
   },
   "direct:bamboohr": {
    "ok": 47,
@@ -187,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 377,
+ "errors": 379,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 982,
+ "skipped_out_of_time": 971,
  "family_seconds": {
-  "jibe": 4295,
-  "workday": 1711,
-  "lever": 205,
-  "oracle": 122,
-  "greenhouse": 46,
-  "ashby": 40,
-  "successfactors": 35,
-  "eightfold": 28,
-  "smartrecruiters": 23,
-  "bamboohr": 15,
-  "avature": 13,
-  "icims": 13,
-  "rippling": 12,
-  "workable": 7,
+  "jibe": 4300,
+  "workday": 1773,
+  "lever": 185,
+  "oracle": 142,
+  "ashby": 76,
+  "greenhouse": 61,
+  "successfactors": 58,
+  "smartrecruiters": 30,
+  "icims": 28,
+  "eightfold": 25,
+  "bamboohr": 23,
+  "avature": 17,
+  "workable": 14,
+  "rippling": 11,
   "tiktok": 5,
-  "google": 3,
+  "google": 4,
+  "talentbrew": 4,
+  "ibm": 3,
   "deshaw": 2,
-  "recruitee": 1,
-  "talentbrew": 1,
-  "ibm": 1,
-  "amazon": 1,
-  "apple": 0
+  "amazon": 2,
+  "recruitee": 2,
+  "apple": 1
  }
 }
