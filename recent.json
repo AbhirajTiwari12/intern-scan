@@ -1,23 +1,22 @@
 {
- "generated_utc": "2026-12-21T20:08:33Z",
+ "generated_utc": "2026-12-21T20:18:45Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-21T20:03:29Z",
-  "elapsed_s": 304.0,
-  "new_count": 1,
-  "errors": 393,
+  "run_utc": "2026-12-21T20:13:42Z",
+  "elapsed_s": 302.9,
+  "new_count": 8,
+  "errors": 404,
   "blocked_families": [],
-  "skipped_out_of_time": 970,
-  "direct_boards_ok": 1505,
-  "direct_boards_errors": 393,
+  "skipped_out_of_time": 961,
+  "direct_boards_ok": 1503,
+  "direct_boards_errors": 404,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
    "Arm",
    "Boston Dynamics",
-   "Commonwealth Fusion",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -32,7 +31,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 723,
+   "postings": 724,
    "err": ""
   },
   {
@@ -123,7 +122,7 @@
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 732,
+   "postings": 734,
    "err": ""
   },
   {
@@ -298,7 +297,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 193,
+   "postings": 192,
    "err": ""
   },
   {
@@ -327,7 +326,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -374,9 +373,9 @@
   {
    "company": "Commonwealth Fusion",
    "ats": "lever",
-   "ok": false,
+   "ok": true,
    "postings": 140,
-   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"cfsenergy\"}: TimeoutError The read operation timed out"
+   "err": ""
   },
   {
    "company": "Decagon",
@@ -606,7 +605,7 @@
    "company": "Skydio",
    "ats": "ashby",
    "ok": true,
-   "postings": 193,
+   "postings": 192,
    "err": ""
   },
   {
@@ -676,7 +675,7 @@
    "company": "Zoox",
    "ats": "lever",
    "ok": true,
-   "postings": 275,
+   "postings": 274,
    "err": ""
   },
   {
@@ -742,8 +741,232 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 149,
+ "count": 151,
  "items": [
+  {
+   "company": "Tesla",
+   "title": "Embedded Software Engineer Intern",
+   "location": "Palo Alto, CA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": true,
+   "url": "https://www.tesla.com/careers/search/job/293546",
+   "posted_utc": "2026-12-21T19:44Z",
+   "posted_hours_ago": 0.5,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-21T20:13Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-21T20:18Z",
+   "due_hour_utc": "2026-12-21T21:00Z",
+   "due_half_hour_utc": "2026-12-21T20:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-21T20:30Z"
+  },
+  {
+   "company": "Motional",
+   "title": "2027 Engineer Intern - Infrastructure, Onboard Operating System",
+   "location": "Boston, MA; Pittsburgh, PA",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://motional.com/open-positions/?gh_jid=8240616003#/8240616003",
+   "posted_utc": "2026-12-21T16:54Z",
+   "posted_hours_ago": 3.3,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-21T20:13Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-21T20:18Z",
+   "due_hour_utc": "2026-12-21T21:00Z",
+   "due_half_hour_utc": "2026-12-21T20:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-21T21:00Z"
+  },
+  {
+   "company": "Santander",
+   "title": "Risk Model Development Intern",
+   "location": "Boston, MA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Risk-Model-Development-Summer-Intern_Req1643055",
+   "posted_utc": "2026-12-21T00:00Z",
+   "posted_hours_ago": 20.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-21T20:13Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-21T20:18Z",
+   "due_hour_utc": "2026-12-21T21:00Z",
+   "due_half_hour_utc": "2026-12-21T20:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-21T21:00Z"
+  },
+  {
+   "company": "Kelvion",
+   "title": "People Analytics Intern",
+   "location": "Catoosa, OK",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.smartrecruiters.com/KelvionHoldingGmbH/744000168265949",
+   "posted_utc": "2026-12-21T15:53Z",
+   "posted_hours_ago": 4.3,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-21T20:13Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-21T20:18Z",
+   "due_hour_utc": "2026-12-21T21:00Z",
+   "due_half_hour_utc": "2026-12-21T20:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-21T21:00Z"
+  },
+  {
+   "company": "Henry Ford Health",
+   "title": "Product Operations Intern - Government Products",
+   "location": "Remote in USA; Troy, MI",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017564436",
+   "posted_utc": "2026-12-21T17:33Z",
+   "posted_hours_ago": 2.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-21T20:13Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-21T20:18Z",
+   "due_hour_utc": "2026-12-21T21:00Z",
+   "due_half_hour_utc": "2026-12-21T20:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-21T20:30Z"
+  },
+  {
+   "company": "Henry Ford Health",
+   "title": "College Intern Data Analytics",
+   "location": "Troy, MI",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017565686",
+   "posted_utc": "2026-12-21T18:12Z",
+   "posted_hours_ago": 2.0,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-21T20:13Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-21T20:18Z",
+   "due_hour_utc": "2026-12-21T21:00Z",
+   "due_half_hour_utc": "2026-12-21T20:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-21T20:30Z"
+  },
+  {
+   "company": "SportsMed Physical Therapy",
+   "title": "Data & Reporting Analyst Intern",
+   "location": "Glen Rock, NJ",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.lever.co/spineandsportsmed/7f4d702f-2ac0-4a54-b376-7d7d5211fa8d/apply",
+   "posted_utc": "2026-12-21T19:41Z",
+   "posted_hours_ago": 0.5,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-21T20:13Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-21T20:18Z",
+   "due_hour_utc": "2026-12-21T21:00Z",
+   "due_half_hour_utc": "2026-12-21T20:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-21T21:00Z"
+  },
   {
    "company": "TikTok",
    "title": "Public Figure Program Manager Project Intern (TikTok - Operations - Emerging Verticals) - 2027 Start",
@@ -5118,166 +5341,42 @@
    "due_half_hour_utc": "2026-12-18T20:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-18T21:00Z"
-  },
-  {
-   "company": "Peak Energy",
-   "title": "Cell Test Engineer Intern (Spring 2027 - Jan/Feb 2027 start)",
-   "location": "Broomfield, Colorado",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://job-boards.greenhouse.io/peakenergy/jobs/5331353007?utm_source=zapply",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-18T20:11Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-18T20:16Z",
-   "due_hour_utc": "2026-12-18T21:00Z",
-   "due_half_hour_utc": "2026-12-18T20:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-18T21:00Z"
-  },
-  {
-   "company": "MillerKnoll",
-   "title": "Product Data Intern",
-   "location": "Holland, MI",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://millerknoll.wd1.myworkdayjobs.com/MillerKnoll/job/MI---Holland/Product-Data-Quality-Intern_JR110189-1",
-   "posted_utc": "2026-12-18T00:00Z",
-   "posted_hours_ago": 20.2,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-18T20:11Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-18T20:16Z",
-   "due_hour_utc": "2026-12-18T21:00Z",
-   "due_half_hour_utc": "2026-12-18T20:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-18T21:00Z"
-  },
-  {
-   "company": "MillerKnoll",
-   "title": "AI Solutions Engineering Intern",
-   "location": "Holland, MI",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://millerknoll.wd1.myworkdayjobs.com/MillerKnoll/job/MI---Holland/AI-Solutions-Engineering-Intern_JR110132-2",
-   "posted_utc": "2026-12-18T00:00Z",
-   "posted_hours_ago": 20.2,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-18T20:11Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-18T20:16Z",
-   "due_hour_utc": "2026-12-18T21:00Z",
-   "due_half_hour_utc": "2026-12-18T20:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-18T21:00Z"
-  },
-  {
-   "company": "Group 1001",
-   "title": "Quantitative Analysis Intern",
-   "location": "Stamford, CT",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://group1001wd.wd5.myworkdayjobs.com/careers/job/Stamford-Connecticut/Quantitative-Analysis-Intern_R26_0627-1",
-   "posted_utc": "2026-12-18T00:00Z",
-   "posted_hours_ago": 20.2,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-18T20:11Z",
-   "terms": [
-    "Spring 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-18T20:16Z",
-   "due_hour_utc": "2026-12-18T21:00Z",
-   "due_half_hour_utc": "2026-12-18T20:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-18T21:00Z"
-  },
-  {
-   "company": "Eulerity",
-   "title": "Forward Deployed Engineer Intern",
-   "location": "New York, New York",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://job-boards.greenhouse.io/eulerity/jobs/4737533006",
-   "posted_utc": "2026-12-18T20:01Z",
-   "posted_hours_ago": 0.2,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-18T20:11Z",
-   "terms": [],
-   "source": [
-    "direct:greenhouse"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-18T20:16Z",
-   "due_hour_utc": "2026-12-18T21:00Z",
-   "due_half_hour_utc": "2026-12-18T20:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-18T21:00Z"
   }
  ],
- "backfill_count": 4,
+ "backfill_count": 5,
  "backfill": [
+  {
+   "company": "Equipment & Controls",
+   "title": "Data & AI Analytics Intern",
+   "location": "Lawrence, PA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4522062",
+   "posted_utc": "2026-09-21T22:12Z",
+   "posted_hours_ago": 2182.0,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-21T20:13Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-21T20:18Z",
+   "due_hour_utc": "2026-12-21T21:00Z",
+   "due_half_hour_utc": "2026-12-21T20:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-21T21:00Z"
+  },
   {
    "company": "Metrea",
    "title": "Engineer Co-op",
