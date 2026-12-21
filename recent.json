@@ -1,21 +1,22 @@
 {
- "generated_utc": "2026-12-21T19:37:51Z",
+ "generated_utc": "2026-12-21T19:48:06Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-21T19:32:46Z",
-  "elapsed_s": 305.3,
-  "new_count": 0,
-  "errors": 378,
+  "run_utc": "2026-12-21T19:43:02Z",
+  "elapsed_s": 304.5,
+  "new_count": 3,
+  "errors": 379,
   "blocked_families": [],
-  "skipped_out_of_time": 984,
-  "direct_boards_ok": 1506,
-  "direct_boards_errors": 378,
+  "skipped_out_of_time": 979,
+  "direct_boards_ok": 1510,
+  "direct_boards_errors": 379,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -44,7 +45,7 @@
    "company": "Hudson River Trading",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 81,
+   "postings": 80,
    "err": ""
   },
   {
@@ -149,7 +150,7 @@
    "company": "Applied Intuition",
    "ats": "ashby",
    "ok": true,
-   "postings": 241,
+   "postings": 242,
    "err": ""
   },
   {
@@ -325,7 +326,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -344,9 +345,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 75,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -366,7 +367,7 @@
    "company": "Cohere",
    "ats": "ashby",
    "ok": true,
-   "postings": 138,
+   "postings": 140,
    "err": ""
   },
   {
@@ -429,7 +430,7 @@
    "company": "Harvey",
    "ats": "ashby",
    "ok": true,
-   "postings": 316,
+   "postings": 318,
    "err": ""
   },
   {
@@ -590,7 +591,7 @@
    "company": "Scale AI",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 151,
+   "postings": 150,
    "err": ""
   },
   {
@@ -667,7 +668,7 @@
    "company": "Zipline",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 258,
+   "postings": 257,
    "err": ""
   },
   {
@@ -742,6 +743,103 @@
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
  "count": 152,
  "items": [
+  {
+   "company": "State Street",
+   "title": "Software Engineer/AI Engineering Technology Intern",
+   "location": "Boston, MA; Quincy, MA",
+   "tier": "C-",
+   "group": "2",
+   "crucial": false,
+   "group_label": "Group 2 (C- tier)",
+   "pursuing": false,
+   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460",
+   "posted_utc": "2026-12-21T00:00Z",
+   "posted_hours_ago": 19.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-21T19:43Z",
+   "terms": [
+    "Winter 2027",
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "2",
+   "published_utc": "2026-12-21T19:48Z",
+   "due_hour_utc": "2026-12-21T20:00Z",
+   "due_half_hour_utc": "2026-12-21T20:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-21T20:00Z"
+  },
+  {
+   "company": "New Western Acquisitions",
+   "title": "Software Development Intern",
+   "location": "Irving, TX",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.lever.co/newwesterncorporate/541870bd-a966-4a49-84cb-b9302f2358b0/apply",
+   "posted_utc": "2026-12-21T19:13Z",
+   "posted_hours_ago": 0.5,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-21T19:43Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-21T19:48Z",
+   "due_hour_utc": "2026-12-21T20:00Z",
+   "due_half_hour_utc": "2026-12-21T20:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-21T20:00Z"
+  },
+  {
+   "company": "PURIS",
+   "title": "Software Engineer Intern",
+   "location": "Minneapolis, MN",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4748029",
+   "posted_utc": "2026-12-21T19:17Z",
+   "posted_hours_ago": 0.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-21T19:43Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-21T19:48Z",
+   "due_hour_utc": "2026-12-21T20:00Z",
+   "due_half_hour_utc": "2026-12-21T20:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-21T20:00Z"
+  },
   {
    "company": "Hitachi",
    "title": "Power System Research Intern",
@@ -5265,103 +5363,9 @@
    "due_half_hour_utc": "2026-12-18T20:00Z",
    "fast": false,
    "send_slot_utc": "2026-12-18T20:00Z"
-  },
-  {
-   "company": "Qualcomm",
-   "title": "FY27 Intern - OPTEE-based Drivers in Kinibi OS - 6 months, Sophia",
-   "location": "Provence-Alpes-C\u00f4te d'Azur,FR",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": true,
-   "url": "https://qualcomm.eightfold.ai/careers/job/446722815219",
-   "posted_utc": "2026-12-18T00:00Z",
-   "posted_hours_ago": 19.7,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-18T19:40Z",
-   "terms": [],
-   "source": [
-    "direct:eightfold"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-18T19:45Z",
-   "due_hour_utc": "2026-12-18T20:00Z",
-   "due_half_hour_utc": "2026-12-18T20:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-18T20:00Z"
-  },
-  {
-   "company": "Synopsys",
-   "title": "S&A Mechanical Intern",
-   "location": "Canonsburg, PA",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://synopsys.avature.net/careers/JobDetail/20122",
-   "posted_utc": "2026-12-18T19:22Z",
-   "posted_hours_ago": 0.3,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-18T19:40Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-18T19:45Z",
-   "due_hour_utc": "2026-12-18T20:00Z",
-   "due_half_hour_utc": "2026-12-18T20:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-18T20:00Z"
-  },
-  {
-   "company": "Micron",
-   "title": "SSD Firmware Intern",
-   "location": "San Jose, CA",
-   "tier": "C+",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---SSD-Firmware_JR120703",
-   "posted_utc": "2026-12-18T00:00Z",
-   "posted_hours_ago": 19.7,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-18T19:40Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-18T19:45Z",
-   "due_hour_utc": "2026-12-18T20:00Z",
-   "due_half_hour_utc": "2026-12-18T20:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-18T20:00Z"
   }
  ],
- "backfill_count": 5,
+ "backfill_count": 4,
  "backfill": [
   {
    "company": "Metrea",
@@ -5484,36 +5488,6 @@
    "due_half_hour_utc": "2026-12-18T21:00Z",
    "fast": true,
    "send_slot_utc": "2026-12-18T21:00Z"
-  },
-  {
-   "company": "Nokia",
-   "title": "NBL Opto-Electronic Integration Research Coop",
-   "location": "United States",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42824",
-   "posted_utc": "2026-12-16T12:00Z",
-   "posted_hours_ago": 55.7,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-18T19:40Z",
-   "terms": [],
-   "source": [
-    "direct:oracle"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-18T19:45Z",
-   "due_hour_utc": "2026-12-18T20:00Z",
-   "due_half_hour_utc": "2026-12-18T20:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-18T20:00Z"
   }
  ]
 }

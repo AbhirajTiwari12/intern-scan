@@ -1,12 +1,89 @@
 {
- "run_utc": "2026-12-21T19:32:46Z",
- "elapsed_s": 305.3,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-21T19:43:02Z",
+ "elapsed_s": 304.5,
+ "new_count": 3,
+ "new": [
+  {
+   "company": "State Street",
+   "title": "Software Engineer/AI Engineering Technology Intern",
+   "location": "Boston, MA; Quincy, MA",
+   "tier": "C-",
+   "group": "2",
+   "crucial": false,
+   "group_label": "Group 2 (C- tier)",
+   "pursuing": false,
+   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460",
+   "posted_utc": "2026-12-21T00:00Z",
+   "posted_hours_ago": 19.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-21T19:43Z",
+   "terms": [
+    "Winter 2027",
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "New Western Acquisitions",
+   "title": "Software Development Intern",
+   "location": "Irving, TX",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.lever.co/newwesterncorporate/541870bd-a966-4a49-84cb-b9302f2358b0/apply",
+   "posted_utc": "2026-12-21T19:13Z",
+   "posted_hours_ago": 0.5,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-21T19:43Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "PURIS",
+   "title": "Software Engineer Intern",
+   "location": "Minneapolis, MN",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4748029",
+   "posted_utc": "2026-12-21T19:17Z",
+   "posted_hours_ago": 0.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-21T19:43Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18278,
+   "items": 18288,
    "errors": 0
   },
   "zapply": {
@@ -51,12 +128,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 39948,
+   "items": 39943,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16831,
+   "items": 16829,
    "errors": 18
   },
   "direct:apple": {
@@ -70,8 +147,8 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 13,
-   "items": 842,
+   "ok": 18,
+   "items": 1188,
    "errors": 76
   },
   "direct:google": {
@@ -90,9 +167,9 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7105,
-   "errors": 3
+   "ok": 138,
+   "items": 6614,
+   "errors": 4
   },
   "direct:workable": {
    "ok": 78,
@@ -116,7 +193,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4248,
+   "items": 4249,
    "errors": 0
   },
   "direct:avature": {
@@ -131,7 +208,7 @@
   },
   "direct:tiktok": {
    "ok": 1,
-   "items": 310,
+   "items": 311,
    "errors": 0
   },
   "direct:talentbrew": {
@@ -161,32 +238,32 @@
   }
  },
  "blocked_families": [],
- "errors": 378,
+ "errors": 379,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 984,
+ "skipped_out_of_time": 979,
  "family_seconds": {
-  "jibe": 4233,
-  "workday": 1754,
-  "lever": 196,
-  "oracle": 137,
-  "ashby": 54,
-  "greenhouse": 50,
-  "successfactors": 47,
-  "eightfold": 32,
-  "smartrecruiters": 24,
-  "bamboohr": 15,
+  "jibe": 4235,
+  "workday": 1689,
+  "lever": 281,
+  "oracle": 153,
+  "greenhouse": 95,
+  "successfactors": 49,
+  "ashby": 42,
+  "eightfold": 40,
+  "smartrecruiters": 22,
+  "bamboohr": 14,
   "avature": 14,
   "rippling": 13,
   "icims": 11,
-  "workable": 8,
-  "tiktok": 4,
-  "google": 4,
+  "workable": 7,
+  "tiktok": 5,
+  "google": 3,
   "deshaw": 2,
-  "ibm": 2,
-  "amazon": 1,
-  "talentbrew": 1,
   "recruitee": 1,
-  "apple": 1
+  "amazon": 1,
+  "ibm": 1,
+  "talentbrew": 1,
+  "apple": 0
  }
 }
