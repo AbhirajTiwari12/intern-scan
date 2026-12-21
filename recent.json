@@ -1,25 +1,27 @@
 {
- "generated_utc": "2026-12-21T17:13:34Z",
+ "generated_utc": "2026-12-21T17:24:06Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-21T17:08:28Z",
-  "elapsed_s": 305.3,
-  "new_count": 2,
-  "errors": 397,
+  "run_utc": "2026-12-21T17:19:02Z",
+  "elapsed_s": 303.3,
+  "new_count": 3,
+  "errors": 480,
   "blocked_families": [],
-  "skipped_out_of_time": 964,
-  "direct_boards_ok": 1507,
-  "direct_boards_errors": 397,
+  "skipped_out_of_time": 968,
+  "direct_boards_ok": 1420,
+  "direct_boards_errors": 480,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
    "Groq",
+   "Hugging Face",
    "NVIDIA",
    "SIG",
    "xAI"
@@ -114,14 +116,14 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3588,
+   "postings": 3589,
    "err": ""
   },
   {
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 734,
+   "postings": 733,
    "err": ""
   },
   {
@@ -142,7 +144,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2644,
+   "postings": 2642,
    "err": ""
   },
   {
@@ -331,7 +333,7 @@
    "company": "Astranis",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 142,
+   "postings": 141,
    "err": ""
   },
   {
@@ -344,9 +346,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 75,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -449,9 +451,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": true,
+   "ok": false,
    "postings": 0,
-   "err": ""
+   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Intrinsic",
@@ -513,7 +515,7 @@
    "company": "Nuro",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 92,
+   "postings": 93,
    "err": ""
   },
   {
@@ -740,8 +742,98 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 184,
+ "count": 185,
  "items": [
+  {
+   "company": "Micron",
+   "title": "Intern - Advanced TEM Analysis for Semiconductor Characterization",
+   "location": "Boise, ID - Main Site",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://micron.wd1.myworkdayjobs.com/external/job/Boise-ID---Main-Site/Advanced-TEM-Analysis-for-Semiconductor-Characterization-Intern---Summer-2027_JR120911?utm_source=zapply",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-21T17:19Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-21T17:24Z",
+   "due_hour_utc": "2026-12-21T18:00Z",
+   "due_half_hour_utc": "2026-12-21T17:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-21T17:30Z"
+  },
+  {
+   "company": "Micron",
+   "title": "Intern - SPG Operations/AI",
+   "location": "Longmont-MAX-",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://micron.wd1.myworkdayjobs.com/external/job/Longmont-MAX--Office-CO/Intern---SPG-Operations-AI_JR119437?utm_source=zapply",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-21T17:19Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-21T17:24Z",
+   "due_hour_utc": "2026-12-21T18:00Z",
+   "due_half_hour_utc": "2026-12-21T17:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-21T17:30Z"
+  },
+  {
+   "company": "Johnson Controls",
+   "title": "Controls Systems Engineer Intern",
+   "location": "New Freedom-Pennsylvania-United...",
+   "tier": "G4",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/New-Freedom-Pennsylvania-United-States-of-America/Controls-Systems-Engineer-Intern_WD30288488?utm_source=zapply",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-21T17:19Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-21T17:24Z",
+   "due_hour_utc": "2026-12-21T18:00Z",
+   "due_half_hour_utc": "2026-12-21T17:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-21T18:00Z"
+  },
   {
    "company": "Meta",
    "title": "Research Scientist Intern, Soft Materials",
@@ -6264,66 +6356,6 @@
    "due_half_hour_utc": "2026-12-18T17:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-18T18:00Z"
-  },
-  {
-   "company": "Micron",
-   "title": "Intern - Product Applications Engineer",
-   "location": "Boise, ID - Main Site",
-   "tier": "C+",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://micron.wd1.myworkdayjobs.com/external/job/Boise-ID---Main-Site/Intern---Product-Applications-Engineer_JR121170?utm_source=zapply",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-18T17:15Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-18T17:20Z",
-   "due_hour_utc": "2026-12-18T18:00Z",
-   "due_half_hour_utc": "2026-12-18T17:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-18T17:30Z"
-  },
-  {
-   "company": "Micron",
-   "title": "Intern - Micron Legal",
-   "location": "Boise, ID - Main Site",
-   "tier": "C+",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://micron.wd1.myworkdayjobs.com/external/job/Boise-ID---Main-Site/Intern---Micron-Legal_JR120505?utm_source=zapply",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-18T17:15Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-18T17:20Z",
-   "due_hour_utc": "2026-12-18T18:00Z",
-   "due_half_hour_utc": "2026-12-18T17:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-18T17:30Z"
   }
  ],
  "backfill_count": 5,
