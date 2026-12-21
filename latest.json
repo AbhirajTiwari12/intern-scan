@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-21T08:02:17Z",
- "elapsed_s": 304.1,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-21T08:12:33Z",
+ "elapsed_s": 305.4,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Corning",
+   "title": "A&D Market Intelligence Intern, Advanced Optics - Summer 2027",
+   "location": "",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://corningjobs.corning.com/job/Corning-A&amp;D-Market-Intelligence-Intern%2C-Advanced-Optics-Summer-2027-NY-14831/1443421600/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-21T08:12Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -16,7 +40,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 330,
+   "items": 329,
    "errors": 0
   },
   "applyguy": {
@@ -51,12 +75,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 39996,
+   "items": 39998,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16880,
+   "items": 16881,
    "errors": 18
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 10,
-   "items": 683,
-   "errors": 96
+   "ok": 23,
+   "items": 1262,
+   "errors": 92
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +114,9 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7137,
-   "errors": 3
+   "ok": 138,
+   "items": 6266,
+   "errors": 4
   },
   "direct:workable": {
    "ok": 78,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 398,
+ "errors": 395,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 967,
+ "skipped_out_of_time": 958,
  "family_seconds": {
-  "jibe": 4300,
-  "workday": 1717,
-  "lever": 197,
-  "oracle": 140,
-  "smartrecruiters": 85,
-  "successfactors": 74,
-  "greenhouse": 58,
-  "ashby": 53,
-  "bamboohr": 23,
-  "eightfold": 20,
+  "jibe": 4295,
+  "workday": 1807,
+  "lever": 133,
+  "oracle": 133,
+  "successfactors": 61,
+  "ashby": 61,
+  "greenhouse": 52,
+  "smartrecruiters": 51,
+  "bamboohr": 21,
   "avature": 18,
-  "workable": 14,
-  "icims": 12,
-  "tiktok": 8,
-  "rippling": 8,
-  "google": 3,
-  "deshaw": 1,
-  "amazon": 1,
-  "ibm": 1,
+  "icims": 16,
+  "eightfold": 15,
+  "workable": 13,
+  "rippling": 9,
+  "tiktok": 4,
+  "google": 4,
+  "deshaw": 2,
+  "amazon": 2,
   "recruitee": 1,
   "talentbrew": 1,
-  "apple": 1
+  "ibm": 1,
+  "apple": 0
  }
 }
