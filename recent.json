@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-21T07:05:10Z",
+ "generated_utc": "2026-12-21T07:15:40Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-21T07:00:05Z",
-  "elapsed_s": 305.4,
+  "run_utc": "2026-12-21T07:10:37Z",
+  "elapsed_s": 303.3,
   "new_count": 0,
-  "errors": 400,
+  "errors": 478,
   "blocked_families": [],
   "skipped_out_of_time": 965,
-  "direct_boards_ok": 1503,
-  "direct_boards_errors": 400,
+  "direct_boards_ok": 1425,
+  "direct_boards_errors": 478,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -21,6 +21,7 @@
    "GM",
    "Google DeepMind",
    "Groq",
+   "Hugging Face",
    "NVIDIA",
    "SIG",
    "xAI"
@@ -206,7 +207,7 @@
    "company": "Google",
    "ats": "google",
    "ok": true,
-   "postings": 60,
+   "postings": 59,
    "err": ""
   },
   {
@@ -326,7 +327,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -450,9 +451,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": true,
+   "ok": false,
    "postings": 0,
-   "err": ""
+   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Intrinsic",
