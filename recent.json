@@ -1,22 +1,23 @@
 {
- "generated_utc": "2026-12-21T19:58:21Z",
+ "generated_utc": "2026-12-21T20:08:33Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-21T19:53:16Z",
-  "elapsed_s": 305.3,
+  "run_utc": "2026-12-21T20:03:29Z",
+  "elapsed_s": 304.0,
   "new_count": 1,
-  "errors": 389,
+  "errors": 393,
   "blocked_families": [],
-  "skipped_out_of_time": 963,
-  "direct_boards_ok": 1516,
-  "direct_boards_errors": 389,
+  "skipped_out_of_time": 970,
+  "direct_boards_ok": 1505,
+  "direct_boards_errors": 393,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
    "Arm",
    "Boston Dynamics",
+   "Commonwealth Fusion",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -31,7 +32,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 722,
+   "postings": 723,
    "err": ""
   },
   {
@@ -115,7 +116,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3598,
+   "postings": 3599,
    "err": ""
   },
   {
@@ -373,9 +374,9 @@
   {
    "company": "Commonwealth Fusion",
    "ats": "lever",
-   "ok": true,
+   "ok": false,
    "postings": 140,
-   "err": ""
+   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"cfsenergy\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Decagon",
@@ -430,7 +431,7 @@
    "company": "Harvey",
    "ats": "ashby",
    "ok": true,
-   "postings": 318,
+   "postings": 319,
    "err": ""
   },
   {
@@ -741,8 +742,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 150,
+ "count": 149,
  "items": [
+  {
+   "company": "TikTok",
+   "title": "Public Figure Program Manager Project Intern (TikTok - Operations - Emerging Verticals) - 2027 Start",
+   "location": "Los Angeles, California, United States of America",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://lifeattiktok.com/search/7720335628453775669",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-21T20:03Z",
+   "terms": [],
+   "source": [
+    "direct:tiktok"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-21T20:08Z",
+   "due_hour_utc": "2026-12-21T21:00Z",
+   "due_half_hour_utc": "2026-12-21T20:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-21T20:30Z"
+  },
   {
    "company": "Voleon",
    "title": "Operations Associate Intern",
@@ -5239,66 +5270,6 @@
    "critical": false,
    "section": "3",
    "published_utc": "2026-12-18T20:16Z",
-   "due_hour_utc": "2026-12-18T21:00Z",
-   "due_half_hour_utc": "2026-12-18T20:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-18T21:00Z"
-  },
-  {
-   "company": "AMETEK",
-   "title": "Woodstock Manufacturing Engineering Intern NY 12498",
-   "location": "Woodstock, US",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jobs.ametek.com/job/Woodstock-Manufacturing-Engineering-Intern-NY-12498/1459499500/?utm_source=zapply",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-18T20:01Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-18T20:06Z",
-   "due_hour_utc": "2026-12-18T21:00Z",
-   "due_half_hour_utc": "2026-12-18T20:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-18T21:00Z"
-  },
-  {
-   "company": "Trimble",
-   "title": "Technical Support Intern",
-   "location": "CA, San Diego",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CA-San-Diego/Intern-Undergraduate---Non-Technical_R58224?utm_source=zapply",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-18T20:01Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-18T20:06Z",
    "due_hour_utc": "2026-12-18T21:00Z",
    "due_half_hour_utc": "2026-12-18T20:30Z",
    "fast": false,
