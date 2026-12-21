@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-21T16:11:57Z",
+ "generated_utc": "2026-12-21T16:22:11Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-21T16:06:53Z",
+  "run_utc": "2026-12-21T16:17:08Z",
   "elapsed_s": 303.3,
-  "new_count": 2,
-  "errors": 401,
+  "new_count": 0,
+  "errors": 389,
   "blocked_families": [],
-  "skipped_out_of_time": 973,
-  "direct_boards_ok": 1494,
-  "direct_boards_errors": 401,
+  "skipped_out_of_time": 975,
+  "direct_boards_ok": 1504,
+  "direct_boards_errors": 389,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -143,7 +143,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2644,
+   "postings": 2643,
    "err": ""
   },
   {
@@ -486,7 +486,7 @@
    "company": "Mistral",
    "ats": "ashby",
    "ok": true,
-   "postings": 293,
+   "postings": 291,
    "err": ""
   },
   {
@@ -741,7 +741,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 188,
+ "count": 183,
  "items": [
   {
    "company": "Motional",
@@ -6295,162 +6295,6 @@
    "due_hour_utc": "2026-12-18T17:00Z",
    "due_half_hour_utc": "2026-12-18T17:00Z",
    "fast": true,
-   "send_slot_utc": "2026-12-18T17:00Z"
-  },
-  {
-   "company": "Sompo International Holdings",
-   "title": "Data Governance Intern - Insurance Operations Team",
-   "location": "NYC",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://endurance.wd103.myworkdayjobs.com/SompoInternational/job/New-York-City-New-York/Data-Governance-Intern_R4820",
-   "posted_utc": "2026-12-18T00:00Z",
-   "posted_hours_ago": 16.2,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-18T16:13Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-18T16:18Z",
-   "due_hour_utc": "2026-12-18T17:00Z",
-   "due_half_hour_utc": "2026-12-18T16:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-18T17:00Z"
-  },
-  {
-   "company": "Brookhaven Lab",
-   "title": "Student Assistant Intern - High-Frequency ASIC Design",
-   "location": "Upton, Brookhaven, NY",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://bnl.wd1.myworkdayjobs.com/externa/job/Upton-NY/Student-Assistant---High-Frequency-ASIC-Design_JR102849",
-   "posted_utc": "2026-12-18T00:00Z",
-   "posted_hours_ago": 16.2,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-18T16:13Z",
-   "terms": [
-    "Spring 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-18T16:18Z",
-   "due_hour_utc": "2026-12-18T17:00Z",
-   "due_half_hour_utc": "2026-12-18T16:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-18T17:00Z"
-  },
-  {
-   "company": "Envita Solutions",
-   "title": "Data Analyst Intern - Operations",
-   "location": "United States",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://thgrp.wd12.myworkdayjobs.com/envita/job/Remote/Data-Analyst-Operations-Intern_R-1938",
-   "posted_utc": "2026-12-18T00:00Z",
-   "posted_hours_ago": 16.2,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-18T16:13Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-18T16:18Z",
-   "due_hour_utc": "2026-12-18T17:00Z",
-   "due_half_hour_utc": "2026-12-18T16:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-18T17:00Z"
-  },
-  {
-   "company": "Montenson",
-   "title": "Electrical Engineering Intern \u2013 Summer 2027",
-   "location": "United States",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://fa-esgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/23239",
-   "posted_utc": "2026-12-18T12:00Z",
-   "posted_hours_ago": 4.2,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-18T16:13Z",
-   "terms": [],
-   "source": [
-    "direct:oracle"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-18T16:18Z",
-   "due_hour_utc": "2026-12-18T17:00Z",
-   "due_half_hour_utc": "2026-12-18T16:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-18T17:00Z"
-  },
-  {
-   "company": "Montenson",
-   "title": "Safety Engineering Intern \u2013 Summer 2027",
-   "location": "United States",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://fa-esgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/23316",
-   "posted_utc": "2026-12-18T12:00Z",
-   "posted_hours_ago": 4.2,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-18T16:13Z",
-   "terms": [],
-   "source": [
-    "direct:oracle"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-18T16:18Z",
-   "due_hour_utc": "2026-12-18T17:00Z",
-   "due_half_hour_utc": "2026-12-18T16:30Z",
-   "fast": false,
    "send_slot_utc": "2026-12-18T17:00Z"
   }
  ],

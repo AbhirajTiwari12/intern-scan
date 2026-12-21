@@ -1,59 +1,8 @@
 {
- "run_utc": "2026-12-21T16:06:53Z",
+ "run_utc": "2026-12-21T16:17:08Z",
  "elapsed_s": 303.3,
- "new_count": 2,
- "new": [
-  {
-   "company": "Motional",
-   "title": "Engineer Intern - Infrastructure, Data Foundry",
-   "location": "Pittsburgh, PA",
-   "tier": "B-",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://motional.com/open-positions/?gh_jid=8238599003#/8238599003",
-   "posted_utc": "2026-12-21T14:32Z",
-   "posted_hours_ago": 1.6,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-21T16:06Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "Applied Research Associates",
-   "title": "Computational Science Intern",
-   "location": "Alexandria, VA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=c27d8e27-8e18-47dc-a1a7-b25422f553fa",
-   "posted_utc": "2026-12-21T15:33Z",
-   "posted_hours_ago": 0.6,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-21T16:06Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": true
-  }
- ],
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -102,12 +51,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 39970,
+   "items": 39955,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16801,
+   "items": 16799,
    "errors": 18
   },
   "direct:apple": {
@@ -122,8 +71,8 @@
   },
   "direct:workday": {
    "ok": 13,
-   "items": 784,
-   "errors": 87
+   "items": 825,
+   "errors": 85
   },
   "direct:google": {
    "ok": 1,
@@ -141,9 +90,9 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 137,
-   "items": 6496,
-   "errors": 5
+   "ok": 138,
+   "items": 6647,
+   "errors": 4
   },
   "direct:workable": {
    "ok": 78,
@@ -151,9 +100,9 @@
    "errors": 6
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 472,
-   "errors": 0
+   "ok": 9,
+   "items": 415,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 61,
@@ -177,12 +126,12 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4319,
+   "items": 4320,
    "errors": 0
   },
   "direct:tiktok": {
    "ok": 1,
-   "items": 310,
+   "items": 311,
    "errors": 0
   },
   "direct:talentbrew": {
@@ -191,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 48,
-   "items": 914,
-   "errors": 12
+   "ok": 58,
+   "items": 1138,
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -212,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 401,
+ "errors": 389,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 973,
+ "skipped_out_of_time": 975,
  "family_seconds": {
-  "jibe": 4292,
-  "workday": 1654,
-  "successfactors": 265,
-  "lever": 209,
-  "oracle": 131,
-  "ashby": 61,
-  "greenhouse": 43,
-  "smartrecruiters": 31,
-  "eightfold": 24,
-  "bamboohr": 21,
-  "avature": 18,
-  "workable": 14,
-  "rippling": 8,
-  "tiktok": 5,
-  "deshaw": 3,
-  "google": 3,
+  "jibe": 4294,
+  "workday": 1678,
+  "lever": 269,
+  "oracle": 128,
+  "eightfold": 53,
+  "successfactors": 52,
+  "greenhouse": 51,
+  "ashby": 31,
+  "smartrecruiters": 21,
+  "bamboohr": 15,
+  "avature": 14,
+  "rippling": 12,
+  "icims": 8,
+  "workable": 7,
+  "tiktok": 4,
+  "google": 2,
   "talentbrew": 2,
-  "icims": 2,
+  "ibm": 2,
   "recruitee": 1,
-  "ibm": 1,
+  "deshaw": 1,
   "amazon": 1,
-  "apple": 1
+  "apple": 0
  }
 }
