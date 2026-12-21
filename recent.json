@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-21T22:43:28Z",
+ "generated_utc": "2026-12-21T22:53:55Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-21T22:38:23Z",
-  "elapsed_s": 304.1,
+  "run_utc": "2026-12-21T22:48:51Z",
+  "elapsed_s": 303.3,
   "new_count": 0,
-  "errors": 382,
+  "errors": 383,
   "blocked_families": [],
-  "skipped_out_of_time": 972,
-  "direct_boards_ok": 1514,
-  "direct_boards_errors": 382,
+  "skipped_out_of_time": 973,
+  "direct_boards_ok": 1512,
+  "direct_boards_errors": 383,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -115,7 +115,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3608,
+   "postings": 3609,
    "err": ""
   },
   {
@@ -178,7 +178,7 @@
    "company": "DRW",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 143,
+   "postings": 142,
    "err": ""
   },
   {
@@ -741,7 +741,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 152,
+ "count": 151,
  "items": [
   {
    "company": "Element Biosciences",
@@ -5337,36 +5337,6 @@
    "due_half_hour_utc": "2026-12-18T23:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-19T00:00Z"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Research Intern - AI Systems Architecture & Codesign",
-   "location": "Mountain View, CA, US; Redmond, WA, US",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557140508",
-   "posted_utc": "2026-12-18T22:06Z",
-   "posted_hours_ago": 0.7,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-18T22:46Z",
-   "terms": [],
-   "source": [
-    "direct:eightfold"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-18T22:51Z",
-   "due_hour_utc": "2026-12-18T23:00Z",
-   "due_half_hour_utc": "2026-12-18T23:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-18T23:00Z"
   }
  ],
  "backfill_count": 4,
