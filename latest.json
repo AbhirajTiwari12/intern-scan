@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-21T04:56:40Z",
- "elapsed_s": 304.6,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-21T05:07:03Z",
+ "elapsed_s": 303.3,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Lockheed Martin",
+   "title": "Subcontract Administrator - Intern",
+   "location": "Owego, NY, US",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477700774",
+   "posted_utc": "2026-12-21T05:00Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-21T05:07Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -21,7 +45,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 323,
+   "items": 322,
    "errors": 0
   },
   "swejoblists": {
@@ -51,7 +75,7 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 39985,
+   "items": 39984,
    "errors": 19
   },
   "direct:ashby": {
@@ -71,8 +95,8 @@
   },
   "direct:workday": {
    "ok": 19,
-   "items": 1059,
-   "errors": 85
+   "items": 956,
+   "errors": 88
   },
   "direct:google": {
    "ok": 1,
@@ -91,7 +115,7 @@
   },
   "direct:lever": {
    "ok": 139,
-   "items": 7139,
+   "items": 7140,
    "errors": 3
   },
   "direct:workable": {
@@ -100,9 +124,9 @@
    "errors": 6
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 469,
-   "errors": 0
+   "ok": 9,
+   "items": 412,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 61,
@@ -126,7 +150,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4334,
+   "items": 4330,
    "errors": 0
   },
   "direct:tiktok": {
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 386,
+ "errors": 390,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 969,
+ "skipped_out_of_time": 966,
  "family_seconds": {
-  "jibe": 4299,
-  "workday": 1742,
-  "oracle": 142,
-  "lever": 89,
-  "ashby": 61,
-  "greenhouse": 58,
-  "successfactors": 50,
-  "smartrecruiters": 30,
-  "bamboohr": 24,
-  "eightfold": 20,
-  "avature": 17,
-  "icims": 15,
-  "workable": 15,
-  "rippling": 11,
-  "tiktok": 7,
-  "google": 3,
-  "talentbrew": 2,
-  "deshaw": 2,
-  "amazon": 2,
-  "recruitee": 2,
+  "jibe": 4288,
+  "workday": 1786,
+  "lever": 251,
+  "oracle": 116,
+  "successfactors": 35,
+  "eightfold": 34,
+  "smartrecruiters": 33,
+  "ashby": 31,
+  "greenhouse": 31,
+  "avature": 14,
+  "bamboohr": 12,
+  "rippling": 12,
+  "workable": 7,
+  "icims": 6,
+  "tiktok": 6,
+  "google": 2,
+  "deshaw": 1,
+  "amazon": 1,
+  "recruitee": 1,
   "ibm": 1,
-  "apple": 1
+  "apple": 0,
+  "talentbrew": 0
  }
 }
