@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-21T20:18:45Z",
+ "generated_utc": "2026-12-21T20:28:59Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-21T20:13:42Z",
-  "elapsed_s": 302.9,
-  "new_count": 8,
-  "errors": 404,
+  "run_utc": "2026-12-21T20:23:56Z",
+  "elapsed_s": 303.2,
+  "new_count": 3,
+  "errors": 370,
   "blocked_families": [],
-  "skipped_out_of_time": 961,
-  "direct_boards_ok": 1503,
-  "direct_boards_errors": 404,
+  "skipped_out_of_time": 985,
+  "direct_boards_ok": 1513,
+  "direct_boards_errors": 370,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -59,7 +59,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 897,
+   "postings": 896,
    "err": ""
   },
   {
@@ -122,7 +122,7 @@
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 734,
+   "postings": 732,
    "err": ""
   },
   {
@@ -143,7 +143,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2640,
+   "postings": 2642,
    "err": ""
   },
   {
@@ -157,7 +157,7 @@
    "company": "Cerebras",
    "ats": "ashby",
    "ok": true,
-   "postings": 110,
+   "postings": 109,
    "err": ""
   },
   {
@@ -326,7 +326,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -353,7 +353,7 @@
    "company": "Brex",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 278,
+   "postings": 277,
    "err": ""
   },
   {
@@ -675,7 +675,7 @@
    "company": "Zoox",
    "ats": "lever",
    "ok": true,
-   "postings": 274,
+   "postings": 275,
    "err": ""
   },
   {
@@ -741,8 +741,98 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 151,
+ "count": 153,
  "items": [
+  {
+   "company": "Kodiak",
+   "title": "Hardware Internships - General Application",
+   "location": "Mountain View, CA",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/kodiak/jobs/4562504009",
+   "posted_utc": "2026-12-21T20:18Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-21T20:23Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "us_person",
+   "eligibility_note": "and eligibility for such positions may hinge on verification of a candidate\u2019s residence, U.S. person status, and/or citizenship status. Should the position require, and Kodiak determines tha",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-21T20:28Z",
+   "due_hour_utc": "2026-12-21T21:00Z",
+   "due_half_hour_utc": "2026-12-21T20:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-21T21:00Z"
+  },
+  {
+   "company": "Kodiak",
+   "title": "Software Internships - General Application",
+   "location": "Mountain View, CA",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/kodiak/jobs/4560162009",
+   "posted_utc": "2026-12-21T20:20Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-21T20:23Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "us_person",
+   "eligibility_note": "and eligibility for such positions may hinge on verification of a candidate\u2019s residence, U.S. person status, and/or citizenship status. Should the position require, and Kodiak determines tha",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-21T20:28Z",
+   "due_hour_utc": "2026-12-21T21:00Z",
+   "due_half_hour_utc": "2026-12-21T20:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-21T21:00Z"
+  },
+  {
+   "company": "Lockheed Martin",
+   "title": "Contracts Intern",
+   "location": "Sunnyvale, CA, US",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478384815",
+   "posted_utc": "2026-12-21T20:00Z",
+   "posted_hours_ago": 0.4,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-21T20:23Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-21T20:28Z",
+   "due_hour_utc": "2026-12-21T21:00Z",
+   "due_half_hour_utc": "2026-12-21T20:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-21T20:30Z"
+  },
   {
    "company": "Tesla",
    "title": "Embedded Software Engineer Intern",
@@ -5309,36 +5399,6 @@
    "published_utc": "2026-12-18T20:37Z",
    "due_hour_utc": "2026-12-18T21:00Z",
    "due_half_hour_utc": "2026-12-18T21:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-18T21:00Z"
-  },
-  {
-   "company": "Caterpillar",
-   "title": "High School Trainee - Technical Manufacturing",
-   "location": "Griffin, Georgia",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Griffin-Georgia/High-School-Trainee---Technical-Manufacturing_R0000410471",
-   "posted_utc": "2026-12-18T14:21Z",
-   "posted_hours_ago": 6.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-18T20:21Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-18T20:26Z",
-   "due_hour_utc": "2026-12-18T21:00Z",
-   "due_half_hour_utc": "2026-12-18T20:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-18T21:00Z"
   }
