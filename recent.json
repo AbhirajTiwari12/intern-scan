@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-21T23:14:29Z",
+ "generated_utc": "2026-12-21T23:24:44Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-21T23:09:25Z",
-  "elapsed_s": 304.0,
-  "new_count": 0,
-  "errors": 381,
+  "run_utc": "2026-12-21T23:19:39Z",
+  "elapsed_s": 304.7,
+  "new_count": 3,
+  "errors": 383,
   "blocked_families": [],
-  "skipped_out_of_time": 972,
-  "direct_boards_ok": 1515,
-  "direct_boards_errors": 381,
+  "skipped_out_of_time": 971,
+  "direct_boards_ok": 1514,
+  "direct_boards_errors": 383,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -122,7 +122,7 @@
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 733,
+   "postings": 732,
    "err": ""
   },
   {
@@ -143,7 +143,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2638,
+   "postings": 2637,
    "err": ""
   },
   {
@@ -297,7 +297,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 194,
+   "postings": 195,
    "err": ""
   },
   {
@@ -430,7 +430,7 @@
    "company": "Harvey",
    "ats": "ashby",
    "ok": true,
-   "postings": 321,
+   "postings": 320,
    "err": ""
   },
   {
@@ -598,7 +598,7 @@
    "company": "Sierra",
    "ats": "ashby",
    "ok": true,
-   "postings": 192,
+   "postings": 191,
    "err": ""
   },
   {
@@ -675,7 +675,7 @@
    "company": "Zoox",
    "ats": "lever",
    "ok": true,
-   "postings": 276,
+   "postings": 278,
    "err": ""
   },
   {
@@ -741,8 +741,98 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 151,
+ "count": 154,
  "items": [
+  {
+   "company": "Airbnb",
+   "title": "Legal Intern, Policy",
+   "location": "United States",
+   "tier": "B+",
+   "group": "top",
+   "crucial": true,
+   "group_label": "Top tier (B+ or above)",
+   "pursuing": false,
+   "url": "https://careers.airbnb.com/positions/8501658?gh_jid=8501658",
+   "posted_utc": "2026-12-21T23:15Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-21T23:19Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "top",
+   "published_utc": "2026-12-21T23:24Z",
+   "due_hour_utc": "2026-12-22T00:00Z",
+   "due_half_hour_utc": "2026-12-21T23:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-21T23:30Z"
+  },
+  {
+   "company": "Synopsys",
+   "title": "Summer 2027: AI for Power and Ground Design Intern",
+   "location": "",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://synopsys.avature.net/careers/JobDetail/AI-for-Power-and-Ground-Design-Intern-20154/20154",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-21T23:19Z",
+   "terms": [],
+   "source": [
+    "direct:avature"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-21T23:24Z",
+   "due_hour_utc": "2026-12-22T00:00Z",
+   "due_half_hour_utc": "2026-12-21T23:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-21T23:30Z"
+  },
+  {
+   "company": "IBM",
+   "title": "IBM Internship: Full-Stack Developer - Composable Commerce \ud83c\udd95",
+   "location": "Multiple Cities",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=149115",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-21T23:19Z",
+   "terms": [],
+   "source": [
+    "bigtech-apis"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-21T23:24Z",
+   "due_hour_utc": "2026-12-22T00:00Z",
+   "due_half_hour_utc": "2026-12-21T23:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-21T23:30Z"
+  },
   {
    "company": "Lockheed Martin",
    "title": "Computer Vision Summer Intern",

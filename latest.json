@@ -1,8 +1,78 @@
 {
- "run_utc": "2026-12-21T23:09:25Z",
- "elapsed_s": 304.0,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-21T23:19:39Z",
+ "elapsed_s": 304.7,
+ "new_count": 3,
+ "new": [
+  {
+   "company": "Airbnb",
+   "title": "Legal Intern, Policy",
+   "location": "United States",
+   "tier": "B+",
+   "group": "top",
+   "crucial": true,
+   "group_label": "Top tier (B+ or above)",
+   "pursuing": false,
+   "url": "https://careers.airbnb.com/positions/8501658?gh_jid=8501658",
+   "posted_utc": "2026-12-21T23:15Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-21T23:19Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Synopsys",
+   "title": "Summer 2027: AI for Power and Ground Design Intern",
+   "location": "",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://synopsys.avature.net/careers/JobDetail/AI-for-Power-and-Ground-Design-Intern-20154/20154",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-21T23:19Z",
+   "terms": [],
+   "source": [
+    "direct:avature"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "IBM",
+   "title": "IBM Internship: Full-Stack Developer - Composable Commerce \ud83c\udd95",
+   "location": "Multiple Cities",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=149115",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-21T23:19Z",
+   "terms": [],
+   "source": [
+    "bigtech-apis"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -31,12 +101,12 @@
   },
   "bigtech-apis": {
    "ok": 1,
-   "items": 800,
+   "items": 812,
    "errors": 0
   },
   "vanshb03": {
    "ok": 1,
-   "items": 2507,
+   "items": 2508,
    "errors": 0
   },
   "speedyapply": {
@@ -51,12 +121,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 40002,
+   "items": 39999,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16800,
+   "items": 16799,
    "errors": 18
   },
   "direct:apple": {
@@ -71,8 +141,8 @@
   },
   "direct:workday": {
    "ok": 22,
-   "items": 1092,
-   "errors": 79
+   "items": 1167,
+   "errors": 80
   },
   "direct:google": {
    "ok": 1,
@@ -91,7 +161,7 @@
   },
   "direct:lever": {
    "ok": 139,
-   "items": 7125,
+   "items": 7128,
    "errors": 3
   },
   "direct:workable": {
@@ -116,7 +186,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4248,
+   "items": 4249,
    "errors": 0
   },
   "direct:avature": {
@@ -140,9 +210,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 57,
    "items": 1139,
-   "errors": 2
+   "errors": 3
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,29 +231,29 @@
   }
  },
  "blocked_families": [],
- "errors": 381,
+ "errors": 383,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 972,
+ "skipped_out_of_time": 971,
  "family_seconds": {
-  "jibe": 4124,
-  "workday": 1793,
-  "lever": 189,
-  "oracle": 144,
-  "successfactors": 67,
-  "ashby": 62,
-  "greenhouse": 59,
-  "eightfold": 37,
-  "smartrecruiters": 30,
-  "bamboohr": 25,
-  "icims": 19,
-  "avature": 17,
-  "workable": 14,
-  "rippling": 11,
-  "tiktok": 3,
+  "jibe": 4117,
+  "workday": 1787,
+  "lever": 131,
+  "oracle": 126,
+  "greenhouse": 64,
+  "successfactors": 62,
+  "ashby": 51,
+  "smartrecruiters": 24,
+  "eightfold": 22,
+  "bamboohr": 17,
+  "avature": 14,
+  "rippling": 12,
+  "workable": 11,
+  "icims": 9,
+  "tiktok": 4,
   "google": 3,
   "deshaw": 2,
-  "amazon": 2,
+  "amazon": 1,
   "talentbrew": 1,
   "recruitee": 1,
   "ibm": 1,
