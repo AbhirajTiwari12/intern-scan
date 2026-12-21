@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-21T02:53:46Z",
- "elapsed_s": 304.4,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-21T03:03:59Z",
+ "elapsed_s": 304.6,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Synopsys",
+   "title": "ASIC Digital Design Internship",
+   "location": "",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://synopsys.avature.net/careers/JobDetail/ASIC-Digital-Design-Internship-19974/19974",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-21T03:03Z",
+   "terms": [],
+   "source": [
+    "direct:avature"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,12 +75,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 39995,
+   "items": 39993,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16876,
+   "items": 16901,
    "errors": 18
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 21,
-   "items": 1218,
-   "errors": 93
+   "ok": 23,
+   "items": 1445,
+   "errors": 89
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +114,9 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 138,
-   "items": 6824,
-   "errors": 4
+   "ok": 139,
+   "items": 7139,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 78,
@@ -121,7 +145,7 @@
   },
   "direct:avature": {
    "ok": 4,
-   "items": 77,
+   "items": 78,
    "errors": 0
   },
   "direct:oracle": {
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1139,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -151,7 +175,7 @@
   },
   "direct:bamboohr": {
    "ok": 47,
-   "items": 823,
+   "items": 824,
    "errors": 0
   },
   "direct:recruitee": {
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 396,
+ "errors": 390,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 959,
+ "skipped_out_of_time": 961,
  "family_seconds": {
-  "jibe": 4296,
-  "workday": 1782,
-  "oracle": 140,
-  "lever": 135,
-  "greenhouse": 69,
-  "ashby": 60,
-  "successfactors": 53,
-  "smartrecruiters": 28,
-  "eightfold": 24,
-  "bamboohr": 23,
-  "avature": 16,
-  "rippling": 12,
-  "workable": 11,
-  "icims": 10,
-  "tiktok": 7,
+  "jibe": 4295,
+  "workday": 1805,
+  "lever": 166,
+  "oracle": 136,
+  "greenhouse": 53,
+  "smartrecruiters": 52,
+  "ashby": 48,
+  "successfactors": 36,
+  "eightfold": 23,
+  "bamboohr": 16,
+  "avature": 13,
+  "rippling": 13,
+  "icims": 11,
+  "workable": 9,
+  "tiktok": 6,
   "google": 3,
-  "deshaw": 2,
-  "amazon": 2,
+  "deshaw": 1,
   "ibm": 1,
+  "amazon": 1,
+  "recruitee": 1,
   "talentbrew": 1,
-  "apple": 1,
-  "recruitee": 1
+  "apple": 1
  }
 }
