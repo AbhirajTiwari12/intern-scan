@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-21T22:33:15Z",
+ "generated_utc": "2026-12-21T22:43:28Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-21T22:28:10Z",
-  "elapsed_s": 304.5,
-  "new_count": 1,
-  "errors": 392,
+  "run_utc": "2026-12-21T22:38:23Z",
+  "elapsed_s": 304.1,
+  "new_count": 0,
+  "errors": 382,
   "blocked_families": [],
-  "skipped_out_of_time": 955,
-  "direct_boards_ok": 1521,
-  "direct_boards_errors": 392,
+  "skipped_out_of_time": 972,
+  "direct_boards_ok": 1514,
+  "direct_boards_errors": 382,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -115,7 +115,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3610,
+   "postings": 3608,
    "err": ""
   },
   {
@@ -584,7 +584,7 @@
    "company": "Saronic",
    "ats": "ashby",
    "ok": true,
-   "postings": 337,
+   "postings": 338,
    "err": ""
   },
   {
@@ -741,7 +741,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 153,
+ "count": 152,
  "items": [
   {
    "company": "Element Biosciences",
@@ -5366,38 +5366,6 @@
    "due_hour_utc": "2026-12-18T23:00Z",
    "due_half_hour_utc": "2026-12-18T23:00Z",
    "fast": true,
-   "send_slot_utc": "2026-12-18T23:00Z"
-  },
-  {
-   "company": "Evolv Technologies Inc.",
-   "title": "Front-End Software Engineering Intern (Summer 27')",
-   "location": "Waltham, MA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://apply.workable.com/evolv-technology/j/164E81E772/",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-18T22:35Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "applyguy"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-18T22:40Z",
-   "due_hour_utc": "2026-12-18T23:00Z",
-   "due_half_hour_utc": "2026-12-18T23:00Z",
-   "fast": false,
    "send_slot_utc": "2026-12-18T23:00Z"
   }
  ],
