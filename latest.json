@@ -1,8 +1,78 @@
 {
- "run_utc": "2026-12-21T16:47:55Z",
- "elapsed_s": 303.0,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-21T16:58:13Z",
+ "elapsed_s": 304.5,
+ "new_count": 3,
+ "new": [
+  {
+   "company": "Micron",
+   "title": "Equipment Engineer Intern - SHPE",
+   "location": "Manassas, VA - Fab 6",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://micron.wd1.myworkdayjobs.com/external/job/Manassas-VA----Fab-6/Equipment-Engineer-Intern---SHPE_JR114740?utm_source=zapply",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-21T16:58Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": true
+  },
+  {
+   "company": "BAE Systems",
+   "title": "Manufacturing / Industrial Engineering Intern - Summer 2027",
+   "location": "Fort Wayne, Indiana",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://jobs.baesystems.com/global/en/job/132826BR/Manufacturing-Industrial-Engineering-Intern-Summer-2027?utm_source=zapply",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-21T16:58Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false
+  },
+  {
+   "company": "Lockheed Martin",
+   "title": "Materials and Process Engineering - Intern",
+   "location": "Ocala, FL, US",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478460152",
+   "posted_utc": "2026-12-21T16:38Z",
+   "posted_hours_ago": 0.3,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-21T16:58Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -16,12 +86,12 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 330,
+   "items": 329,
    "errors": 0
   },
   "applyguy": {
    "ok": 1,
-   "items": 320,
+   "items": 319,
    "errors": 0
   },
   "swejoblists": {
@@ -36,7 +106,7 @@
   },
   "vanshb03": {
    "ok": 1,
-   "items": 2514,
+   "items": 2512,
    "errors": 0
   },
   "speedyapply": {
@@ -56,7 +126,7 @@
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16795,
+   "items": 16793,
    "errors": 18
   },
   "direct:apple": {
@@ -70,9 +140,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 14,
-   "items": 702,
-   "errors": 93
+   "ok": 19,
+   "items": 1089,
+   "errors": 97
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +160,9 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7100,
-   "errors": 3
+   "ok": 138,
+   "items": 7048,
+   "errors": 4
   },
   "direct:workable": {
    "ok": 78,
@@ -121,17 +191,17 @@
   },
   "direct:avature": {
    "ok": 4,
-   "items": 76,
+   "items": 77,
    "errors": 0
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4320,
+   "items": 4319,
    "errors": 0
   },
   "direct:tiktok": {
    "ok": 1,
-   "items": 310,
+   "items": 311,
    "errors": 0
   },
   "direct:talentbrew": {
@@ -161,32 +231,32 @@
   }
  },
  "blocked_families": [],
- "errors": 394,
+ "errors": 399,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 966,
+ "skipped_out_of_time": 957,
  "family_seconds": {
-  "jibe": 4299,
-  "workday": 1659,
+  "jibe": 4294,
+  "workday": 1764,
+  "lever": 198,
   "oracle": 144,
-  "lever": 115,
-  "successfactors": 61,
-  "greenhouse": 55,
-  "ashby": 54,
-  "smartrecruiters": 27,
-  "bamboohr": 22,
-  "eightfold": 22,
-  "avature": 19,
+  "successfactors": 54,
+  "greenhouse": 46,
+  "ashby": 45,
+  "smartrecruiters": 28,
+  "eightfold": 25,
+  "bamboohr": 21,
+  "avature": 18,
   "workable": 14,
-  "icims": 11,
   "rippling": 9,
-  "tiktok": 5,
+  "icims": 5,
+  "tiktok": 4,
   "google": 3,
+  "deshaw": 2,
   "recruitee": 2,
   "talentbrew": 2,
   "amazon": 1,
-  "deshaw": 1,
   "ibm": 1,
-  "apple": 0
+  "apple": 1
  }
 }

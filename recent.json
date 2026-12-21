@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-21T16:52:58Z",
+ "generated_utc": "2026-12-21T17:03:18Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-21T16:47:55Z",
-  "elapsed_s": 303.0,
-  "new_count": 0,
-  "errors": 394,
+  "run_utc": "2026-12-21T16:58:13Z",
+  "elapsed_s": 304.5,
+  "new_count": 3,
+  "errors": 399,
   "blocked_families": [],
-  "skipped_out_of_time": 966,
-  "direct_boards_ok": 1508,
-  "direct_boards_errors": 394,
+  "skipped_out_of_time": 957,
+  "direct_boards_ok": 1512,
+  "direct_boards_errors": 399,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -31,7 +31,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 722,
+   "postings": 721,
    "err": ""
   },
   {
@@ -59,7 +59,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 902,
+   "postings": 901,
    "err": ""
   },
   {
@@ -80,7 +80,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 739,
+   "postings": 738,
    "err": ""
   },
   {
@@ -115,7 +115,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3585,
+   "postings": 3586,
    "err": ""
   },
   {
@@ -290,7 +290,7 @@
    "company": "Agility Robotics",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 60,
+   "postings": 59,
    "err": ""
   },
   {
@@ -326,7 +326,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -626,7 +626,7 @@
    "company": "Together AI",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 80,
+   "postings": 81,
    "err": ""
   },
   {
@@ -741,8 +741,98 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 182,
+ "count": 185,
  "items": [
+  {
+   "company": "Micron",
+   "title": "Equipment Engineer Intern - SHPE",
+   "location": "Manassas, VA - Fab 6",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://micron.wd1.myworkdayjobs.com/external/job/Manassas-VA----Fab-6/Equipment-Engineer-Intern---SHPE_JR114740?utm_source=zapply",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-21T16:58Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": true,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-21T17:03Z",
+   "due_hour_utc": "2026-12-21T18:00Z",
+   "due_half_hour_utc": "2026-12-21T17:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-21T17:30Z"
+  },
+  {
+   "company": "BAE Systems",
+   "title": "Manufacturing / Industrial Engineering Intern - Summer 2027",
+   "location": "Fort Wayne, Indiana",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://jobs.baesystems.com/global/en/job/132826BR/Manufacturing-Industrial-Engineering-Intern-Summer-2027?utm_source=zapply",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-21T16:58Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-21T17:03Z",
+   "due_hour_utc": "2026-12-21T18:00Z",
+   "due_half_hour_utc": "2026-12-21T17:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-21T18:00Z"
+  },
+  {
+   "company": "Lockheed Martin",
+   "title": "Materials and Process Engineering - Intern",
+   "location": "Ocala, FL, US",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478460152",
+   "posted_utc": "2026-12-21T16:38Z",
+   "posted_hours_ago": 0.3,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-21T16:58Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-21T17:03Z",
+   "due_hour_utc": "2026-12-21T18:00Z",
+   "due_half_hour_utc": "2026-12-21T17:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-21T17:30Z"
+  },
   {
    "company": "Microsoft",
    "title": "Research Intern - Algorithms for Inference Acceleration",
