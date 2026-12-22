@@ -1,8 +1,55 @@
 {
- "run_utc": "2026-12-22T02:13:59Z",
- "elapsed_s": 305.4,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-22T02:24:14Z",
+ "elapsed_s": 305.5,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "ZF",
+   "title": "Smart Factory Intern",
+   "location": "",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://jobs.zf.com/job/Smart-Factory-Intern/1459862233/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-22T02:24Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Nestle",
+   "title": "Intern Demand & Supply Planning - Operations",
+   "location": "",
+   "tier": "G4",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://jobdetails.nestle.com/job/AMSTELVEEN-Intern-Demand-&amp;-Supply-Planning-Operations/1451012733/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-22T02:24Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -36,7 +83,7 @@
   },
   "vanshb03": {
    "ok": 1,
-   "items": 2517,
+   "items": 2518,
    "errors": 0
   },
   "speedyapply": {
@@ -51,12 +98,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 40017,
+   "items": 40014,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16806,
+   "items": 16805,
    "errors": 18
   },
   "direct:apple": {
@@ -70,9 +117,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 17,
-   "items": 888,
-   "errors": 84
+   "ok": 13,
+   "items": 974,
+   "errors": 87
   },
   "direct:google": {
    "ok": 1,
@@ -116,7 +163,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4260,
+   "items": 4259,
    "errors": 0
   },
   "direct:avature": {
@@ -140,9 +187,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1142,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,31 +208,31 @@
   }
  },
  "blocked_families": [],
- "errors": 386,
+ "errors": 388,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 972,
+ "skipped_out_of_time": 973,
  "family_seconds": {
-  "jibe": 4123,
-  "workday": 1808,
-  "oracle": 141,
-  "lever": 108,
-  "greenhouse": 86,
-  "ashby": 81,
-  "successfactors": 67,
-  "smartrecruiters": 32,
-  "icims": 30,
-  "bamboohr": 24,
-  "eightfold": 23,
-  "avature": 16,
-  "rippling": 14,
-  "workable": 14,
-  "tiktok": 8,
-  "google": 4,
-  "amazon": 2,
+  "jibe": 4117,
+  "workday": 1728,
+  "lever": 150,
+  "oracle": 133,
+  "greenhouse": 68,
+  "ashby": 64,
+  "successfactors": 37,
+  "eightfold": 29,
+  "smartrecruiters": 26,
+  "bamboohr": 19,
+  "avature": 15,
+  "icims": 14,
+  "rippling": 12,
+  "workable": 12,
+  "tiktok": 7,
+  "google": 3,
   "deshaw": 2,
-  "recruitee": 1,
+  "amazon": 2,
   "talentbrew": 1,
+  "recruitee": 1,
   "ibm": 1,
   "apple": 1
  }
