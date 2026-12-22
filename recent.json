@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-22T11:45:48Z",
+ "generated_utc": "2026-12-22T11:56:07Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-22T11:40:43Z",
+  "run_utc": "2026-12-22T11:51:01Z",
   "elapsed_s": 305.5,
   "new_count": 0,
-  "errors": 399,
+  "errors": 377,
   "blocked_families": [],
-  "skipped_out_of_time": 964,
-  "direct_boards_ok": 1505,
-  "direct_boards_errors": 399,
+  "skipped_out_of_time": 977,
+  "direct_boards_ok": 1514,
+  "direct_boards_errors": 377,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -326,7 +326,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -430,7 +430,7 @@
    "company": "Harvey",
    "ats": "ashby",
    "ok": true,
-   "postings": 321,
+   "postings": 322,
    "err": ""
   },
   {
@@ -741,7 +741,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 153,
+ "count": 152,
  "items": [
   {
    "company": "Micron",
@@ -5386,36 +5386,6 @@
    "due_half_hour_utc": "2026-12-19T17:00Z",
    "fast": false,
    "send_slot_utc": "2026-12-19T17:00Z"
-  },
-  {
-   "company": "Exowatt",
-   "title": "Physical Systems & AI Spring Intern (Austin)",
-   "location": "Austin, TX",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e",
-   "posted_utc": "2026-12-19T11:43Z",
-   "posted_hours_ago": 0.1,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-19T11:47Z",
-   "terms": [],
-   "source": [
-    "direct:lever"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-19T11:52Z",
-   "due_hour_utc": "2026-12-19T12:00Z",
-   "due_half_hour_utc": "2026-12-19T12:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-19T12:00Z"
   }
  ],
  "backfill_count": 11,
