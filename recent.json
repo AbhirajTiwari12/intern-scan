@@ -1,21 +1,23 @@
 {
- "generated_utc": "2026-12-22T22:25:27Z",
+ "generated_utc": "2026-12-22T22:35:46Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-22T22:20:23Z",
-  "elapsed_s": 303.1,
-  "new_count": 0,
-  "errors": 358,
+  "run_utc": "2026-12-22T22:30:40Z",
+  "elapsed_s": 305.6,
+  "new_count": 1,
+  "errors": 398,
   "blocked_families": [],
-  "skipped_out_of_time": 976,
-  "direct_boards_ok": 1534,
-  "direct_boards_errors": 358,
+  "skipped_out_of_time": 961,
+  "direct_boards_ok": 1509,
+  "direct_boards_errors": 398,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
+   "Apple",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -64,9 +66,9 @@
   {
    "company": "Apple",
    "ats": "apple",
-   "ok": true,
+   "ok": false,
    "postings": 25,
-   "err": ""
+   "err": "direct:apple {\"ats\": \"apple\", \"slug\": \"apple\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "D. E. Shaw",
@@ -142,7 +144,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2648,
+   "postings": 2649,
    "err": ""
   },
   {
@@ -177,7 +179,7 @@
    "company": "DRW",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 139,
+   "postings": 138,
    "err": ""
   },
   {
@@ -240,7 +242,7 @@
    "company": "Perplexity",
    "ats": "ashby",
    "ok": true,
-   "postings": 149,
+   "postings": 148,
    "err": ""
   },
   {
@@ -344,9 +346,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 74,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -513,7 +515,7 @@
    "company": "Nuro",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 95,
+   "postings": 96,
    "err": ""
   },
   {
@@ -604,7 +606,7 @@
    "company": "Skydio",
    "ats": "ashby",
    "ok": true,
-   "postings": 193,
+   "postings": 192,
    "err": ""
   },
   {
@@ -6657,8 +6659,38 @@
    "send_slot_utc": "2026-12-20T02:00Z"
   }
  ],
- "backfill_count": 11,
+ "backfill_count": 12,
  "backfill": [
+  {
+   "company": "Robinhood",
+   "title": "Security Risk Management Intern (Summer 2027)",
+   "location": "Menlo Park, CA",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8207970?t=gh_src=&gh_jid=8207970",
+   "posted_utc": "2026-09-16T14:59Z",
+   "posted_hours_ago": 2335.5,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-22T22:30Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-22T22:35Z",
+   "due_hour_utc": "2026-12-22T23:00Z",
+   "due_half_hour_utc": "2026-12-22T23:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-22T23:00Z"
+  },
   {
    "company": "Wawa",
    "title": "Business Insights and Analytics Intern",

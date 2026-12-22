@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-22T22:20:23Z",
- "elapsed_s": 303.1,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-22T22:30:40Z",
+ "elapsed_s": 305.6,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Robinhood",
+   "title": "Security Risk Management Intern (Summer 2027)",
+   "location": "Menlo Park, CA",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8207970?t=gh_src=&gh_jid=8207970",
+   "posted_utc": "2026-09-16T14:59Z",
+   "posted_hours_ago": 2335.5,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-22T22:30Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -21,7 +45,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 321,
+   "items": 322,
    "errors": 0
   },
   "swejoblists": {
@@ -51,18 +75,18 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 39946,
+   "items": 39944,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16784,
+   "items": 16786,
    "errors": 18
   },
   "direct:apple": {
-   "ok": 1,
-   "items": 25,
-   "errors": 0
+   "ok": 0,
+   "items": 0,
+   "errors": 1
   },
   "direct:deshaw": {
    "ok": 1,
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 41,
-   "items": 2409,
-   "errors": 56
+   "ok": 18,
+   "items": 906,
+   "errors": 94
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +114,9 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7100,
-   "errors": 3
+   "ok": 138,
+   "items": 6987,
+   "errors": 4
   },
   "direct:workable": {
    "ok": 78,
@@ -100,9 +124,9 @@
    "errors": 6
   },
   "direct:eightfold": {
-   "ok": 9,
-   "items": 411,
-   "errors": 1
+   "ok": 10,
+   "items": 468,
+   "errors": 0
   },
   "direct:rippling": {
    "ok": 61,
@@ -126,7 +150,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4313,
+   "items": 4314,
    "errors": 0
   },
   "direct:tiktok": {
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1137,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 358,
+ "errors": 398,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 976,
+ "skipped_out_of_time": 961,
  "family_seconds": {
-  "jibe": 3825,
-  "workday": 1782,
-  "lever": 200,
-  "oracle": 127,
-  "greenhouse": 59,
-  "ashby": 51,
-  "successfactors": 49,
-  "eightfold": 35,
-  "smartrecruiters": 25,
-  "bamboohr": 16,
-  "avature": 14,
+  "jibe": 3881,
+  "workday": 1692,
+  "lever": 201,
+  "oracle": 131,
+  "greenhouse": 69,
+  "ashby": 64,
+  "successfactors": 53,
+  "eightfold": 28,
+  "smartrecruiters": 26,
+  "apple": 20,
+  "bamboohr": 19,
+  "avature": 16,
   "rippling": 13,
-  "workable": 10,
-  "icims": 7,
+  "workable": 12,
+  "icims": 11,
   "tiktok": 6,
-  "google": 3,
+  "google": 4,
+  "talentbrew": 3,
   "deshaw": 2,
   "ibm": 1,
-  "recruitee": 1,
-  "talentbrew": 1,
   "amazon": 1,
-  "apple": 1
+  "recruitee": 1
  }
 }
