@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-22T20:21:25Z",
+ "generated_utc": "2026-12-22T20:31:36Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-22T20:16:20Z",
-  "elapsed_s": 304.4,
-  "new_count": 3,
-  "errors": 392,
+  "run_utc": "2026-12-22T20:26:33Z",
+  "elapsed_s": 302.9,
+  "new_count": 1,
+  "errors": 389,
   "blocked_families": [],
-  "skipped_out_of_time": 972,
-  "direct_boards_ok": 1504,
-  "direct_boards_errors": 392,
+  "skipped_out_of_time": 971,
+  "direct_boards_ok": 1508,
+  "direct_boards_errors": 389,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -31,7 +31,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 731,
+   "postings": 732,
    "err": ""
   },
   {
@@ -59,7 +59,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 891,
+   "postings": 892,
    "err": ""
   },
   {
@@ -115,7 +115,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3615,
+   "postings": 3616,
    "err": ""
   },
   {
@@ -143,7 +143,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2646,
+   "postings": 2643,
    "err": ""
   },
   {
@@ -213,7 +213,7 @@
    "company": "IMC",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 142,
+   "postings": 143,
    "err": ""
   },
   {
@@ -326,7 +326,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -367,7 +367,7 @@
    "company": "Cohere",
    "ats": "ashby",
    "ok": true,
-   "postings": 139,
+   "postings": 138,
    "err": ""
   },
   {
@@ -696,7 +696,7 @@
    "company": "Qualcomm",
    "ats": "eightfold",
    "ok": true,
-   "postings": 64,
+   "postings": 65,
    "err": ""
   },
   {
@@ -741,8 +741,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 180,
+ "count": 181,
  "items": [
+  {
+   "company": "NVIDIA",
+   "title": "Technical Marketing Engineer Intern, Physical AI - Summer 2027",
+   "location": "US, CA, Santa Clara",
+   "tier": "A",
+   "group": "top",
+   "crucial": true,
+   "group_label": "Top tier (B+ or above)",
+   "pursuing": true,
+   "url": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Technical-Marketing-Engineer-Intern--Physical-AI---Summer-2027_JR2031675?utm_source=zapply",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-22T20:26Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-22T20:31Z",
+   "due_hour_utc": "2026-12-22T21:00Z",
+   "due_half_hour_utc": "2026-12-22T21:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-22T21:00Z"
+  },
   {
    "company": "Arista",
    "title": "Intern - Associate Account Manager",
