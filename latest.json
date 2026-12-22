@@ -1,12 +1,88 @@
 {
- "run_utc": "2026-12-22T19:55:48Z",
+ "run_utc": "2026-12-22T20:06:03Z",
  "elapsed_s": 305.4,
- "new_count": 0,
- "new": [],
+ "new_count": 3,
+ "new": [
+  {
+   "company": "Roche",
+   "title": "North America Data Support Intern",
+   "location": "Branchburg, NJ",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Branchburg/XMLNAME-2027-Summer-Intern---North-America-Data-Support_202612-131848",
+   "posted_utc": "2026-12-22T00:00Z",
+   "posted_hours_ago": 20.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-22T20:06Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Rio Tinto",
+   "title": "Data Engineer Intern",
+   "location": "Superior, AZ",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Superior/Intern-Data-Engineer_R73032",
+   "posted_utc": "2026-12-22T00:00Z",
+   "posted_hours_ago": 20.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-22T20:06Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "TD Synnex",
+   "title": "AI Pioneer Internship",
+   "location": "Greenville, SC; Gilbert, AZ; Clearwater, FL",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Greenville-SC/AI-Pioneer-Internship-Program---Summer-2027_R59324",
+   "posted_utc": "2026-12-22T00:00Z",
+   "posted_hours_ago": 20.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-22T20:06Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18407,
+   "items": 18423,
    "errors": 0
   },
   "zapply": {
@@ -51,12 +127,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 39963,
+   "items": 39956,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16771,
+   "items": 16776,
    "errors": 18
   },
   "direct:apple": {
@@ -70,9 +146,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 11,
-   "items": 687,
-   "errors": 91
+   "ok": 12,
+   "items": 720,
+   "errors": 89
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +166,9 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 138,
-   "items": 7057,
-   "errors": 4
+   "ok": 139,
+   "items": 7104,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 78,
@@ -106,7 +182,7 @@
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 1960,
+   "items": 1959,
    "errors": 4
   },
   "direct:amazon": {
@@ -140,9 +216,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1137,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -151,7 +227,7 @@
   },
   "direct:bamboohr": {
    "ok": 47,
-   "items": 812,
+   "items": 810,
    "errors": 0
   },
   "direct:recruitee": {
@@ -161,32 +237,32 @@
   }
  },
  "blocked_families": [],
- "errors": 393,
+ "errors": 391,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 971,
+ "skipped_out_of_time": 972,
  "family_seconds": {
-  "jibe": 3875,
-  "workday": 1728,
-  "lever": 254,
-  "oracle": 125,
-  "ashby": 54,
-  "greenhouse": 51,
-  "successfactors": 47,
-  "eightfold": 34,
-  "smartrecruiters": 24,
-  "bamboohr": 16,
+  "jibe": 3878,
+  "workday": 1692,
+  "lever": 287,
+  "oracle": 124,
+  "ashby": 51,
+  "greenhouse": 49,
+  "successfactors": 46,
+  "eightfold": 46,
+  "smartrecruiters": 28,
+  "bamboohr": 14,
   "avature": 14,
   "rippling": 13,
-  "icims": 13,
-  "workable": 9,
-  "tiktok": 6,
+  "icims": 12,
+  "workable": 8,
+  "tiktok": 4,
   "google": 3,
   "deshaw": 2,
   "talentbrew": 2,
   "ibm": 1,
-  "recruitee": 1,
   "amazon": 1,
+  "recruitee": 1,
   "apple": 1
  }
 }
