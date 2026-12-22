@@ -1,28 +1,26 @@
 {
- "generated_utc": "2026-12-22T15:53:23Z",
+ "generated_utc": "2026-12-22T16:03:55Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-22T15:48:18Z",
-  "elapsed_s": 304.5,
-  "new_count": 0,
-  "errors": 383,
+  "run_utc": "2026-12-22T15:58:52Z",
+  "elapsed_s": 303.3,
+  "new_count": 1,
+  "errors": 403,
   "blocked_families": [],
-  "skipped_out_of_time": 974,
-  "direct_boards_ok": 1511,
-  "direct_boards_errors": 383,
+  "skipped_out_of_time": 968,
+  "direct_boards_ok": 1497,
+  "direct_boards_errors": 403,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
    "Groq",
    "NVIDIA",
-   "Qualcomm",
    "SIG",
    "xAI"
   ]
@@ -144,7 +142,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2646,
+   "postings": 2647,
    "err": ""
   },
   {
@@ -346,9 +344,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 74,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -571,7 +569,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 740,
+   "postings": 742,
    "err": ""
   },
   {
@@ -696,9 +694,9 @@
   {
    "company": "Qualcomm",
    "ats": "eightfold",
-   "ok": false,
+   "ok": true,
    "postings": 66,
-   "err": "direct:eightfold {\"ats\": \"eightfold\", \"slug\": \"qualcomm\"}: HTTPError HTTP Error 429: TOO MANY REQUESTS"
+   "err": ""
   },
   {
    "company": "Reliable Robotics",
@@ -742,8 +740,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 162,
+ "count": 163,
  "items": [
+  {
+   "company": "Lockheed Martin",
+   "title": "NDT Engineering Intern",
+   "location": "Stratford, CT, US",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478691749",
+   "posted_utc": "2026-12-22T15:39Z",
+   "posted_hours_ago": 0.3,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-22T15:58Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-22T16:03Z",
+   "due_hour_utc": "2026-12-22T17:00Z",
+   "due_half_hour_utc": "2026-12-22T16:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-22T16:30Z"
+  },
   {
    "company": "Caterpillar",
    "title": "Intern \u2013 Part-Time Commercial",
