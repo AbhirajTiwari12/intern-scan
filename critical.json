@@ -1,9 +1,39 @@
 {
- "generated_utc": "2026-12-22T16:44:59Z",
+ "generated_utc": "2026-12-22T16:55:35Z",
  "window_hours": 72,
  "rule": "Alert every row whose published_utc is after the last alert you sent (or, with no memory, in the 60 minutes before this run). published_utc is set once per posting, so a row never changes or comes back.",
- "count": 45,
+ "count": 46,
  "items": [
+  {
+   "company": "Bosch",
+   "title": "Software Engineer Intern, Agentic AI Platform",
+   "location": "Sunnyvale, CA",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/27t?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-22T16:50Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-22T16:55Z",
+   "due_hour_utc": "2026-12-22T17:00Z",
+   "due_half_hour_utc": "2026-12-22T17:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-22T17:00Z"
+  },
   {
    "company": "Lockheed Martin",
    "title": "NDT Engineering Intern",

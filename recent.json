@@ -1,22 +1,21 @@
 {
- "generated_utc": "2026-12-22T16:44:59Z",
+ "generated_utc": "2026-12-22T16:55:35Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-22T16:39:55Z",
-  "elapsed_s": 304.4,
-  "new_count": 0,
-  "errors": 378,
+  "run_utc": "2026-12-22T16:50:32Z",
+  "elapsed_s": 303.4,
+  "new_count": 2,
+  "errors": 389,
   "blocked_families": [],
-  "skipped_out_of_time": 978,
-  "direct_boards_ok": 1512,
-  "direct_boards_errors": 378,
+  "skipped_out_of_time": 966,
+  "direct_boards_ok": 1513,
+  "direct_boards_errors": 389,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -115,14 +114,14 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3608,
+   "postings": 3607,
    "err": ""
   },
   {
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 732,
+   "postings": 731,
    "err": ""
   },
   {
@@ -143,7 +142,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2646,
+   "postings": 2645,
    "err": ""
   },
   {
@@ -326,7 +325,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -345,9 +344,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 74,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -741,8 +740,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 165,
+ "count": 167,
  "items": [
+  {
+   "company": "Bosch",
+   "title": "Software Engineer Intern, Agentic AI Platform",
+   "location": "Sunnyvale, CA",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/27t?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-22T16:50Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-22T16:55Z",
+   "due_hour_utc": "2026-12-22T17:00Z",
+   "due_half_hour_utc": "2026-12-22T17:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-22T17:00Z"
+  },
+  {
+   "company": "Savannah River National Laboratory",
+   "title": "Global Security Software Engineer ASPIRE Undergraduate Intern",
+   "location": "Aiken, SC, United States",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2274",
+   "posted_utc": "2026-12-22T12:00Z",
+   "posted_hours_ago": 4.8,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-22T16:50Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-22T16:55Z",
+   "due_hour_utc": "2026-12-22T17:00Z",
+   "due_half_hour_utc": "2026-12-22T17:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-22T17:00Z"
+  },
   {
    "company": "Intuitive Surgical",
    "title": "Computer Vision Software Engineering Intern",
