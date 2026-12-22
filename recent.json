@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-22T21:44:03Z",
+ "generated_utc": "2026-12-22T21:54:39Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-22T21:39:00Z",
+  "run_utc": "2026-12-22T21:49:35Z",
   "elapsed_s": 303.3,
-  "new_count": 0,
-  "errors": 404,
+  "new_count": 2,
+  "errors": 396,
   "blocked_families": [],
-  "skipped_out_of_time": 965,
-  "direct_boards_ok": 1499,
-  "direct_boards_errors": 404,
+  "skipped_out_of_time": 964,
+  "direct_boards_ok": 1508,
+  "direct_boards_errors": 396,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -143,7 +143,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2647,
+   "postings": 2648,
    "err": ""
   },
   {
@@ -178,7 +178,7 @@
    "company": "DRW",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 140,
+   "postings": 139,
    "err": ""
   },
   {
@@ -326,7 +326,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -416,7 +416,7 @@
    "company": "Glean",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 112,
+   "postings": 113,
    "err": ""
   },
   {
@@ -741,8 +741,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 188,
+ "count": 190,
  "items": [
+  {
+   "company": "Paccar",
+   "title": "Summer 2027 - Mechanical Design Engineer Intern (Zero Emissions)",
+   "location": "",
+   "tier": "G4",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://jobs.paccar.com/job/Kirkland-Summer-2027-Mechanical-Design-Engineer-Intern-%28Zero-Emissions%29-WA-98033/1468836733/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-22T21:49Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-22T21:54Z",
+   "due_hour_utc": "2026-12-22T22:00Z",
+   "due_half_hour_utc": "2026-12-22T22:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-22T22:00Z"
+  },
+  {
+   "company": "Paccar",
+   "title": "Summer 2027 - Mechanical Design Engineer Intern (Technical Services)",
+   "location": "",
+   "tier": "G4",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://jobs.paccar.com/job/Kirkland-Summer-2027-Mechanical-Design-Engineer-Intern-%28Technical-Services%29-WA-98033/1468836933/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-22T21:49Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-22T21:54Z",
+   "due_hour_utc": "2026-12-22T22:00Z",
+   "due_half_hour_utc": "2026-12-22T22:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-22T22:00Z"
+  },
   {
    "company": "Collaborative Robotics",
    "title": "Robotics Integration Engineering Intern",
