@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-22T10:33:59Z",
+ "generated_utc": "2026-12-22T10:44:11Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-22T10:28:55Z",
-  "elapsed_s": 304.1,
-  "new_count": 1,
-  "errors": 388,
+  "run_utc": "2026-12-22T10:39:08Z",
+  "elapsed_s": 303.2,
+  "new_count": 0,
+  "errors": 379,
   "blocked_families": [],
-  "skipped_out_of_time": 969,
+  "skipped_out_of_time": 978,
   "direct_boards_ok": 1511,
-  "direct_boards_errors": 388,
+  "direct_boards_errors": 379,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -80,7 +80,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 728,
+   "postings": 727,
    "err": ""
   },
   {
@@ -297,7 +297,7 @@
    "company": "Airbnb",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 195,
+   "postings": 194,
    "err": ""
   },
   {
