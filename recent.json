@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-22T14:30:50Z",
+ "generated_utc": "2026-12-22T14:41:02Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-22T14:25:44Z",
-  "elapsed_s": 305.5,
-  "new_count": 1,
-  "errors": 368,
+  "run_utc": "2026-12-22T14:35:59Z",
+  "elapsed_s": 303.4,
+  "new_count": 0,
+  "errors": 383,
   "blocked_families": [],
-  "skipped_out_of_time": 976,
-  "direct_boards_ok": 1524,
-  "direct_boards_errors": 368,
+  "skipped_out_of_time": 973,
+  "direct_boards_ok": 1512,
+  "direct_boards_errors": 383,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -80,7 +80,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 726,
+   "postings": 727,
    "err": ""
   },
   {
@@ -115,7 +115,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3610,
+   "postings": 3612,
    "err": ""
   },
   {
