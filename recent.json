@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-22T11:15:07Z",
+ "generated_utc": "2026-12-22T11:25:19Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-22T11:10:01Z",
-  "elapsed_s": 305.5,
+  "run_utc": "2026-12-22T11:20:15Z",
+  "elapsed_s": 303.2,
   "new_count": 0,
-  "errors": 405,
+  "errors": 391,
   "blocked_families": [],
-  "skipped_out_of_time": 957,
-  "direct_boards_ok": 1506,
-  "direct_boards_errors": 405,
+  "skipped_out_of_time": 970,
+  "direct_boards_ok": 1507,
+  "direct_boards_errors": 391,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -22,7 +22,6 @@
    "Google DeepMind",
    "Groq",
    "NVIDIA",
-   "Qualcomm",
    "SIG",
    "xAI"
   ]
@@ -327,7 +326,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -696,9 +695,9 @@
   {
    "company": "Qualcomm",
    "ats": "eightfold",
-   "ok": false,
+   "ok": true,
    "postings": 66,
-   "err": "direct:eightfold {\"ats\": \"eightfold\", \"slug\": \"qualcomm\"}: HTTPError HTTP Error 429: TOO MANY REQUESTS"
+   "err": ""
   },
   {
    "company": "Reliable Robotics",
