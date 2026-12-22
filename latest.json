@@ -1,8 +1,55 @@
 {
- "run_utc": "2026-12-22T16:19:22Z",
- "elapsed_s": 304.5,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-22T16:29:39Z",
+ "elapsed_s": 304.3,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "Intuitive Surgical",
+   "title": "Computer Vision Software Engineering Intern",
+   "location": "Sunnyvale, CA, us",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://jobs.smartrecruiters.com/Intuitive/744000168572679",
+   "posted_utc": "2026-12-22T16:22Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-22T16:29Z",
+   "terms": [],
+   "source": [
+    "direct:smartrecruiters"
+   ],
+   "eligibility": "us_person",
+   "eligibility_note": "r status protected under federal, state, or local applicable laws. Mandatory Notices U.S. Export Controls Disclaimer: In accordance with the U.S. Export Administration Regulations (15 CFR \\u00a7",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Eaton",
+   "title": "Electronics Hardware Engineer Intern",
+   "location": "PA,US",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://eaton.eightfold.ai/careers/job/687240985494",
+   "posted_utc": "2026-12-22T16:15Z",
+   "posted_hours_ago": 0.2,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-22T16:29Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -21,7 +68,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 319,
+   "items": 320,
    "errors": 0
   },
   "swejoblists": {
@@ -51,12 +98,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 40003,
+   "items": 40005,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16783,
+   "items": 16782,
    "errors": 18
   },
   "direct:apple": {
@@ -70,9 +117,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 15,
-   "items": 656,
-   "errors": 74
+   "ok": 16,
+   "items": 966,
+   "errors": 93
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +137,9 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 138,
-   "items": 6946,
-   "errors": 4
+   "ok": 135,
+   "items": 6117,
+   "errors": 7
   },
   "direct:workable": {
    "ok": 78,
@@ -101,12 +148,12 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 472,
+   "items": 469,
    "errors": 0
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 1961,
+   "items": 1960,
    "errors": 4
   },
   "direct:amazon": {
@@ -116,7 +163,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4264,
+   "items": 4265,
    "errors": 0
   },
   "direct:avature": {
@@ -125,9 +172,9 @@
    "errors": 0
   },
   "direct:oracle": {
-   "ok": 103,
-   "items": 4308,
-   "errors": 0
+   "ok": 102,
+   "items": 4258,
+   "errors": 1
   },
   "direct:tiktok": {
    "ok": 1,
@@ -161,32 +208,32 @@
   }
  },
  "blocked_families": [],
- "errors": 377,
+ "errors": 400,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 984,
+ "skipped_out_of_time": 964,
  "family_seconds": {
   "jibe": 3941,
-  "workday": 1731,
-  "lever": 320,
-  "oracle": 155,
-  "successfactors": 108,
-  "greenhouse": 68,
-  "ashby": 62,
-  "eightfold": 34,
-  "smartrecruiters": 31,
-  "bamboohr": 23,
-  "avature": 19,
-  "workable": 17,
-  "icims": 12,
-  "rippling": 9,
+  "workday": 1689,
+  "lever": 339,
+  "oracle": 199,
+  "greenhouse": 86,
+  "successfactors": 69,
+  "ashby": 68,
+  "eightfold": 39,
+  "smartrecruiters": 36,
+  "icims": 36,
+  "bamboohr": 24,
+  "avature": 17,
+  "rippling": 15,
+  "workable": 14,
   "tiktok": 4,
   "google": 3,
+  "talentbrew": 2,
   "deshaw": 2,
+  "amazon": 2,
+  "recruitee": 2,
   "ibm": 1,
-  "talentbrew": 1,
-  "recruitee": 1,
-  "amazon": 1,
   "apple": 1
  }
 }
