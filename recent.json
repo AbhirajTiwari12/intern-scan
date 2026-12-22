@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-22T17:57:19Z",
+ "generated_utc": "2026-12-22T18:07:37Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-22T17:52:16Z",
-  "elapsed_s": 303.1,
-  "new_count": 2,
-  "errors": 398,
+  "run_utc": "2026-12-22T18:02:33Z",
+  "elapsed_s": 304.1,
+  "new_count": 1,
+  "errors": 443,
   "blocked_families": [],
-  "skipped_out_of_time": 964,
-  "direct_boards_ok": 1506,
-  "direct_boards_errors": 398,
+  "skipped_out_of_time": 962,
+  "direct_boards_ok": 1463,
+  "direct_boards_errors": 443,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -22,6 +22,7 @@
    "Google DeepMind",
    "Groq",
    "NVIDIA",
+   "Palantir",
    "SIG",
    "xAI"
   ]
@@ -31,7 +32,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 729,
+   "postings": 730,
    "err": ""
   },
   {
@@ -115,7 +116,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3603,
+   "postings": 3605,
    "err": ""
   },
   {
@@ -143,14 +144,14 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2645,
+   "postings": 2644,
    "err": ""
   },
   {
    "company": "Applied Intuition",
    "ats": "ashby",
    "ok": true,
-   "postings": 243,
+   "postings": 244,
    "err": ""
   },
   {
@@ -164,7 +165,7 @@
    "company": "Cognition",
    "ats": "ashby",
    "ok": true,
-   "postings": 181,
+   "postings": 184,
    "err": ""
   },
   {
@@ -241,7 +242,7 @@
    "company": "Perplexity",
    "ats": "ashby",
    "ok": true,
-   "postings": 151,
+   "postings": 150,
    "err": ""
   },
   {
@@ -276,7 +277,7 @@
    "company": "Waymo",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 311,
+   "postings": 310,
    "err": ""
   },
   {
@@ -326,7 +327,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -339,7 +340,7 @@
    "company": "Aurora",
    "ats": "ashby",
    "ok": true,
-   "postings": 82,
+   "postings": 81,
    "err": ""
   },
   {
@@ -527,9 +528,9 @@
   {
    "company": "Palantir",
    "ats": "lever",
-   "ok": true,
+   "ok": false,
    "postings": 315,
-   "err": ""
+   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"palantir\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Periodic Labs",
@@ -741,8 +742,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 165,
+ "count": 166,
  "items": [
+  {
+   "company": "Astera Labs",
+   "title": "Research Intern",
+   "location": "Alameda",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://jobs.ashbyhq.com/astera/c032a5c7-56f7-4fa7-a172-9375172fe2ae",
+   "posted_utc": "2026-12-22T17:56Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-22T18:02Z",
+   "terms": [],
+   "source": [
+    "direct:ashby"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-22T18:07Z",
+   "due_hour_utc": "2026-12-22T19:00Z",
+   "due_half_hour_utc": "2026-12-22T18:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-22T18:30Z"
+  },
   {
    "company": "Commercial Metals",
    "title": "Metallurgical Engineering Intern",
