@@ -1,36 +1,12 @@
 {
- "run_utc": "2026-12-22T15:58:52Z",
- "elapsed_s": 303.3,
- "new_count": 1,
- "new": [
-  {
-   "company": "Lockheed Martin",
-   "title": "NDT Engineering Intern",
-   "location": "Stratford, CT, US",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478691749",
-   "posted_utc": "2026-12-22T15:39Z",
-   "posted_hours_ago": 0.3,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-22T15:58Z",
-   "terms": [],
-   "source": [
-    "direct:eightfold"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": true,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-22T16:09:04Z",
+ "elapsed_s": 303.2,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18395,
+   "items": 18397,
    "errors": 0
   },
   "zapply": {
@@ -45,7 +21,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 320,
+   "items": 319,
    "errors": 0
   },
   "swejoblists": {
@@ -55,7 +31,7 @@
   },
   "bigtech-apis": {
    "ok": 1,
-   "items": 809,
+   "items": 806,
    "errors": 0
   },
   "vanshb03": {
@@ -75,12 +51,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 40009,
+   "items": 40006,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16781,
+   "items": 16782,
    "errors": 18
   },
   "direct:apple": {
@@ -94,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 16,
-   "items": 822,
-   "errors": 89
+   "ok": 27,
+   "items": 1465,
+   "errors": 70
   },
   "direct:google": {
    "ok": 1,
@@ -115,7 +91,7 @@
   },
   "direct:lever": {
    "ok": 138,
-   "items": 7054,
+   "items": 7112,
    "errors": 4
   },
   "direct:workable": {
@@ -125,12 +101,12 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 472,
+   "items": 471,
    "errors": 0
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 1961,
+   "items": 1962,
    "errors": 4
   },
   "direct:amazon": {
@@ -140,7 +116,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4265,
+   "items": 4264,
    "errors": 0
   },
   "direct:avature": {
@@ -164,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 48,
-   "items": 914,
-   "errors": 12
+   "ok": 58,
+   "items": 1139,
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -185,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 403,
+ "errors": 374,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 968,
+ "skipped_out_of_time": 976,
  "family_seconds": {
-  "jibe": 3995,
-  "workday": 1635,
-  "successfactors": 265,
-  "lever": 247,
-  "oracle": 149,
-  "ashby": 47,
-  "greenhouse": 44,
-  "smartrecruiters": 34,
-  "eightfold": 27,
-  "bamboohr": 21,
-  "avature": 18,
-  "workable": 15,
-  "rippling": 9,
-  "tiktok": 6,
-  "talentbrew": 5,
+  "jibe": 3994,
+  "workday": 1771,
+  "lever": 274,
+  "oracle": 158,
+  "greenhouse": 50,
+  "successfactors": 47,
+  "ashby": 42,
+  "eightfold": 28,
+  "smartrecruiters": 26,
+  "avature": 16,
+  "bamboohr": 14,
+  "rippling": 13,
+  "icims": 12,
+  "workable": 9,
+  "tiktok": 5,
   "google": 3,
-  "icims": 2,
+  "talentbrew": 2,
   "deshaw": 2,
-  "ibm": 2,
-  "recruitee": 1,
+  "ibm": 1,
   "amazon": 1,
-  "apple": 0
+  "recruitee": 1,
+  "apple": 1
  }
 }
