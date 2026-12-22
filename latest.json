@@ -1,6 +1,6 @@
 {
- "run_utc": "2026-12-22T05:50:13Z",
- "elapsed_s": 302.9,
+ "run_utc": "2026-12-22T06:00:27Z",
+ "elapsed_s": 303.7,
  "new_count": 0,
  "new": [],
  "sources": {
@@ -16,7 +16,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 330,
+   "items": 329,
    "errors": 0
   },
   "applyguy": {
@@ -50,13 +50,13 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 500,
-   "items": 40009,
-   "errors": 19
+   "ok": 499,
+   "items": 39995,
+   "errors": 20
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16798,
+   "items": 16794,
    "errors": 18
   },
   "direct:apple": {
@@ -70,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 16,
-   "items": 926,
-   "errors": 84
+   "ok": 21,
+   "items": 1034,
+   "errors": 81
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +90,9 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7129,
-   "errors": 3
+   "ok": 138,
+   "items": 6677,
+   "errors": 4
   },
   "direct:workable": {
    "ok": 78,
@@ -140,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1140,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -164,29 +164,29 @@
  "errors": 385,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 973,
+ "skipped_out_of_time": 971,
  "family_seconds": {
-  "jibe": 4059,
-  "workday": 1685,
-  "lever": 184,
-  "oracle": 140,
-  "greenhouse": 70,
-  "ashby": 55,
-  "eightfold": 42,
-  "successfactors": 39,
-  "smartrecruiters": 28,
-  "bamboohr": 21,
-  "avature": 18,
-  "workable": 12,
+  "jibe": 4058,
+  "workday": 1777,
+  "lever": 175,
+  "oracle": 133,
+  "greenhouse": 101,
+  "successfactors": 62,
+  "smartrecruiters": 55,
+  "ashby": 51,
+  "eightfold": 47,
+  "avature": 19,
+  "bamboohr": 18,
+  "workable": 14,
+  "icims": 12,
   "rippling": 12,
-  "icims": 9,
-  "tiktok": 7,
+  "tiktok": 8,
   "google": 3,
-  "recruitee": 2,
   "deshaw": 2,
-  "ibm": 1,
+  "recruitee": 1,
   "amazon": 1,
   "talentbrew": 1,
+  "ibm": 1,
   "apple": 1
  }
 }
