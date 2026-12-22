@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-22T15:17:24Z",
- "elapsed_s": 305.5,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-22T15:27:45Z",
+ "elapsed_s": 303.2,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "T-Mobile",
+   "title": "Summer 2027 CyberSecurity Engineer Internship",
+   "location": "Atlanta, Georgia",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-CyberSecurity-Engineer-Internship_REQ386505",
+   "posted_utc": "2026-12-22T09:27Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-22T15:27Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -56,7 +80,7 @@
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16777,
+   "items": 16782,
    "errors": 18
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 16,
-   "items": 805,
-   "errors": 67
+   "ok": 26,
+   "items": 1420,
+   "errors": 74
   },
   "direct:google": {
    "ok": 1,
@@ -91,7 +115,7 @@
   },
   "direct:lever": {
    "ok": 137,
-   "items": 6600,
+   "items": 7009,
    "errors": 5
   },
   "direct:workable": {
@@ -101,12 +125,12 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 471,
+   "items": 472,
    "errors": 0
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 1957,
+   "items": 1958,
    "errors": 4
   },
   "direct:amazon": {
@@ -116,7 +140,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4267,
+   "items": 4270,
    "errors": 0
   },
   "direct:avature": {
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1139,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 371,
+ "errors": 379,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 990,
+ "skipped_out_of_time": 973,
  "family_seconds": {
-  "jibe": 4027,
-  "workday": 1702,
-  "lever": 322,
-  "oracle": 147,
-  "successfactors": 62,
-  "greenhouse": 48,
-  "ashby": 44,
-  "eightfold": 40,
-  "smartrecruiters": 24,
-  "avature": 15,
-  "bamboohr": 14,
-  "icims": 14,
-  "rippling": 13,
-  "workable": 7,
-  "tiktok": 4,
+  "jibe": 4002,
+  "workday": 1763,
+  "lever": 361,
+  "oracle": 169,
+  "greenhouse": 85,
+  "ashby": 72,
+  "successfactors": 63,
+  "smartrecruiters": 29,
+  "eightfold": 24,
+  "bamboohr": 21,
+  "icims": 19,
+  "avature": 17,
+  "workable": 15,
+  "rippling": 14,
+  "tiktok": 6,
   "google": 3,
-  "deshaw": 2,
-  "ibm": 1,
-  "amazon": 1,
-  "talentbrew": 1,
+  "ibm": 2,
+  "amazon": 2,
   "recruitee": 1,
+  "deshaw": 1,
+  "talentbrew": 1,
   "apple": 1
  }
 }
