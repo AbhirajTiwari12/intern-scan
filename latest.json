@@ -1,8 +1,55 @@
 {
- "run_utc": "2026-12-22T07:53:48Z",
+ "run_utc": "2026-12-22T08:04:20Z",
  "elapsed_s": 303.3,
- "new_count": 0,
- "new": [],
+ "new_count": 2,
+ "new": [
+  {
+   "company": "AMETEK",
+   "title": "San Diego QA Engineer Intern CA 92121",
+   "location": "San Diego, US",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.ametek.com/job/San-Diego-QA-Engineer-Intern-CA-92121/1460552700/?utm_source=zapply",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-22T08:04Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "AMETEK",
+   "title": "San Diego Electrical Engineer Intern, Power Electronics CA 92121",
+   "location": "San Diego, US",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.ametek.com/job/San-Diego-Electrical-Engineer-Intern%2C-Power-Electronics-CA-92121/1460551600/?utm_source=zapply",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-22T08:04Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -70,9 +117,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 12,
-   "items": 717,
-   "errors": 95
+   "ok": 15,
+   "items": 842,
+   "errors": 87
   },
   "direct:google": {
    "ok": 1,
@@ -90,19 +137,19 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 138,
-   "items": 6258,
-   "errors": 4
+   "ok": 139,
+   "items": 7126,
+   "errors": 3
   },
   "direct:workable": {
-   "ok": 0,
-   "items": 0,
-   "errors": 84
+   "ok": 13,
+   "items": 39,
+   "errors": 71
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 469,
-   "errors": 0
+   "ok": 9,
+   "items": 412,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 61,
@@ -161,32 +208,32 @@
   }
  },
  "blocked_families": [],
- "errors": 475,
+ "errors": 454,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 966,
+ "skipped_out_of_time": 971,
  "family_seconds": {
-  "workable": 5051,
-  "jibe": 4055,
-  "workday": 1696,
-  "oracle": 127,
-  "lever": 77,
-  "successfactors": 65,
-  "greenhouse": 47,
-  "ashby": 43,
-  "smartrecruiters": 28,
-  "bamboohr": 22,
-  "avature": 16,
-  "eightfold": 16,
-  "rippling": 7,
-  "tiktok": 6,
-  "google": 3,
-  "icims": 2,
-  "deshaw": 2,
-  "recruitee": 1,
-  "talentbrew": 1,
+  "workable": 4507,
+  "jibe": 4048,
+  "workday": 1684,
+  "lever": 263,
+  "oracle": 121,
+  "eightfold": 42,
+  "successfactors": 33,
+  "ashby": 30,
+  "smartrecruiters": 29,
+  "greenhouse": 26,
+  "avature": 13,
+  "bamboohr": 12,
+  "rippling": 12,
+  "tiktok": 5,
+  "google": 2,
+  "icims": 1,
   "ibm": 1,
+  "deshaw": 1,
+  "recruitee": 1,
   "amazon": 1,
+  "talentbrew": 0,
   "apple": 0
  }
 }
