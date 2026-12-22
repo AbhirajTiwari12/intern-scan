@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-22T10:39:08Z",
- "elapsed_s": 303.2,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-22T10:49:28Z",
+ "elapsed_s": 305.5,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Micron",
+   "title": "Intern - Industrial Engineer (SIC)",
+   "location": "Manassas, VA - Fab 6",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://micron.wd1.myworkdayjobs.com/external/job/Manassas-VA----Fab-6/Intern---Industrial-Engineer--SIC-_JR121173?utm_source=zapply",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-22T10:49Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": true
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -16,12 +40,12 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 326,
+   "items": 329,
    "errors": 0
   },
   "applyguy": {
    "ok": 1,
-   "items": 319,
+   "items": 320,
    "errors": 0
   },
   "swejoblists": {
@@ -51,12 +75,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 40007,
+   "items": 40000,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16797,
+   "items": 16795,
    "errors": 18
   },
   "direct:apple": {
@@ -71,8 +95,8 @@
   },
   "direct:workday": {
    "ok": 18,
-   "items": 1114,
-   "errors": 77
+   "items": 1074,
+   "errors": 102
   },
   "direct:google": {
    "ok": 1,
@@ -116,7 +140,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4261,
+   "items": 4259,
    "errors": 0
   },
   "direct:avature": {
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1139,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 379,
+ "errors": 403,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 978,
+ "skipped_out_of_time": 953,
  "family_seconds": {
-  "jibe": 4062,
-  "workday": 1627,
-  "lever": 156,
-  "oracle": 143,
-  "successfactors": 66,
-  "greenhouse": 59,
-  "ashby": 51,
-  "smartrecruiters": 31,
-  "bamboohr": 25,
-  "icims": 25,
+  "jibe": 4061,
+  "workday": 1798,
+  "lever": 171,
+  "oracle": 134,
+  "ashby": 58,
+  "greenhouse": 53,
+  "successfactors": 50,
+  "eightfold": 33,
+  "smartrecruiters": 30,
+  "bamboohr": 19,
   "avature": 17,
-  "eightfold": 16,
-  "workable": 15,
-  "rippling": 10,
-  "tiktok": 7,
-  "google": 2,
+  "workable": 14,
+  "icims": 11,
+  "rippling": 9,
+  "tiktok": 5,
+  "google": 4,
   "deshaw": 2,
   "amazon": 1,
   "recruitee": 1,
   "ibm": 1,
-  "apple": 1,
-  "talentbrew": 1
+  "talentbrew": 1,
+  "apple": 1
  }
 }
