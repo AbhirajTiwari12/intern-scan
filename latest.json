@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-22T13:03:04Z",
- "elapsed_s": 304.2,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-22T13:13:17Z",
+ "elapsed_s": 304.1,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Synopsys",
+   "title": "Technical Engineering Intern - 20203",
+   "location": "",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://synopsys.avature.net/careers/JobDetail/Intern-Technical-Engineering-20203/20203",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-22T13:13Z",
+   "terms": [],
+   "source": [
+    "direct:avature"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,12 +75,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 39988,
+   "items": 39991,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16794,
+   "items": 16790,
    "errors": 18
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 20,
-   "items": 992,
-   "errors": 80
+   "ok": 14,
+   "items": 835,
+   "errors": 82
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +114,9 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7124,
-   "errors": 3
+   "ok": 138,
+   "items": 7109,
+   "errors": 4
   },
   "direct:workable": {
    "ok": 78,
@@ -100,9 +124,9 @@
    "errors": 6
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 472,
-   "errors": 0
+   "ok": 9,
+   "items": 415,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 61,
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1139,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 381,
+ "errors": 386,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 973,
+ "skipped_out_of_time": 977,
  "family_seconds": {
-  "jibe": 4060,
-  "workday": 1717,
-  "lever": 279,
-  "oracle": 157,
-  "successfactors": 116,
-  "greenhouse": 103,
-  "ashby": 56,
-  "smartrecruiters": 37,
-  "eightfold": 34,
-  "bamboohr": 22,
-  "workable": 20,
-  "avature": 18,
-  "icims": 16,
-  "rippling": 11,
-  "tiktok": 5,
+  "jibe": 4055,
+  "workday": 1789,
+  "lever": 195,
+  "oracle": 124,
+  "successfactors": 115,
+  "eightfold": 51,
+  "greenhouse": 45,
+  "ashby": 44,
+  "smartrecruiters": 24,
+  "avature": 14,
+  "bamboohr": 14,
+  "icims": 13,
+  "rippling": 13,
+  "workable": 8,
+  "tiktok": 4,
   "google": 3,
   "deshaw": 2,
-  "amazon": 1,
+  "talentbrew": 1,
   "recruitee": 1,
   "ibm": 1,
-  "apple": 1,
-  "talentbrew": 1
+  "amazon": 1,
+  "apple": 1
  }
 }
