@@ -1,34 +1,8 @@
 {
- "run_utc": "2026-12-22T03:15:51Z",
- "elapsed_s": 303.3,
- "new_count": 1,
- "new": [
-  {
-   "company": "Tesla",
-   "title": "Software Engineer Intern - Integration Tools",
-   "location": "Palo Alto, CA",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": true,
-   "url": "https://www.tesla.com/careers/search/job/293543",
-   "posted_utc": "2026-12-22T02:55Z",
-   "posted_hours_ago": 0.3,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-22T03:15Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-22T03:26:03Z",
+ "elapsed_s": 303.2,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -62,7 +36,7 @@
   },
   "vanshb03": {
    "ok": 1,
-   "items": 2518,
+   "items": 2523,
    "errors": 0
   },
   "speedyapply": {
@@ -96,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 19,
-   "items": 1137,
-   "errors": 95
+   "ok": 17,
+   "items": 979,
+   "errors": 81
   },
   "direct:google": {
    "ok": 1,
@@ -121,9 +95,9 @@
    "errors": 3
   },
   "direct:workable": {
-   "ok": 0,
-   "items": 0,
-   "errors": 84
+   "ok": 78,
+   "items": 276,
+   "errors": 6
   },
   "direct:eightfold": {
    "ok": 10,
@@ -152,7 +126,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4321,
+   "items": 4322,
    "errors": 0
   },
   "direct:tiktok": {
@@ -166,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 48,
-   "items": 917,
-   "errors": 12
+   "ok": 58,
+   "items": 1142,
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -187,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 485,
+ "errors": 383,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 959,
+ "skipped_out_of_time": 975,
  "family_seconds": {
-  "workable": 5054,
-  "jibe": 4115,
-  "workday": 1691,
-  "successfactors": 262,
-  "oracle": 133,
-  "lever": 86,
-  "ashby": 50,
-  "greenhouse": 45,
-  "eightfold": 36,
-  "smartrecruiters": 30,
-  "bamboohr": 23,
-  "avature": 16,
-  "rippling": 8,
-  "tiktok": 4,
+  "jibe": 4118,
+  "workday": 1676,
+  "lever": 134,
+  "oracle": 127,
+  "greenhouse": 68,
+  "successfactors": 56,
+  "ashby": 43,
+  "smartrecruiters": 24,
+  "eightfold": 24,
+  "bamboohr": 16,
+  "avature": 15,
+  "rippling": 13,
+  "icims": 12,
+  "workable": 10,
+  "tiktok": 6,
   "google": 3,
-  "deshaw": 2,
-  "icims": 2,
-  "ibm": 1,
-  "recruitee": 1,
-  "talentbrew": 1,
+  "recruitee": 2,
+  "deshaw": 1,
   "amazon": 1,
+  "talentbrew": 1,
+  "ibm": 1,
   "apple": 1
  }
 }
