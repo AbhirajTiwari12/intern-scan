@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-22T23:16:46Z",
+ "generated_utc": "2026-12-22T23:27:22Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-22T23:11:42Z",
-  "elapsed_s": 303.1,
-  "new_count": 8,
-  "errors": 382,
+  "run_utc": "2026-12-22T23:22:18Z",
+  "elapsed_s": 303.3,
+  "new_count": 0,
+  "errors": 384,
   "blocked_families": [],
-  "skipped_out_of_time": 971,
-  "direct_boards_ok": 1515,
-  "direct_boards_errors": 382,
+  "skipped_out_of_time": 978,
+  "direct_boards_ok": 1506,
+  "direct_boards_errors": 384,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -22,6 +22,7 @@
    "Google DeepMind",
    "Groq",
    "NVIDIA",
+   "Palantir",
    "SIG",
    "xAI"
   ]
@@ -486,7 +487,7 @@
    "company": "Mistral",
    "ats": "ashby",
    "ok": true,
-   "postings": 290,
+   "postings": 288,
    "err": ""
   },
   {
@@ -527,9 +528,9 @@
   {
    "company": "Palantir",
    "ats": "lever",
-   "ok": true,
+   "ok": false,
    "postings": 315,
-   "err": ""
+   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"palantir\"}: HTTPError HTTP Error 502: Bad Gateway"
   },
   {
    "company": "Periodic Labs",
@@ -570,7 +571,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 741,
+   "postings": 739,
    "err": ""
   },
   {
