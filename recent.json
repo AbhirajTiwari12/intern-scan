@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-22T01:38:02Z",
+ "generated_utc": "2026-12-22T01:48:18Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-22T01:32:59Z",
-  "elapsed_s": 303.0,
+  "run_utc": "2026-12-22T01:43:14Z",
+  "elapsed_s": 304.4,
   "new_count": 0,
-  "errors": 397,
+  "errors": 375,
   "blocked_families": [],
-  "skipped_out_of_time": 964,
-  "direct_boards_ok": 1507,
-  "direct_boards_errors": 397,
+  "skipped_out_of_time": 978,
+  "direct_boards_ok": 1515,
+  "direct_boards_errors": 375,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -115,7 +115,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3608,
+   "postings": 3609,
    "err": ""
   },
   {
@@ -143,7 +143,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2642,
+   "postings": 2644,
    "err": ""
   },
   {
@@ -507,7 +507,7 @@
    "company": "Notion",
    "ats": "ashby",
    "ok": true,
-   "postings": 175,
+   "postings": 176,
    "err": ""
   },
   {
@@ -675,7 +675,7 @@
    "company": "Zoox",
    "ats": "lever",
    "ok": true,
-   "postings": 279,
+   "postings": 280,
    "err": ""
   },
   {
