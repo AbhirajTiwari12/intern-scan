@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-22T21:33:37Z",
+ "generated_utc": "2026-12-22T21:44:03Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-22T21:28:32Z",
-  "elapsed_s": 305.4,
-  "new_count": 4,
-  "errors": 392,
+  "run_utc": "2026-12-22T21:39:00Z",
+  "elapsed_s": 303.3,
+  "new_count": 0,
+  "errors": 404,
   "blocked_families": [],
-  "skipped_out_of_time": 966,
-  "direct_boards_ok": 1510,
-  "direct_boards_errors": 392,
+  "skipped_out_of_time": 965,
+  "direct_boards_ok": 1499,
+  "direct_boards_errors": 404,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -31,7 +31,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 732,
+   "postings": 733,
    "err": ""
   },
   {
@@ -143,7 +143,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2646,
+   "postings": 2647,
    "err": ""
   },
   {
@@ -326,7 +326,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -402,7 +402,7 @@
    "company": "Figure",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 25,
+   "postings": 26,
    "err": ""
   },
   {
@@ -741,7 +741,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 189,
+ "count": 188,
  "items": [
   {
    "company": "Collaborative Robotics",
@@ -6476,36 +6476,6 @@
    "due_half_hour_utc": "2026-12-20T02:00Z",
    "fast": false,
    "send_slot_utc": "2026-12-20T02:00Z"
-  },
-  {
-   "company": "Propio",
-   "title": "AI Engineering Intern",
-   "location": "Overland Park, KS",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/268?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-19T21:33Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-19T21:38Z",
-   "due_hour_utc": "2026-12-19T22:00Z",
-   "due_half_hour_utc": "2026-12-19T22:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-19T22:00Z"
   }
  ],
  "backfill_count": 11,
