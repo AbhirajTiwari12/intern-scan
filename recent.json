@@ -1,21 +1,20 @@
 {
- "generated_utc": "2026-12-22T22:35:46Z",
+ "generated_utc": "2026-12-22T22:46:01Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-22T22:30:40Z",
-  "elapsed_s": 305.6,
+  "run_utc": "2026-12-22T22:40:55Z",
+  "elapsed_s": 305.5,
   "new_count": 1,
-  "errors": 398,
+  "errors": 389,
   "blocked_families": [],
-  "skipped_out_of_time": 961,
-  "direct_boards_ok": 1509,
-  "direct_boards_errors": 398,
+  "skipped_out_of_time": 968,
+  "direct_boards_ok": 1511,
+  "direct_boards_errors": 389,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
-   "Apple",
    "Arm",
    "Boston Dynamics",
    "Cursor",
@@ -32,7 +31,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 732,
+   "postings": 731,
    "err": ""
   },
   {
@@ -66,9 +65,9 @@
   {
    "company": "Apple",
    "ats": "apple",
-   "ok": false,
+   "ok": true,
    "postings": 25,
-   "err": "direct:apple {\"ats\": \"apple\", \"slug\": \"apple\"}: TimeoutError The read operation timed out"
+   "err": ""
   },
   {
    "company": "D. E. Shaw",
@@ -704,7 +703,7 @@
    "company": "Reliable Robotics",
    "ats": "ashby",
    "ok": true,
-   "postings": 61,
+   "postings": 60,
    "err": ""
   },
   {
@@ -742,8 +741,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 194,
+ "count": 195,
  "items": [
+  {
+   "company": "NVIDIA",
+   "title": "Technical Marketing Engineering Intern, DGX - Summer 2027",
+   "location": "US, CA, Santa Clara",
+   "tier": "A",
+   "group": "top",
+   "crucial": true,
+   "group_label": "Top tier (B+ or above)",
+   "pursuing": true,
+   "url": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Technical-Marketing-Engineering-Intern--DGX---Summer-2027_JR2032252?utm_source=zapply",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-22T22:40Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-22T22:46Z",
+   "due_hour_utc": "2026-12-22T23:00Z",
+   "due_half_hour_utc": "2026-12-22T23:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-22T23:00Z"
+  },
   {
    "company": "Western Digital",
    "title": "Summer 2027 Internship - Information Technology",
