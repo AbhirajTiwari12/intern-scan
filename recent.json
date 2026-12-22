@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-22T23:47:56Z",
+ "generated_utc": "2026-12-22T23:58:10Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-22T23:42:50Z",
-  "elapsed_s": 305.5,
-  "new_count": 7,
-  "errors": 380,
+  "run_utc": "2026-12-22T23:53:07Z",
+  "elapsed_s": 303.1,
+  "new_count": 4,
+  "errors": 397,
   "blocked_families": [],
-  "skipped_out_of_time": 973,
-  "direct_boards_ok": 1515,
-  "direct_boards_errors": 380,
+  "skipped_out_of_time": 961,
+  "direct_boards_ok": 1510,
+  "direct_boards_errors": 397,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -31,7 +31,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 731,
+   "postings": 732,
    "err": ""
   },
   {
@@ -115,7 +115,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3605,
+   "postings": 3603,
    "err": ""
   },
   {
@@ -143,7 +143,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2649,
+   "postings": 2650,
    "err": ""
   },
   {
@@ -332,7 +332,7 @@
    "company": "Astranis",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 141,
+   "postings": 143,
    "err": ""
   },
   {
@@ -465,7 +465,7 @@
    "company": "Isomorphic Labs",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 39,
+   "postings": 38,
    "err": ""
   },
   {
@@ -570,7 +570,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 739,
+   "postings": 738,
    "err": ""
   },
   {
@@ -584,7 +584,7 @@
    "company": "Saronic",
    "ats": "ashby",
    "ok": true,
-   "postings": 340,
+   "postings": 341,
    "err": ""
   },
   {
@@ -605,7 +605,7 @@
    "company": "Skydio",
    "ats": "ashby",
    "ok": true,
-   "postings": 192,
+   "postings": 191,
    "err": ""
   },
   {
@@ -741,8 +741,128 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 214,
+ "count": 218,
  "items": [
+  {
+   "company": "ASML",
+   "title": "Internship - Process Engineer ( Optical Cleaning and Contamination Control)",
+   "location": "Wilton, CT, USA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": true,
+   "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Process-Engineer---Optical-Cleaning-and-Contamination-Control-_J-00361356?utm_source=zapply",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-22T23:53Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-22T23:58Z",
+   "due_hour_utc": "2026-12-23T00:00Z",
+   "due_half_hour_utc": "2026-12-23T00:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-23T00:00Z"
+  },
+  {
+   "company": "ASML",
+   "title": "Internship - Process Engineer (Optical Coating)",
+   "location": "Wilton, CT, USA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": true,
+   "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Process-Engineer--Optical-Coating-_J-00360178?utm_source=zapply",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-22T23:53Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-22T23:58Z",
+   "due_hour_utc": "2026-12-23T00:00Z",
+   "due_half_hour_utc": "2026-12-23T00:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-23T00:00Z"
+  },
+  {
+   "company": "Element Biosciences",
+   "title": "Embedded System Intern",
+   "location": "San Diego, CA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/27N?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-22T23:53Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-22T23:58Z",
+   "due_hour_utc": "2026-12-23T00:00Z",
+   "due_half_hour_utc": "2026-12-23T00:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-23T00:00Z"
+  },
+  {
+   "company": "WPS",
+   "title": "Applications Integration Intern",
+   "location": "Boise, ID",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/27L?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-22T23:53Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-22T23:58Z",
+   "due_hour_utc": "2026-12-23T00:00Z",
+   "due_half_hour_utc": "2026-12-23T00:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-23T00:00Z"
+  },
   {
    "company": "Tesla",
    "title": "Cell Engineer Intern - Cell Qualification, Fleet Analysis",
