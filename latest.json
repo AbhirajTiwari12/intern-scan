@@ -1,8 +1,101 @@
 {
- "run_utc": "2026-12-22T13:54:33Z",
- "elapsed_s": 305.5,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-22T14:04:52Z",
+ "elapsed_s": 303.5,
+ "new_count": 4,
+ "new": [
+  {
+   "company": "SAIC",
+   "title": "Intern Technical I",
+   "location": "North Charleston, SC, United States",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620233",
+   "posted_utc": "2026-12-22T12:00Z",
+   "posted_hours_ago": 2.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-22T14:04Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false
+  },
+  {
+   "company": "Bosch",
+   "title": "Software Engineering Intern \u2013 Agentic AI Platform",
+   "location": "Sunnyvale, CA, us",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168532854",
+   "posted_utc": "2026-12-22T14:01Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-22T14:04Z",
+   "terms": [],
+   "source": [
+    "direct:smartrecruiters"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Bosch Home Comfort",
+   "title": "Software Engineering Intern \u2013 Agentic AI Platform",
+   "location": "Sunnyvale, CA, us",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168532854",
+   "posted_utc": "2026-12-22T14:01Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-22T14:04Z",
+   "terms": [],
+   "source": [
+    "direct:smartrecruiters"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Robert Bosch Venture Capital",
+   "title": "Software Engineering Intern \u2013 Agentic AI Platform",
+   "location": "Sunnyvale, CA, us",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168532854",
+   "posted_utc": "2026-12-22T14:01Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-22T14:04Z",
+   "terms": [],
+   "source": [
+    "direct:smartrecruiters"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -56,7 +149,7 @@
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16786,
+   "items": 16784,
    "errors": 18
   },
   "direct:apple": {
@@ -70,9 +163,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 14,
-   "items": 842,
-   "errors": 90
+   "ok": 16,
+   "items": 866,
+   "errors": 74
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +183,9 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7124,
-   "errors": 3
+   "ok": 135,
+   "items": 6971,
+   "errors": 7
   },
   "direct:workable": {
    "ok": 78,
@@ -101,12 +194,12 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 472,
+   "items": 473,
    "errors": 0
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 1958,
+   "items": 1957,
    "errors": 4
   },
   "direct:amazon": {
@@ -126,7 +219,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4310,
+   "items": 4309,
    "errors": 0
   },
   "direct:tiktok": {
@@ -161,32 +254,32 @@
   }
  },
  "blocked_families": [],
- "errors": 392,
+ "errors": 380,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 969,
+ "skipped_out_of_time": 983,
  "family_seconds": {
-  "jibe": 4056,
-  "workday": 1719,
-  "lever": 274,
-  "oracle": 127,
-  "successfactors": 92,
-  "ashby": 52,
-  "greenhouse": 49,
-  "eightfold": 39,
-  "smartrecruiters": 24,
-  "icims": 15,
-  "avature": 15,
-  "bamboohr": 14,
+  "jibe": 4057,
+  "workday": 1711,
+  "lever": 493,
+  "oracle": 133,
+  "successfactors": 103,
+  "greenhouse": 61,
+  "ashby": 50,
+  "eightfold": 45,
+  "smartrecruiters": 35,
+  "bamboohr": 17,
+  "avature": 16,
+  "workable": 15,
   "rippling": 13,
-  "workable": 8,
+  "icims": 13,
   "tiktok": 4,
-  "google": 3,
-  "deshaw": 2,
-  "ibm": 1,
-  "amazon": 1,
-  "talentbrew": 1,
+  "google": 2,
+  "talentbrew": 2,
+  "deshaw": 1,
   "recruitee": 1,
+  "amazon": 1,
+  "ibm": 1,
   "apple": 1
  }
 }
