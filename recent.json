@@ -1,21 +1,22 @@
 {
- "generated_utc": "2026-12-22T18:38:21Z",
+ "generated_utc": "2026-12-22T18:48:40Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-22T18:33:18Z",
-  "elapsed_s": 303.1,
-  "new_count": 1,
-  "errors": 393,
+  "run_utc": "2026-12-22T18:43:36Z",
+  "elapsed_s": 304.1,
+  "new_count": 2,
+  "errors": 383,
   "blocked_families": [],
-  "skipped_out_of_time": 971,
-  "direct_boards_ok": 1504,
-  "direct_boards_errors": 393,
+  "skipped_out_of_time": 974,
+  "direct_boards_ok": 1511,
+  "direct_boards_errors": 383,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -30,7 +31,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 730,
+   "postings": 729,
    "err": ""
   },
   {
@@ -121,7 +122,7 @@
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 732,
+   "postings": 733,
    "err": ""
   },
   {
@@ -142,7 +143,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2640,
+   "postings": 2639,
    "err": ""
   },
   {
@@ -344,15 +345,15 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 74,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 283,
+   "postings": 282,
    "err": ""
   },
   {
@@ -590,7 +591,7 @@
    "company": "Scale AI",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 150,
+   "postings": 151,
    "err": ""
   },
   {
@@ -674,7 +675,7 @@
    "company": "Zoox",
    "ats": "lever",
    "ok": true,
-   "postings": 280,
+   "postings": 279,
    "err": ""
   },
   {
@@ -740,8 +741,68 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 168,
+ "count": 170,
  "items": [
+  {
+   "company": "CoBot",
+   "title": "Robotics Integration Engineering Intern",
+   "location": "Santa Clara",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.ashbyhq.com/cobot/cf799e53-ad85-46df-b1cd-8ff47b3b0bfa?utm_source=zapply",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-22T18:43Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-22T18:48Z",
+   "due_hour_utc": "2026-12-22T19:00Z",
+   "due_half_hour_utc": "2026-12-22T19:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-22T19:00Z"
+  },
+  {
+   "company": "PG&E",
+   "title": "Intern Engineering Rotational Development Program Intern (ERDP) 2027",
+   "location": "",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://careers.pge.com/job/Pleasanton-Intern-Engineering-Rotational-Development-Program-Intern-%28ERDP%29-2027-CA-94588/1460763600/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-22T18:43Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-22T18:48Z",
+   "due_hour_utc": "2026-12-22T19:00Z",
+   "due_half_hour_utc": "2026-12-22T19:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-22T19:00Z"
+  },
   {
    "company": "Epiroc",
    "title": "Production Engineer Intern (Summer 2027)",
