@@ -1,22 +1,45 @@
 {
- "run_utc": "2026-12-22T17:42:00Z",
- "elapsed_s": 305.4,
- "new_count": 1,
+ "run_utc": "2026-12-22T17:52:16Z",
+ "elapsed_s": 303.1,
+ "new_count": 2,
  "new": [
   {
    "company": "Commercial Metals",
-   "title": "Mechanical Engineering Intern",
+   "title": "Metallurgical Engineering Intern",
    "location": "",
    "tier": "unrated",
    "group": "4",
    "crucial": false,
    "group_label": "Group 4 (big non-tech company)",
    "pursuing": false,
-   "url": "https://jobs.cmc.com/job/Durant-Mechanical-Engineering-Intern-OK-74701-7733/1460739500/",
+   "url": "https://jobs.cmc.com/job/Durant-Metallurgical-Engineering-Intern-OK-74701-7733/1460739800/",
    "posted_utc": null,
    "posted_hours_ago": null,
    "posted_precision": "none",
-   "first_seen_utc": "2026-12-22T17:42Z",
+   "first_seen_utc": "2026-12-22T17:52Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Commercial Metals",
+   "title": "Electrical Engineering Intern",
+   "location": "",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://jobs.cmc.com/job/Durant-Electrical-Engineering-Intern-OK-74701-7733/1460739900/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-22T17:52Z",
    "terms": [],
    "source": [
     "direct:successfactors"
@@ -75,12 +98,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 39966,
+   "items": 39964,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16777,
+   "items": 16780,
    "errors": 18
   },
   "direct:apple": {
@@ -94,9 +117,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 18,
-   "items": 899,
-   "errors": 87
+   "ok": 13,
+   "items": 850,
+   "errors": 96
   },
   "direct:google": {
    "ok": 1,
@@ -114,9 +137,9 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 138,
-   "items": 7057,
-   "errors": 4
+   "ok": 139,
+   "items": 7112,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 78,
@@ -150,7 +173,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4310,
+   "items": 4311,
    "errors": 0
   },
   "direct:tiktok": {
@@ -165,7 +188,7 @@
   },
   "direct:successfactors": {
    "ok": 58,
-   "items": 1137,
+   "items": 1136,
    "errors": 2
   },
   "direct:ibm": {
@@ -185,32 +208,32 @@
   }
  },
  "blocked_families": [],
- "errors": 390,
+ "errors": 398,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 968,
+ "skipped_out_of_time": 964,
  "family_seconds": {
-  "jibe": 3936,
-  "workday": 1711,
-  "lever": 236,
-  "oracle": 151,
-  "successfactors": 70,
-  "greenhouse": 56,
-  "ashby": 56,
-  "smartrecruiters": 28,
-  "eightfold": 24,
-  "bamboohr": 22,
-  "avature": 17,
-  "icims": 16,
-  "workable": 15,
-  "rippling": 10,
-  "tiktok": 4,
-  "google": 4,
+  "jibe": 3878,
+  "workday": 1699,
+  "lever": 258,
+  "oracle": 128,
+  "greenhouse": 63,
+  "successfactors": 60,
+  "ashby": 45,
+  "eightfold": 35,
+  "smartrecruiters": 24,
+  "bamboohr": 20,
+  "avature": 15,
+  "rippling": 13,
+  "workable": 12,
+  "icims": 10,
+  "tiktok": 6,
+  "talentbrew": 2,
+  "google": 2,
   "deshaw": 2,
   "ibm": 1,
   "amazon": 1,
   "recruitee": 1,
-  "apple": 1,
-  "talentbrew": 1
+  "apple": 1
  }
 }
