@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-22T02:29:20Z",
+ "generated_utc": "2026-12-22T02:39:35Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-22T02:24:14Z",
-  "elapsed_s": 305.5,
-  "new_count": 2,
-  "errors": 388,
+  "run_utc": "2026-12-22T02:34:31Z",
+  "elapsed_s": 304.1,
+  "new_count": 0,
+  "errors": 361,
   "blocked_families": [],
-  "skipped_out_of_time": 973,
-  "direct_boards_ok": 1507,
-  "direct_boards_errors": 388,
+  "skipped_out_of_time": 983,
+  "direct_boards_ok": 1524,
+  "direct_boards_errors": 361,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -18,7 +18,6 @@
    "Arm",
    "Boston Dynamics",
    "Cursor",
-   "GM",
    "Google DeepMind",
    "Groq",
    "NVIDIA",
@@ -59,7 +58,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 893,
+   "postings": 892,
    "err": ""
   },
   {
@@ -115,7 +114,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3608,
+   "postings": 3609,
    "err": ""
   },
   {
@@ -709,9 +708,9 @@
   {
    "company": "GM",
    "ats": "workday",
-   "ok": false,
-   "postings": 148,
-   "err": "rs.wd5.myworkdayjobs.com\", \"site\": \"Careers_GM\", \"tenant\": \"generalmotors\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "postings": 167,
+   "err": ""
   }
  ],
  "sections": [
@@ -741,7 +740,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 148,
+ "count": 147,
  "items": [
   {
    "company": "ZF",
@@ -5208,36 +5207,6 @@
    "critical": true,
    "section": "critical",
    "published_utc": "2026-12-19T02:57Z",
-   "due_hour_utc": "2026-12-19T03:00Z",
-   "due_half_hour_utc": "2026-12-19T03:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-19T03:00Z"
-  },
-  {
-   "company": "Qualcomm",
-   "title": "Support Engineering Intern",
-   "location": "Tijuana, B.C., MX",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": true,
-   "url": "https://qualcomm.eightfold.ai/careers/job/446722818022",
-   "posted_utc": "2026-12-18T00:00Z",
-   "posted_hours_ago": 26.5,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-19T02:31Z",
-   "terms": [],
-   "source": [
-    "direct:eightfold"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-19T02:36Z",
    "due_hour_utc": "2026-12-19T03:00Z",
    "due_half_hour_utc": "2026-12-19T03:00Z",
    "fast": true,
