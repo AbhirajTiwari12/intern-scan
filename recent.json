@@ -1,21 +1,22 @@
 {
- "generated_utc": "2026-12-23T06:28:32Z",
+ "generated_utc": "2026-12-23T06:38:47Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-23T06:23:28Z",
-  "elapsed_s": 304.0,
-  "new_count": 0,
-  "errors": 380,
+  "run_utc": "2026-12-23T06:33:43Z",
+  "elapsed_s": 304.4,
+  "new_count": 1,
+  "errors": 396,
   "blocked_families": [],
-  "skipped_out_of_time": 977,
-  "direct_boards_ok": 1511,
-  "direct_boards_errors": 380,
+  "skipped_out_of_time": 967,
+  "direct_boards_ok": 1505,
+  "direct_boards_errors": 396,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -344,9 +345,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 74,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -740,8 +741,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 231,
+ "count": 232,
  "items": [
+  {
+   "company": "Synopsys",
+   "title": "ZeBu Emulation Application Engineering Intern",
+   "location": "",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://synopsys.avature.net/careers/JobDetail/ZeBu-Emulation-Application-Engineering-Intern-20187/20187",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-23T06:33Z",
+   "terms": [],
+   "source": [
+    "direct:avature"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-23T06:38Z",
+   "due_hour_utc": "2026-12-23T07:00Z",
+   "due_half_hour_utc": "2026-12-23T07:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-23T07:00Z"
+  },
   {
    "company": "Kontoor Brands",
    "title": "Information Security Intern",
