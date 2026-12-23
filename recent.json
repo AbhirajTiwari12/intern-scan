@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-23T10:35:17Z",
+ "generated_utc": "2026-12-23T10:45:29Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-23T10:30:13Z",
-  "elapsed_s": 303.3,
-  "new_count": 0,
-  "errors": 489,
+  "run_utc": "2026-12-23T10:40:26Z",
+  "elapsed_s": 303.0,
+  "new_count": 1,
+  "errors": 398,
   "blocked_families": [],
-  "skipped_out_of_time": 953,
-  "direct_boards_ok": 1426,
-  "direct_boards_errors": 489,
+  "skipped_out_of_time": 962,
+  "direct_boards_ok": 1508,
+  "direct_boards_errors": 398,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -21,9 +21,8 @@
    "GM",
    "Google DeepMind",
    "Groq",
-   "Hugging Face",
    "NVIDIA",
-   "Netflix",
+   "Palantir",
    "SIG",
    "xAI"
   ]
@@ -452,9 +451,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": false,
+   "ok": true,
    "postings": 0,
-   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Intrinsic",
@@ -501,9 +500,9 @@
   {
    "company": "Netflix",
    "ats": "eightfold",
-   "ok": false,
+   "ok": true,
    "postings": 12,
-   "err": "{\"ats\": \"eightfold\", \"host\": \"explore.jobs.netflix.net\", \"slug\": \"netflix\"}: HTTPError HTTP Error 429: TOO MANY REQUESTS"
+   "err": ""
   },
   {
    "company": "Notion",
@@ -529,9 +528,9 @@
   {
    "company": "Palantir",
    "ats": "lever",
-   "ok": true,
+   "ok": false,
    "postings": 315,
-   "err": ""
+   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"palantir\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Periodic Labs",
@@ -698,7 +697,7 @@
    "company": "Qualcomm",
    "ats": "eightfold",
    "ok": true,
-   "postings": 64,
+   "postings": 65,
    "err": ""
   },
   {
@@ -7878,8 +7877,40 @@
    "send_slot_utc": "2026-12-20T11:00Z"
   }
  ],
- "backfill_count": 12,
+ "backfill_count": 13,
  "backfill": [
+  {
+   "company": "Tesla",
+   "title": "Robotics Electronic Design Engineer Intern",
+   "location": "Palo Alto, CA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": true,
+   "url": "https://www.tesla.com/careers/search/job/291226",
+   "posted_utc": "2026-11-25T07:35Z",
+   "posted_hours_ago": 675.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-23T10:40Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-23T10:45Z",
+   "due_hour_utc": "2026-12-23T11:00Z",
+   "due_half_hour_utc": "2026-12-23T11:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-23T11:00Z"
+  },
   {
    "company": "Robinhood",
    "title": "Security Risk Management Intern (Summer 2027)",
