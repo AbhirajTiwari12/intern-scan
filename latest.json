@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-23T21:29:15Z",
- "elapsed_s": 304.0,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-23T21:39:30Z",
+ "elapsed_s": 303.0,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Weave",
+   "title": "Data Engineer Intern",
+   "location": "Weave - Headquarters (Lehi, UT)",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.ashbyhq.com/weave/913a3ccc-03cb-4431-b069-0a351b5eabb8",
+   "posted_utc": "2026-12-23T21:37Z",
+   "posted_hours_ago": 0.0,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-23T21:39Z",
+   "terms": [],
+   "source": [
+    "direct:ashby"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,12 +75,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 39847,
+   "items": 39844,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16799,
+   "items": 16801,
    "errors": 18
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 14,
-   "items": 823,
-   "errors": 89
+   "ok": 18,
+   "items": 1052,
+   "errors": 87
   },
   "direct:google": {
    "ok": 1,
@@ -91,7 +115,7 @@
   },
   "direct:lever": {
    "ok": 137,
-   "items": 7062,
+   "items": 7027,
    "errors": 5
   },
   "direct:workable": {
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1136,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -151,7 +175,7 @@
   },
   "direct:bamboohr": {
    "ok": 47,
-   "items": 803,
+   "items": 804,
    "errors": 0
   },
   "direct:recruitee": {
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 393,
+ "errors": 390,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 970,
+ "skipped_out_of_time": 968,
  "family_seconds": {
-  "jibe": 3576,
-  "workday": 1778,
-  "lever": 299,
-  "oracle": 123,
-  "greenhouse": 48,
-  "successfactors": 47,
-  "ashby": 41,
-  "smartrecruiters": 24,
-  "eightfold": 23,
-  "bamboohr": 15,
-  "icims": 15,
-  "avature": 14,
-  "rippling": 13,
-  "workable": 8,
-  "tiktok": 8,
+  "jibe": 3580,
+  "workday": 1789,
+  "lever": 289,
+  "oracle": 129,
+  "greenhouse": 65,
+  "successfactors": 49,
+  "ashby": 45,
+  "eightfold": 28,
+  "smartrecruiters": 26,
+  "bamboohr": 18,
+  "avature": 15,
+  "rippling": 12,
+  "icims": 11,
+  "workable": 11,
+  "tiktok": 5,
+  "ibm": 4,
   "google": 3,
-  "ibm": 2,
-  "deshaw": 2,
-  "talentbrew": 1,
+  "recruitee": 2,
+  "deshaw": 1,
   "amazon": 1,
-  "recruitee": 1,
+  "talentbrew": 1,
   "apple": 1
  }
 }
