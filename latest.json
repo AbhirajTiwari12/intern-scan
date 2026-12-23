@@ -1,32 +1,8 @@
 {
- "run_utc": "2026-12-23T16:20:05Z",
- "elapsed_s": 304.4,
- "new_count": 1,
- "new": [
-  {
-   "company": "Koniag Cyber",
-   "title": "Cybersecurity Intern",
-   "location": "Minneapolis, MN",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/28b?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-23T16:20Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-23T16:30:20Z",
+ "elapsed_s": 304.2,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -45,7 +21,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 312,
+   "items": 311,
    "errors": 0
   },
   "swejoblists": {
@@ -94,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 19,
-   "items": 1107,
-   "errors": 83
+   "ok": 29,
+   "items": 1434,
+   "errors": 57
   },
   "direct:google": {
    "ok": 1,
@@ -114,9 +90,9 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 138,
-   "items": 7082,
-   "errors": 4
+   "ok": 134,
+   "items": 6646,
+   "errors": 8
   },
   "direct:workable": {
    "ok": 78,
@@ -124,9 +100,9 @@
    "errors": 6
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 466,
-   "errors": 0
+   "ok": 9,
+   "items": 409,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 61,
@@ -150,7 +126,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4312,
+   "items": 4313,
    "errors": 0
   },
   "direct:tiktok": {
@@ -164,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1135,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -175,7 +151,7 @@
   },
   "direct:bamboohr": {
    "ok": 47,
-   "items": 809,
+   "items": 810,
    "errors": 0
   },
   "direct:recruitee": {
@@ -185,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 386,
+ "errors": 364,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 971,
+ "skipped_out_of_time": 987,
  "family_seconds": {
-  "jibe": 3797,
-  "workday": 1789,
-  "lever": 309,
-  "oracle": 152,
-  "successfactors": 68,
-  "greenhouse": 56,
-  "ashby": 44,
+  "jibe": 3735,
+  "workday": 1708,
+  "lever": 475,
+  "oracle": 137,
+  "greenhouse": 53,
+  "ashby": 41,
   "eightfold": 39,
-  "smartrecruiters": 28,
-  "bamboohr": 18,
+  "successfactors": 35,
+  "smartrecruiters": 26,
+  "bamboohr": 16,
   "avature": 15,
+  "icims": 13,
   "rippling": 13,
-  "workable": 11,
-  "icims": 6,
-  "tiktok": 5,
+  "workable": 8,
+  "ibm": 5,
+  "tiktok": 4,
   "google": 3,
   "deshaw": 2,
-  "ibm": 2,
   "amazon": 1,
-  "recruitee": 1,
   "talentbrew": 1,
+  "recruitee": 1,
   "apple": 1
  }
 }
