@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-23T13:35:20Z",
- "elapsed_s": 304.5,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-23T13:45:34Z",
+ "elapsed_s": 303.2,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Commercial Metals",
+   "title": "Automation Engineering Intern",
+   "location": "",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://jobs.cmc.com/job/Durant-Automation-Engineering-Intern-OK-74701-7733/1460954600/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-23T13:45Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -21,7 +45,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 313,
+   "items": 314,
    "errors": 0
   },
   "swejoblists": {
@@ -51,7 +75,7 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 39911,
+   "items": 39906,
    "errors": 19
   },
   "direct:ashby": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 13,
-   "items": 839,
-   "errors": 96
+   "ok": 19,
+   "items": 1281,
+   "errors": 85
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +114,9 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 138,
-   "items": 7044,
-   "errors": 4
+   "ok": 139,
+   "items": 7088,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 78,
@@ -100,9 +124,9 @@
    "errors": 6
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 467,
-   "errors": 0
+   "ok": 9,
+   "items": 410,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 61,
@@ -116,7 +140,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4258,
+   "items": 4256,
    "errors": 0
   },
   "direct:avature": {
@@ -161,31 +185,31 @@
   }
  },
  "blocked_families": [],
- "errors": 399,
+ "errors": 388,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 964,
+ "skipped_out_of_time": 969,
  "family_seconds": {
-  "jibe": 3817,
-  "workday": 1700,
-  "lever": 229,
-  "oracle": 139,
-  "successfactors": 67,
-  "ashby": 57,
-  "greenhouse": 51,
-  "smartrecruiters": 29,
-  "bamboohr": 23,
-  "avature": 18,
-  "eightfold": 16,
-  "workable": 13,
-  "rippling": 10,
-  "icims": 6,
-  "tiktok": 6,
-  "google": 4,
-  "deshaw": 2,
-  "recruitee": 2,
-  "ibm": 2,
+  "jibe": 3819,
+  "workday": 1685,
+  "lever": 223,
+  "oracle": 128,
+  "greenhouse": 63,
+  "successfactors": 57,
+  "ashby": 47,
+  "eightfold": 34,
+  "smartrecruiters": 28,
+  "bamboohr": 17,
+  "avature": 16,
+  "rippling": 12,
+  "workable": 11,
+  "icims": 10,
+  "tiktok": 5,
+  "ibm": 3,
+  "google": 3,
   "talentbrew": 2,
+  "deshaw": 2,
+  "recruitee": 1,
   "amazon": 1,
   "apple": 1
  }
