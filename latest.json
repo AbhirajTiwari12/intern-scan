@@ -1,12 +1,64 @@
 {
- "run_utc": "2026-12-23T00:03:24Z",
- "elapsed_s": 305.2,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-23T00:13:50Z",
+ "elapsed_s": 303.4,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "Synopsys",
+   "title": "AI Intern",
+   "location": "Sunnyvale, CA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://synopsys.avature.net/careers/JobDetail/20168",
+   "posted_utc": "2026-12-22T23:30Z",
+   "posted_hours_ago": 0.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-23T00:13Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Bloom Energy",
+   "title": "System Test Engineering Software Intern",
+   "location": "Fremont, CA; Fremont, California",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/System-Test-Engineering-Software-Intern_JR-25946",
+   "posted_utc": "2026-12-22T00:00Z",
+   "posted_hours_ago": 24.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-23T00:13Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify",
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18445,
+   "items": 18451,
    "errors": 0
   },
   "zapply": {
@@ -51,12 +103,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 39947,
+   "items": 39946,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16779,
+   "items": 16778,
    "errors": 18
   },
   "direct:apple": {
@@ -70,9 +122,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 12,
-   "items": 790,
-   "errors": 97
+   "ok": 21,
+   "items": 1193,
+   "errors": 92
   },
   "direct:google": {
    "ok": 1,
@@ -91,7 +143,7 @@
   },
   "direct:lever": {
    "ok": 138,
-   "items": 6780,
+   "items": 6845,
    "errors": 4
   },
   "direct:workable": {
@@ -161,32 +213,32 @@
   }
  },
  "blocked_families": [],
- "errors": 399,
+ "errors": 394,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 964,
+ "skipped_out_of_time": 960,
  "family_seconds": {
-  "jibe": 3877,
-  "workday": 1713,
-  "lever": 225,
-  "oracle": 125,
-  "greenhouse": 51,
-  "ashby": 45,
-  "successfactors": 41,
-  "eightfold": 39,
+  "jibe": 3868,
+  "workday": 1735,
+  "lever": 175,
+  "oracle": 120,
+  "ashby": 32,
+  "greenhouse": 30,
+  "successfactors": 29,
+  "eightfold": 24,
   "smartrecruiters": 23,
-  "icims": 17,
-  "avature": 14,
-  "bamboohr": 14,
-  "rippling": 11,
-  "workable": 10,
-  "tiktok": 3,
+  "avature": 12,
+  "rippling": 12,
+  "bamboohr": 12,
+  "workable": 7,
+  "icims": 6,
+  "tiktok": 4,
   "google": 3,
+  "ibm": 2,
+  "talentbrew": 2,
   "deshaw": 1,
-  "amazon": 1,
-  "ibm": 1,
   "recruitee": 1,
-  "talentbrew": 1,
-  "apple": 1
+  "amazon": 1,
+  "apple": 0
  }
 }
