@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-23T17:57:51Z",
+ "generated_utc": "2026-12-23T18:08:04Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-23T17:52:48Z",
-  "elapsed_s": 303.3,
-  "new_count": 4,
-  "errors": 390,
+  "run_utc": "2026-12-23T18:03:01Z",
+  "elapsed_s": 302.9,
+  "new_count": 1,
+  "errors": 396,
   "blocked_families": [],
-  "skipped_out_of_time": 967,
-  "direct_boards_ok": 1511,
-  "direct_boards_errors": 390,
+  "skipped_out_of_time": 970,
+  "direct_boards_ok": 1502,
+  "direct_boards_errors": 396,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -115,7 +115,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3627,
+   "postings": 3625,
    "err": ""
   },
   {
@@ -326,7 +326,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -402,7 +402,7 @@
    "company": "Figure",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 26,
+   "postings": 25,
    "err": ""
   },
   {
@@ -570,7 +570,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 740,
+   "postings": 741,
    "err": ""
   },
   {
@@ -741,8 +741,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 249,
+ "count": 250,
  "items": [
+  {
+   "company": "Overview Energy",
+   "title": "Space Systems Intern",
+   "location": "Ashburn HQ",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.ashbyhq.com/overviewenergy/a2bac66b-8d74-4f76-963c-2d193c1b4263",
+   "posted_utc": "2026-12-23T17:51Z",
+   "posted_hours_ago": 0.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-23T18:03Z",
+   "terms": [],
+   "source": [
+    "direct:ashby"
+   ],
+   "eligibility": "us_person",
+   "eligibility_note": "ons, including the International Traffic in Arms Regulations (ITAR). Candidates must be a U.S. citizen, lawful permanent resident, protected individual as defined by 8 U.S.C. 1324b(a)(3), or e",
+   "citizen_heavy_company": false,
+   "dc_area": true,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-23T18:08Z",
+   "due_hour_utc": "2026-12-23T19:00Z",
+   "due_half_hour_utc": "2026-12-23T18:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-23T19:00Z"
+  },
   {
    "company": "IBM",
    "title": "Hardware and Systems Developer Intern 2027 -Austin, TX",
