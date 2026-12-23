@@ -1,78 +1,8 @@
 {
- "run_utc": "2026-12-23T21:49:43Z",
- "elapsed_s": 303.1,
- "new_count": 3,
- "new": [
-  {
-   "company": "ASML",
-   "title": "Internship - Project Coordinator (Product Lifecycle Management)",
-   "location": "Wilton, CT, USA",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": true,
-   "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Project-Coordinator--Product-Lifecycle-Management-_J-00360403?utm_source=zapply",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-23T21:49Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "X-energy",
-   "title": "Business Services Intern",
-   "location": "Oak Ridge, TN",
-   "tier": "B-",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://xenergy.wd5.myworkdayjobs.com/X-energyUS/job/Oak-Ridge-TN/Business-Services-Intern_R101541-1",
-   "posted_utc": "2026-12-23T15:49Z",
-   "posted_hours_ago": 6.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-23T21:49Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "Micron",
-   "title": "Intern - DRAM and Emerging Memory Test Development Engineer",
-   "location": "Boise, ID - Main Site",
-   "tier": "C+",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://micron.wd1.myworkdayjobs.com/external/job/Boise-ID---Main-Site/Intern---DRAM-and-Emerging-Memory-Test-Development-Engineer_JR117333?utm_source=zapply",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-23T21:49Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-23T22:00:16Z",
+ "elapsed_s": 303.3,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -86,7 +16,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 327,
+   "items": 328,
    "errors": 0
   },
   "applyguy": {
@@ -126,7 +56,7 @@
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16799,
+   "items": 16801,
    "errors": 18
   },
   "direct:apple": {
@@ -140,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 19,
-   "items": 1124,
-   "errors": 90
+   "ok": 15,
+   "items": 873,
+   "errors": 91
   },
   "direct:google": {
    "ok": 1,
@@ -161,7 +91,7 @@
   },
   "direct:lever": {
    "ok": 138,
-   "items": 7051,
+   "items": 7041,
    "errors": 4
   },
   "direct:workable": {
@@ -176,7 +106,7 @@
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 1946,
+   "items": 1947,
    "errors": 4
   },
   "direct:amazon": {
@@ -211,7 +141,7 @@
   },
   "direct:successfactors": {
    "ok": 58,
-   "items": 1136,
+   "items": 1101,
    "errors": 2
   },
   "direct:ibm": {
@@ -231,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 393,
+ "errors": 394,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 964,
+ "skipped_out_of_time": 967,
  "family_seconds": {
-  "jibe": 3578,
-  "workday": 1788,
-  "lever": 190,
-  "oracle": 118,
-  "successfactors": 48,
-  "greenhouse": 42,
-  "eightfold": 41,
-  "ashby": 30,
-  "smartrecruiters": 22,
-  "bamboohr": 15,
-  "avature": 13,
-  "rippling": 12,
-  "icims": 12,
-  "workable": 7,
-  "tiktok": 3,
-  "google": 2,
-  "ibm": 2,
-  "talentbrew": 2,
+  "jibe": 3575,
+  "workday": 1680,
+  "lever": 412,
+  "oracle": 151,
+  "successfactors": 67,
+  "greenhouse": 46,
+  "eightfold": 42,
+  "ashby": 38,
+  "smartrecruiters": 35,
+  "bamboohr": 23,
+  "avature": 17,
+  "workable": 13,
+  "tiktok": 9,
+  "rippling": 8,
+  "ibm": 4,
+  "google": 3,
+  "icims": 2,
   "deshaw": 1,
   "recruitee": 1,
+  "talentbrew": 1,
   "amazon": 1,
-  "apple": 1
+  "apple": 0
  }
 }
