@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-23T19:40:31Z",
+ "generated_utc": "2026-12-23T19:50:54Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-23T19:35:26Z",
-  "elapsed_s": 305.5,
-  "new_count": 5,
-  "errors": 395,
+  "run_utc": "2026-12-23T19:45:50Z",
+  "elapsed_s": 303.3,
+  "new_count": 0,
+  "errors": 382,
   "blocked_families": [],
-  "skipped_out_of_time": 967,
-  "direct_boards_ok": 1506,
-  "direct_boards_errors": 395,
+  "skipped_out_of_time": 976,
+  "direct_boards_ok": 1510,
+  "direct_boards_errors": 382,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -80,7 +80,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 726,
+   "postings": 725,
    "err": ""
   },
   {
@@ -115,7 +115,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3628,
+   "postings": 3630,
    "err": ""
   },
   {
@@ -556,7 +556,7 @@
    "company": "Reflection AI",
    "ats": "ashby",
    "ok": true,
-   "postings": 40,
+   "postings": 41,
    "err": ""
   },
   {
@@ -584,7 +584,7 @@
    "company": "Saronic",
    "ats": "ashby",
    "ok": true,
-   "postings": 342,
+   "postings": 343,
    "err": ""
   },
   {
@@ -605,7 +605,7 @@
    "company": "Skydio",
    "ats": "ashby",
    "ok": true,
-   "postings": 192,
+   "postings": 193,
    "err": ""
   },
   {
