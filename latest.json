@@ -1,25 +1,27 @@
 {
- "run_utc": "2026-12-23T20:57:59Z",
- "elapsed_s": 303.0,
+ "run_utc": "2026-12-23T21:08:32Z",
+ "elapsed_s": 303.3,
  "new_count": 1,
  "new": [
   {
-   "company": "IBM",
-   "title": "Technical Engineering Seller Intern \u2013 Entry Level Sales Program 2027",
-   "location": "Multiple Cities",
-   "tier": "C",
-   "group": "1",
+   "company": "Evolve Technology",
+   "title": "Electrical Engineer Intern",
+   "location": "Waltham, MA",
+   "tier": "unrated",
+   "group": "3",
    "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
+   "group_label": "Group 3 (smaller company)",
    "pursuing": false,
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=130878",
-   "posted_utc": "2026-12-23T12:00Z",
-   "posted_hours_ago": 9.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-23T20:57Z",
-   "terms": [],
+   "url": "https://apply.workable.com/evolv-technology/j/0419C27B80/apply",
+   "posted_utc": "2026-12-23T20:37Z",
+   "posted_hours_ago": 0.5,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-23T21:08Z",
+   "terms": [
+    "Summer 2027"
+   ],
    "source": [
-    "direct:ibm"
+    "simplify"
    ],
    "eligibility": "unknown",
    "eligibility_note": "",
@@ -30,7 +32,7 @@
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18477,
+   "items": 18478,
    "errors": 0
   },
   "zapply": {
@@ -40,12 +42,12 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 328,
+   "items": 327,
    "errors": 0
   },
   "applyguy": {
    "ok": 1,
-   "items": 312,
+   "items": 310,
    "errors": 0
   },
   "swejoblists": {
@@ -75,12 +77,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 39849,
+   "items": 39846,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16789,
+   "items": 16793,
    "errors": 18
   },
   "direct:apple": {
@@ -94,9 +96,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 20,
-   "items": 945,
-   "errors": 81
+   "ok": 11,
+   "items": 694,
+   "errors": 101
   },
   "direct:google": {
    "ok": 1,
@@ -114,14 +116,14 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 138,
-   "items": 6917,
-   "errors": 4
+   "ok": 139,
+   "items": 7105,
+   "errors": 3
   },
   "direct:workable": {
-   "ok": 78,
-   "items": 276,
-   "errors": 6
+   "ok": 0,
+   "items": 0,
+   "errors": 84
   },
   "direct:eightfold": {
    "ok": 10,
@@ -150,7 +152,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4314,
+   "items": 4315,
    "errors": 0
   },
   "direct:tiktok": {
@@ -185,32 +187,32 @@
   }
  },
  "blocked_families": [],
- "errors": 384,
+ "errors": 481,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 972,
+ "skipped_out_of_time": 961,
  "family_seconds": {
-  "jibe": 3579,
-  "workday": 1696,
-  "lever": 312,
-  "oracle": 128,
-  "greenhouse": 65,
-  "successfactors": 61,
-  "ashby": 55,
-  "eightfold": 31,
-  "smartrecruiters": 23,
-  "bamboohr": 18,
-  "avature": 14,
-  "rippling": 13,
-  "icims": 11,
-  "workable": 11,
+  "workable": 5052,
+  "jibe": 3555,
+  "workday": 1727,
+  "lever": 215,
+  "oracle": 133,
+  "successfactors": 72,
+  "ashby": 49,
+  "greenhouse": 45,
+  "smartrecruiters": 32,
+  "eightfold": 26,
+  "bamboohr": 23,
+  "avature": 16,
+  "rippling": 8,
+  "ibm": 6,
   "tiktok": 4,
-  "google": 2,
-  "ibm": 2,
-  "deshaw": 1,
-  "amazon": 1,
-  "talentbrew": 1,
+  "google": 3,
+  "deshaw": 2,
+  "talentbrew": 2,
+  "icims": 2,
   "recruitee": 1,
-  "apple": 1
+  "apple": 1,
+  "amazon": 1
  }
 }
