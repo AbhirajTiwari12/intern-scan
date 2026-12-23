@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-23T07:35:39Z",
- "elapsed_s": 305.5,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-23T07:45:57Z",
+ "elapsed_s": 304.7,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Oura",
+   "title": "Summer Trainee, Science",
+   "location": "Hybrid - Helsinki, Uusimaa; Hybrid - Oulu, North Ostrobothnia",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/oura/jobs/4561526009",
+   "posted_utc": "2026-12-23T07:41Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-23T07:45Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -21,7 +45,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 315,
+   "items": 314,
    "errors": 0
   },
   "swejoblists": {
@@ -51,7 +75,7 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 39926,
+   "items": 39925,
    "errors": 19
   },
   "direct:ashby": {
@@ -70,13 +94,13 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 16,
-   "items": 901,
-   "errors": 79
+   "ok": 22,
+   "items": 1329,
+   "errors": 80
   },
   "direct:google": {
    "ok": 1,
-   "items": 58,
+   "items": 59,
    "errors": 0
   },
   "direct:icims": {
@@ -91,7 +115,7 @@
   },
   "direct:lever": {
    "ok": 139,
-   "items": 7089,
+   "items": 7088,
    "errors": 3
   },
   "direct:workable": {
@@ -101,7 +125,7 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 467,
+   "items": 468,
    "errors": 0
   },
   "direct:rippling": {
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 380,
+ "errors": 381,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 978,
+ "skipped_out_of_time": 971,
  "family_seconds": {
-  "jibe": 3878,
-  "workday": 1766,
-  "lever": 217,
-  "oracle": 131,
-  "ashby": 47,
-  "greenhouse": 41,
-  "successfactors": 31,
-  "smartrecruiters": 22,
-  "eightfold": 22,
-  "bamboohr": 13,
-  "avature": 13,
-  "rippling": 12,
-  "icims": 10,
-  "workable": 7,
-  "tiktok": 7,
+  "jibe": 3883,
+  "workday": 1812,
+  "oracle": 142,
+  "lever": 133,
+  "greenhouse": 61,
+  "ashby": 58,
+  "successfactors": 54,
+  "icims": 49,
+  "smartrecruiters": 31,
+  "eightfold": 26,
+  "bamboohr": 25,
+  "avature": 18,
+  "workable": 14,
+  "rippling": 11,
+  "tiktok": 5,
   "google": 3,
-  "ibm": 3,
+  "recruitee": 2,
+  "ibm": 2,
   "deshaw": 2,
-  "talentbrew": 2,
   "amazon": 1,
-  "recruitee": 1,
+  "talentbrew": 1,
   "apple": 1
  }
 }
