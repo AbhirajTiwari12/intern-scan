@@ -1,60 +1,8 @@
 {
- "run_utc": "2026-12-23T00:13:50Z",
- "elapsed_s": 303.4,
- "new_count": 2,
- "new": [
-  {
-   "company": "Synopsys",
-   "title": "AI Intern",
-   "location": "Sunnyvale, CA",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://synopsys.avature.net/careers/JobDetail/20168",
-   "posted_utc": "2026-12-22T23:30Z",
-   "posted_hours_ago": 0.7,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-23T00:13Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "Bloom Energy",
-   "title": "System Test Engineering Software Intern",
-   "location": "Fremont, CA; Fremont, California",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/System-Test-Engineering-Software-Intern_JR-25946",
-   "posted_utc": "2026-12-22T00:00Z",
-   "posted_hours_ago": 24.2,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-23T00:13Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify",
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-23T00:24:04Z",
+ "elapsed_s": 304.1,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -68,12 +16,12 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 328,
+   "items": 329,
    "errors": 0
   },
   "applyguy": {
    "ok": 1,
-   "items": 323,
+   "items": 309,
    "errors": 0
   },
   "swejoblists": {
@@ -88,7 +36,7 @@
   },
   "vanshb03": {
    "ok": 1,
-   "items": 2527,
+   "items": 2532,
    "errors": 0
   },
   "speedyapply": {
@@ -103,12 +51,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 39946,
+   "items": 39947,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16778,
+   "items": 16774,
    "errors": 18
   },
   "direct:apple": {
@@ -122,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 21,
-   "items": 1193,
-   "errors": 92
+   "ok": 17,
+   "items": 1057,
+   "errors": 82
   },
   "direct:google": {
    "ok": 1,
@@ -142,9 +90,9 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 138,
-   "items": 6845,
-   "errors": 4
+   "ok": 137,
+   "items": 6458,
+   "errors": 5
   },
   "direct:workable": {
    "ok": 78,
@@ -152,9 +100,9 @@
    "errors": 6
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 467,
-   "errors": 0
+   "ok": 9,
+   "items": 411,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 61,
@@ -168,7 +116,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4264,
+   "items": 4262,
    "errors": 0
   },
   "direct:avature": {
@@ -192,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1137,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -213,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 394,
+ "errors": 387,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 960,
+ "skipped_out_of_time": 974,
  "family_seconds": {
-  "jibe": 3868,
-  "workday": 1735,
-  "lever": 175,
-  "oracle": 120,
-  "ashby": 32,
-  "greenhouse": 30,
-  "successfactors": 29,
-  "eightfold": 24,
-  "smartrecruiters": 23,
-  "avature": 12,
+  "jibe": 3879,
+  "workday": 1708,
+  "lever": 284,
+  "oracle": 125,
+  "greenhouse": 64,
+  "ashby": 54,
+  "successfactors": 52,
+  "eightfold": 43,
+  "smartrecruiters": 25,
+  "bamboohr": 15,
+  "avature": 15,
   "rippling": 12,
-  "bamboohr": 12,
-  "workable": 7,
-  "icims": 6,
-  "tiktok": 4,
+  "icims": 11,
+  "workable": 11,
+  "tiktok": 5,
   "google": 3,
-  "ibm": 2,
-  "talentbrew": 2,
-  "deshaw": 1,
-  "recruitee": 1,
+  "deshaw": 2,
   "amazon": 1,
-  "apple": 0
+  "ibm": 1,
+  "recruitee": 1,
+  "talentbrew": 1,
+  "apple": 1
  }
 }
