@@ -1,82 +1,8 @@
 {
- "run_utc": "2026-12-23T23:43:00Z",
- "elapsed_s": 304.1,
- "new_count": 3,
- "new": [
-  {
-   "company": "KIPP DC",
-   "title": "Data Analyst Intern",
-   "location": "Washington, DC",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://kippdc.applytojob.com/apply/csK8mLL5er/Data-Analysis-Intern-Summer-2027",
-   "posted_utc": "2026-12-23T23:05Z",
-   "posted_hours_ago": 0.6,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-23T23:43Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": true
-  },
-  {
-   "company": "Evolve Technology",
-   "title": "Machine Learning Engineer Intern - Edge AI & Model Optimization",
-   "location": "Waltham, MA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://apply.workable.com/evolv-technology/j/46D1F60503/apply",
-   "posted_utc": "2026-12-23T23:17Z",
-   "posted_hours_ago": 0.4,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-23T23:43Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "Relling",
-   "title": "Electrical Engineering Intern, Control Panels",
-   "location": "San Francisco",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jobs.ashbyhq.com/Relling/26fd080c-3b53-431b-8c53-63b79873a596",
-   "posted_utc": "2026-12-23T23:40Z",
-   "posted_hours_ago": 0.0,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-23T23:43Z",
-   "terms": [],
-   "source": [
-    "direct:ashby"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-23T23:53:16Z",
+ "elapsed_s": 305.4,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -90,7 +16,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 327,
+   "items": 328,
    "errors": 0
   },
   "applyguy": {
@@ -110,7 +36,7 @@
   },
   "vanshb03": {
    "ok": 1,
-   "items": 2544,
+   "items": 2545,
    "errors": 0
   },
   "speedyapply": {
@@ -125,12 +51,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 39845,
+   "items": 39849,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16814,
+   "items": 16821,
    "errors": 18
   },
   "direct:apple": {
@@ -145,8 +71,8 @@
   },
   "direct:workday": {
    "ok": 12,
-   "items": 801,
-   "errors": 103
+   "items": 810,
+   "errors": 95
   },
   "direct:google": {
    "ok": 1,
@@ -165,7 +91,7 @@
   },
   "direct:lever": {
    "ok": 139,
-   "items": 7114,
+   "items": 7113,
    "errors": 3
   },
   "direct:workable": {
@@ -180,7 +106,7 @@
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 1954,
+   "items": 1955,
    "errors": 4
   },
   "direct:amazon": {
@@ -214,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1136,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -235,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 404,
+ "errors": 397,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 958,
+ "skipped_out_of_time": 966,
  "family_seconds": {
   "jibe": 3536,
-  "workday": 1675,
-  "lever": 133,
-  "oracle": 121,
-  "greenhouse": 45,
-  "ashby": 44,
-  "successfactors": 29,
+  "workday": 1698,
+  "lever": 185,
+  "oracle": 120,
+  "ashby": 51,
+  "successfactors": 44,
+  "greenhouse": 43,
+  "eightfold": 34,
   "smartrecruiters": 22,
-  "eightfold": 21,
-  "bamboohr": 14,
+  "icims": 16,
+  "bamboohr": 15,
   "avature": 13,
-  "rippling": 13,
-  "icims": 11,
-  "workable": 8,
+  "rippling": 12,
+  "workable": 7,
   "tiktok": 4,
-  "ibm": 3,
-  "google": 3,
-  "deshaw": 1,
-  "recruitee": 1,
-  "amazon": 1,
+  "google": 4,
+  "deshaw": 2,
+  "ibm": 2,
+  "amazon": 2,
   "talentbrew": 1,
+  "recruitee": 1,
   "apple": 1
  }
 }
