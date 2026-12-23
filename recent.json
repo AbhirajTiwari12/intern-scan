@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-23T14:31:52Z",
+ "generated_utc": "2026-12-23T14:42:13Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-23T14:26:48Z",
-  "elapsed_s": 303.3,
-  "new_count": 2,
-  "errors": 477,
+  "run_utc": "2026-12-23T14:37:08Z",
+  "elapsed_s": 304.6,
+  "new_count": 0,
+  "errors": 392,
   "blocked_families": [],
-  "skipped_out_of_time": 968,
-  "direct_boards_ok": 1423,
-  "direct_boards_errors": 477,
+  "skipped_out_of_time": 962,
+  "direct_boards_ok": 1514,
+  "direct_boards_errors": 392,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -20,7 +20,6 @@
    "GM",
    "Google DeepMind",
    "Groq",
-   "Hugging Face",
    "NVIDIA",
    "SIG",
    "xAI"
@@ -52,7 +51,7 @@
    "company": "Jane Street",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 214,
+   "postings": 213,
    "err": ""
   },
   {
@@ -450,9 +449,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": false,
+   "ok": true,
    "postings": 0,
-   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Intrinsic",
@@ -479,7 +478,7 @@
    "company": "Linear",
    "ats": "ashby",
    "ok": true,
-   "postings": 33,
+   "postings": 32,
    "err": ""
   },
   {
@@ -570,7 +569,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 739,
+   "postings": 740,
    "err": ""
   },
   {
@@ -696,7 +695,7 @@
    "company": "Qualcomm",
    "ats": "eightfold",
    "ok": true,
-   "postings": 65,
+   "postings": 64,
    "err": ""
   },
   {
