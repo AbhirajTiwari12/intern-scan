@@ -1,23 +1,22 @@
 {
- "generated_utc": "2026-12-23T17:16:31Z",
+ "generated_utc": "2026-12-23T17:26:45Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-23T17:11:26Z",
-  "elapsed_s": 304.5,
+  "run_utc": "2026-12-23T17:21:40Z",
+  "elapsed_s": 305.5,
   "new_count": 1,
-  "errors": 392,
+  "errors": 390,
   "blocked_families": [],
-  "skipped_out_of_time": 983,
-  "direct_boards_ok": 1493,
-  "direct_boards_errors": 392,
+  "skipped_out_of_time": 971,
+  "direct_boards_ok": 1507,
+  "direct_boards_errors": 390,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
    "Arm",
    "Boston Dynamics",
-   "Commonwealth Fusion",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -95,7 +94,7 @@
    "company": "Jump Trading",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 56,
+   "postings": 57,
    "err": ""
   },
   {
@@ -116,7 +115,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3626,
+   "postings": 3627,
    "err": ""
   },
   {
@@ -221,7 +220,7 @@
    "company": "Jump",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 56,
+   "postings": 57,
    "err": ""
   },
   {
@@ -327,7 +326,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -374,9 +373,9 @@
   {
    "company": "Commonwealth Fusion",
    "ats": "lever",
-   "ok": false,
+   "ok": true,
    "postings": 137,
-   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"cfsenergy\"}: TimeoutError The read operation timed out"
+   "err": ""
   },
   {
    "company": "Decagon",
@@ -571,7 +570,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 739,
+   "postings": 740,
    "err": ""
   },
   {
@@ -655,7 +654,7 @@
    "company": "Vercel",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 82,
+   "postings": 81,
    "err": ""
   },
   {
@@ -742,8 +741,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 249,
+ "count": 250,
  "items": [
+  {
+   "company": "Samsung",
+   "title": "2027 Summer Intern, Agentic Browser Research Engineer",
+   "location": "665 Clyde Avenue, Mountain View,  CA, USA",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8994178002",
+   "posted_utc": "2026-12-23T17:14Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-23T17:21Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-23T17:26Z",
+   "due_hour_utc": "2026-12-23T18:00Z",
+   "due_half_hour_utc": "2026-12-23T17:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-23T17:30Z"
+  },
   {
    "company": "Engelhart",
    "title": "Quantitative Research Internship",
