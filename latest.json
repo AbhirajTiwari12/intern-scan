@@ -1,37 +1,86 @@
 {
- "run_utc": "2026-12-23T15:28:21Z",
- "elapsed_s": 304.4,
- "new_count": 0,
+ "run_utc": "2026-12-23T15:38:54Z",
+ "elapsed_s": 303.4,
+ "new_count": 3,
  "new": [
   {
-   "company": "AECOM",
-   "title": "Fire Protection Engineering Intern",
-   "location": "Arlington, VA, us",
+   "company": "Honda",
+   "title": "Information Technology/Data Analytics Co-op Intern",
+   "location": "Alpharetta, GA; Marysville, OH; Alabama",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://careers.honda.com/us/en/job/13758",
+   "posted_utc": "2026-12-23T15:00Z",
+   "posted_hours_ago": 0.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-23T15:38Z",
+   "terms": [
+    "Fall 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Qube Research & Technologies",
+   "title": "2026 - Internship, Quantitative Research",
+   "location": "Houston",
    "tier": "unrated",
    "group": "3",
    "crucial": false,
    "group_label": "Group 3 (smaller company)",
    "pursuing": false,
-   "url": "https://jobs.smartrecruiters.com/AECOM2/744000168771364",
-   "posted_utc": "2026-12-23T15:26Z",
-   "posted_hours_ago": 0.0,
+   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8461988002",
+   "posted_utc": "2026-03-18T15:07Z",
+   "posted_hours_ago": 6720.5,
    "posted_precision": "exact",
-   "first_seen_utc": "2026-12-23T15:28Z",
+   "first_seen_utc": "2026-12-23T15:38Z",
    "terms": [],
    "source": [
-    "direct:smartrecruiters"
+    "direct:greenhouse"
    ],
-   "eligibility": "citizen_or_clearance",
-   "eligibility_note": "ame or similar discipline at the conclusion of the internship. Due to the nature of work, U.S. Citizenship is required for this position. Preferred Qualifications: Experience with Microsoft Word,",
+   "eligibility": "unknown",
+   "eligibility_note": "",
    "citizen_heavy_company": false,
-   "dc_area": true,
-   "skip_reason": "posting requires U.S. citizenship or a clearance"
+   "dc_area": false
+  },
+  {
+   "company": "United Educators",
+   "title": "Data Engineer Intern",
+   "location": "Bethesda, MD",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://www.ue.org/about-ue/careers/job-openings?gh_jid=5326313007",
+   "posted_utc": "2026-12-23T13:44Z",
+   "posted_hours_ago": 1.9,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-23T15:38Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": true
   }
  ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18438,
+   "items": 18443,
    "errors": 0
   },
   "zapply": {
@@ -46,7 +95,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 314,
+   "items": 313,
    "errors": 0
   },
   "swejoblists": {
@@ -76,12 +125,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 39898,
+   "items": 39890,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16777,
+   "items": 16780,
    "errors": 18
   },
   "direct:apple": {
@@ -95,9 +144,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 19,
-   "items": 1061,
-   "errors": 79
+   "ok": 28,
+   "items": 1362,
+   "errors": 70
   },
   "direct:google": {
    "ok": 1,
@@ -115,9 +164,9 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7089,
-   "errors": 3
+   "ok": 132,
+   "items": 6584,
+   "errors": 10
   },
   "direct:workable": {
    "ok": 78,
@@ -141,7 +190,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4259,
+   "items": 4258,
    "errors": 0
   },
   "direct:avature": {
@@ -165,9 +214,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1135,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -186,32 +235,32 @@
   }
  },
  "blocked_families": [],
- "errors": 380,
+ "errors": 379,
  "baseline_sources": [],
  "baseline_boards": 0,
  "skipped_out_of_time": 975,
  "family_seconds": {
-  "jibe": 3820,
-  "workday": 1727,
-  "lever": 238,
-  "oracle": 129,
-  "greenhouse": 48,
-  "ashby": 45,
-  "successfactors": 30,
-  "eightfold": 28,
-  "smartrecruiters": 26,
+  "jibe": 3809,
+  "workday": 1687,
+  "lever": 344,
+  "oracle": 124,
+  "successfactors": 59,
+  "ashby": 36,
+  "eightfold": 29,
+  "greenhouse": 28,
+  "smartrecruiters": 23,
   "avature": 15,
-  "bamboohr": 14,
   "rippling": 13,
-  "icims": 12,
-  "workable": 8,
-  "tiktok": 6,
+  "bamboohr": 12,
+  "workable": 7,
+  "tiktok": 3,
+  "ibm": 3,
   "google": 3,
-  "ibm": 2,
-  "deshaw": 1,
   "talentbrew": 1,
-  "amazon": 1,
+  "icims": 1,
+  "deshaw": 1,
   "recruitee": 1,
+  "amazon": 1,
   "apple": 1
  }
 }

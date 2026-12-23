@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-23T15:33:26Z",
+ "generated_utc": "2026-12-23T15:43:57Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-23T15:28:21Z",
-  "elapsed_s": 304.4,
-  "new_count": 0,
-  "errors": 380,
+  "run_utc": "2026-12-23T15:38:54Z",
+  "elapsed_s": 303.4,
+  "new_count": 3,
+  "errors": 379,
   "blocked_families": [],
   "skipped_out_of_time": 975,
-  "direct_boards_ok": 1513,
-  "direct_boards_errors": 380,
+  "direct_boards_ok": 1514,
+  "direct_boards_errors": 379,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -80,7 +80,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 729,
+   "postings": 728,
    "err": ""
   },
   {
@@ -318,7 +318,7 @@
    "company": "Apptronik",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 83,
+   "postings": 84,
    "err": ""
   },
   {
@@ -326,7 +326,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -741,8 +741,72 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 242,
+ "count": 244,
  "items": [
+  {
+   "company": "Honda",
+   "title": "Information Technology/Data Analytics Co-op Intern",
+   "location": "Alpharetta, GA; Marysville, OH; Alabama",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://careers.honda.com/us/en/job/13758",
+   "posted_utc": "2026-12-23T15:00Z",
+   "posted_hours_ago": 0.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-23T15:38Z",
+   "terms": [
+    "Fall 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-23T15:43Z",
+   "due_hour_utc": "2026-12-23T16:00Z",
+   "due_half_hour_utc": "2026-12-23T16:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-23T16:00Z"
+  },
+  {
+   "company": "United Educators",
+   "title": "Data Engineer Intern",
+   "location": "Bethesda, MD",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://www.ue.org/about-ue/careers/job-openings?gh_jid=5326313007",
+   "posted_utc": "2026-12-23T13:44Z",
+   "posted_hours_ago": 1.9,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-23T15:38Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": true,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-23T15:43Z",
+   "due_hour_utc": "2026-12-23T16:00Z",
+   "due_half_hour_utc": "2026-12-23T16:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-23T16:00Z"
+  },
   {
    "company": "REGENT",
    "title": "Hydrodynamics Engineering Intern",
@@ -8118,8 +8182,38 @@
    "send_slot_utc": "2026-12-20T18:00Z"
   }
  ],
- "backfill_count": 13,
+ "backfill_count": 14,
  "backfill": [
+  {
+   "company": "Qube Research & Technologies",
+   "title": "2026 - Internship, Quantitative Research",
+   "location": "Houston",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8461988002",
+   "posted_utc": "2026-03-18T15:07Z",
+   "posted_hours_ago": 6720.5,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-23T15:38Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-23T15:43Z",
+   "due_hour_utc": "2026-12-23T16:00Z",
+   "due_half_hour_utc": "2026-12-23T16:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-23T16:00Z"
+  },
   {
    "company": "Tesla",
    "title": "Robotics Electronic Design Engineer Intern",
