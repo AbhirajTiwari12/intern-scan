@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-23T19:30:12Z",
+ "generated_utc": "2026-12-23T19:40:31Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-23T19:25:09Z",
-  "elapsed_s": 303.3,
-  "new_count": 0,
-  "errors": 411,
+  "run_utc": "2026-12-23T19:35:26Z",
+  "elapsed_s": 305.5,
+  "new_count": 5,
+  "errors": 395,
   "blocked_families": [],
-  "skipped_out_of_time": 966,
-  "direct_boards_ok": 1491,
-  "direct_boards_errors": 411,
+  "skipped_out_of_time": 967,
+  "direct_boards_ok": 1506,
+  "direct_boards_errors": 395,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -59,7 +59,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 887,
+   "postings": 888,
    "err": ""
   },
   {
@@ -115,7 +115,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3626,
+   "postings": 3628,
    "err": ""
   },
   {
@@ -276,7 +276,7 @@
    "company": "Waymo",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 307,
+   "postings": 306,
    "err": ""
   },
   {
@@ -353,7 +353,7 @@
    "company": "Brex",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 280,
+   "postings": 283,
    "err": ""
   },
   {
@@ -584,7 +584,7 @@
    "company": "Saronic",
    "ats": "ashby",
    "ok": true,
-   "postings": 341,
+   "postings": 342,
    "err": ""
   },
   {
@@ -741,8 +741,166 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 254,
+ "count": 259,
  "items": [
+  {
+   "company": "Rocket Lab",
+   "title": "Spacecraft Operations Automation Intern",
+   "location": "Auckland, NZ",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8241098003",
+   "posted_utc": "2026-12-23T19:27Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-23T19:35Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "us_person",
+   "eligibility_note": "ding the International Traffic in Arms Regulations (ITAR), Rocket Lab Employees must be a U.S. citizen, lawful U.S. permanent resident (i.e., current Green Card holder), or lawfully admitted i",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-23T19:40Z",
+   "due_hour_utc": "2026-12-23T20:00Z",
+   "due_half_hour_utc": "2026-12-23T20:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-23T20:00Z"
+  },
+  {
+   "company": "Neurocrine Biosciences",
+   "title": "Omnichannel Analytics Intern",
+   "location": "San Diego, CA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego-One-Paseo/Omnichannel-Analytics-Intern_R7582",
+   "posted_utc": "2026-12-23T00:00Z",
+   "posted_hours_ago": 19.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-23T19:35Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-23T19:40Z",
+   "due_hour_utc": "2026-12-23T20:00Z",
+   "due_half_hour_utc": "2026-12-23T20:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-23T20:00Z"
+  },
+  {
+   "company": "Neurocrine Biosciences",
+   "title": "R&D IT Analyst & Applied AI Intern",
+   "location": "San Diego, CA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/R-D-IT-Analyst---Applied-AI-Intern_R7599",
+   "posted_utc": "2026-12-23T00:00Z",
+   "posted_hours_ago": 19.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-23T19:35Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-23T19:40Z",
+   "due_hour_utc": "2026-12-23T20:00Z",
+   "due_half_hour_utc": "2026-12-23T20:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-23T20:00Z"
+  },
+  {
+   "company": "Neurocrine Biosciences",
+   "title": "Clinical Solutions Data Engineering Intern",
+   "location": "San Diego, CA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/Clinical-Solutions-Data-Engineering-Intern_R7597",
+   "posted_utc": "2026-12-23T00:00Z",
+   "posted_hours_ago": 19.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-23T19:35Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-23T19:40Z",
+   "due_hour_utc": "2026-12-23T20:00Z",
+   "due_half_hour_utc": "2026-12-23T20:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-23T20:00Z"
+  },
+  {
+   "company": "CTP",
+   "title": "Analytics Intern",
+   "location": "United States",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://ctpboston.applytojob.com/apply/twxpAsC0k3/Analytics-Intern",
+   "posted_utc": "2026-12-23T19:11Z",
+   "posted_hours_ago": 0.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-23T19:35Z",
+   "terms": [
+    "Spring 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-23T19:40Z",
+   "due_hour_utc": "2026-12-23T20:00Z",
+   "due_half_hour_utc": "2026-12-23T20:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-23T20:00Z"
+  },
   {
    "company": "Philips",
    "title": "Intern/Co-op - Regulatory Affairs - San Diego, CA - Summer 2027",
