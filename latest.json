@@ -1,34 +1,8 @@
 {
- "run_utc": "2026-12-23T10:40:26Z",
- "elapsed_s": 303.0,
- "new_count": 1,
- "new": [
-  {
-   "company": "Tesla",
-   "title": "Robotics Electronic Design Engineer Intern",
-   "location": "Palo Alto, CA",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": true,
-   "url": "https://www.tesla.com/careers/search/job/291226",
-   "posted_utc": "2026-11-25T07:35Z",
-   "posted_hours_ago": 675.1,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-23T10:40Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-23T10:50:41Z",
+ "elapsed_s": 303.2,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -82,7 +56,7 @@
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16787,
+   "items": 16790,
    "errors": 18
   },
   "direct:apple": {
@@ -96,8 +70,8 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 15,
-   "items": 961,
+   "ok": 11,
+   "items": 776,
    "errors": 96
   },
   "direct:google": {
@@ -116,9 +90,9 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 138,
-   "items": 6770,
-   "errors": 4
+   "ok": 139,
+   "items": 7085,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 78,
@@ -187,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 398,
+ "errors": 397,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 962,
+ "skipped_out_of_time": 966,
  "family_seconds": {
-  "jibe": 3820,
-  "workday": 1701,
-  "lever": 156,
-  "oracle": 122,
+  "jibe": 3822,
+  "workday": 1774,
+  "lever": 183,
+  "oracle": 123,
   "greenhouse": 67,
-  "eightfold": 52,
-  "ashby": 46,
-  "successfactors": 40,
-  "smartrecruiters": 24,
+  "successfactors": 54,
+  "ashby": 52,
+  "eightfold": 34,
+  "smartrecruiters": 25,
   "bamboohr": 16,
   "avature": 15,
   "icims": 12,
   "rippling": 11,
   "workable": 10,
-  "tiktok": 5,
-  "google": 2,
+  "tiktok": 6,
+  "google": 3,
   "ibm": 2,
-  "recruitee": 2,
-  "deshaw": 1,
   "amazon": 1,
+  "deshaw": 1,
+  "recruitee": 1,
   "apple": 1,
-  "talentbrew": 0
+  "talentbrew": 1
  }
 }
