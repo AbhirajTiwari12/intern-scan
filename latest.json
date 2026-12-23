@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-23T09:59:16Z",
- "elapsed_s": 303.0,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-23T10:09:32Z",
+ "elapsed_s": 303.1,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Lockheed Martin",
+   "title": "FPGA Design or Verification Intern - Graduate Student",
+   "location": "Sunnyvale, CA, US; Highlands Ranch, CO, US",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478698431",
+   "posted_utc": "2026-12-23T09:59Z",
+   "posted_hours_ago": 0.2,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-23T10:09Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -16,12 +40,12 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 327,
+   "items": 329,
    "errors": 0
   },
   "applyguy": {
    "ok": 1,
-   "items": 315,
+   "items": 314,
    "errors": 0
   },
   "swejoblists": {
@@ -51,7 +75,7 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 39927,
+   "items": 39924,
    "errors": 19
   },
   "direct:ashby": {
@@ -71,8 +95,8 @@
   },
   "direct:workday": {
    "ok": 15,
-   "items": 1036,
-   "errors": 87
+   "items": 888,
+   "errors": 96
   },
   "direct:google": {
    "ok": 1,
@@ -91,7 +115,7 @@
   },
   "direct:lever": {
    "ok": 139,
-   "items": 7089,
+   "items": 7088,
    "errors": 3
   },
   "direct:workable": {
@@ -126,7 +150,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4313,
+   "items": 4315,
    "errors": 0
   },
   "direct:tiktok": {
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 388,
+ "errors": 397,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 971,
+ "skipped_out_of_time": 962,
  "family_seconds": {
-  "jibe": 3819,
-  "workday": 1706,
-  "lever": 204,
-  "oracle": 119,
-  "greenhouse": 65,
-  "ashby": 44,
+  "jibe": 3818,
+  "workday": 1683,
+  "lever": 243,
+  "oracle": 125,
+  "greenhouse": 63,
+  "ashby": 42,
   "successfactors": 39,
-  "smartrecruiters": 30,
-  "eightfold": 28,
-  "bamboohr": 17,
-  "avature": 15,
-  "rippling": 11,
+  "smartrecruiters": 26,
+  "eightfold": 21,
+  "avature": 17,
+  "bamboohr": 16,
+  "rippling": 12,
   "workable": 10,
-  "icims": 10,
-  "tiktok": 7,
+  "icims": 9,
+  "tiktok": 6,
   "google": 2,
   "ibm": 2,
-  "deshaw": 2,
-  "amazon": 1,
+  "deshaw": 1,
   "recruitee": 1,
+  "amazon": 1,
   "apple": 1,
-  "talentbrew": 1
+  "talentbrew": 0
  }
 }
