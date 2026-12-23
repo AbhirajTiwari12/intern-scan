@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-23T18:49:02Z",
+ "generated_utc": "2026-12-23T18:59:16Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-23T18:43:57Z",
+  "run_utc": "2026-12-23T18:54:11Z",
   "elapsed_s": 304.1,
   "new_count": 1,
-  "errors": 392,
+  "errors": 376,
   "blocked_families": [],
-  "skipped_out_of_time": 973,
-  "direct_boards_ok": 1503,
-  "direct_boards_errors": 392,
+  "skipped_out_of_time": 978,
+  "direct_boards_ok": 1514,
+  "direct_boards_errors": 376,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -122,7 +122,7 @@
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 725,
+   "postings": 726,
    "err": ""
   },
   {
@@ -472,7 +472,7 @@
    "company": "Lightmatter",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 80,
+   "postings": 79,
    "err": ""
   },
   {
@@ -486,7 +486,7 @@
    "company": "Mistral",
    "ats": "ashby",
    "ok": true,
-   "postings": 288,
+   "postings": 289,
    "err": ""
   },
   {
@@ -741,8 +741,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 252,
+ "count": 253,
  "items": [
+  {
+   "company": "Freeman",
+   "title": "Strategic Analytics Intern, TFC",
+   "location": "Dallas, TX",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/28f?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-23T18:54Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-23T18:59Z",
+   "due_hour_utc": "2026-12-23T19:00Z",
+   "due_half_hour_utc": "2026-12-23T19:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-23T19:00Z"
+  },
   {
    "company": "Micron",
    "title": "Intern - AI Hardware and Memory Systems",
