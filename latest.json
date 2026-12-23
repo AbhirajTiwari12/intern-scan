@@ -1,8 +1,55 @@
 {
- "run_utc": "2026-12-23T14:16:20Z",
- "elapsed_s": 302.8,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-23T14:26:48Z",
+ "elapsed_s": 303.3,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "CACI",
+   "title": "Configuration Control/Data Management Co-op - Spring & Summer 2027",
+   "location": "Danbury, CT, US",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://caci.wd1.myworkdayjobs.com/External/job/Danbury-CT-US/Configuration-Control-Data-Management-Co-op---Spring---Summer-2027_334005?utm_source=zapply",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-23T14:26Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false
+  },
+  {
+   "company": "Genentech",
+   "title": "2027 Summer Intern: Research Pathology; Histopathology",
+   "location": "South San Francisco",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern--Research-Pathology--Histopathology_202612-133040?utm_source=zapply",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-23T14:26Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -16,12 +63,12 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 328,
+   "items": 327,
    "errors": 0
   },
   "applyguy": {
    "ok": 1,
-   "items": 313,
+   "items": 314,
    "errors": 0
   },
   "swejoblists": {
@@ -51,12 +98,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 39893,
+   "items": 39897,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16781,
+   "items": 16778,
    "errors": 18
   },
   "direct:apple": {
@@ -70,9 +117,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 13,
-   "items": 798,
-   "errors": 98
+   "ok": 19,
+   "items": 1157,
+   "errors": 86
   },
   "direct:google": {
    "ok": 1,
@@ -90,19 +137,19 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 137,
-   "items": 6210,
-   "errors": 5
+   "ok": 138,
+   "items": 7070,
+   "errors": 4
   },
   "direct:workable": {
-   "ok": 78,
-   "items": 276,
-   "errors": 6
+   "ok": 0,
+   "items": 0,
+   "errors": 84
   },
   "direct:eightfold": {
-   "ok": 9,
-   "items": 409,
-   "errors": 1
+   "ok": 10,
+   "items": 466,
+   "errors": 0
   },
   "direct:rippling": {
    "ok": 61,
@@ -140,9 +187,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
-   "items": 1135,
-   "errors": 2
+   "ok": 48,
+   "items": 910,
+   "errors": 12
   },
   "direct:ibm": {
    "ok": 1,
@@ -151,7 +198,7 @@
   },
   "direct:bamboohr": {
    "ok": 47,
-   "items": 808,
+   "items": 807,
    "errors": 0
   },
   "direct:recruitee": {
@@ -161,30 +208,30 @@
   }
  },
  "blocked_families": [],
- "errors": 403,
+ "errors": 477,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 962,
+ "skipped_out_of_time": 968,
  "family_seconds": {
-  "jibe": 3818,
-  "workday": 1674,
-  "lever": 331,
-  "oracle": 137,
-  "greenhouse": 72,
-  "successfactors": 55,
-  "eightfold": 35,
-  "smartrecruiters": 28,
-  "ashby": 25,
-  "avature": 19,
-  "icims": 16,
-  "bamboohr": 16,
-  "rippling": 11,
-  "workable": 9,
-  "tiktok": 5,
-  "google": 2,
-  "talentbrew": 2,
+  "workable": 5051,
+  "jibe": 3816,
+  "workday": 1735,
+  "successfactors": 264,
+  "lever": 205,
+  "oracle": 128,
+  "ashby": 51,
+  "greenhouse": 42,
+  "smartrecruiters": 32,
+  "bamboohr": 19,
+  "avature": 17,
+  "eightfold": 17,
+  "rippling": 8,
+  "tiktok": 4,
+  "google": 3,
   "ibm": 2,
-  "deshaw": 1,
+  "icims": 2,
+  "deshaw": 2,
+  "talentbrew": 1,
   "recruitee": 1,
   "amazon": 1,
   "apple": 0
