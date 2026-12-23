@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-23T20:32:17Z",
+ "generated_utc": "2026-12-23T20:42:33Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-23T20:27:13Z",
-  "elapsed_s": 303.2,
+  "run_utc": "2026-12-23T20:37:28Z",
+  "elapsed_s": 304.6,
   "new_count": 1,
-  "errors": 381,
+  "errors": 376,
   "blocked_families": [],
-  "skipped_out_of_time": 973,
-  "direct_boards_ok": 1514,
-  "direct_boards_errors": 381,
+  "skipped_out_of_time": 975,
+  "direct_boards_ok": 1517,
+  "direct_boards_errors": 376,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -58,7 +58,7 @@
    "company": "OpenAI",
    "ats": "ashby",
    "ok": true,
-   "postings": 888,
+   "postings": 887,
    "err": ""
   },
   {
@@ -142,7 +142,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2649,
+   "postings": 2650,
    "err": ""
   },
   {
@@ -268,7 +268,7 @@
    "company": "Tenstorrent",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 140,
+   "postings": 139,
    "err": ""
   },
   {
@@ -325,7 +325,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -740,8 +740,40 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 263,
+ "count": 264,
  "items": [
+  {
+   "company": "Moss & Associates",
+   "title": "Data Analytics Intern",
+   "location": "Fort Lauderdale, FL",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://mosscm.wd1.myworkdayjobs.com/moss_careers/job/FORT-LAUDERDALE-FL/Data-Analytics-Spring-Internship_R-3305",
+   "posted_utc": "2026-12-23T00:00Z",
+   "posted_hours_ago": 20.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-23T20:37Z",
+   "terms": [
+    "Spring 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-23T20:42Z",
+   "due_hour_utc": "2026-12-23T21:00Z",
+   "due_half_hour_utc": "2026-12-23T21:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-23T21:00Z"
+  },
   {
    "company": "CACI",
    "title": "Optical Coating Engineering Intern - Summer 2027",
