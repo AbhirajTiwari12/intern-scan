@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-23T20:01:12Z",
+ "generated_utc": "2026-12-23T20:11:28Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-23T19:56:07Z",
-  "elapsed_s": 304.5,
-  "new_count": 0,
-  "errors": 396,
+  "run_utc": "2026-12-23T20:06:22Z",
+  "elapsed_s": 305.3,
+  "new_count": 2,
+  "errors": 394,
   "blocked_families": [],
-  "skipped_out_of_time": 956,
-  "direct_boards_ok": 1516,
-  "direct_boards_errors": 396,
+  "skipped_out_of_time": 972,
+  "direct_boards_ok": 1502,
+  "direct_boards_errors": 394,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -374,7 +374,7 @@
    "company": "Commonwealth Fusion",
    "ats": "lever",
    "ok": true,
-   "postings": 139,
+   "postings": 140,
    "err": ""
   },
   {
@@ -584,7 +584,7 @@
    "company": "Saronic",
    "ats": "ashby",
    "ok": true,
-   "postings": 343,
+   "postings": 344,
    "err": ""
   },
   {
@@ -741,8 +741,72 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 259,
+ "count": 261,
  "items": [
+  {
+   "company": "Engelhart",
+   "title": "Power & Gas Research Intern",
+   "location": "Houston, TX",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/engelhart/jobs/8511545",
+   "posted_utc": "2026-12-23T15:33Z",
+   "posted_hours_ago": 4.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-23T20:06Z",
+   "terms": [
+    "Winter 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-23T20:11Z",
+   "due_hour_utc": "2026-12-23T21:00Z",
+   "due_half_hour_utc": "2026-12-23T20:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-23T21:00Z"
+  },
+  {
+   "company": "Port Authority NY NJ",
+   "title": "Roadside Tolling and Data Analytics Intern",
+   "location": "NYC",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.jobvite.com/panynj/job/oaMeBfwv?nl=1&nl=1&fr=false",
+   "posted_utc": "2026-12-23T19:39Z",
+   "posted_hours_ago": 0.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-23T20:06Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-23T20:11Z",
+   "due_hour_utc": "2026-12-23T21:00Z",
+   "due_half_hour_utc": "2026-12-23T20:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-23T21:00Z"
+  },
   {
    "company": "Rocket Lab",
    "title": "Spacecraft Operations Automation Intern",
