@@ -1,8 +1,55 @@
 {
- "run_utc": "2026-12-23T23:22:21Z",
- "elapsed_s": 303.1,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-23T23:32:46Z",
+ "elapsed_s": 303.4,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "Abridge",
+   "title": "Research Scientist Intern",
+   "location": "NYC Office",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://jobs.ashbyhq.com/Abridge/6c83323b-1d45-4da2-aa14-962dfaab5ce6",
+   "posted_utc": "2026-12-08T04:12Z",
+   "posted_hours_ago": 379.3,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-23T23:32Z",
+   "terms": [],
+   "source": [
+    "direct:ashby"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Westinghouse Electric Company",
+   "title": "Summer Intern - Nuclear Core Design Engineering",
+   "location": "",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Nuclear-Core-Design-Engineering-PA-16066/1453379800/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-23T23:32Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,12 +98,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 39840,
+   "items": 39846,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16806,
+   "items": 16808,
    "errors": 18
   },
   "direct:apple": {
@@ -70,9 +117,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 20,
-   "items": 1025,
-   "errors": 88
+   "ok": 12,
+   "items": 642,
+   "errors": 95
   },
   "direct:google": {
    "ok": 1,
@@ -91,7 +138,7 @@
   },
   "direct:lever": {
    "ok": 138,
-   "items": 7100,
+   "items": 7074,
    "errors": 4
   },
   "direct:workable": {
@@ -106,7 +153,7 @@
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 1948,
+   "items": 1949,
    "errors": 4
   },
   "direct:amazon": {
@@ -140,9 +187,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1136,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +208,32 @@
   }
  },
  "blocked_families": [],
- "errors": 390,
+ "errors": 398,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 965,
+ "skipped_out_of_time": 966,
  "family_seconds": {
-  "jibe": 3539,
-  "workday": 1806,
-  "lever": 168,
-  "oracle": 127,
-  "greenhouse": 69,
-  "successfactors": 57,
-  "ashby": 54,
-  "eightfold": 35,
-  "smartrecruiters": 24,
-  "bamboohr": 17,
-  "avature": 15,
-  "icims": 14,
+  "jibe": 3508,
+  "workday": 1681,
+  "lever": 190,
+  "oracle": 117,
+  "eightfold": 48,
+  "successfactors": 40,
+  "greenhouse": 34,
+  "ashby": 32,
+  "smartrecruiters": 22,
   "rippling": 12,
-  "workable": 11,
-  "tiktok": 7,
-  "google": 3,
-  "ibm": 3,
-  "talentbrew": 2,
-  "deshaw": 2,
-  "amazon": 1,
+  "avature": 12,
+  "bamboohr": 11,
+  "workable": 6,
+  "tiktok": 3,
+  "google": 2,
+  "ibm": 2,
+  "icims": 2,
   "recruitee": 1,
+  "deshaw": 1,
+  "talentbrew": 1,
+  "amazon": 1,
   "apple": 1
  }
 }
