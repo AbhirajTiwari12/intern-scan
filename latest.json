@@ -1,32 +1,8 @@
 {
- "run_utc": "2026-12-23T22:10:33Z",
- "elapsed_s": 305.6,
- "new_count": 1,
- "new": [
-  {
-   "company": "SharkNinja",
-   "title": "Summer 2027 Electrical Engineering Intern (May to August)",
-   "location": "Needham, MA, United States",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4723161006",
-   "posted_utc": "2026-12-23T22:04Z",
-   "posted_hours_ago": 0.1,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-23T22:10Z",
-   "terms": [],
-   "source": [
-    "direct:greenhouse"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-23T22:20:49Z",
+ "elapsed_s": 305.4,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -40,7 +16,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 328,
+   "items": 327,
    "errors": 0
   },
   "applyguy": {
@@ -94,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 16,
-   "items": 740,
-   "errors": 81
+   "ok": 17,
+   "items": 910,
+   "errors": 96
   },
   "direct:google": {
    "ok": 1,
@@ -114,9 +90,9 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 138,
-   "items": 7029,
-   "errors": 4
+   "ok": 139,
+   "items": 7113,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 78,
@@ -130,7 +106,7 @@
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 1947,
+   "items": 1948,
    "errors": 4
   },
   "direct:amazon": {
@@ -164,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1136,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -185,25 +161,25 @@
   }
  },
  "blocked_families": [],
- "errors": 384,
+ "errors": 397,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 976,
+ "skipped_out_of_time": 960,
  "family_seconds": {
-  "jibe": 3576,
+  "jibe": 3577,
   "workday": 1727,
-  "lever": 342,
-  "oracle": 126,
-  "ashby": 52,
-  "successfactors": 48,
-  "greenhouse": 44,
-  "eightfold": 40,
+  "lever": 154,
+  "oracle": 127,
+  "greenhouse": 58,
+  "ashby": 48,
+  "successfactors": 39,
+  "eightfold": 29,
   "smartrecruiters": 25,
-  "icims": 15,
-  "bamboohr": 13,
-  "avature": 13,
-  "rippling": 12,
-  "workable": 7,
+  "icims": 20,
+  "bamboohr": 14,
+  "avature": 14,
+  "rippling": 11,
+  "workable": 9,
   "tiktok": 4,
   "google": 3,
   "ibm": 3,
@@ -211,6 +187,6 @@
   "deshaw": 2,
   "amazon": 1,
   "recruitee": 1,
-  "apple": 1
+  "apple": 0
  }
 }
