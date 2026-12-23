@@ -1,55 +1,8 @@
 {
- "run_utc": "2026-12-23T16:50:52Z",
- "elapsed_s": 305.2,
- "new_count": 2,
- "new": [
-  {
-   "company": "Commonwealth Fusion",
-   "title": "Intern - Fusion Technology Commercialization - Summer 2027",
-   "location": "Milpitas, CA",
-   "tier": "B+",
-   "group": "top",
-   "crucial": true,
-   "group_label": "Top tier (B+ or above)",
-   "pursuing": false,
-   "url": "https://jobs.lever.co/cfsenergy/51746042-0fec-4a04-844e-0eb575a42e9a",
-   "posted_utc": "2026-12-23T16:47Z",
-   "posted_hours_ago": 0.0,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-23T16:50Z",
-   "terms": [],
-   "source": [
-    "direct:lever"
-   ],
-   "eligibility": "us_person",
-   "eligibility_note": "cerning the export of controlled or protected technologies or information (collectively, \u201cExport Control Laws\"). Any offer of employment will be contingent on the need for compliance with such E",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "NetApp",
-   "title": "AI Intern",
-   "location": "",
-   "tier": "C+",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://jobs.netapp.com/job/San-Jose-AI-Intern-CA-95128/1461016800/",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-23T16:50Z",
-   "terms": [],
-   "source": [
-    "direct:successfactors"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-23T17:01:10Z",
+ "elapsed_s": 302.9,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -63,12 +16,12 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 328,
+   "items": 327,
    "errors": 0
   },
   "applyguy": {
    "ok": 1,
-   "items": 311,
+   "items": 310,
    "errors": 0
   },
   "swejoblists": {
@@ -98,12 +51,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 39867,
+   "items": 39864,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16766,
+   "items": 16772,
    "errors": 18
   },
   "direct:apple": {
@@ -117,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 16,
-   "items": 951,
-   "errors": 87
+   "ok": 18,
+   "items": 964,
+   "errors": 93
   },
   "direct:google": {
    "ok": 1,
@@ -137,9 +90,9 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 138,
-   "items": 6595,
-   "errors": 4
+   "ok": 130,
+   "items": 6690,
+   "errors": 12
   },
   "direct:workable": {
    "ok": 78,
@@ -153,7 +106,7 @@
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 1955,
+   "items": 1957,
    "errors": 4
   },
   "direct:amazon": {
@@ -163,7 +116,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4258,
+   "items": 4257,
    "errors": 0
   },
   "direct:avature": {
@@ -172,9 +125,9 @@
    "errors": 0
   },
   "direct:oracle": {
-   "ok": 103,
-   "items": 4313,
-   "errors": 0
+   "ok": 102,
+   "items": 4262,
+   "errors": 1
   },
   "direct:tiktok": {
    "ok": 1,
@@ -208,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 389,
+ "errors": 404,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 970,
+ "skipped_out_of_time": 962,
  "family_seconds": {
-  "jibe": 3737,
-  "workday": 1672,
-  "lever": 293,
-  "oracle": 127,
-  "greenhouse": 52,
-  "ashby": 50,
-  "eightfold": 37,
-  "successfactors": 34,
-  "smartrecruiters": 24,
-  "bamboohr": 14,
-  "avature": 14,
+  "jibe": 3740,
+  "workday": 1707,
+  "lever": 568,
+  "oracle": 162,
+  "greenhouse": 74,
+  "successfactors": 61,
+  "ashby": 57,
+  "eightfold": 31,
+  "smartrecruiters": 31,
+  "bamboohr": 22,
+  "avature": 18,
+  "icims": 14,
+  "workable": 13,
   "rippling": 13,
-  "icims": 12,
-  "workable": 8,
-  "tiktok": 8,
+  "tiktok": 5,
   "google": 3,
-  "ibm": 3,
   "deshaw": 2,
+  "ibm": 2,
+  "amazon": 2,
   "talentbrew": 1,
   "recruitee": 1,
-  "amazon": 1,
   "apple": 1
  }
 }
