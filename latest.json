@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-23T22:00:16Z",
- "elapsed_s": 303.3,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-23T22:10:33Z",
+ "elapsed_s": 305.6,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "SharkNinja",
+   "title": "Summer 2027 Electrical Engineering Intern (May to August)",
+   "location": "Needham, MA, United States",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4723161006",
+   "posted_utc": "2026-12-23T22:04Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-23T22:10Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -21,7 +45,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 308,
+   "items": 307,
    "errors": 0
   },
   "swejoblists": {
@@ -51,12 +75,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 39841,
+   "items": 39842,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16801,
+   "items": 16799,
    "errors": 18
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 15,
-   "items": 873,
-   "errors": 91
+   "ok": 16,
+   "items": 740,
+   "errors": 81
   },
   "direct:google": {
    "ok": 1,
@@ -91,7 +115,7 @@
   },
   "direct:lever": {
    "ok": 138,
-   "items": 7041,
+   "items": 7029,
    "errors": 4
   },
   "direct:workable": {
@@ -116,7 +140,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4261,
+   "items": 4260,
    "errors": 0
   },
   "direct:avature": {
@@ -141,7 +165,7 @@
   },
   "direct:successfactors": {
    "ok": 58,
-   "items": 1101,
+   "items": 1136,
    "errors": 2
   },
   "direct:ibm": {
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 394,
+ "errors": 384,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 967,
+ "skipped_out_of_time": 976,
  "family_seconds": {
-  "jibe": 3575,
-  "workday": 1680,
-  "lever": 412,
-  "oracle": 151,
-  "successfactors": 67,
-  "greenhouse": 46,
-  "eightfold": 42,
-  "ashby": 38,
-  "smartrecruiters": 35,
-  "bamboohr": 23,
-  "avature": 17,
-  "workable": 13,
-  "tiktok": 9,
-  "rippling": 8,
-  "ibm": 4,
+  "jibe": 3576,
+  "workday": 1727,
+  "lever": 342,
+  "oracle": 126,
+  "ashby": 52,
+  "successfactors": 48,
+  "greenhouse": 44,
+  "eightfold": 40,
+  "smartrecruiters": 25,
+  "icims": 15,
+  "bamboohr": 13,
+  "avature": 13,
+  "rippling": 12,
+  "workable": 7,
+  "tiktok": 4,
   "google": 3,
-  "icims": 2,
-  "deshaw": 1,
-  "recruitee": 1,
-  "talentbrew": 1,
+  "ibm": 3,
+  "talentbrew": 2,
+  "deshaw": 2,
   "amazon": 1,
-  "apple": 0
+  "recruitee": 1,
+  "apple": 1
  }
 }
