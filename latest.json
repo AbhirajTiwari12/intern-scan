@@ -1,22 +1,72 @@
 {
- "run_utc": "2026-12-23T23:32:46Z",
- "elapsed_s": 303.4,
- "new_count": 2,
+ "run_utc": "2026-12-23T23:43:00Z",
+ "elapsed_s": 304.1,
+ "new_count": 3,
  "new": [
   {
-   "company": "Abridge",
-   "title": "Research Scientist Intern",
-   "location": "NYC Office",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
+   "company": "KIPP DC",
+   "title": "Data Analyst Intern",
+   "location": "Washington, DC",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
    "pursuing": false,
-   "url": "https://jobs.ashbyhq.com/Abridge/6c83323b-1d45-4da2-aa14-962dfaab5ce6",
-   "posted_utc": "2026-12-08T04:12Z",
-   "posted_hours_ago": 379.3,
+   "url": "https://kippdc.applytojob.com/apply/csK8mLL5er/Data-Analysis-Intern-Summer-2027",
+   "posted_utc": "2026-12-23T23:05Z",
+   "posted_hours_ago": 0.6,
    "posted_precision": "exact",
-   "first_seen_utc": "2026-12-23T23:32Z",
+   "first_seen_utc": "2026-12-23T23:43Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": true
+  },
+  {
+   "company": "Evolve Technology",
+   "title": "Machine Learning Engineer Intern - Edge AI & Model Optimization",
+   "location": "Waltham, MA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://apply.workable.com/evolv-technology/j/46D1F60503/apply",
+   "posted_utc": "2026-12-23T23:17Z",
+   "posted_hours_ago": 0.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-23T23:43Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Relling",
+   "title": "Electrical Engineering Intern, Control Panels",
+   "location": "San Francisco",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.ashbyhq.com/Relling/26fd080c-3b53-431b-8c53-63b79873a596",
+   "posted_utc": "2026-12-23T23:40Z",
+   "posted_hours_ago": 0.0,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-23T23:43Z",
    "terms": [],
    "source": [
     "direct:ashby"
@@ -25,35 +75,12 @@
    "eligibility_note": "",
    "citizen_heavy_company": false,
    "dc_area": false
-  },
-  {
-   "company": "Westinghouse Electric Company",
-   "title": "Summer Intern - Nuclear Core Design Engineering",
-   "location": "",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Nuclear-Core-Design-Engineering-PA-16066/1453379800/",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-23T23:32Z",
-   "terms": [],
-   "source": [
-    "direct:successfactors"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
   }
  ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18450,
+   "items": 18451,
    "errors": 0
   },
   "zapply": {
@@ -68,7 +95,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 309,
+   "items": 310,
    "errors": 0
   },
   "swejoblists": {
@@ -98,12 +125,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 39846,
+   "items": 39845,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16808,
+   "items": 16814,
    "errors": 18
   },
   "direct:apple": {
@@ -118,8 +145,8 @@
   },
   "direct:workday": {
    "ok": 12,
-   "items": 642,
-   "errors": 95
+   "items": 801,
+   "errors": 103
   },
   "direct:google": {
    "ok": 1,
@@ -137,9 +164,9 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 138,
-   "items": 7074,
-   "errors": 4
+   "ok": 139,
+   "items": 7114,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 78,
@@ -153,7 +180,7 @@
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 1949,
+   "items": 1954,
    "errors": 4
   },
   "direct:amazon": {
@@ -187,9 +214,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1136,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -208,32 +235,32 @@
   }
  },
  "blocked_families": [],
- "errors": 398,
+ "errors": 404,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 966,
+ "skipped_out_of_time": 958,
  "family_seconds": {
-  "jibe": 3508,
-  "workday": 1681,
-  "lever": 190,
-  "oracle": 117,
-  "eightfold": 48,
-  "successfactors": 40,
-  "greenhouse": 34,
-  "ashby": 32,
+  "jibe": 3536,
+  "workday": 1675,
+  "lever": 133,
+  "oracle": 121,
+  "greenhouse": 45,
+  "ashby": 44,
+  "successfactors": 29,
   "smartrecruiters": 22,
-  "rippling": 12,
-  "avature": 12,
-  "bamboohr": 11,
-  "workable": 6,
-  "tiktok": 3,
-  "google": 2,
-  "ibm": 2,
-  "icims": 2,
-  "recruitee": 1,
+  "eightfold": 21,
+  "bamboohr": 14,
+  "avature": 13,
+  "rippling": 13,
+  "icims": 11,
+  "workable": 8,
+  "tiktok": 4,
+  "ibm": 3,
+  "google": 3,
   "deshaw": 1,
-  "talentbrew": 1,
+  "recruitee": 1,
   "amazon": 1,
+  "talentbrew": 1,
   "apple": 1
  }
 }
