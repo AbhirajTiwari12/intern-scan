@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-23T16:14:54Z",
+ "generated_utc": "2026-12-23T16:25:09Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-23T16:09:50Z",
-  "elapsed_s": 304.1,
+  "run_utc": "2026-12-23T16:20:05Z",
+  "elapsed_s": 304.4,
   "new_count": 1,
-  "errors": 383,
+  "errors": 386,
   "blocked_families": [],
-  "skipped_out_of_time": 975,
-  "direct_boards_ok": 1510,
-  "direct_boards_errors": 383,
+  "skipped_out_of_time": 971,
+  "direct_boards_ok": 1511,
+  "direct_boards_errors": 386,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -23,7 +23,6 @@
    "Groq",
    "NVIDIA",
    "SIG",
-   "Zoox",
    "xAI"
   ]
  },
@@ -123,7 +122,7 @@
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 727,
+   "postings": 726,
    "err": ""
   },
   {
@@ -368,7 +367,7 @@
    "company": "Cohere",
    "ats": "ashby",
    "ok": true,
-   "postings": 138,
+   "postings": 139,
    "err": ""
   },
   {
@@ -675,9 +674,9 @@
   {
    "company": "Zoox",
    "ats": "lever",
-   "ok": false,
+   "ok": true,
    "postings": 282,
-   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"zoox\"}: TimeoutError The read operation timed out"
+   "err": ""
   },
   {
    "company": "ASML",
@@ -742,8 +741,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 245,
+ "count": 246,
  "items": [
+  {
+   "company": "Koniag Cyber",
+   "title": "Cybersecurity Intern",
+   "location": "Minneapolis, MN",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/28b?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-23T16:20Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-23T16:25Z",
+   "due_hour_utc": "2026-12-23T17:00Z",
+   "due_half_hour_utc": "2026-12-23T16:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-23T17:00Z"
+  },
   {
    "company": "AstraZeneca",
    "title": "Summer 2027 Device / Packaging Lab Intern",
