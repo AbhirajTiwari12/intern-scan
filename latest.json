@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-23T11:31:45Z",
- "elapsed_s": 304.6,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-23T11:41:57Z",
+ "elapsed_s": 303.1,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "IBM",
+   "title": "Data Scientist-Advanced Analytics Intern",
+   "location": "PETALING JAYA, MY",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=150810",
+   "posted_utc": "2026-12-23T12:00Z",
+   "posted_hours_ago": -0.3,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-23T11:41Z",
+   "terms": [],
+   "source": [
+    "direct:ibm"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -31,7 +55,7 @@
   },
   "bigtech-apis": {
    "ok": 1,
-   "items": 800,
+   "items": 802,
    "errors": 0
   },
   "vanshb03": {
@@ -56,7 +80,7 @@
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16789,
+   "items": 16788,
    "errors": 18
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 20,
-   "items": 1094,
-   "errors": 98
+   "ok": 13,
+   "items": 851,
+   "errors": 92
   },
   "direct:google": {
    "ok": 1,
@@ -106,7 +130,7 @@
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 1951,
+   "items": 1950,
    "errors": 4
   },
   "direct:amazon": {
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 400,
+ "errors": 394,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 955,
+ "skipped_out_of_time": 968,
  "family_seconds": {
-  "jibe": 3821,
-  "workday": 1778,
-  "lever": 243,
-  "oracle": 142,
-  "greenhouse": 76,
-  "successfactors": 73,
-  "ashby": 67,
-  "smartrecruiters": 35,
-  "eightfold": 26,
-  "bamboohr": 20,
-  "avature": 15,
-  "rippling": 12,
-  "workable": 12,
+  "jibe": 3815,
+  "workday": 1701,
+  "lever": 162,
+  "oracle": 129,
+  "successfactors": 47,
+  "greenhouse": 34,
+  "ashby": 32,
+  "smartrecruiters": 23,
+  "eightfold": 22,
+  "bamboohr": 13,
+  "avature": 13,
   "icims": 12,
-  "tiktok": 5,
+  "rippling": 11,
+  "workable": 7,
+  "tiktok": 4,
   "google": 3,
-  "deshaw": 2,
-  "amazon": 2,
   "ibm": 2,
-  "recruitee": 1,
   "talentbrew": 1,
-  "apple": 1
+  "deshaw": 1,
+  "recruitee": 1,
+  "amazon": 1,
+  "apple": 0
  }
 }
