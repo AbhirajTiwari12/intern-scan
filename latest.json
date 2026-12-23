@@ -1,82 +1,8 @@
 {
- "run_utc": "2026-12-23T15:38:54Z",
+ "run_utc": "2026-12-23T15:49:19Z",
  "elapsed_s": 303.4,
- "new_count": 3,
- "new": [
-  {
-   "company": "Honda",
-   "title": "Information Technology/Data Analytics Co-op Intern",
-   "location": "Alpharetta, GA; Marysville, OH; Alabama",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://careers.honda.com/us/en/job/13758",
-   "posted_utc": "2026-12-23T15:00Z",
-   "posted_hours_ago": 0.6,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-23T15:38Z",
-   "terms": [
-    "Fall 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "Qube Research & Technologies",
-   "title": "2026 - Internship, Quantitative Research",
-   "location": "Houston",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8461988002",
-   "posted_utc": "2026-03-18T15:07Z",
-   "posted_hours_ago": 6720.5,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-23T15:38Z",
-   "terms": [],
-   "source": [
-    "direct:greenhouse"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "United Educators",
-   "title": "Data Engineer Intern",
-   "location": "Bethesda, MD",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://www.ue.org/about-ue/careers/job-openings?gh_jid=5326313007",
-   "posted_utc": "2026-12-23T13:44Z",
-   "posted_hours_ago": 1.9,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-23T15:38Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": true
-  }
- ],
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -125,12 +51,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 39890,
+   "items": 39887,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16780,
+   "items": 16775,
    "errors": 18
   },
   "direct:apple": {
@@ -144,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 28,
-   "items": 1362,
-   "errors": 70
+   "ok": 27,
+   "items": 1231,
+   "errors": 78
   },
   "direct:google": {
    "ok": 1,
@@ -164,9 +90,9 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 132,
-   "items": 6584,
-   "errors": 10
+   "ok": 135,
+   "items": 6803,
+   "errors": 7
   },
   "direct:workable": {
    "ok": 78,
@@ -190,7 +116,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4258,
+   "items": 4257,
    "errors": 0
   },
   "direct:avature": {
@@ -235,31 +161,31 @@
   }
  },
  "blocked_families": [],
- "errors": 379,
+ "errors": 384,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 975,
+ "skipped_out_of_time": 968,
  "family_seconds": {
-  "jibe": 3809,
-  "workday": 1687,
-  "lever": 344,
-  "oracle": 124,
-  "successfactors": 59,
-  "ashby": 36,
-  "eightfold": 29,
+  "jibe": 3811,
+  "workday": 1784,
+  "lever": 319,
+  "oracle": 121,
+  "successfactors": 45,
+  "ashby": 31,
   "greenhouse": 28,
+  "eightfold": 23,
   "smartrecruiters": 23,
-  "avature": 15,
-  "rippling": 13,
+  "avature": 13,
+  "rippling": 12,
   "bamboohr": 12,
   "workable": 7,
+  "icims": 5,
   "tiktok": 3,
-  "ibm": 3,
-  "google": 3,
-  "talentbrew": 1,
-  "icims": 1,
+  "ibm": 2,
+  "google": 2,
   "deshaw": 1,
   "recruitee": 1,
+  "talentbrew": 1,
   "amazon": 1,
   "apple": 1
  }
