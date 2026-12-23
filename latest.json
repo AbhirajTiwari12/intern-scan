@@ -1,8 +1,55 @@
 {
- "run_utc": "2026-12-23T09:08:04Z",
- "elapsed_s": 305.5,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-23T09:18:18Z",
+ "elapsed_s": 304.4,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "Corning",
+   "title": "Organic Materials Intern - Summer 2027",
+   "location": "",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://corningjobs.corning.com/job/Corning-Organic-Materials-Intern-Summer-2027-NY-14831/1453646800/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-23T09:18Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "CHS",
+   "title": "Mechanical Engineer Intern",
+   "location": "",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://careers.chsinc.com/job/McPherson-Mechanical-Engineer-Intern-KS-67460-9402/1429855600/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-23T09:18Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -21,7 +68,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 314,
+   "items": 315,
    "errors": 0
   },
   "swejoblists": {
@@ -51,12 +98,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 39932,
+   "items": 39931,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16786,
+   "items": 16785,
    "errors": 18
   },
   "direct:apple": {
@@ -70,9 +117,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 19,
-   "items": 1171,
-   "errors": 89
+   "ok": 13,
+   "items": 965,
+   "errors": 92
   },
   "direct:google": {
    "ok": 1,
@@ -91,7 +138,7 @@
   },
   "direct:lever": {
    "ok": 138,
-   "items": 7070,
+   "items": 7027,
    "errors": 4
   },
   "direct:workable": {
@@ -140,9 +187,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1134,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +208,32 @@
   }
  },
  "blocked_families": [],
- "errors": 391,
+ "errors": 395,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 965,
+ "skipped_out_of_time": 968,
  "family_seconds": {
-  "jibe": 3819,
-  "workday": 1812,
-  "lever": 187,
-  "oracle": 132,
-  "greenhouse": 75,
-  "ashby": 62,
-  "eightfold": 57,
-  "successfactors": 45,
-  "smartrecruiters": 30,
-  "bamboohr": 20,
-  "avature": 16,
-  "icims": 14,
-  "rippling": 13,
-  "workable": 12,
-  "tiktok": 7,
+  "jibe": 3815,
+  "workday": 1688,
+  "lever": 323,
+  "oracle": 128,
+  "eightfold": 63,
+  "successfactors": 48,
+  "greenhouse": 44,
+  "ashby": 38,
+  "smartrecruiters": 23,
+  "bamboohr": 15,
+  "icims": 13,
+  "avature": 13,
+  "rippling": 11,
+  "workable": 7,
+  "tiktok": 6,
   "google": 3,
   "ibm": 2,
-  "talentbrew": 2,
-  "deshaw": 2,
-  "amazon": 1,
+  "deshaw": 1,
   "recruitee": 1,
-  "apple": 1
+  "amazon": 1,
+  "talentbrew": 1,
+  "apple": 0
  }
 }
