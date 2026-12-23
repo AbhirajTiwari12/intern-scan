@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-23T18:13:16Z",
- "elapsed_s": 302.8,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-23T18:23:30Z",
+ "elapsed_s": 303.1,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "NHA",
+   "title": "Data Analytics Intern",
+   "location": "Grand Rapids, MI",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/28c?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-23T18:23Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -36,7 +60,7 @@
   },
   "vanshb03": {
    "ok": 1,
-   "items": 2528,
+   "items": 2529,
    "errors": 0
   },
   "speedyapply": {
@@ -51,7 +75,7 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 39847,
+   "items": 39846,
    "errors": 19
   },
   "direct:ashby": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 18,
-   "items": 993,
-   "errors": 96
+   "ok": 13,
+   "items": 824,
+   "errors": 100
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +114,9 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7093,
-   "errors": 3
+   "ok": 137,
+   "items": 6917,
+   "errors": 5
   },
   "direct:workable": {
    "ok": 78,
@@ -106,7 +130,7 @@
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 1957,
+   "items": 1956,
    "errors": 4
   },
   "direct:amazon": {
@@ -116,7 +140,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4258,
+   "items": 4259,
    "errors": 0
   },
   "direct:avature": {
@@ -151,7 +175,7 @@
   },
   "direct:bamboohr": {
    "ok": 47,
-   "items": 808,
+   "items": 807,
    "errors": 0
   },
   "direct:recruitee": {
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 398,
+ "errors": 404,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 959,
+ "skipped_out_of_time": 960,
  "family_seconds": {
-  "jibe": 3680,
-  "workday": 1683,
-  "lever": 197,
-  "oracle": 142,
-  "successfactors": 75,
-  "greenhouse": 53,
-  "ashby": 49,
-  "smartrecruiters": 29,
-  "eightfold": 25,
-  "bamboohr": 23,
-  "avature": 17,
-  "workable": 14,
-  "icims": 10,
-  "rippling": 8,
-  "tiktok": 5,
-  "google": 3,
-  "talentbrew": 2,
-  "ibm": 2,
-  "recruitee": 1,
-  "deshaw": 1,
+  "jibe": 3622,
+  "workday": 1700,
+  "lever": 342,
+  "oracle": 128,
+  "greenhouse": 66,
+  "successfactors": 63,
+  "ashby": 53,
+  "eightfold": 29,
+  "smartrecruiters": 26,
+  "bamboohr": 19,
+  "avature": 16,
+  "rippling": 12,
+  "workable": 11,
+  "icims": 11,
+  "ibm": 8,
+  "tiktok": 6,
+  "google": 2,
   "amazon": 1,
-  "apple": 0
+  "deshaw": 1,
+  "talentbrew": 1,
+  "recruitee": 1,
+  "apple": 1
  }
 }
