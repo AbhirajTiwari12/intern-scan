@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-23T13:14:47Z",
- "elapsed_s": 305.4,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-23T13:25:02Z",
+ "elapsed_s": 304.0,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "QuEra",
+   "title": "Applied AI Engineer-Intern",
+   "location": "Boston, MA, USA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/queracomputinginc/jobs/5519208008",
+   "posted_utc": "2026-12-23T13:17Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-23T13:25Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,7 +75,7 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 39917,
+   "items": 39914,
    "errors": 19
   },
   "direct:ashby": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 20,
-   "items": 1236,
-   "errors": 95
+   "ok": 21,
+   "items": 1191,
+   "errors": 94
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +114,9 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 136,
-   "items": 6430,
-   "errors": 6
+   "ok": 138,
+   "items": 7077,
+   "errors": 4
   },
   "direct:workable": {
    "ok": 78,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 400,
+ "errors": 397,
  "baseline_sources": [],
  "baseline_boards": 0,
  "skipped_out_of_time": 958,
  "family_seconds": {
-  "jibe": 3819,
-  "workday": 1729,
-  "lever": 422,
-  "oracle": 139,
-  "greenhouse": 72,
-  "ashby": 63,
+  "jibe": 3820,
+  "workday": 1778,
+  "lever": 186,
+  "oracle": 178,
+  "greenhouse": 106,
+  "ashby": 74,
   "successfactors": 62,
-  "eightfold": 38,
-  "smartrecruiters": 33,
+  "eightfold": 32,
+  "smartrecruiters": 32,
   "bamboohr": 21,
-  "avature": 17,
-  "rippling": 12,
-  "workable": 12,
-  "icims": 8,
-  "tiktok": 5,
-  "google": 4,
-  "ibm": 3,
-  "talentbrew": 2,
-  "deshaw": 2,
-  "amazon": 1,
+  "avature": 18,
+  "workable": 16,
+  "rippling": 16,
+  "icims": 11,
+  "tiktok": 7,
+  "google": 3,
+  "deshaw": 3,
+  "amazon": 2,
+  "ibm": 2,
   "recruitee": 1,
-  "apple": 1
+  "apple": 1,
+  "talentbrew": 1
  }
 }
