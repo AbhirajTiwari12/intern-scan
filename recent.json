@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-23T18:28:33Z",
+ "generated_utc": "2026-12-23T18:38:46Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-23T18:23:30Z",
-  "elapsed_s": 303.1,
-  "new_count": 1,
-  "errors": 404,
+  "run_utc": "2026-12-23T18:33:43Z",
+  "elapsed_s": 302.8,
+  "new_count": 0,
+  "errors": 390,
   "blocked_families": [],
-  "skipped_out_of_time": 960,
-  "direct_boards_ok": 1504,
-  "direct_boards_errors": 404,
+  "skipped_out_of_time": 973,
+  "direct_boards_ok": 1505,
+  "direct_boards_errors": 390,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -31,7 +31,7 @@
    "company": "Anthropic",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 737,
+   "postings": 736,
    "err": ""
   },
   {
@@ -80,7 +80,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 726,
+   "postings": 725,
    "err": ""
   },
   {
@@ -115,14 +115,14 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3625,
+   "postings": 3627,
    "err": ""
   },
   {
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 724,
+   "postings": 725,
    "err": ""
   },
   {
@@ -326,7 +326,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -430,7 +430,7 @@
    "company": "Harvey",
    "ats": "ashby",
    "ok": true,
-   "postings": 317,
+   "postings": 318,
    "err": ""
   },
   {
@@ -675,7 +675,7 @@
    "company": "Zoox",
    "ats": "lever",
    "ok": true,
-   "postings": 282,
+   "postings": 284,
    "err": ""
   },
   {
