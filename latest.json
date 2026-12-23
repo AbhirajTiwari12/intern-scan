@@ -1,12 +1,36 @@
 {
- "run_utc": "2026-12-23T14:37:08Z",
- "elapsed_s": 304.6,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-23T14:47:21Z",
+ "elapsed_s": 303.1,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "IBM",
+   "title": "Strategy Consultant Intern 2027",
+   "location": "Chicago, US",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=128644",
+   "posted_utc": "2026-12-23T12:00Z",
+   "posted_hours_ago": 2.8,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-23T14:47Z",
+   "terms": [],
+   "source": [
+    "direct:ibm"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18450,
+   "items": 18438,
    "errors": 0
   },
   "zapply": {
@@ -21,7 +45,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 313,
+   "items": 314,
    "errors": 0
   },
   "swejoblists": {
@@ -36,7 +60,7 @@
   },
   "vanshb03": {
    "ok": 1,
-   "items": 2533,
+   "items": 2531,
    "errors": 0
   },
   "speedyapply": {
@@ -51,12 +75,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 39894,
+   "items": 39888,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16779,
+   "items": 16780,
    "errors": 18
   },
   "direct:apple": {
@@ -70,8 +94,8 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 20,
-   "items": 1170,
+   "ok": 17,
+   "items": 1148,
    "errors": 91
   },
   "direct:google": {
@@ -90,9 +114,9 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7081,
-   "errors": 3
+   "ok": 135,
+   "items": 7041,
+   "errors": 7
   },
   "direct:workable": {
    "ok": 78,
@@ -101,12 +125,12 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 465,
+   "items": 466,
    "errors": 0
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 1949,
+   "items": 1954,
    "errors": 4
   },
   "direct:amazon": {
@@ -116,7 +140,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4254,
+   "items": 4252,
    "errors": 0
   },
   "direct:avature": {
@@ -161,28 +185,28 @@
   }
  },
  "blocked_families": [],
- "errors": 392,
+ "errors": 396,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 962,
+ "skipped_out_of_time": 965,
  "family_seconds": {
-  "jibe": 3820,
-  "workday": 1712,
-  "lever": 231,
-  "oracle": 142,
-  "greenhouse": 75,
-  "ashby": 63,
-  "successfactors": 43,
-  "eightfold": 33,
-  "smartrecruiters": 31,
-  "bamboohr": 22,
+  "jibe": 3819,
+  "workday": 1771,
+  "lever": 304,
+  "oracle": 130,
+  "greenhouse": 102,
+  "ashby": 51,
+  "successfactors": 41,
+  "eightfold": 30,
+  "smartrecruiters": 26,
+  "bamboohr": 18,
   "avature": 17,
-  "rippling": 13,
+  "rippling": 12,
+  "icims": 12,
   "workable": 12,
-  "icims": 10,
-  "tiktok": 7,
-  "ibm": 5,
-  "google": 3,
+  "tiktok": 5,
+  "google": 2,
+  "ibm": 2,
   "deshaw": 2,
   "amazon": 1,
   "recruitee": 1,

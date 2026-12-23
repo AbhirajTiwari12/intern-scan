@@ -1,21 +1,22 @@
 {
- "generated_utc": "2026-12-23T14:42:13Z",
+ "generated_utc": "2026-12-23T14:52:25Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-23T14:37:08Z",
-  "elapsed_s": 304.6,
-  "new_count": 0,
-  "errors": 392,
+  "run_utc": "2026-12-23T14:47:21Z",
+  "elapsed_s": 303.1,
+  "new_count": 1,
+  "errors": 396,
   "blocked_families": [],
-  "skipped_out_of_time": 962,
-  "direct_boards_ok": 1514,
-  "direct_boards_errors": 392,
+  "skipped_out_of_time": 965,
+  "direct_boards_ok": 1507,
+  "direct_boards_errors": 396,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -344,9 +345,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 74,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -604,7 +605,7 @@
    "company": "Skydio",
    "ats": "ashby",
    "ok": true,
-   "postings": 191,
+   "postings": 192,
    "err": ""
   },
   {
@@ -695,7 +696,7 @@
    "company": "Qualcomm",
    "ats": "eightfold",
    "ok": true,
-   "postings": 64,
+   "postings": 65,
    "err": ""
   },
   {
@@ -740,8 +741,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 240,
+ "count": 241,
  "items": [
+  {
+   "company": "IBM",
+   "title": "Strategy Consultant Intern 2027",
+   "location": "Chicago, US",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=128644",
+   "posted_utc": "2026-12-23T12:00Z",
+   "posted_hours_ago": 2.8,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-23T14:47Z",
+   "terms": [],
+   "source": [
+    "direct:ibm"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-23T14:52Z",
+   "due_hour_utc": "2026-12-23T15:00Z",
+   "due_half_hour_utc": "2026-12-23T15:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-23T15:00Z"
+  },
   {
    "company": "CACI",
    "title": "Configuration Control/Data Management Co-op - Spring & Summer 2027",
