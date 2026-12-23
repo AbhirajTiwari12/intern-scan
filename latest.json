@@ -1,27 +1,27 @@
 {
- "run_utc": "2026-12-23T17:21:40Z",
- "elapsed_s": 305.5,
+ "run_utc": "2026-12-23T17:31:56Z",
+ "elapsed_s": 303.8,
  "new_count": 1,
  "new": [
   {
-   "company": "Samsung",
-   "title": "2027 Summer Intern, Agentic Browser Research Engineer",
-   "location": "665 Clyde Avenue, Mountain View,  CA, USA",
-   "tier": "C+",
-   "group": "1",
+   "company": "tarte cosmetics",
+   "title": "Summer 2027 Creative - Digital Internship",
+   "location": "New York, New York, United States",
+   "tier": "unrated",
+   "group": "3",
    "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
+   "group_label": "Group 3 (smaller company)",
    "pursuing": false,
-   "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8994178002",
-   "posted_utc": "2026-12-23T17:14Z",
-   "posted_hours_ago": 0.1,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-23T17:21Z",
+   "url": "https://apply.workable.com/tarte-inc/j/790B8DF70A/",
+   "posted_utc": "2026-12-23T00:00Z",
+   "posted_hours_ago": 17.5,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-23T17:31Z",
    "terms": [],
    "source": [
-    "direct:greenhouse"
+    "direct:workable"
    ],
-   "eligibility": "ok",
+   "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
    "dc_area": false
@@ -75,12 +75,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 39865,
+   "items": 39859,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16767,
+   "items": 16776,
    "errors": 18
   },
   "direct:apple": {
@@ -94,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 14,
-   "items": 795,
-   "errors": 88
+   "ok": 16,
+   "items": 1009,
+   "errors": 96
   },
   "direct:google": {
    "ok": 1,
@@ -114,9 +114,9 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7089,
-   "errors": 3
+   "ok": 138,
+   "items": 6906,
+   "errors": 4
   },
   "direct:workable": {
    "ok": 78,
@@ -125,7 +125,7 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 466,
+   "items": 464,
    "errors": 0
   },
   "direct:rippling": {
@@ -145,12 +145,12 @@
   },
   "direct:avature": {
    "ok": 4,
-   "items": 76,
+   "items": 75,
    "errors": 0
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4312,
+   "items": 4313,
    "errors": 0
   },
   "direct:tiktok": {
@@ -164,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1135,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -175,7 +175,7 @@
   },
   "direct:bamboohr": {
    "ok": 47,
-   "items": 810,
+   "items": 809,
    "errors": 0
   },
   "direct:recruitee": {
@@ -185,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 390,
+ "errors": 398,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 971,
+ "skipped_out_of_time": 961,
  "family_seconds": {
-  "jibe": 3737,
-  "workday": 1793,
-  "lever": 240,
-  "oracle": 124,
-  "eightfold": 54,
-  "successfactors": 50,
-  "ashby": 44,
-  "greenhouse": 43,
+  "jibe": 3679,
+  "workday": 1690,
+  "lever": 232,
+  "oracle": 133,
+  "greenhouse": 70,
+  "ashby": 62,
+  "successfactors": 48,
   "smartrecruiters": 27,
-  "avature": 14,
-  "bamboohr": 13,
-  "rippling": 12,
-  "icims": 12,
-  "workable": 7,
-  "google": 4,
-  "tiktok": 4,
-  "ibm": 2,
+  "eightfold": 22,
+  "bamboohr": 19,
+  "avature": 16,
+  "rippling": 13,
+  "workable": 13,
+  "icims": 13,
+  "tiktok": 5,
+  "ibm": 3,
+  "google": 3,
   "deshaw": 2,
   "amazon": 1,
-  "talentbrew": 1,
   "recruitee": 1,
+  "talentbrew": 1,
   "apple": 1
  }
 }
