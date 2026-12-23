@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-23T20:11:28Z",
+ "generated_utc": "2026-12-23T20:22:03Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-23T20:06:22Z",
-  "elapsed_s": 305.3,
-  "new_count": 2,
-  "errors": 394,
+  "run_utc": "2026-12-23T20:16:59Z",
+  "elapsed_s": 303.5,
+  "new_count": 1,
+  "errors": 476,
   "blocked_families": [],
-  "skipped_out_of_time": 972,
-  "direct_boards_ok": 1502,
-  "direct_boards_errors": 394,
+  "skipped_out_of_time": 970,
+  "direct_boards_ok": 1422,
+  "direct_boards_errors": 476,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -21,6 +21,7 @@
    "GM",
    "Google DeepMind",
    "Groq",
+   "Hugging Face",
    "NVIDIA",
    "SIG",
    "xAI"
@@ -52,7 +53,7 @@
    "company": "Jane Street",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 213,
+   "postings": 212,
    "err": ""
   },
   {
@@ -115,7 +116,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3630,
+   "postings": 3631,
    "err": ""
   },
   {
@@ -143,7 +144,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2648,
+   "postings": 2649,
    "err": ""
   },
   {
@@ -241,7 +242,7 @@
    "company": "Perplexity",
    "ats": "ashby",
    "ok": true,
-   "postings": 150,
+   "postings": 151,
    "err": ""
   },
   {
@@ -353,7 +354,7 @@
    "company": "Brex",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 279,
+   "postings": 280,
    "err": ""
   },
   {
@@ -450,9 +451,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": true,
+   "ok": false,
    "postings": 0,
-   "err": ""
+   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Intrinsic",
@@ -741,8 +742,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 261,
+ "count": 262,
  "items": [
+  {
+   "company": "Samsung",
+   "title": "2027 Summer Intern, Security Research Engineer (KNOX)",
+   "location": "665 Clyde Avenue, Mountain View,  CA, USA",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8993554002",
+   "posted_utc": "2026-12-23T20:13Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-23T20:16Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-23T20:22Z",
+   "due_hour_utc": "2026-12-23T21:00Z",
+   "due_half_hour_utc": "2026-12-23T20:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-23T20:30Z"
+  },
   {
    "company": "Engelhart",
    "title": "Power & Gas Research Intern",
