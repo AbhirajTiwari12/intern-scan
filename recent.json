@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-23T21:44:34Z",
+ "generated_utc": "2026-12-23T21:54:46Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-23T21:39:30Z",
-  "elapsed_s": 303.0,
-  "new_count": 1,
-  "errors": 390,
+  "run_utc": "2026-12-23T21:49:43Z",
+  "elapsed_s": 303.1,
+  "new_count": 3,
+  "errors": 393,
   "blocked_families": [],
-  "skipped_out_of_time": 968,
-  "direct_boards_ok": 1510,
-  "direct_boards_errors": 390,
+  "skipped_out_of_time": 964,
+  "direct_boards_ok": 1511,
+  "direct_boards_errors": 393,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -326,7 +326,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -430,7 +430,7 @@
    "company": "Harvey",
    "ats": "ashby",
    "ok": true,
-   "postings": 326,
+   "postings": 324,
    "err": ""
   },
   {
@@ -570,7 +570,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 739,
+   "postings": 737,
    "err": ""
   },
   {
@@ -741,8 +741,98 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 266,
+ "count": 269,
  "items": [
+  {
+   "company": "ASML",
+   "title": "Internship - Project Coordinator (Product Lifecycle Management)",
+   "location": "Wilton, CT, USA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": true,
+   "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Project-Coordinator--Product-Lifecycle-Management-_J-00360403?utm_source=zapply",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-23T21:49Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-23T21:54Z",
+   "due_hour_utc": "2026-12-23T22:00Z",
+   "due_half_hour_utc": "2026-12-23T22:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-23T22:00Z"
+  },
+  {
+   "company": "X-energy",
+   "title": "Business Services Intern",
+   "location": "Oak Ridge, TN",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://xenergy.wd5.myworkdayjobs.com/X-energyUS/job/Oak-Ridge-TN/Business-Services-Intern_R101541-1",
+   "posted_utc": "2026-12-23T15:49Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-23T21:49Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-23T21:54Z",
+   "due_hour_utc": "2026-12-23T22:00Z",
+   "due_half_hour_utc": "2026-12-23T22:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-23T22:00Z"
+  },
+  {
+   "company": "Micron",
+   "title": "Intern - DRAM and Emerging Memory Test Development Engineer",
+   "location": "Boise, ID - Main Site",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://micron.wd1.myworkdayjobs.com/external/job/Boise-ID---Main-Site/Intern---DRAM-and-Emerging-Memory-Test-Development-Engineer_JR117333?utm_source=zapply",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-23T21:49Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-23T21:54Z",
+   "due_hour_utc": "2026-12-23T22:00Z",
+   "due_half_hour_utc": "2026-12-23T22:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-23T22:00Z"
+  },
   {
    "company": "Weave",
    "title": "Data Engineer Intern",
