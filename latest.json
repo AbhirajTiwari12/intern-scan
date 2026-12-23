@@ -1,12 +1,38 @@
 {
- "run_utc": "2026-12-23T11:00:56Z",
- "elapsed_s": 305.5,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-23T11:11:09Z",
+ "elapsed_s": 303.2,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Nowadays",
+   "title": "Product Engineer Intern",
+   "location": "SF",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.ashbyhq.com/nowadays/598950fa-5bda-404b-909e-6d00db383e6a/application?embed=true",
+   "posted_utc": "2026-12-23T00:00Z",
+   "posted_hours_ago": 11.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-23T11:11Z",
+   "terms": [
+    "Winter 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18442,
+   "items": 18448,
    "errors": 0
   },
   "zapply": {
@@ -51,12 +77,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 39912,
+   "items": 39911,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16790,
+   "items": 16788,
    "errors": 18
   },
   "direct:apple": {
@@ -70,9 +96,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 18,
-   "items": 951,
-   "errors": 97
+   "ok": 10,
+   "items": 678,
+   "errors": 95
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +116,9 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 134,
-   "items": 6080,
-   "errors": 8
+   "ok": 139,
+   "items": 7085,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 78,
@@ -161,32 +187,32 @@
   }
  },
  "blocked_families": [],
- "errors": 404,
+ "errors": 397,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 958,
+ "skipped_out_of_time": 968,
  "family_seconds": {
   "jibe": 3819,
-  "workday": 1696,
-  "lever": 430,
-  "oracle": 132,
-  "successfactors": 61,
-  "greenhouse": 54,
-  "ashby": 48,
-  "smartrecruiters": 26,
-  "eightfold": 20,
+  "workday": 1695,
+  "lever": 171,
+  "oracle": 124,
+  "greenhouse": 65,
+  "successfactors": 55,
+  "ashby": 43,
+  "smartrecruiters": 25,
+  "eightfold": 21,
+  "bamboohr": 16,
   "avature": 15,
-  "icims": 15,
-  "bamboohr": 13,
   "rippling": 11,
+  "icims": 10,
   "workable": 10,
   "tiktok": 5,
-  "google": 3,
+  "google": 2,
   "ibm": 2,
-  "talentbrew": 2,
-  "deshaw": 2,
+  "deshaw": 1,
   "amazon": 1,
   "recruitee": 1,
-  "apple": 0
+  "apple": 1,
+  "talentbrew": 0
  }
 }
