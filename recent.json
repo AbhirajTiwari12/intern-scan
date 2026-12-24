@@ -1,22 +1,21 @@
 {
- "generated_utc": "2026-12-24T18:21:15Z",
+ "generated_utc": "2026-12-24T18:31:32Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-24T18:16:10Z",
-  "elapsed_s": 304.2,
-  "new_count": 0,
-  "errors": 400,
+  "run_utc": "2026-12-24T18:26:27Z",
+  "elapsed_s": 304.4,
+  "new_count": 1,
+  "errors": 390,
   "blocked_families": [],
-  "skipped_out_of_time": 958,
-  "direct_boards_ok": 1510,
-  "direct_boards_errors": 400,
+  "skipped_out_of_time": 965,
+  "direct_boards_ok": 1513,
+  "direct_boards_errors": 390,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -345,9 +344,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 74,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -640,7 +639,7 @@
    "company": "Varda",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 111,
+   "postings": 109,
    "err": ""
   },
   {
@@ -743,6 +742,36 @@
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
  "count": 304,
  "items": [
+  {
+   "company": "HPE",
+   "title": "Technology Solutions Intern",
+   "location": "Sunnyvale, California, United...",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Sunnyvale-California-United-States-of-America/Technology-Solutions-Intern_1214137?utm_source=zapply",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-24T18:26Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-24T18:31Z",
+   "due_hour_utc": "2026-12-24T19:00Z",
+   "due_half_hour_utc": "2026-12-24T19:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-24T19:00Z"
+  },
   {
    "company": "Cummins",
    "title": "Information Technology Intern",
@@ -9994,36 +10023,6 @@
    "due_half_hour_utc": "2026-12-21T19:00Z",
    "fast": false,
    "send_slot_utc": "2026-12-21T19:00Z"
-  },
-  {
-   "company": "ASML",
-   "title": "Internship-Algorithm Apps Engineer",
-   "location": "San Jose, CA, USA",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": true,
-   "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Algoritm-Apps-Engineer_J-00361586?utm_source=zapply",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-21T18:20Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-21T18:26Z",
-   "due_hour_utc": "2026-12-21T19:00Z",
-   "due_half_hour_utc": "2026-12-21T18:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-21T18:30Z"
   }
  ],
  "backfill_count": 16,

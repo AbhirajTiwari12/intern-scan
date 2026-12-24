@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-24T18:16:10Z",
- "elapsed_s": 304.2,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-24T18:26:27Z",
+ "elapsed_s": 304.4,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "HPE",
+   "title": "Technology Solutions Intern",
+   "location": "Sunnyvale, California, United...",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Sunnyvale-California-United-States-of-America/Technology-Solutions-Intern_1214137?utm_source=zapply",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-24T18:26Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,7 +75,7 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 39830,
+   "items": 39825,
    "errors": 19
   },
   "direct:ashby": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 18,
-   "items": 957,
-   "errors": 97
+   "ok": 24,
+   "items": 1448,
+   "errors": 84
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +114,9 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7122,
-   "errors": 3
+   "ok": 137,
+   "items": 6815,
+   "errors": 5
   },
   "direct:workable": {
    "ok": 78,
@@ -100,9 +124,9 @@
    "errors": 6
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 463,
-   "errors": 0
+   "ok": 9,
+   "items": 406,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 61,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 400,
+ "errors": 390,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 958,
+ "skipped_out_of_time": 965,
  "family_seconds": {
-  "jibe": 3539,
-  "workday": 1760,
-  "lever": 325,
-  "oracle": 126,
-  "greenhouse": 66,
-  "successfactors": 61,
-  "ashby": 46,
-  "smartrecruiters": 30,
-  "eightfold": 22,
-  "bamboohr": 17,
-  "avature": 15,
+  "jibe": 3537,
+  "workday": 1780,
+  "lever": 254,
+  "oracle": 142,
+  "successfactors": 53,
+  "greenhouse": 44,
+  "eightfold": 42,
+  "ashby": 41,
+  "smartrecruiters": 24,
+  "bamboohr": 16,
+  "avature": 14,
   "rippling": 12,
-  "icims": 11,
-  "workable": 10,
-  "ibm": 5,
-  "tiktok": 4,
+  "workable": 8,
+  "icims": 7,
+  "tiktok": 7,
   "google": 3,
   "deshaw": 2,
+  "talentbrew": 2,
+  "ibm": 1,
   "amazon": 1,
   "recruitee": 1,
-  "talentbrew": 1,
   "apple": 1
  }
 }
