@@ -1,8 +1,33 @@
 {
- "run_utc": "2026-12-24T01:36:32Z",
- "elapsed_s": 305.5,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-24T01:46:45Z",
+ "elapsed_s": 305.6,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "ByteDance",
+   "title": "Software Engineer Project Intern (AI Agent Security) - 2027 Start",
+   "location": "San Jose, California",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://joinbytedance.com/search/7721601232116353333?utm_source=zapply",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-24T01:46Z",
+   "terms": [],
+   "source": [
+    "zapply",
+    "zapply-ml"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,7 +76,7 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 39847,
+   "items": 39848,
    "errors": 19
   },
   "direct:ashby": {
@@ -70,9 +95,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 27,
-   "items": 1150,
-   "errors": 68
+   "ok": 19,
+   "items": 1271,
+   "errors": 71
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +115,9 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 138,
-   "items": 7003,
-   "errors": 4
+   "ok": 139,
+   "items": 7114,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 78,
@@ -106,7 +131,7 @@
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 1954,
+   "items": 1952,
    "errors": 4
   },
   "direct:amazon": {
@@ -161,32 +186,32 @@
   }
  },
  "blocked_families": [],
- "errors": 371,
+ "errors": 373,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 978,
+ "skipped_out_of_time": 983,
  "family_seconds": {
-  "jibe": 3543,
-  "workday": 1806,
-  "lever": 209,
-  "oracle": 129,
-  "greenhouse": 69,
-  "ashby": 59,
-  "successfactors": 54,
-  "smartrecruiters": 24,
-  "eightfold": 24,
-  "bamboohr": 18,
-  "avature": 14,
-  "rippling": 13,
+  "jibe": 3537,
+  "workday": 1712,
+  "lever": 176,
+  "oracle": 150,
+  "greenhouse": 48,
+  "successfactors": 46,
+  "ashby": 43,
+  "eightfold": 23,
+  "smartrecruiters": 22,
+  "bamboohr": 15,
+  "avature": 13,
   "icims": 12,
-  "workable": 10,
-  "tiktok": 5,
-  "google": 4,
-  "ibm": 3,
-  "talentbrew": 2,
+  "rippling": 12,
+  "tiktok": 8,
+  "workable": 7,
+  "google": 3,
+  "ibm": 2,
   "deshaw": 2,
-  "amazon": 1,
+  "talentbrew": 2,
   "recruitee": 1,
+  "amazon": 1,
   "apple": 1
  }
 }
