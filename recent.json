@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-24T07:20:59Z",
+ "generated_utc": "2026-12-24T07:31:11Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-24T07:15:54Z",
-  "elapsed_s": 304.5,
+  "run_utc": "2026-12-24T07:26:07Z",
+  "elapsed_s": 304.1,
   "new_count": 0,
-  "errors": 391,
+  "errors": 399,
   "blocked_families": [],
-  "skipped_out_of_time": 973,
-  "direct_boards_ok": 1504,
-  "direct_boards_errors": 391,
+  "skipped_out_of_time": 963,
+  "direct_boards_ok": 1506,
+  "direct_boards_errors": 399,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -122,7 +122,7 @@
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 726,
+   "postings": 725,
    "err": ""
   },
   {
