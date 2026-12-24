@@ -1,30 +1,27 @@
 {
- "generated_utc": "2026-12-24T09:03:56Z",
+ "generated_utc": "2026-12-24T09:14:09Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-24T08:58:51Z",
-  "elapsed_s": 304.5,
+  "run_utc": "2026-12-24T09:09:06Z",
+  "elapsed_s": 303.1,
   "new_count": 0,
-  "errors": 396,
+  "errors": 381,
   "blocked_families": [],
-  "skipped_out_of_time": 965,
-  "direct_boards_ok": 1507,
-  "direct_boards_errors": 396,
+  "skipped_out_of_time": 973,
+  "direct_boards_ok": 1514,
+  "direct_boards_errors": 381,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
    "Groq",
    "NVIDIA",
-   "Palantir",
    "SIG",
-   "Zoox",
    "xAI"
   ]
  },
@@ -328,7 +325,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -347,9 +344,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 74,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -529,9 +526,9 @@
   {
    "company": "Palantir",
    "ats": "lever",
-   "ok": false,
+   "ok": true,
    "postings": 315,
-   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"palantir\"}: TimeoutError The read operation timed out"
+   "err": ""
   },
   {
    "company": "Periodic Labs",
@@ -676,9 +673,9 @@
   {
    "company": "Zoox",
    "ats": "lever",
-   "ok": false,
+   "ok": true,
    "postings": 286,
-   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"zoox\"}: TimeoutError The read operation timed out"
+   "err": ""
   },
   {
    "company": "ASML",
