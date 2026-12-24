@@ -1,12 +1,38 @@
 {
- "run_utc": "2026-12-24T02:27:45Z",
- "elapsed_s": 303.1,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-24T02:38:00Z",
+ "elapsed_s": 303.0,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Consumers Credit Union",
+   "title": "Enterprise Data Solutions Intern",
+   "location": "Lake Forest, IL",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://recruiting2.ultipro.com/CON1054CONCO/JobBoard/a658f01c-f89f-4b34-9b92-d0362df70fb4/OpportunityDetail?opportunityId=4c4eafa1-9657-4e7b-b7ed-0e7a7052afec",
+   "posted_utc": "2026-12-24T02:08Z",
+   "posted_hours_ago": 0.5,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-24T02:38Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18455,
+   "items": 18459,
    "errors": 0
   },
   "zapply": {
@@ -51,7 +77,7 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 39849,
+   "items": 39847,
    "errors": 19
   },
   "direct:ashby": {
@@ -70,9 +96,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 27,
-   "items": 1428,
-   "errors": 75
+   "ok": 18,
+   "items": 971,
+   "errors": 73
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +116,9 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 138,
-   "items": 7094,
-   "errors": 4
+   "ok": 139,
+   "items": 7113,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 78,
@@ -126,7 +152,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4314,
+   "items": 4315,
    "errors": 0
   },
   "direct:tiktok": {
@@ -161,32 +187,32 @@
   }
  },
  "blocked_families": [],
- "errors": 377,
+ "errors": 374,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 971,
+ "skipped_out_of_time": 982,
  "family_seconds": {
   "jibe": 3537,
-  "workday": 1684,
-  "lever": 192,
-  "oracle": 125,
-  "greenhouse": 68,
-  "ashby": 49,
-  "successfactors": 39,
-  "eightfold": 31,
+  "workday": 1641,
+  "lever": 158,
+  "oracle": 148,
+  "greenhouse": 43,
+  "eightfold": 38,
+  "ashby": 36,
+  "successfactors": 35,
   "smartrecruiters": 23,
-  "bamboohr": 17,
-  "avature": 14,
+  "bamboohr": 15,
+  "avature": 13,
   "rippling": 12,
-  "workable": 12,
   "icims": 9,
+  "workable": 7,
   "tiktok": 4,
-  "google": 3,
   "ibm": 2,
+  "google": 2,
+  "talentbrew": 2,
   "deshaw": 1,
-  "amazon": 1,
   "recruitee": 1,
-  "talentbrew": 1,
+  "amazon": 1,
   "apple": 1
  }
 }
