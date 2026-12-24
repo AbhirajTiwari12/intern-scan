@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-24T23:39:21Z",
+ "generated_utc": "2026-12-24T23:49:32Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-24T23:34:16Z",
-  "elapsed_s": 304.1,
+  "run_utc": "2026-12-24T23:44:28Z",
+  "elapsed_s": 303.2,
   "new_count": 0,
-  "errors": 400,
+  "errors": 397,
   "blocked_families": [],
-  "skipped_out_of_time": 957,
-  "direct_boards_ok": 1511,
-  "direct_boards_errors": 400,
+  "skipped_out_of_time": 968,
+  "direct_boards_ok": 1503,
+  "direct_boards_errors": 397,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -741,7 +741,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 266,
+ "count": 264,
  "items": [
   {
    "company": "Fannie Mae",
@@ -8795,71 +8795,9 @@
    "due_half_hour_utc": "2026-12-22T00:00Z",
    "fast": false,
    "send_slot_utc": "2026-12-22T00:00Z"
-  },
-  {
-   "company": "IBM",
-   "title": "Intern Quality Engineer \u2013 Software Testing and Automation \u2013 2027",
-   "location": "Bedford, CA",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=146957",
-   "posted_utc": "2026-12-21T12:00Z",
-   "posted_hours_ago": 11.7,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-21T23:40Z",
-   "terms": [],
-   "source": [
-    "direct:ibm"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-21T23:45Z",
-   "due_hour_utc": "2026-12-22T00:00Z",
-   "due_half_hour_utc": "2026-12-22T00:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-22T00:00Z"
-  },
-  {
-   "company": "Nissan",
-   "title": "Customer Loyalty Data Analytics Intern",
-   "location": "Franklin, TN",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Customer-Loyalty-Data-Analytics-Intern---Franklin--TN---Summer-2027_R00217433",
-   "posted_utc": "2026-12-21T00:00Z",
-   "posted_hours_ago": 23.7,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-21T23:40Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-21T23:45Z",
-   "due_hour_utc": "2026-12-22T00:00Z",
-   "due_half_hour_utc": "2026-12-22T00:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-22T00:00Z"
   }
  ],
- "backfill_count": 17,
+ "backfill_count": 14,
  "backfill": [
   {
    "company": "Lithium Americas",
@@ -9298,102 +9236,6 @@
    "due_half_hour_utc": "2026-12-22T00:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-22T01:00Z"
-  },
-  {
-   "company": "Gauss Management Research & Engineering",
-   "title": "Web Application Developer Intern",
-   "location": "South Ogden, UT",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4621147",
-   "posted_utc": "2026-12-11T04:27Z",
-   "posted_hours_ago": 259.2,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-21T23:40Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-21T23:45Z",
-   "due_hour_utc": "2026-12-22T00:00Z",
-   "due_half_hour_utc": "2026-12-22T00:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-22T00:00Z"
-  },
-  {
-   "company": "Pennon",
-   "title": "Data Analytics Intern",
-   "location": "Harrisburg, PA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4709683",
-   "posted_utc": "2026-12-12T00:59Z",
-   "posted_hours_ago": 238.7,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-21T23:40Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-21T23:45Z",
-   "due_hour_utc": "2026-12-22T00:00Z",
-   "due_half_hour_utc": "2026-12-22T00:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-22T00:00Z"
-  },
-  {
-   "company": "WEG",
-   "title": "Application Engineer Intern",
-   "location": "Duluth, GA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4741106",
-   "posted_utc": "2026-12-17T22:02Z",
-   "posted_hours_ago": 97.6,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-21T23:40Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-21T23:45Z",
-   "due_hour_utc": "2026-12-22T00:00Z",
-   "due_half_hour_utc": "2026-12-22T00:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-22T00:00Z"
   }
  ]
 }
