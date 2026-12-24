@@ -1,12 +1,88 @@
 {
- "run_utc": "2026-12-24T00:03:30Z",
- "elapsed_s": 303.2,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-24T00:14:03Z",
+ "elapsed_s": 303.3,
+ "new_count": 3,
+ "new": [
+  {
+   "company": "OceanX",
+   "title": "Ocean Data Applications Intern",
+   "location": "NYC",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/oceanx/jobs/6301906004",
+   "posted_utc": "2026-12-23T21:26Z",
+   "posted_hours_ago": 2.8,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-24T00:14Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Metropolitan Transportation Authority",
+   "title": "Ridership Analysis Modeling Intern",
+   "location": "NYC",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.jobvite.com/metropolitantransportationauthority/job/oqTfBfwT?nl=1&nl=1&fr=false",
+   "posted_utc": "2026-12-23T23:34Z",
+   "posted_hours_ago": 0.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-24T00:14Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Cincinnati Financial",
+   "title": "Data Science Intern",
+   "location": "Fairfield, OH",
+   "tier": "G4",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://cinfin.taleo.net/careersection/ex/jobdetail.ftl?job=2601063",
+   "posted_utc": "2026-12-23T23:44Z",
+   "posted_hours_ago": 0.5,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-24T00:14Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18451,
+   "items": 18464,
    "errors": 0
   },
   "zapply": {
@@ -21,7 +97,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 310,
+   "items": 306,
    "errors": 0
   },
   "swejoblists": {
@@ -51,12 +127,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 39852,
+   "items": 39851,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16821,
+   "items": 16824,
    "errors": 18
   },
   "direct:apple": {
@@ -70,9 +146,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 26,
-   "items": 1498,
-   "errors": 75
+   "ok": 15,
+   "items": 941,
+   "errors": 91
   },
   "direct:google": {
    "ok": 1,
@@ -90,14 +166,14 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 132,
-   "items": 6401,
-   "errors": 10
+   "ok": 137,
+   "items": 6868,
+   "errors": 5
   },
   "direct:workable": {
-   "ok": 78,
-   "items": 273,
-   "errors": 6
+   "ok": 0,
+   "items": 0,
+   "errors": 84
   },
   "direct:eightfold": {
    "ok": 10,
@@ -140,9 +216,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1136,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +237,32 @@
   }
  },
  "blocked_families": [],
- "errors": 384,
+ "errors": 472,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 972,
+ "skipped_out_of_time": 967,
  "family_seconds": {
-  "jibe": 3539,
-  "workday": 1725,
-  "lever": 451,
-  "oracle": 130,
-  "greenhouse": 66,
-  "ashby": 58,
-  "successfactors": 58,
-  "eightfold": 36,
+  "workable": 5051,
+  "jibe": 3536,
+  "workday": 1662,
+  "lever": 259,
+  "oracle": 129,
+  "successfactors": 56,
+  "greenhouse": 44,
+  "ashby": 42,
+  "eightfold": 34,
   "smartrecruiters": 31,
-  "avature": 15,
-  "bamboohr": 14,
-  "rippling": 12,
-  "workable": 11,
-  "icims": 8,
-  "tiktok": 4,
-  "ibm": 4,
+  "bamboohr": 21,
+  "avature": 16,
+  "rippling": 8,
+  "tiktok": 5,
   "google": 3,
-  "deshaw": 2,
+  "ibm": 2,
+  "icims": 2,
+  "deshaw": 1,
   "talentbrew": 1,
   "recruitee": 1,
   "amazon": 1,
-  "apple": 1
+  "apple": 0
  }
 }
