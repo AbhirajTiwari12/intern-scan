@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-24T22:06:58Z",
+ "generated_utc": "2026-12-24T22:17:23Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-24T22:01:52Z",
-  "elapsed_s": 305.5,
+  "run_utc": "2026-12-24T22:12:19Z",
+  "elapsed_s": 303.4,
   "new_count": 0,
-  "errors": 397,
+  "errors": 398,
   "blocked_families": [],
-  "skipped_out_of_time": 967,
-  "direct_boards_ok": 1504,
-  "direct_boards_errors": 397,
+  "skipped_out_of_time": 957,
+  "direct_boards_ok": 1513,
+  "direct_boards_errors": 398,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -80,7 +80,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 720,
+   "postings": 719,
    "err": ""
   },
   {
@@ -741,7 +741,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 275,
+ "count": 274,
  "items": [
   {
    "company": "Fannie Mae",
@@ -9099,36 +9099,6 @@
    "due_half_hour_utc": "2026-12-21T22:30Z",
    "fast": true,
    "send_slot_utc": "2026-12-21T22:30Z"
-  },
-  {
-   "company": "Microchip",
-   "title": "Intern-Engineering (Product Validation)",
-   "location": "AZ - Chandler",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/AZ---Chandler/Intern-Engineering--Product-Validation-_R4824-26",
-   "posted_utc": "2026-12-21T16:07Z",
-   "posted_hours_ago": 6.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-21T22:07Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-21T22:12Z",
-   "due_hour_utc": "2026-12-21T23:00Z",
-   "due_half_hour_utc": "2026-12-21T22:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-21T23:00Z"
   }
  ],
  "backfill_count": 17,
