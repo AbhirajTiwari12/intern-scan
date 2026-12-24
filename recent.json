@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-24T16:07:15Z",
+ "generated_utc": "2026-12-24T16:17:48Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-24T16:02:10Z",
-  "elapsed_s": 304.1,
-  "new_count": 0,
-  "errors": 381,
+  "run_utc": "2026-12-24T16:12:44Z",
+  "elapsed_s": 303.3,
+  "new_count": 1,
+  "errors": 477,
   "blocked_families": [],
-  "skipped_out_of_time": 983,
-  "direct_boards_ok": 1504,
-  "direct_boards_errors": 381,
+  "skipped_out_of_time": 973,
+  "direct_boards_ok": 1418,
+  "direct_boards_errors": 477,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -21,6 +21,7 @@
    "GM",
    "Google DeepMind",
    "Groq",
+   "Hugging Face",
    "NVIDIA",
    "SIG",
    "xAI"
@@ -326,7 +327,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -450,9 +451,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": true,
+   "ok": false,
    "postings": 0,
-   "err": ""
+   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Intrinsic",
@@ -741,8 +742,40 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 320,
+ "count": 319,
  "items": [
+  {
+   "company": "Evolve Technology",
+   "title": "Applied Scientist Intern - CV & Sensor Fusion",
+   "location": "Waltham, MA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://apply.workable.com/evolv-technology/j/D87892FB3B/apply",
+   "posted_utc": "2026-12-24T15:31Z",
+   "posted_hours_ago": 0.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-24T16:12Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-24T16:17Z",
+   "due_hour_utc": "2026-12-24T17:00Z",
+   "due_half_hour_utc": "2026-12-24T16:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-24T17:00Z"
+  },
   {
    "company": "Summit Credit Union",
    "title": "Software/Application Engineer Intern",
@@ -10441,70 +10474,6 @@
    "published_utc": "2026-12-21T16:32Z",
    "due_hour_utc": "2026-12-21T17:00Z",
    "due_half_hour_utc": "2026-12-21T17:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-21T17:00Z"
-  },
-  {
-   "company": "Motional",
-   "title": "Engineer Intern - Infrastructure, Data Foundry",
-   "location": "Pittsburgh, PA",
-   "tier": "B-",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://motional.com/open-positions/?gh_jid=8238599003#/8238599003",
-   "posted_utc": "2026-12-21T14:32Z",
-   "posted_hours_ago": 1.6,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-21T16:06Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-21T16:11Z",
-   "due_hour_utc": "2026-12-21T17:00Z",
-   "due_half_hour_utc": "2026-12-21T16:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-21T17:00Z"
-  },
-  {
-   "company": "Applied Research Associates",
-   "title": "Computational Science Intern",
-   "location": "Alexandria, VA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=c27d8e27-8e18-47dc-a1a7-b25422f553fa",
-   "posted_utc": "2026-12-21T15:33Z",
-   "posted_hours_ago": 0.6,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-21T16:06Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": true,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-21T16:11Z",
-   "due_hour_utc": "2026-12-21T17:00Z",
-   "due_half_hour_utc": "2026-12-21T16:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-21T17:00Z"
   }

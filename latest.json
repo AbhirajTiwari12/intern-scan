@@ -1,12 +1,38 @@
 {
- "run_utc": "2026-12-24T16:02:10Z",
- "elapsed_s": 304.1,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-24T16:12:44Z",
+ "elapsed_s": 303.3,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Evolve Technology",
+   "title": "Applied Scientist Intern - CV & Sensor Fusion",
+   "location": "Waltham, MA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://apply.workable.com/evolv-technology/j/D87892FB3B/apply",
+   "posted_utc": "2026-12-24T15:31Z",
+   "posted_hours_ago": 0.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-24T16:12Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18462,
+   "items": 18466,
    "errors": 0
   },
   "zapply": {
@@ -70,9 +96,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 19,
-   "items": 984,
-   "errors": 71
+   "ok": 16,
+   "items": 822,
+   "errors": 84
   },
   "direct:google": {
    "ok": 1,
@@ -90,14 +116,14 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 132,
-   "items": 6836,
-   "errors": 10
+   "ok": 137,
+   "items": 7033,
+   "errors": 5
   },
   "direct:workable": {
-   "ok": 78,
-   "items": 273,
-   "errors": 6
+   "ok": 0,
+   "items": 0,
+   "errors": 84
   },
   "direct:eightfold": {
    "ok": 10,
@@ -140,9 +166,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
-   "items": 1132,
-   "errors": 2
+   "ok": 48,
+   "items": 907,
+   "errors": 12
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +187,32 @@
   }
  },
  "blocked_families": [],
- "errors": 381,
+ "errors": 477,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 983,
+ "skipped_out_of_time": 973,
  "family_seconds": {
-  "jibe": 3537,
-  "workday": 1720,
-  "lever": 573,
-  "oracle": 131,
-  "greenhouse": 46,
-  "eightfold": 46,
-  "ashby": 43,
-  "successfactors": 42,
-  "smartrecruiters": 31,
-  "bamboohr": 14,
-  "avature": 14,
-  "rippling": 13,
-  "icims": 11,
-  "workable": 8,
+  "workable": 5051,
+  "jibe": 3535,
+  "workday": 1696,
+  "successfactors": 270,
+  "lever": 256,
+  "oracle": 133,
+  "ashby": 61,
+  "greenhouse": 43,
+  "smartrecruiters": 30,
+  "eightfold": 25,
+  "bamboohr": 22,
+  "avature": 17,
+  "ibm": 16,
+  "rippling": 14,
   "tiktok": 4,
   "google": 3,
-  "ibm": 2,
-  "deshaw": 2,
-  "talentbrew": 1,
+  "talentbrew": 2,
+  "icims": 2,
+  "deshaw": 1,
   "recruitee": 1,
   "amazon": 1,
-  "apple": 1
+  "apple": 0
  }
 }
