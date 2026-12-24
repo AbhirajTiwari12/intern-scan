@@ -1,22 +1,21 @@
 {
- "generated_utc": "2026-12-24T15:25:58Z",
+ "generated_utc": "2026-12-24T15:36:16Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-24T15:20:55Z",
-  "elapsed_s": 303.0,
-  "new_count": 1,
-  "errors": 395,
+  "run_utc": "2026-12-24T15:31:10Z",
+  "elapsed_s": 305.4,
+  "new_count": 0,
+  "errors": 367,
   "blocked_families": [],
-  "skipped_out_of_time": 968,
-  "direct_boards_ok": 1505,
-  "direct_boards_errors": 395,
+  "skipped_out_of_time": 985,
+  "direct_boards_ok": 1516,
+  "direct_boards_errors": 367,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -345,9 +344,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 74,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -741,7 +740,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 322,
+ "count": 320,
  "items": [
   {
    "company": "Zions Bancorporation",
@@ -10501,66 +10500,6 @@
    "published_utc": "2026-12-21T15:51Z",
    "due_hour_utc": "2026-12-21T16:00Z",
    "due_half_hour_utc": "2026-12-21T16:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-21T16:00Z"
-  },
-  {
-   "company": "Applied Research Associates",
-   "title": "Data Science Intern",
-   "location": "Alexandria, VA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/26D?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-21T15:25Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": true,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-21T15:30Z",
-   "due_hour_utc": "2026-12-21T16:00Z",
-   "due_half_hour_utc": "2026-12-21T15:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-21T16:00Z"
-  },
-  {
-   "company": "Westinghouse Electric Company",
-   "title": "Summer Intern - Advanced Sensors",
-   "location": "",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://careers.westinghousenuclear.com/job/Pittsburgh-Summer-Intern-Advanced-Sensors-PA-15122/1460307700/",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-21T15:25Z",
-   "terms": [],
-   "source": [
-    "direct:successfactors"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-21T15:30Z",
-   "due_hour_utc": "2026-12-21T16:00Z",
-   "due_half_hour_utc": "2026-12-21T15:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-21T16:00Z"
   }
