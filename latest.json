@@ -1,12 +1,63 @@
 {
- "run_utc": "2026-12-24T15:31:10Z",
+ "run_utc": "2026-12-24T15:41:27Z",
  "elapsed_s": 305.4,
- "new_count": 0,
- "new": [],
+ "new_count": 2,
+ "new": [
+  {
+   "company": "Summit Credit Union",
+   "title": "Software/Application Engineer Intern",
+   "location": "Cottage Grove, WI",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=0ba347f1-3fac-4563-9b78-7a0ea9c92cf6",
+   "posted_utc": "2026-12-24T15:21Z",
+   "posted_hours_ago": 0.3,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-24T15:41Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Summit Credit Union",
+   "title": "Data Analyst Intern",
+   "location": "Cottage Grove, WI",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=5be5edf2-807b-4b50-94ea-b60118282351",
+   "posted_utc": "2026-12-24T15:21Z",
+   "posted_hours_ago": 0.3,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-24T15:41Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18460,
+   "items": 18462,
    "errors": 0
   },
   "zapply": {
@@ -70,9 +121,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 27,
-   "items": 1094,
-   "errors": 61
+   "ok": 29,
+   "items": 1435,
+   "errors": 68
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +141,9 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 136,
-   "items": 7008,
-   "errors": 6
+   "ok": 138,
+   "items": 7062,
+   "errors": 4
   },
   "direct:workable": {
    "ok": 78,
@@ -100,9 +151,9 @@
    "errors": 6
   },
   "direct:eightfold": {
-   "ok": 9,
-   "items": 406,
-   "errors": 1
+   "ok": 10,
+   "items": 463,
+   "errors": 0
   },
   "direct:rippling": {
    "ok": 61,
@@ -116,7 +167,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4246,
+   "items": 4247,
    "errors": 0
   },
   "direct:avature": {
@@ -140,9 +191,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1132,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,31 +212,31 @@
   }
  },
  "blocked_families": [],
- "errors": 367,
+ "errors": 372,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 985,
+ "skipped_out_of_time": 976,
  "family_seconds": {
-  "jibe": 3538,
-  "workday": 1699,
-  "lever": 337,
-  "oracle": 132,
-  "ashby": 53,
-  "greenhouse": 47,
-  "eightfold": 46,
-  "successfactors": 41,
-  "smartrecruiters": 25,
-  "bamboohr": 15,
-  "rippling": 14,
+  "jibe": 3534,
+  "workday": 1726,
+  "lever": 274,
+  "oracle": 122,
+  "eightfold": 48,
+  "ashby": 47,
+  "successfactors": 43,
+  "greenhouse": 43,
+  "smartrecruiters": 26,
   "avature": 13,
+  "bamboohr": 13,
+  "rippling": 13,
   "icims": 8,
   "workable": 7,
-  "ibm": 5,
-  "tiktok": 4,
-  "google": 4,
+  "tiktok": 5,
+  "google": 3,
+  "ibm": 2,
   "deshaw": 2,
-  "talentbrew": 1,
   "amazon": 1,
+  "talentbrew": 1,
   "recruitee": 1,
   "apple": 1
  }
