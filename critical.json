@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-24T05:06:44Z",
+ "generated_utc": "2026-12-24T05:17:00Z",
  "window_hours": 72,
  "rule": "Alert every row whose published_utc is after the last alert you sent (or, with no memory, in the 60 minutes before this run). published_utc is set once per posting, so a row never changes or comes back.",
- "count": 85,
+ "count": 84,
  "items": [
   {
    "company": "Tesla",
@@ -2537,36 +2537,6 @@
    "due_half_hour_utc": "2026-12-21T13:30Z",
    "fast": true,
    "send_slot_utc": "2026-12-21T13:30Z"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "Subcontract Administrator - Intern",
-   "location": "Owego, NY, US",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477700774",
-   "posted_utc": "2026-12-21T05:00Z",
-   "posted_hours_ago": 0.1,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-21T05:07Z",
-   "terms": [],
-   "source": [
-    "direct:eightfold"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": true,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-21T05:12Z",
-   "due_hour_utc": "2026-12-21T06:00Z",
-   "due_half_hour_utc": "2026-12-21T05:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-21T05:30Z"
   }
  ]
 }
