@@ -1,12 +1,36 @@
 {
- "run_utc": "2026-12-24T16:33:16Z",
- "elapsed_s": 305.4,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-24T16:43:33Z",
+ "elapsed_s": 305.3,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "JLL",
+   "title": "Engineering Summer 2027 Internship - Brooklyn, NY",
+   "location": "Brooklyn, NY",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Brooklyn-NY/Engineering-Summer-2027-Internship---Brooklyn--NY_REQ555040?utm_source=zapply",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-24T16:43Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18466,
+   "items": 18467,
    "errors": 0
   },
   "zapply": {
@@ -16,7 +40,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 328,
+   "items": 329,
    "errors": 0
   },
   "applyguy": {
@@ -51,12 +75,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 39821,
+   "items": 39823,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16832,
+   "items": 16833,
    "errors": 18
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 18,
-   "items": 1092,
-   "errors": 102
+   "ok": 19,
+   "items": 979,
+   "errors": 87
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +114,9 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 137,
-   "items": 6952,
-   "errors": 5
+   "ok": 138,
+   "items": 6956,
+   "errors": 4
   },
   "direct:workable": {
    "ok": 78,
@@ -101,12 +125,12 @@
   },
   "direct:eightfold": {
    "ok": 9,
-   "items": 406,
+   "items": 393,
    "errors": 1
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 1954,
+   "items": 1953,
    "errors": 4
   },
   "direct:amazon": {
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1132,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -151,7 +175,7 @@
   },
   "direct:bamboohr": {
    "ok": 47,
-   "items": 805,
+   "items": 804,
    "errors": 0
   },
   "direct:recruitee": {
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 408,
+ "errors": 391,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 953,
+ "skipped_out_of_time": 967,
  "family_seconds": {
-  "jibe": 3537,
-  "workday": 1711,
-  "lever": 270,
-  "oracle": 139,
-  "successfactors": 65,
-  "greenhouse": 48,
-  "ashby": 48,
-  "smartrecruiters": 37,
-  "eightfold": 30,
-  "bamboohr": 22,
-  "avature": 18,
-  "workable": 14,
-  "icims": 12,
-  "rippling": 10,
-  "tiktok": 4,
-  "google": 4,
+  "jibe": 3542,
+  "workday": 1750,
+  "lever": 217,
+  "oracle": 155,
+  "greenhouse": 89,
+  "ashby": 72,
+  "eightfold": 54,
+  "successfactors": 51,
+  "icims": 43,
+  "smartrecruiters": 30,
+  "bamboohr": 24,
+  "avature": 16,
+  "rippling": 14,
+  "workable": 13,
+  "tiktok": 5,
+  "google": 3,
+  "ibm": 2,
   "deshaw": 2,
-  "recruitee": 2,
+  "talentbrew": 2,
   "amazon": 1,
-  "ibm": 1,
-  "talentbrew": 1,
+  "recruitee": 1,
   "apple": 1
  }
 }
