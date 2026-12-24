@@ -1,59 +1,8 @@
 {
- "run_utc": "2026-12-24T12:35:25Z",
- "elapsed_s": 305.4,
- "new_count": 2,
- "new": [
-  {
-   "company": "Gh",
-   "title": "Software Engineer Intern",
-   "location": "Palo Alto, CA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-Engineer-Intern--_R-101699-1",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-24T12:35Z",
-   "terms": [
-    "Not specified"
-   ],
-   "source": [
-    "applyguy"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "Gh",
-   "title": "Software AI Intern",
-   "location": "Palo Alto, CA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101694-1",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-24T12:35Z",
-   "terms": [
-    "Not specified"
-   ],
-   "source": [
-    "applyguy"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-24T12:45:48Z",
+ "elapsed_s": 303.3,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -67,7 +16,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 329,
+   "items": 328,
    "errors": 0
   },
   "applyguy": {
@@ -102,7 +51,7 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 39843,
+   "items": 39842,
    "errors": 19
   },
   "direct:ashby": {
@@ -121,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 12,
-   "items": 692,
-   "errors": 94
+   "ok": 19,
+   "items": 1016,
+   "errors": 85
   },
   "direct:google": {
    "ok": 1,
@@ -142,7 +91,7 @@
   },
   "direct:lever": {
    "ok": 137,
-   "items": 7073,
+   "items": 7031,
    "errors": 5
   },
   "direct:workable": {
@@ -151,13 +100,13 @@
    "errors": 6
   },
   "direct:eightfold": {
-   "ok": 9,
-   "items": 406,
-   "errors": 1
+   "ok": 10,
+   "items": 463,
+   "errors": 0
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 1956,
+   "items": 1955,
    "errors": 4
   },
   "direct:amazon": {
@@ -191,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1132,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -212,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 400,
+ "errors": 389,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 967,
+ "skipped_out_of_time": 969,
  "family_seconds": {
-  "jibe": 3544,
-  "workday": 1718,
-  "lever": 391,
+  "jibe": 3531,
+  "workday": 1719,
+  "lever": 260,
   "oracle": 124,
-  "greenhouse": 67,
-  "ashby": 56,
-  "eightfold": 55,
-  "successfactors": 53,
-  "smartrecruiters": 30,
-  "avature": 15,
-  "bamboohr": 15,
-  "icims": 13,
+  "successfactors": 41,
+  "ashby": 31,
+  "eightfold": 31,
+  "greenhouse": 27,
+  "smartrecruiters": 22,
   "rippling": 12,
-  "workable": 10,
-  "ibm": 6,
+  "avature": 12,
+  "bamboohr": 11,
+  "workable": 7,
   "tiktok": 5,
-  "google": 3,
-  "deshaw": 2,
+  "ibm": 4,
+  "google": 2,
+  "icims": 1,
+  "deshaw": 1,
   "recruitee": 1,
-  "amazon": 1,
   "talentbrew": 1,
-  "apple": 1
+  "amazon": 1,
+  "apple": 0
  }
 }
