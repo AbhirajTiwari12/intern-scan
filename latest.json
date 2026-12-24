@@ -1,12 +1,12 @@
 {
- "run_utc": "2026-12-24T10:00:36Z",
- "elapsed_s": 303.0,
+ "run_utc": "2026-12-24T10:10:52Z",
+ "elapsed_s": 304.0,
  "new_count": 0,
  "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18454,
+   "items": 18455,
    "errors": 0
   },
   "zapply": {
@@ -51,7 +51,7 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 39843,
+   "items": 39844,
    "errors": 19
   },
   "direct:ashby": {
@@ -70,13 +70,13 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 20,
-   "items": 986,
-   "errors": 83
+   "ok": 28,
+   "items": 1250,
+   "errors": 73
   },
   "direct:google": {
    "ok": 1,
-   "items": 58,
+   "items": 59,
    "errors": 0
   },
   "direct:icims": {
@@ -90,9 +90,9 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 135,
-   "items": 6882,
-   "errors": 7
+   "ok": 137,
+   "items": 7029,
+   "errors": 5
   },
   "direct:workable": {
    "ok": 78,
@@ -116,7 +116,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4249,
+   "items": 4248,
    "errors": 0
   },
   "direct:avature": {
@@ -140,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1132,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,29 +161,29 @@
   }
  },
  "blocked_families": [],
- "errors": 390,
+ "errors": 377,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 970,
+ "skipped_out_of_time": 972,
  "family_seconds": {
-  "jibe": 3543,
-  "workday": 1683,
-  "lever": 352,
-  "oracle": 148,
-  "successfactors": 67,
-  "smartrecruiters": 61,
+  "jibe": 3544,
+  "workday": 1716,
+  "lever": 300,
+  "oracle": 138,
   "greenhouse": 56,
-  "ashby": 51,
-  "icims": 27,
+  "ashby": 54,
+  "successfactors": 45,
+  "smartrecruiters": 31,
+  "eightfold": 25,
   "bamboohr": 24,
-  "eightfold": 24,
-  "avature": 18,
+  "avature": 17,
   "workable": 14,
-  "rippling": 11,
-  "tiktok": 5,
-  "google": 2,
-  "ibm": 2,
-  "deshaw": 1,
+  "icims": 11,
+  "rippling": 10,
+  "ibm": 10,
+  "tiktok": 6,
+  "google": 3,
+  "deshaw": 2,
   "amazon": 1,
   "recruitee": 1,
   "apple": 1,
