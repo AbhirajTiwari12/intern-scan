@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-24T23:44:28Z",
- "elapsed_s": 303.2,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-24T23:54:44Z",
+ "elapsed_s": 304.0,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Evolv Technologies",
+   "title": "Applied Scientist Intern, CV & Sensor Fusion",
+   "location": "Waltham, MA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/298?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-24T23:54Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -36,7 +60,7 @@
   },
   "vanshb03": {
    "ok": 1,
-   "items": 2568,
+   "items": 2569,
    "errors": 0
   },
   "speedyapply": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 11,
-   "items": 628,
-   "errors": 94
+   "ok": 24,
+   "items": 1193,
+   "errors": 72
   },
   "direct:google": {
    "ok": 1,
@@ -91,7 +115,7 @@
   },
   "direct:lever": {
    "ok": 139,
-   "items": 7123,
+   "items": 7127,
    "errors": 3
   },
   "direct:workable": {
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 397,
+ "errors": 375,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 968,
+ "skipped_out_of_time": 977,
  "family_seconds": {
-  "jibe": 3537,
-  "workday": 1692,
-  "lever": 192,
-  "oracle": 127,
-  "greenhouse": 47,
-  "successfactors": 46,
-  "eightfold": 38,
-  "ashby": 37,
-  "smartrecruiters": 22,
-  "icims": 14,
-  "bamboohr": 13,
-  "avature": 13,
-  "rippling": 13,
-  "workable": 7,
-  "tiktok": 4,
-  "google": 2,
-  "deshaw": 1,
-  "ibm": 1,
+  "jibe": 3541,
+  "workday": 1771,
+  "oracle": 144,
+  "lever": 113,
+  "successfactors": 63,
+  "greenhouse": 51,
+  "ashby": 49,
+  "smartrecruiters": 27,
+  "bamboohr": 24,
+  "icims": 21,
+  "eightfold": 17,
+  "avature": 16,
+  "workable": 13,
+  "rippling": 10,
+  "tiktok": 6,
+  "google": 3,
+  "talentbrew": 2,
+  "recruitee": 2,
+  "deshaw": 2,
   "amazon": 1,
-  "recruitee": 1,
-  "talentbrew": 1,
+  "ibm": 1,
   "apple": 1
  }
 }
