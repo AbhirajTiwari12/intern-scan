@@ -1,8 +1,55 @@
 {
- "run_utc": "2026-12-24T01:57:01Z",
- "elapsed_s": 304.5,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-24T02:07:14Z",
+ "elapsed_s": 304.1,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "ZF",
+   "title": "Intern Impuestos",
+   "location": "",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://jobs.zf.com/job/Ju%C3%A1rez-Intern-Impuestos-CHH-32690/1378687433/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-24T02:07Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Belden",
+   "title": "INTERN, CREDIT CONTROL",
+   "location": "",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://careers.belden.com/job/Suzhou-INTERN%2C-CREDIT-CONTROL-SH-215332/1461170500/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-24T02:07Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,7 +98,7 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 39849,
+   "items": 39850,
    "errors": 19
   },
   "direct:ashby": {
@@ -70,9 +117,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 15,
-   "items": 819,
-   "errors": 92
+   "ok": 29,
+   "items": 1525,
+   "errors": 59
   },
   "direct:google": {
    "ok": 1,
@@ -91,7 +138,7 @@
   },
   "direct:lever": {
    "ok": 137,
-   "items": 6606,
+   "items": 7064,
    "errors": 5
   },
   "direct:workable": {
@@ -100,9 +147,9 @@
    "errors": 6
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 464,
-   "errors": 0
+   "ok": 9,
+   "items": 407,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 61,
@@ -161,32 +208,32 @@
   }
  },
  "blocked_families": [],
- "errors": 395,
+ "errors": 363,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 966,
+ "skipped_out_of_time": 985,
  "family_seconds": {
-  "jibe": 3539,
-  "workday": 1780,
-  "lever": 261,
-  "oracle": 135,
-  "greenhouse": 73,
-  "ashby": 69,
-  "successfactors": 40,
-  "eightfold": 32,
-  "smartrecruiters": 27,
-  "bamboohr": 22,
-  "avature": 16,
+  "jibe": 3536,
+  "workday": 1744,
+  "lever": 216,
+  "oracle": 121,
+  "greenhouse": 50,
+  "eightfold": 47,
+  "ashby": 40,
+  "successfactors": 38,
+  "smartrecruiters": 24,
+  "bamboohr": 15,
+  "avature": 13,
   "rippling": 13,
-  "workable": 12,
-  "icims": 11,
-  "tiktok": 5,
+  "icims": 10,
+  "workable": 7,
+  "tiktok": 4,
   "google": 3,
-  "ibm": 3,
+  "ibm": 2,
   "deshaw": 2,
-  "amazon": 1,
-  "recruitee": 1,
   "talentbrew": 1,
+  "recruitee": 1,
+  "amazon": 1,
   "apple": 1
  }
 }
