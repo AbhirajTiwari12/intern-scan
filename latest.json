@@ -1,12 +1,12 @@
 {
- "run_utc": "2026-12-24T14:29:39Z",
- "elapsed_s": 303.3,
+ "run_utc": "2026-12-24T14:39:50Z",
+ "elapsed_s": 303.1,
  "new_count": 0,
  "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18465,
+   "items": 18460,
    "errors": 0
   },
   "zapply": {
@@ -21,7 +21,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 306,
+   "items": 307,
    "errors": 0
   },
   "swejoblists": {
@@ -51,7 +51,7 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 39835,
+   "items": 39832,
    "errors": 19
   },
   "direct:ashby": {
@@ -70,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 14,
-   "items": 859,
-   "errors": 85
+   "ok": 18,
+   "items": 911,
+   "errors": 81
   },
   "direct:google": {
    "ok": 1,
@@ -90,14 +90,14 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 137,
-   "items": 7040,
-   "errors": 5
+   "ok": 138,
+   "items": 7112,
+   "errors": 4
   },
   "direct:workable": {
-   "ok": 0,
-   "items": 0,
-   "errors": 84
+   "ok": 78,
+   "items": 273,
+   "errors": 6
   },
   "direct:eightfold": {
    "ok": 10,
@@ -115,9 +115,9 @@
    "errors": 0
   },
   "direct:smartrecruiters": {
-   "ok": 98,
+   "ok": 99,
    "items": 4245,
-   "errors": 1
+   "errors": 0
   },
   "direct:avature": {
    "ok": 4,
@@ -126,7 +126,7 @@
   },
   "direct:oracle": {
    "ok": 102,
-   "items": 4263,
+   "items": 4264,
    "errors": 1
   },
   "direct:tiktok": {
@@ -151,7 +151,7 @@
   },
   "direct:bamboohr": {
    "ok": 47,
-   "items": 806,
+   "items": 805,
    "errors": 0
   },
   "direct:recruitee": {
@@ -161,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 469,
+ "errors": 385,
  "baseline_sources": [],
  "baseline_boards": 0,
  "skipped_out_of_time": 974,
  "family_seconds": {
-  "workable": 5051,
-  "jibe": 3535,
-  "workday": 1674,
-  "lever": 306,
-  "oracle": 133,
-  "successfactors": 75,
-  "ashby": 57,
-  "smartrecruiters": 50,
-  "greenhouse": 46,
-  "eightfold": 32,
-  "bamboohr": 23,
-  "avature": 17,
-  "rippling": 8,
-  "tiktok": 3,
-  "ibm": 3,
+  "jibe": 3537,
+  "workday": 1628,
+  "lever": 299,
+  "oracle": 130,
+  "greenhouse": 76,
+  "successfactors": 51,
+  "ashby": 50,
+  "eightfold": 46,
+  "smartrecruiters": 23,
+  "bamboohr": 17,
+  "avature": 15,
+  "icims": 12,
+  "rippling": 11,
+  "workable": 10,
+  "tiktok": 6,
+  "ibm": 4,
   "google": 3,
-  "icims": 2,
-  "recruitee": 2,
   "deshaw": 1,
   "talentbrew": 1,
+  "recruitee": 1,
   "amazon": 1,
-  "apple": 0
+  "apple": 1
  }
 }
