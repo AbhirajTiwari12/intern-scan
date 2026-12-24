@@ -1,12 +1,63 @@
 {
- "run_utc": "2026-12-24T11:54:26Z",
- "elapsed_s": 302.8,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-24T12:04:39Z",
+ "elapsed_s": 305.4,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "Guardant Health",
+   "title": "Performance Analytics Intern",
+   "location": "Palo Alto, CA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Performance-Analytics-Intern_R-101707-2",
+   "posted_utc": "2026-12-24T00:00Z",
+   "posted_hours_ago": 12.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-24T12:04Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Guardant Health",
+   "title": "Software AI Intern",
+   "location": "Palo Alto, CA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101696-1",
+   "posted_utc": "2026-12-24T00:00Z",
+   "posted_hours_ago": 12.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-24T12:04Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18458,
+   "items": 18460,
    "errors": 0
   },
   "zapply": {
@@ -51,7 +102,7 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 39846,
+   "items": 39845,
    "errors": 19
   },
   "direct:ashby": {
@@ -70,9 +121,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 14,
-   "items": 844,
-   "errors": 88
+   "ok": 11,
+   "items": 699,
+   "errors": 91
   },
   "direct:google": {
    "ok": 1,
@@ -91,7 +142,7 @@
   },
   "direct:lever": {
    "ok": 138,
-   "items": 7080,
+   "items": 6670,
    "errors": 4
   },
   "direct:workable": {
@@ -100,9 +151,9 @@
    "errors": 6
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 463,
-   "errors": 0
+   "ok": 9,
+   "items": 406,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 61,
@@ -161,32 +212,32 @@
   }
  },
  "blocked_families": [],
- "errors": 392,
+ "errors": 396,
  "baseline_sources": [],
  "baseline_boards": 0,
  "skipped_out_of_time": 971,
  "family_seconds": {
-  "jibe": 3542,
-  "workday": 1645,
-  "lever": 191,
-  "oracle": 121,
-  "greenhouse": 63,
-  "successfactors": 56,
-  "ashby": 51,
-  "eightfold": 37,
-  "smartrecruiters": 24,
-  "bamboohr": 18,
-  "avature": 16,
-  "icims": 12,
-  "rippling": 11,
-  "workable": 10,
-  "tiktok": 5,
-  "ibm": 2,
-  "google": 2,
-  "deshaw": 1,
+  "jibe": 3534,
+  "workday": 1693,
+  "lever": 237,
+  "oracle": 123,
+  "smartrecruiters": 48,
+  "successfactors": 46,
+  "eightfold": 46,
+  "ashby": 45,
+  "greenhouse": 38,
+  "avature": 14,
+  "ibm": 14,
+  "rippling": 13,
+  "bamboohr": 12,
+  "icims": 11,
+  "workable": 8,
+  "tiktok": 4,
+  "google": 3,
+  "deshaw": 2,
+  "talentbrew": 2,
   "amazon": 1,
   "recruitee": 1,
-  "apple": 1,
-  "talentbrew": 1
+  "apple": 1
  }
 }
