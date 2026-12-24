@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-24T00:19:07Z",
+ "generated_utc": "2026-12-24T00:29:23Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-24T00:14:03Z",
-  "elapsed_s": 303.3,
-  "new_count": 3,
-  "errors": 472,
+  "run_utc": "2026-12-24T00:24:17Z",
+  "elapsed_s": 305.5,
+  "new_count": 1,
+  "errors": 379,
   "blocked_families": [],
-  "skipped_out_of_time": 967,
-  "direct_boards_ok": 1429,
-  "direct_boards_errors": 472,
+  "skipped_out_of_time": 977,
+  "direct_boards_ok": 1512,
+  "direct_boards_errors": 379,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -21,7 +21,6 @@
    "GM",
    "Google DeepMind",
    "Groq",
-   "Hugging Face",
    "NVIDIA",
    "SIG",
    "xAI"
@@ -451,9 +450,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": false,
+   "ok": true,
    "postings": 0,
-   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Intrinsic",
@@ -742,8 +741,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 285,
+ "count": 286,
  "items": [
+  {
+   "company": "Cigna",
+   "title": "Operations Leadership Development Program (OLDP) Summer Intern",
+   "location": "Bloomfield, CT",
+   "tier": "G4",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Bloomfield-CT/Operations-Leadership-Development-Program--OLDP--Summer-Intern_26015512?utm_source=zapply",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-24T00:24Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-24T00:29Z",
+   "due_hour_utc": "2026-12-24T01:00Z",
+   "due_half_hour_utc": "2026-12-24T00:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-24T01:00Z"
+  },
   {
    "company": "OceanX",
    "title": "Ocean Data Applications Intern",
