@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-24T21:05:31Z",
+ "generated_utc": "2026-12-24T21:15:46Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-24T21:00:25Z",
+  "run_utc": "2026-12-24T21:10:41Z",
   "elapsed_s": 305.5,
-  "new_count": 5,
-  "errors": 392,
+  "new_count": 0,
+  "errors": 380,
   "blocked_families": [],
-  "skipped_out_of_time": 971,
-  "direct_boards_ok": 1505,
-  "direct_boards_errors": 392,
+  "skipped_out_of_time": 968,
+  "direct_boards_ok": 1520,
+  "direct_boards_errors": 380,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -577,7 +577,7 @@
    "company": "Roblox",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 256,
+   "postings": 255,
    "err": ""
   },
   {
