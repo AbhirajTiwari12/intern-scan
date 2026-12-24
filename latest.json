@@ -1,32 +1,8 @@
 {
- "run_utc": "2026-12-24T21:51:35Z",
+ "run_utc": "2026-12-24T22:01:52Z",
  "elapsed_s": 305.5,
- "new_count": 1,
- "new": [
-  {
-   "company": "Fannie Mae",
-   "title": "Cybersecurity Program Intern, Enterprise",
-   "location": "Reston, VA",
-   "tier": "G4",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/297?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-24T21:51Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": true
-  }
- ],
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -80,7 +56,7 @@
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16835,
+   "items": 16836,
    "errors": 18
   },
   "direct:apple": {
@@ -94,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 25,
-   "items": 1559,
-   "errors": 72
+   "ok": 15,
+   "items": 780,
+   "errors": 91
   },
   "direct:google": {
    "ok": 1,
@@ -114,9 +90,9 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7123,
-   "errors": 3
+   "ok": 136,
+   "items": 6794,
+   "errors": 6
   },
   "direct:workable": {
    "ok": 78,
@@ -124,9 +100,9 @@
    "errors": 6
   },
   "direct:eightfold": {
-   "ok": 9,
-   "items": 407,
-   "errors": 1
+   "ok": 10,
+   "items": 464,
+   "errors": 0
   },
   "direct:rippling": {
    "ok": 61,
@@ -164,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1132,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -175,7 +151,7 @@
   },
   "direct:bamboohr": {
    "ok": 47,
-   "items": 805,
+   "items": 806,
    "errors": 0
   },
   "direct:recruitee": {
@@ -185,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 375,
+ "errors": 397,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 976,
+ "skipped_out_of_time": 967,
  "family_seconds": {
-  "jibe": 3535,
-  "workday": 1797,
-  "lever": 153,
-  "oracle": 126,
-  "ashby": 51,
-  "greenhouse": 44,
-  "eightfold": 34,
-  "successfactors": 31,
-  "smartrecruiters": 22,
-  "avature": 13,
-  "rippling": 13,
-  "bamboohr": 12,
-  "icims": 8,
-  "workable": 7,
-  "tiktok": 4,
-  "google": 4,
+  "jibe": 3537,
+  "workday": 1790,
+  "lever": 282,
+  "oracle": 119,
+  "eightfold": 61,
+  "greenhouse": 55,
+  "successfactors": 54,
+  "ashby": 47,
+  "smartrecruiters": 25,
+  "icims": 14,
+  "bamboohr": 14,
+  "avature": 14,
+  "rippling": 11,
+  "workable": 8,
+  "tiktok": 5,
+  "google": 3,
   "deshaw": 2,
-  "talentbrew": 1,
   "amazon": 1,
-  "recruitee": 1,
+  "talentbrew": 1,
   "ibm": 1,
+  "recruitee": 1,
   "apple": 1
  }
 }
