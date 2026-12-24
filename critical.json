@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-24T16:28:04Z",
+ "generated_utc": "2026-12-24T16:38:22Z",
  "window_hours": 72,
  "rule": "Alert every row whose published_utc is after the last alert you sent (or, with no memory, in the 60 minutes before this run). published_utc is set once per posting, so a row never changes or comes back.",
- "count": 82,
+ "count": 81,
  "items": [
   {
    "company": "Tesla",
@@ -2443,36 +2443,6 @@
    "critical": true,
    "section": "critical",
    "published_utc": "2026-12-21T16:42Z",
-   "due_hour_utc": "2026-12-21T17:00Z",
-   "due_half_hour_utc": "2026-12-21T17:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-21T17:00Z"
-  },
-  {
-   "company": "Micron",
-   "title": "Equipment Engineer Intern - VMEC",
-   "location": "Manassas, VA - Fab 6",
-   "tier": "C+",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://micron.wd1.myworkdayjobs.com/external/job/Manassas-VA----Fab-6/Equipment-Engineer-Intern---VMEC_JR116573?utm_source=zapply",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-21T16:27Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": true,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-21T16:32Z",
    "due_hour_utc": "2026-12-21T17:00Z",
    "due_half_hour_utc": "2026-12-21T17:00Z",
    "fast": true,

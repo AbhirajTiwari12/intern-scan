@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-24T16:28:04Z",
+ "generated_utc": "2026-12-24T16:38:22Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-24T16:22:59Z",
+  "run_utc": "2026-12-24T16:33:16Z",
   "elapsed_s": 305.4,
   "new_count": 0,
-  "errors": 403,
+  "errors": 408,
   "blocked_families": [],
-  "skipped_out_of_time": 960,
-  "direct_boards_ok": 1505,
-  "direct_boards_errors": 403,
+  "skipped_out_of_time": 953,
+  "direct_boards_ok": 1507,
+  "direct_boards_errors": 408,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -741,7 +741,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 319,
+ "count": 317,
  "items": [
   {
    "company": "Evolve Technology",
@@ -10414,66 +10414,6 @@
    "due_hour_utc": "2026-12-21T17:00Z",
    "due_half_hour_utc": "2026-12-21T17:00Z",
    "fast": true,
-   "send_slot_utc": "2026-12-21T17:00Z"
-  },
-  {
-   "company": "Micron",
-   "title": "Equipment Engineer Intern - VMEC",
-   "location": "Manassas, VA - Fab 6",
-   "tier": "C+",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://micron.wd1.myworkdayjobs.com/external/job/Manassas-VA----Fab-6/Equipment-Engineer-Intern---VMEC_JR116573?utm_source=zapply",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-21T16:27Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": true,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-21T16:32Z",
-   "due_hour_utc": "2026-12-21T17:00Z",
-   "due_half_hour_utc": "2026-12-21T17:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-21T17:00Z"
-  },
-  {
-   "company": "Baxter International",
-   "title": "Co-op",
-   "location": "Skaneateles, NY",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/Skaneateles-NY/Co-op_JR-214871?utm_source=zapply",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-21T16:27Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-21T16:32Z",
-   "due_hour_utc": "2026-12-21T17:00Z",
-   "due_half_hour_utc": "2026-12-21T17:00Z",
-   "fast": false,
    "send_slot_utc": "2026-12-21T17:00Z"
   }
  ],
