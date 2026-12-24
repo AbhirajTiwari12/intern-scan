@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-24T13:32:17Z",
+ "generated_utc": "2026-12-24T13:42:30Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-24T13:27:14Z",
-  "elapsed_s": 303.3,
+  "run_utc": "2026-12-24T13:37:27Z",
+  "elapsed_s": 302.8,
   "new_count": 0,
-  "errors": 389,
+  "errors": 391,
   "blocked_families": [],
-  "skipped_out_of_time": 970,
-  "direct_boards_ok": 1509,
-  "direct_boards_errors": 389,
+  "skipped_out_of_time": 972,
+  "direct_boards_ok": 1505,
+  "direct_boards_errors": 391,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -122,7 +122,7 @@
    "company": "Stripe",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 726,
+   "postings": 725,
    "err": ""
   },
   {
@@ -213,7 +213,7 @@
    "company": "IMC",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 140,
+   "postings": 141,
    "err": ""
   },
   {
@@ -326,7 +326,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -741,7 +741,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 322,
+ "count": 321,
  "items": [
   {
    "company": "Guardant Health",
@@ -10531,36 +10531,6 @@
    "due_half_hour_utc": "2026-12-21T14:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-21T15:00Z"
-  },
-  {
-   "company": "Legrand",
-   "title": "Mechanical Engineer Intern",
-   "location": "Concord, NC, United States",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2322",
-   "posted_utc": "2026-12-21T12:00Z",
-   "posted_hours_ago": 1.5,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-21T13:32Z",
-   "terms": [],
-   "source": [
-    "direct:oracle"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-21T13:37Z",
-   "due_hour_utc": "2026-12-21T14:00Z",
-   "due_half_hour_utc": "2026-12-21T14:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-21T14:00Z"
   }
  ],
  "backfill_count": 16,
