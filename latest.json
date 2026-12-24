@@ -1,36 +1,12 @@
 {
- "run_utc": "2026-12-24T00:34:30Z",
- "elapsed_s": 303.2,
- "new_count": 1,
- "new": [
-  {
-   "company": "Intuitive Surgical",
-   "title": "AI Research Intern",
-   "location": "Sunnyvale, CA, us",
-   "tier": "B-",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://jobs.smartrecruiters.com/Intuitive/744000168821019",
-   "posted_utc": "2026-12-24T00:34Z",
-   "posted_hours_ago": 0.0,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-24T00:34Z",
-   "terms": [],
-   "source": [
-    "direct:smartrecruiters"
-   ],
-   "eligibility": "us_person",
-   "eligibility_note": "r status protected under federal, state, or local applicable laws. Mandatory Notices U.S. Export Controls Disclaimer: In accordance with the U.S. Export Administration Regulations (15 CFR \\u00a7",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-24T00:44:57Z",
+ "elapsed_s": 303.4,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18464,
+   "items": 18466,
    "errors": 0
   },
   "zapply": {
@@ -75,12 +51,12 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 39854,
+   "items": 39852,
    "errors": 19
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16827,
+   "items": 16828,
    "errors": 18
   },
   "direct:apple": {
@@ -94,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 32,
-   "items": 1501,
-   "errors": 57
+   "ok": 19,
+   "items": 1174,
+   "errors": 88
   },
   "direct:google": {
    "ok": 1,
@@ -114,9 +90,9 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7114,
-   "errors": 3
+   "ok": 138,
+   "items": 6950,
+   "errors": 4
   },
   "direct:workable": {
    "ok": 78,
@@ -124,9 +100,9 @@
    "errors": 6
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 463,
-   "errors": 0
+   "ok": 9,
+   "items": 393,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 61,
@@ -164,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1136,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -185,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 358,
+ "errors": 392,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 984,
+ "skipped_out_of_time": 966,
  "family_seconds": {
-  "jibe": 3539,
-  "workday": 1734,
-  "lever": 177,
-  "oracle": 130,
-  "eightfold": 70,
-  "greenhouse": 66,
-  "ashby": 47,
-  "successfactors": 45,
-  "smartrecruiters": 24,
-  "bamboohr": 19,
-  "avature": 15,
+  "jibe": 3511,
+  "workday": 1730,
+  "lever": 209,
+  "oracle": 122,
+  "eightfold": 46,
+  "successfactors": 42,
+  "ashby": 33,
+  "greenhouse": 27,
+  "smartrecruiters": 23,
+  "avature": 13,
   "rippling": 12,
-  "workable": 11,
-  "icims": 10,
+  "bamboohr": 12,
+  "workable": 7,
   "tiktok": 6,
-  "google": 2,
-  "ibm": 2,
-  "deshaw": 2,
-  "talentbrew": 2,
+  "ibm": 3,
+  "google": 3,
+  "talentbrew": 1,
+  "deshaw": 1,
+  "icims": 1,
   "amazon": 1,
   "recruitee": 1,
-  "apple": 1
+  "apple": 0
  }
 }
