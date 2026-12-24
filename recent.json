@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-24T19:53:36Z",
+ "generated_utc": "2026-12-24T20:03:57Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-24T19:48:31Z",
-  "elapsed_s": 304.5,
-  "new_count": 0,
-  "errors": 359,
+  "run_utc": "2026-12-24T19:58:54Z",
+  "elapsed_s": 303.3,
+  "new_count": 1,
+  "errors": 474,
   "blocked_families": [],
-  "skipped_out_of_time": 978,
-  "direct_boards_ok": 1531,
-  "direct_boards_errors": 359,
+  "skipped_out_of_time": 967,
+  "direct_boards_ok": 1427,
+  "direct_boards_errors": 474,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -21,6 +21,7 @@
    "GM",
    "Google DeepMind",
    "Groq",
+   "Hugging Face",
    "NVIDIA",
    "SIG",
    "xAI"
@@ -115,7 +116,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3634,
+   "postings": 3635,
    "err": ""
   },
   {
@@ -367,14 +368,14 @@
    "company": "Cohere",
    "ats": "ashby",
    "ok": true,
-   "postings": 140,
+   "postings": 141,
    "err": ""
   },
   {
    "company": "Commonwealth Fusion",
    "ats": "lever",
    "ok": true,
-   "postings": 139,
+   "postings": 138,
    "err": ""
   },
   {
@@ -450,9 +451,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": true,
+   "ok": false,
    "postings": 0,
-   "err": ""
+   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Intrinsic",
@@ -743,6 +744,36 @@
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
  "count": 294,
  "items": [
+  {
+   "company": "SOCOTEC Global",
+   "title": "Life Safety \u2013 Fire & Life Safety Engineering Intern",
+   "location": "Worcester, MA, United States; Coral Gables, FL, United States",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://swejoblists.com/jobs/life-safety-fire-life-safety-engineering-intern-socotec-global-54358?utm_source=github&utm_medium=readme&utm_campaign=internships",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-24T19:58Z",
+   "terms": [],
+   "source": [
+    "swejoblists"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-24T20:03Z",
+   "due_hour_utc": "2026-12-24T21:00Z",
+   "due_half_hour_utc": "2026-12-24T20:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-24T21:00Z"
+  },
   {
    "company": "West Monroe",
    "title": "2027 Cybersecurity & Cloud and Infrastructure Consulting Intern",
@@ -9687,36 +9718,6 @@
    "due_half_hour_utc": "2026-12-21T20:30Z",
    "fast": true,
    "send_slot_utc": "2026-12-21T20:30Z"
-  },
-  {
-   "company": "Voleon",
-   "title": "Operations Associate Intern",
-   "location": "Berkeley, CA",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://jobs.ashbyhq.com/voleon/0aecd38f-0338-4772-9523-99308a90a980",
-   "posted_utc": "2026-12-21T19:49Z",
-   "posted_hours_ago": 0.1,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-21T19:53Z",
-   "terms": [],
-   "source": [
-    "direct:ashby"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-21T19:58Z",
-   "due_hour_utc": "2026-12-21T20:00Z",
-   "due_half_hour_utc": "2026-12-21T20:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-21T20:00Z"
   }
  ],
  "backfill_count": 16,
