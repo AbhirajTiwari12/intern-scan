@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-24T15:10:40Z",
- "elapsed_s": 304.1,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-24T15:20:55Z",
+ "elapsed_s": 303.0,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Zions Bancorporation",
+   "title": "Software Engineer Intern",
+   "location": "Midvale, UT",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/28N?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-24T15:20Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -36,7 +60,7 @@
   },
   "vanshb03": {
    "ok": 1,
-   "items": 2549,
+   "items": 2550,
    "errors": 0
   },
   "speedyapply": {
@@ -51,7 +75,7 @@
   },
   "direct:greenhouse": {
    "ok": 500,
-   "items": 39826,
+   "items": 39818,
    "errors": 19
   },
   "direct:ashby": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 18,
-   "items": 921,
-   "errors": 89
+   "ok": 15,
+   "items": 908,
+   "errors": 90
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +114,9 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 133,
-   "items": 6794,
-   "errors": 9
+   "ok": 136,
+   "items": 6834,
+   "errors": 6
   },
   "direct:workable": {
    "ok": 78,
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1132,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 398,
+ "errors": 395,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 966,
+ "skipped_out_of_time": 968,
  "family_seconds": {
-  "jibe": 3542,
-  "workday": 1713,
-  "lever": 469,
-  "oracle": 140,
-  "successfactors": 70,
-  "greenhouse": 55,
-  "ashby": 50,
-  "eightfold": 39,
-  "smartrecruiters": 28,
-  "bamboohr": 24,
-  "avature": 17,
-  "workable": 14,
-  "icims": 9,
-  "rippling": 8,
-  "tiktok": 8,
-  "ibm": 5,
+  "jibe": 3541,
+  "workday": 1710,
+  "lever": 219,
+  "oracle": 128,
+  "greenhouse": 65,
+  "ashby": 41,
+  "successfactors": 40,
+  "smartrecruiters": 24,
+  "eightfold": 21,
+  "bamboohr": 17,
+  "avature": 16,
+  "rippling": 12,
+  "icims": 11,
+  "workable": 11,
+  "ibm": 9,
+  "tiktok": 7,
   "google": 3,
-  "deshaw": 2,
+  "deshaw": 1,
+  "amazon": 1,
   "recruitee": 1,
   "talentbrew": 1,
-  "amazon": 1,
-  "apple": 0
+  "apple": 1
  }
 }
