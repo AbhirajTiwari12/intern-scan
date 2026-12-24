@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-24T20:03:57Z",
+ "generated_utc": "2026-12-24T20:14:09Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-24T19:58:54Z",
-  "elapsed_s": 303.3,
-  "new_count": 1,
-  "errors": 474,
+  "run_utc": "2026-12-24T20:09:05Z",
+  "elapsed_s": 304.1,
+  "new_count": 3,
+  "errors": 383,
   "blocked_families": [],
-  "skipped_out_of_time": 967,
-  "direct_boards_ok": 1427,
-  "direct_boards_errors": 474,
+  "skipped_out_of_time": 973,
+  "direct_boards_ok": 1512,
+  "direct_boards_errors": 383,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -21,7 +21,6 @@
    "GM",
    "Google DeepMind",
    "Groq",
-   "Hugging Face",
    "NVIDIA",
    "SIG",
    "xAI"
@@ -354,7 +353,7 @@
    "company": "Brex",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 282,
+   "postings": 283,
    "err": ""
   },
   {
@@ -451,9 +450,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": false,
+   "ok": true,
    "postings": 0,
-   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Intrinsic",
@@ -744,6 +743,38 @@
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
  "count": 294,
  "items": [
+  {
+   "company": "Public Service Enterprise Group",
+   "title": "IT Intern - EAPS Integration",
+   "location": "Newark, NJ",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.pseg.com/job/Newark-Summer-2027-IT-Intern-EAPS-Integration-NJ-07101/1461230300/?ats=successfactors",
+   "posted_utc": "2026-12-24T19:45Z",
+   "posted_hours_ago": 0.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-24T20:09Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-24T20:14Z",
+   "due_hour_utc": "2026-12-24T21:00Z",
+   "due_half_hour_utc": "2026-12-24T20:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-24T21:00Z"
+  },
   {
    "company": "SOCOTEC Global",
    "title": "Life Safety \u2013 Fire & Life Safety Engineering Intern",
@@ -9688,40 +9719,74 @@
    "due_half_hour_utc": "2026-12-21T20:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-21T21:00Z"
-  },
+  }
+ ],
+ "backfill_count": 18,
+ "backfill": [
   {
-   "company": "TikTok",
-   "title": "Public Figure Program Manager Project Intern (TikTok - Operations - Emerging Verticals) - 2027 Start",
-   "location": "Los Angeles, California, United States of America",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
+   "company": "Brooklyn Public Library",
+   "title": "Web Applications Intern - Web Applications",
+   "location": "Brooklyn, NY",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
    "pursuing": false,
-   "url": "https://lifeattiktok.com/search/7720335628453775669",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-21T20:03Z",
-   "terms": [],
+   "url": "https://brooklynpubliclibrary.wd12.myworkdayjobs.com/BPL/job/Central-Library/SUNY-Summer-Intern--WebApps-_JR2026-438",
+   "posted_utc": "2026-12-15T00:00Z",
+   "posted_hours_ago": 236.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-24T20:09Z",
+   "terms": [
+    "Summer 2027"
+   ],
    "source": [
-    "direct:tiktok"
+    "simplify"
    ],
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
    "dc_area": false,
    "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-21T20:08Z",
-   "due_hour_utc": "2026-12-21T21:00Z",
-   "due_half_hour_utc": "2026-12-21T20:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-21T20:30Z"
-  }
- ],
- "backfill_count": 16,
- "backfill": [
+   "section": "3",
+   "published_utc": "2026-12-24T20:14Z",
+   "due_hour_utc": "2026-12-24T21:00Z",
+   "due_half_hour_utc": "2026-12-24T20:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-24T21:00Z"
+  },
+  {
+   "company": "Sunoco",
+   "title": "Data Analytics Intern",
+   "location": "Dallas, TX",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://energytransfer.wd503.myworkdayjobs.com/sunoco/job/Dallas-Texas/Intern---Data-Analytics_JR_2610003384-1",
+   "posted_utc": "2026-12-18T00:00Z",
+   "posted_hours_ago": 164.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-24T20:09Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-24T20:14Z",
+   "due_hour_utc": "2026-12-24T21:00Z",
+   "due_half_hour_utc": "2026-12-24T20:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-24T21:00Z"
+  },
   {
    "company": "Airbus",
    "title": "Summer Internship - Digital/AI Transformation",
