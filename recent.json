@@ -1,22 +1,23 @@
 {
- "generated_utc": "2026-12-25T03:57:34Z",
+ "generated_utc": "2026-12-25T04:07:49Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-25T03:52:29Z",
-  "elapsed_s": 305.5,
+  "run_utc": "2026-12-25T04:02:43Z",
+  "elapsed_s": 305.4,
   "new_count": 0,
-  "errors": 378,
+  "errors": 380,
   "blocked_families": [],
-  "skipped_out_of_time": 977,
-  "direct_boards_ok": 1513,
-  "direct_boards_errors": 378,
+  "skipped_out_of_time": 979,
+  "direct_boards_ok": 1509,
+  "direct_boards_errors": 380,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
    "Arm",
    "Boston Dynamics",
+   "Commonwealth Fusion",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -373,9 +374,9 @@
   {
    "company": "Commonwealth Fusion",
    "ats": "lever",
-   "ok": true,
+   "ok": false,
    "postings": 138,
-   "err": ""
+   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"cfsenergy\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Decagon",
