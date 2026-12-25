@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-25T04:44:04Z",
- "elapsed_s": 305.5,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-25T04:54:17Z",
+ "elapsed_s": 304.1,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "ZF",
+   "title": "Intern SCNI ELSA Support",
+   "location": "",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://jobs.zf.com/job/Shanghai-Intern-SCNI-ELSA-Support-SH-201814/1469313033/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-25T04:54Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -21,7 +45,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 287,
+   "items": 285,
    "errors": 0
   },
   "swejoblists": {
@@ -51,7 +75,7 @@
   },
   "direct:greenhouse": {
    "ok": 499,
-   "items": 39830,
+   "items": 39828,
    "errors": 20
   },
   "direct:ashby": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 25,
-   "items": 1204,
-   "errors": 74
+   "ok": 20,
+   "items": 1078,
+   "errors": 77
   },
   "direct:google": {
    "ok": 1,
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1132,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 378,
+ "errors": 380,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 974,
+ "skipped_out_of_time": 976,
  "family_seconds": {
   "jibe": 3536,
-  "workday": 1700,
+  "workday": 1665,
+  "lever": 170,
   "oracle": 136,
-  "lever": 134,
-  "ashby": 48,
-  "successfactors": 43,
-  "greenhouse": 43,
-  "eightfold": 24,
-  "smartrecruiters": 22,
-  "bamboohr": 13,
-  "icims": 13,
+  "greenhouse": 45,
+  "ashby": 39,
+  "eightfold": 29,
+  "successfactors": 27,
+  "smartrecruiters": 21,
+  "icims": 15,
+  "rippling": 14,
   "avature": 13,
-  "rippling": 12,
-  "tiktok": 9,
-  "ibm": 7,
+  "bamboohr": 13,
   "workable": 6,
+  "tiktok": 4,
   "google": 3,
+  "talentbrew": 2,
+  "ibm": 2,
   "deshaw": 2,
-  "amazon": 1,
   "recruitee": 1,
-  "talentbrew": 1,
+  "amazon": 1,
   "apple": 1
  }
 }
