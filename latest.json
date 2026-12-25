@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-25T15:20:30Z",
- "elapsed_s": 303.1,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-25T15:30:44Z",
+ "elapsed_s": 303.0,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Invenergy",
+   "title": "Intern, Electrical Engineering (Thermal)",
+   "location": "Chicago, IL",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://invenergyllc.wd1.myworkdayjobs.com/invenergycareers/job/Chicago-IL/Intern--Electrical-Engineering--Thermal-_R11535-1?utm_source=zapply",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-25T15:30Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,7 +75,7 @@
   },
   "direct:greenhouse": {
    "ok": 499,
-   "items": 39823,
+   "items": 39824,
    "errors": 20
   },
   "direct:ashby": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 17,
-   "items": 995,
-   "errors": 86
+   "ok": 24,
+   "items": 1236,
+   "errors": 83
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +114,9 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 138,
-   "items": 7016,
-   "errors": 4
+   "ok": 137,
+   "items": 6955,
+   "errors": 5
   },
   "direct:workable": {
    "ok": 78,
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1131,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 390,
+ "errors": 389,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 970,
+ "skipped_out_of_time": 966,
  "family_seconds": {
-  "jibe": 3535,
-  "workday": 1746,
-  "lever": 302,
-  "oracle": 124,
-  "eightfold": 44,
-  "greenhouse": 39,
-  "successfactors": 30,
-  "ashby": 28,
-  "smartrecruiters": 22,
-  "bamboohr": 13,
-  "avature": 13,
-  "rippling": 11,
-  "icims": 10,
-  "workable": 6,
-  "tiktok": 5,
-  "google": 2,
-  "deshaw": 1,
-  "ibm": 1,
-  "recruitee": 1,
+  "jibe": 3541,
+  "workday": 1675,
+  "lever": 297,
+  "oracle": 129,
+  "greenhouse": 77,
+  "successfactors": 57,
+  "ashby": 40,
+  "smartrecruiters": 28,
+  "eightfold": 20,
+  "bamboohr": 17,
+  "avature": 15,
+  "icims": 13,
+  "rippling": 12,
+  "workable": 11,
+  "tiktok": 7,
+  "ibm": 6,
+  "google": 3,
   "amazon": 1,
+  "recruitee": 1,
+  "deshaw": 1,
   "talentbrew": 1,
-  "apple": 0
+  "apple": 1
  }
 }
