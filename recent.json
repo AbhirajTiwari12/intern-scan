@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-25T21:36:26Z",
+ "generated_utc": "2026-12-25T21:46:52Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-25T21:31:23Z",
+  "run_utc": "2026-12-25T21:41:48Z",
   "elapsed_s": 303.4,
   "new_count": 0,
-  "errors": 484,
+  "errors": 395,
   "blocked_families": [],
-  "skipped_out_of_time": 954,
-  "direct_boards_ok": 1430,
-  "direct_boards_errors": 484,
+  "skipped_out_of_time": 968,
+  "direct_boards_ok": 1505,
+  "direct_boards_errors": 395,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -21,7 +21,6 @@
    "GM",
    "Google DeepMind",
    "Groq",
-   "Hugging Face",
    "NVIDIA",
    "SIG",
    "xAI"
@@ -451,9 +450,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": false,
+   "ok": true,
    "postings": 0,
-   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Intrinsic",
