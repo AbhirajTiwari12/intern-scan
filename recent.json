@@ -1,22 +1,21 @@
 {
- "generated_utc": "2026-12-24T23:59:48Z",
+ "generated_utc": "2026-12-25T00:10:04Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-24T23:54:44Z",
-  "elapsed_s": 304.0,
+  "run_utc": "2026-12-25T00:04:59Z",
+  "elapsed_s": 304.4,
   "new_count": 1,
-  "errors": 375,
+  "errors": 401,
   "blocked_families": [],
-  "skipped_out_of_time": 977,
-  "direct_boards_ok": 1516,
-  "direct_boards_errors": 375,
+  "skipped_out_of_time": 957,
+  "direct_boards_ok": 1510,
+  "direct_boards_errors": 401,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -326,7 +325,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -345,9 +344,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 74,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -741,8 +740,41 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 264,
+ "count": 263,
  "items": [
+  {
+   "company": "Dedicated Computing",
+   "title": "Component Engineering Intern - BOM Change and Lifecycle",
+   "location": "Waukesha, WI",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://ats.rippling.com/dedicated-computing-llc/jobs/12cf0792-f126-438b-b8a9-4366fe9104c9",
+   "posted_utc": "2026-12-24T23:35Z",
+   "posted_hours_ago": 0.5,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-25T00:04Z",
+   "terms": [
+    "Spring 2027",
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-25T00:10Z",
+   "due_hour_utc": "2026-12-25T01:00Z",
+   "due_half_hour_utc": "2026-12-25T00:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-25T01:00Z"
+  },
   {
    "company": "Evolv Technologies",
    "title": "Applied Scientist Intern, CV & Sensor Fusion",
@@ -8735,66 +8767,6 @@
    "due_half_hour_utc": "2026-12-22T00:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-22T01:00Z"
-  },
-  {
-   "company": "ASML",
-   "title": "Internship - Production Engineer (Optical/Mechanical)",
-   "location": "Wilton, CT, USA",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": true,
-   "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship----Production-Engineer--Optical-Mechanical-_J-00359993?utm_source=zapply",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-22T00:00Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-22T00:05Z",
-   "due_hour_utc": "2026-12-22T01:00Z",
-   "due_half_hour_utc": "2026-12-22T00:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-22T00:30Z"
-  },
-  {
-   "company": "ASML",
-   "title": "Internship- Society & Community Engagement",
-   "location": "San Jose, CA, USA; San Diego, CA, USA",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": true,
-   "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship--Society---Community-Engagement_J-00361971?utm_source=zapply",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-22T00:00Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-22T00:05Z",
-   "due_hour_utc": "2026-12-22T01:00Z",
-   "due_half_hour_utc": "2026-12-22T00:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-22T00:30Z"
   }
  ],
  "backfill_count": 14,
