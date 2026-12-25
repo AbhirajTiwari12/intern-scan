@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-25T18:00:19Z",
+ "generated_utc": "2026-12-25T18:10:35Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-25T17:55:16Z",
-  "elapsed_s": 302.9,
+  "run_utc": "2026-12-25T18:05:31Z",
+  "elapsed_s": 304.5,
   "new_count": 0,
-  "errors": 398,
+  "errors": 392,
   "blocked_families": [],
-  "skipped_out_of_time": 967,
-  "direct_boards_ok": 1503,
-  "direct_boards_errors": 398,
+  "skipped_out_of_time": 972,
+  "direct_boards_ok": 1504,
+  "direct_boards_errors": 392,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -22,6 +22,7 @@
    "Google DeepMind",
    "Groq",
    "NVIDIA",
+   "Palantir",
    "SIG",
    "xAI"
   ]
@@ -527,9 +528,9 @@
   {
    "company": "Palantir",
    "ats": "lever",
-   "ok": true,
+   "ok": false,
    "postings": 315,
-   "err": ""
+   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"palantir\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Periodic Labs",
@@ -741,7 +742,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 266,
+ "count": 265,
  "items": [
   {
    "company": "Siemens",
@@ -8865,36 +8866,6 @@
    "due_half_hour_utc": "2026-12-22T18:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-22T19:00Z"
-  },
-  {
-   "company": "Astera Labs",
-   "title": "Research Intern",
-   "location": "Alameda",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://jobs.ashbyhq.com/astera/c032a5c7-56f7-4fa7-a172-9375172fe2ae",
-   "posted_utc": "2026-12-22T17:56Z",
-   "posted_hours_ago": 0.1,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-22T18:02Z",
-   "terms": [],
-   "source": [
-    "direct:ashby"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-22T18:07Z",
-   "due_hour_utc": "2026-12-22T19:00Z",
-   "due_half_hour_utc": "2026-12-22T18:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-22T18:30Z"
   }
  ],
  "backfill_count": 14,
