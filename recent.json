@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-25T02:03:51Z",
+ "generated_utc": "2026-12-25T02:14:05Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-25T01:58:48Z",
-  "elapsed_s": 303.3,
+  "run_utc": "2026-12-25T02:09:02Z",
+  "elapsed_s": 303.2,
   "new_count": 0,
-  "errors": 468,
+  "errors": 398,
   "blocked_families": [],
-  "skipped_out_of_time": 968,
-  "direct_boards_ok": 1432,
-  "direct_boards_errors": 468,
+  "skipped_out_of_time": 961,
+  "direct_boards_ok": 1509,
+  "direct_boards_errors": 398,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -21,7 +21,6 @@
    "GM",
    "Google DeepMind",
    "Groq",
-   "Hugging Face",
    "NVIDIA",
    "SIG",
    "xAI"
@@ -327,7 +326,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -451,9 +450,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": false,
+   "ok": true,
    "postings": 0,
-   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Intrinsic",
@@ -742,7 +741,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 256,
+ "count": 255,
  "items": [
   {
    "company": "Tesla",
@@ -8507,36 +8506,6 @@
    "critical": false,
    "section": "4",
    "published_utc": "2026-12-22T02:29Z",
-   "due_hour_utc": "2026-12-22T03:00Z",
-   "due_half_hour_utc": "2026-12-22T02:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-22T03:00Z"
-  },
-  {
-   "company": "Parsons",
-   "title": "SOX Intern Summer 2027 (6 months)",
-   "location": "Remote (Any Location), R189390",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://parsons.wd5.myworkdayjobs.com/search/job/US---Remote-Any-Location/SOX-Intern-Summer-2027--6-months-_R189390?utm_source=zapply",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-22T02:03Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": true,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-22T02:08Z",
    "due_hour_utc": "2026-12-22T03:00Z",
    "due_half_hour_utc": "2026-12-22T02:30Z",
    "fast": false,
