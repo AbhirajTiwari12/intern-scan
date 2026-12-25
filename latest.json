@@ -1,6 +1,6 @@
 {
- "run_utc": "2026-12-25T16:22:25Z",
- "elapsed_s": 304.5,
+ "run_utc": "2026-12-25T16:32:38Z",
+ "elapsed_s": 302.9,
  "new_count": 0,
  "new": [],
  "sources": {
@@ -70,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 23,
-   "items": 1142,
-   "errors": 63
+   "ok": 16,
+   "items": 723,
+   "errors": 86
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +90,9 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 136,
-   "items": 6985,
-   "errors": 6
+   "ok": 139,
+   "items": 7128,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 78,
@@ -100,9 +100,9 @@
    "errors": 6
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 460,
-   "errors": 0
+   "ok": 9,
+   "items": 396,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 61,
@@ -140,14 +140,14 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1131,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
-   "ok": 0,
-   "items": 0,
-   "errors": 1
+   "ok": 1,
+   "items": 192,
+   "errors": 0
   },
   "direct:bamboohr": {
    "ok": 47,
@@ -161,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 370,
+ "errors": 391,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 987,
+ "skipped_out_of_time": 971,
  "family_seconds": {
-  "jibe": 3536,
-  "workday": 1694,
-  "lever": 266,
-  "oracle": 120,
-  "greenhouse": 49,
-  "ashby": 46,
-  "eightfold": 31,
-  "successfactors": 28,
-  "smartrecruiters": 25,
-  "ibm": 20,
-  "bamboohr": 15,
-  "avature": 14,
+  "jibe": 3539,
+  "workday": 1642,
+  "lever": 188,
+  "oracle": 138,
+  "greenhouse": 70,
+  "successfactors": 58,
+  "ashby": 54,
+  "eightfold": 45,
+  "smartrecruiters": 28,
+  "bamboohr": 21,
+  "avature": 16,
   "rippling": 12,
+  "workable": 12,
   "icims": 12,
-  "workable": 8,
-  "tiktok": 8,
-  "google": 3,
-  "deshaw": 2,
-  "talentbrew": 1,
+  "tiktok": 5,
+  "google": 2,
+  "ibm": 2,
+  "recruitee": 2,
+  "talentbrew": 2,
+  "deshaw": 1,
   "amazon": 1,
-  "recruitee": 1,
   "apple": 1
  }
 }
