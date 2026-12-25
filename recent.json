@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-25T19:43:02Z",
+ "generated_utc": "2026-12-25T19:53:17Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-25T19:37:57Z",
-  "elapsed_s": 304.6,
-  "new_count": 4,
-  "errors": 391,
+  "run_utc": "2026-12-25T19:48:12Z",
+  "elapsed_s": 305.5,
+  "new_count": 0,
+  "errors": 387,
   "blocked_families": [],
-  "skipped_out_of_time": 969,
-  "direct_boards_ok": 1508,
-  "direct_boards_errors": 391,
+  "skipped_out_of_time": 974,
+  "direct_boards_ok": 1507,
+  "direct_boards_errors": 387,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -741,7 +741,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 268,
+ "count": 267,
  "items": [
   {
    "company": "Stellantis",
@@ -8929,36 +8929,6 @@
    "due_half_hour_utc": "2026-12-22T20:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-22T21:00Z"
-  },
-  {
-   "company": "Erie Insurance",
-   "title": "Intern II (Community Outreach)",
-   "location": "",
-   "tier": "G4",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://jobs.erieinsurance.com/job/Erie-Intern-II-%28Community-Outreach%29-PA-16530/1460803500/",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-22T19:45Z",
-   "terms": [],
-   "source": [
-    "direct:successfactors"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-22T19:50Z",
-   "due_hour_utc": "2026-12-22T20:00Z",
-   "due_half_hour_utc": "2026-12-22T20:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-22T20:00Z"
   }
  ],
  "backfill_count": 16,
