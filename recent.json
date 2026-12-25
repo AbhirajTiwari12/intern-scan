@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-25T15:05:06Z",
+ "generated_utc": "2026-12-25T15:15:21Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-25T15:00:02Z",
-  "elapsed_s": 304.0,
-  "new_count": 0,
-  "errors": 377,
+  "run_utc": "2026-12-25T15:10:17Z",
+  "elapsed_s": 303.1,
+  "new_count": 4,
+  "errors": 399,
   "blocked_families": [],
-  "skipped_out_of_time": 975,
-  "direct_boards_ok": 1516,
-  "direct_boards_errors": 377,
+  "skipped_out_of_time": 967,
+  "direct_boards_ok": 1502,
+  "direct_boards_errors": 399,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -8078,8 +8078,136 @@
    "send_slot_utc": "2026-12-22T16:00Z"
   }
  ],
- "backfill_count": 10,
+ "backfill_count": 14,
  "backfill": [
+  {
+   "company": "Takeda",
+   "title": "Quality Systems Improvement Intern",
+   "location": "Lexington, MA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://takeda.wd502.myworkdayjobs.com/external/job/USA---MA---Hayden---45-55/XMLNAME-2027-Summer-Internship-Program--Quality-Systems---Data-Analytics-Intern_R0193710",
+   "posted_utc": "2026-12-16T00:00Z",
+   "posted_hours_ago": 231.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-25T15:10Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-25T15:15Z",
+   "due_hour_utc": "2026-12-25T16:00Z",
+   "due_half_hour_utc": "2026-12-25T15:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-25T16:00Z"
+  },
+  {
+   "company": "Takeda",
+   "title": "Quality Systems Intern",
+   "location": "Lexington, MA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://takeda.wd502.myworkdayjobs.com/external/job/USA---MA---Lexington---BIO-OPS/XMLNAME-2027-Summer-Internship-Program--Quality-Systems-Intern_R0193999",
+   "posted_utc": "2026-12-16T00:00Z",
+   "posted_hours_ago": 231.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-25T15:10Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-25T15:15Z",
+   "due_hour_utc": "2026-12-25T16:00Z",
+   "due_half_hour_utc": "2026-12-25T15:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-25T16:00Z"
+  },
+  {
+   "company": "Takeda",
+   "title": "Deviation Data Analysis and Continuous Improvement Intern",
+   "location": "Brooklyn Park, MN",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://takeda.wd502.myworkdayjobs.com/external/job/Brooklyn-Park-MN/XMLNAME-2027-Summer-Internship-Program--Deviation-Data-Analysis-and-Continuous-Improvement-Intern_R0193743",
+   "posted_utc": "2026-12-22T00:00Z",
+   "posted_hours_ago": 87.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-25T15:10Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-25T15:15Z",
+   "due_hour_utc": "2026-12-25T16:00Z",
+   "due_half_hour_utc": "2026-12-25T15:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-25T16:00Z"
+  },
+  {
+   "company": "Takeda",
+   "title": "Manufacturing Science AI/ML Intern",
+   "location": "Round Lake, IL",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://takeda.wd502.myworkdayjobs.com/external/job/USA---IL---Round-Lake---Drug-Delivery/XMLNAME-2027-Summer-Internship-Program--Manufacturing-Science-AI-ML-Intern_R0193740",
+   "posted_utc": "2026-12-23T00:00Z",
+   "posted_hours_ago": 63.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-25T15:10Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-25T15:15Z",
+   "due_hour_utc": "2026-12-25T16:00Z",
+   "due_half_hour_utc": "2026-12-25T15:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-25T16:00Z"
+  },
   {
    "company": "Primordiant",
    "title": "Robot Software Intern",

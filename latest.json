@@ -1,12 +1,113 @@
 {
- "run_utc": "2026-12-25T15:00:02Z",
- "elapsed_s": 304.0,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-25T15:10:17Z",
+ "elapsed_s": 303.1,
+ "new_count": 4,
+ "new": [
+  {
+   "company": "Takeda",
+   "title": "Quality Systems Improvement Intern",
+   "location": "Lexington, MA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://takeda.wd502.myworkdayjobs.com/external/job/USA---MA---Hayden---45-55/XMLNAME-2027-Summer-Internship-Program--Quality-Systems---Data-Analytics-Intern_R0193710",
+   "posted_utc": "2026-12-16T00:00Z",
+   "posted_hours_ago": 231.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-25T15:10Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Takeda",
+   "title": "Quality Systems Intern",
+   "location": "Lexington, MA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://takeda.wd502.myworkdayjobs.com/external/job/USA---MA---Lexington---BIO-OPS/XMLNAME-2027-Summer-Internship-Program--Quality-Systems-Intern_R0193999",
+   "posted_utc": "2026-12-16T00:00Z",
+   "posted_hours_ago": 231.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-25T15:10Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Takeda",
+   "title": "Deviation Data Analysis and Continuous Improvement Intern",
+   "location": "Brooklyn Park, MN",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://takeda.wd502.myworkdayjobs.com/external/job/Brooklyn-Park-MN/XMLNAME-2027-Summer-Internship-Program--Deviation-Data-Analysis-and-Continuous-Improvement-Intern_R0193743",
+   "posted_utc": "2026-12-22T00:00Z",
+   "posted_hours_ago": 87.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-25T15:10Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Takeda",
+   "title": "Manufacturing Science AI/ML Intern",
+   "location": "Round Lake, IL",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://takeda.wd502.myworkdayjobs.com/external/job/USA---IL---Round-Lake---Drug-Delivery/XMLNAME-2027-Summer-Internship-Program--Manufacturing-Science-AI-ML-Intern_R0193740",
+   "posted_utc": "2026-12-23T00:00Z",
+   "posted_hours_ago": 63.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-25T15:10Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18432,
+   "items": 18443,
    "errors": 0
   },
   "zapply": {
@@ -70,9 +171,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 29,
-   "items": 1362,
-   "errors": 69
+   "ok": 10,
+   "items": 570,
+   "errors": 96
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +191,9 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 135,
-   "items": 6938,
-   "errors": 7
+   "ok": 139,
+   "items": 7127,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 78,
@@ -100,9 +201,9 @@
    "errors": 6
   },
   "direct:eightfold": {
-   "ok": 9,
-   "items": 403,
-   "errors": 1
+   "ok": 10,
+   "items": 460,
+   "errors": 0
   },
   "direct:rippling": {
    "ok": 61,
@@ -161,32 +262,32 @@
   }
  },
  "blocked_families": [],
- "errors": 377,
+ "errors": 399,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 975,
+ "skipped_out_of_time": 967,
  "family_seconds": {
-  "jibe": 3537,
-  "workday": 1703,
-  "lever": 445,
-  "oracle": 130,
-  "eightfold": 78,
-  "greenhouse": 67,
-  "ashby": 51,
-  "successfactors": 43,
-  "smartrecruiters": 39,
-  "bamboohr": 16,
-  "avature": 15,
-  "rippling": 11,
-  "workable": 11,
-  "icims": 9,
-  "tiktok": 7,
+  "jibe": 3543,
+  "workday": 1676,
+  "lever": 188,
+  "oracle": 139,
+  "successfactors": 53,
+  "greenhouse": 52,
+  "ashby": 49,
+  "eightfold": 39,
+  "smartrecruiters": 33,
+  "bamboohr": 22,
+  "avature": 17,
+  "workable": 14,
+  "icims": 12,
+  "rippling": 8,
+  "tiktok": 5,
   "google": 3,
-  "deshaw": 2,
-  "ibm": 1,
-  "amazon": 1,
+  "ibm": 2,
+  "deshaw": 1,
   "recruitee": 1,
+  "amazon": 1,
   "talentbrew": 1,
-  "apple": 1
+  "apple": 0
  }
 }
