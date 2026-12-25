@@ -1,12 +1,38 @@
 {
- "run_utc": "2026-12-25T00:25:49Z",
- "elapsed_s": 303.3,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-25T00:36:09Z",
+ "elapsed_s": 303.1,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Primordiant",
+   "title": "Robot Software Intern",
+   "location": "Menlo Park, CA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.ashbyhq.com/primordiant/947178f1-64d1-461c-a494-92557c7e3538/application?embed=true",
+   "posted_utc": "2026-12-23T00:00Z",
+   "posted_hours_ago": 48.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-25T00:36Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18441,
+   "items": 18446,
    "errors": 0
   },
   "zapply": {
@@ -70,9 +96,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 20,
-   "items": 984,
-   "errors": 94
+   "ok": 23,
+   "items": 1551,
+   "errors": 73
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +116,9 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7127,
-   "errors": 3
+   "ok": 138,
+   "items": 6989,
+   "errors": 4
   },
   "direct:workable": {
    "ok": 78,
@@ -140,9 +166,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 46,
-   "items": 882,
-   "errors": 14
+   "ok": 58,
+   "items": 1132,
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +187,32 @@
   }
  },
  "blocked_families": [],
- "errors": 409,
+ "errors": 377,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 959,
+ "skipped_out_of_time": 977,
  "family_seconds": {
-  "jibe": 3537,
-  "workday": 1711,
-  "successfactors": 287,
-  "oracle": 131,
-  "lever": 122,
-  "eightfold": 55,
-  "ashby": 50,
-  "greenhouse": 44,
-  "smartrecruiters": 30,
-  "bamboohr": 21,
-  "avature": 16,
-  "workable": 14,
-  "rippling": 8,
-  "ibm": 4,
+  "jibe": 3539,
+  "workday": 1640,
+  "lever": 214,
+  "oracle": 124,
+  "greenhouse": 67,
+  "successfactors": 56,
+  "ashby": 46,
+  "smartrecruiters": 24,
+  "eightfold": 19,
+  "bamboohr": 18,
+  "avature": 14,
+  "rippling": 11,
+  "icims": 10,
+  "workable": 10,
   "tiktok": 4,
   "google": 3,
-  "icims": 2,
-  "recruitee": 2,
-  "deshaw": 2,
-  "talentbrew": 1,
+  "ibm": 2,
+  "deshaw": 1,
+  "recruitee": 1,
   "amazon": 1,
-  "apple": 0
+  "talentbrew": 1,
+  "apple": 1
  }
 }

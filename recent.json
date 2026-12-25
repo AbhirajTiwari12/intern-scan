@@ -1,27 +1,26 @@
 {
- "generated_utc": "2026-12-25T00:30:52Z",
+ "generated_utc": "2026-12-25T00:41:12Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-25T00:25:49Z",
-  "elapsed_s": 303.3,
-  "new_count": 0,
-  "errors": 409,
+  "run_utc": "2026-12-25T00:36:09Z",
+  "elapsed_s": 303.1,
+  "new_count": 1,
+  "errors": 377,
   "blocked_families": [],
-  "skipped_out_of_time": 959,
-  "direct_boards_ok": 1500,
-  "direct_boards_errors": 409,
+  "skipped_out_of_time": 977,
+  "direct_boards_ok": 1514,
+  "direct_boards_errors": 377,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
    "Arm",
-   "Boston Dynamics",
+   "Commonwealth Fusion",
    "Cursor",
    "GM",
    "Google DeepMind",
    "Groq",
-   "NVIDIA",
    "SIG",
    "xAI"
   ]
@@ -100,9 +99,9 @@
   {
    "company": "NVIDIA",
    "ats": "workday",
-   "ok": false,
-   "postings": 264,
-   "err": "myworkdayjobs.com\", \"site\": \"NVIDIAExternalCareerSite\", \"tenant\": \"nvidia\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "postings": 263,
+   "err": ""
   },
   {
    "company": "Physical Intelligence",
@@ -326,7 +325,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -345,9 +344,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 74,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -373,9 +372,9 @@
   {
    "company": "Commonwealth Fusion",
    "ats": "lever",
-   "ok": true,
+   "ok": false,
    "postings": 138,
-   "err": ""
+   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"cfsenergy\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Decagon",
@@ -741,7 +740,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 255,
+ "count": 254,
  "items": [
   {
    "company": "Dedicated Computing",
@@ -8488,24 +8487,29 @@
    "due_half_hour_utc": "2026-12-22T01:00Z",
    "fast": false,
    "send_slot_utc": "2026-12-22T01:00Z"
-  },
+  }
+ ],
+ "backfill_count": 14,
+ "backfill": [
   {
-   "company": "NREL",
-   "title": "Post-Undergraduate Intern (Year-Round) Chemical Engineering",
-   "location": "Golden, CO",
+   "company": "Primordiant",
+   "title": "Robot Software Intern",
+   "location": "Menlo Park, CA",
    "tier": "unrated",
    "group": "3",
    "crucial": false,
    "group_label": "Group 3 (smaller company)",
    "pursuing": false,
-   "url": "https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Post-Undergraduate-Intern--Year-Round--Chemical-Engineering_R14707?utm_source=zapply",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-22T00:31Z",
-   "terms": [],
+   "url": "https://jobs.ashbyhq.com/primordiant/947178f1-64d1-461c-a494-92557c7e3538/application?embed=true",
+   "posted_utc": "2026-12-23T00:00Z",
+   "posted_hours_ago": 48.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-25T00:36Z",
+   "terms": [
+    "N/A"
+   ],
    "source": [
-    "zapply"
+    "simplify"
    ],
    "eligibility": "unknown",
    "eligibility_note": "",
@@ -8513,15 +8517,12 @@
    "dc_area": false,
    "critical": false,
    "section": "3",
-   "published_utc": "2026-12-22T00:36Z",
-   "due_hour_utc": "2026-12-22T01:00Z",
-   "due_half_hour_utc": "2026-12-22T01:00Z",
+   "published_utc": "2026-12-25T00:41Z",
+   "due_hour_utc": "2026-12-25T01:00Z",
+   "due_half_hour_utc": "2026-12-25T01:00Z",
    "fast": false,
-   "send_slot_utc": "2026-12-22T01:00Z"
-  }
- ],
- "backfill_count": 13,
- "backfill": [
+   "send_slot_utc": "2026-12-25T01:00Z"
+  },
   {
    "company": "Lithium Americas",
    "title": "Data Analyst Intern",
