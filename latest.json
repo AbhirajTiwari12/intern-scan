@@ -1,34 +1,8 @@
 {
- "run_utc": "2026-12-25T02:40:03Z",
- "elapsed_s": 303.4,
- "new_count": 1,
- "new": [
-  {
-   "company": "American Trim",
-   "title": "Artificial Intelligence Co-op",
-   "location": "Sidney, OH",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://recruiting.ultipro.com/AME1019ATRIM/JobBoard/aaa852d2-904e-4404-82b8-ad599bf423dc/OpportunityDetail?opportunityId=b48e4d78-bcff-468a-9403-6468abeb768d",
-   "posted_utc": "2026-12-25T02:04Z",
-   "posted_hours_ago": 0.6,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-25T02:40Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-25T02:50:39Z",
+ "elapsed_s": 303.3,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -96,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 18,
-   "items": 865,
-   "errors": 86
+   "ok": 17,
+   "items": 910,
+   "errors": 92
   },
   "direct:google": {
    "ok": 1,
@@ -121,9 +95,9 @@
    "errors": 3
   },
   "direct:workable": {
-   "ok": 78,
-   "items": 273,
-   "errors": 6
+   "ok": 0,
+   "items": 0,
+   "errors": 84
   },
   "direct:eightfold": {
    "ok": 10,
@@ -187,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 388,
+ "errors": 472,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 969,
+ "skipped_out_of_time": 964,
  "family_seconds": {
-  "jibe": 3537,
-  "workday": 1774,
-  "lever": 319,
-  "oracle": 130,
-  "successfactors": 65,
-  "ashby": 59,
-  "greenhouse": 46,
-  "smartrecruiters": 27,
-  "bamboohr": 23,
-  "eightfold": 22,
+  "workable": 5050,
+  "jibe": 3536,
+  "workday": 1673,
+  "oracle": 133,
+  "lever": 124,
+  "successfactors": 53,
+  "greenhouse": 44,
+  "ashby": 41,
+  "eightfold": 30,
+  "smartrecruiters": 26,
+  "bamboohr": 21,
   "avature": 16,
-  "workable": 13,
-  "rippling": 8,
+  "rippling": 7,
   "tiktok": 5,
-  "ibm": 3,
   "google": 3,
+  "ibm": 2,
   "icims": 2,
   "deshaw": 1,
   "recruitee": 1,
-  "amazon": 1,
   "talentbrew": 1,
-  "apple": 0
+  "amazon": 1,
+  "apple": 1
  }
 }
