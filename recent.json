@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-25T10:28:02Z",
+ "generated_utc": "2026-12-25T10:38:15Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-25T10:22:59Z",
-  "elapsed_s": 303.0,
+  "run_utc": "2026-12-25T10:33:11Z",
+  "elapsed_s": 304.0,
   "new_count": 0,
-  "errors": 384,
+  "errors": 393,
   "blocked_families": [],
-  "skipped_out_of_time": 972,
-  "direct_boards_ok": 1512,
-  "direct_boards_errors": 384,
+  "skipped_out_of_time": 970,
+  "direct_boards_ok": 1505,
+  "direct_boards_errors": 393,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -741,7 +741,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 248,
+ "count": 247,
  "items": [
   {
    "company": "Corning",
@@ -8251,36 +8251,6 @@
    "due_hour_utc": "2026-12-22T11:00Z",
    "due_half_hour_utc": "2026-12-22T11:00Z",
    "fast": true,
-   "send_slot_utc": "2026-12-22T11:00Z"
-  },
-  {
-   "company": "Indiana Department of Health",
-   "title": "Governor's Intern, Office of Data and Analytics",
-   "location": "Indianapolis, IN",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/26s?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-22T10:28Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-22T10:33Z",
-   "due_hour_utc": "2026-12-22T11:00Z",
-   "due_half_hour_utc": "2026-12-22T11:00Z",
-   "fast": false,
    "send_slot_utc": "2026-12-22T11:00Z"
   }
  ],
