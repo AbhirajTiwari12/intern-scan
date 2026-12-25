@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-25T18:31:05Z",
+ "generated_utc": "2026-12-25T18:41:16Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-25T18:25:59Z",
-  "elapsed_s": 305.4,
+  "run_utc": "2026-12-25T18:36:12Z",
+  "elapsed_s": 303.2,
   "new_count": 0,
-  "errors": 387,
+  "errors": 395,
   "blocked_families": [],
-  "skipped_out_of_time": 972,
+  "skipped_out_of_time": 964,
   "direct_boards_ok": 1509,
-  "direct_boards_errors": 387,
+  "direct_boards_errors": 395,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -741,7 +741,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 265,
+ "count": 264,
  "items": [
   {
    "company": "Synopsys",
@@ -8831,36 +8831,6 @@
    "critical": false,
    "section": "4",
    "published_utc": "2026-12-22T18:48Z",
-   "due_hour_utc": "2026-12-22T19:00Z",
-   "due_half_hour_utc": "2026-12-22T19:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-22T19:00Z"
-  },
-  {
-   "company": "Epiroc",
-   "title": "Production Engineer Intern (Summer 2027)",
-   "location": "",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://www.careerprofile.epiroc.com/job/Delhi-Production-Engineer-Intern-%28Summer-2027%29-IA-52223/1468799533/",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-22T18:33Z",
-   "terms": [],
-   "source": [
-    "direct:successfactors"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-22T18:38Z",
    "due_hour_utc": "2026-12-22T19:00Z",
    "due_half_hour_utc": "2026-12-22T19:00Z",
    "fast": false,
