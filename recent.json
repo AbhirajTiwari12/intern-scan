@@ -1,22 +1,21 @@
 {
- "generated_utc": "2026-12-25T07:23:18Z",
+ "generated_utc": "2026-12-25T07:33:32Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-25T07:18:14Z",
-  "elapsed_s": 304.1,
+  "run_utc": "2026-12-25T07:28:28Z",
+  "elapsed_s": 303.7,
   "new_count": 1,
-  "errors": 383,
+  "errors": 405,
   "blocked_families": [],
-  "skipped_out_of_time": 969,
-  "direct_boards_ok": 1516,
-  "direct_boards_errors": 383,
+  "skipped_out_of_time": 952,
+  "direct_boards_ok": 1511,
+  "direct_boards_errors": 405,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -345,9 +344,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 74,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -741,8 +740,40 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 246,
+ "count": 247,
  "items": [
+  {
+   "company": "Sargentlundy",
+   "title": "Software Engineer Intern (Summer 2027)",
+   "location": "Chicago, IL",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chicago-IL/Software-Engineer-Intern--Summer-2027-_JR-2026-25889",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-25T07:28Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "applyguy"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-25T07:33Z",
+   "due_hour_utc": "2026-12-25T08:00Z",
+   "due_half_hour_utc": "2026-12-25T08:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-25T08:00Z"
+  },
   {
    "company": "ZF",
    "title": "Cybersecurity Intern",
