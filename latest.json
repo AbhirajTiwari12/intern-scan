@@ -1,78 +1,8 @@
 {
- "run_utc": "2026-12-25T05:14:56Z",
- "elapsed_s": 304.5,
- "new_count": 3,
- "new": [
-  {
-   "company": "Cummins",
-   "title": "Finance Summer Internship Positions",
-   "location": "Columbus, IN, United States",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444379",
-   "posted_utc": "2026-12-25T12:00Z",
-   "posted_hours_ago": -6.8,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-25T05:14Z",
-   "terms": [],
-   "source": [
-    "direct:oracle"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "Cummins",
-   "title": "General Management Summer Internship Positions",
-   "location": "Columbus, IN, United States",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444388",
-   "posted_utc": "2026-12-25T12:00Z",
-   "posted_hours_ago": -6.8,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-25T05:14Z",
-   "terms": [],
-   "source": [
-    "direct:oracle"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "Cummins",
-   "title": "Ethics and Compliance Co-Op Positions",
-   "location": "Columbus, IN, United States",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444386",
-   "posted_utc": "2026-12-25T12:00Z",
-   "posted_hours_ago": -6.8,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-25T05:14Z",
-   "terms": [],
-   "source": [
-    "direct:oracle"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-25T05:25:09Z",
+ "elapsed_s": 304.4,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -86,7 +16,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 328,
+   "items": 329,
    "errors": 0
   },
   "applyguy": {
@@ -140,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 27,
-   "items": 1327,
-   "errors": 96
+   "ok": 16,
+   "items": 996,
+   "errors": 77
   },
   "direct:google": {
    "ok": 1,
@@ -211,7 +141,7 @@
   },
   "direct:successfactors": {
    "ok": 58,
-   "items": 1132,
+   "items": 1131,
    "errors": 2
   },
   "direct:ibm": {
@@ -231,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 400,
+ "errors": 381,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 950,
+ "skipped_out_of_time": 980,
  "family_seconds": {
-  "jibe": 3540,
-  "workday": 1798,
-  "lever": 181,
-  "oracle": 139,
-  "greenhouse": 74,
-  "ashby": 61,
-  "successfactors": 60,
+  "jibe": 3535,
+  "workday": 1725,
+  "lever": 163,
+  "oracle": 134,
+  "successfactors": 48,
+  "greenhouse": 39,
+  "ashby": 36,
   "eightfold": 31,
-  "smartrecruiters": 30,
-  "bamboohr": 22,
-  "avature": 16,
-  "rippling": 13,
-  "workable": 12,
-  "ibm": 9,
-  "icims": 8,
+  "smartrecruiters": 21,
+  "avature": 13,
+  "bamboohr": 12,
+  "icims": 12,
+  "rippling": 11,
+  "workable": 6,
   "tiktok": 6,
   "google": 3,
-  "amazon": 2,
-  "talentbrew": 2,
+  "ibm": 2,
   "deshaw": 2,
+  "amazon": 1,
+  "talentbrew": 1,
   "recruitee": 1,
-  "apple": 1
+  "apple": 0
  }
 }
