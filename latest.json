@@ -1,12 +1,38 @@
 {
- "run_utc": "2026-12-25T02:29:31Z",
- "elapsed_s": 305.5,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-25T02:40:03Z",
+ "elapsed_s": 303.4,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "American Trim",
+   "title": "Artificial Intelligence Co-op",
+   "location": "Sidney, OH",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://recruiting.ultipro.com/AME1019ATRIM/JobBoard/aaa852d2-904e-4404-82b8-ad599bf423dc/OpportunityDetail?opportunityId=b48e4d78-bcff-468a-9403-6468abeb768d",
+   "posted_utc": "2026-12-25T02:04Z",
+   "posted_hours_ago": 0.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-25T02:40Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18440,
+   "items": 18441,
    "errors": 0
   },
   "zapply": {
@@ -21,7 +47,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 289,
+   "items": 290,
    "errors": 0
   },
   "swejoblists": {
@@ -70,9 +96,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 32,
-   "items": 1258,
-   "errors": 66
+   "ok": 18,
+   "items": 865,
+   "errors": 86
   },
   "direct:google": {
    "ok": 1,
@@ -161,32 +187,32 @@
   }
  },
  "blocked_families": [],
- "errors": 368,
+ "errors": 388,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 975,
+ "skipped_out_of_time": 969,
  "family_seconds": {
-  "jibe": 3474,
-  "workday": 1691,
-  "lever": 180,
-  "oracle": 140,
-  "ashby": 45,
-  "greenhouse": 42,
-  "successfactors": 28,
-  "smartrecruiters": 23,
-  "eightfold": 20,
-  "icims": 18,
-  "bamboohr": 13,
-  "avature": 12,
-  "rippling": 12,
-  "tiktok": 8,
-  "workable": 6,
-  "ibm": 6,
-  "google": 4,
-  "talentbrew": 2,
-  "deshaw": 2,
+  "jibe": 3537,
+  "workday": 1774,
+  "lever": 319,
+  "oracle": 130,
+  "successfactors": 65,
+  "ashby": 59,
+  "greenhouse": 46,
+  "smartrecruiters": 27,
+  "bamboohr": 23,
+  "eightfold": 22,
+  "avature": 16,
+  "workable": 13,
+  "rippling": 8,
+  "tiktok": 5,
+  "ibm": 3,
+  "google": 3,
+  "icims": 2,
+  "deshaw": 1,
   "recruitee": 1,
   "amazon": 1,
+  "talentbrew": 1,
   "apple": 0
  }
 }
