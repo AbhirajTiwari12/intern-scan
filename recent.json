@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-26T23:28:17Z",
+ "generated_utc": "2026-12-26T23:38:32Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-26T23:23:12Z",
-  "elapsed_s": 304.2,
-  "new_count": 0,
-  "errors": 380,
+  "run_utc": "2026-12-26T23:33:27Z",
+  "elapsed_s": 304.5,
+  "new_count": 3,
+  "errors": 383,
   "blocked_families": [],
-  "skipped_out_of_time": 973,
+  "skipped_out_of_time": 970,
   "direct_boards_ok": 1515,
-  "direct_boards_errors": 380,
+  "direct_boards_errors": 383,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -741,8 +741,104 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 320,
+ "count": 322,
  "items": [
+  {
+   "company": "Brewer Science",
+   "title": "Electro-Mechanical Systems Intern",
+   "location": "Strafford, MO",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8acda110429450380142bb4441fe1efd&id=8a7887a8a1f5f44e01a20a292d4d3a91",
+   "posted_utc": "2026-12-26T23:03Z",
+   "posted_hours_ago": 0.5,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-26T23:33Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-26T23:38Z",
+   "due_hour_utc": "2026-12-27T00:00Z",
+   "due_half_hour_utc": "2026-12-27T00:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-27T00:00Z"
+  },
+  {
+   "company": "Fishbeck",
+   "title": "Data Science and AI/Machine Learning Intern",
+   "location": "Grand Rapids, MI",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882675847984a01586a96a318115f&id=8a7887a8a0abfc8001a0b5c434900421",
+   "posted_utc": "2026-12-26T23:08Z",
+   "posted_hours_ago": 0.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-26T23:33Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-26T23:38Z",
+   "due_hour_utc": "2026-12-27T00:00Z",
+   "due_half_hour_utc": "2026-12-27T00:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-27T00:00Z"
+  },
+  {
+   "company": "Advanced Assembly Products",
+   "title": "AI & Automation Engineer Intern",
+   "location": "Van Buren Twp, MI",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d094b427e80194b8fbcc3700f9&id=8a78879e9fd3ba5c019fd7b302796812",
+   "posted_utc": "2026-12-26T23:10Z",
+   "posted_hours_ago": 0.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-26T23:33Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-26T23:38Z",
+   "due_hour_utc": "2026-12-27T00:00Z",
+   "due_half_hour_utc": "2026-12-27T00:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-27T00:00Z"
+  },
   {
    "company": "PSEG",
    "title": "IT Intern, EAPS Integration",
@@ -10746,39 +10842,9 @@
    "due_half_hour_utc": "2026-12-24T00:00Z",
    "fast": false,
    "send_slot_utc": "2026-12-24T00:00Z"
-  },
-  {
-   "company": "Westinghouse Electric Company",
-   "title": "Summer Intern - Nuclear Core Design Engineering",
-   "location": "",
-   "tier": "unrated",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Nuclear-Core-Design-Engineering-PA-16066/1453379800/",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-23T23:32Z",
-   "terms": [],
-   "source": [
-    "direct:successfactors"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-23T23:37Z",
-   "due_hour_utc": "2026-12-24T00:00Z",
-   "due_half_hour_utc": "2026-12-24T00:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-24T00:00Z"
   }
  ],
- "backfill_count": 54,
+ "backfill_count": 53,
  "backfill": [
   {
    "company": "MP+F",
@@ -12471,36 +12537,6 @@
    "due_half_hour_utc": "2026-12-24T12:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-24T13:00Z"
-  },
-  {
-   "company": "Abridge",
-   "title": "Research Scientist Intern",
-   "location": "NYC Office",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://jobs.ashbyhq.com/Abridge/6c83323b-1d45-4da2-aa14-962dfaab5ce6",
-   "posted_utc": "2026-12-08T04:12Z",
-   "posted_hours_ago": 379.3,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-23T23:32Z",
-   "terms": [],
-   "source": [
-    "direct:ashby"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-23T23:37Z",
-   "due_hour_utc": "2026-12-24T00:00Z",
-   "due_half_hour_utc": "2026-12-24T00:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-24T00:00Z"
   }
  ]
 }
