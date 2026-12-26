@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-26T15:04:12Z",
+ "generated_utc": "2026-12-26T15:14:32Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-26T14:59:09Z",
-  "elapsed_s": 303.3,
+  "run_utc": "2026-12-26T15:09:26Z",
+  "elapsed_s": 305.5,
   "new_count": 0,
-  "errors": 400,
+  "errors": 390,
   "blocked_families": [],
-  "skipped_out_of_time": 966,
-  "direct_boards_ok": 1502,
-  "direct_boards_errors": 400,
+  "skipped_out_of_time": 970,
+  "direct_boards_ok": 1508,
+  "direct_boards_errors": 390,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -23,7 +23,6 @@
    "Groq",
    "NVIDIA",
    "SIG",
-   "SpaceX",
    "xAI"
   ]
  },
@@ -115,9 +114,9 @@
   {
    "company": "SpaceX",
    "ats": "greenhouse",
-   "ok": false,
+   "ok": true,
    "postings": 3636,
-   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"spacex\"}: TimeoutError The read operation timed out"
+   "err": ""
   },
   {
    "company": "Stripe",
@@ -327,7 +326,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
