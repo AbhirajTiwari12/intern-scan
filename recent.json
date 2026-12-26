@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-26T12:09:12Z",
+ "generated_utc": "2026-12-26T12:19:22Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-26T12:04:06Z",
-  "elapsed_s": 305.5,
-  "new_count": 0,
-  "errors": 424,
+  "run_utc": "2026-12-26T12:14:19Z",
+  "elapsed_s": 302.9,
+  "new_count": 12,
+  "errors": 402,
   "blocked_families": [],
-  "skipped_out_of_time": 956,
-  "direct_boards_ok": 1488,
-  "direct_boards_errors": 424,
+  "skipped_out_of_time": 972,
+  "direct_boards_ok": 1494,
+  "direct_boards_errors": 402,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -741,8 +741,264 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 310,
+ "count": 318,
  "items": [
+  {
+   "company": "The Energy Authority",
+   "title": "Energy Market Analytics Intern",
+   "location": "Bellevue, WA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=09dede8a-c0c9-4db8-a7e5-418d9ef9deb1&jobId=9202977653249_1&requisitionId=9202977653249_1",
+   "posted_utc": "2026-12-26T11:30Z",
+   "posted_hours_ago": 0.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-26T12:14Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-26T12:19Z",
+   "due_hour_utc": "2026-12-26T13:00Z",
+   "due_half_hour_utc": "2026-12-26T12:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-26T13:00Z"
+  },
+  {
+   "company": "Southwire",
+   "title": "Senior Analyst Intern - Quality Data & Systems",
+   "location": "Carrollton, GA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://careers.southwire.com/job/Carrollton-Senior-Analyst,-Quality-Data-&-Systems-GA-30117/1448901600/?ats=successfactors",
+   "posted_utc": "2026-12-26T11:34Z",
+   "posted_hours_ago": 0.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-26T12:14Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-26T12:19Z",
+   "due_hour_utc": "2026-12-26T13:00Z",
+   "due_half_hour_utc": "2026-12-26T12:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-26T13:00Z"
+  },
+  {
+   "company": "IPG Photonics",
+   "title": "Data Quality Analyst Co-op Intern",
+   "location": "Marlborough, MA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://myjobs.adp.com/ipgjobs/cx/job-details?reqId=5001229433800",
+   "posted_utc": "2026-12-26T11:34Z",
+   "posted_hours_ago": 0.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-26T12:14Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-26T12:19Z",
+   "due_hour_utc": "2026-12-26T13:00Z",
+   "due_half_hour_utc": "2026-12-26T12:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-26T13:00Z"
+  },
+  {
+   "company": "New York Power Authority",
+   "title": "AI Engineer Intern",
+   "location": "White Plains, NY",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://careers.nypa.gov/job/White-Plains-AI-Engineer-Intern-NY-10601/1448789900/?ats=successfactors",
+   "posted_utc": "2026-12-26T11:34Z",
+   "posted_hours_ago": 0.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-26T12:14Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-26T12:19Z",
+   "due_hour_utc": "2026-12-26T13:00Z",
+   "due_half_hour_utc": "2026-12-26T12:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-26T13:00Z"
+  },
+  {
+   "company": "New York Power Authority",
+   "title": "Data Management Intern",
+   "location": "White Plains, NY",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://careers.nypa.gov/job/White-Plains-Data-Management-Intern-NY-10601/1448789800/?ats=successfactors",
+   "posted_utc": "2026-12-26T11:34Z",
+   "posted_hours_ago": 0.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-26T12:14Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-26T12:19Z",
+   "due_hour_utc": "2026-12-26T13:00Z",
+   "due_half_hour_utc": "2026-12-26T12:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-26T13:00Z"
+  },
+  {
+   "company": "National Basketball Players Association",
+   "title": "Data & Analytics Intern",
+   "location": "NYC",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d6e4c144-c430-43ec-afea-c5b61d6b649d&jobId=9200917714848_157&requisitionId=9200917714848_157",
+   "posted_utc": "2026-12-26T11:35Z",
+   "posted_hours_ago": 0.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-26T12:14Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-26T12:19Z",
+   "due_hour_utc": "2026-12-26T13:00Z",
+   "due_half_hour_utc": "2026-12-26T12:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-26T13:00Z"
+  },
+  {
+   "company": "Palomar Products",
+   "title": "Hardware Engineering Intern",
+   "location": "Rancho Santa Margarita, CA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://palomarproducts.applytojob.com/apply/B9odFrLBen/Hardware-Engineering-Intern-Onsite",
+   "posted_utc": "2026-12-26T11:35Z",
+   "posted_hours_ago": 0.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-26T12:14Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-26T12:19Z",
+   "due_hour_utc": "2026-12-26T13:00Z",
+   "due_half_hour_utc": "2026-12-26T12:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-26T13:00Z"
+  },
+  {
+   "company": "National Basketball Players Association",
+   "title": "Player Operations, Research & Analytics Intern",
+   "location": "NYC",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d6e4c144-c430-43ec-afea-c5b61d6b649d&jobId=9200918090081_12&requisitionId=9200918090081_12",
+   "posted_utc": "2026-12-26T11:35Z",
+   "posted_hours_ago": 0.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-26T12:14Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-26T12:19Z",
+   "due_hour_utc": "2026-12-26T13:00Z",
+   "due_half_hour_utc": "2026-12-26T12:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-26T13:00Z"
+  },
   {
    "company": "Nokia",
    "title": "AI-Driven Automation of the Access Network Dashboard \u2013 Internship Morocco PFE",
@@ -10400,8 +10656,136 @@
    "send_slot_utc": "2026-12-23T13:00Z"
   }
  ],
- "backfill_count": 36,
+ "backfill_count": 40,
  "backfill": [
+  {
+   "company": "The Imagine Group",
+   "title": "Software Development Intern",
+   "location": "Shakopee, MN",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4510538",
+   "posted_utc": "2026-10-02T00:56Z",
+   "posted_hours_ago": 2051.3,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-26T12:14Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-26T12:19Z",
+   "due_hour_utc": "2026-12-26T13:00Z",
+   "due_half_hour_utc": "2026-12-26T12:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-26T13:00Z"
+  },
+  {
+   "company": "Millennial Software Solutions",
+   "title": "Engineering Intern - Forge Automated Code Assessment",
+   "location": "Chantilly, VA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4634228",
+   "posted_utc": "2026-11-03T02:30Z",
+   "posted_hours_ago": 1281.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-26T12:14Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": true,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-26T12:19Z",
+   "due_hour_utc": "2026-12-26T13:00Z",
+   "due_half_hour_utc": "2026-12-26T12:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-26T13:00Z"
+  },
+  {
+   "company": "Millennial Software Solutions",
+   "title": "Engineering Intern - Crucible Synthetic NEI",
+   "location": "Chantilly, VA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4634167",
+   "posted_utc": "2026-11-03T02:32Z",
+   "posted_hours_ago": 1281.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-26T12:14Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": true,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-26T12:19Z",
+   "due_hour_utc": "2026-12-26T13:00Z",
+   "due_half_hour_utc": "2026-12-26T12:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-26T13:00Z"
+  },
+  {
+   "company": "Selective Insurance",
+   "title": "IT Data Engineering Intern",
+   "location": "Charlotte, NC",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://selective.wd504.myworkdayjobs.com/selective_insurance_careers/job/Charlotte-NC/IT-Information-Management-Summer-Internship---Charlotte--NC--Hybrid-_JR100029",
+   "posted_utc": "2026-12-17T00:00Z",
+   "posted_hours_ago": 228.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-26T12:14Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-26T12:19Z",
+   "due_hour_utc": "2026-12-26T13:00Z",
+   "due_half_hour_utc": "2026-12-26T12:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-26T13:00Z"
+  },
   {
    "company": "Novacore",
    "title": "Business Analytics Intern",
