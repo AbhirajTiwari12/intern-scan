@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-26T01:48:01Z",
- "elapsed_s": 305.4,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-26T01:58:14Z",
+ "elapsed_s": 305.5,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "ASML",
+   "title": "Internship - Logistics Time Studies",
+   "location": "Wilton, CT, USA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": true,
+   "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Logistics-Time-Studies_J-00362147?utm_source=zapply",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-26T01:58Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 13,
-   "items": 600,
-   "errors": 99
+   "ok": 25,
+   "items": 1070,
+   "errors": 70
   },
   "direct:google": {
    "ok": 1,
@@ -161,31 +185,31 @@
   }
  },
  "blocked_families": [],
- "errors": 402,
+ "errors": 373,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 961,
+ "skipped_out_of_time": 978,
  "family_seconds": {
-  "jibe": 3537,
-  "workday": 1719,
-  "lever": 138,
-  "oracle": 124,
-  "greenhouse": 68,
-  "ashby": 63,
-  "successfactors": 40,
-  "eightfold": 36,
-  "smartrecruiters": 24,
+  "jibe": 3540,
+  "workday": 1806,
+  "lever": 148,
+  "oracle": 133,
+  "ashby": 59,
+  "greenhouse": 49,
+  "eightfold": 32,
+  "successfactors": 29,
+  "smartrecruiters": 23,
   "bamboohr": 14,
-  "avature": 14,
-  "icims": 13,
-  "rippling": 12,
-  "workable": 10,
-  "tiktok": 7,
-  "ibm": 4,
-  "google": 3,
+  "avature": 13,
+  "rippling": 13,
+  "icims": 11,
+  "workable": 7,
+  "ibm": 5,
+  "tiktok": 4,
+  "google": 4,
   "deshaw": 2,
-  "talentbrew": 2,
-  "amazon": 2,
+  "talentbrew": 1,
+  "amazon": 1,
   "recruitee": 1,
   "apple": 1
  }
