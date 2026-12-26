@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-26T21:14:43Z",
+ "generated_utc": "2026-12-26T21:24:56Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-26T21:09:40Z",
-  "elapsed_s": 303.4,
+  "run_utc": "2026-12-26T21:19:52Z",
+  "elapsed_s": 303.7,
   "new_count": 0,
-  "errors": 400,
+  "errors": 371,
   "blocked_families": [],
-  "skipped_out_of_time": 963,
-  "direct_boards_ok": 1505,
-  "direct_boards_errors": 400,
+  "skipped_out_of_time": 977,
+  "direct_boards_ok": 1520,
+  "direct_boards_errors": 371,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -640,7 +640,7 @@
    "company": "Varda",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 112,
+   "postings": 111,
    "err": ""
   },
   {
