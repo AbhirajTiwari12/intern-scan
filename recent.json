@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-26T11:38:26Z",
+ "generated_utc": "2026-12-26T11:48:42Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-26T11:33:20Z",
-  "elapsed_s": 305.5,
-  "new_count": 25,
-  "errors": 391,
+  "run_utc": "2026-12-26T11:43:37Z",
+  "elapsed_s": 304.6,
+  "new_count": 1,
+  "errors": 403,
   "blocked_families": [],
-  "skipped_out_of_time": 968,
-  "direct_boards_ok": 1509,
-  "direct_boards_errors": 391,
+  "skipped_out_of_time": 953,
+  "direct_boards_ok": 1512,
+  "direct_boards_errors": 403,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -326,7 +326,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -743,6 +743,36 @@
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
  "count": 310,
  "items": [
+  {
+   "company": "Nokia",
+   "title": "AI-Driven Automation of the Access Network Dashboard \u2013 Internship Morocco PFE",
+   "location": "Morocco",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42721",
+   "posted_utc": "2026-12-26T12:00Z",
+   "posted_hours_ago": -0.3,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-26T11:43Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-26T11:48Z",
+   "due_hour_utc": "2026-12-26T12:00Z",
+   "due_half_hour_utc": "2026-12-26T12:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-26T12:00Z"
+  },
   {
    "company": "MACOM",
    "title": "Radio Frequency Product Engineer Intern",
@@ -10368,36 +10398,6 @@
    "due_half_hour_utc": "2026-12-23T12:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-23T13:00Z"
-  },
-  {
-   "company": "IBM",
-   "title": "Data Scientist-Advanced Analytics Intern",
-   "location": "PETALING JAYA, MY",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=150810",
-   "posted_utc": "2026-12-23T12:00Z",
-   "posted_hours_ago": -0.3,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-23T11:41Z",
-   "terms": [],
-   "source": [
-    "direct:ibm"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-23T11:47Z",
-   "due_hour_utc": "2026-12-23T12:00Z",
-   "due_half_hour_utc": "2026-12-23T12:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-23T12:00Z"
   }
  ],
  "backfill_count": 36,
