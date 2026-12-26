@@ -1,26 +1,26 @@
 {
- "generated_utc": "2026-12-26T05:18:29Z",
+ "generated_utc": "2026-12-26T05:28:41Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-26T05:13:24Z",
-  "elapsed_s": 305.5,
+  "run_utc": "2026-12-26T05:23:37Z",
+  "elapsed_s": 303.8,
   "new_count": 0,
-  "errors": 401,
+  "errors": 367,
   "blocked_families": [],
-  "skipped_out_of_time": 970,
-  "direct_boards_ok": 1497,
-  "direct_boards_errors": 401,
+  "skipped_out_of_time": 992,
+  "direct_boards_ok": 1509,
+  "direct_boards_errors": 367,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
    "Groq",
-   "NVIDIA",
    "SIG",
    "xAI"
   ]
@@ -99,9 +99,9 @@
   {
    "company": "NVIDIA",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 263,
-   "err": "myworkdayjobs.com\", \"site\": \"NVIDIAExternalCareerSite\", \"tenant\": \"nvidia\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Physical Intelligence",
@@ -325,7 +325,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -344,9 +344,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 74,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -740,7 +740,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 250,
+ "count": 248,
  "items": [
   {
    "company": "ASML",
@@ -8400,66 +8400,6 @@
    "due_half_hour_utc": "2026-12-23T07:00Z",
    "fast": true,
    "send_slot_utc": "2026-12-23T07:00Z"
-  },
-  {
-   "company": "Kontoor Brands",
-   "title": "Information Security Intern",
-   "location": "Greensboro, NC",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/280?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-23T05:21Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-23T05:27Z",
-   "due_hour_utc": "2026-12-23T06:00Z",
-   "due_half_hour_utc": "2026-12-23T05:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-23T06:00Z"
-  },
-  {
-   "company": "Medical Mutual of Ohio",
-   "title": "IT Intern",
-   "location": "Cleveland, OH",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/27Z?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-23T05:21Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-23T05:27Z",
-   "due_hour_utc": "2026-12-23T06:00Z",
-   "due_half_hour_utc": "2026-12-23T05:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-23T06:00Z"
   }
  ],
  "backfill_count": 19,
