@@ -1,12 +1,38 @@
 {
- "run_utc": "2026-12-25T23:54:56Z",
- "elapsed_s": 304.1,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-26T00:05:13Z",
+ "elapsed_s": 305.5,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "ATB Technologies",
+   "title": "AI Agent & Data Quality Intern",
+   "location": "Chesterfield, MO",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4504169",
+   "posted_utc": "2026-09-15T23:27Z",
+   "posted_hours_ago": 2424.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-26T00:05Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18596,
+   "items": 18598,
    "errors": 0
   },
   "zapply": {
@@ -51,12 +77,12 @@
   },
   "direct:greenhouse": {
    "ok": 499,
-   "items": 39816,
+   "items": 39815,
    "errors": 20
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16813,
+   "items": 16814,
    "errors": 18
   },
   "direct:apple": {
@@ -70,9 +96,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 17,
-   "items": 798,
-   "errors": 66
+   "ok": 16,
+   "items": 857,
+   "errors": 89
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +116,9 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7128,
-   "errors": 3
+   "ok": 138,
+   "items": 7017,
+   "errors": 4
   },
   "direct:workable": {
    "ok": 78,
@@ -125,9 +151,9 @@
    "errors": 0
   },
   "direct:oracle": {
-   "ok": 101,
-   "items": 4206,
-   "errors": 2
+   "ok": 102,
+   "items": 4256,
+   "errors": 1
   },
   "direct:tiktok": {
    "ok": 1,
@@ -140,9 +166,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1131,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +187,32 @@
   }
  },
  "blocked_families": [],
- "errors": 370,
+ "errors": 394,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 990,
+ "skipped_out_of_time": 968,
  "family_seconds": {
-  "jibe": 3535,
-  "workday": 1703,
-  "oracle": 170,
-  "lever": 109,
-  "greenhouse": 44,
-  "ashby": 42,
-  "successfactors": 27,
-  "eightfold": 22,
-  "smartrecruiters": 22,
-  "bamboohr": 13,
-  "avature": 13,
-  "rippling": 12,
-  "icims": 10,
-  "workable": 8,
-  "tiktok": 5,
-  "ibm": 4,
+  "jibe": 3541,
+  "workday": 1725,
+  "lever": 279,
+  "oracle": 138,
+  "greenhouse": 83,
+  "ashby": 69,
+  "successfactors": 64,
+  "eightfold": 63,
+  "smartrecruiters": 39,
+  "icims": 22,
+  "bamboohr": 22,
+  "avature": 17,
+  "rippling": 13,
+  "workable": 13,
+  "tiktok": 6,
   "google": 3,
+  "ibm": 3,
   "deshaw": 2,
-  "recruitee": 1,
-  "amazon": 1,
-  "apple": 1,
-  "talentbrew": 1
+  "talentbrew": 2,
+  "amazon": 2,
+  "recruitee": 2,
+  "apple": 1
  }
 }
