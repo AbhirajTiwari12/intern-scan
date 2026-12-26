@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-26T00:51:15Z",
+ "generated_utc": "2026-12-26T01:01:43Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-26T00:46:10Z",
-  "elapsed_s": 304.2,
+  "run_utc": "2026-12-26T00:56:40Z",
+  "elapsed_s": 303.4,
   "new_count": 0,
-  "errors": 392,
+  "errors": 474,
   "blocked_families": [],
-  "skipped_out_of_time": 970,
-  "direct_boards_ok": 1506,
-  "direct_boards_errors": 392,
+  "skipped_out_of_time": 955,
+  "direct_boards_ok": 1439,
+  "direct_boards_errors": 474,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -21,6 +21,7 @@
    "GM",
    "Google DeepMind",
    "Groq",
+   "Hugging Face",
    "NVIDIA",
    "SIG",
    "xAI"
@@ -326,7 +327,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -450,9 +451,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": true,
+   "ok": false,
    "postings": 0,
-   "err": ""
+   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Intrinsic",
@@ -741,7 +742,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 255,
+ "count": 254,
  "items": [
   {
    "company": "ByteDance",
@@ -8582,36 +8583,6 @@
    "due_half_hour_utc": "2026-12-23T01:30Z",
    "fast": true,
    "send_slot_utc": "2026-12-23T01:30Z"
-  },
-  {
-   "company": "Philips",
-   "title": "Intern\u2013 Operational Excellence Coordinator\u2013 Colorado Springs, CO \u2013 Summer 2027",
-   "location": "Colorado Springs, Colorado,...",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Colorado-Springs-Colorado-United-States/OpEx-Coordinator_595763?utm_source=zapply",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-23T00:54Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-23T00:59Z",
-   "due_hour_utc": "2026-12-23T01:00Z",
-   "due_half_hour_utc": "2026-12-23T01:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-23T01:00Z"
   }
  ],
  "backfill_count": 19,
