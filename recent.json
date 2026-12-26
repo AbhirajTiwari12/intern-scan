@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-26T17:18:10Z",
+ "generated_utc": "2026-12-26T17:28:29Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-26T17:13:07Z",
-  "elapsed_s": 303.3,
+  "run_utc": "2026-12-26T17:23:23Z",
+  "elapsed_s": 305.5,
   "new_count": 0,
-  "errors": 384,
+  "errors": 406,
   "blocked_families": [],
-  "skipped_out_of_time": 974,
-  "direct_boards_ok": 1510,
-  "direct_boards_errors": 384,
+  "skipped_out_of_time": 955,
+  "direct_boards_ok": 1507,
+  "direct_boards_errors": 406,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -741,7 +741,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 347,
+ "count": 346,
  "items": [
   {
    "company": "STMicroelectronics",
@@ -11568,36 +11568,6 @@
    "due_half_hour_utc": "2026-12-23T18:00Z",
    "fast": false,
    "send_slot_utc": "2026-12-23T18:00Z"
-  },
-  {
-   "company": "Samsung",
-   "title": "2027 Summer Intern, Agentic Browser Research Engineer",
-   "location": "665 Clyde Avenue, Mountain View,  CA, USA",
-   "tier": "C+",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8994178002",
-   "posted_utc": "2026-12-23T17:14Z",
-   "posted_hours_ago": 0.1,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-23T17:21Z",
-   "terms": [],
-   "source": [
-    "direct:greenhouse"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-23T17:26Z",
-   "due_hour_utc": "2026-12-23T18:00Z",
-   "due_half_hour_utc": "2026-12-23T17:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-23T17:30Z"
   }
  ],
  "backfill_count": 47,
