@@ -1,22 +1,21 @@
 {
- "generated_utc": "2026-12-26T21:24:56Z",
+ "generated_utc": "2026-12-26T21:35:12Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-26T21:19:52Z",
-  "elapsed_s": 303.7,
-  "new_count": 0,
-  "errors": 371,
+  "run_utc": "2026-12-26T21:30:09Z",
+  "elapsed_s": 303.2,
+  "new_count": 1,
+  "errors": 422,
   "blocked_families": [],
-  "skipped_out_of_time": 977,
-  "direct_boards_ok": 1520,
-  "direct_boards_errors": 371,
+  "skipped_out_of_time": 969,
+  "direct_boards_ok": 1477,
+  "direct_boards_errors": 422,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -326,7 +325,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -345,9 +344,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 74,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -640,7 +639,7 @@
    "company": "Varda",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 111,
+   "postings": 109,
    "err": ""
   },
   {
@@ -741,8 +740,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 332,
+ "count": 333,
  "items": [
+  {
+   "company": "PSEG",
+   "title": "IT Intern, EAPS Integration",
+   "location": "United States",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/2aY?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-26T21:30Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-26T21:35Z",
+   "due_hour_utc": "2026-12-26T22:00Z",
+   "due_half_hour_utc": "2026-12-26T22:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-26T22:00Z"
+  },
   {
    "company": "BAE Systems",
    "title": "Engineering Intern III, Summer 2027",
