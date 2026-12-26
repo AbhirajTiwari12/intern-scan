@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-26T10:06:04Z",
+ "generated_utc": "2026-12-26T10:16:22Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-26T10:01:01Z",
-  "elapsed_s": 303.4,
+  "run_utc": "2026-12-26T10:11:16Z",
+  "elapsed_s": 305.3,
   "new_count": 0,
-  "errors": 396,
+  "errors": 405,
   "blocked_families": [],
   "skipped_out_of_time": 965,
-  "direct_boards_ok": 1507,
-  "direct_boards_errors": 396,
+  "direct_boards_ok": 1498,
+  "direct_boards_errors": 405,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -326,7 +326,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -741,7 +741,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 244,
+ "count": 243,
  "items": [
   {
    "company": "ASML",
@@ -8251,36 +8251,6 @@
    "due_half_hour_utc": "2026-12-23T11:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-23T12:00Z"
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "FPGA Design or Verification Intern - Graduate Student",
-   "location": "Sunnyvale, CA, US; Highlands Ranch, CO, US",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478698431",
-   "posted_utc": "2026-12-23T09:59Z",
-   "posted_hours_ago": 0.2,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-23T10:09Z",
-   "terms": [],
-   "source": [
-    "direct:eightfold"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": true,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-23T10:14Z",
-   "due_hour_utc": "2026-12-23T11:00Z",
-   "due_half_hour_utc": "2026-12-23T10:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-23T10:30Z"
   }
  ],
  "backfill_count": 19,
