@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-26T14:53:45Z",
+ "generated_utc": "2026-12-26T15:04:12Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-26T14:48:41Z",
-  "elapsed_s": 303.9,
+  "run_utc": "2026-12-26T14:59:09Z",
+  "elapsed_s": 303.3,
   "new_count": 0,
-  "errors": 389,
+  "errors": 400,
   "blocked_families": [],
-  "skipped_out_of_time": 972,
-  "direct_boards_ok": 1507,
-  "direct_boards_errors": 389,
+  "skipped_out_of_time": 966,
+  "direct_boards_ok": 1502,
+  "direct_boards_errors": 400,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -23,6 +23,7 @@
    "Groq",
    "NVIDIA",
    "SIG",
+   "SpaceX",
    "xAI"
   ]
  },
@@ -114,9 +115,9 @@
   {
    "company": "SpaceX",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 3636,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"spacex\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Stripe",
@@ -326,7 +327,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -741,7 +742,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 317,
+ "count": 316,
  "items": [
   {
    "company": "MIT Lincoln Laboratory",
@@ -10592,36 +10593,6 @@
    "published_utc": "2026-12-23T15:43Z",
    "due_hour_utc": "2026-12-23T16:00Z",
    "due_half_hour_utc": "2026-12-23T16:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-23T16:00Z"
-  },
-  {
-   "company": "REGENT",
-   "title": "Hydrodynamics Engineering Intern",
-   "location": "North Kingstown, Rhode Island, USA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jobs.ashbyhq.com/REGENT/0c5d1546-fe85-400b-9b6e-834f96f89130",
-   "posted_utc": "2026-12-23T14:52Z",
-   "posted_hours_ago": 0.1,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-23T14:57Z",
-   "terms": [],
-   "source": [
-    "direct:ashby"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-23T15:02Z",
-   "due_hour_utc": "2026-12-23T16:00Z",
-   "due_half_hour_utc": "2026-12-23T15:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-23T16:00Z"
   }
