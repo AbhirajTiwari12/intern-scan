@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-27T18:29:38Z",
+ "generated_utc": "2026-12-27T18:40:10Z",
  "window_hours": 72,
  "rule": "Alert every row whose published_utc is after the last alert you sent (or, with no memory, in the 60 minutes before this run). published_utc is set once per posting, so a row never changes or comes back.",
- "count": 51,
+ "count": 50,
  "items": [
   {
    "company": "Tesla",
@@ -1567,36 +1567,6 @@
    "due_half_hour_utc": "2026-12-25T01:30Z",
    "fast": true,
    "send_slot_utc": "2026-12-25T01:30Z"
-  },
-  {
-   "company": "HPE",
-   "title": "Technology Solutions Intern",
-   "location": "Sunnyvale, California, United...",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Sunnyvale-California-United-States-of-America/Technology-Solutions-Intern_1214137?utm_source=zapply",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-24T18:26Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-24T18:31Z",
-   "due_hour_utc": "2026-12-24T19:00Z",
-   "due_half_hour_utc": "2026-12-24T19:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-24T19:00Z"
   }
  ]
 }
