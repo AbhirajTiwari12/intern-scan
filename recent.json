@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-27T18:40:10Z",
+ "generated_utc": "2026-12-27T18:50:27Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-27T18:35:07Z",
-  "elapsed_s": 303.4,
+  "run_utc": "2026-12-27T18:45:22Z",
+  "elapsed_s": 304.5,
   "new_count": 0,
-  "errors": 402,
+  "errors": 381,
   "blocked_families": [],
-  "skipped_out_of_time": 961,
-  "direct_boards_ok": 1505,
-  "direct_boards_errors": 402,
+  "skipped_out_of_time": 975,
+  "direct_boards_ok": 1512,
+  "direct_boards_errors": 381,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -326,7 +326,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -741,7 +741,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 287,
+ "count": 286,
  "items": [
   {
    "company": "Tyler Technologies",
@@ -9751,36 +9751,6 @@
    "due_half_hour_utc": "2026-12-24T20:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-24T21:00Z"
-  },
-  {
-   "company": "West Monroe",
-   "title": "2027 Cybersecurity & Cloud and Infrastructure Consulting Intern",
-   "location": "Los Angeles, CA; Chicago, IL; New York City, NY",
-   "tier": "C-",
-   "group": "2",
-   "crucial": false,
-   "group_label": "Group 2 (C- tier)",
-   "pursuing": false,
-   "url": "https://westmonroe.com/careers/job-details-students?gh_jid=6167341004",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-24T18:36Z",
-   "terms": [],
-   "source": [
-    "speedyapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "2",
-   "published_utc": "2026-12-24T18:41Z",
-   "due_hour_utc": "2026-12-24T19:00Z",
-   "due_half_hour_utc": "2026-12-24T19:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-24T19:00Z"
   }
  ],
  "backfill_count": 53,
