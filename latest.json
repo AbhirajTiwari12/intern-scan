@@ -1,12 +1,88 @@
 {
- "run_utc": "2026-12-27T11:01:57Z",
- "elapsed_s": 304.2,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-27T11:12:13Z",
+ "elapsed_s": 304.0,
+ "new_count": 3,
+ "new": [
+  {
+   "company": "ENGIE",
+   "title": "Data Transformation Intern",
+   "location": "Houston, TX",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.engie.com/job/HOUSTON-Data-Transformation-Intern-TX-77056/1379752255/?ats=successfactors",
+   "posted_utc": "2026-12-26T10:16Z",
+   "posted_hours_ago": 24.9,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-27T11:12Z",
+   "terms": [
+    "Winter 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "American Industrial Transport",
+   "title": "Software Development & Quality Assurance Intern",
+   "location": "St Charles, MO",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6509ee70-a027-4564-8c52-a940ca8d35b3&jobId=9200897864420_160&requisitionId=9200897864420_160",
+   "posted_utc": "2026-12-27T10:38Z",
+   "posted_hours_ago": 0.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-27T11:12Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "American Industrial Transport",
+   "title": "Data & Analytics Intern",
+   "location": "St Charles, MO",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6509ee70-a027-4564-8c52-a940ca8d35b3&jobId=9200897847260_114&requisitionId=9200897847260_114",
+   "posted_utc": "2026-12-27T10:38Z",
+   "posted_hours_ago": 0.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-27T11:12Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18895,
+   "items": 18903,
    "errors": 0
   },
   "zapply": {
@@ -15,9 +91,9 @@
    "errors": 0
   },
   "zapply-ml": {
-   "ok": 1,
-   "items": 327,
-   "errors": 0
+   "ok": 0,
+   "items": 0,
+   "errors": 1
   },
   "applyguy": {
    "ok": 1,
@@ -25,9 +101,9 @@
    "errors": 0
   },
   "swejoblists": {
-   "ok": 1,
-   "items": 1000,
-   "errors": 0
+   "ok": 0,
+   "items": 0,
+   "errors": 1
   },
   "bigtech-apis": {
    "ok": 1,
@@ -45,13 +121,13 @@
    "errors": 0
   },
   "hardware-daily": {
-   "ok": 1,
-   "items": 33,
-   "errors": 0
+   "ok": 0,
+   "items": 0,
+   "errors": 1
   },
   "direct:greenhouse": {
    "ok": 499,
-   "items": 39827,
+   "items": 39823,
    "errors": 20
   },
   "direct:ashby": {
@@ -71,8 +147,8 @@
   },
   "direct:workday": {
    "ok": 12,
-   "items": 664,
-   "errors": 96
+   "items": 568,
+   "errors": 90
   },
   "direct:google": {
    "ok": 1,
@@ -140,9 +216,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1131,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,30 +237,30 @@
   }
  },
  "blocked_families": [],
- "errors": 399,
+ "errors": 395,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 965,
+ "skipped_out_of_time": 971,
  "family_seconds": {
-  "jibe": 3537,
-  "workday": 1692,
-  "lever": 164,
-  "oracle": 123,
-  "greenhouse": 65,
-  "successfactors": 56,
-  "ashby": 46,
-  "smartrecruiters": 27,
-  "eightfold": 21,
-  "bamboohr": 15,
-  "avature": 14,
+  "jibe": 3540,
+  "workday": 1779,
+  "oracle": 138,
+  "lever": 120,
+  "greenhouse": 60,
+  "successfactors": 52,
+  "ashby": 49,
+  "smartrecruiters": 31,
+  "eightfold": 26,
+  "bamboohr": 25,
+  "avature": 17,
+  "icims": 13,
+  "workable": 13,
   "rippling": 11,
-  "icims": 11,
-  "workable": 9,
-  "tiktok": 6,
-  "ibm": 3,
+  "tiktok": 5,
   "google": 3,
-  "deshaw": 1,
-  "amazon": 1,
+  "deshaw": 2,
+  "amazon": 2,
+  "ibm": 2,
   "recruitee": 1,
   "apple": 1,
   "talentbrew": 1
