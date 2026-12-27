@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-27T23:38:58Z",
+ "generated_utc": "2026-12-27T23:49:14Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-27T23:33:54Z",
-  "elapsed_s": 304.3,
-  "new_count": 0,
-  "errors": 379,
+  "run_utc": "2026-12-27T23:44:10Z",
+  "elapsed_s": 304.6,
+  "new_count": 2,
+  "errors": 369,
   "blocked_families": [],
-  "skipped_out_of_time": 969,
-  "direct_boards_ok": 1520,
-  "direct_boards_errors": 379,
+  "skipped_out_of_time": 980,
+  "direct_boards_ok": 1519,
+  "direct_boards_errors": 369,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -115,7 +115,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3620,
+   "postings": 3617,
    "err": ""
   },
   {
@@ -326,7 +326,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -741,8 +741,72 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 278,
+ "count": 280,
  "items": [
+  {
+   "company": "OceanFirst Bank",
+   "title": "Department Intern - Data and Engineering",
+   "location": "Red Bank, NJ",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://myjobs.adp.com/ofbexternal/cx/job-details?reqId=5001244940700",
+   "posted_utc": "2026-12-27T23:16Z",
+   "posted_hours_ago": 0.5,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-27T23:44Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-27T23:49Z",
+   "due_hour_utc": "2026-12-28T00:00Z",
+   "due_half_hour_utc": "2026-12-28T00:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-28T00:00Z"
+  },
+  {
+   "company": "OceanFirst Bank",
+   "title": "Data and Engineering Intern - Data and Engineering",
+   "location": "Red Bank, NJ",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://myjobs.adp.com/ofbexternal/cx/job-details?reqId=5001244940200",
+   "posted_utc": "2026-12-27T23:16Z",
+   "posted_hours_ago": 0.5,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-27T23:44Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-27T23:49Z",
+   "due_hour_utc": "2026-12-28T00:00Z",
+   "due_half_hour_utc": "2026-12-28T00:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-28T00:00Z"
+  },
   {
    "company": "MiTek",
    "title": "Software Engineering Intern, Structure",
