@@ -1,21 +1,22 @@
 {
- "generated_utc": "2026-12-27T00:30:02Z",
+ "generated_utc": "2026-12-27T00:40:14Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-27T00:24:59Z",
-  "elapsed_s": 303.7,
-  "new_count": 0,
-  "errors": 400,
+  "run_utc": "2026-12-27T00:35:11Z",
+  "elapsed_s": 303.1,
+  "new_count": 4,
+  "errors": 399,
   "blocked_families": [],
-  "skipped_out_of_time": 954,
-  "direct_boards_ok": 1514,
-  "direct_boards_errors": 400,
+  "skipped_out_of_time": 965,
+  "direct_boards_ok": 1504,
+  "direct_boards_errors": 399,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -344,9 +345,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 74,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -740,8 +741,104 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 317,
+ "count": 319,
  "items": [
+  {
+   "company": "Kentucky Personnel Cabinet",
+   "title": "Team Kentucky Internship Program - Public Protection, Office of Information Technology",
+   "location": "Frankfort, KY",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82827/application?c=kypersonnelcabinet",
+   "posted_utc": "2026-12-26T23:59Z",
+   "posted_hours_ago": 0.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-27T00:35Z",
+   "terms": [
+    "Spring 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-27T00:40Z",
+   "due_hour_utc": "2026-12-27T01:00Z",
+   "due_half_hour_utc": "2026-12-27T01:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-27T01:00Z"
+  },
+  {
+   "company": "Data Device Corporation",
+   "title": "Software Engineer Intern - Software",
+   "location": "Poway, CA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://ddc.clearcompany.com/careers/jobs/2606ccbc-c0a9-ce82-412b-e04d093880a0/apply",
+   "posted_utc": "2026-12-27T00:18Z",
+   "posted_hours_ago": 0.3,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-27T00:35Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-27T00:40Z",
+   "due_hour_utc": "2026-12-27T01:00Z",
+   "due_half_hour_utc": "2026-12-27T01:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-27T01:00Z"
+  },
+  {
+   "company": "Data Device Corporation",
+   "title": "Electrical Engineer Intern",
+   "location": "Poway, CA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://ddc.clearcompany.com/careers/jobs/9cc1f42f-941c-f2a1-20fd-3407864051a9/apply",
+   "posted_utc": "2026-12-27T00:18Z",
+   "posted_hours_ago": 0.3,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-27T00:35Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-27T00:40Z",
+   "due_hour_utc": "2026-12-27T01:00Z",
+   "due_half_hour_utc": "2026-12-27T01:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-27T01:00Z"
+  },
   {
    "company": "ACS Technologies",
    "title": "Software Engineer Intern",
@@ -10655,40 +10752,42 @@
    "due_half_hour_utc": "2026-12-24T01:30Z",
    "fast": true,
    "send_slot_utc": "2026-12-24T01:30Z"
-  },
+  }
+ ],
+ "backfill_count": 54,
+ "backfill": [
   {
-   "company": "Intuitive Surgical",
-   "title": "AI Research Intern",
-   "location": "Sunnyvale, CA, us",
-   "tier": "B-",
-   "group": "1",
+   "company": "Village of Hoffman Estates",
+   "title": "Spatial Technology Intern",
+   "location": "Hoffman Estates, IL",
+   "tier": "unrated",
+   "group": "3",
    "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
+   "group_label": "Group 3 (smaller company)",
    "pursuing": false,
-   "url": "https://jobs.smartrecruiters.com/Intuitive/744000168821019",
-   "posted_utc": "2026-12-24T00:34Z",
-   "posted_hours_ago": 0.0,
+   "url": "https://www.governmentjobs.com/careers/hoffmanestates/jobs/5589424-0",
+   "posted_utc": "2026-12-22T06:00Z",
+   "posted_hours_ago": 114.6,
    "posted_precision": "exact",
-   "first_seen_utc": "2026-12-24T00:34Z",
-   "terms": [],
-   "source": [
-    "direct:smartrecruiters"
+   "first_seen_utc": "2026-12-27T00:35Z",
+   "terms": [
+    "Summer 2027"
    ],
-   "eligibility": "us_person",
-   "eligibility_note": "r status protected under federal, state, or local applicable laws. Mandatory Notices U.S. Export Controls Disclaimer: In accordance with the U.S. Export Administration Regulations (15 CFR \\u00a7",
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
    "citizen_heavy_company": false,
    "dc_area": false,
    "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-24T00:39Z",
-   "due_hour_utc": "2026-12-24T01:00Z",
-   "due_half_hour_utc": "2026-12-24T01:00Z",
+   "section": "3",
+   "published_utc": "2026-12-27T00:40Z",
+   "due_hour_utc": "2026-12-27T01:00Z",
+   "due_half_hour_utc": "2026-12-27T01:00Z",
    "fast": false,
-   "send_slot_utc": "2026-12-24T01:00Z"
-  }
- ],
- "backfill_count": 53,
- "backfill": [
+   "send_slot_utc": "2026-12-27T01:00Z"
+  },
   {
    "company": "MP+F",
    "title": "Data Analytics Intern",
