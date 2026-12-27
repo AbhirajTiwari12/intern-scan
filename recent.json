@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-27T12:09:11Z",
+ "generated_utc": "2026-12-27T12:19:22Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-27T12:04:05Z",
-  "elapsed_s": 305.5,
+  "run_utc": "2026-12-27T12:14:19Z",
+  "elapsed_s": 302.9,
   "new_count": 0,
-  "errors": 414,
+  "errors": 396,
   "blocked_families": [],
   "skipped_out_of_time": 957,
-  "direct_boards_ok": 1497,
-  "direct_boards_errors": 414,
+  "direct_boards_ok": 1515,
+  "direct_boards_errors": 396,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -22,7 +22,6 @@
    "Google DeepMind",
    "Groq",
    "NVIDIA",
-   "Qualcomm",
    "SIG",
    "xAI"
   ]
@@ -696,9 +695,9 @@
   {
    "company": "Qualcomm",
    "ats": "eightfold",
-   "ok": false,
+   "ok": true,
    "postings": 64,
-   "err": "direct:eightfold {\"ats\": \"eightfold\", \"slug\": \"qualcomm\"}: HTTPError HTTP Error 429: TOO MANY REQUESTS"
+   "err": ""
   },
   {
    "company": "Reliable Robotics",
