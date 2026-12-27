@@ -1,25 +1,25 @@
 {
- "generated_utc": "2026-12-27T15:24:08Z",
+ "generated_utc": "2026-12-27T15:34:23Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-27T15:19:03Z",
-  "elapsed_s": 304.5,
+  "run_utc": "2026-12-27T15:29:18Z",
+  "elapsed_s": 304.6,
   "new_count": 0,
-  "errors": 360,
+  "errors": 376,
   "blocked_families": [],
-  "skipped_out_of_time": 982,
-  "direct_boards_ok": 1526,
-  "direct_boards_errors": 360,
+  "skipped_out_of_time": 977,
+  "direct_boards_ok": 1515,
+  "direct_boards_errors": 376,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
    "Google DeepMind",
    "Groq",
-   "NVIDIA",
    "SIG",
    "xAI"
   ]
@@ -98,9 +98,9 @@
   {
    "company": "NVIDIA",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 243,
-   "err": "myworkdayjobs.com\", \"site\": \"NVIDIAExternalCareerSite\", \"tenant\": \"nvidia\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Physical Intelligence",
@@ -343,9 +343,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 74,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -739,7 +739,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 283,
+ "count": 282,
  "items": [
   {
    "company": "ENGIE",
@@ -9633,36 +9633,6 @@
    "published_utc": "2026-12-24T15:46Z",
    "due_hour_utc": "2026-12-24T16:00Z",
    "due_half_hour_utc": "2026-12-24T16:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-24T16:00Z"
-  },
-  {
-   "company": "Zions Bancorporation",
-   "title": "Software Engineer Intern",
-   "location": "Midvale, UT",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/28N?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-24T15:20Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-24T15:25Z",
-   "due_hour_utc": "2026-12-24T16:00Z",
-   "due_half_hour_utc": "2026-12-24T15:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-24T16:00Z"
   }
