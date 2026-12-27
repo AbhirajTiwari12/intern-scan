@@ -1,27 +1,25 @@
 {
- "generated_utc": "2026-12-27T03:03:57Z",
+ "generated_utc": "2026-12-27T03:14:16Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-27T02:58:54Z",
-  "elapsed_s": 303.4,
-  "new_count": 2,
-  "errors": 418,
+  "run_utc": "2026-12-27T03:09:10Z",
+  "elapsed_s": 305.6,
+  "new_count": 1,
+  "errors": 379,
   "blocked_families": [],
-  "skipped_out_of_time": 954,
-  "direct_boards_ok": 1496,
-  "direct_boards_errors": 418,
+  "skipped_out_of_time": 972,
+  "direct_boards_ok": 1517,
+  "direct_boards_errors": 379,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
-   "GM",
    "Google DeepMind",
    "Groq",
-   "NVIDIA",
+   "Qualcomm",
    "SIG",
    "xAI"
   ]
@@ -80,7 +78,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 719,
+   "postings": 717,
    "err": ""
   },
   {
@@ -100,9 +98,9 @@
   {
    "company": "NVIDIA",
    "ats": "workday",
-   "ok": false,
-   "postings": 263,
-   "err": "myworkdayjobs.com\", \"site\": \"NVIDIAExternalCareerSite\", \"tenant\": \"nvidia\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "postings": 243,
+   "err": ""
   },
   {
    "company": "Physical Intelligence",
@@ -345,9 +343,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 74,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -695,9 +693,9 @@
   {
    "company": "Qualcomm",
    "ats": "eightfold",
-   "ok": true,
+   "ok": false,
    "postings": 64,
-   "err": ""
+   "err": "direct:eightfold {\"ats\": \"eightfold\", \"slug\": \"qualcomm\"}: HTTPError HTTP Error 429: TOO MANY REQUESTS"
   },
   {
    "company": "Reliable Robotics",
@@ -709,9 +707,9 @@
   {
    "company": "GM",
    "ats": "workday",
-   "ok": false,
-   "postings": 161,
-   "err": "rs.wd5.myworkdayjobs.com\", \"site\": \"Careers_GM\", \"tenant\": \"generalmotors\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "postings": 148,
+   "err": ""
   }
  ],
  "sections": [
@@ -10601,8 +10599,40 @@
    "send_slot_utc": "2026-12-24T05:00Z"
   }
  ],
- "backfill_count": 54,
+ "backfill_count": 55,
  "backfill": [
+  {
+   "company": "Spotlight",
+   "title": "Software Development Intern",
+   "location": "Kansas City, MO",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://careers.spotlightar.com/jobs/751591-software-development-intern?ats=teamtailor",
+   "posted_utc": "2026-12-02T15:50Z",
+   "posted_hours_ago": 587.3,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-27T03:09Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-27T03:14Z",
+   "due_hour_utc": "2026-12-27T04:00Z",
+   "due_half_hour_utc": "2026-12-27T03:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-27T04:00Z"
+  },
   {
    "company": "Village of Hoffman Estates",
    "title": "Spatial Technology Intern",
