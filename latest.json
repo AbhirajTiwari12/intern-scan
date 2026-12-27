@@ -1,12 +1,63 @@
 {
- "run_utc": "2026-12-27T00:04:29Z",
- "elapsed_s": 303.4,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-27T00:14:44Z",
+ "elapsed_s": 304.6,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "ACS Technologies",
+   "title": "Software Engineer Intern",
+   "location": "Florence, SC; South Carolina; Greenville, SC",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882605a4a9832015a4dfb52683116&id=8a7882325a6efe9e015a7095cdf75ca3",
+   "posted_utc": "2026-12-26T23:42Z",
+   "posted_hours_ago": 0.5,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-27T00:14Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Cuyahoga Community College",
+   "title": "Computer Science Intern",
+   "location": "Parma, OH",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://tri-c.csod.com/ux/ats/careersite/10/requisition/6488/application?c=tri-c",
+   "posted_utc": "2026-12-26T23:52Z",
+   "posted_hours_ago": 0.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-27T00:14Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18887,
+   "items": 18889,
    "errors": 0
   },
   "zapply": {
@@ -21,7 +72,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 277,
+   "items": 276,
    "errors": 0
   },
   "swejoblists": {
@@ -70,9 +121,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 10,
-   "items": 568,
-   "errors": 96
+   "ok": 12,
+   "items": 745,
+   "errors": 91
   },
   "direct:google": {
    "ok": 1,
@@ -140,9 +191,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1131,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +212,32 @@
   }
  },
  "blocked_families": [],
- "errors": 399,
+ "errors": 395,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 967,
+ "skipped_out_of_time": 970,
  "family_seconds": {
-  "jibe": 3535,
-  "workday": 1684,
-  "oracle": 133,
-  "lever": 127,
-  "successfactors": 78,
-  "ashby": 54,
-  "greenhouse": 44,
-  "smartrecruiters": 34,
-  "eightfold": 20,
-  "bamboohr": 19,
-  "avature": 17,
-  "workable": 13,
-  "rippling": 8,
-  "tiktok": 5,
+  "jibe": 3537,
+  "workday": 1719,
+  "lever": 253,
+  "oracle": 127,
+  "successfactors": 55,
+  "greenhouse": 52,
+  "ashby": 48,
+  "smartrecruiters": 30,
+  "eightfold": 23,
+  "bamboohr": 15,
+  "avature": 14,
+  "rippling": 13,
+  "icims": 12,
+  "workable": 8,
+  "tiktok": 6,
   "google": 3,
-  "icims": 2,
-  "deshaw": 2,
   "ibm": 2,
-  "talentbrew": 1,
-  "recruitee": 1,
+  "deshaw": 2,
   "amazon": 1,
-  "apple": 0
+  "talentbrew": 1,
+  "apple": 1,
+  "recruitee": 1
  }
 }

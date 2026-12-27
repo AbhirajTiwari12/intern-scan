@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-27T00:09:32Z",
+ "generated_utc": "2026-12-27T00:19:49Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-27T00:04:29Z",
-  "elapsed_s": 303.4,
-  "new_count": 0,
-  "errors": 399,
+  "run_utc": "2026-12-27T00:14:44Z",
+  "elapsed_s": 304.6,
+  "new_count": 2,
+  "errors": 395,
   "blocked_families": [],
-  "skipped_out_of_time": 967,
-  "direct_boards_ok": 1502,
-  "direct_boards_errors": 399,
+  "skipped_out_of_time": 970,
+  "direct_boards_ok": 1503,
+  "direct_boards_errors": 395,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -326,7 +326,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -741,8 +741,72 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 319,
+ "count": 318,
  "items": [
+  {
+   "company": "ACS Technologies",
+   "title": "Software Engineer Intern",
+   "location": "Florence, SC; South Carolina; Greenville, SC",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882605a4a9832015a4dfb52683116&id=8a7882325a6efe9e015a7095cdf75ca3",
+   "posted_utc": "2026-12-26T23:42Z",
+   "posted_hours_ago": 0.5,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-27T00:14Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-27T00:19Z",
+   "due_hour_utc": "2026-12-27T01:00Z",
+   "due_half_hour_utc": "2026-12-27T00:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-27T01:00Z"
+  },
+  {
+   "company": "Cuyahoga Community College",
+   "title": "Computer Science Intern",
+   "location": "Parma, OH",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://tri-c.csod.com/ux/ats/careersite/10/requisition/6488/application?c=tri-c",
+   "posted_utc": "2026-12-26T23:52Z",
+   "posted_hours_ago": 0.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-27T00:14Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-27T00:19Z",
+   "due_hour_utc": "2026-12-27T01:00Z",
+   "due_half_hour_utc": "2026-12-27T00:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-27T01:00Z"
+  },
   {
    "company": "Brewer Science",
    "title": "Electro-Mechanical Systems Intern",
@@ -10648,102 +10712,6 @@
    "critical": false,
    "section": "4",
    "published_utc": "2026-12-24T00:29Z",
-   "due_hour_utc": "2026-12-24T01:00Z",
-   "due_half_hour_utc": "2026-12-24T00:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-24T01:00Z"
-  },
-  {
-   "company": "OceanX",
-   "title": "Ocean Data Applications Intern",
-   "location": "NYC",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://job-boards.greenhouse.io/oceanx/jobs/6301906004",
-   "posted_utc": "2026-12-23T21:26Z",
-   "posted_hours_ago": 2.8,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-24T00:14Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-24T00:19Z",
-   "due_hour_utc": "2026-12-24T01:00Z",
-   "due_half_hour_utc": "2026-12-24T00:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-24T01:00Z"
-  },
-  {
-   "company": "Metropolitan Transportation Authority",
-   "title": "Ridership Analysis Modeling Intern",
-   "location": "NYC",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jobs.jobvite.com/metropolitantransportationauthority/job/oqTfBfwT?nl=1&nl=1&fr=false",
-   "posted_utc": "2026-12-23T23:34Z",
-   "posted_hours_ago": 0.7,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-24T00:14Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-24T00:19Z",
-   "due_hour_utc": "2026-12-24T01:00Z",
-   "due_half_hour_utc": "2026-12-24T00:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-24T01:00Z"
-  },
-  {
-   "company": "Cincinnati Financial",
-   "title": "Data Science Intern",
-   "location": "Fairfield, OH",
-   "tier": "G4",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://cinfin.taleo.net/careersection/ex/jobdetail.ftl?job=2601063",
-   "posted_utc": "2026-12-23T23:44Z",
-   "posted_hours_ago": 0.5,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-24T00:14Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "4",
-   "published_utc": "2026-12-24T00:19Z",
    "due_hour_utc": "2026-12-24T01:00Z",
    "due_half_hour_utc": "2026-12-24T00:30Z",
    "fast": false,
