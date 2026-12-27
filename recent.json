@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-27T16:15:32Z",
+ "generated_utc": "2026-12-27T16:25:47Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-27T16:10:27Z",
-  "elapsed_s": 304.3,
+  "run_utc": "2026-12-27T16:20:43Z",
+  "elapsed_s": 303.2,
   "new_count": 0,
-  "errors": 407,
+  "errors": 393,
   "blocked_families": [],
-  "skipped_out_of_time": 962,
-  "direct_boards_ok": 1499,
-  "direct_boards_errors": 407,
+  "skipped_out_of_time": 956,
+  "direct_boards_ok": 1519,
+  "direct_boards_errors": 393,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -741,7 +741,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 280,
+ "count": 279,
  "items": [
   {
    "company": "ENGIE",
@@ -9539,38 +9539,6 @@
    "published_utc": "2026-12-24T16:48Z",
    "due_hour_utc": "2026-12-24T17:00Z",
    "due_half_hour_utc": "2026-12-24T17:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-24T17:00Z"
-  },
-  {
-   "company": "Evolve Technology",
-   "title": "Applied Scientist Intern - CV & Sensor Fusion",
-   "location": "Waltham, MA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://apply.workable.com/evolv-technology/j/D87892FB3B/apply",
-   "posted_utc": "2026-12-24T15:31Z",
-   "posted_hours_ago": 0.7,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-24T16:12Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-24T16:17Z",
-   "due_hour_utc": "2026-12-24T17:00Z",
-   "due_half_hour_utc": "2026-12-24T16:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-24T17:00Z"
   }
