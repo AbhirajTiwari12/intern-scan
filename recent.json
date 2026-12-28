@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-28T16:06:31Z",
+ "generated_utc": "2026-12-28T16:16:49Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-28T16:01:27Z",
-  "elapsed_s": 304.1,
-  "new_count": 0,
-  "errors": 389,
+  "run_utc": "2026-12-28T16:11:45Z",
+  "elapsed_s": 304.2,
+  "new_count": 3,
+  "errors": 383,
   "blocked_families": [],
-  "skipped_out_of_time": 973,
-  "direct_boards_ok": 1506,
-  "direct_boards_errors": 389,
+  "skipped_out_of_time": 970,
+  "direct_boards_ok": 1515,
+  "direct_boards_errors": 383,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -115,7 +115,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3618,
+   "postings": 3617,
    "err": ""
   },
   {
@@ -741,8 +741,104 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 272,
+ "count": 275,
  "items": [
+  {
+   "company": "Spectral AI",
+   "title": "Hardware Engineering Intern",
+   "location": "Dallas, TX",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=03f4320e-6e72-4f10-84e0-649e49045824&jobId=9201110025816_6&requisitionId=9201110025816_6",
+   "posted_utc": "2026-12-28T15:38Z",
+   "posted_hours_ago": 0.5,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-28T16:11Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-28T16:16Z",
+   "due_hour_utc": "2026-12-28T17:00Z",
+   "due_half_hour_utc": "2026-12-28T16:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-28T17:00Z"
+  },
+  {
+   "company": "KiddeFenwal",
+   "title": "Embedded Software Engineering Co-op Intern",
+   "location": "Ashland, MA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9c811143-29d4-4b53-a728-29426c33870e&jobId=9207647236822_44&requisitionId=9207647236822_44",
+   "posted_utc": "2026-12-28T15:39Z",
+   "posted_hours_ago": 0.5,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-28T16:11Z",
+   "terms": [
+    "Spring 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-28T16:16Z",
+   "due_hour_utc": "2026-12-28T17:00Z",
+   "due_half_hour_utc": "2026-12-28T16:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-28T17:00Z"
+  },
+  {
+   "company": "TerraForm Power",
+   "title": "Performance Engineering Intern",
+   "location": "NYC",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://recruiting.ultipro.com/BRO5000/JobBoard/8a85f2ba-487c-4082-bfb9-ef9393d416f4/OpportunityDetail?opportunityId=5a95900a-03d5-4572-8cd8-3d0e14eae5f8",
+   "posted_utc": "2026-12-28T15:39Z",
+   "posted_hours_ago": 0.5,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-28T16:11Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-28T16:16Z",
+   "due_hour_utc": "2026-12-28T17:00Z",
+   "due_half_hour_utc": "2026-12-28T16:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-28T17:00Z"
+  },
   {
    "company": "The Opportunity Network",
    "title": "Graduate Intern - Partnerships Data and Evaluation",
