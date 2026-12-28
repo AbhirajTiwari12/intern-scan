@@ -1,12 +1,63 @@
 {
- "run_utc": "2026-12-28T16:32:12Z",
- "elapsed_s": 303.1,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-28T16:42:26Z",
+ "elapsed_s": 302.9,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "CareSource",
+   "title": "Workforce Analytics Intern",
+   "location": "Dayton, OH; United States",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Dayton-WFH/Workforce-Analytics-Department-Intern_R14766",
+   "posted_utc": "2026-12-28T00:00Z",
+   "posted_hours_ago": 16.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-28T16:42Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "CareSource",
+   "title": "2027 Summer Internship - IT Encounter modernization and Automation",
+   "location": "Remote in USA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---IT-Encounter-modernization-and-Automation_R14786",
+   "posted_utc": "2026-12-28T00:00Z",
+   "posted_hours_ago": 16.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-28T16:42Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18886,
+   "items": 18888,
    "errors": 0
   },
   "zapply": {
@@ -51,12 +102,12 @@
   },
   "direct:greenhouse": {
    "ok": 499,
-   "items": 39727,
+   "items": 39721,
    "errors": 20
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16765,
+   "items": 16764,
    "errors": 18
   },
   "direct:apple": {
@@ -70,9 +121,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 21,
-   "items": 1099,
-   "errors": 90
+   "ok": 15,
+   "items": 617,
+   "errors": 92
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +141,9 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 132,
-   "items": 6792,
-   "errors": 10
+   "ok": 138,
+   "items": 7098,
+   "errors": 4
   },
   "direct:workable": {
    "ok": 78,
@@ -106,7 +157,7 @@
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 1944,
+   "items": 1941,
    "errors": 4
   },
   "direct:amazon": {
@@ -126,7 +177,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4307,
+   "items": 4306,
    "errors": 0
   },
   "direct:tiktok": {
@@ -140,9 +191,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 48,
-   "items": 903,
-   "errors": 12
+   "ok": 58,
+   "items": 1128,
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -151,7 +202,7 @@
   },
   "direct:bamboohr": {
    "ok": 47,
-   "items": 801,
+   "items": 800,
    "errors": 0
   },
   "direct:recruitee": {
@@ -161,32 +212,32 @@
   }
  },
  "blocked_families": [],
- "errors": 410,
+ "errors": 396,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 962,
+ "skipped_out_of_time": 966,
  "family_seconds": {
-  "jibe": 3538,
-  "workday": 1702,
-  "lever": 527,
-  "successfactors": 251,
-  "oracle": 132,
-  "greenhouse": 64,
-  "ashby": 45,
-  "eightfold": 39,
+  "jibe": 3539,
+  "workday": 1762,
+  "lever": 279,
+  "oracle": 133,
+  "greenhouse": 69,
+  "successfactors": 59,
+  "ashby": 44,
+  "eightfold": 29,
   "smartrecruiters": 23,
-  "bamboohr": 17,
-  "avature": 15,
-  "rippling": 13,
+  "bamboohr": 19,
+  "avature": 16,
+  "rippling": 12,
   "workable": 12,
   "icims": 11,
   "tiktok": 5,
   "google": 2,
-  "ibm": 2,
-  "amazon": 1,
   "deshaw": 1,
-  "talentbrew": 1,
   "recruitee": 1,
+  "ibm": 1,
+  "amazon": 1,
+  "talentbrew": 1,
   "apple": 1
  }
 }
