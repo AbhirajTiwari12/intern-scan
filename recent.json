@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-28T22:47:35Z",
+ "generated_utc": "2026-12-28T22:57:47Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-28T22:42:29Z",
-  "elapsed_s": 305.6,
-  "new_count": 2,
-  "errors": 404,
+  "run_utc": "2026-12-28T22:52:43Z",
+  "elapsed_s": 303.1,
+  "new_count": 0,
+  "errors": 399,
   "blocked_families": [],
-  "skipped_out_of_time": 953,
-  "direct_boards_ok": 1511,
-  "direct_boards_errors": 404,
+  "skipped_out_of_time": 966,
+  "direct_boards_ok": 1503,
+  "direct_boards_errors": 399,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -115,7 +115,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3629,
+   "postings": 3630,
    "err": ""
   },
   {
@@ -269,7 +269,7 @@
    "company": "Tenstorrent",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 138,
+   "postings": 139,
    "err": ""
   },
   {
@@ -703,7 +703,7 @@
    "company": "Reliable Robotics",
    "ats": "ashby",
    "ok": true,
-   "postings": 61,
+   "postings": 60,
    "err": ""
   },
   {
