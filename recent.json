@@ -1,25 +1,27 @@
 {
- "generated_utc": "2026-12-28T17:28:38Z",
+ "generated_utc": "2026-12-28T17:39:08Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-28T17:23:32Z",
-  "elapsed_s": 305.7,
-  "new_count": 0,
-  "errors": 385,
+  "run_utc": "2026-12-28T17:34:04Z",
+  "elapsed_s": 303.4,
+  "new_count": 1,
+  "errors": 463,
   "blocked_families": [],
-  "skipped_out_of_time": 968,
-  "direct_boards_ok": 1515,
-  "direct_boards_errors": 385,
+  "skipped_out_of_time": 973,
+  "direct_boards_ok": 1432,
+  "direct_boards_errors": 463,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
    "Groq",
+   "Hugging Face",
    "NVIDIA",
    "SIG",
    "xAI"
@@ -79,7 +81,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 714,
+   "postings": 713,
    "err": ""
   },
   {
@@ -142,7 +144,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2649,
+   "postings": 2648,
    "err": ""
   },
   {
@@ -282,7 +284,7 @@
    "company": "1X",
    "ats": "ashby",
    "ok": true,
-   "postings": 144,
+   "postings": 143,
    "err": ""
   },
   {
@@ -344,9 +346,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 74,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -449,9 +451,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": true,
+   "ok": false,
    "postings": 0,
-   "err": ""
+   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Intrinsic",
@@ -576,7 +578,7 @@
    "company": "Roblox",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 254,
+   "postings": 252,
    "err": ""
   },
   {
@@ -667,7 +669,7 @@
    "company": "Zipline",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 250,
+   "postings": 251,
    "err": ""
   },
   {
@@ -740,8 +742,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 252,
+ "count": 253,
  "items": [
+  {
+   "company": "Intel",
+   "title": "AI Software Engineering Summer Intern",
+   "location": "US, Arizona, Phoenix",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Arizona-Phoenix/AI-Software-Engineering-Summer-Intern_JR0288283?utm_source=zapply",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-28T17:34Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-28T17:39Z",
+   "due_hour_utc": "2026-12-28T18:00Z",
+   "due_half_hour_utc": "2026-12-28T18:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-28T18:00Z"
+  },
   {
    "company": "Microsoft",
    "title": "Research Intern - AI Frameworks",
