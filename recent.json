@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-28T15:35:43Z",
+ "generated_utc": "2026-12-28T15:46:02Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-28T15:30:38Z",
-  "elapsed_s": 304.5,
-  "new_count": 0,
-  "errors": 404,
+  "run_utc": "2026-12-28T15:40:56Z",
+  "elapsed_s": 305.6,
+  "new_count": 3,
+  "errors": 401,
   "blocked_families": [],
-  "skipped_out_of_time": 949,
-  "direct_boards_ok": 1515,
-  "direct_boards_errors": 404,
+  "skipped_out_of_time": 957,
+  "direct_boards_ok": 1510,
+  "direct_boards_errors": 401,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -115,7 +115,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3617,
+   "postings": 3618,
    "err": ""
   },
   {
@@ -276,7 +276,7 @@
    "company": "Waymo",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 302,
+   "postings": 301,
    "err": ""
   },
   {
@@ -326,7 +326,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -430,7 +430,7 @@
    "company": "Harvey",
    "ats": "ashby",
    "ok": true,
-   "postings": 328,
+   "postings": 327,
    "err": ""
   },
   {
@@ -741,8 +741,100 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 278,
+ "count": 272,
  "items": [
+  {
+   "company": "The Opportunity Network",
+   "title": "Graduate Intern - Partnerships Data and Evaluation",
+   "location": "Remote in USA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=025dc5a3-14a8-4dfe-8735-f62ee396f689&jobId=9201943919422_3&requisitionId=9201943919422_3",
+   "posted_utc": "2026-12-28T15:18Z",
+   "posted_hours_ago": 0.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-28T15:40Z",
+   "terms": [
+    "Winter 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-28T15:46Z",
+   "due_hour_utc": "2026-12-28T16:00Z",
+   "due_half_hour_utc": "2026-12-28T16:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-28T16:00Z"
+  },
+  {
+   "company": "Legrand",
+   "title": "Operations Engineering Intern",
+   "location": "Mascoutah, IL, United States",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2365",
+   "posted_utc": "2026-12-28T12:00Z",
+   "posted_hours_ago": 3.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-28T15:40Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-28T15:46Z",
+   "due_hour_utc": "2026-12-28T16:00Z",
+   "due_half_hour_utc": "2026-12-28T16:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-28T16:00Z"
+  },
+  {
+   "company": "Stantec",
+   "title": "Power Delivery Engineering Intern",
+   "location": "Salt Lake City, UT, United States",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009509",
+   "posted_utc": "2026-12-28T12:00Z",
+   "posted_hours_ago": 3.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-28T15:40Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-28T15:46Z",
+   "due_hour_utc": "2026-12-28T16:00Z",
+   "due_half_hour_utc": "2026-12-28T16:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-28T16:00Z"
+  },
   {
    "company": "Cintas",
    "title": "Intern - Data Analytics",
@@ -9224,294 +9316,6 @@
    "due_half_hour_utc": "2026-12-25T16:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-25T17:00Z"
-  },
-  {
-   "company": "TowneBank",
-   "title": "Customer Information Systems Intern - Multiple Teams",
-   "location": "Suffolk, VA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://recruiting.ultipro.com/tow1004/JobBoard/f7640ed7-29f8-4907-9406-d531c2965ffa/OpportunityDetail?opportunityId=b762d9ee-64f1-4308-a1fb-f4021fa149dc",
-   "posted_utc": "2026-12-25T15:04Z",
-   "posted_hours_ago": 0.6,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-25T15:41Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": true,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-25T15:46Z",
-   "due_hour_utc": "2026-12-25T16:00Z",
-   "due_half_hour_utc": "2026-12-25T16:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-25T16:00Z"
-  },
-  {
-   "company": "Intuitive Machines",
-   "title": "Flight Software Intern",
-   "location": "Houston, TX",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&jobId=9207519357554_295&requisitionId=9207519357554_295",
-   "posted_utc": "2026-12-25T15:04Z",
-   "posted_hours_ago": 0.6,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-25T15:41Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-25T15:46Z",
-   "due_hour_utc": "2026-12-25T16:00Z",
-   "due_half_hour_utc": "2026-12-25T16:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-25T16:00Z"
-  },
-  {
-   "company": "TowneBank",
-   "title": "Summer Intern - Data",
-   "location": "Raleigh, NC; Norfolk, VA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://recruiting.ultipro.com/tow1004/JobBoard/f7640ed7-29f8-4907-9406-d531c2965ffa/OpportunityDetail?opportunityId=dd6878a9-f472-4160-a42f-41af81a44be0",
-   "posted_utc": "2026-12-25T15:04Z",
-   "posted_hours_ago": 0.6,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-25T15:41Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": true,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-25T15:46Z",
-   "due_hour_utc": "2026-12-25T16:00Z",
-   "due_half_hour_utc": "2026-12-25T16:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-25T16:00Z"
-  },
-  {
-   "company": "TowneBank",
-   "title": "Enterprise Stress Testing Intern",
-   "location": "Suffolk, VA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://recruiting.ultipro.com/tow1004/JobBoard/f7640ed7-29f8-4907-9406-d531c2965ffa/OpportunityDetail?opportunityId=b3bdcc04-6a95-471d-ad17-4075c8cbe423",
-   "posted_utc": "2026-12-25T15:04Z",
-   "posted_hours_ago": 0.6,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-25T15:41Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": true,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-25T15:46Z",
-   "due_hour_utc": "2026-12-25T16:00Z",
-   "due_half_hour_utc": "2026-12-25T16:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-25T16:00Z"
-  },
-  {
-   "company": "Brady",
-   "title": "Software Development Intern",
-   "location": "Milwaukee, WI",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001242066506",
-   "posted_utc": "2026-12-25T15:10Z",
-   "posted_hours_ago": 0.5,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-25T15:41Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-25T15:46Z",
-   "due_hour_utc": "2026-12-25T16:00Z",
-   "due_half_hour_utc": "2026-12-25T16:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-25T16:00Z"
-  },
-  {
-   "company": "Brady",
-   "title": "Embedded Firmware Engineer Intern",
-   "location": "Lexington, KY",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001239470806",
-   "posted_utc": "2026-12-25T15:10Z",
-   "posted_hours_ago": 0.5,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-25T15:41Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-25T15:46Z",
-   "due_hour_utc": "2026-12-25T16:00Z",
-   "due_half_hour_utc": "2026-12-25T16:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-25T16:00Z"
-  },
-  {
-   "company": "Brady",
-   "title": "Firmware Engineer Intern",
-   "location": "Milwaukee, WI",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001242070400",
-   "posted_utc": "2026-12-25T15:10Z",
-   "posted_hours_ago": 0.5,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-25T15:41Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-25T15:46Z",
-   "due_hour_utc": "2026-12-25T16:00Z",
-   "due_half_hour_utc": "2026-12-25T16:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-25T16:00Z"
-  },
-  {
-   "company": "Ruan",
-   "title": "Application Development Intern",
-   "location": "Des Moines, IA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://myjobs.adp.com/ruan/cx/job-details?reqId=5001217853306",
-   "posted_utc": "2026-12-25T15:15Z",
-   "posted_hours_ago": 0.4,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-25T15:41Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-25T15:46Z",
-   "due_hour_utc": "2026-12-25T16:00Z",
-   "due_half_hour_utc": "2026-12-25T16:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-25T16:00Z"
-  },
-  {
-   "company": "LG Energy Solution Vertech",
-   "title": "Data Quality Co-op",
-   "location": "Westborough, MA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=9201855994081_1&requisitionId=9201855994081_1",
-   "posted_utc": "2026-12-25T15:18Z",
-   "posted_hours_ago": 0.4,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-25T15:41Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-25T15:46Z",
-   "due_hour_utc": "2026-12-25T16:00Z",
-   "due_half_hour_utc": "2026-12-25T16:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-25T16:00Z"
   }
  ],
  "backfill_count": 45,
