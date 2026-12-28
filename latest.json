@@ -1,8 +1,55 @@
 {
- "run_utc": "2026-12-28T14:49:41Z",
+ "run_utc": "2026-12-28T14:59:54Z",
  "elapsed_s": 304.1,
- "new_count": 0,
- "new": [],
+ "new_count": 2,
+ "new": [
+  {
+   "company": "Motorola Solutions",
+   "title": "Enterprise Solution Specialist Co-Op",
+   "location": "Chicago, IL",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Enterprise-Solution-Specialist-Co-Op_R71525?utm_source=zapply",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-28T14:59Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Johnson & Johnson",
+   "title": "Athens Manufacturing, Summer 2027 Co-Op",
+   "location": "Athens, Georgia, United States...",
+   "tier": "C-",
+   "group": "2",
+   "crucial": false,
+   "group_label": "Group 2 (C- tier)",
+   "pursuing": false,
+   "url": "https://jj.wd5.myworkdayjobs.com/jj/job/Athens-Georgia-United-States-of-America/Athens-Manufacturing--Summer-2027-Co-Op_R-117783?utm_source=zapply",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-28T14:59Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -16,7 +63,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 328,
+   "items": 327,
    "errors": 0
   },
   "applyguy": {
@@ -50,13 +97,13 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 499,
-   "items": 39765,
-   "errors": 20
+   "ok": 498,
+   "items": 39679,
+   "errors": 21
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16764,
+   "items": 16761,
    "errors": 18
   },
   "direct:apple": {
@@ -70,9 +117,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 14,
-   "items": 764,
-   "errors": 93
+   "ok": 23,
+   "items": 1278,
+   "errors": 80
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +137,9 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 138,
-   "items": 7055,
-   "errors": 4
+   "ok": 139,
+   "items": 7109,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 78,
@@ -116,7 +163,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4241,
+   "items": 4242,
    "errors": 0
   },
   "direct:avature": {
@@ -161,31 +208,31 @@
   }
  },
  "blocked_families": [],
- "errors": 397,
+ "errors": 384,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 966,
+ "skipped_out_of_time": 970,
  "family_seconds": {
-  "jibe": 3536,
-  "workday": 1724,
-  "lever": 257,
-  "oracle": 131,
-  "eightfold": 53,
-  "successfactors": 49,
-  "greenhouse": 48,
+  "jibe": 3535,
+  "workday": 1730,
+  "lever": 406,
+  "oracle": 138,
+  "greenhouse": 75,
+  "successfactors": 61,
   "ashby": 44,
-  "smartrecruiters": 22,
-  "bamboohr": 15,
-  "rippling": 14,
+  "eightfold": 42,
+  "smartrecruiters": 23,
+  "bamboohr": 16,
+  "rippling": 15,
   "avature": 14,
-  "icims": 12,
-  "workable": 8,
-  "tiktok": 4,
-  "google": 3,
+  "icims": 13,
+  "workable": 10,
+  "tiktok": 5,
+  "google": 2,
+  "ibm": 2,
   "deshaw": 2,
-  "ibm": 1,
-  "recruitee": 1,
   "talentbrew": 1,
+  "recruitee": 1,
   "amazon": 1,
   "apple": 1
  }
