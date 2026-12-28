@@ -1,32 +1,8 @@
 {
- "run_utc": "2026-12-28T13:48:10Z",
+ "run_utc": "2026-12-28T13:58:25Z",
  "elapsed_s": 305.6,
- "new_count": 1,
- "new": [
-  {
-   "company": "Johnson & Johnson",
-   "title": "GTO Manufacturing Engineering Co-op, Summer 2027",
-   "location": "Cornelia, Georgia, United...",
-   "tier": "C-",
-   "group": "2",
-   "crucial": false,
-   "group_label": "Group 2 (C- tier)",
-   "pursuing": false,
-   "url": "https://jj.wd5.myworkdayjobs.com/jj/job/Cornelia-Georgia-United-States-of-America/GTO-Manufacturing-Engineering-Co-op--Summer-2027_R-103371?utm_source=zapply",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-28T13:48Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -75,7 +51,7 @@
   },
   "direct:greenhouse": {
    "ok": 499,
-   "items": 39779,
+   "items": 39773,
    "errors": 20
   },
   "direct:ashby": {
@@ -94,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 18,
-   "items": 976,
-   "errors": 80
+   "ok": 17,
+   "items": 887,
+   "errors": 89
   },
   "direct:google": {
    "ok": 1,
@@ -114,19 +90,19 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 135,
-   "items": 6335,
-   "errors": 7
+   "ok": 139,
+   "items": 7115,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 78,
-   "items": 273,
+   "items": 274,
    "errors": 6
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 460,
-   "errors": 0
+   "ok": 9,
+   "items": 404,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 61,
@@ -185,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 386,
+ "errors": 392,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 975,
+ "skipped_out_of_time": 967,
  "family_seconds": {
-  "jibe": 3546,
-  "workday": 1796,
-  "lever": 383,
-  "oracle": 151,
-  "greenhouse": 92,
-  "ashby": 77,
-  "successfactors": 49,
-  "eightfold": 32,
-  "icims": 31,
-  "smartrecruiters": 30,
-  "bamboohr": 23,
-  "avature": 16,
-  "rippling": 15,
-  "workable": 14,
-  "tiktok": 5,
+  "jibe": 3535,
+  "workday": 1784,
+  "lever": 259,
+  "oracle": 117,
+  "eightfold": 51,
+  "ashby": 46,
+  "greenhouse": 44,
+  "successfactors": 36,
+  "smartrecruiters": 20,
+  "rippling": 14,
+  "bamboohr": 14,
+  "avature": 13,
+  "workable": 7,
+  "icims": 7,
+  "tiktok": 4,
   "google": 3,
-  "amazon": 2,
+  "ibm": 2,
   "deshaw": 2,
-  "recruitee": 2,
-  "ibm": 1,
   "talentbrew": 1,
+  "recruitee": 1,
+  "amazon": 1,
   "apple": 1
  }
 }
