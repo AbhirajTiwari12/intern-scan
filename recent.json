@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-28T02:44:27Z",
+ "generated_utc": "2026-12-28T02:54:38Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-28T02:39:23Z",
-  "elapsed_s": 303.4,
-  "new_count": 0,
-  "errors": 475,
+  "run_utc": "2026-12-28T02:49:35Z",
+  "elapsed_s": 303.0,
+  "new_count": 3,
+  "errors": 362,
   "blocked_families": [],
-  "skipped_out_of_time": 966,
-  "direct_boards_ok": 1427,
-  "direct_boards_errors": 475,
+  "skipped_out_of_time": 972,
+  "direct_boards_ok": 1534,
+  "direct_boards_errors": 362,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -21,7 +21,6 @@
    "GM",
    "Google DeepMind",
    "Groq",
-   "Hugging Face",
    "NVIDIA",
    "SIG",
    "xAI"
@@ -81,7 +80,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 716,
+   "postings": 715,
    "err": ""
   },
   {
@@ -451,9 +450,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": false,
+   "ok": true,
    "postings": 0,
-   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Intrinsic",
@@ -742,8 +741,98 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 280,
+ "count": 282,
  "items": [
+  {
+   "company": "Corsair",
+   "title": "Industrial and Systems Engineering Intern",
+   "location": "Atlanta, GA, United States",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9052?utm_source=zapply",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-28T02:49Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-28T02:54Z",
+   "due_hour_utc": "2026-12-28T03:00Z",
+   "due_half_hour_utc": "2026-12-28T03:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-28T03:00Z"
+  },
+  {
+   "company": "Corsair",
+   "title": "Process Engineering Intern",
+   "location": "Los Angeles, CA, United States",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9054?utm_source=zapply",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-28T02:49Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-28T02:54Z",
+   "due_hour_utc": "2026-12-28T03:00Z",
+   "due_half_hour_utc": "2026-12-28T03:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-28T03:00Z"
+  },
+  {
+   "company": "Corsair",
+   "title": "Digital Design Intern",
+   "location": "Milpitas, CA, United States",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9046?utm_source=zapply",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-28T02:49Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-28T02:54Z",
+   "due_hour_utc": "2026-12-28T03:00Z",
+   "due_half_hour_utc": "2026-12-28T03:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-28T03:00Z"
+  },
   {
    "company": "MiTek",
    "title": "Software Engineering Intern, Production",
@@ -9551,38 +9640,6 @@
    "due_half_hour_utc": "2026-12-25T03:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-25T04:00Z"
-  },
-  {
-   "company": "American Trim",
-   "title": "Artificial Intelligence Co-op",
-   "location": "Sidney, OH",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://recruiting.ultipro.com/AME1019ATRIM/JobBoard/aaa852d2-904e-4404-82b8-ad599bf423dc/OpportunityDetail?opportunityId=b48e4d78-bcff-468a-9403-6468abeb768d",
-   "posted_utc": "2026-12-25T02:04Z",
-   "posted_hours_ago": 0.6,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-25T02:40Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-25T02:45Z",
-   "due_hour_utc": "2026-12-25T03:00Z",
-   "due_half_hour_utc": "2026-12-25T03:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-25T03:00Z"
   }
  ],
  "backfill_count": 49,
