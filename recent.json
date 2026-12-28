@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-28T14:34:15Z",
+ "generated_utc": "2026-12-28T14:44:33Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-28T14:29:11Z",
-  "elapsed_s": 304.1,
+  "run_utc": "2026-12-28T14:39:27Z",
+  "elapsed_s": 305.5,
   "new_count": 0,
-  "errors": 396,
+  "errors": 400,
   "blocked_families": [],
-  "skipped_out_of_time": 964,
-  "direct_boards_ok": 1508,
-  "direct_boards_errors": 396,
+  "skipped_out_of_time": 968,
+  "direct_boards_ok": 1500,
+  "direct_boards_errors": 400,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -22,7 +22,9 @@
    "Google DeepMind",
    "Groq",
    "NVIDIA",
+   "Palantir",
    "SIG",
+   "SpaceX",
    "xAI"
   ]
  },
@@ -114,9 +116,9 @@
   {
    "company": "SpaceX",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 3616,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"spacex\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Stripe",
@@ -527,9 +529,9 @@
   {
    "company": "Palantir",
    "ats": "lever",
-   "ok": true,
+   "ok": false,
    "postings": 315,
-   "err": ""
+   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"palantir\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Periodic Labs",
