@@ -1,25 +1,22 @@
 {
- "generated_utc": "2026-12-28T19:42:23Z",
+ "generated_utc": "2026-12-28T19:52:39Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-28T19:37:17Z",
-  "elapsed_s": 305.5,
-  "new_count": 11,
-  "errors": 384,
+  "run_utc": "2026-12-28T19:47:34Z",
+  "elapsed_s": 304.8,
+  "new_count": 2,
+  "errors": 365,
   "blocked_families": [],
-  "skipped_out_of_time": 973,
-  "direct_boards_ok": 1511,
-  "direct_boards_errors": 384,
+  "skipped_out_of_time": 969,
+  "direct_boards_ok": 1534,
+  "direct_boards_errors": 365,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
    "Arm",
-   "Boston Dynamics",
-   "Commonwealth Fusion",
    "Cursor",
-   "GM",
    "Google DeepMind",
    "Groq",
    "NVIDIA",
@@ -116,7 +113,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3619,
+   "postings": 3620,
    "err": ""
   },
   {
@@ -327,7 +324,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -346,9 +343,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 74,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -374,9 +371,9 @@
   {
    "company": "Commonwealth Fusion",
    "ats": "lever",
-   "ok": false,
+   "ok": true,
    "postings": 134,
-   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"cfsenergy\"}: TimeoutError The read operation timed out"
+   "err": ""
   },
   {
    "company": "Decagon",
@@ -669,7 +666,7 @@
    "company": "Zipline",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 248,
+   "postings": 249,
    "err": ""
   },
   {
@@ -710,9 +707,9 @@
   {
    "company": "GM",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 147,
-   "err": "rs.wd5.myworkdayjobs.com\", \"site\": \"Careers_GM\", \"tenant\": \"generalmotors\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   }
  ],
  "sections": [
@@ -744,6 +741,66 @@
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
  "count": 260,
  "items": [
+  {
+   "company": "Intuitive Surgical",
+   "title": "Reinforcement Learning Engineer Intern",
+   "location": "Sunnyvale, CA, us",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://jobs.smartrecruiters.com/Intuitive/744000169163197",
+   "posted_utc": "2026-12-28T19:41Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-28T19:47Z",
+   "terms": [],
+   "source": [
+    "direct:smartrecruiters"
+   ],
+   "eligibility": "us_person",
+   "eligibility_note": "r status protected under federal, state, or local applicable laws. Mandatory Notices U.S. Export Controls Disclaimer: In accordance with the U.S. Export Administration Regulations (15 CFR \\u00a7",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-28T19:52Z",
+   "due_hour_utc": "2026-12-28T20:00Z",
+   "due_half_hour_utc": "2026-12-28T20:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-28T20:00Z"
+  },
+  {
+   "company": "Howmet Aerospace",
+   "title": "Intern & Co-op \u2013 Electrical/Controls Engineer - Whitehall, MI (2027)",
+   "location": "Whitehall, MI, United States",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/121345",
+   "posted_utc": "2026-12-28T12:00Z",
+   "posted_hours_ago": 7.8,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-28T19:47Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-28T19:52Z",
+   "due_hour_utc": "2026-12-28T20:00Z",
+   "due_half_hour_utc": "2026-12-28T20:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-28T20:00Z"
+  },
   {
    "company": "Leonardo DRS",
    "title": "Embedded Software Engineer Intern",
@@ -8869,76 +8926,9 @@
    "due_half_hour_utc": "2026-12-25T20:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-25T21:00Z"
-  },
-  {
-   "company": "Stellantis",
-   "title": "Planning Student Program Intern - Data Analytics",
-   "location": "Auburn Hills, MI; Remote in USA",
-   "tier": "C-",
-   "group": "2",
-   "crucial": false,
-   "group_label": "Group 2 (C- tier)",
-   "pursuing": false,
-   "url": "https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227195300",
-   "posted_utc": "2026-12-25T19:22Z",
-   "posted_hours_ago": 0.3,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-25T19:37Z",
-   "terms": [
-    "Winter 2027",
-    "Spring 2027",
-    "Summer 2027",
-    "Fall 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "2",
-   "published_utc": "2026-12-25T19:43Z",
-   "due_hour_utc": "2026-12-25T20:00Z",
-   "due_half_hour_utc": "2026-12-25T20:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-25T20:00Z"
-  },
-  {
-   "company": "Stellantis",
-   "title": "Product Design Office \u2013 AI Design Intern - PDO",
-   "location": "Auburn Hills, MI",
-   "tier": "C-",
-   "group": "2",
-   "crucial": false,
-   "group_label": "Group 2 (C- tier)",
-   "pursuing": false,
-   "url": "https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001221690206",
-   "posted_utc": "2026-12-25T19:22Z",
-   "posted_hours_ago": 0.3,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-25T19:37Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "2",
-   "published_utc": "2026-12-25T19:43Z",
-   "due_hour_utc": "2026-12-25T20:00Z",
-   "due_half_hour_utc": "2026-12-25T20:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-25T20:00Z"
   }
  ],
- "backfill_count": 45,
+ "backfill_count": 43,
  "backfill": [
   {
    "company": "Spotlight",
@@ -10315,70 +10305,6 @@
    "due_half_hour_utc": "2026-12-25T21:00Z",
    "fast": false,
    "send_slot_utc": "2026-12-25T21:00Z"
-  },
-  {
-   "company": "Vanderbilt Mortgage and Finance",
-   "title": "Business Analytics Intern",
-   "location": "Maryville, TN",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://claytonhomes.wd1.myworkdayjobs.com/Vanderbilt/job/Maryville-TN/Business-Analytics-Internship_JR136450",
-   "posted_utc": "2026-12-04T00:00Z",
-   "posted_hours_ago": 523.6,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-25T19:37Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-25T19:43Z",
-   "due_hour_utc": "2026-12-25T20:00Z",
-   "due_half_hour_utc": "2026-12-25T20:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-25T20:00Z"
-  },
-  {
-   "company": "SetPoint Medical",
-   "title": "Software/Firmware Engineer Intern/Co-op",
-   "location": "Valencia, Santa Clarita, CA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746318",
-   "posted_utc": "2026-12-19T05:15Z",
-   "posted_hours_ago": 158.4,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-25T19:37Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-25T19:43Z",
-   "due_hour_utc": "2026-12-25T20:00Z",
-   "due_half_hour_utc": "2026-12-25T20:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-25T20:00Z"
   }
  ]
 }
