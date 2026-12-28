@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-28T16:47:29Z",
+ "generated_utc": "2026-12-28T16:57:46Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-28T16:42:26Z",
-  "elapsed_s": 302.9,
-  "new_count": 2,
-  "errors": 396,
+  "run_utc": "2026-12-28T16:52:41Z",
+  "elapsed_s": 304.6,
+  "new_count": 1,
+  "errors": 399,
   "blocked_families": [],
   "skipped_out_of_time": 966,
-  "direct_boards_ok": 1506,
-  "direct_boards_errors": 396,
+  "direct_boards_ok": 1503,
+  "direct_boards_errors": 399,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -115,7 +115,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3617,
+   "postings": 3619,
    "err": ""
   },
   {
@@ -741,8 +741,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 255,
+ "count": 251,
  "items": [
+  {
+   "company": "Texas Instruments",
+   "title": "Web Marketing Intern - Digital Experience Operations",
+   "location": "Dallas, TX, United States",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25018000",
+   "posted_utc": "2026-12-28T12:00Z",
+   "posted_hours_ago": 4.9,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-28T16:52Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-28T16:57Z",
+   "due_hour_utc": "2026-12-28T17:00Z",
+   "due_half_hour_utc": "2026-12-28T17:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-28T17:00Z"
+  },
   {
    "company": "CareSource",
    "title": "Workforce Analytics Intern",
@@ -8612,166 +8642,6 @@
    "due_half_hour_utc": "2026-12-25T18:30Z",
    "fast": true,
    "send_slot_utc": "2026-12-25T18:30Z"
-  },
-  {
-   "company": "Siemens",
-   "title": "Software Development Intern - Lifecycle Collaboration Software",
-   "location": "Troy, MI; Livonia, MI",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/532096",
-   "posted_utc": "2026-12-25T15:59Z",
-   "posted_hours_ago": 0.7,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-25T16:43Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-25T16:48Z",
-   "due_hour_utc": "2026-12-25T17:00Z",
-   "due_half_hour_utc": "2026-12-25T17:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-25T17:00Z"
-  },
-  {
-   "company": "Siemens",
-   "title": "Software Developer Intern",
-   "location": "Burlington, MA",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531925",
-   "posted_utc": "2026-12-25T15:59Z",
-   "posted_hours_ago": 0.7,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-25T16:43Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-25T16:48Z",
-   "due_hour_utc": "2026-12-25T17:00Z",
-   "due_half_hour_utc": "2026-12-25T17:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-25T17:00Z"
-  },
-  {
-   "company": "Siemens",
-   "title": "System Simulation and AI-driven Design Engineer Intern",
-   "location": "Remote in USA; Princeton, NJ",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531763",
-   "posted_utc": "2026-12-25T16:09Z",
-   "posted_hours_ago": 0.6,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-25T16:43Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-25T16:48Z",
-   "due_hour_utc": "2026-12-25T17:00Z",
-   "due_half_hour_utc": "2026-12-25T17:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-25T17:00Z"
-  },
-  {
-   "company": "Great West Casualty Company",
-   "title": "Systems Developer Intern - IT",
-   "location": "Iowa; South Dakota; Minnesota; Nebraska; South Sioux City, NE",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://myjobs.adp.com/greatwestcareers/cx/job-details?reqId=5001229888106",
-   "posted_utc": "2026-12-25T16:07Z",
-   "posted_hours_ago": 0.6,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-25T16:43Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-25T16:48Z",
-   "due_hour_utc": "2026-12-25T17:00Z",
-   "due_half_hour_utc": "2026-12-25T17:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-25T17:00Z"
-  },
-  {
-   "company": "Investment Company Institute",
-   "title": "Software Development & CRM Engineer Intern",
-   "location": "Washington, DC",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&jobId=9201314683305_2&requisitionId=9201314683305_2",
-   "posted_utc": "2026-12-25T16:13Z",
-   "posted_hours_ago": 0.5,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-25T16:43Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": true,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-25T16:48Z",
-   "due_hour_utc": "2026-12-25T17:00Z",
-   "due_half_hour_utc": "2026-12-25T17:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-25T17:00Z"
   }
  ],
  "backfill_count": 45,
