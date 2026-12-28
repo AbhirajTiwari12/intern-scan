@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-28T00:09:44Z",
+ "generated_utc": "2026-12-28T00:20:03Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-28T00:04:39Z",
-  "elapsed_s": 304.5,
-  "new_count": 0,
-  "errors": 373,
+  "run_utc": "2026-12-28T00:14:58Z",
+  "elapsed_s": 305.6,
+  "new_count": 7,
+  "errors": 385,
   "blocked_families": [],
-  "skipped_out_of_time": 977,
-  "direct_boards_ok": 1518,
-  "direct_boards_errors": 373,
+  "skipped_out_of_time": 970,
+  "direct_boards_ok": 1513,
+  "direct_boards_errors": 385,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -741,8 +741,232 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 279,
+ "count": 285,
  "items": [
+  {
+   "company": "Boston Public Health Commission",
+   "title": "AI Engineer Intern",
+   "location": "Boston, MA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://myjobs.adp.com/bphccareers/cx/job-details?reqId=5001241313006",
+   "posted_utc": "2026-12-27T23:31Z",
+   "posted_hours_ago": 0.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-28T00:14Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-28T00:20Z",
+   "due_hour_utc": "2026-12-28T01:00Z",
+   "due_half_hour_utc": "2026-12-28T00:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-28T01:00Z"
+  },
+  {
+   "company": "Simmonds Precision Products",
+   "title": "Software Engineer Co-op",
+   "location": "Vergennes, VT",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://myjobs.adp.com/simmondsprecision/cx/job-details?reqId=5001234587406",
+   "posted_utc": "2026-12-27T23:35Z",
+   "posted_hours_ago": 0.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-28T00:14Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-28T00:20Z",
+   "due_hour_utc": "2026-12-28T01:00Z",
+   "due_half_hour_utc": "2026-12-28T00:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-28T01:00Z"
+  },
+  {
+   "company": "Advantest",
+   "title": "Electrical Engineer Intern",
+   "location": "San Jose, CA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001243637700",
+   "posted_utc": "2026-12-27T23:40Z",
+   "posted_hours_ago": 0.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-28T00:14Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-28T00:20Z",
+   "due_hour_utc": "2026-12-28T01:00Z",
+   "due_half_hour_utc": "2026-12-28T00:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-28T01:00Z"
+  },
+  {
+   "company": "HORIBA",
+   "title": "Technical Intern",
+   "location": "United States",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bbb7835e-3833-44fd-9ad9-e37beab84893&jobId=9200793311320_1&requisitionId=9200793311320_1",
+   "posted_utc": "2026-12-27T23:43Z",
+   "posted_hours_ago": 0.5,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-28T00:14Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-28T00:20Z",
+   "due_hour_utc": "2026-12-28T01:00Z",
+   "due_half_hour_utc": "2026-12-28T00:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-28T01:00Z"
+  },
+  {
+   "company": "TransTech Group",
+   "title": "Business Data Analyst Intern - AI & Fabric",
+   "location": "Chagrin Falls, OH",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=97125276-4780-4e11-a423-c8307f114837&jobId=9201079967281_1&requisitionId=9201079967281_1",
+   "posted_utc": "2026-12-27T23:47Z",
+   "posted_hours_ago": 0.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-28T00:14Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-28T00:20Z",
+   "due_hour_utc": "2026-12-28T01:00Z",
+   "due_half_hour_utc": "2026-12-28T00:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-28T01:00Z"
+  },
+  {
+   "company": "RouteOne",
+   "title": "Software Engineer Intern - Java",
+   "location": "Farmington Hills, MI",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171129228_1&requisitionId=9203171129228_1",
+   "posted_utc": "2026-12-27T23:51Z",
+   "posted_hours_ago": 0.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-28T00:14Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-28T00:20Z",
+   "due_hour_utc": "2026-12-28T01:00Z",
+   "due_half_hour_utc": "2026-12-28T00:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-28T01:00Z"
+  },
+  {
+   "company": "RouteOne",
+   "title": "Software Engineer Intern",
+   "location": "Farmington Hills, MI",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171126782_1&requisitionId=9203171126782_1",
+   "posted_utc": "2026-12-27T23:51Z",
+   "posted_hours_ago": 0.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-28T00:14Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-28T00:20Z",
+   "due_hour_utc": "2026-12-28T01:00Z",
+   "due_half_hour_utc": "2026-12-28T00:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-28T01:00Z"
+  },
   {
    "company": "OceanFirst Bank",
    "title": "Department Intern - Data and Engineering",
@@ -9508,39 +9732,6 @@
    "due_half_hour_utc": "2026-12-25T01:30Z",
    "fast": true,
    "send_slot_utc": "2026-12-25T01:30Z"
-  },
-  {
-   "company": "Dedicated Computing",
-   "title": "Component Engineering Intern - BOM Change and Lifecycle",
-   "location": "Waukesha, WI",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://ats.rippling.com/dedicated-computing-llc/jobs/12cf0792-f126-438b-b8a9-4366fe9104c9",
-   "posted_utc": "2026-12-24T23:35Z",
-   "posted_hours_ago": 0.5,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-25T00:04Z",
-   "terms": [
-    "Spring 2027",
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-25T00:10Z",
-   "due_hour_utc": "2026-12-25T01:00Z",
-   "due_half_hour_utc": "2026-12-25T00:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-25T01:00Z"
   }
  ],
  "backfill_count": 50,
