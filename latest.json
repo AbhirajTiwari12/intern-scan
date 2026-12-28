@@ -1,8 +1,57 @@
 {
- "run_utc": "2026-12-28T22:32:13Z",
- "elapsed_s": 303.4,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-28T22:42:29Z",
+ "elapsed_s": 305.6,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "Codal",
+   "title": "Full Stack Software Engineer Intern - Summer 2027 Internship",
+   "location": "Chicago, IL",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "http://codal.jobs?gh_jid=5520773008",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-28T22:42Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "applyguy"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Institute of Foundation Models",
+   "title": "AI Research Intern - Product",
+   "location": "Sunnyvale, CA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.lever.co/ifm-us/4438cd6d-44cd-4945-a861-311c0b4015b8",
+   "posted_utc": "2026-12-28T22:37Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-28T22:42Z",
+   "terms": [],
+   "source": [
+    "direct:lever"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,12 +100,12 @@
   },
   "direct:greenhouse": {
    "ok": 499,
-   "items": 39640,
+   "items": 39639,
    "errors": 20
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16706,
+   "items": 16702,
    "errors": 18
   },
   "direct:apple": {
@@ -70,9 +119,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 14,
-   "items": 767,
-   "errors": 99
+   "ok": 19,
+   "items": 1010,
+   "errors": 101
   },
   "direct:google": {
    "ok": 1,
@@ -91,7 +140,7 @@
   },
   "direct:lever": {
    "ok": 139,
-   "items": 7097,
+   "items": 7098,
    "errors": 3
   },
   "direct:workable": {
@@ -140,9 +189,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1126,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -151,7 +200,7 @@
   },
   "direct:bamboohr": {
    "ok": 46,
-   "items": 775,
+   "items": 774,
    "errors": 1
   },
   "direct:recruitee": {
@@ -161,32 +210,32 @@
   }
  },
  "blocked_families": [],
- "errors": 403,
+ "errors": 404,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 960,
+ "skipped_out_of_time": 953,
  "family_seconds": {
-  "jibe": 3536,
-  "workday": 1705,
-  "lever": 216,
-  "oracle": 135,
-  "successfactors": 78,
-  "greenhouse": 49,
-  "ashby": 42,
-  "eightfold": 29,
-  "smartrecruiters": 28,
-  "bamboohr": 22,
-  "avature": 16,
+  "jibe": 3538,
+  "workday": 1779,
+  "lever": 193,
+  "oracle": 136,
+  "ashby": 58,
+  "successfactors": 58,
+  "greenhouse": 57,
+  "smartrecruiters": 26,
+  "bamboohr": 23,
+  "avature": 17,
+  "eightfold": 15,
+  "icims": 14,
   "workable": 13,
-  "rippling": 8,
+  "rippling": 10,
   "tiktok": 5,
-  "ibm": 3,
-  "google": 2,
-  "icims": 2,
-  "talentbrew": 2,
-  "recruitee": 1,
-  "deshaw": 1,
+  "google": 4,
+  "deshaw": 2,
+  "recruitee": 2,
+  "ibm": 1,
   "amazon": 1,
-  "apple": 0
+  "talentbrew": 1,
+  "apple": 1
  }
 }
