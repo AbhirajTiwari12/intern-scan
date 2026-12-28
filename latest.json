@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-28T01:16:53Z",
- "elapsed_s": 303.4,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-28T01:27:08Z",
+ "elapsed_s": 303.1,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "MiTek",
+   "title": "Software Engineering Intern, Production",
+   "location": "Chesterfield, MO",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://go.vansh.nyc/2bj?s=y",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-28T01:27Z",
+   "terms": [],
+   "source": [
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -21,7 +45,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 276,
+   "items": 277,
    "errors": 0
   },
   "swejoblists": {
@@ -36,7 +60,7 @@
   },
   "vanshb03": {
    "ok": 1,
-   "items": 2660,
+   "items": 2662,
    "errors": 0
   },
   "speedyapply": {
@@ -51,7 +75,7 @@
   },
   "direct:greenhouse": {
    "ok": 499,
-   "items": 39797,
+   "items": 39796,
    "errors": 20
   },
   "direct:ashby": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 22,
-   "items": 996,
-   "errors": 79
+   "ok": 18,
+   "items": 852,
+   "errors": 90
   },
   "direct:google": {
    "ok": 1,
@@ -95,9 +119,9 @@
    "errors": 3
   },
   "direct:workable": {
-   "ok": 0,
-   "items": 0,
-   "errors": 84
+   "ok": 78,
+   "items": 274,
+   "errors": 6
   },
   "direct:eightfold": {
    "ok": 10,
@@ -121,7 +145,7 @@
   },
   "direct:avature": {
    "ok": 4,
-   "items": 76,
+   "items": 75,
    "errors": 0
   },
   "direct:oracle": {
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1131,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 460,
+ "errors": 394,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 972,
+ "skipped_out_of_time": 965,
  "family_seconds": {
-  "workable": 5048,
-  "jibe": 3529,
-  "workday": 1806,
-  "lever": 152,
-  "oracle": 120,
-  "successfactors": 34,
-  "ashby": 30,
-  "greenhouse": 30,
-  "eightfold": 28,
-  "smartrecruiters": 24,
-  "rippling": 12,
-  "avature": 11,
-  "bamboohr": 11,
-  "icims": 6,
-  "tiktok": 4,
-  "deshaw": 2,
+  "jibe": 3543,
+  "workday": 1765,
+  "oracle": 149,
+  "lever": 111,
+  "successfactors": 65,
+  "greenhouse": 55,
+  "ashby": 48,
+  "icims": 33,
+  "smartrecruiters": 32,
+  "eightfold": 25,
+  "bamboohr": 24,
+  "avature": 16,
+  "workable": 14,
+  "rippling": 11,
+  "tiktok": 5,
   "google": 2,
-  "ibm": 2,
-  "talentbrew": 1,
-  "recruitee": 1,
+  "recruitee": 2,
   "amazon": 1,
+  "deshaw": 1,
+  "ibm": 1,
+  "talentbrew": 1,
   "apple": 1
  }
 }
