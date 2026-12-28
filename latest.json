@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-28T04:32:37Z",
- "elapsed_s": 304.6,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-28T04:42:53Z",
+ "elapsed_s": 303.2,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Hilton",
+   "title": "Commercial Trainee - La Festa Phu Quoc, Curio Collection by Hilton",
+   "location": "Phu Quoc, An Giang, Viet Nam",
+   "tier": "G4",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/236683",
+   "posted_utc": "2026-12-28T12:00Z",
+   "posted_hours_ago": -7.3,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-28T04:42Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -56,7 +80,7 @@
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16777,
+   "items": 16776,
    "errors": 18
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 33,
-   "items": 1742,
-   "errors": 64
+   "ok": 24,
+   "items": 1064,
+   "errors": 82
   },
   "direct:google": {
    "ok": 1,
@@ -106,7 +130,7 @@
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 1954,
+   "items": 1953,
    "errors": 4
   },
   "direct:amazon": {
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 366,
+ "errors": 384,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 976,
+ "skipped_out_of_time": 967,
  "family_seconds": {
-  "jibe": 3524,
-  "workday": 1767,
-  "lever": 188,
-  "oracle": 124,
-  "greenhouse": 73,
+  "jibe": 3540,
+  "workday": 1659,
+  "lever": 131,
+  "oracle": 127,
+  "greenhouse": 68,
   "ashby": 45,
-  "successfactors": 40,
-  "eightfold": 33,
-  "smartrecruiters": 30,
-  "bamboohr": 15,
-  "avature": 14,
-  "rippling": 14,
-  "icims": 9,
-  "workable": 8,
-  "tiktok": 6,
-  "google": 3,
-  "ibm": 2,
-  "deshaw": 1,
+  "successfactors": 39,
+  "eightfold": 30,
+  "smartrecruiters": 26,
+  "bamboohr": 17,
+  "avature": 16,
+  "icims": 15,
+  "rippling": 12,
+  "workable": 10,
+  "tiktok": 7,
+  "ibm": 3,
+  "google": 2,
+  "deshaw": 2,
   "recruitee": 1,
-  "talentbrew": 1,
   "amazon": 1,
+  "talentbrew": 1,
   "apple": 1
  }
 }
