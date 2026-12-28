@@ -1,12 +1,36 @@
 {
- "run_utc": "2026-12-28T06:25:43Z",
- "elapsed_s": 305.5,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-28T06:35:55Z",
+ "elapsed_s": 304.2,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Teledyne",
+   "title": "College Intern - Technical",
+   "location": "Woodridge, IL",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Woodridge-IL/College-Intern---Technical_REQ38433?utm_source=zapply",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-28T06:35Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 18852,
+   "items": 18851,
    "errors": 0
   },
   "zapply": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 21,
-   "items": 1090,
-   "errors": 83
+   "ok": 14,
+   "items": 557,
+   "errors": 85
   },
   "direct:google": {
    "ok": 1,
@@ -100,9 +124,9 @@
    "errors": 6
   },
   "direct:eightfold": {
-   "ok": 9,
-   "items": 401,
-   "errors": 1
+   "ok": 10,
+   "items": 460,
+   "errors": 0
   },
   "direct:rippling": {
    "ok": 61,
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1130,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 386,
+ "errors": 388,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 969,
+ "skipped_out_of_time": 974,
  "family_seconds": {
-  "jibe": 3537,
-  "workday": 1677,
-  "lever": 213,
-  "oracle": 121,
-  "greenhouse": 79,
-  "ashby": 45,
-  "eightfold": 39,
-  "successfactors": 34,
-  "smartrecruiters": 31,
-  "avature": 15,
+  "jibe": 3536,
+  "workday": 1702,
+  "lever": 202,
+  "oracle": 140,
+  "greenhouse": 45,
+  "successfactors": 43,
+  "ashby": 40,
+  "smartrecruiters": 32,
+  "eightfold": 20,
+  "bamboohr": 15,
   "icims": 14,
-  "bamboohr": 13,
-  "rippling": 12,
-  "workable": 9,
-  "tiktok": 5,
+  "rippling": 13,
+  "avature": 13,
+  "workable": 7,
+  "tiktok": 4,
   "google": 3,
-  "deshaw": 2,
   "ibm": 2,
+  "deshaw": 1,
+  "amazon": 1,
   "talentbrew": 1,
   "recruitee": 1,
-  "amazon": 1,
-  "apple": 0
+  "apple": 1
  }
 }
