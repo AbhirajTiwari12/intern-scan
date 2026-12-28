@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-28T20:23:40Z",
+ "generated_utc": "2026-12-28T20:33:52Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-28T20:18:37Z",
-  "elapsed_s": 303.4,
-  "new_count": 1,
-  "errors": 402,
+  "run_utc": "2026-12-28T20:28:49Z",
+  "elapsed_s": 303.0,
+  "new_count": 0,
+  "errors": 395,
   "blocked_families": [],
-  "skipped_out_of_time": 962,
+  "skipped_out_of_time": 969,
   "direct_boards_ok": 1504,
-  "direct_boards_errors": 402,
+  "direct_boards_errors": 395,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -143,7 +143,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2648,
+   "postings": 2649,
    "err": ""
   },
   {
@@ -326,7 +326,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -479,7 +479,7 @@
    "company": "Linear",
    "ats": "ashby",
    "ok": true,
-   "postings": 30,
+   "postings": 31,
    "err": ""
   },
   {
@@ -570,7 +570,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 741,
+   "postings": 742,
    "err": ""
   },
   {
@@ -741,7 +741,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 251,
+ "count": 250,
  "items": [
   {
    "company": "RDV Corporation",
@@ -8606,36 +8606,6 @@
    "due_half_hour_utc": "2026-12-25T21:00Z",
    "fast": false,
    "send_slot_utc": "2026-12-25T21:00Z"
-  },
-  {
-   "company": "Astera Labs",
-   "title": "Product Applications Engineer Intern (Custom Silicon)",
-   "location": "San Jose, CA",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4766655005",
-   "posted_utc": "2026-12-25T20:16Z",
-   "posted_hours_ago": 0.0,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-25T20:19Z",
-   "terms": [],
-   "source": [
-    "direct:greenhouse"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-25T20:24Z",
-   "due_hour_utc": "2026-12-25T21:00Z",
-   "due_half_hour_utc": "2026-12-25T20:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-25T20:30Z"
   }
  ],
  "backfill_count": 44,
