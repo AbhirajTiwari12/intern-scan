@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-29T18:35:46Z",
- "elapsed_s": 304.0,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-29T18:46:00Z",
+ "elapsed_s": 304.2,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Grant Thornton",
+   "title": "Valuation & Modeling Intern - Summer 2027",
+   "location": "Houston, TX, United States",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://ehzq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/115706",
+   "posted_utc": "2026-12-29T12:00Z",
+   "posted_hours_ago": 6.8,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-29T18:46Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -16,7 +40,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 327,
+   "items": 328,
    "errors": 0
   },
   "applyguy": {
@@ -36,7 +60,7 @@
   },
   "vanshb03": {
    "ok": 1,
-   "items": 2693,
+   "items": 2694,
    "errors": 0
   },
   "speedyapply": {
@@ -51,12 +75,12 @@
   },
   "direct:greenhouse": {
    "ok": 499,
-   "items": 39615,
+   "items": 39614,
    "errors": 20
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16649,
+   "items": 16647,
    "errors": 18
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 16,
-   "items": 782,
-   "errors": 92
+   "ok": 10,
+   "items": 593,
+   "errors": 101
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +114,9 @@
    "errors": 80
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7074,
-   "errors": 3
+   "ok": 136,
+   "items": 6828,
+   "errors": 6
   },
   "direct:workable": {
    "ok": 78,
@@ -101,7 +125,7 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 460,
+   "items": 459,
    "errors": 0
   },
   "direct:rippling": {
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 395,
+ "errors": 407,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 965,
+ "skipped_out_of_time": 962,
  "family_seconds": {
-  "jibe": 3483,
-  "workday": 1690,
-  "lever": 195,
-  "oracle": 142,
-  "successfactors": 76,
-  "greenhouse": 61,
-  "ashby": 57,
-  "eightfold": 31,
-  "smartrecruiters": 27,
-  "bamboohr": 22,
-  "avature": 17,
-  "workable": 14,
-  "icims": 11,
-  "rippling": 9,
-  "ibm": 6,
-  "tiktok": 5,
-  "google": 3,
-  "talentbrew": 3,
+  "jibe": 3477,
+  "workday": 1785,
+  "lever": 248,
+  "oracle": 124,
+  "eightfold": 56,
+  "successfactors": 51,
+  "greenhouse": 46,
+  "ashby": 41,
+  "smartrecruiters": 22,
+  "bamboohr": 15,
+  "avature": 13,
+  "rippling": 13,
+  "icims": 12,
+  "workable": 9,
+  "tiktok": 8,
+  "ibm": 4,
+  "google": 2,
+  "talentbrew": 2,
   "deshaw": 2,
   "amazon": 1,
   "recruitee": 1,
-  "apple": 0
+  "apple": 1
  }
 }
