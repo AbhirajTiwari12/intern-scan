@@ -1,12 +1,63 @@
 {
- "run_utc": "2026-12-29T19:27:42Z",
- "elapsed_s": 303.4,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-29T19:37:55Z",
+ "elapsed_s": 305.5,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "Altis",
+   "title": "Software Engineering Intern",
+   "location": "NYC",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.ashbyhq.com/altis/f791ece4-24ba-4c08-bdad-6f2e5a6c90d7/application?embed=true",
+   "posted_utc": "2026-12-29T00:00Z",
+   "posted_hours_ago": 19.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-29T19:37Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Redwire",
+   "title": "Simulation Software Engineer Intern",
+   "location": "Denver, CO",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0766d99fc0176b0cd67871d57&id=8a7887a1a2397e2501a28aa5fbd24e59",
+   "posted_utc": "2026-12-29T19:07Z",
+   "posted_hours_ago": 0.5,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-29T19:37Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 19036,
+   "items": 19039,
    "errors": 0
   },
   "zapply": {
@@ -51,12 +102,12 @@
   },
   "direct:greenhouse": {
    "ok": 499,
-   "items": 39615,
+   "items": 39610,
    "errors": 20
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16648,
+   "items": 16647,
    "errors": 18
   },
   "direct:apple": {
@@ -70,9 +121,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 17,
-   "items": 838,
-   "errors": 99
+   "ok": 27,
+   "items": 1268,
+   "errors": 71
   },
   "direct:google": {
    "ok": 1,
@@ -91,7 +142,7 @@
   },
   "direct:lever": {
    "ok": 138,
-   "items": 6898,
+   "items": 7017,
    "errors": 4
   },
   "direct:workable": {
@@ -101,7 +152,7 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 460,
+   "items": 461,
    "errors": 0
   },
   "direct:rippling": {
@@ -140,9 +191,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1124,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +212,32 @@
   }
  },
  "blocked_families": [],
- "errors": 402,
+ "errors": 375,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 957,
+ "skipped_out_of_time": 975,
  "family_seconds": {
-  "jibe": 3477,
-  "workday": 1689,
-  "oracle": 134,
-  "lever": 128,
-  "successfactors": 56,
-  "ashby": 52,
-  "greenhouse": 44,
-  "smartrecruiters": 26,
-  "eightfold": 24,
-  "bamboohr": 19,
-  "avature": 16,
-  "workable": 13,
-  "rippling": 9,
+  "jibe": 3475,
+  "workday": 1753,
+  "lever": 236,
+  "oracle": 131,
+  "successfactors": 50,
+  "ashby": 47,
+  "greenhouse": 45,
+  "eightfold": 23,
+  "smartrecruiters": 21,
+  "bamboohr": 15,
+  "icims": 15,
+  "avature": 13,
+  "rippling": 12,
+  "ibm": 9,
   "tiktok": 7,
+  "workable": 6,
   "google": 3,
-  "ibm": 2,
-  "talentbrew": 2,
   "deshaw": 2,
-  "icims": 2,
+  "talentbrew": 1,
   "amazon": 1,
   "recruitee": 1,
-  "apple": 0
+  "apple": 1
  }
 }
