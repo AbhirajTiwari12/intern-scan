@@ -1,22 +1,21 @@
 {
- "generated_utc": "2026-12-29T13:31:46Z",
+ "generated_utc": "2026-12-29T13:42:00Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-29T13:26:43Z",
+  "run_utc": "2026-12-29T13:36:57Z",
   "elapsed_s": 303.1,
   "new_count": 0,
-  "errors": 399,
+  "errors": 377,
   "blocked_families": [],
-  "skipped_out_of_time": 957,
-  "direct_boards_ok": 1512,
-  "direct_boards_errors": 399,
+  "skipped_out_of_time": 977,
+  "direct_boards_ok": 1514,
+  "direct_boards_errors": 377,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -345,9 +344,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 74,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -570,7 +569,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 744,
+   "postings": 743,
    "err": ""
   },
   {
@@ -696,7 +695,7 @@
    "company": "Qualcomm",
    "ats": "eightfold",
    "ok": true,
-   "postings": 62,
+   "postings": 63,
    "err": ""
   },
   {
