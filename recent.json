@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-29T23:29:33Z",
+ "generated_utc": "2026-12-29T23:39:45Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-29T23:24:28Z",
-  "elapsed_s": 305.6,
-  "new_count": 2,
-  "errors": 399,
+  "run_utc": "2026-12-29T23:34:41Z",
+  "elapsed_s": 304.2,
+  "new_count": 0,
+  "errors": 400,
   "blocked_families": [],
-  "skipped_out_of_time": 957,
-  "direct_boards_ok": 1512,
-  "direct_boards_errors": 399,
+  "skipped_out_of_time": 962,
+  "direct_boards_ok": 1506,
+  "direct_boards_errors": 400,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -326,7 +326,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -741,7 +741,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 205,
+ "count": 202,
  "items": [
   {
    "company": "CrowdStrike",
@@ -6996,102 +6996,6 @@
    "due_half_hour_utc": "2026-12-27T00:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-27T01:00Z"
-  },
-  {
-   "company": "Brewer Science",
-   "title": "Electro-Mechanical Systems Intern",
-   "location": "Strafford, MO",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8acda110429450380142bb4441fe1efd&id=8a7887a8a1f5f44e01a20a292d4d3a91",
-   "posted_utc": "2026-12-26T23:03Z",
-   "posted_hours_ago": 0.5,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-26T23:33Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-26T23:38Z",
-   "due_hour_utc": "2026-12-27T00:00Z",
-   "due_half_hour_utc": "2026-12-27T00:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-27T00:00Z"
-  },
-  {
-   "company": "Fishbeck",
-   "title": "Data Science and AI/Machine Learning Intern",
-   "location": "Grand Rapids, MI",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882675847984a01586a96a318115f&id=8a7887a8a0abfc8001a0b5c434900421",
-   "posted_utc": "2026-12-26T23:08Z",
-   "posted_hours_ago": 0.4,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-26T23:33Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-26T23:38Z",
-   "due_hour_utc": "2026-12-27T00:00Z",
-   "due_half_hour_utc": "2026-12-27T00:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-27T00:00Z"
-  },
-  {
-   "company": "Advanced Assembly Products",
-   "title": "AI & Automation Engineer Intern",
-   "location": "Van Buren Twp, MI",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d094b427e80194b8fbcc3700f9&id=8a78879e9fd3ba5c019fd7b302796812",
-   "posted_utc": "2026-12-26T23:10Z",
-   "posted_hours_ago": 0.4,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-26T23:33Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-26T23:38Z",
-   "due_hour_utc": "2026-12-27T00:00Z",
-   "due_half_hour_utc": "2026-12-27T00:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-27T00:00Z"
   }
  ],
  "backfill_count": 9,
