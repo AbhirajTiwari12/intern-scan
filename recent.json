@@ -1,30 +1,29 @@
 {
- "generated_utc": "2026-12-29T16:06:18Z",
+ "generated_utc": "2026-12-29T16:16:34Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-29T16:01:15Z",
-  "elapsed_s": 302.9,
-  "new_count": 0,
-  "errors": 402,
+  "run_utc": "2026-12-29T16:11:30Z",
+  "elapsed_s": 304.1,
+  "new_count": 4,
+  "errors": 390,
   "blocked_families": [],
-  "skipped_out_of_time": 968,
-  "direct_boards_ok": 1498,
-  "direct_boards_errors": 402,
+  "skipped_out_of_time": 973,
+  "direct_boards_ok": 1505,
+  "direct_boards_errors": 390,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
    "Arm",
    "Boston Dynamics",
+   "Commonwealth Fusion",
    "Cursor",
    "GM",
    "Google DeepMind",
    "Groq",
    "NVIDIA",
-   "Netflix",
    "SIG",
-   "Zoox",
    "xAI"
   ]
  },
@@ -328,7 +327,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -375,9 +374,9 @@
   {
    "company": "Commonwealth Fusion",
    "ats": "lever",
-   "ok": true,
+   "ok": false,
    "postings": 133,
-   "err": ""
+   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"cfsenergy\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Decagon",
@@ -501,9 +500,9 @@
   {
    "company": "Netflix",
    "ats": "eightfold",
-   "ok": false,
+   "ok": true,
    "postings": 12,
-   "err": "{\"ats\": \"eightfold\", \"host\": \"explore.jobs.netflix.net\", \"slug\": \"netflix\"}: HTTPError HTTP Error 429: TOO MANY REQUESTS"
+   "err": ""
   },
   {
    "company": "Notion",
@@ -676,9 +675,9 @@
   {
    "company": "Zoox",
    "ats": "lever",
-   "ok": false,
+   "ok": true,
    "postings": 284,
-   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"zoox\"}: TimeoutError The read operation timed out"
+   "err": ""
   },
   {
    "company": "ASML",
@@ -743,8 +742,135 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 197,
+ "count": 188,
  "items": [
+  {
+   "company": "GlobalFoundries",
+   "title": "Design Engineer Intern - CPU IP Engineering",
+   "location": "Santa Clara, CA; USA - California - Santa Clara",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---California---Santa-Clara/Design-Engineer-Intern--CPU-IP-Engineering--Summer-2027-_JR-2604032-1",
+   "posted_utc": "2026-12-29T00:00Z",
+   "posted_hours_ago": 16.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-29T16:11Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify",
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-29T16:16Z",
+   "due_hour_utc": "2026-12-29T17:00Z",
+   "due_half_hour_utc": "2026-12-29T16:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-29T17:00Z"
+  },
+  {
+   "company": "Woven by Toyota",
+   "title": "Software Engineer, Embedded (Internship)",
+   "location": "Ann Arbor, MI",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.lever.co/woven-by-toyota/a732926c-44b0-460a-81da-e68eb4e73f02?utm_source=zapply",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-29T16:11Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-29T16:16Z",
+   "due_hour_utc": "2026-12-29T17:00Z",
+   "due_half_hour_utc": "2026-12-29T16:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-29T17:00Z"
+  },
+  {
+   "company": "Jack Henry",
+   "title": "AI Platform Support Engineer Intern",
+   "location": "Allen, TX; Springfield, MO",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jackhenry.avature.net/careers/JobDetail/17712",
+   "posted_utc": "2026-12-29T15:46Z",
+   "posted_hours_ago": 0.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-29T16:11Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-29T16:16Z",
+   "due_hour_utc": "2026-12-29T17:00Z",
+   "due_half_hour_utc": "2026-12-29T16:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-29T17:00Z"
+  },
+  {
+   "company": "Woven",
+   "title": "Software Engineer Intern - Embedded",
+   "location": "Palo Alto, CA; Ann Arbor, MI",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.lever.co/woven-by-toyota/a732926c-44b0-460a-81da-e68eb4e73f02/apply",
+   "posted_utc": "2026-12-29T15:53Z",
+   "posted_hours_ago": 0.3,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-29T16:11Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-29T16:16Z",
+   "due_hour_utc": "2026-12-29T17:00Z",
+   "due_half_hour_utc": "2026-12-29T16:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-29T17:00Z"
+  },
   {
    "company": "Woven by Toyota",
    "title": "Software Engineer, Tooling (Internship)",
@@ -6467,425 +6593,9 @@
    "due_half_hour_utc": "2026-12-26T17:00Z",
    "fast": false,
    "send_slot_utc": "2026-12-26T17:00Z"
-  },
-  {
-   "company": "Barge Design Solutions",
-   "title": "Digital Data and Analytics Intern",
-   "location": "Nashville, TN",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://barge.csod.com/ux/ats/careersite/4/requisition/1698/application?c=barge",
-   "posted_utc": "2026-12-26T15:28Z",
-   "posted_hours_ago": 0.7,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-26T16:11Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-26T16:16Z",
-   "due_hour_utc": "2026-12-26T17:00Z",
-   "due_half_hour_utc": "2026-12-26T16:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-26T17:00Z"
-  },
-  {
-   "company": "Design Ready Controls",
-   "title": "Software Developer Intern",
-   "location": "Brooklyn Park, MN",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c67036b68d0170796f73392245&id=8a78859fa2397f4601a2898623013715",
-   "posted_utc": "2026-12-26T15:28Z",
-   "posted_hours_ago": 0.7,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-26T16:11Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-26T16:16Z",
-   "due_hour_utc": "2026-12-26T17:00Z",
-   "due_half_hour_utc": "2026-12-26T16:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-26T17:00Z"
-  },
-  {
-   "company": "Design Ready Controls",
-   "title": "Test and Automation Intern",
-   "location": "Brooklyn Park, MN",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c67036b68d0170796f73392245&id=8a78859fa2397f4601a28989b879380b",
-   "posted_utc": "2026-12-26T15:28Z",
-   "posted_hours_ago": 0.7,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-26T16:11Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-26T16:16Z",
-   "due_hour_utc": "2026-12-26T17:00Z",
-   "due_half_hour_utc": "2026-12-26T16:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-26T17:00Z"
-  },
-  {
-   "company": "Elmington",
-   "title": "Data Analytics Intern - Business Intelligence",
-   "location": "Nashville, TN",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c6974d4d5801977e889d820abb&id=8a7885a8a184742e01a1c0cf8c513fd9",
-   "posted_utc": "2026-12-26T15:29Z",
-   "posted_hours_ago": 0.7,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-26T16:11Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-26T16:16Z",
-   "due_hour_utc": "2026-12-26T17:00Z",
-   "due_half_hour_utc": "2026-12-26T16:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-26T17:00Z"
-  },
-  {
-   "company": "FEG Investment Advisors",
-   "title": "Software Engineer Intern",
-   "location": "Cincinnati, OH",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c666139348016635c302d84cc9&id=8a7885a8a1f5f45301a2330ca75402ea",
-   "posted_utc": "2026-12-26T15:41Z",
-   "posted_hours_ago": 0.5,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-26T16:11Z",
-   "terms": [
-    "Spring 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-26T16:16Z",
-   "due_hour_utc": "2026-12-26T17:00Z",
-   "due_half_hour_utc": "2026-12-26T16:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-26T17:00Z"
-  },
-  {
-   "company": "University of New Mexico",
-   "title": "Student Research Data Assistant Intern",
-   "location": "Albuquerque, NM",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://unm.csod.com/ux/ats/careersite/18/requisition/38627/application?c=unm",
-   "posted_utc": "2026-12-26T15:49Z",
-   "posted_hours_ago": 0.4,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-26T16:11Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-26T16:16Z",
-   "due_hour_utc": "2026-12-26T17:00Z",
-   "due_half_hour_utc": "2026-12-26T16:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-26T17:00Z"
-  },
-  {
-   "company": "University of New Mexico",
-   "title": "Student Technical Specialist Intern",
-   "location": "Albuquerque, NM",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://unm.csod.com/ux/ats/careersite/18/requisition/38787/application?c=unm",
-   "posted_utc": "2026-12-26T15:49Z",
-   "posted_hours_ago": 0.4,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-26T16:11Z",
-   "terms": [
-    "Winter 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-26T16:16Z",
-   "due_hour_utc": "2026-12-26T17:00Z",
-   "due_half_hour_utc": "2026-12-26T16:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-26T17:00Z"
-  },
-  {
-   "company": "Chartway Credit Union",
-   "title": "Data Engineering Intern",
-   "location": "Virginia Beach, VA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://chartway.csod.com/ux/ats/careersite/8/requisition/2368/application?c=chartway",
-   "posted_utc": "2026-12-26T15:53Z",
-   "posted_hours_ago": 0.3,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-26T16:11Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": true,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-26T16:16Z",
-   "due_hour_utc": "2026-12-26T17:00Z",
-   "due_half_hour_utc": "2026-12-26T16:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-26T17:00Z"
-  },
-  {
-   "company": "Chartway Credit Union",
-   "title": "Core Developer Intern - Core Developer",
-   "location": "Virginia Beach, VA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://chartway.csod.com/ux/ats/careersite/8/requisition/2372/application?c=chartway",
-   "posted_utc": "2026-12-26T15:53Z",
-   "posted_hours_ago": 0.3,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-26T16:11Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": true,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-26T16:16Z",
-   "due_hour_utc": "2026-12-26T17:00Z",
-   "due_half_hour_utc": "2026-12-26T16:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-26T17:00Z"
-  },
-  {
-   "company": "Henkel",
-   "title": "Business Analytics Intern",
-   "location": "Culver City, CA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://henkel.csod.com/ux/ats/careersite/1/requisition/90768/application?c=henkel",
-   "posted_utc": "2026-12-26T15:56Z",
-   "posted_hours_ago": 0.2,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-26T16:11Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-26T16:16Z",
-   "due_hour_utc": "2026-12-26T17:00Z",
-   "due_half_hour_utc": "2026-12-26T16:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-26T17:00Z"
-  },
-  {
-   "company": "Henkel",
-   "title": "Pricing and Analytics Intern",
-   "location": "Rocky Hill, CT",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://henkel.csod.com/ux/ats/careersite/1/requisition/87716/application?c=henkel",
-   "posted_utc": "2026-12-26T15:56Z",
-   "posted_hours_ago": 0.2,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-26T16:11Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-26T16:16Z",
-   "due_hour_utc": "2026-12-26T17:00Z",
-   "due_half_hour_utc": "2026-12-26T16:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-26T17:00Z"
-  },
-  {
-   "company": "Henkel",
-   "title": "R&D Consumer Technology & Insights Intern - Summer 2027",
-   "location": "Darien, CT",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://henkel.csod.com/ux/ats/careersite/1/requisition/87484/application?c=henkel",
-   "posted_utc": "2026-12-26T15:56Z",
-   "posted_hours_ago": 0.2,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-26T16:11Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-26T16:16Z",
-   "due_hour_utc": "2026-12-26T17:00Z",
-   "due_half_hour_utc": "2026-12-26T16:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-26T17:00Z"
-  },
-  {
-   "company": "Linde",
-   "title": "AI/Digital Intern",
-   "location": "Tonawanda, NY",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://linde.csod.com/ux/ats/careersite/23/requisition/33618/application?c=linde",
-   "posted_utc": "2026-12-26T15:56Z",
-   "posted_hours_ago": 0.3,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-26T16:11Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-26T16:16Z",
-   "due_hour_utc": "2026-12-26T17:00Z",
-   "due_half_hour_utc": "2026-12-26T16:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-26T17:00Z"
   }
  ],
- "backfill_count": 21,
+ "backfill_count": 16,
  "backfill": [
   {
    "company": "Paylocity",
@@ -7397,166 +7107,6 @@
    "published_utc": "2026-12-26T16:47Z",
    "due_hour_utc": "2026-12-26T17:00Z",
    "due_half_hour_utc": "2026-12-26T17:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-26T17:00Z"
-  },
-  {
-   "company": "Greystar Worldwide",
-   "title": "Data Engineering Intern",
-   "location": "Michigan",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://greystar.wd1.myworkdayjobs.com/Campus/job/Remote-Michigan-Remote-Michigan-MI/Data-Engineering-Intern_R0200240",
-   "posted_utc": "2026-09-14T00:00Z",
-   "posted_hours_ago": 2488.2,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-26T16:11Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-26T16:16Z",
-   "due_hour_utc": "2026-12-26T17:00Z",
-   "due_half_hour_utc": "2026-12-26T16:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-26T17:00Z"
-  },
-  {
-   "company": "Greystar Worldwide",
-   "title": "Analytics Engineering Intern",
-   "location": "Texas; South Carolina; Georgia; Michigan",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://greystar.wd1.myworkdayjobs.com/Campus/job/Remote-Texas-Remote-Texas-TX/Analytics-Engineering-Intern_R0201258",
-   "posted_utc": "2026-09-16T00:00Z",
-   "posted_hours_ago": 2440.2,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-26T16:11Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-26T16:16Z",
-   "due_hour_utc": "2026-12-26T17:00Z",
-   "due_half_hour_utc": "2026-12-26T16:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-26T17:00Z"
-  },
-  {
-   "company": "State of Iowa",
-   "title": "Data Analytics and Visualization Intern",
-   "location": "Des Moines, IA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://www.governmentjobs.com/careers/iowa/jobs/5567242-0",
-   "posted_utc": "2026-12-02T06:00Z",
-   "posted_hours_ago": 586.2,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-26T16:11Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-26T16:16Z",
-   "due_hour_utc": "2026-12-26T17:00Z",
-   "due_half_hour_utc": "2026-12-26T16:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-26T17:00Z"
-  },
-  {
-   "company": "VSE Aviation",
-   "title": "Data Management and Governance Intern",
-   "location": "Miramar, FL",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7fad41e489f0e4db4546880755bb9e49/jobs/104263",
-   "posted_utc": "2026-12-21T00:00Z",
-   "posted_hours_ago": 136.2,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-26T16:11Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-26T16:16Z",
-   "due_hour_utc": "2026-12-26T17:00Z",
-   "due_half_hour_utc": "2026-12-26T16:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-26T17:00Z"
-  },
-  {
-   "company": "Midwest Heritage",
-   "title": "Financial Data Analyst Intern",
-   "location": "West Des Moines, IA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://hyvee.wd1.myworkdayjobs.com/midwestheritagecareers/job/Midwest-Heritage-Ep-True-Parkway-West-Des-Moines-IA/Financial-Data-Analyst-Internship-Summer-2027_R266755",
-   "posted_utc": "2026-12-23T00:00Z",
-   "posted_hours_ago": 88.2,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-26T16:11Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-26T16:16Z",
-   "due_hour_utc": "2026-12-26T17:00Z",
-   "due_half_hour_utc": "2026-12-26T16:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-26T17:00Z"
   }
