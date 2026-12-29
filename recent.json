@@ -1,26 +1,26 @@
 {
- "generated_utc": "2026-12-29T06:53:01Z",
+ "generated_utc": "2026-12-29T07:41:22Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-29T06:47:58Z",
-  "elapsed_s": 303.5,
-  "new_count": 0,
-  "errors": 398,
+  "run_utc": "2026-12-29T07:36:19Z",
+  "elapsed_s": 303.4,
+  "new_count": 1,
+  "errors": 472,
   "blocked_families": [],
-  "skipped_out_of_time": 965,
-  "direct_boards_ok": 1505,
-  "direct_boards_errors": 398,
+  "skipped_out_of_time": 966,
+  "direct_boards_ok": 1430,
+  "direct_boards_errors": 472,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
    "Groq",
+   "Hugging Face",
    "NVIDIA",
    "SIG",
    "xAI"
@@ -345,9 +345,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 74,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -450,9 +450,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": true,
+   "ok": false,
    "postings": 0,
-   "err": ""
+   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Intrinsic",
@@ -741,8 +741,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 286,
+ "count": 287,
  "items": [
+  {
+   "company": "Synopsys",
+   "title": "AI Agent & EDA Support Automation Intern",
+   "location": "",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://synopsys.avature.net/careers/JobDetail/AI-Agent-EDA-Support-Automation-Intern-20214/20214",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-29T07:36Z",
+   "terms": [],
+   "source": [
+    "direct:avature"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-29T07:41Z",
+   "due_hour_utc": "2026-12-29T08:00Z",
+   "due_half_hour_utc": "2026-12-29T08:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-29T08:00Z"
+  },
   {
    "company": "Synopsys",
    "title": "Applications Engineering Verification Intern",
