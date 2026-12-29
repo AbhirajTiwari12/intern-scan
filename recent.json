@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-29T02:53:55Z",
+ "generated_utc": "2026-12-29T03:30:27Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-29T02:48:52Z",
-  "elapsed_s": 303.2,
-  "new_count": 0,
-  "errors": 396,
+  "run_utc": "2026-12-29T03:25:22Z",
+  "elapsed_s": 305.5,
+  "new_count": 1,
+  "errors": 385,
   "blocked_families": [],
-  "skipped_out_of_time": 962,
-  "direct_boards_ok": 1510,
-  "direct_boards_errors": 396,
+  "skipped_out_of_time": 976,
+  "direct_boards_ok": 1507,
+  "direct_boards_errors": 385,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -80,7 +80,7 @@
    "company": "Databricks",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 700,
+   "postings": 699,
    "err": ""
   },
   {
@@ -326,7 +326,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -741,8 +741,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 283,
+ "count": 284,
  "items": [
+  {
+   "company": "IBM",
+   "title": "AI Engineering Internship \ud83c\udd95",
+   "location": "Casablanca, Morocco",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=151244",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-29T03:25Z",
+   "terms": [],
+   "source": [
+    "bigtech-apis"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-29T03:30Z",
+   "due_hour_utc": "2026-12-29T04:00Z",
+   "due_half_hour_utc": "2026-12-29T03:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-29T03:30Z"
+  },
   {
    "company": "Oshkosh",
    "title": "Digital Technology Intern, Application Development",

@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-29T02:48:52Z",
- "elapsed_s": 303.2,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-29T03:25:22Z",
+ "elapsed_s": 305.5,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "IBM",
+   "title": "AI Engineering Internship \ud83c\udd95",
+   "location": "Casablanca, Morocco",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=151244",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-29T03:25Z",
+   "terms": [],
+   "source": [
+    "bigtech-apis"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -31,12 +55,12 @@
   },
   "bigtech-apis": {
    "ok": 1,
-   "items": 793,
+   "items": 791,
    "errors": 0
   },
   "vanshb03": {
    "ok": 1,
-   "items": 2692,
+   "items": 2690,
    "errors": 0
   },
   "speedyapply": {
@@ -51,12 +75,12 @@
   },
   "direct:greenhouse": {
    "ok": 499,
-   "items": 39631,
+   "items": 39630,
    "errors": 20
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16694,
+   "items": 16692,
    "errors": 18
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 18,
-   "items": 866,
-   "errors": 93
+   "ok": 16,
+   "items": 761,
+   "errors": 81
   },
   "direct:google": {
    "ok": 1,
@@ -91,7 +115,7 @@
   },
   "direct:lever": {
    "ok": 139,
-   "items": 7096,
+   "items": 7099,
    "errors": 3
   },
   "direct:workable": {
@@ -100,9 +124,9 @@
    "errors": 6
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 464,
-   "errors": 0
+   "ok": 9,
+   "items": 408,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 61,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 396,
+ "errors": 385,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 962,
+ "skipped_out_of_time": 976,
  "family_seconds": {
-  "jibe": 3545,
-  "workday": 1790,
-  "lever": 167,
-  "oracle": 128,
-  "greenhouse": 66,
-  "ashby": 54,
-  "successfactors": 41,
-  "eightfold": 38,
-  "smartrecruiters": 23,
-  "bamboohr": 18,
-  "avature": 15,
-  "rippling": 11,
-  "workable": 10,
-  "icims": 10,
-  "tiktok": 8,
-  "google": 2,
+  "jibe": 3535,
+  "workday": 1705,
+  "lever": 181,
+  "oracle": 121,
+  "greenhouse": 48,
+  "ashby": 44,
+  "eightfold": 34,
+  "successfactors": 34,
+  "smartrecruiters": 21,
+  "bamboohr": 15,
+  "avature": 14,
+  "rippling": 12,
+  "icims": 12,
+  "workable": 7,
+  "tiktok": 5,
+  "google": 3,
+  "deshaw": 2,
   "ibm": 2,
-  "deshaw": 1,
-  "talentbrew": 1,
   "recruitee": 1,
   "amazon": 1,
+  "talentbrew": 1,
   "apple": 1
  }
 }
