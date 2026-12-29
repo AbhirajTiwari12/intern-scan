@@ -1,27 +1,29 @@
 {
- "generated_utc": "2026-12-29T16:26:50Z",
+ "generated_utc": "2026-12-29T16:37:09Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-29T16:21:46Z",
-  "elapsed_s": 304.3,
-  "new_count": 0,
-  "errors": 389,
+  "run_utc": "2026-12-29T16:32:04Z",
+  "elapsed_s": 305.6,
+  "new_count": 1,
+  "errors": 406,
   "blocked_families": [],
-  "skipped_out_of_time": 968,
-  "direct_boards_ok": 1511,
-  "direct_boards_errors": 389,
+  "skipped_out_of_time": 958,
+  "direct_boards_ok": 1504,
+  "direct_boards_errors": 406,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
    "Groq",
    "NVIDIA",
    "SIG",
+   "Zoox",
    "xAI"
   ]
  },
@@ -325,7 +327,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -344,9 +346,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 74,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -673,9 +675,9 @@
   {
    "company": "Zoox",
    "ats": "lever",
-   "ok": true,
+   "ok": false,
    "postings": 284,
-   "err": ""
+   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"zoox\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "ASML",
@@ -740,8 +742,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 188,
+ "count": 189,
  "items": [
+  {
+   "company": "Paccar",
+   "title": "Summer 2027 - Mechanical Design Engineer Intern (Powertrain)",
+   "location": "",
+   "tier": "G4",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://jobs.paccar.com/job/Kirkland-Summer-2027-Mechanical-Design-Engineer-Intern-%28Powertrain%29-WA-98033/1469682533/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-29T16:32Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "4",
+   "published_utc": "2026-12-29T16:37Z",
+   "due_hour_utc": "2026-12-29T17:00Z",
+   "due_half_hour_utc": "2026-12-29T17:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-29T17:00Z"
+  },
   {
    "company": "GlobalFoundries",
    "title": "Design Engineer Intern - CPU IP Engineering",
