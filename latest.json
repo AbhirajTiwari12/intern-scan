@@ -1,12 +1,61 @@
 {
- "run_utc": "2026-12-29T20:29:10Z",
- "elapsed_s": 304.2,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-29T20:39:26Z",
+ "elapsed_s": 305.6,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "TikTok",
+   "title": "[LIVE Campaign] Project Intern (TikTok Live - CCA) - 2027 Start",
+   "location": "Almaty, Almaty (Province), Kazakhstan",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://lifeattiktok.com/search/7724268814356400437",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-29T20:39Z",
+   "terms": [],
+   "source": [
+    "direct:tiktok"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Sharp",
+   "title": "AI & Automation Intern",
+   "location": "Montvale, NJ",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/sharpelectronics/jobs/4562130009",
+   "posted_utc": "2026-12-29T19:02Z",
+   "posted_hours_ago": 1.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-29T20:39Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 19053,
+   "items": 19058,
    "errors": 0
   },
   "zapply": {
@@ -21,7 +70,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 278,
+   "items": 277,
    "errors": 0
   },
   "swejoblists": {
@@ -51,12 +100,12 @@
   },
   "direct:greenhouse": {
    "ok": 499,
-   "items": 39608,
+   "items": 39609,
    "errors": 20
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16654,
+   "items": 16653,
    "errors": 18
   },
   "direct:apple": {
@@ -70,9 +119,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 25,
-   "items": 1353,
-   "errors": 75
+   "ok": 11,
+   "items": 610,
+   "errors": 88
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +139,9 @@
    "errors": 80
   },
   "direct:lever": {
-   "ok": 137,
-   "items": 6489,
-   "errors": 5
+   "ok": 139,
+   "items": 7075,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 78,
@@ -116,12 +165,12 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4230,
+   "items": 4231,
    "errors": 0
   },
   "direct:avature": {
    "ok": 4,
-   "items": 75,
+   "items": 76,
    "errors": 0
   },
   "direct:oracle": {
@@ -145,9 +194,9 @@
    "errors": 1
   },
   "direct:ibm": {
-   "ok": 0,
-   "items": 0,
-   "errors": 1
+   "ok": 1,
+   "items": 192,
+   "errors": 0
   },
   "direct:bamboohr": {
    "ok": 46,
@@ -161,32 +210,32 @@
   }
  },
  "blocked_families": [],
- "errors": 380,
+ "errors": 390,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 973,
+ "skipped_out_of_time": 974,
  "family_seconds": {
-  "jibe": 3476,
-  "workday": 1789,
-  "lever": 244,
-  "oracle": 131,
-  "successfactors": 67,
-  "greenhouse": 51,
-  "ashby": 43,
-  "smartrecruiters": 23,
-  "eightfold": 22,
-  "icims": 15,
+  "jibe": 3477,
+  "workday": 1722,
+  "lever": 177,
+  "oracle": 123,
+  "successfactors": 53,
+  "ashby": 52,
+  "eightfold": 48,
+  "greenhouse": 46,
+  "smartrecruiters": 21,
+  "icims": 16,
   "avature": 14,
   "bamboohr": 14,
   "rippling": 13,
-  "workable": 8,
+  "workable": 7,
   "tiktok": 4,
   "google": 3,
+  "ibm": 2,
+  "talentbrew": 2,
   "deshaw": 2,
-  "talentbrew": 1,
-  "ibm": 1,
-  "recruitee": 1,
   "amazon": 1,
+  "recruitee": 1,
   "apple": 1
  }
 }
