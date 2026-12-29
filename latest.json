@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-29T16:52:47Z",
- "elapsed_s": 303.2,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-29T17:03:01Z",
+ "elapsed_s": 305.3,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Eagle Wireless",
+   "title": "Summer Internship Program",
+   "location": "St Louis Park, MN",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://ats.rippling.com/eagle-wireless/jobs/d0024c83-0e4f-477a-9b5c-3fad54d1302c?utm_source=zapply",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-29T17:03Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,12 +75,12 @@
   },
   "direct:greenhouse": {
    "ok": 499,
-   "items": 39624,
+   "items": 39622,
    "errors": 20
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16675,
+   "items": 16665,
    "errors": 18
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 17,
-   "items": 952,
-   "errors": 84
+   "ok": 16,
+   "items": 874,
+   "errors": 73
   },
   "direct:google": {
    "ok": 1,
@@ -86,13 +110,13 @@
   },
   "direct:jibe": {
    "ok": 1,
-   "items": 107,
+   "items": 105,
    "errors": 80
   },
   "direct:lever": {
-   "ok": 136,
-   "items": 6672,
-   "errors": 6
+   "ok": 138,
+   "items": 6576,
+   "errors": 4
   },
   "direct:workable": {
    "ok": 78,
@@ -100,13 +124,13 @@
    "errors": 6
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 460,
-   "errors": 0
+   "ok": 8,
+   "items": 336,
+   "errors": 2
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 1902,
+   "items": 1900,
    "errors": 4
   },
   "direct:amazon": {
@@ -116,7 +140,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4232,
+   "items": 4231,
    "errors": 0
   },
   "direct:avature": {
@@ -126,7 +150,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4299,
+   "items": 4298,
    "errors": 0
   },
   "direct:tiktok": {
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1124,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 389,
+ "errors": 379,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 972,
+ "skipped_out_of_time": 984,
  "family_seconds": {
-  "jibe": 3479,
-  "workday": 1792,
-  "lever": 288,
-  "oracle": 124,
-  "greenhouse": 47,
-  "eightfold": 45,
-  "ashby": 38,
-  "successfactors": 29,
-  "smartrecruiters": 22,
-  "bamboohr": 14,
+  "jibe": 3475,
+  "workday": 1692,
+  "lever": 305,
+  "oracle": 125,
+  "eightfold": 83,
+  "greenhouse": 50,
+  "ashby": 50,
+  "successfactors": 49,
+  "smartrecruiters": 23,
   "avature": 14,
+  "bamboohr": 13,
   "rippling": 13,
-  "icims": 13,
-  "workable": 8,
-  "tiktok": 7,
-  "google": 2,
+  "icims": 12,
+  "workable": 9,
+  "tiktok": 6,
+  "google": 3,
   "ibm": 2,
-  "deshaw": 2,
+  "deshaw": 1,
   "talentbrew": 1,
-  "apple": 1,
   "amazon": 1,
-  "recruitee": 0
+  "recruitee": 1,
+  "apple": 1
  }
 }
