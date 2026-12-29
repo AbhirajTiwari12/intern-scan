@@ -1,78 +1,8 @@
 {
- "run_utc": "2026-12-29T11:23:03Z",
- "elapsed_s": 305.6,
- "new_count": 3,
- "new": [
-  {
-   "company": "Walmart",
-   "title": "(PRI) Optometrist Pre-Graduated Intern",
-   "location": "(USA) PR MAYAGUEZ 02067 WAL-MART",
-   "tier": "G4",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-PR-MAYAGUEZ-02067-WAL-MART/XMLNAME--PRI--Optometrist-Pre-Graduated-Intern_R-2746404?utm_source=zapply",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-29T11:23Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "Walmart",
-   "title": "(USA) Optometrist Pre-Grad Intern - Wm",
-   "location": "(USA) PA HATFIELD 02445 WM SUPER",
-   "tier": "G4",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-PA-HATFIELD-02445-WM-SUPERCENTER/XMLNAME--USA--Optometrist-Pre-Grad-Intern---Wm_R-2746277?utm_source=zapply",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-29T11:23Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "Walmart",
-   "title": "(USA) Optometrist Pre-Grad Intern - Wm",
-   "location": "(USA) PA EAST GREENVILLE 03810...",
-   "tier": "G4",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-PA-EAST-GREENVILLE-03810-WM-SUPERCENTER/XMLNAME--USA--Optometrist-Pre-Grad-Intern---Wm_R-2746278?utm_source=zapply",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-29T11:23Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-29T11:33:17Z",
+ "elapsed_s": 305.5,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -86,7 +16,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 328,
+   "items": 327,
    "errors": 0
   },
   "applyguy": {
@@ -121,7 +51,7 @@
   },
   "direct:greenhouse": {
    "ok": 499,
-   "items": 39629,
+   "items": 39628,
    "errors": 20
   },
   "direct:ashby": {
@@ -141,8 +71,8 @@
   },
   "direct:workday": {
    "ok": 16,
-   "items": 761,
-   "errors": 93
+   "items": 892,
+   "errors": 109
   },
   "direct:google": {
    "ok": 1,
@@ -161,7 +91,7 @@
   },
   "direct:lever": {
    "ok": 138,
-   "items": 6922,
+   "items": 6964,
    "errors": 4
   },
   "direct:workable": {
@@ -170,9 +100,9 @@
    "errors": 6
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 462,
-   "errors": 0
+   "ok": 9,
+   "items": 406,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 61,
@@ -210,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1124,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -231,28 +161,28 @@
   }
  },
  "blocked_families": [],
- "errors": 398,
+ "errors": 414,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 964,
+ "skipped_out_of_time": 948,
  "family_seconds": {
-  "jibe": 3535,
-  "workday": 1722,
-  "lever": 190,
-  "oracle": 131,
-  "successfactors": 48,
-  "ashby": 44,
+  "jibe": 3536,
+  "workday": 1794,
+  "lever": 325,
+  "oracle": 129,
+  "ashby": 51,
+  "successfactors": 50,
   "greenhouse": 43,
-  "eightfold": 21,
-  "smartrecruiters": 20,
-  "bamboohr": 14,
-  "avature": 13,
+  "eightfold": 38,
+  "smartrecruiters": 22,
+  "icims": 17,
+  "avature": 14,
+  "bamboohr": 13,
   "rippling": 12,
-  "icims": 11,
   "workable": 7,
-  "tiktok": 5,
+  "tiktok": 4,
   "google": 3,
-  "ibm": 2,
+  "ibm": 3,
   "deshaw": 2,
   "amazon": 1,
   "recruitee": 1,
