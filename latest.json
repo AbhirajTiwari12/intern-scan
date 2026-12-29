@@ -1,6 +1,6 @@
 {
- "run_utc": "2026-12-29T05:35:23Z",
- "elapsed_s": 305.6,
+ "run_utc": "2026-12-29T05:45:57Z",
+ "elapsed_s": 303.4,
  "new_count": 0,
  "new": [],
  "sources": {
@@ -51,12 +51,12 @@
   },
   "direct:greenhouse": {
    "ok": 499,
-   "items": 39632,
+   "items": 39631,
    "errors": 20
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16688,
+   "items": 16689,
    "errors": 18
   },
   "direct:apple": {
@@ -70,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 21,
-   "items": 1028,
-   "errors": 89
+   "ok": 23,
+   "items": 1123,
+   "errors": 78
   },
   "direct:google": {
    "ok": 1,
@@ -90,14 +90,14 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 138,
-   "items": 7019,
-   "errors": 4
+   "ok": 139,
+   "items": 7099,
+   "errors": 3
   },
   "direct:workable": {
-   "ok": 78,
-   "items": 273,
-   "errors": 6
+   "ok": 0,
+   "items": 0,
+   "errors": 84
   },
   "direct:eightfold": {
    "ok": 10,
@@ -116,7 +116,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4237,
+   "items": 4234,
    "errors": 0
   },
   "direct:avature": {
@@ -161,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 393,
+ "errors": 459,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 963,
+ "skipped_out_of_time": 972,
  "family_seconds": {
-  "jibe": 3538,
-  "workday": 1715,
-  "lever": 172,
-  "oracle": 135,
-  "ashby": 61,
-  "successfactors": 57,
-  "greenhouse": 47,
+  "workable": 5052,
+  "jibe": 3537,
+  "workday": 1687,
+  "lever": 139,
+  "oracle": 130,
+  "successfactors": 58,
+  "greenhouse": 53,
+  "ashby": 44,
   "smartrecruiters": 27,
   "eightfold": 25,
-  "bamboohr": 21,
-  "avature": 18,
-  "workable": 14,
-  "rippling": 11,
-  "icims": 4,
-  "tiktok": 4,
-  "google": 3,
-  "ibm": 2,
-  "deshaw": 2,
-  "recruitee": 2,
+  "bamboohr": 20,
+  "avature": 17,
+  "rippling": 8,
+  "ibm": 6,
+  "tiktok": 6,
+  "google": 2,
+  "icims": 2,
+  "deshaw": 1,
+  "recruitee": 1,
   "amazon": 1,
   "talentbrew": 1,
-  "apple": 1
+  "apple": 0
  }
 }
