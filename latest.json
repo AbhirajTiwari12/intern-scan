@@ -1,8 +1,55 @@
 {
- "run_utc": "2026-12-29T23:14:09Z",
- "elapsed_s": 304.1,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-29T23:24:28Z",
+ "elapsed_s": 305.6,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "CrowdStrike",
+   "title": "Information Security Launch Intern (Summer 2027)",
+   "location": "USA - Sunnyvale, CA",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Information-Security-Launch-Intern--Summer-2027-_R30617",
+   "posted_utc": "2026-12-29T17:24Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-29T23:24Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Acds",
+   "title": "Part-Time AI Operations Intern",
+   "location": "Lowell, AR",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://swejoblists.com/jobs/part-time-ai-operations-intern-acds-54716?utm_source=github&utm_medium=readme&utm_campaign=internships",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-29T23:24Z",
+   "terms": [],
+   "source": [
+    "swejoblists"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,12 +98,12 @@
   },
   "direct:greenhouse": {
    "ok": 499,
-   "items": 39593,
+   "items": 39592,
    "errors": 20
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16665,
+   "items": 16666,
    "errors": 18
   },
   "direct:apple": {
@@ -70,9 +117,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 14,
-   "items": 891,
-   "errors": 94
+   "ok": 20,
+   "items": 1153,
+   "errors": 96
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +137,9 @@
    "errors": 80
   },
   "direct:lever": {
-   "ok": 138,
-   "items": 7018,
-   "errors": 4
+   "ok": 139,
+   "items": 7082,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 78,
@@ -161,32 +208,32 @@
   }
  },
  "blocked_families": [],
- "errors": 398,
+ "errors": 399,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 965,
+ "skipped_out_of_time": 957,
  "family_seconds": {
-  "jibe": 3481,
-  "workday": 1758,
-  "lever": 170,
-  "oracle": 150,
-  "successfactors": 66,
-  "ashby": 55,
+  "jibe": 3478,
+  "workday": 1723,
+  "lever": 154,
+  "oracle": 135,
+  "successfactors": 70,
   "greenhouse": 53,
-  "icims": 32,
+  "ashby": 53,
   "smartrecruiters": 27,
-  "bamboohr": 23,
+  "eightfold": 21,
+  "bamboohr": 19,
   "avature": 17,
-  "eightfold": 16,
-  "workable": 14,
-  "rippling": 11,
-  "tiktok": 6,
-  "ibm": 3,
+  "workable": 13,
+  "icims": 13,
+  "rippling": 10,
+  "tiktok": 4,
   "google": 3,
+  "ibm": 2,
   "deshaw": 2,
   "recruitee": 1,
-  "talentbrew": 1,
   "amazon": 1,
+  "talentbrew": 1,
   "apple": 1
  }
 }
