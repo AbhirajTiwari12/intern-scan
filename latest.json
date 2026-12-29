@@ -1,8 +1,78 @@
 {
- "run_utc": "2026-12-29T11:12:50Z",
+ "run_utc": "2026-12-29T11:23:03Z",
  "elapsed_s": 305.6,
- "new_count": 0,
- "new": [],
+ "new_count": 3,
+ "new": [
+  {
+   "company": "Walmart",
+   "title": "(PRI) Optometrist Pre-Graduated Intern",
+   "location": "(USA) PR MAYAGUEZ 02067 WAL-MART",
+   "tier": "G4",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-PR-MAYAGUEZ-02067-WAL-MART/XMLNAME--PRI--Optometrist-Pre-Graduated-Intern_R-2746404?utm_source=zapply",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-29T11:23Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Walmart",
+   "title": "(USA) Optometrist Pre-Grad Intern - Wm",
+   "location": "(USA) PA HATFIELD 02445 WM SUPER",
+   "tier": "G4",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-PA-HATFIELD-02445-WM-SUPERCENTER/XMLNAME--USA--Optometrist-Pre-Grad-Intern---Wm_R-2746277?utm_source=zapply",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-29T11:23Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Walmart",
+   "title": "(USA) Optometrist Pre-Grad Intern - Wm",
+   "location": "(USA) PA EAST GREENVILLE 03810...",
+   "tier": "G4",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-PA-EAST-GREENVILLE-03810-WM-SUPERCENTER/XMLNAME--USA--Optometrist-Pre-Grad-Intern---Wm_R-2746278?utm_source=zapply",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-29T11:23Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -16,7 +86,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 327,
+   "items": 328,
    "errors": 0
   },
   "applyguy": {
@@ -56,7 +126,7 @@
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16689,
+   "items": 16688,
    "errors": 18
   },
   "direct:apple": {
@@ -70,9 +140,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 20,
-   "items": 1081,
-   "errors": 96
+   "ok": 16,
+   "items": 761,
+   "errors": 93
   },
   "direct:google": {
    "ok": 1,
@@ -91,7 +161,7 @@
   },
   "direct:lever": {
    "ok": 138,
-   "items": 6851,
+   "items": 6922,
    "errors": 4
   },
   "direct:workable": {
@@ -101,7 +171,7 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 463,
+   "items": 462,
    "errors": 0
   },
   "direct:rippling": {
@@ -161,32 +231,32 @@
   }
  },
  "blocked_families": [],
- "errors": 401,
+ "errors": 398,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 957,
+ "skipped_out_of_time": 964,
  "family_seconds": {
-  "jibe": 3538,
-  "workday": 1718,
-  "lever": 166,
+  "jibe": 3535,
+  "workday": 1722,
+  "lever": 190,
   "oracle": 131,
-  "successfactors": 66,
-  "ashby": 61,
-  "greenhouse": 47,
-  "smartrecruiters": 27,
-  "eightfold": 22,
-  "bamboohr": 21,
-  "avature": 17,
-  "workable": 13,
-  "rippling": 9,
-  "icims": 6,
+  "successfactors": 48,
+  "ashby": 44,
+  "greenhouse": 43,
+  "eightfold": 21,
+  "smartrecruiters": 20,
+  "bamboohr": 14,
+  "avature": 13,
+  "rippling": 12,
+  "icims": 11,
+  "workable": 7,
   "tiktok": 5,
   "google": 3,
   "ibm": 2,
   "deshaw": 2,
-  "recruitee": 2,
   "amazon": 1,
+  "recruitee": 1,
   "talentbrew": 1,
-  "apple": 1
+  "apple": 0
  }
 }
