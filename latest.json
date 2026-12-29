@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-29T18:15:14Z",
- "elapsed_s": 303.0,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-29T18:25:30Z",
+ "elapsed_s": 304.9,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Symbotic",
+   "title": "Intern- Layout Engineering",
+   "location": "USA Wilmington,  MA - HQ",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Layout-Engineering_R8861",
+   "posted_utc": "2026-12-29T12:25Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-29T18:25Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -16,7 +40,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 327,
+   "items": 328,
    "errors": 0
   },
   "applyguy": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 16,
-   "items": 799,
-   "errors": 94
+   "ok": 15,
+   "items": 815,
+   "errors": 93
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +114,9 @@
    "errors": 80
   },
   "direct:lever": {
-   "ok": 135,
-   "items": 6429,
-   "errors": 7
+   "ok": 138,
+   "items": 7034,
+   "errors": 4
   },
   "direct:workable": {
    "ok": 78,
@@ -101,7 +125,7 @@
   },
   "direct:eightfold": {
    "ok": 9,
-   "items": 397,
+   "items": 405,
    "errors": 1
   },
   "direct:rippling": {
@@ -161,30 +185,30 @@
   }
  },
  "blocked_families": [],
- "errors": 402,
+ "errors": 398,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 963,
+ "skipped_out_of_time": 965,
  "family_seconds": {
-  "jibe": 3482,
-  "workday": 1694,
-  "lever": 341,
-  "oracle": 151,
-  "greenhouse": 74,
-  "successfactors": 58,
-  "eightfold": 55,
-  "ashby": 51,
-  "smartrecruiters": 27,
-  "bamboohr": 21,
-  "avature": 16,
+  "jibe": 3476,
+  "workday": 1722,
+  "lever": 302,
+  "oracle": 144,
+  "greenhouse": 51,
+  "successfactors": 50,
+  "ashby": 48,
+  "eightfold": 44,
+  "smartrecruiters": 23,
+  "avature": 14,
+  "bamboohr": 14,
+  "icims": 14,
   "rippling": 13,
-  "workable": 13,
-  "icims": 9,
-  "tiktok": 5,
-  "ibm": 4,
+  "workable": 9,
+  "tiktok": 7,
+  "ibm": 6,
   "google": 3,
-  "talentbrew": 2,
   "deshaw": 2,
+  "talentbrew": 2,
   "amazon": 1,
   "recruitee": 1,
   "apple": 1
