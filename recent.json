@@ -1,22 +1,24 @@
 {
- "generated_utc": "2026-12-29T02:02:28Z",
+ "generated_utc": "2026-12-29T02:12:47Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-29T01:57:25Z",
-  "elapsed_s": 303.3,
-  "new_count": 0,
-  "errors": 375,
+  "run_utc": "2026-12-29T02:07:42Z",
+  "elapsed_s": 304.5,
+  "new_count": 19,
+  "errors": 372,
   "blocked_families": [],
-  "skipped_out_of_time": 974,
-  "direct_boards_ok": 1519,
-  "direct_boards_errors": 375,
+  "skipped_out_of_time": 975,
+  "direct_boards_ok": 1521,
+  "direct_boards_errors": 372,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
+   "GM",
    "Google DeepMind",
    "Groq",
    "NVIDIA",
@@ -343,9 +345,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 74,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -707,9 +709,9 @@
   {
    "company": "GM",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 146,
-   "err": ""
+   "err": "rs.wd5.myworkdayjobs.com\", \"site\": \"Careers_GM\", \"tenant\": \"generalmotors\"}: HTTPError HTTP Error 429: Too Many Requests"
   }
  ],
  "sections": [
@@ -739,8 +741,520 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 266,
+ "count": 281,
  "items": [
+  {
+   "company": "BAE Systems",
+   "title": "Technical Intern 3",
+   "location": "Fort Wayne, IN; Manchester, NH; Nashua, NH; Hudson, NH; Merrimack, NH; United States; Durham, NC; Westminster, CO; Boulder, CO",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306764",
+   "posted_utc": "2026-12-29T01:43Z",
+   "posted_hours_ago": 0.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-29T02:07Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-29T02:12Z",
+   "due_hour_utc": "2026-12-29T03:00Z",
+   "due_half_hour_utc": "2026-12-29T02:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-29T03:00Z"
+  },
+  {
+   "company": "BAE Systems",
+   "title": "Software Engineer 1 Intern",
+   "location": "United States",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=308347",
+   "posted_utc": "2026-12-29T01:43Z",
+   "posted_hours_ago": 0.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-29T02:07Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-29T02:12Z",
+   "due_hour_utc": "2026-12-29T03:00Z",
+   "due_half_hour_utc": "2026-12-29T02:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-29T03:00Z"
+  },
+  {
+   "company": "BAE Systems",
+   "title": "Technical Intern 1",
+   "location": "Cedar Rapids, IA; Endicott, NY",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306355",
+   "posted_utc": "2026-12-29T01:44Z",
+   "posted_hours_ago": 0.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-29T02:07Z",
+   "terms": [
+    "Winter 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-29T02:12Z",
+   "due_hour_utc": "2026-12-29T03:00Z",
+   "due_half_hour_utc": "2026-12-29T02:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-29T03:00Z"
+  },
+  {
+   "company": "BAE Systems",
+   "title": "Technical Intern 4",
+   "location": "Manchester, NH; Nashua, NH; Hudson, NH; Merrimack, NH",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=302043",
+   "posted_utc": "2026-12-29T01:44Z",
+   "posted_hours_ago": 0.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-29T02:07Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-29T02:12Z",
+   "due_hour_utc": "2026-12-29T03:00Z",
+   "due_half_hour_utc": "2026-12-29T02:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-29T03:00Z"
+  },
+  {
+   "company": "BAE Systems",
+   "title": "Software Intern 2",
+   "location": "Manchester, NH; Nashua, NH; Hudson, NH; Merrimack, NH",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=302042",
+   "posted_utc": "2026-12-29T01:44Z",
+   "posted_hours_ago": 0.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-29T02:07Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-29T02:12Z",
+   "due_hour_utc": "2026-12-29T03:00Z",
+   "due_half_hour_utc": "2026-12-29T02:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-29T03:00Z"
+  },
+  {
+   "company": "BAE Systems",
+   "title": "Software Engineer 2 Intern",
+   "location": "Wayne, NJ",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=305469",
+   "posted_utc": "2026-12-29T01:44Z",
+   "posted_hours_ago": 0.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-29T02:07Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": false,
+   "critical": false,
+   "section": "1",
+   "published_utc": "2026-12-29T02:12Z",
+   "due_hour_utc": "2026-12-29T03:00Z",
+   "due_half_hour_utc": "2026-12-29T02:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-29T03:00Z"
+  },
+  {
+   "company": "ASRC Federal",
+   "title": "Electronics Technician Intern",
+   "location": "Michigan",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/33276",
+   "posted_utc": "2026-12-28T05:00Z",
+   "posted_hours_ago": 21.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-29T02:07Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-29T02:12Z",
+   "due_hour_utc": "2026-12-29T03:00Z",
+   "due_half_hour_utc": "2026-12-29T02:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-29T03:00Z"
+  },
+  {
+   "company": "Bitdeer",
+   "title": "Research Engineer Model Efficiency Intern",
+   "location": "Austin, TX; Singapore",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://bitdeer.breezy.hr/p/c45e44fa50c6/apply",
+   "posted_utc": "2026-12-29T01:36Z",
+   "posted_hours_ago": 0.5,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-29T02:07Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-29T02:12Z",
+   "due_hour_utc": "2026-12-29T03:00Z",
+   "due_half_hour_utc": "2026-12-29T02:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-29T03:00Z"
+  },
+  {
+   "company": "Archer Daniels Midland",
+   "title": "Power BI & Database Management Intern",
+   "location": "Decatur, IL",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25416&siteid=6007&PageType=JobDetails&jobid=3397238",
+   "posted_utc": "2026-12-29T01:43Z",
+   "posted_hours_ago": 0.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-29T02:07Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-29T02:12Z",
+   "due_hour_utc": "2026-12-29T03:00Z",
+   "due_half_hour_utc": "2026-12-29T02:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-29T03:00Z"
+  },
+  {
+   "company": "General Atomics",
+   "title": "Undergraduate Intern - Technical",
+   "location": "Tyngsborough, MA; Fredericksburg, VA; Charlottesville, VA; United States",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5238048",
+   "posted_utc": "2026-12-29T01:43Z",
+   "posted_hours_ago": 0.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-29T02:07Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": true,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-29T02:12Z",
+   "due_hour_utc": "2026-12-29T03:00Z",
+   "due_half_hour_utc": "2026-12-29T02:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-29T03:00Z"
+  },
+  {
+   "company": "United States Steel",
+   "title": "Software Engineer Intern",
+   "location": "Pittsburgh, PA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25307&siteid=5238&PageType=JobDetails&jobid=3388655",
+   "posted_utc": "2026-12-29T01:45Z",
+   "posted_hours_ago": 0.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-29T02:07Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-29T02:12Z",
+   "due_hour_utc": "2026-12-29T03:00Z",
+   "due_half_hour_utc": "2026-12-29T02:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-29T03:00Z"
+  },
+  {
+   "company": "United States Steel",
+   "title": "IT / Software Intern",
+   "location": "Fairfield, AL",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25307&siteid=5238&PageType=JobDetails&jobid=3393474",
+   "posted_utc": "2026-12-29T01:45Z",
+   "posted_hours_ago": 0.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-29T02:07Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-29T02:12Z",
+   "due_hour_utc": "2026-12-29T03:00Z",
+   "due_half_hour_utc": "2026-12-29T02:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-29T03:00Z"
+  },
+  {
+   "company": "Progress Rail",
+   "title": "AI Intern 3 - Student Support",
+   "location": "Southlake, TX; La Grange, IL",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=772252",
+   "posted_utc": "2026-12-29T01:45Z",
+   "posted_hours_ago": 0.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-29T02:07Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-29T02:12Z",
+   "due_hour_utc": "2026-12-29T03:00Z",
+   "due_half_hour_utc": "2026-12-29T02:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-29T03:00Z"
+  },
+  {
+   "company": "ALTREN AI",
+   "title": "AI Data Science Intern",
+   "location": "Santa Monica, CA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://apply.workable.com/altrenai/j/AC536E5EE2/apply",
+   "posted_utc": "2026-12-29T01:45Z",
+   "posted_hours_ago": 0.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-29T02:07Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-29T02:12Z",
+   "due_hour_utc": "2026-12-29T03:00Z",
+   "due_half_hour_utc": "2026-12-29T02:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-29T03:00Z"
+  },
+  {
+   "company": "Progress Rail",
+   "title": "Software Intern 3 - Student Support",
+   "location": "Southlake, TX",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=771481",
+   "posted_utc": "2026-12-29T01:45Z",
+   "posted_hours_ago": 0.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-29T02:07Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-29T02:12Z",
+   "due_hour_utc": "2026-12-29T03:00Z",
+   "due_half_hour_utc": "2026-12-29T02:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-29T03:00Z"
+  },
+  {
+   "company": "Redwire",
+   "title": "Software Engineer Intern",
+   "location": "Centennial, CO",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0766d99fc0176b0cd67871d57&id=8a78879ea2397f4701a25ba4ea0e0f1f",
+   "posted_utc": "2026-12-29T01:46Z",
+   "posted_hours_ago": 0.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-29T02:07Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-29T02:12Z",
+   "due_hour_utc": "2026-12-29T03:00Z",
+   "due_half_hour_utc": "2026-12-29T02:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-29T03:00Z"
+  },
   {
    "company": "Cologix",
    "title": "Summer Internship: Business Intelligence & Data Analytics",
@@ -9072,40 +9586,106 @@
    "due_half_hour_utc": "2026-12-26T11:00Z",
    "fast": false,
    "send_slot_utc": "2026-12-26T11:00Z"
-  },
+  }
+ ],
+ "backfill_count": 44,
+ "backfill": [
   {
-   "company": "ASML",
-   "title": "Internship - Logistics Time Studies",
-   "location": "Wilton, CT, USA",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": true,
-   "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Logistics-Time-Studies_J-00362147?utm_source=zapply",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-26T01:58Z",
-   "terms": [],
+   "company": "Paylocity",
+   "title": "Software Engineer Intern - AI Labs",
+   "location": "Pittsford, NY",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://2000recruiting.paylocity.com/Recruiting/Jobs/Details/48121",
+   "posted_utc": "2026-10-02T20:03Z",
+   "posted_hours_ago": 2094.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-29T02:07Z",
+   "terms": [
+    "Summer 2027"
+   ],
    "source": [
-    "zapply"
+    "simplify"
    ],
    "eligibility": "unknown",
    "eligibility_note": "",
    "citizen_heavy_company": false,
    "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-26T02:03Z",
-   "due_hour_utc": "2026-12-26T03:00Z",
-   "due_half_hour_utc": "2026-12-26T02:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-26T02:30Z"
-  }
- ],
- "backfill_count": 41,
- "backfill": [
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-29T02:12Z",
+   "due_hour_utc": "2026-12-29T03:00Z",
+   "due_half_hour_utc": "2026-12-29T02:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-29T03:00Z"
+  },
+  {
+   "company": "iCIMS",
+   "title": "Software Engineer Intern",
+   "location": "Holmdel, NJ",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://icims.pinpointhq.com/en/postings/e4ed33cf-6838-4be4-89e5-03c32a81f34b?ats=pinpointhq",
+   "posted_utc": "2026-11-06T14:38Z",
+   "posted_hours_ago": 1259.5,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-29T02:07Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-29T02:12Z",
+   "due_hour_utc": "2026-12-29T03:00Z",
+   "due_half_hour_utc": "2026-12-29T02:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-29T03:00Z"
+  },
+  {
+   "company": "Paylocity",
+   "title": "Implementation Software Engineer Intern",
+   "location": "Pittsford, NY; Schaumburg, IL",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://2000recruiting.paylocity.com/Recruiting/Jobs/Details/49634",
+   "posted_utc": "2026-12-19T05:57Z",
+   "posted_hours_ago": 236.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-29T02:07Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-29T02:12Z",
+   "due_hour_utc": "2026-12-29T03:00Z",
+   "due_half_hour_utc": "2026-12-29T02:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-29T03:00Z"
+  },
   {
    "company": "Concept",
    "title": "Member of Technical Staff Intern",
