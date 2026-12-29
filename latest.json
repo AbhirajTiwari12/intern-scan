@@ -1,12 +1,36 @@
 {
- "run_utc": "2026-12-29T15:30:29Z",
- "elapsed_s": 303.4,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-29T15:40:43Z",
+ "elapsed_s": 304.5,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Woven by Toyota",
+   "title": "Software Engineer, Tooling (Internship)",
+   "location": "Ann Arbor, MI",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.lever.co/woven-by-toyota/2560d437-1b0f-4fdf-80be-c2e9a1b13296?utm_source=zapply",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-29T15:40Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 19024,
+   "items": 19029,
    "errors": 0
   },
   "zapply": {
@@ -21,7 +45,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 274,
+   "items": 275,
    "errors": 0
   },
   "swejoblists": {
@@ -51,7 +75,7 @@
   },
   "direct:greenhouse": {
    "ok": 498,
-   "items": 39603,
+   "items": 39600,
    "errors": 21
   },
   "direct:ashby": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 14,
-   "items": 820,
-   "errors": 82
+   "ok": 12,
+   "items": 768,
+   "errors": 80
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +114,9 @@
    "errors": 81
   },
   "direct:lever": {
-   "ok": 137,
-   "items": 6856,
-   "errors": 5
+   "ok": 138,
+   "items": 7026,
+   "errors": 4
   },
   "direct:workable": {
    "ok": 78,
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1124,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 389,
+ "errors": 385,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 977,
+ "skipped_out_of_time": 981,
  "family_seconds": {
-  "jibe": 3536,
-  "workday": 1727,
-  "lever": 304,
-  "oracle": 142,
-  "successfactors": 77,
-  "greenhouse": 44,
-  "ashby": 44,
-  "eightfold": 41,
-  "smartrecruiters": 27,
-  "bamboohr": 18,
-  "avature": 18,
-  "workable": 14,
-  "rippling": 9,
+  "jibe": 3540,
+  "workday": 1710,
+  "lever": 275,
+  "oracle": 129,
+  "greenhouse": 67,
+  "ashby": 61,
+  "successfactors": 43,
+  "eightfold": 37,
+  "smartrecruiters": 24,
+  "bamboohr": 19,
+  "avature": 16,
+  "icims": 13,
+  "rippling": 13,
+  "workable": 12,
   "tiktok": 6,
-  "ibm": 4,
   "google": 3,
-  "icims": 2,
-  "recruitee": 2,
+  "ibm": 3,
   "deshaw": 2,
-  "talentbrew": 1,
+  "recruitee": 1,
   "amazon": 1,
+  "talentbrew": 1,
   "apple": 1
  }
 }
