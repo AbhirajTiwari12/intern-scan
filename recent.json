@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-29T21:05:02Z",
+ "generated_utc": "2026-12-29T21:15:19Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-29T20:59:57Z",
-  "elapsed_s": 305.5,
+  "run_utc": "2026-12-29T21:10:15Z",
+  "elapsed_s": 304.0,
   "new_count": 0,
-  "errors": 392,
+  "errors": 396,
   "blocked_families": [],
-  "skipped_out_of_time": 975,
-  "direct_boards_ok": 1501,
-  "direct_boards_errors": 392,
+  "skipped_out_of_time": 966,
+  "direct_boards_ok": 1506,
+  "direct_boards_errors": 396,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -23,6 +23,7 @@
    "Groq",
    "NVIDIA",
    "SIG",
+   "SpaceX",
    "xAI"
   ]
  },
@@ -114,9 +115,9 @@
   {
    "company": "SpaceX",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 3630,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"spacex\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Stripe",
@@ -143,7 +144,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2641,
+   "postings": 2642,
    "err": ""
   },
   {
@@ -654,7 +655,7 @@
    "company": "Vercel",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 81,
+   "postings": 82,
    "err": ""
   },
   {
@@ -668,7 +669,7 @@
    "company": "Zipline",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 247,
+   "postings": 246,
    "err": ""
   },
   {
@@ -696,7 +697,7 @@
    "company": "Qualcomm",
    "ats": "eightfold",
    "ok": true,
-   "postings": 64,
+   "postings": 62,
    "err": ""
   },
   {
