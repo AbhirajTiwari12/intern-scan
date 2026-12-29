@@ -1,55 +1,8 @@
 {
- "run_utc": "2026-12-29T20:49:42Z",
- "elapsed_s": 304.8,
- "new_count": 2,
- "new": [
-  {
-   "company": "Fervo",
-   "title": "Construction Intern",
-   "location": "Houston, TX",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://job-boards.greenhouse.io/fervoenergy/jobs/4435834009",
-   "posted_utc": "2026-12-29T20:46Z",
-   "posted_hours_ago": 0.1,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-29T20:49Z",
-   "terms": [],
-   "source": [
-    "direct:greenhouse"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "Quantum Space",
-   "title": "Propulsion Engineering Intern",
-   "location": "Rockville, MD or Hawthorne, CA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://job-boards.greenhouse.io/quantumspacellc/jobs/4571774009?utm_source=zapply",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-29T20:49Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": true
-  }
- ],
+ "run_utc": "2026-12-29T20:59:57Z",
+ "elapsed_s": 305.5,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -98,12 +51,12 @@
   },
   "direct:greenhouse": {
    "ok": 499,
-   "items": 39610,
+   "items": 39615,
    "errors": 20
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16655,
+   "items": 16654,
    "errors": 18
   },
   "direct:apple": {
@@ -117,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 13,
-   "items": 685,
-   "errors": 99
+   "ok": 12,
+   "items": 617,
+   "errors": 86
   },
   "direct:google": {
    "ok": 1,
@@ -137,9 +90,9 @@
    "errors": 80
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7075,
-   "errors": 3
+   "ok": 136,
+   "items": 6825,
+   "errors": 6
   },
   "direct:workable": {
    "ok": 78,
@@ -187,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1123,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -208,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 401,
+ "errors": 392,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 961,
+ "skipped_out_of_time": 975,
  "family_seconds": {
-  "jibe": 3482,
-  "workday": 1757,
-  "lever": 150,
-  "oracle": 148,
-  "ashby": 68,
-  "successfactors": 61,
-  "greenhouse": 59,
-  "smartrecruiters": 29,
-  "bamboohr": 24,
-  "eightfold": 17,
-  "avature": 17,
-  "workable": 14,
-  "rippling": 11,
-  "icims": 9,
-  "tiktok": 5,
+  "jibe": 3475,
+  "workday": 1709,
+  "lever": 350,
+  "oracle": 128,
+  "greenhouse": 53,
+  "successfactors": 52,
+  "ashby": 47,
+  "eightfold": 39,
+  "smartrecruiters": 22,
+  "bamboohr": 15,
+  "avature": 14,
+  "rippling": 13,
+  "icims": 12,
+  "workable": 8,
+  "tiktok": 6,
+  "ibm": 4,
   "google": 3,
-  "ibm": 3,
   "deshaw": 2,
   "amazon": 1,
   "recruitee": 1,
-  "apple": 1,
-  "talentbrew": 1
+  "talentbrew": 1,
+  "apple": 1
  }
 }
