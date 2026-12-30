@@ -1,8 +1,55 @@
 {
- "run_utc": "2026-12-30T15:01:30Z",
- "elapsed_s": 305.5,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-30T15:11:46Z",
+ "elapsed_s": 303.2,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "Bmo",
+   "title": "Governance and Controls Analyst, Summer 2027 (Co-op/Internship) - 10 Weeks",
+   "location": "Chicago, IL, USA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/Governance-and-Controls-Analyst--Summer-2027--Co-op-Internship----10-Weeks_R260035185?utm_source=zapply",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-30T15:11Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "VSC Fire & Security",
+   "title": "Fire Alarm - Low Voltage Systems Technician Trainee",
+   "location": "Baltimore, Maryland, United States",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/vscfiresecurityinc/jobs/5521286008",
+   "posted_utc": "2026-12-30T15:09Z",
+   "posted_hours_ago": 0.0,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-30T15:11Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": true
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -16,12 +63,12 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 327,
+   "items": 328,
    "errors": 0
   },
   "applyguy": {
    "ok": 1,
-   "items": 277,
+   "items": 278,
    "errors": 0
   },
   "swejoblists": {
@@ -51,7 +98,7 @@
   },
   "direct:greenhouse": {
    "ok": 498,
-   "items": 39581,
+   "items": 39580,
    "errors": 21
   },
   "direct:ashby": {
@@ -70,9 +117,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 19,
-   "items": 1044,
-   "errors": 99
+   "ok": 18,
+   "items": 946,
+   "errors": 84
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +137,9 @@
    "errors": 80
   },
   "direct:lever": {
-   "ok": 126,
-   "items": 5627,
-   "errors": 16
+   "ok": 136,
+   "items": 6619,
+   "errors": 6
   },
   "direct:workable": {
    "ok": 78,
@@ -100,9 +147,9 @@
    "errors": 6
   },
   "direct:eightfold": {
-   "ok": 9,
-   "items": 404,
-   "errors": 1
+   "ok": 10,
+   "items": 460,
+   "errors": 0
   },
   "direct:rippling": {
    "ok": 61,
@@ -161,31 +208,31 @@
   }
  },
  "blocked_families": [],
- "errors": 417,
+ "errors": 391,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 955,
+ "skipped_out_of_time": 971,
  "family_seconds": {
-  "jibe": 3538,
-  "workday": 1757,
-  "lever": 537,
-  "oracle": 153,
-  "successfactors": 91,
-  "ashby": 62,
-  "greenhouse": 48,
-  "eightfold": 45,
-  "smartrecruiters": 29,
-  "bamboohr": 22,
-  "avature": 18,
-  "workable": 14,
-  "rippling": 10,
-  "icims": 4,
+  "jibe": 3542,
+  "workday": 1759,
+  "lever": 262,
+  "oracle": 134,
+  "successfactors": 67,
+  "greenhouse": 67,
+  "eightfold": 56,
+  "ashby": 53,
+  "smartrecruiters": 24,
+  "bamboohr": 18,
+  "avature": 15,
+  "ibm": 13,
+  "rippling": 12,
+  "icims": 12,
+  "workable": 11,
   "tiktok": 4,
-  "google": 4,
-  "amazon": 4,
-  "ibm": 3,
+  "google": 3,
   "deshaw": 2,
-  "recruitee": 2,
+  "amazon": 1,
+  "recruitee": 1,
   "talentbrew": 1,
   "apple": 1
  }
