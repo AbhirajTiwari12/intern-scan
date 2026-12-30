@@ -1,27 +1,29 @@
 {
- "generated_utc": "2026-12-30T01:02:08Z",
+ "generated_utc": "2026-12-30T01:12:25Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-30T00:57:04Z",
-  "elapsed_s": 303.8,
+  "run_utc": "2026-12-30T01:07:19Z",
+  "elapsed_s": 305.6,
   "new_count": 2,
-  "errors": 338,
+  "errors": 399,
   "blocked_families": [],
-  "skipped_out_of_time": 980,
-  "direct_boards_ok": 1550,
-  "direct_boards_errors": 338,
+  "skipped_out_of_time": 957,
+  "direct_boards_ok": 1512,
+  "direct_boards_errors": 399,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
    "Groq",
    "NVIDIA",
    "SIG",
+   "Zoox",
    "xAI"
   ]
  },
@@ -114,7 +116,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3637,
+   "postings": 3635,
    "err": ""
   },
   {
@@ -325,7 +327,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -344,9 +346,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 74,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -673,9 +675,9 @@
   {
    "company": "Zoox",
    "ats": "lever",
-   "ok": true,
+   "ok": false,
    "postings": 284,
-   "err": ""
+   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"zoox\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "ASML",
@@ -740,8 +742,72 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 205,
+ "count": 204,
  "items": [
+  {
+   "company": "NVIDIA",
+   "title": "Developer Relations Manager Intern, CSP Team \u2013 Summer 2027",
+   "location": "Santa Clara, CA",
+   "tier": "A",
+   "group": "top",
+   "crucial": true,
+   "group_label": "Top tier (B+ or above)",
+   "pursuing": true,
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Relations-Manager-Intern--CSP-Team---Summer-2027_JR2032048",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-30T01:07Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "applyguy"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-30T01:12Z",
+   "due_hour_utc": "2026-12-30T02:00Z",
+   "due_half_hour_utc": "2026-12-30T01:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-30T01:30Z"
+  },
+  {
+   "company": "Loop",
+   "title": "2027 Summer Intern | AI Software Engineer (SF)",
+   "location": "San Francisco, CA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://ats.rippling.com/loop/jobs/16667b24-c2c9-4d08-813c-00a8339ae706",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-30T01:07Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "applyguy"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-30T01:12Z",
+   "due_hour_utc": "2026-12-30T02:00Z",
+   "due_half_hour_utc": "2026-12-30T01:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-30T02:00Z"
+  },
   {
    "company": "ENGIE",
    "title": "Utility Performance Engineer Intern",
@@ -6997,96 +7063,6 @@
    "due_half_hour_utc": "2026-12-27T03:00Z",
    "fast": false,
    "send_slot_utc": "2026-12-27T03:00Z"
-  },
-  {
-   "company": "Tesla",
-   "title": "Internship, Robotics Electronic Design Engineer, Optimus (Summer 2027)",
-   "location": "Palo Alto, CA, United States",
-   "tier": "A-",
-   "group": "top",
-   "crucial": true,
-   "group_label": "Top tier (B+ or above)",
-   "pursuing": true,
-   "url": "https://www.tesla.com/careers/search/job/291226?utm_source=zapply",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-27T01:06Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-27T01:11Z",
-   "due_hour_utc": "2026-12-27T02:00Z",
-   "due_half_hour_utc": "2026-12-27T01:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-27T01:30Z"
-  },
-  {
-   "company": "Tesla",
-   "title": "Internship, Powertrain & Energy Products, Manufacturing Engineering (Summer 2027)",
-   "location": "Fremont, CA, United States",
-   "tier": "A-",
-   "group": "top",
-   "crucial": true,
-   "group_label": "Top tier (B+ or above)",
-   "pursuing": true,
-   "url": "https://www.tesla.com/careers/search/job/291533?utm_source=zapply",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-27T01:06Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-27T01:11Z",
-   "due_hour_utc": "2026-12-27T02:00Z",
-   "due_half_hour_utc": "2026-12-27T01:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-27T01:30Z"
-  },
-  {
-   "company": "Tesla",
-   "title": "Internship, Robotics Audio DSP Engineer, Optimus (Summer 2027)",
-   "location": "Palo Alto, CA, United States",
-   "tier": "A-",
-   "group": "top",
-   "crucial": true,
-   "group_label": "Top tier (B+ or above)",
-   "pursuing": true,
-   "url": "https://www.tesla.com/careers/search/job/291227?utm_source=zapply",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-27T01:06Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-27T01:11Z",
-   "due_hour_utc": "2026-12-27T02:00Z",
-   "due_half_hour_utc": "2026-12-27T01:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-27T01:30Z"
   }
  ],
  "backfill_count": 10,
