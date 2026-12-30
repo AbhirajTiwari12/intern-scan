@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-30T21:01:39Z",
+ "run_utc": "2026-12-30T21:11:52Z",
  "elapsed_s": 305.6,
- "new_count": 0,
- "new": [],
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Berkshire Grey",
+   "title": "Spring 2027 Mechanical Engineering Co-op",
+   "location": "Bedford, Massachusetts",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://berkshiregrey.bamboohr.com/careers/761",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-30T21:11Z",
+   "terms": [],
+   "source": [
+    "direct:bamboohr"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -16,7 +40,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 327,
+   "items": 328,
    "errors": 0
   },
   "applyguy": {
@@ -51,12 +75,12 @@
   },
   "direct:greenhouse": {
    "ok": 498,
-   "items": 39510,
+   "items": 39507,
    "errors": 21
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16671,
+   "items": 16675,
    "errors": 18
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 21,
-   "items": 1218,
-   "errors": 96
+   "ok": 19,
+   "items": 1113,
+   "errors": 81
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +114,9 @@
    "errors": 80
   },
   "direct:lever": {
-   "ok": 137,
-   "items": 6703,
-   "errors": 5
+   "ok": 139,
+   "items": 7060,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 78,
@@ -126,7 +150,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4294,
+   "items": 4293,
    "errors": 0
   },
   "direct:tiktok": {
@@ -151,7 +175,7 @@
   },
   "direct:bamboohr": {
    "ok": 46,
-   "items": 776,
+   "items": 777,
    "errors": 1
   },
   "direct:recruitee": {
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 402,
+ "errors": 385,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 956,
+ "skipped_out_of_time": 973,
  "family_seconds": {
-  "jibe": 3538,
-  "workday": 1808,
-  "lever": 263,
-  "oracle": 142,
-  "successfactors": 74,
-  "greenhouse": 67,
-  "ashby": 54,
-  "eightfold": 30,
-  "smartrecruiters": 30,
-  "bamboohr": 20,
-  "avature": 19,
-  "workable": 14,
-  "rippling": 9,
-  "icims": 9,
+  "jibe": 3536,
+  "workday": 1721,
+  "lever": 203,
+  "oracle": 138,
+  "successfactors": 54,
+  "ashby": 45,
+  "greenhouse": 42,
+  "eightfold": 35,
+  "smartrecruiters": 22,
+  "bamboohr": 14,
+  "icims": 14,
+  "avature": 13,
+  "rippling": 12,
+  "workable": 8,
   "tiktok": 4,
-  "google": 4,
-  "deshaw": 2,
-  "amazon": 1,
-  "recruitee": 1,
-  "talentbrew": 1,
+  "google": 3,
+  "deshaw": 1,
   "ibm": 1,
+  "amazon": 1,
+  "talentbrew": 1,
+  "recruitee": 1,
   "apple": 1
  }
 }
