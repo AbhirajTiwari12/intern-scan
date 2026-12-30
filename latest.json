@@ -1,32 +1,8 @@
 {
- "run_utc": "2026-12-30T21:11:52Z",
- "elapsed_s": 305.6,
- "new_count": 1,
- "new": [
-  {
-   "company": "Berkshire Grey",
-   "title": "Spring 2027 Mechanical Engineering Co-op",
-   "location": "Bedford, Massachusetts",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://berkshiregrey.bamboohr.com/careers/761",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-30T21:11Z",
-   "terms": [],
-   "source": [
-    "direct:bamboohr"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-30T21:22:07Z",
+ "elapsed_s": 303.2,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -40,7 +16,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 328,
+   "items": 327,
    "errors": 0
   },
   "applyguy": {
@@ -75,7 +51,7 @@
   },
   "direct:greenhouse": {
    "ok": 498,
-   "items": 39507,
+   "items": 39508,
    "errors": 21
   },
   "direct:ashby": {
@@ -94,8 +70,8 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 19,
-   "items": 1113,
+   "ok": 20,
+   "items": 1072,
    "errors": 81
   },
   "direct:google": {
@@ -114,9 +90,9 @@
    "errors": 80
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7060,
-   "errors": 3
+   "ok": 138,
+   "items": 7023,
+   "errors": 4
   },
   "direct:workable": {
    "ok": 78,
@@ -185,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 385,
+ "errors": 386,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 973,
+ "skipped_out_of_time": 972,
  "family_seconds": {
-  "jibe": 3536,
-  "workday": 1721,
-  "lever": 203,
-  "oracle": 138,
-  "successfactors": 54,
-  "ashby": 45,
-  "greenhouse": 42,
-  "eightfold": 35,
-  "smartrecruiters": 22,
-  "bamboohr": 14,
-  "icims": 14,
-  "avature": 13,
+  "jibe": 3540,
+  "workday": 1651,
+  "lever": 211,
+  "oracle": 127,
+  "greenhouse": 77,
+  "successfactors": 64,
+  "ashby": 61,
+  "eightfold": 56,
+  "smartrecruiters": 23,
+  "bamboohr": 18,
+  "avature": 15,
   "rippling": 12,
-  "workable": 8,
-  "tiktok": 4,
+  "workable": 11,
+  "icims": 10,
+  "tiktok": 5,
   "google": 3,
   "deshaw": 1,
-  "ibm": 1,
   "amazon": 1,
-  "talentbrew": 1,
   "recruitee": 1,
+  "talentbrew": 1,
+  "ibm": 1,
   "apple": 1
  }
 }
