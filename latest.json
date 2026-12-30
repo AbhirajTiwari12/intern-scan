@@ -1,12 +1,12 @@
 {
- "run_utc": "2026-12-30T22:03:23Z",
- "elapsed_s": 303.4,
+ "run_utc": "2026-12-30T22:13:36Z",
+ "elapsed_s": 302.9,
  "new_count": 0,
  "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 19071,
+   "items": 19072,
    "errors": 0
   },
   "zapply": {
@@ -16,7 +16,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 328,
+   "items": 327,
    "errors": 0
   },
   "applyguy": {
@@ -51,12 +51,12 @@
   },
   "direct:greenhouse": {
    "ok": 498,
-   "items": 39515,
+   "items": 39513,
    "errors": 21
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16673,
+   "items": 16672,
    "errors": 18
   },
   "direct:apple": {
@@ -70,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 16,
-   "items": 897,
-   "errors": 87
+   "ok": 15,
+   "items": 950,
+   "errors": 92
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +90,9 @@
    "errors": 80
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7055,
-   "errors": 3
+   "ok": 136,
+   "items": 6678,
+   "errors": 6
   },
   "direct:workable": {
    "ok": 78,
@@ -126,7 +126,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4293,
+   "items": 4288,
    "errors": 0
   },
   "direct:tiktok": {
@@ -161,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 391,
+ "errors": 399,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 970,
+ "skipped_out_of_time": 966,
  "family_seconds": {
-  "jibe": 3538,
-  "workday": 1718,
-  "oracle": 132,
-  "lever": 107,
-  "successfactors": 80,
-  "greenhouse": 47,
-  "ashby": 46,
-  "eightfold": 28,
-  "smartrecruiters": 28,
-  "bamboohr": 19,
-  "avature": 16,
+  "jibe": 3539,
+  "workday": 1751,
+  "lever": 282,
+  "oracle": 138,
+  "greenhouse": 66,
+  "successfactors": 57,
+  "ashby": 45,
+  "eightfold": 30,
+  "smartrecruiters": 23,
+  "bamboohr": 17,
+  "avature": 15,
+  "icims": 13,
+  "rippling": 12,
   "workable": 12,
-  "rippling": 8,
-  "tiktok": 5,
+  "tiktok": 6,
   "google": 2,
-  "deshaw": 2,
-  "icims": 2,
-  "talentbrew": 1,
+  "deshaw": 1,
   "recruitee": 1,
-  "ibm": 1,
   "amazon": 1,
-  "apple": 0
+  "ibm": 1,
+  "talentbrew": 1,
+  "apple": 1
  }
 }
