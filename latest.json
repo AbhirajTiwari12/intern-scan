@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-30T13:08:22Z",
- "elapsed_s": 304.6,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-30T13:18:36Z",
+ "elapsed_s": 304.5,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "WSP",
+   "title": "Intern \u2013 Architecture",
+   "location": "Sharjah, United Arab Emirates",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101923",
+   "posted_utc": "2026-12-30T12:00Z",
+   "posted_hours_ago": 1.3,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-30T13:18Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -36,7 +60,7 @@
   },
   "vanshb03": {
    "ok": 1,
-   "items": 2709,
+   "items": 2710,
    "errors": 0
   },
   "speedyapply": {
@@ -51,12 +75,12 @@
   },
   "direct:greenhouse": {
    "ok": 498,
-   "items": 39589,
+   "items": 39588,
    "errors": 21
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16663,
+   "items": 16664,
    "errors": 18
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 15,
-   "items": 978,
-   "errors": 93
+   "ok": 30,
+   "items": 1409,
+   "errors": 74
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +114,9 @@
    "errors": 80
   },
   "direct:lever": {
-   "ok": 134,
-   "items": 6578,
-   "errors": 8
+   "ok": 135,
+   "items": 5981,
+   "errors": 7
   },
   "direct:workable": {
    "ok": 78,
@@ -100,9 +124,9 @@
    "errors": 6
   },
   "direct:eightfold": {
-   "ok": 9,
-   "items": 404,
-   "errors": 1
+   "ok": 10,
+   "items": 460,
+   "errors": 0
   },
   "direct:rippling": {
    "ok": 61,
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1124,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 402,
+ "errors": 382,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 965,
+ "skipped_out_of_time": 969,
  "family_seconds": {
-  "jibe": 3537,
-  "workday": 1775,
+  "jibe": 3538,
+  "workday": 1805,
   "lever": 373,
-  "oracle": 121,
+  "oracle": 131,
   "successfactors": 57,
-  "eightfold": 47,
-  "greenhouse": 40,
-  "ashby": 39,
-  "smartrecruiters": 21,
-  "ibm": 20,
-  "bamboohr": 14,
-  "avature": 13,
+  "greenhouse": 47,
+  "eightfold": 42,
+  "ashby": 40,
+  "smartrecruiters": 22,
+  "bamboohr": 16,
+  "avature": 14,
   "rippling": 12,
-  "icims": 10,
-  "workable": 6,
+  "workable": 9,
+  "icims": 6,
   "tiktok": 4,
+  "ibm": 3,
   "google": 3,
-  "deshaw": 2,
-  "amazon": 1,
+  "deshaw": 1,
   "recruitee": 1,
   "talentbrew": 1,
+  "amazon": 1,
   "apple": 1
  }
 }
