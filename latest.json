@@ -1,32 +1,8 @@
 {
- "run_utc": "2026-12-30T11:25:10Z",
- "elapsed_s": 303.4,
- "new_count": 1,
- "new": [
-  {
-   "company": "DC Water",
-   "title": "Engineering and Technical Services Planning Intern",
-   "location": "Washington, DC",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/2cZ?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-30T11:25Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": true
-  }
- ],
+ "run_utc": "2026-12-30T11:35:28Z",
+ "elapsed_s": 304.5,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -40,7 +16,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 327,
+   "items": 328,
    "errors": 0
   },
   "applyguy": {
@@ -75,7 +51,7 @@
   },
   "direct:greenhouse": {
    "ok": 498,
-   "items": 39596,
+   "items": 39594,
    "errors": 21
   },
   "direct:ashby": {
@@ -94,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 19,
-   "items": 1023,
-   "errors": 87
+   "ok": 15,
+   "items": 876,
+   "errors": 95
   },
   "direct:google": {
    "ok": 1,
@@ -164,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1124,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -185,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 391,
+ "errors": 398,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 967,
+ "skipped_out_of_time": 963,
  "family_seconds": {
-  "jibe": 3537,
-  "workday": 1788,
-  "oracle": 135,
-  "lever": 103,
-  "successfactors": 74,
-  "ashby": 55,
-  "greenhouse": 42,
-  "smartrecruiters": 26,
-  "bamboohr": 21,
-  "avature": 17,
-  "eightfold": 14,
-  "workable": 13,
-  "rippling": 8,
-  "ibm": 4,
-  "tiktok": 4,
+  "jibe": 3524,
+  "workday": 1675,
+  "lever": 265,
+  "oracle": 130,
+  "greenhouse": 50,
+  "ashby": 49,
+  "successfactors": 45,
+  "eightfold": 32,
+  "smartrecruiters": 22,
+  "avature": 14,
+  "bamboohr": 14,
+  "rippling": 12,
+  "tiktok": 8,
+  "workable": 8,
+  "icims": 6,
+  "ibm": 5,
   "google": 3,
-  "icims": 2,
-  "recruitee": 2,
   "deshaw": 2,
-  "talentbrew": 1,
-  "amazon": 1,
-  "apple": 0
+  "amazon": 2,
+  "talentbrew": 2,
+  "recruitee": 1,
+  "apple": 1
  }
 }
