@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-30T04:53:12Z",
- "elapsed_s": 304.6,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-30T05:03:24Z",
+ "elapsed_s": 303.6,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "AECOM",
+   "title": "Engineering Intern III",
+   "location": "Honolulu, HI, us",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.smartrecruiters.com/AECOM2/744000169355199",
+   "posted_utc": "2026-12-30T04:55Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-30T05:03Z",
+   "terms": [],
+   "source": [
+    "direct:smartrecruiters"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,7 +75,7 @@
   },
   "direct:greenhouse": {
    "ok": 499,
-   "items": 39606,
+   "items": 39607,
    "errors": 20
   },
   "direct:ashby": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 21,
-   "items": 999,
-   "errors": 81
+   "ok": 17,
+   "items": 970,
+   "errors": 83
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +114,9 @@
    "errors": 80
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7081,
-   "errors": 3
+   "ok": 138,
+   "items": 6910,
+   "errors": 4
   },
   "direct:workable": {
    "ok": 78,
@@ -116,7 +140,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4233,
+   "items": 4231,
    "errors": 0
   },
   "direct:avature": {
@@ -126,7 +150,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4300,
+   "items": 4299,
    "errors": 0
   },
   "direct:tiktok": {
@@ -161,30 +185,30 @@
   }
  },
  "blocked_families": [],
- "errors": 383,
+ "errors": 386,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 971,
+ "skipped_out_of_time": 973,
  "family_seconds": {
-  "jibe": 3539,
-  "workday": 1696,
-  "oracle": 126,
-  "lever": 126,
-  "greenhouse": 68,
-  "successfactors": 65,
-  "ashby": 47,
-  "eightfold": 32,
-  "smartrecruiters": 23,
-  "avature": 15,
+  "jibe": 3537,
+  "workday": 1682,
+  "lever": 236,
+  "oracle": 122,
+  "successfactors": 39,
+  "greenhouse": 38,
+  "eightfold": 36,
+  "ashby": 30,
+  "smartrecruiters": 21,
   "bamboohr": 15,
-  "icims": 12,
+  "avature": 13,
   "rippling": 12,
-  "workable": 10,
-  "ibm": 7,
-  "tiktok": 6,
-  "google": 3,
-  "amazon": 2,
-  "deshaw": 2,
+  "icims": 11,
+  "workable": 8,
+  "tiktok": 5,
+  "ibm": 3,
+  "google": 2,
+  "deshaw": 1,
+  "amazon": 1,
   "recruitee": 1,
   "talentbrew": 1,
   "apple": 1
