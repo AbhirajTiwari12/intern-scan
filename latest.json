@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-30T18:06:52Z",
- "elapsed_s": 305.6,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-30T18:17:08Z",
+ "elapsed_s": 304.2,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Westinghouse Electric Company",
+   "title": "Summer Intern - EU APX SC Engineering",
+   "location": "",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-EU-APX-SC-Engineering-PA-16066/1454760900/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-30T18:17Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -16,7 +40,7 @@
   },
   "zapply-ml": {
    "ok": 1,
-   "items": 328,
+   "items": 327,
    "errors": 0
   },
   "applyguy": {
@@ -51,12 +75,12 @@
   },
   "direct:greenhouse": {
    "ok": 498,
-   "items": 39569,
+   "items": 39566,
    "errors": 21
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16668,
+   "items": 16669,
    "errors": 18
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 23,
-   "items": 1173,
-   "errors": 96
+   "ok": 14,
+   "items": 805,
+   "errors": 94
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +114,9 @@
    "errors": 80
   },
   "direct:lever": {
-   "ok": 135,
-   "items": 6890,
-   "errors": 7
+   "ok": 137,
+   "items": 6980,
+   "errors": 5
   },
   "direct:workable": {
    "ok": 78,
@@ -100,13 +124,13 @@
    "errors": 6
   },
   "direct:eightfold": {
-   "ok": 9,
-   "items": 396,
-   "errors": 1
+   "ok": 10,
+   "items": 460,
+   "errors": 0
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 1881,
+   "items": 1882,
    "errors": 4
   },
   "direct:amazon": {
@@ -116,7 +140,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4235,
+   "items": 4234,
    "errors": 0
   },
   "direct:avature": {
@@ -126,12 +150,12 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4293,
+   "items": 4294,
    "errors": 0
   },
   "direct:tiktok": {
    "ok": 1,
-   "items": 310,
+   "items": 293,
    "errors": 0
   },
   "direct:talentbrew": {
@@ -161,31 +185,31 @@
   }
  },
  "blocked_families": [],
- "errors": 405,
+ "errors": 400,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 954,
+ "skipped_out_of_time": 965,
  "family_seconds": {
-  "jibe": 3538,
-  "workday": 1732,
-  "lever": 300,
-  "oracle": 138,
-  "successfactors": 76,
+  "jibe": 3543,
+  "workday": 1713,
+  "lever": 253,
+  "oracle": 135,
+  "successfactors": 72,
+  "greenhouse": 54,
   "ashby": 53,
-  "greenhouse": 47,
-  "eightfold": 39,
-  "smartrecruiters": 27,
-  "avature": 19,
-  "bamboohr": 18,
+  "icims": 27,
+  "smartrecruiters": 26,
+  "bamboohr": 23,
+  "avature": 17,
+  "eightfold": 14,
   "workable": 14,
-  "rippling": 9,
-  "icims": 5,
-  "tiktok": 4,
+  "rippling": 8,
+  "tiktok": 5,
   "google": 3,
+  "talentbrew": 2,
   "deshaw": 2,
-  "talentbrew": 1,
-  "recruitee": 1,
   "amazon": 1,
+  "recruitee": 1,
   "ibm": 1,
   "apple": 1
  }
