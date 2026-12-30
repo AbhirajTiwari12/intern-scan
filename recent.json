@@ -1,22 +1,21 @@
 {
- "generated_utc": "2026-12-30T00:51:37Z",
+ "generated_utc": "2026-12-30T01:02:08Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-30T00:46:32Z",
-  "elapsed_s": 304.2,
-  "new_count": 0,
-  "errors": 385,
+  "run_utc": "2026-12-30T00:57:04Z",
+  "elapsed_s": 303.8,
+  "new_count": 2,
+  "errors": 338,
   "blocked_families": [],
-  "skipped_out_of_time": 967,
-  "direct_boards_ok": 1516,
-  "direct_boards_errors": 385,
+  "skipped_out_of_time": 980,
+  "direct_boards_ok": 1550,
+  "direct_boards_errors": 338,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -115,7 +114,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3633,
+   "postings": 3637,
    "err": ""
   },
   {
@@ -326,7 +325,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -345,9 +344,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 74,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -7090,8 +7089,68 @@
    "send_slot_utc": "2026-12-27T01:30Z"
   }
  ],
- "backfill_count": 8,
+ "backfill_count": 10,
  "backfill": [
+  {
+   "company": "Marvell",
+   "title": "Technical Sales Intern - Account Management",
+   "location": "2 Locations",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Shenzhen/Technical-Sales-Intern---Account-Management_2604615",
+   "posted_utc": "2026-12-16T00:57Z",
+   "posted_hours_ago": 336.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-30T00:57Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "us_person",
+   "eligibility_note": "oval from the U.S. Department of Commerce and/or the U.S. Department of State. Except for U.S. citizens, lawful permanent residents, or protected individuals as defined by 8 U.S.C. 1324b(a)(3)",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-30T01:02Z",
+   "due_hour_utc": "2026-12-30T02:00Z",
+   "due_half_hour_utc": "2026-12-30T01:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-30T01:30Z"
+  },
+  {
+   "company": "Marvell",
+   "title": "AI engineer intern",
+   "location": "Petah-Tikva",
+   "tier": "B-",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Petah-Tikva/AI-engineer-intern_2605266",
+   "posted_utc": "2026-12-22T00:57Z",
+   "posted_hours_ago": 192.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-30T00:57Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-30T01:02Z",
+   "due_hour_utc": "2026-12-30T02:00Z",
+   "due_half_hour_utc": "2026-12-30T01:30Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-30T01:30Z"
+  },
   {
    "company": "Lindy",
    "title": "Software Engineer Intern",
