@@ -1,22 +1,21 @@
 {
- "generated_utc": "2026-12-30T22:39:10Z",
+ "generated_utc": "2026-12-30T22:49:24Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-30T22:34:05Z",
-  "elapsed_s": 304.2,
-  "new_count": 0,
-  "errors": 390,
+  "run_utc": "2026-12-30T22:44:20Z",
+  "elapsed_s": 303.9,
+  "new_count": 1,
+  "errors": 393,
   "blocked_families": [],
-  "skipped_out_of_time": 972,
-  "direct_boards_ok": 1506,
-  "direct_boards_errors": 390,
+  "skipped_out_of_time": 965,
+  "direct_boards_ok": 1510,
+  "direct_boards_errors": 393,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -115,7 +114,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3640,
+   "postings": 3642,
    "err": ""
   },
   {
@@ -213,7 +212,7 @@
    "company": "IMC",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 142,
+   "postings": 141,
    "err": ""
   },
   {
@@ -345,9 +344,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 74,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -696,7 +695,7 @@
    "company": "Qualcomm",
    "ats": "eightfold",
    "ok": true,
-   "postings": 63,
+   "postings": 64,
    "err": ""
   },
   {
@@ -741,8 +740,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 231,
+ "count": 232,
  "items": [
+  {
+   "company": "Brown & Brown Insurance",
+   "title": "Technology Solutions Intern",
+   "location": "Plano, TX, USA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Plano-TX-USA/Technology-Solutions-Intern_R26_0000004531?utm_source=zapply",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-30T22:44Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-30T22:49Z",
+   "due_hour_utc": "2026-12-30T23:00Z",
+   "due_half_hour_utc": "2026-12-30T23:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-30T23:00Z"
+  },
   {
    "company": "Woven by Toyota",
    "title": "Software Engineer, Full Stack (Internship)",
