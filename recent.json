@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-30T14:04:41Z",
+ "generated_utc": "2026-12-30T14:15:14Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-30T13:59:37Z",
-  "elapsed_s": 304.6,
+  "run_utc": "2026-12-30T14:10:10Z",
+  "elapsed_s": 303.4,
   "new_count": 0,
-  "errors": 383,
+  "errors": 400,
   "blocked_families": [],
-  "skipped_out_of_time": 977,
-  "direct_boards_ok": 1508,
-  "direct_boards_errors": 383,
+  "skipped_out_of_time": 969,
+  "direct_boards_ok": 1499,
+  "direct_boards_errors": 400,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -22,6 +22,7 @@
    "Google DeepMind",
    "Groq",
    "NVIDIA",
+   "Qualcomm",
    "SIG",
    "xAI"
   ]
@@ -542,7 +543,7 @@
    "company": "Point72",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 201,
+   "postings": 200,
    "err": ""
   },
   {
@@ -695,9 +696,9 @@
   {
    "company": "Qualcomm",
    "ats": "eightfold",
-   "ok": true,
+   "ok": false,
    "postings": 64,
-   "err": ""
+   "err": "direct:eightfold {\"ats\": \"eightfold\", \"slug\": \"qualcomm\"}: HTTPError HTTP Error 429: TOO MANY REQUESTS"
   },
   {
    "company": "Reliable Robotics",
