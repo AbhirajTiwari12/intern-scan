@@ -1,8 +1,55 @@
 {
- "run_utc": "2026-12-30T18:37:44Z",
- "elapsed_s": 305.6,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-30T18:47:56Z",
+ "elapsed_s": 303.0,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "Astera Labs",
+   "title": "MRP Data Analyst Intern",
+   "location": "San Jose, CA",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4767506005",
+   "posted_utc": "2026-12-30T18:40Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-30T18:47Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Rocket Lab",
+   "title": "Spacecraft Operations Intern Summer 2027",
+   "location": "Littleton, CO",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8246878003",
+   "posted_utc": "2026-12-30T18:46Z",
+   "posted_hours_ago": 0.0,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-30T18:47Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "us_person",
+   "eligibility_note": "ding the International Traffic in Arms Regulations (ITAR), Rocket Lab Employees must be a U.S. citizen, lawful U.S. permanent resident (i.e., current Green Card holder), or lawfully admitted i",
+   "citizen_heavy_company": true,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -36,7 +83,7 @@
   },
   "vanshb03": {
    "ok": 1,
-   "items": 2704,
+   "items": 2703,
    "errors": 0
   },
   "speedyapply": {
@@ -51,12 +98,12 @@
   },
   "direct:greenhouse": {
    "ok": 498,
-   "items": 39558,
+   "items": 39559,
    "errors": 21
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16670,
+   "items": 16668,
    "errors": 18
   },
   "direct:apple": {
@@ -71,8 +118,8 @@
   },
   "direct:workday": {
    "ok": 14,
-   "items": 774,
-   "errors": 98
+   "items": 799,
+   "errors": 94
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +137,9 @@
    "errors": 80
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7079,
-   "errors": 3
+   "ok": 138,
+   "items": 7039,
+   "errors": 4
   },
   "direct:workable": {
    "ok": 78,
@@ -106,7 +153,7 @@
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 1882,
+   "items": 1881,
    "errors": 4
   },
   "direct:amazon": {
@@ -140,9 +187,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1126,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -151,7 +198,7 @@
   },
   "direct:bamboohr": {
    "ok": 46,
-   "items": 772,
+   "items": 770,
    "errors": 1
   },
   "direct:recruitee": {
@@ -161,31 +208,31 @@
   }
  },
  "blocked_families": [],
- "errors": 401,
+ "errors": 399,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 961,
+ "skipped_out_of_time": 965,
  "family_seconds": {
-  "jibe": 3538,
-  "workday": 1699,
-  "lever": 201,
-  "oracle": 137,
-  "greenhouse": 51,
-  "ashby": 48,
-  "successfactors": 44,
-  "eightfold": 31,
-  "smartrecruiters": 22,
-  "icims": 16,
-  "bamboohr": 15,
-  "avature": 14,
+  "jibe": 3536,
+  "workday": 1720,
+  "lever": 255,
+  "oracle": 129,
+  "successfactors": 53,
+  "greenhouse": 39,
+  "eightfold": 27,
+  "ashby": 25,
+  "smartrecruiters": 20,
+  "bamboohr": 14,
+  "avature": 13,
   "rippling": 12,
-  "workable": 8,
+  "icims": 11,
+  "workable": 6,
   "tiktok": 4,
-  "google": 3,
-  "deshaw": 2,
+  "google": 2,
+  "amazon": 2,
+  "deshaw": 1,
   "recruitee": 1,
   "talentbrew": 1,
-  "amazon": 1,
   "ibm": 1,
   "apple": 1
  }
