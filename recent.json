@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-30T18:32:34Z",
+ "generated_utc": "2026-12-30T18:42:50Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-30T18:27:29Z",
+  "run_utc": "2026-12-30T18:37:44Z",
   "elapsed_s": 305.6,
   "new_count": 0,
-  "errors": 389,
+  "errors": 401,
   "blocked_families": [],
-  "skipped_out_of_time": 970,
-  "direct_boards_ok": 1509,
-  "direct_boards_errors": 389,
+  "skipped_out_of_time": 961,
+  "direct_boards_ok": 1506,
+  "direct_boards_errors": 401,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -22,7 +22,6 @@
    "Google DeepMind",
    "Groq",
    "NVIDIA",
-   "Netflix",
    "SIG",
    "xAI"
   ]
@@ -116,7 +115,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3629,
+   "postings": 3627,
    "err": ""
   },
   {
@@ -327,7 +326,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -500,9 +499,9 @@
   {
    "company": "Netflix",
    "ats": "eightfold",
-   "ok": false,
+   "ok": true,
    "postings": 12,
-   "err": "{\"ats\": \"eightfold\", \"host\": \"explore.jobs.netflix.net\", \"slug\": \"netflix\"}: HTTPError HTTP Error 429: TOO MANY REQUESTS"
+   "err": ""
   },
   {
    "company": "Notion",
@@ -641,7 +640,7 @@
    "company": "Varda",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 111,
+   "postings": 110,
    "err": ""
   },
   {
