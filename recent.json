@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-30T17:51:21Z",
+ "generated_utc": "2026-12-30T18:01:39Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-30T17:46:16Z",
+  "run_utc": "2026-12-30T17:56:35Z",
   "elapsed_s": 304.6,
   "new_count": 0,
-  "errors": 392,
+  "errors": 400,
   "blocked_families": [],
-  "skipped_out_of_time": 967,
-  "direct_boards_ok": 1509,
-  "direct_boards_errors": 392,
+  "skipped_out_of_time": 964,
+  "direct_boards_ok": 1504,
+  "direct_boards_errors": 400,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -19,10 +19,10 @@
    "Boston Dynamics",
    "Cursor",
    "GM",
+   "Google",
    "Google DeepMind",
    "Groq",
    "NVIDIA",
-   "Qualcomm",
    "SIG",
    "xAI"
   ]
@@ -206,9 +206,9 @@
   {
    "company": "Google",
    "ats": "google",
-   "ok": true,
+   "ok": false,
    "postings": 55,
-   "err": ""
+   "err": "direct:google {\"ats\": \"google\", \"slug\": \"google\"}: JSONDecodeError Extra data: line 1 column 5 (char 4)"
   },
   {
    "company": "IMC",
@@ -696,9 +696,9 @@
   {
    "company": "Qualcomm",
    "ats": "eightfold",
-   "ok": false,
+   "ok": true,
    "postings": 64,
-   "err": "direct:eightfold {\"ats\": \"eightfold\", \"slug\": \"qualcomm\"}: HTTPError HTTP Error 429: TOO MANY REQUESTS"
+   "err": ""
   },
   {
    "company": "Reliable Robotics",
