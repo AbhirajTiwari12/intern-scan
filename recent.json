@@ -1,22 +1,24 @@
 {
- "generated_utc": "2026-12-30T19:03:16Z",
+ "generated_utc": "2026-12-30T19:13:31Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-30T18:58:11Z",
-  "elapsed_s": 305.0,
-  "new_count": 3,
-  "errors": 340,
+  "run_utc": "2026-12-30T19:08:25Z",
+  "elapsed_s": 305.6,
+  "new_count": 0,
+  "errors": 370,
   "blocked_families": [],
-  "skipped_out_of_time": 986,
-  "direct_boards_ok": 1542,
-  "direct_boards_errors": 340,
+  "skipped_out_of_time": 979,
+  "direct_boards_ok": 1519,
+  "direct_boards_errors": 370,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
+   "GM",
    "Google DeepMind",
    "Groq",
    "NVIDIA",
@@ -113,7 +115,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3627,
+   "postings": 3626,
    "err": ""
   },
   {
@@ -324,7 +326,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -343,9 +345,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 74,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
@@ -707,9 +709,9 @@
   {
    "company": "GM",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 131,
-   "err": ""
+   "err": "rs.wd5.myworkdayjobs.com\", \"site\": \"Careers_GM\", \"tenant\": \"generalmotors\"}: HTTPError HTTP Error 429: Too Many Requests"
   }
  ],
  "sections": [

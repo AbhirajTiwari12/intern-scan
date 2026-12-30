@@ -1,78 +1,8 @@
 {
- "run_utc": "2026-12-30T18:58:11Z",
- "elapsed_s": 305.0,
- "new_count": 3,
- "new": [
-  {
-   "company": "Rocket Lab",
-   "title": "Information Systems Intern Summer 2027",
-   "location": "Albuquerque, NM",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8237280003",
-   "posted_utc": "2026-12-30T18:55Z",
-   "posted_hours_ago": 0.0,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-30T18:58Z",
-   "terms": [],
-   "source": [
-    "direct:greenhouse"
-   ],
-   "eligibility": "us_person",
-   "eligibility_note": "ding the International Traffic in Arms Regulations (ITAR), Rocket Lab Employees must be a U.S. citizen, lawful U.S. permanent resident (i.e., current Green Card holder), or lawfully admitted i",
-   "citizen_heavy_company": true,
-   "dc_area": false
-  },
-  {
-   "company": "Caterpillar",
-   "title": "Data Engine Intern",
-   "location": "Wuxi, Jiangsu",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Wuxi-Jiangsu/Data-Engine-Intern_R0000410656",
-   "posted_utc": "2026-12-30T12:58Z",
-   "posted_hours_ago": 6.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-30T18:58Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "RE/SPEC Inc.",
-   "title": "Student Engineering Intern - Mechanical",
-   "location": "Juneau, AK",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jobs.smartrecruiters.com/RESPECInc/744000169430719?utm_source=zapply",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-30T18:58Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-30T19:08:25Z",
+ "elapsed_s": 305.6,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -91,7 +21,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 278,
+   "items": 277,
    "errors": 0
   },
   "swejoblists": {
@@ -121,7 +51,7 @@
   },
   "direct:greenhouse": {
    "ok": 498,
-   "items": 39559,
+   "items": 39555,
    "errors": 21
   },
   "direct:ashby": {
@@ -140,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 51,
-   "items": 2565,
-   "errors": 36
+   "ok": 31,
+   "items": 1601,
+   "errors": 63
   },
   "direct:google": {
    "ok": 1,
@@ -160,9 +90,9 @@
    "errors": 80
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7076,
-   "errors": 3
+   "ok": 137,
+   "items": 6034,
+   "errors": 5
   },
   "direct:workable": {
    "ok": 78,
@@ -170,9 +100,9 @@
    "errors": 6
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 460,
-   "errors": 0
+   "ok": 9,
+   "items": 404,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 61,
@@ -211,7 +141,7 @@
   },
   "direct:successfactors": {
    "ok": 58,
-   "items": 1101,
+   "items": 1126,
    "errors": 2
   },
   "direct:ibm": {
@@ -231,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 340,
+ "errors": 370,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 986,
+ "skipped_out_of_time": 979,
  "family_seconds": {
-  "jibe": 3537,
-  "workday": 1736,
-  "lever": 197,
-  "oracle": 126,
-  "successfactors": 66,
-  "greenhouse": 44,
-  "ashby": 39,
-  "eightfold": 22,
+  "jibe": 3536,
+  "workday": 1702,
+  "lever": 290,
+  "oracle": 123,
+  "successfactors": 94,
+  "ashby": 44,
+  "greenhouse": 39,
+  "eightfold": 36,
   "smartrecruiters": 21,
-  "bamboohr": 14,
+  "bamboohr": 15,
   "avature": 13,
-  "icims": 13,
   "rippling": 12,
+  "icims": 10,
   "workable": 7,
-  "tiktok": 4,
+  "tiktok": 5,
   "google": 3,
   "deshaw": 2,
+  "amazon": 1,
   "talentbrew": 1,
   "recruitee": 1,
   "ibm": 1,
-  "amazon": 1,
-  "apple": 0
+  "apple": 1
  }
 }
