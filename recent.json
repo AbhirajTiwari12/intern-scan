@@ -1,22 +1,23 @@
 {
- "generated_utc": "2026-12-30T20:04:47Z",
+ "generated_utc": "2026-12-30T20:15:21Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-30T19:59:44Z",
-  "elapsed_s": 303.2,
-  "new_count": 0,
-  "errors": 392,
+  "run_utc": "2026-12-30T20:10:18Z",
+  "elapsed_s": 303.4,
+  "new_count": 4,
+  "errors": 408,
   "blocked_families": [],
-  "skipped_out_of_time": 966,
-  "direct_boards_ok": 1510,
-  "direct_boards_errors": 392,
+  "skipped_out_of_time": 951,
+  "direct_boards_ok": 1509,
+  "direct_boards_errors": 408,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
    "Arm",
    "Boston Dynamics",
+   "Commonwealth Fusion",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -373,9 +374,9 @@
   {
    "company": "Commonwealth Fusion",
    "ats": "lever",
-   "ok": true,
+   "ok": false,
    "postings": 134,
-   "err": ""
+   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"cfsenergy\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Decagon",
@@ -640,7 +641,7 @@
    "company": "Varda",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 111,
+   "postings": 112,
    "err": ""
   },
   {
@@ -741,8 +742,136 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 223,
+ "count": 227,
  "items": [
+  {
+   "company": "Haemonetics",
+   "title": "Service Org Analytics Intern",
+   "location": "Boston, MA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://haemonetics.wd5.myworkdayjobs.com/HAE/job/Boston-MA/Service-Org-Analytics-Intern--Hybrid--Boston-_R11354",
+   "posted_utc": "2026-12-30T00:00Z",
+   "posted_hours_ago": 20.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-30T20:10Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-30T20:15Z",
+   "due_hour_utc": "2026-12-30T21:00Z",
+   "due_half_hour_utc": "2026-12-30T20:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-30T21:00Z"
+  },
+  {
+   "company": "Haemonetics",
+   "title": "Software Development Intern - R&D",
+   "location": "Boston, MA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://haemonetics.wd5.myworkdayjobs.com/HAE/job/Boston-MA/Internship---R-D-Software-Development--Hybrid--Boston-_R11359",
+   "posted_utc": "2026-12-30T00:00Z",
+   "posted_hours_ago": 20.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-30T20:10Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-30T20:15Z",
+   "due_hour_utc": "2026-12-30T21:00Z",
+   "due_half_hour_utc": "2026-12-30T20:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-30T21:00Z"
+  },
+  {
+   "company": "Terac",
+   "title": "Engineering Intern",
+   "location": "SF",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.ashbyhq.com/terac/5a7820f1-90f6-4c52-a749-d8b4a8fdf137/application?embed=true",
+   "posted_utc": "2026-12-30T00:00Z",
+   "posted_hours_ago": 20.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-30T20:10Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-30T20:15Z",
+   "due_hour_utc": "2026-12-30T21:00Z",
+   "due_half_hour_utc": "2026-12-30T20:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-30T21:00Z"
+  },
+  {
+   "company": "SIG SAUER",
+   "title": "Electrical Engineering Intern",
+   "location": "Exeter, NH",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://recruiting.ultipro.com/sig1011sigsa/JobBoard/9ec422f8-2ba7-4e60-983b-b473bf030bd6/OpportunityDetail?opportunityId=a87bc100-66eb-4a87-9d66-888ca67c0ab1",
+   "posted_utc": "2026-12-30T19:45Z",
+   "posted_hours_ago": 0.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-30T20:10Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-30T20:15Z",
+   "due_hour_utc": "2026-12-30T21:00Z",
+   "due_half_hour_utc": "2026-12-30T20:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-30T21:00Z"
+  },
   {
    "company": "DC Water",
    "title": "GeoAI Infrastructure Resilience Intern",
