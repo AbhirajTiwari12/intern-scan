@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-30T15:53:15Z",
- "elapsed_s": 303.4,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-30T16:03:30Z",
+ "elapsed_s": 302.9,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "GM financial",
+   "title": "Intern - Legal",
+   "location": "Fort Worth, TX, United States",
+   "tier": "unrated",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/260776",
+   "posted_utc": "2026-12-30T12:00Z",
+   "posted_hours_ago": 4.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-30T16:03Z",
+   "terms": [],
+   "source": [
+    "direct:oracle"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,12 +75,12 @@
   },
   "direct:greenhouse": {
    "ok": 498,
-   "items": 39571,
+   "items": 39570,
    "errors": 21
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16666,
+   "items": 16665,
    "errors": 18
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 17,
-   "items": 888,
-   "errors": 102
+   "ok": 29,
+   "items": 1363,
+   "errors": 75
   },
   "direct:google": {
    "ok": 1,
@@ -91,7 +115,7 @@
   },
   "direct:lever": {
    "ok": 138,
-   "items": 7027,
+   "items": 7063,
    "errors": 4
   },
   "direct:workable": {
@@ -100,9 +124,9 @@
    "errors": 6
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 460,
-   "errors": 0
+   "ok": 9,
+   "items": 404,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 61,
@@ -116,7 +140,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4229,
+   "items": 4234,
    "errors": 0
   },
   "direct:avature": {
@@ -126,7 +150,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4297,
+   "items": 4298,
    "errors": 0
   },
   "direct:tiktok": {
@@ -141,7 +165,7 @@
   },
   "direct:successfactors": {
    "ok": 58,
-   "items": 1126,
+   "items": 1127,
    "errors": 2
   },
   "direct:ibm": {
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 407,
+ "errors": 381,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 954,
+ "skipped_out_of_time": 969,
  "family_seconds": {
-  "jibe": 3536,
-  "workday": 1783,
-  "lever": 220,
-  "oracle": 134,
-  "successfactors": 82,
-  "greenhouse": 42,
-  "ashby": 39,
-  "eightfold": 34,
-  "smartrecruiters": 26,
-  "bamboohr": 20,
-  "avature": 17,
-  "workable": 13,
-  "rippling": 8,
-  "ibm": 7,
+  "jibe": 3544,
+  "workday": 1784,
+  "lever": 352,
+  "oracle": 149,
+  "greenhouse": 84,
+  "successfactors": 68,
+  "ashby": 62,
+  "eightfold": 49,
+  "smartrecruiters": 30,
+  "bamboohr": 26,
+  "avature": 16,
+  "workable": 15,
+  "ibm": 15,
+  "rippling": 14,
+  "icims": 14,
   "tiktok": 6,
   "google": 2,
-  "icims": 2,
   "deshaw": 2,
-  "talentbrew": 1,
+  "amazon": 2,
   "recruitee": 1,
-  "amazon": 1,
-  "apple": 0
+  "apple": 1,
+  "talentbrew": 1
  }
 }
