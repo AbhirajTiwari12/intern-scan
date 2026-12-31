@@ -1,12 +1,88 @@
 {
- "run_utc": "2026-12-31T16:33:39Z",
- "elapsed_s": 303.4,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-31T16:43:51Z",
+ "elapsed_s": 304.1,
+ "new_count": 3,
+ "new": [
+  {
+   "company": "UBS",
+   "title": "AI & Automation Intern",
+   "location": "Birmingham, MI",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=355773",
+   "posted_utc": "2026-12-31T15:57Z",
+   "posted_hours_ago": 0.8,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-31T16:43Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Teradyne",
+   "title": "Design Engineer Co-op",
+   "location": "North Reading, MA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Design-Engineering-Co-Op-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1462022500/?ats=successfactors",
+   "posted_utc": "2026-12-31T16:01Z",
+   "posted_hours_ago": 0.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-31T16:43Z",
+   "terms": [
+    "Spring 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "CNH Industrial",
+   "title": "Firmware Software Intern",
+   "location": "Oak Brook, IL",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://join.cnh.com/job/Oak-Brook-Firmware-Software-Intern-IL-60521/1375614455/?ats=successfactors",
+   "posted_utc": "2026-12-31T16:17Z",
+   "posted_hours_ago": 0.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-31T16:43Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 19059,
+   "items": 19063,
    "errors": 0
   },
   "zapply": {
@@ -21,7 +97,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 261,
+   "items": 262,
    "errors": 0
   },
   "swejoblists": {
@@ -56,7 +132,7 @@
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16611,
+   "items": 16612,
    "errors": 18
   },
   "direct:apple": {
@@ -70,9 +146,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 20,
-   "items": 991,
-   "errors": 94
+   "ok": 22,
+   "items": 1047,
+   "errors": 83
   },
   "direct:google": {
    "ok": 1,
@@ -91,13 +167,13 @@
   },
   "direct:lever": {
    "ok": 139,
-   "items": 7056,
+   "items": 7055,
    "errors": 3
   },
   "direct:workable": {
-   "ok": 0,
-   "items": 0,
-   "errors": 84
+   "ok": 78,
+   "items": 268,
+   "errors": 6
   },
   "direct:eightfold": {
    "ok": 10,
@@ -106,7 +182,7 @@
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 1871,
+   "items": 1869,
    "errors": 4
   },
   "direct:amazon": {
@@ -161,32 +237,32 @@
   }
  },
  "blocked_families": [],
- "errors": 476,
+ "errors": 387,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 959,
+ "skipped_out_of_time": 968,
  "family_seconds": {
-  "workable": 5051,
-  "jibe": 3536,
-  "workday": 1789,
-  "oracle": 133,
-  "lever": 76,
-  "successfactors": 75,
-  "eightfold": 53,
-  "greenhouse": 45,
-  "ashby": 41,
-  "smartrecruiters": 26,
-  "bamboohr": 22,
+  "jibe": 3541,
+  "workday": 1700,
+  "lever": 180,
+  "oracle": 146,
+  "successfactors": 73,
+  "greenhouse": 60,
+  "ashby": 50,
+  "eightfold": 40,
+  "smartrecruiters": 28,
+  "bamboohr": 24,
   "avature": 17,
-  "rippling": 8,
+  "workable": 13,
+  "rippling": 11,
+  "icims": 8,
   "tiktok": 5,
+  "talentbrew": 3,
   "google": 2,
-  "icims": 2,
-  "talentbrew": 2,
+  "deshaw": 2,
   "ibm": 2,
-  "recruitee": 2,
-  "deshaw": 1,
-  "amazon": 1,
+  "amazon": 2,
+  "recruitee": 1,
   "apple": 1
  }
 }

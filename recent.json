@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-31T16:38:43Z",
+ "generated_utc": "2026-12-31T16:48:55Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-31T16:33:39Z",
-  "elapsed_s": 303.4,
-  "new_count": 0,
-  "errors": 476,
+  "run_utc": "2026-12-31T16:43:51Z",
+  "elapsed_s": 304.1,
+  "new_count": 3,
+  "errors": 387,
   "blocked_families": [],
-  "skipped_out_of_time": 959,
-  "direct_boards_ok": 1433,
-  "direct_boards_errors": 476,
+  "skipped_out_of_time": 968,
+  "direct_boards_ok": 1513,
+  "direct_boards_errors": 387,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -21,7 +21,6 @@
    "GM",
    "Google DeepMind",
    "Groq",
-   "Hugging Face",
    "NVIDIA",
    "SIG",
    "xAI"
@@ -327,7 +326,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -451,9 +450,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": false,
+   "ok": true,
    "postings": 0,
-   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Intrinsic",
@@ -742,8 +741,104 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 257,
+ "count": 258,
  "items": [
+  {
+   "company": "UBS",
+   "title": "AI & Automation Intern",
+   "location": "Birmingham, MI",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=355773",
+   "posted_utc": "2026-12-31T15:57Z",
+   "posted_hours_ago": 0.8,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-31T16:43Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-31T16:48Z",
+   "due_hour_utc": "2026-12-31T17:00Z",
+   "due_half_hour_utc": "2026-12-31T17:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-31T17:00Z"
+  },
+  {
+   "company": "Teradyne",
+   "title": "Design Engineer Co-op",
+   "location": "North Reading, MA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Design-Engineering-Co-Op-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1462022500/?ats=successfactors",
+   "posted_utc": "2026-12-31T16:01Z",
+   "posted_hours_ago": 0.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-31T16:43Z",
+   "terms": [
+    "Spring 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-31T16:48Z",
+   "due_hour_utc": "2026-12-31T17:00Z",
+   "due_half_hour_utc": "2026-12-31T17:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-31T17:00Z"
+  },
+  {
+   "company": "CNH Industrial",
+   "title": "Firmware Software Intern",
+   "location": "Oak Brook, IL",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://join.cnh.com/job/Oak-Brook-Firmware-Software-Intern-IL-60521/1375614455/?ats=successfactors",
+   "posted_utc": "2026-12-31T16:17Z",
+   "posted_hours_ago": 0.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-31T16:43Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-31T16:48Z",
+   "due_hour_utc": "2026-12-31T17:00Z",
+   "due_half_hour_utc": "2026-12-31T17:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-31T17:00Z"
+  },
   {
    "company": "Samsung",
    "title": "2027 Summer Intern, Information-Theoretic Foundations of On-Device Intelligence",
@@ -8639,70 +8734,6 @@
    "due_hour_utc": "2026-12-28T17:00Z",
    "due_half_hour_utc": "2026-12-28T17:00Z",
    "fast": true,
-   "send_slot_utc": "2026-12-28T17:00Z"
-  },
-  {
-   "company": "CareSource",
-   "title": "Workforce Analytics Intern",
-   "location": "Dayton, OH; United States",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Dayton-WFH/Workforce-Analytics-Department-Intern_R14766",
-   "posted_utc": "2026-12-28T00:00Z",
-   "posted_hours_ago": 16.7,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-28T16:42Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-28T16:47Z",
-   "due_hour_utc": "2026-12-28T17:00Z",
-   "due_half_hour_utc": "2026-12-28T17:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-28T17:00Z"
-  },
-  {
-   "company": "CareSource",
-   "title": "2027 Summer Internship - IT Encounter modernization and Automation",
-   "location": "Remote in USA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---IT-Encounter-modernization-and-Automation_R14786",
-   "posted_utc": "2026-12-28T00:00Z",
-   "posted_hours_ago": 16.7,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-28T16:42Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-28T16:47Z",
-   "due_hour_utc": "2026-12-28T17:00Z",
-   "due_half_hour_utc": "2026-12-28T17:00Z",
-   "fast": false,
    "send_slot_utc": "2026-12-28T17:00Z"
   }
  ],
