@@ -1,27 +1,73 @@
 {
- "run_utc": "2026-12-31T00:57:47Z",
- "elapsed_s": 304.1,
- "new_count": 1,
+ "run_utc": "2026-12-31T01:08:01Z",
+ "elapsed_s": 303.2,
+ "new_count": 3,
  "new": [
   {
-   "company": "Microsoft",
-   "title": "Research Intern - Large Language Model Foundations",
-   "location": "Redmond, WA, US",
-   "tier": "B",
-   "group": "1",
+   "company": "Tesla",
+   "title": "Internship, Robotics Mechanical Design Engineer, Optimus (Summer 2027)",
+   "location": "Palo Alto, CA, United States",
+   "tier": "A-",
+   "group": "top",
    "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557168603",
-   "posted_utc": "2026-12-31T00:43Z",
-   "posted_hours_ago": 0.2,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-31T00:57Z",
+   "group_label": "Top tier (B+ or above)",
+   "pursuing": true,
+   "url": "https://www.tesla.com/careers/search/job/288688?utm_source=zapply",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-31T01:08Z",
    "terms": [],
    "source": [
-    "direct:eightfold"
+    "zapply"
    ],
    "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Tesla",
+   "title": "Internship, Program Manager, Supply Chain (Summer 2027)",
+   "location": "Fremont, CA, United States",
+   "tier": "A-",
+   "group": "top",
+   "crucial": true,
+   "group_label": "Top tier (B+ or above)",
+   "pursuing": true,
+   "url": "https://www.tesla.com/careers/search/job/292127?utm_source=zapply",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-31T01:08Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Nuro",
+   "title": "2027 Summer Intern, Embedded Software Engineer",
+   "location": "Mountain View, California (HQ)",
+   "tier": "B+",
+   "group": "top",
+   "crucial": true,
+   "group_label": "Top tier (B+ or above)",
+   "pursuing": false,
+   "url": "https://nuro.ai/careersitem?gh_jid=8470421",
+   "posted_utc": "2026-12-31T01:01Z",
+   "posted_hours_ago": 0.1,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-31T01:08Z",
+   "terms": [],
+   "source": [
+    "direct:greenhouse"
+   ],
+   "eligibility": "ok",
    "eligibility_note": "",
    "citizen_heavy_company": false,
    "dc_area": false
@@ -30,7 +76,7 @@
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 19074,
+   "items": 19073,
    "errors": 0
   },
   "zapply": {
@@ -45,7 +91,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 274,
+   "items": 273,
    "errors": 0
   },
   "swejoblists": {
@@ -75,7 +121,7 @@
   },
   "direct:greenhouse": {
    "ok": 498,
-   "items": 39508,
+   "items": 39513,
    "errors": 21
   },
   "direct:ashby": {
@@ -94,9 +140,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 15,
-   "items": 889,
-   "errors": 94
+   "ok": 22,
+   "items": 1047,
+   "errors": 77
   },
   "direct:google": {
    "ok": 1,
@@ -115,7 +161,7 @@
   },
   "direct:lever": {
    "ok": 138,
-   "items": 6966,
+   "items": 6948,
    "errors": 4
   },
   "direct:workable": {
@@ -124,9 +170,9 @@
    "errors": 6
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 456,
-   "errors": 0
+   "ok": 9,
+   "items": 401,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 61,
@@ -185,32 +231,32 @@
   }
  },
  "blocked_families": [],
- "errors": 398,
+ "errors": 382,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 964,
+ "skipped_out_of_time": 974,
  "family_seconds": {
-  "jibe": 3546,
-  "workday": 1716,
-  "oracle": 139,
-  "lever": 120,
-  "successfactors": 64,
-  "greenhouse": 55,
-  "ashby": 46,
-  "smartrecruiters": 26,
-  "eightfold": 24,
-  "bamboohr": 23,
-  "avature": 17,
-  "workable": 14,
-  "icims": 11,
-  "rippling": 8,
+  "jibe": 3542,
+  "workday": 1708,
+  "lever": 215,
+  "oracle": 128,
+  "successfactors": 70,
+  "greenhouse": 62,
+  "eightfold": 57,
+  "ashby": 52,
+  "smartrecruiters": 23,
+  "bamboohr": 18,
+  "avature": 15,
+  "rippling": 12,
+  "workable": 10,
+  "icims": 10,
   "tiktok": 5,
-  "google": 3,
-  "deshaw": 2,
-  "talentbrew": 1,
+  "google": 2,
+  "deshaw": 1,
   "recruitee": 1,
   "amazon": 1,
+  "talentbrew": 1,
   "ibm": 1,
-  "apple": 0
+  "apple": 1
  }
 }
