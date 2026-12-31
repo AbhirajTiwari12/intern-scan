@@ -1,33 +1,8 @@
 {
- "run_utc": "2026-12-31T15:21:41Z",
+ "run_utc": "2026-12-31T15:31:57Z",
  "elapsed_s": 304.1,
- "new_count": 1,
- "new": [
-  {
-   "company": "Microsoft",
-   "title": "Research Intern, Azure Research - Systems",
-   "location": "Redmond, WA; Redmond, WA, US",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557168499",
-   "posted_utc": "2026-12-31T14:54Z",
-   "posted_hours_ago": 0.5,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-31T15:21Z",
-   "terms": [],
-   "source": [
-    "direct:eightfold",
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -76,7 +51,7 @@
   },
   "direct:greenhouse": {
    "ok": 498,
-   "items": 39468,
+   "items": 39464,
    "errors": 21
   },
   "direct:ashby": {
@@ -95,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 17,
-   "items": 855,
-   "errors": 79
+   "ok": 13,
+   "items": 758,
+   "errors": 99
   },
   "direct:google": {
    "ok": 1,
@@ -131,7 +106,7 @@
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 1873,
+   "items": 1872,
    "errors": 4
   },
   "direct:amazon": {
@@ -151,7 +126,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4270,
+   "items": 4266,
    "errors": 0
   },
   "direct:tiktok": {
@@ -186,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 383,
+ "errors": 403,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 977,
+ "skipped_out_of_time": 961,
  "family_seconds": {
-  "jibe": 3535,
-  "workday": 1713,
-  "lever": 226,
-  "oracle": 122,
-  "successfactors": 59,
-  "greenhouse": 45,
-  "ashby": 42,
-  "eightfold": 27,
-  "smartrecruiters": 21,
-  "bamboohr": 14,
-  "avature": 14,
-  "rippling": 12,
-  "icims": 11,
-  "workable": 8,
-  "tiktok": 7,
+  "jibe": 3541,
+  "workday": 1690,
+  "lever": 203,
+  "oracle": 141,
+  "successfactors": 82,
+  "greenhouse": 54,
+  "ashby": 43,
+  "smartrecruiters": 26,
+  "bamboohr": 22,
+  "avature": 17,
+  "eightfold": 15,
+  "workable": 14,
+  "icims": 10,
+  "rippling": 8,
+  "tiktok": 5,
   "google": 3,
   "deshaw": 2,
   "ibm": 1,
-  "talentbrew": 1,
   "recruitee": 1,
   "amazon": 1,
-  "apple": 1
+  "talentbrew": 1,
+  "apple": 0
  }
 }
