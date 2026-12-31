@@ -1,27 +1,27 @@
 {
- "generated_utc": "2026-12-31T17:50:53Z",
+ "generated_utc": "2026-12-31T18:01:05Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-31T17:45:50Z",
-  "elapsed_s": 303.4,
+  "run_utc": "2026-12-31T17:55:59Z",
+  "elapsed_s": 305.6,
   "new_count": 1,
-  "errors": 470,
+  "errors": 392,
   "blocked_families": [],
   "skipped_out_of_time": 966,
-  "direct_boards_ok": 1432,
-  "direct_boards_errors": 470,
+  "direct_boards_ok": 1510,
+  "direct_boards_errors": 392,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
+   "Apple",
    "Arm",
    "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
    "Groq",
-   "Hugging Face",
    "NVIDIA",
    "SIG",
    "xAI"
@@ -66,9 +66,9 @@
   {
    "company": "Apple",
    "ats": "apple",
-   "ok": true,
+   "ok": false,
    "postings": 25,
-   "err": ""
+   "err": "direct:apple {\"ats\": \"apple\", \"slug\": \"apple\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "D. E. Shaw",
@@ -451,9 +451,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": false,
+   "ok": true,
    "postings": 0,
-   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Intrinsic",
@@ -744,6 +744,36 @@
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
  "count": 255,
  "items": [
+  {
+   "company": "Genentech",
+   "title": "2027 Summer Intern - Roche R&D Autonomous Lab Accelerator",
+   "location": "South San Francisco",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Roche-R-D-Autonomous-Lab-Accelerator_202612-132632?utm_source=zapply",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-31T17:55Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-31T18:01Z",
+   "due_hour_utc": "2026-12-31T19:00Z",
+   "due_half_hour_utc": "2026-12-31T18:30Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-31T19:00Z"
+  },
   {
    "company": "PanAgora",
    "title": "Data Scientist Intern",
@@ -8615,36 +8645,6 @@
    "due_half_hour_utc": "2026-12-28T18:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-28T19:00Z"
-  },
-  {
-   "company": "Blackstone",
-   "title": "Investment Data Science Analyst Intern",
-   "location": "New York, NY",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/2bq?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-28T17:54Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-28T17:59Z",
-   "due_hour_utc": "2026-12-28T18:00Z",
-   "due_half_hour_utc": "2026-12-28T18:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-28T18:00Z"
   }
  ],
  "backfill_count": 17,
