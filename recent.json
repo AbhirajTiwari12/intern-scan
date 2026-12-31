@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-31T00:11:30Z",
+ "generated_utc": "2026-12-31T00:21:47Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-31T00:06:27Z",
-  "elapsed_s": 303.4,
-  "new_count": 11,
-  "errors": 397,
+  "run_utc": "2026-12-31T00:16:43Z",
+  "elapsed_s": 304.1,
+  "new_count": 0,
+  "errors": 395,
   "blocked_families": [],
-  "skipped_out_of_time": 970,
-  "direct_boards_ok": 1501,
-  "direct_boards_errors": 397,
+  "skipped_out_of_time": 965,
+  "direct_boards_ok": 1508,
+  "direct_boards_errors": 395,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -143,7 +143,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2640,
+   "postings": 2639,
    "err": ""
   },
   {
@@ -741,7 +741,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 257,
+ "count": 250,
  "items": [
   {
    "company": "Sweetwater",
@@ -8488,230 +8488,6 @@
    "due_half_hour_utc": "2026-12-28T02:00Z",
    "fast": false,
    "send_slot_utc": "2026-12-28T02:00Z"
-  },
-  {
-   "company": "Boston Public Health Commission",
-   "title": "AI Engineer Intern",
-   "location": "Boston, MA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://myjobs.adp.com/bphccareers/cx/job-details?reqId=5001241313006",
-   "posted_utc": "2026-12-27T23:31Z",
-   "posted_hours_ago": 0.7,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-28T00:14Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-28T00:20Z",
-   "due_hour_utc": "2026-12-28T01:00Z",
-   "due_half_hour_utc": "2026-12-28T00:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-28T01:00Z"
-  },
-  {
-   "company": "Simmonds Precision Products",
-   "title": "Software Engineer Co-op",
-   "location": "Vergennes, VT",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://myjobs.adp.com/simmondsprecision/cx/job-details?reqId=5001234587406",
-   "posted_utc": "2026-12-27T23:35Z",
-   "posted_hours_ago": 0.7,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-28T00:14Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-28T00:20Z",
-   "due_hour_utc": "2026-12-28T01:00Z",
-   "due_half_hour_utc": "2026-12-28T00:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-28T01:00Z"
-  },
-  {
-   "company": "Advantest",
-   "title": "Electrical Engineer Intern",
-   "location": "San Jose, CA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001243637700",
-   "posted_utc": "2026-12-27T23:40Z",
-   "posted_hours_ago": 0.6,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-28T00:14Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-28T00:20Z",
-   "due_hour_utc": "2026-12-28T01:00Z",
-   "due_half_hour_utc": "2026-12-28T00:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-28T01:00Z"
-  },
-  {
-   "company": "HORIBA",
-   "title": "Technical Intern",
-   "location": "United States",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bbb7835e-3833-44fd-9ad9-e37beab84893&jobId=9200793311320_1&requisitionId=9200793311320_1",
-   "posted_utc": "2026-12-27T23:43Z",
-   "posted_hours_ago": 0.5,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-28T00:14Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-28T00:20Z",
-   "due_hour_utc": "2026-12-28T01:00Z",
-   "due_half_hour_utc": "2026-12-28T00:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-28T01:00Z"
-  },
-  {
-   "company": "TransTech Group",
-   "title": "Business Data Analyst Intern - AI & Fabric",
-   "location": "Chagrin Falls, OH",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=97125276-4780-4e11-a423-c8307f114837&jobId=9201079967281_1&requisitionId=9201079967281_1",
-   "posted_utc": "2026-12-27T23:47Z",
-   "posted_hours_ago": 0.4,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-28T00:14Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-28T00:20Z",
-   "due_hour_utc": "2026-12-28T01:00Z",
-   "due_half_hour_utc": "2026-12-28T00:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-28T01:00Z"
-  },
-  {
-   "company": "RouteOne",
-   "title": "Software Engineer Intern - Java",
-   "location": "Farmington Hills, MI",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171129228_1&requisitionId=9203171129228_1",
-   "posted_utc": "2026-12-27T23:51Z",
-   "posted_hours_ago": 0.4,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-28T00:14Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-28T00:20Z",
-   "due_hour_utc": "2026-12-28T01:00Z",
-   "due_half_hour_utc": "2026-12-28T00:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-28T01:00Z"
-  },
-  {
-   "company": "RouteOne",
-   "title": "Software Engineer Intern",
-   "location": "Farmington Hills, MI",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171126782_1&requisitionId=9203171126782_1",
-   "posted_utc": "2026-12-27T23:51Z",
-   "posted_hours_ago": 0.4,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-28T00:14Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-28T00:20Z",
-   "due_hour_utc": "2026-12-28T01:00Z",
-   "due_half_hour_utc": "2026-12-28T00:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-28T01:00Z"
   }
  ],
  "backfill_count": 9,
