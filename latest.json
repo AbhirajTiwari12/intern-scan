@@ -1,32 +1,8 @@
 {
- "run_utc": "2026-12-31T12:48:22Z",
- "elapsed_s": 305.9,
- "new_count": 1,
- "new": [
-  {
-   "company": "Micron",
-   "title": "Intern - Facilities Building Services Technician",
-   "location": "2 Locations",
-   "tier": "C+",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---Facilities-Building-Services-Technician_JR117678",
-   "posted_utc": "2026-12-31T06:48Z",
-   "posted_hours_ago": 6.0,
-   "posted_precision": "approx (day)",
-   "first_seen_utc": "2026-12-31T12:48Z",
-   "terms": [],
-   "source": [
-    "direct:workday"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-31T12:58:35Z",
+ "elapsed_s": 303.1,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -94,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 74,
-   "items": 4590,
-   "errors": 39
+   "ok": 20,
+   "items": 1116,
+   "errors": 85
   },
   "direct:google": {
    "ok": 1,
@@ -115,7 +91,7 @@
   },
   "direct:lever": {
    "ok": 138,
-   "items": 6875,
+   "items": 7026,
    "errors": 4
   },
   "direct:workable": {
@@ -164,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1120,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -185,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 343,
+ "errors": 390,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 960,
+ "skipped_out_of_time": 968,
  "family_seconds": {
-  "jibe": 3542,
-  "workday": 1781,
-  "lever": 236,
-  "oracle": 139,
-  "ashby": 68,
-  "greenhouse": 60,
-  "successfactors": 58,
-  "smartrecruiters": 27,
-  "bamboohr": 21,
-  "avature": 17,
-  "eightfold": 15,
-  "workable": 13,
+  "jibe": 3539,
+  "workday": 1724,
+  "lever": 211,
+  "oracle": 122,
+  "greenhouse": 66,
+  "successfactors": 59,
+  "ashby": 39,
+  "smartrecruiters": 22,
+  "eightfold": 20,
+  "bamboohr": 17,
+  "avature": 15,
+  "rippling": 12,
   "icims": 11,
-  "tiktok": 8,
-  "rippling": 8,
-  "google": 4,
+  "workable": 10,
+  "tiktok": 5,
+  "google": 2,
   "deshaw": 2,
-  "amazon": 2,
-  "recruitee": 1,
+  "amazon": 1,
   "ibm": 1,
-  "talentbrew": 1,
-  "apple": 0
+  "apple": 1,
+  "recruitee": 1,
+  "talentbrew": 0
  }
 }
