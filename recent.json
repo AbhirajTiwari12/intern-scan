@@ -1,22 +1,21 @@
 {
- "generated_utc": "2026-12-31T12:43:08Z",
+ "generated_utc": "2026-12-31T12:53:28Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-31T12:38:04Z",
-  "elapsed_s": 304.5,
-  "new_count": 0,
-  "errors": 399,
+  "run_utc": "2026-12-31T12:48:22Z",
+  "elapsed_s": 305.9,
+  "new_count": 1,
+  "errors": 343,
   "blocked_families": [],
-  "skipped_out_of_time": 962,
-  "direct_boards_ok": 1507,
-  "direct_boards_errors": 399,
+  "skipped_out_of_time": 960,
+  "direct_boards_ok": 1565,
+  "direct_boards_errors": 343,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -326,7 +325,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -345,9 +344,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 74,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -741,8 +740,38 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 263,
+ "count": 264,
  "items": [
+  {
+   "company": "Micron",
+   "title": "Intern - Facilities Building Services Technician",
+   "location": "2 Locations",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---Facilities-Building-Services-Technician_JR117678",
+   "posted_utc": "2026-12-31T06:48Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-31T12:48Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-31T12:53Z",
+   "due_hour_utc": "2026-12-31T13:00Z",
+   "due_half_hour_utc": "2026-12-31T13:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-31T13:00Z"
+  },
   {
    "company": "Dell",
    "title": "Inside Sales Renewals Graduate Intern",

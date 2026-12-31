@@ -1,9 +1,39 @@
 {
- "generated_utc": "2026-12-31T12:43:08Z",
+ "generated_utc": "2026-12-31T12:53:28Z",
  "window_hours": 72,
  "rule": "Alert every row whose published_utc is after the last alert you sent (or, with no memory, in the 60 minutes before this run). published_utc is set once per posting, so a row never changes or comes back.",
- "count": 38,
+ "count": 39,
  "items": [
+  {
+   "company": "Micron",
+   "title": "Intern - Facilities Building Services Technician",
+   "location": "2 Locations",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---Facilities-Building-Services-Technician_JR117678",
+   "posted_utc": "2026-12-31T06:48Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-31T12:48Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": true,
+   "section": "critical",
+   "published_utc": "2026-12-31T12:53Z",
+   "due_hour_utc": "2026-12-31T13:00Z",
+   "due_half_hour_utc": "2026-12-31T13:00Z",
+   "fast": true,
+   "send_slot_utc": "2026-12-31T13:00Z"
+  },
   {
    "company": "Dell",
    "title": "Inside Sales Renewals Graduate Intern",

@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-31T12:38:04Z",
- "elapsed_s": 304.5,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-31T12:48:22Z",
+ "elapsed_s": 305.9,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Micron",
+   "title": "Intern - Facilities Building Services Technician",
+   "location": "2 Locations",
+   "tier": "C+",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---Facilities-Building-Services-Technician_JR117678",
+   "posted_utc": "2026-12-31T06:48Z",
+   "posted_hours_ago": 6.0,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-31T12:48Z",
+   "terms": [],
+   "source": [
+    "direct:workday"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -21,7 +45,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 263,
+   "items": 262,
    "errors": 0
   },
   "swejoblists": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 16,
-   "items": 803,
-   "errors": 95
+   "ok": 74,
+   "items": 4590,
+   "errors": 39
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +114,9 @@
    "errors": 80
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7051,
-   "errors": 3
+   "ok": 138,
+   "items": 6875,
+   "errors": 4
   },
   "direct:workable": {
    "ok": 78,
@@ -116,7 +140,7 @@
   },
   "direct:smartrecruiters": {
    "ok": 99,
-   "items": 4229,
+   "items": 4227,
    "errors": 0
   },
   "direct:avature": {
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1120,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 399,
+ "errors": 343,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 962,
+ "skipped_out_of_time": 960,
  "family_seconds": {
-  "jibe": 3540,
-  "workday": 1720,
-  "lever": 190,
-  "oracle": 125,
-  "successfactors": 89,
-  "greenhouse": 67,
-  "ashby": 44,
-  "eightfold": 26,
-  "smartrecruiters": 23,
-  "bamboohr": 17,
-  "avature": 15,
-  "icims": 12,
-  "rippling": 11,
-  "workable": 10,
-  "tiktok": 5,
-  "google": 3,
+  "jibe": 3542,
+  "workday": 1781,
+  "lever": 236,
+  "oracle": 139,
+  "ashby": 68,
+  "greenhouse": 60,
+  "successfactors": 58,
+  "smartrecruiters": 27,
+  "bamboohr": 21,
+  "avature": 17,
+  "eightfold": 15,
+  "workable": 13,
+  "icims": 11,
+  "tiktok": 8,
+  "rippling": 8,
+  "google": 4,
   "deshaw": 2,
-  "amazon": 1,
+  "amazon": 2,
   "recruitee": 1,
   "ibm": 1,
   "talentbrew": 1,
-  "apple": 1
+  "apple": 0
  }
 }
