@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-31T07:28:59Z",
- "elapsed_s": 305.6,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-31T07:39:14Z",
+ "elapsed_s": 304.2,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Boston Scientific",
+   "title": "Customer Care AI & Automation Intern (Students only)",
+   "location": "Kerkrade, LI, NL",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://bostonscientific.eightfold.ai/careers/job/563602814267225",
+   "posted_utc": "2026-12-31T07:23Z",
+   "posted_hours_ago": 0.3,
+   "posted_precision": "approx (day)",
+   "first_seen_utc": "2026-12-31T07:39Z",
+   "terms": [],
+   "source": [
+    "direct:eightfold"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,7 +75,7 @@
   },
   "direct:greenhouse": {
    "ok": 498,
-   "items": 39481,
+   "items": 39482,
    "errors": 21
   },
   "direct:ashby": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 16,
-   "items": 892,
-   "errors": 104
+   "ok": 23,
+   "items": 1208,
+   "errors": 80
   },
   "direct:google": {
    "ok": 1,
@@ -91,7 +115,7 @@
   },
   "direct:lever": {
    "ok": 138,
-   "items": 7004,
+   "items": 6937,
    "errors": 4
   },
   "direct:workable": {
@@ -101,7 +125,7 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 459,
+   "items": 460,
    "errors": 0
   },
   "direct:rippling": {
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1120,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 409,
+ "errors": 384,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 953,
+ "skipped_out_of_time": 970,
  "family_seconds": {
-  "jibe": 3538,
-  "workday": 1716,
-  "oracle": 141,
-  "lever": 140,
-  "successfactors": 68,
-  "greenhouse": 49,
-  "ashby": 48,
+  "jibe": 3542,
+  "workday": 1712,
+  "oracle": 138,
+  "lever": 113,
+  "ashby": 61,
+  "eightfold": 57,
+  "greenhouse": 55,
+  "successfactors": 55,
   "smartrecruiters": 27,
-  "bamboohr": 23,
+  "bamboohr": 21,
   "avature": 17,
-  "eightfold": 15,
   "workable": 14,
   "icims": 11,
-  "rippling": 9,
-  "tiktok": 3,
+  "tiktok": 10,
+  "rippling": 8,
   "google": 3,
   "deshaw": 2,
-  "amazon": 2,
   "recruitee": 2,
+  "amazon": 1,
   "ibm": 1,
   "talentbrew": 1,
-  "apple": 0
+  "apple": 1
  }
 }
