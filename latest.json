@@ -1,57 +1,8 @@
 {
- "run_utc": "2026-12-31T15:42:06Z",
- "elapsed_s": 303.3,
- "new_count": 2,
- "new": [
-  {
-   "company": "Samsung",
-   "title": "2027 Summer Intern, Information-Theoretic Foundations of On-Device Intelligence",
-   "location": "6105 Tennyson Pkwy, Suite 300, Plano TX 75024",
-   "tier": "C+",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8993715002",
-   "posted_utc": "2026-12-31T15:34Z",
-   "posted_hours_ago": 0.1,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-31T15:42Z",
-   "terms": [],
-   "source": [
-    "direct:greenhouse"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "Shamrock Trading",
-   "title": "Analytics Engineer Intern",
-   "location": "Overland Park, KS",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jobs.dayforcehcm.com/en-US/shamrocktc/CANDIDATEPORTAL/jobs/4664",
-   "posted_utc": "2026-12-31T07:00Z",
-   "posted_hours_ago": 8.7,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-31T15:42Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-31T15:52:18Z",
+ "elapsed_s": 304.0,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -100,7 +51,7 @@
   },
   "direct:greenhouse": {
    "ok": 498,
-   "items": 39466,
+   "items": 39467,
    "errors": 21
   },
   "direct:ashby": {
@@ -119,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 15,
-   "items": 865,
-   "errors": 91
+   "ok": 17,
+   "items": 952,
+   "errors": 96
   },
   "direct:google": {
    "ok": 1,
@@ -139,9 +90,9 @@
    "errors": 80
   },
   "direct:lever": {
-   "ok": 137,
-   "items": 6982,
-   "errors": 5
+   "ok": 136,
+   "items": 6535,
+   "errors": 6
   },
   "direct:workable": {
    "ok": 78,
@@ -155,7 +106,7 @@
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 1872,
+   "items": 1871,
    "errors": 4
   },
   "direct:amazon": {
@@ -189,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1120,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -210,31 +161,31 @@
   }
  },
  "blocked_families": [],
- "errors": 396,
+ "errors": 403,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 967,
+ "skipped_out_of_time": 960,
  "family_seconds": {
-  "jibe": 3539,
-  "workday": 1731,
-  "lever": 276,
-  "oracle": 122,
-  "greenhouse": 41,
-  "successfactors": 39,
-  "eightfold": 34,
-  "ashby": 25,
-  "smartrecruiters": 20,
-  "bamboohr": 14,
-  "icims": 14,
-  "avature": 13,
-  "rippling": 12,
-  "workable": 6,
+  "jibe": 3542,
+  "workday": 1797,
+  "lever": 230,
+  "oracle": 152,
+  "successfactors": 73,
+  "greenhouse": 65,
+  "ashby": 54,
+  "eightfold": 36,
+  "smartrecruiters": 28,
+  "bamboohr": 26,
+  "avature": 17,
+  "workable": 14,
+  "icims": 13,
+  "rippling": 11,
   "tiktok": 4,
-  "google": 2,
-  "deshaw": 1,
-  "ibm": 1,
-  "recruitee": 1,
-  "amazon": 1,
+  "google": 3,
+  "ibm": 2,
+  "amazon": 2,
+  "deshaw": 2,
+  "recruitee": 2,
   "apple": 1,
   "talentbrew": 1
  }
