@@ -1,32 +1,8 @@
 {
- "run_utc": "2026-12-31T08:40:56Z",
- "elapsed_s": 303.4,
- "new_count": 1,
- "new": [
-  {
-   "company": "Hilton",
-   "title": "F&B Trainee - La Festa Phu Quoc, Curio Collection by Hilton",
-   "location": "Phu Quoc, An Giang, Viet Nam",
-   "tier": "G4",
-   "group": "4",
-   "crucial": false,
-   "group_label": "Group 4 (big non-tech company)",
-   "pursuing": false,
-   "url": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/218482",
-   "posted_utc": "2026-12-31T12:00Z",
-   "posted_hours_ago": -3.3,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-31T08:40Z",
-   "terms": [],
-   "source": [
-    "direct:oracle"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-31T08:51:08Z",
+ "elapsed_s": 303.3,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -94,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 22,
-   "items": 1120,
-   "errors": 83
+   "ok": 13,
+   "items": 706,
+   "errors": 100
   },
   "direct:google": {
    "ok": 1,
@@ -164,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1120,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -175,7 +151,7 @@
   },
   "direct:bamboohr": {
    "ok": 46,
-   "items": 771,
+   "items": 772,
    "errors": 1
   },
   "direct:recruitee": {
@@ -185,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 386,
+ "errors": 404,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 968,
+ "skipped_out_of_time": 960,
  "family_seconds": {
-  "jibe": 3528,
-  "workday": 1765,
-  "lever": 254,
-  "oracle": 116,
-  "successfactors": 73,
+  "jibe": 3537,
+  "workday": 1702,
+  "lever": 154,
+  "oracle": 128,
+  "successfactors": 52,
+  "greenhouse": 38,
   "ashby": 29,
-  "greenhouse": 29,
-  "smartrecruiters": 19,
-  "eightfold": 18,
-  "bamboohr": 12,
-  "avature": 12,
+  "eightfold": 21,
+  "smartrecruiters": 20,
+  "bamboohr": 14,
+  "icims": 13,
+  "avature": 13,
   "rippling": 11,
   "workable": 6,
-  "icims": 5,
   "tiktok": 3,
   "google": 2,
+  "ibm": 1,
+  "amazon": 1,
   "deshaw": 1,
   "recruitee": 1,
-  "amazon": 1,
-  "ibm": 1,
   "talentbrew": 1,
-  "apple": 1
+  "apple": 0
  }
 }
