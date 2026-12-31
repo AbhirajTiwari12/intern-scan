@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-31T20:34:40Z",
+ "generated_utc": "2026-12-31T20:45:05Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2026-12-31T20:29:35Z",
-  "elapsed_s": 304.5,
-  "new_count": 0,
-  "errors": 392,
+  "run_utc": "2026-12-31T20:40:02Z",
+  "elapsed_s": 303.4,
+  "new_count": 1,
+  "errors": 465,
   "blocked_families": [],
-  "skipped_out_of_time": 971,
-  "direct_boards_ok": 1505,
-  "direct_boards_errors": 392,
+  "skipped_out_of_time": 969,
+  "direct_boards_ok": 1434,
+  "direct_boards_errors": 465,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -21,8 +21,8 @@
    "GM",
    "Google DeepMind",
    "Groq",
+   "Hugging Face",
    "NVIDIA",
-   "Qualcomm",
    "SIG",
    "xAI"
   ]
@@ -116,7 +116,7 @@
    "company": "SpaceX",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 3656,
+   "postings": 3658,
    "err": ""
   },
   {
@@ -327,7 +327,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -451,9 +451,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": true,
+   "ok": false,
    "postings": 0,
-   "err": ""
+   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Intrinsic",
@@ -696,9 +696,9 @@
   {
    "company": "Qualcomm",
    "ats": "eightfold",
-   "ok": false,
+   "ok": true,
    "postings": 64,
-   "err": "direct:eightfold {\"ats\": \"eightfold\", \"slug\": \"qualcomm\"}: HTTPError HTTP Error 429: TOO MANY REQUESTS"
+   "err": ""
   },
   {
    "company": "Reliable Robotics",
@@ -742,8 +742,40 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 233,
+ "count": 226,
  "items": [
+  {
+   "company": "Overwatch Imaging",
+   "title": "Computer Vision Intern - Computer Vision/AI",
+   "location": "Hood River, OR",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://overwatchimaging.bamboohr.com/careers/102/",
+   "posted_utc": "2026-12-31T20:15Z",
+   "posted_hours_ago": 0.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-31T20:40Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2026-12-31T20:45Z",
+   "due_hour_utc": "2026-12-31T21:00Z",
+   "due_half_hour_utc": "2026-12-31T21:00Z",
+   "fast": false,
+   "send_slot_utc": "2026-12-31T21:00Z"
+  },
   {
    "company": "Empower",
    "title": "Data Scientist Intern",
@@ -7681,265 +7713,9 @@
    "due_half_hour_utc": "2026-12-28T21:00Z",
    "fast": false,
    "send_slot_utc": "2026-12-28T21:00Z"
-  },
-  {
-   "company": "Our National Conversation",
-   "title": "Software Development Intern",
-   "location": "LA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jobs.smartrecruiters.com/OurNationalConversation/744000169149440",
-   "posted_utc": "2026-12-28T17:25Z",
-   "posted_hours_ago": 3.2,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-28T20:39Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-28T20:44Z",
-   "due_hour_utc": "2026-12-28T21:00Z",
-   "due_half_hour_utc": "2026-12-28T21:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-28T21:00Z"
-  },
-  {
-   "company": "Herschend",
-   "title": "Insights & Analytics Intern",
-   "location": "Peachtree Corners, GA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://recruiting2.ultipro.com/HER1021HEFE/JobBoard/d687235c-cb19-4675-b75c-7c6a0b525916/OpportunityDetail?opportunityId=92c9c5cb-8d64-4ac7-8595-b8c89fa14312",
-   "posted_utc": "2026-12-28T19:58Z",
-   "posted_hours_ago": 0.7,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-28T20:39Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-28T20:44Z",
-   "due_hour_utc": "2026-12-28T21:00Z",
-   "due_half_hour_utc": "2026-12-28T21:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-28T21:00Z"
-  },
-  {
-   "company": "J. Wagner",
-   "title": "Analytics and AI Intern",
-   "location": "Plymouth, MN",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://careers.wagner-group.com/Wagner_Spray_Tech_Corp/job/Plymouth-Analytics-and-AI-Intern-MN-55447/1467977933/?ats=successfactors",
-   "posted_utc": "2026-12-28T20:10Z",
-   "posted_hours_ago": 0.5,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-28T20:39Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-28T20:44Z",
-   "due_hour_utc": "2026-12-28T21:00Z",
-   "due_half_hour_utc": "2026-12-28T21:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-28T21:00Z"
-  },
-  {
-   "company": "Murata Americas",
-   "title": "Test Engineering Software Development Intern",
-   "location": "Nashua, NH",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jobs.murata.com/pSemi/job/Nashua-Intern,-Test-Engineering-Software-Development-NH-03060/1459235800/?ats=successfactors",
-   "posted_utc": "2026-12-28T20:15Z",
-   "posted_hours_ago": 0.4,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-28T20:39Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-28T20:44Z",
-   "due_hour_utc": "2026-12-28T21:00Z",
-   "due_half_hour_utc": "2026-12-28T21:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-28T21:00Z"
-  },
-  {
-   "company": "Murata Americas",
-   "title": "Analog Design Intern",
-   "location": "San Diego, CA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jobs.murata.com/pSemi/job/San-Diego-Intern,-Analog-Design,-Technology-Platforms-Spring-2027-CA-92101/1446858300/?ats=successfactors",
-   "posted_utc": "2026-12-28T20:15Z",
-   "posted_hours_ago": 0.4,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-28T20:39Z",
-   "terms": [
-    "Spring 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-28T20:44Z",
-   "due_hour_utc": "2026-12-28T21:00Z",
-   "due_half_hour_utc": "2026-12-28T21:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-28T21:00Z"
-  },
-  {
-   "company": "Murata Americas",
-   "title": "Intern \u2013 Radio Frequency Integrated Circuit Design Validation and Characterization",
-   "location": "Arlington Heights, IL",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jobs.murata.com/pSemi/job/Arlington-Heights-Intern,-RFIC-Design-Validation-and-Characterization-Spring-2027-IL-60004/1449019800/?ats=successfactors",
-   "posted_utc": "2026-12-28T20:15Z",
-   "posted_hours_ago": 0.4,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-28T20:39Z",
-   "terms": [
-    "Spring 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": true,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-28T20:44Z",
-   "due_hour_utc": "2026-12-28T21:00Z",
-   "due_half_hour_utc": "2026-12-28T21:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-28T21:00Z"
-  },
-  {
-   "company": "Murata Americas",
-   "title": "Analog Mixed-Signal ASIC Automation/Characterization Intern",
-   "location": "Austin, TX",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jobs.murata.com/pSemi/job/Austin-Intern,-Analog-Mixed-Signal-ASIC-AutomationCharacterization-Spring-2027-TX-73301/1439670400/?ats=successfactors",
-   "posted_utc": "2026-12-28T20:15Z",
-   "posted_hours_ago": 0.4,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-28T20:39Z",
-   "terms": [
-    "Spring 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-28T20:44Z",
-   "due_hour_utc": "2026-12-28T21:00Z",
-   "due_half_hour_utc": "2026-12-28T21:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-28T21:00Z"
-  },
-  {
-   "company": "Crown Equipment Corporation",
-   "title": "Data Services Analyst Co-op",
-   "location": "New Bremen, OH",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://us-careers.crown.com/job/New-Bremen-Data-Services-Analyst-Co-Op-Spring-2027-Indefinite-Work-Authorization-Required-OH-45869/1443984300/?ats=successfactors",
-   "posted_utc": "2026-12-28T20:20Z",
-   "posted_hours_ago": 0.3,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-28T20:39Z",
-   "terms": [
-    "Spring 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-28T20:44Z",
-   "due_hour_utc": "2026-12-28T21:00Z",
-   "due_half_hour_utc": "2026-12-28T21:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-28T21:00Z"
   }
  ],
- "backfill_count": 17,
+ "backfill_count": 16,
  "backfill": [
   {
    "company": "RosaicLabs",
@@ -8432,38 +8208,6 @@
    "due_half_hour_utc": "2026-12-29T02:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-29T03:00Z"
-  },
-  {
-   "company": "Concept",
-   "title": "Member of Technical Staff Intern",
-   "location": "SF",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jobs.ashbyhq.com/concept/d1b12245-1be0-4665-a61c-0d43db8804a6/application?embed=true",
-   "posted_utc": "2026-11-27T00:00Z",
-   "posted_hours_ago": 764.7,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-28T20:39Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-28T20:44Z",
-   "due_hour_utc": "2026-12-28T21:00Z",
-   "due_half_hour_utc": "2026-12-28T21:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-28T21:00Z"
   }
  ]
 }
