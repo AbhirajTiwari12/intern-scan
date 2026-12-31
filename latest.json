@@ -1,12 +1,38 @@
 {
- "run_utc": "2026-12-31T10:34:37Z",
+ "run_utc": "2026-12-31T10:45:08Z",
  "elapsed_s": 303.4,
- "new_count": 0,
- "new": [],
+ "new_count": 1,
+ "new": [
+  {
+   "company": "SetPoint Medical",
+   "title": "Systems Engineering Intern",
+   "location": "Valencia, Santa Clarita, CA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746293",
+   "posted_utc": "2026-12-19T05:10Z",
+   "posted_hours_ago": 293.6,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-31T10:45Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 19065,
+   "items": 19066,
    "errors": 0
   },
   "zapply": {
@@ -21,7 +47,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 263,
+   "items": 262,
    "errors": 0
   },
   "swejoblists": {
@@ -50,9 +76,9 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 497,
-   "items": 35829,
-   "errors": 22
+   "ok": 498,
+   "items": 39481,
+   "errors": 21
   },
   "direct:ashby": {
    "ok": 386,
@@ -70,9 +96,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 18,
-   "items": 950,
-   "errors": 94
+   "ok": 16,
+   "items": 849,
+   "errors": 92
   },
   "direct:google": {
    "ok": 1,
@@ -95,9 +121,9 @@
    "errors": 3
   },
   "direct:workable": {
-   "ok": 76,
-   "items": 267,
-   "errors": 8
+   "ok": 0,
+   "items": 0,
+   "errors": 84
   },
   "direct:eightfold": {
    "ok": 10,
@@ -151,7 +177,7 @@
   },
   "direct:bamboohr": {
    "ok": 46,
-   "items": 772,
+   "items": 773,
    "errors": 1
   },
   "direct:recruitee": {
@@ -161,32 +187,32 @@
   }
  },
  "blocked_families": [],
- "errors": 400,
+ "errors": 473,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 961,
+ "skipped_out_of_time": 965,
  "family_seconds": {
-  "jibe": 3529,
-  "workday": 1785,
-  "workable": 746,
-  "lever": 213,
-  "oracle": 115,
-  "greenhouse": 47,
-  "eightfold": 30,
-  "ashby": 26,
-  "successfactors": 26,
-  "smartrecruiters": 19,
-  "avature": 12,
-  "rippling": 11,
-  "bamboohr": 11,
-  "icims": 5,
-  "tiktok": 4,
+  "workable": 5050,
+  "jibe": 3536,
+  "workday": 1708,
+  "lever": 145,
+  "oracle": 133,
+  "successfactors": 63,
+  "greenhouse": 46,
+  "ashby": 44,
+  "smartrecruiters": 26,
+  "eightfold": 26,
+  "bamboohr": 22,
+  "avature": 16,
+  "rippling": 7,
+  "tiktok": 5,
+  "icims": 3,
   "google": 2,
-  "ibm": 1,
   "deshaw": 1,
+  "ibm": 1,
   "recruitee": 1,
-  "apple": 1,
   "amazon": 1,
-  "talentbrew": 0
+  "talentbrew": 1,
+  "apple": 0
  }
 }
