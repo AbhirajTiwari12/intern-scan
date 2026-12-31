@@ -1,6 +1,6 @@
 {
- "run_utc": "2026-12-31T20:19:18Z",
- "elapsed_s": 305.6,
+ "run_utc": "2026-12-31T20:29:35Z",
+ "elapsed_s": 304.5,
  "new_count": 0,
  "new": [],
  "sources": {
@@ -56,7 +56,7 @@
   },
   "direct:ashby": {
    "ok": 385,
-   "items": 16575,
+   "items": 16577,
    "errors": 19
   },
   "direct:apple": {
@@ -70,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 17,
-   "items": 956,
-   "errors": 100
+   "ok": 16,
+   "items": 888,
+   "errors": 86
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +90,9 @@
    "errors": 80
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7041,
-   "errors": 3
+   "ok": 138,
+   "items": 6865,
+   "errors": 4
   },
   "direct:workable": {
    "ok": 78,
@@ -100,9 +100,9 @@
    "errors": 6
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 464,
-   "errors": 0
+   "ok": 9,
+   "items": 400,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 61,
@@ -140,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1121,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 405,
+ "errors": 392,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 956,
+ "skipped_out_of_time": 971,
  "family_seconds": {
-  "jibe": 3482,
-  "workday": 1803,
-  "lever": 158,
-  "oracle": 121,
-  "successfactors": 55,
-  "ashby": 53,
-  "greenhouse": 52,
-  "eightfold": 23,
-  "smartrecruiters": 21,
-  "icims": 16,
+  "jibe": 3541,
+  "workday": 1723,
+  "lever": 162,
+  "oracle": 133,
+  "greenhouse": 65,
+  "ashby": 48,
+  "successfactors": 44,
+  "eightfold": 42,
+  "smartrecruiters": 24,
+  "bamboohr": 18,
   "avature": 14,
-  "bamboohr": 14,
+  "icims": 13,
   "rippling": 12,
-  "tiktok": 11,
-  "workable": 8,
-  "google": 4,
+  "workable": 11,
+  "tiktok": 6,
+  "google": 3,
   "deshaw": 2,
-  "ibm": 1,
   "amazon": 1,
-  "recruitee": 1,
+  "ibm": 1,
   "talentbrew": 1,
+  "recruitee": 1,
   "apple": 1
  }
 }
