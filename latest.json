@@ -1,12 +1,38 @@
 {
- "run_utc": "2026-12-31T11:26:08Z",
- "elapsed_s": 304.2,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-31T11:36:24Z",
+ "elapsed_s": 305.5,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "SetPoint Medical",
+   "title": "Electrical Engineering Intern/Co-op",
+   "location": "Valencia, Santa Clarita, CA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746279",
+   "posted_utc": "2026-12-19T05:10Z",
+   "posted_hours_ago": 294.4,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-31T11:36Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 19066,
+   "items": 19067,
    "errors": 0
   },
   "zapply": {
@@ -56,7 +82,7 @@
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16612,
+   "items": 16611,
    "errors": 18
   },
   "direct:apple": {
@@ -70,9 +96,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 28,
-   "items": 1648,
-   "errors": 87
+   "ok": 26,
+   "items": 1384,
+   "errors": 75
   },
   "direct:google": {
    "ok": 1,
@@ -140,9 +166,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1120,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +187,32 @@
   }
  },
  "blocked_families": [],
- "errors": 390,
+ "errors": 379,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 958,
+ "skipped_out_of_time": 972,
  "family_seconds": {
   "jibe": 3537,
-  "workday": 1707,
-  "lever": 158,
-  "oracle": 124,
-  "greenhouse": 60,
-  "successfactors": 50,
-  "ashby": 41,
+  "workday": 1712,
+  "lever": 211,
+  "oracle": 120,
+  "greenhouse": 70,
+  "successfactors": 54,
+  "ashby": 50,
+  "eightfold": 32,
   "smartrecruiters": 22,
-  "eightfold": 20,
-  "bamboohr": 16,
-  "avature": 15,
-  "icims": 11,
+  "bamboohr": 17,
+  "avature": 16,
+  "icims": 13,
   "rippling": 11,
   "workable": 9,
-  "tiktok": 6,
-  "google": 2,
+  "tiktok": 3,
+  "google": 3,
   "deshaw": 2,
   "amazon": 1,
   "ibm": 1,
-  "recruitee": 1,
   "talentbrew": 1,
+  "recruitee": 1,
   "apple": 1
  }
 }
