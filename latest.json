@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-31T19:07:47Z",
+ "run_utc": "2026-12-31T19:18:02Z",
  "elapsed_s": 305.6,
- "new_count": 0,
- "new": [],
+ "new_count": 1,
+ "new": [
+  {
+   "company": "RosaicLabs",
+   "title": "Platforms - Intern",
+   "location": "Santa Clara, CA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.lever.co/rosaiclabs/ee22c3b4-9a3d-433d-adb2-6bb0affb126c",
+   "posted_utc": "2026-11-02T19:06Z",
+   "posted_hours_ago": 1416.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2026-12-31T19:18Z",
+   "terms": [],
+   "source": [
+    "direct:lever"
+   ],
+   "eligibility": "ok",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -21,7 +45,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 261,
+   "items": 262,
    "errors": 0
   },
   "swejoblists": {
@@ -51,12 +75,12 @@
   },
   "direct:greenhouse": {
    "ok": 498,
-   "items": 39459,
+   "items": 39462,
    "errors": 21
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16605,
+   "items": 16604,
    "errors": 18
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 12,
-   "items": 732,
-   "errors": 88
+   "ok": 16,
+   "items": 827,
+   "errors": 101
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +114,9 @@
    "errors": 80
   },
   "direct:lever": {
-   "ok": 138,
-   "items": 6182,
-   "errors": 4
+   "ok": 139,
+   "items": 7055,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 78,
@@ -126,7 +150,7 @@
   },
   "direct:oracle": {
    "ok": 103,
-   "items": 4261,
+   "items": 4260,
    "errors": 0
   },
   "direct:tiktok": {
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1121,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,31 +185,31 @@
   }
  },
  "blocked_families": [],
- "errors": 393,
+ "errors": 404,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 973,
+ "skipped_out_of_time": 956,
  "family_seconds": {
-  "jibe": 3534,
-  "workday": 1712,
-  "lever": 272,
-  "oracle": 121,
-  "successfactors": 51,
-  "ashby": 45,
-  "greenhouse": 41,
-  "smartrecruiters": 21,
-  "eightfold": 21,
-  "bamboohr": 14,
-  "avature": 13,
-  "rippling": 13,
+  "jibe": 3538,
+  "workday": 1803,
+  "lever": 160,
+  "oracle": 139,
+  "greenhouse": 71,
+  "ashby": 66,
+  "successfactors": 62,
+  "eightfold": 44,
+  "smartrecruiters": 27,
+  "bamboohr": 22,
+  "avature": 16,
+  "rippling": 12,
+  "workable": 12,
   "icims": 12,
-  "workable": 7,
-  "tiktok": 5,
+  "tiktok": 6,
   "google": 3,
-  "deshaw": 2,
   "ibm": 2,
-  "talentbrew": 1,
-  "amazon": 1,
+  "deshaw": 2,
+  "talentbrew": 2,
+  "amazon": 2,
   "recruitee": 1,
   "apple": 1
  }
