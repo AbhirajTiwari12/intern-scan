@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-31T16:48:55Z",
+ "generated_utc": "2026-12-31T16:59:09Z",
  "window_hours": 72,
  "rule": "Alert every row whose published_utc is after the last alert you sent (or, with no memory, in the 60 minutes before this run). published_utc is set once per posting, so a row never changes or comes back.",
- "count": 41,
+ "count": 40,
  "items": [
   {
    "company": "Samsung",
@@ -1210,36 +1210,6 @@
    "due_half_hour_utc": "2026-12-28T17:30Z",
    "fast": true,
    "send_slot_utc": "2026-12-28T17:30Z"
-  },
-  {
-   "company": "Texas Instruments",
-   "title": "Web Marketing Intern - Digital Experience Operations",
-   "location": "Dallas, TX, United States",
-   "tier": "B-",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25018000",
-   "posted_utc": "2026-12-28T12:00Z",
-   "posted_hours_ago": 4.9,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-28T16:52Z",
-   "terms": [],
-   "source": [
-    "direct:oracle"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-28T16:57Z",
-   "due_hour_utc": "2026-12-28T17:00Z",
-   "due_half_hour_utc": "2026-12-28T17:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-28T17:00Z"
   }
  ]
 }
