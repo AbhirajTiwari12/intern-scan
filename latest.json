@@ -1,32 +1,8 @@
 {
- "run_utc": "2026-12-30T23:45:44Z",
- "elapsed_s": 303.0,
- "new_count": 1,
- "new": [
-  {
-   "company": "Dalio Family Office",
-   "title": "Data Intern",
-   "location": "Westport, CT",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/2dr?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-30T23:45Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2026-12-30T23:56:00Z",
+ "elapsed_s": 304.1,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -75,12 +51,12 @@
   },
   "direct:greenhouse": {
    "ok": 498,
-   "items": 39515,
+   "items": 39511,
    "errors": 21
   },
   "direct:ashby": {
    "ok": 386,
-   "items": 16665,
+   "items": 16664,
    "errors": 18
   },
   "direct:apple": {
@@ -94,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 14,
-   "items": 749,
-   "errors": 93
+   "ok": 12,
+   "items": 729,
+   "errors": 95
   },
   "direct:google": {
    "ok": 1,
@@ -130,7 +106,7 @@
   },
   "direct:rippling": {
    "ok": 61,
-   "items": 1873,
+   "items": 1874,
    "errors": 4
   },
   "direct:amazon": {
@@ -185,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 396,
+ "errors": 398,
  "baseline_sources": [],
  "baseline_boards": 0,
  "skipped_out_of_time": 966,
  "family_seconds": {
-  "jibe": 3538,
-  "workday": 1698,
-  "lever": 188,
-  "oracle": 130,
-  "successfactors": 68,
-  "greenhouse": 66,
-  "ashby": 50,
-  "smartrecruiters": 24,
-  "eightfold": 22,
-  "bamboohr": 19,
+  "jibe": 3540,
+  "workday": 1709,
+  "lever": 179,
+  "oracle": 141,
+  "greenhouse": 79,
+  "ashby": 63,
+  "successfactors": 62,
+  "smartrecruiters": 29,
+  "icims": 27,
+  "bamboohr": 23,
+  "eightfold": 23,
   "avature": 15,
-  "rippling": 12,
-  "icims": 11,
-  "workable": 11,
-  "tiktok": 4,
-  "google": 2,
+  "workable": 13,
+  "rippling": 13,
+  "tiktok": 5,
+  "google": 3,
+  "amazon": 2,
   "deshaw": 2,
-  "talentbrew": 1,
   "recruitee": 1,
+  "talentbrew": 1,
   "ibm": 1,
-  "amazon": 1,
   "apple": 1
  }
 }
