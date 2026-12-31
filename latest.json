@@ -1,8 +1,32 @@
 {
- "run_utc": "2026-12-31T22:42:20Z",
- "elapsed_s": 304.2,
- "new_count": 0,
- "new": [],
+ "run_utc": "2026-12-31T22:52:30Z",
+ "elapsed_s": 305.6,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "MITRE",
+   "title": "Internships in Electrical or Computer Engineering",
+   "location": "McLean, Virginia",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://careers.mitre.org/us/en/job/R117311/Internships-in-Electrical-or-Computer-Engineering?utm_source=zapply",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2026-12-31T22:52Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": true,
+   "dc_area": true
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -21,7 +45,7 @@
   },
   "applyguy": {
    "ok": 1,
-   "items": 259,
+   "items": 257,
    "errors": 0
   },
   "swejoblists": {
@@ -56,7 +80,7 @@
   },
   "direct:ashby": {
    "ok": 385,
-   "items": 16571,
+   "items": 16570,
    "errors": 19
   },
   "direct:apple": {
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 16,
-   "items": 851,
-   "errors": 84
+   "ok": 15,
+   "items": 853,
+   "errors": 104
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +114,9 @@
    "errors": 80
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7041,
-   "errors": 3
+   "ok": 138,
+   "items": 6980,
+   "errors": 4
   },
   "direct:workable": {
    "ok": 78,
@@ -100,9 +124,9 @@
    "errors": 6
   },
   "direct:eightfold": {
-   "ok": 9,
-   "items": 408,
-   "errors": 1
+   "ok": 10,
+   "items": 464,
+   "errors": 0
   },
   "direct:rippling": {
    "ok": 61,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 390,
+ "errors": 410,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 973,
+ "skipped_out_of_time": 954,
  "family_seconds": {
-  "jibe": 3544,
-  "workday": 1680,
-  "oracle": 142,
-  "successfactors": 79,
-  "lever": 75,
-  "ashby": 58,
-  "greenhouse": 55,
-  "eightfold": 39,
-  "smartrecruiters": 25,
-  "bamboohr": 21,
-  "avature": 18,
-  "workable": 13,
-  "icims": 12,
-  "rippling": 8,
-  "tiktok": 6,
+  "jibe": 3538,
+  "workday": 1795,
+  "lever": 171,
+  "oracle": 122,
+  "successfactors": 59,
+  "ashby": 51,
+  "greenhouse": 49,
+  "eightfold": 29,
+  "smartrecruiters": 21,
+  "icims": 17,
+  "bamboohr": 15,
+  "avature": 14,
+  "rippling": 11,
+  "workable": 9,
+  "tiktok": 4,
   "google": 3,
   "deshaw": 2,
-  "ibm": 1,
-  "talentbrew": 1,
   "recruitee": 1,
+  "ibm": 1,
   "amazon": 1,
-  "apple": 1
+  "talentbrew": 1,
+  "apple": 0
  }
 }
