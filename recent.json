@@ -1,26 +1,28 @@
 {
- "generated_utc": "2027-01-01T21:16:11Z",
+ "generated_utc": "2027-01-01T21:26:31Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2027-01-01T21:11:05Z",
-  "elapsed_s": 305.6,
+  "run_utc": "2027-01-01T21:21:28Z",
+  "elapsed_s": 303.4,
   "new_count": 0,
-  "errors": 404,
+  "errors": 488,
   "blocked_families": [],
-  "skipped_out_of_time": 961,
-  "direct_boards_ok": 1503,
-  "direct_boards_errors": 404,
+  "skipped_out_of_time": 954,
+  "direct_boards_ok": 1426,
+  "direct_boards_errors": 488,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
    "Arm",
    "Boston Dynamics",
+   "Commonwealth Fusion",
    "Cursor",
    "GM",
    "Google DeepMind",
    "Groq",
+   "Hugging Face",
    "NVIDIA",
    "SIG",
    "xAI"
@@ -143,7 +145,7 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "ok": true,
-   "postings": 2638,
+   "postings": 2639,
    "err": ""
   },
   {
@@ -373,9 +375,9 @@
   {
    "company": "Commonwealth Fusion",
    "ats": "lever",
-   "ok": true,
+   "ok": false,
    "postings": 134,
-   "err": ""
+   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"cfsenergy\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Decagon",
@@ -450,9 +452,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": true,
+   "ok": false,
    "postings": 0,
-   "err": ""
+   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Intrinsic",
