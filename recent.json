@@ -1,16 +1,16 @@
 {
- "generated_utc": "2027-01-01T16:09:50Z",
+ "generated_utc": "2027-01-01T16:20:02Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2027-01-01T16:04:47Z",
-  "elapsed_s": 303.0,
+  "run_utc": "2027-01-01T16:14:57Z",
+  "elapsed_s": 305.5,
   "new_count": 0,
-  "errors": 406,
+  "errors": 395,
   "blocked_families": [],
-  "skipped_out_of_time": 961,
-  "direct_boards_ok": 1501,
-  "direct_boards_errors": 406,
+  "skipped_out_of_time": 969,
+  "direct_boards_ok": 1504,
+  "direct_boards_errors": 395,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -22,8 +22,6 @@
    "Google DeepMind",
    "Groq",
    "NVIDIA",
-   "Palantir",
-   "Qualcomm",
    "SIG",
    "xAI"
   ]
@@ -328,7 +326,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -529,9 +527,9 @@
   {
    "company": "Palantir",
    "ats": "lever",
-   "ok": false,
+   "ok": true,
    "postings": 315,
-   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"palantir\"}: TimeoutError The read operation timed out"
+   "err": ""
   },
   {
    "company": "Periodic Labs",
@@ -697,9 +695,9 @@
   {
    "company": "Qualcomm",
    "ats": "eightfold",
-   "ok": false,
+   "ok": true,
    "postings": 64,
-   "err": "direct:eightfold {\"ats\": \"eightfold\", \"slug\": \"qualcomm\"}: HTTPError HTTP Error 429: TOO MANY REQUESTS"
+   "err": ""
   },
   {
    "company": "Reliable Robotics",
@@ -743,7 +741,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 193,
+ "count": 189,
  "items": [
   {
    "company": "The Church of Jesus Christ of Latter-day Saints",
@@ -6562,133 +6560,6 @@
    "published_utc": "2026-12-29T16:37Z",
    "due_hour_utc": "2026-12-29T17:00Z",
    "due_half_hour_utc": "2026-12-29T17:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-29T17:00Z"
-  },
-  {
-   "company": "GlobalFoundries",
-   "title": "Design Engineer Intern - CPU IP Engineering",
-   "location": "Santa Clara, CA; USA - California - Santa Clara",
-   "tier": "C+",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---California---Santa-Clara/Design-Engineer-Intern--CPU-IP-Engineering--Summer-2027-_JR-2604032-1",
-   "posted_utc": "2026-12-29T00:00Z",
-   "posted_hours_ago": 16.2,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-29T16:11Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify",
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-29T16:16Z",
-   "due_hour_utc": "2026-12-29T17:00Z",
-   "due_half_hour_utc": "2026-12-29T16:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-29T17:00Z"
-  },
-  {
-   "company": "Woven by Toyota",
-   "title": "Software Engineer, Embedded (Internship)",
-   "location": "Ann Arbor, MI",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jobs.lever.co/woven-by-toyota/a732926c-44b0-460a-81da-e68eb4e73f02?utm_source=zapply",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-29T16:11Z",
-   "terms": [],
-   "source": [
-    "zapply"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-29T16:16Z",
-   "due_hour_utc": "2026-12-29T17:00Z",
-   "due_half_hour_utc": "2026-12-29T16:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-29T17:00Z"
-  },
-  {
-   "company": "Jack Henry",
-   "title": "AI Platform Support Engineer Intern",
-   "location": "Allen, TX; Springfield, MO",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jackhenry.avature.net/careers/JobDetail/17712",
-   "posted_utc": "2026-12-29T15:46Z",
-   "posted_hours_ago": 0.4,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-29T16:11Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-29T16:16Z",
-   "due_hour_utc": "2026-12-29T17:00Z",
-   "due_half_hour_utc": "2026-12-29T16:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-29T17:00Z"
-  },
-  {
-   "company": "Woven",
-   "title": "Software Engineer Intern - Embedded",
-   "location": "Palo Alto, CA; Ann Arbor, MI",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jobs.lever.co/woven-by-toyota/a732926c-44b0-460a-81da-e68eb4e73f02/apply",
-   "posted_utc": "2026-12-29T15:53Z",
-   "posted_hours_ago": 0.3,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-29T16:11Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-29T16:16Z",
-   "due_hour_utc": "2026-12-29T17:00Z",
-   "due_half_hour_utc": "2026-12-29T16:30Z",
    "fast": false,
    "send_slot_utc": "2026-12-29T17:00Z"
   }
