@@ -1,8 +1,8 @@
 {
- "generated_utc": "2027-01-01T05:56:19Z",
+ "generated_utc": "2027-01-01T06:06:41Z",
  "window_hours": 72,
  "rule": "Alert every row whose published_utc is after the last alert you sent (or, with no memory, in the 60 minutes before this run). published_utc is set once per posting, so a row never changes or comes back.",
- "count": 28,
+ "count": 27,
  "items": [
   {
    "company": "Tesla",
@@ -818,36 +818,6 @@
    "due_half_hour_utc": "2026-12-29T08:00Z",
    "fast": true,
    "send_slot_utc": "2026-12-29T08:00Z"
-  },
-  {
-   "company": "Synopsys",
-   "title": "Applications Engineering Verification Intern",
-   "location": "",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://synopsys.avature.net/careers/JobDetail/Applications-Engineering-Verification-Intern-20212/20212",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-29T05:56Z",
-   "terms": [],
-   "source": [
-    "direct:avature"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": true,
-   "section": "critical",
-   "published_utc": "2026-12-29T06:01Z",
-   "due_hour_utc": "2026-12-29T07:00Z",
-   "due_half_hour_utc": "2026-12-29T06:30Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-29T06:30Z"
   }
  ]
 }
