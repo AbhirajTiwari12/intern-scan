@@ -1,6 +1,6 @@
 {
- "run_utc": "2027-01-01T18:58:05Z",
- "elapsed_s": 305.5,
+ "run_utc": "2027-01-01T19:08:14Z",
+ "elapsed_s": 303.6,
  "new_count": 0,
  "new": [],
  "sources": {
@@ -51,7 +51,7 @@
   },
   "direct:greenhouse": {
    "ok": 498,
-   "items": 39435,
+   "items": 39437,
    "errors": 21
   },
   "direct:ashby": {
@@ -70,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 13,
-   "items": 727,
-   "errors": 86
+   "ok": 12,
+   "items": 726,
+   "errors": 98
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +90,9 @@
    "errors": 80
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7043,
-   "errors": 3
+   "ok": 138,
+   "items": 6602,
+   "errors": 4
   },
   "direct:workable": {
    "ok": 78,
@@ -100,9 +100,9 @@
    "errors": 6
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 465,
-   "errors": 0
+   "ok": 9,
+   "items": 409,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 61,
@@ -121,7 +121,7 @@
   },
   "direct:avature": {
    "ok": 4,
-   "items": 75,
+   "items": 76,
    "errors": 0
   },
   "direct:oracle": {
@@ -161,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 391,
+ "errors": 405,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 974,
+ "skipped_out_of_time": 963,
  "family_seconds": {
-  "jibe": 3540,
-  "workday": 1753,
-  "lever": 145,
-  "oracle": 136,
-  "greenhouse": 71,
-  "ashby": 67,
-  "successfactors": 61,
-  "smartrecruiters": 28,
-  "eightfold": 26,
-  "bamboohr": 23,
-  "avature": 15,
-  "workable": 12,
+  "jibe": 3537,
+  "workday": 1708,
+  "lever": 248,
+  "oracle": 130,
+  "successfactors": 56,
+  "eightfold": 40,
+  "greenhouse": 38,
+  "ashby": 33,
+  "smartrecruiters": 20,
+  "icims": 15,
+  "bamboohr": 13,
+  "avature": 13,
   "rippling": 12,
-  "icims": 10,
-  "tiktok": 5,
-  "google": 3,
+  "workable": 7,
+  "tiktok": 4,
   "ibm": 3,
+  "google": 2,
   "deshaw": 2,
-  "recruitee": 2,
-  "amazon": 1,
+  "recruitee": 1,
   "talentbrew": 1,
-  "apple": 1
+  "amazon": 1,
+  "apple": 0
  }
 }
