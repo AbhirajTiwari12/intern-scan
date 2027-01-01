@@ -1,59 +1,8 @@
 {
- "run_utc": "2027-01-01T00:34:32Z",
- "elapsed_s": 305.6,
- "new_count": 2,
- "new": [
-  {
-   "company": "City of Seattle",
-   "title": "Data Analyst Intern",
-   "location": "Seattle, WA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://www.governmentjobs.com/careers/seattle/jobs/5589660-0",
-   "posted_utc": "2026-12-22T08:00Z",
-   "posted_hours_ago": 232.6,
-   "posted_precision": "exact",
-   "first_seen_utc": "2027-01-01T00:34Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  },
-  {
-   "company": "Stuller",
-   "title": "Design Technologist Intern",
-   "location": "Lafayette, LA",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://secure4.saashr.com/ta/6052029.careers?ShowJob=1090821504&lang=en-US",
-   "posted_utc": "2027-01-01T00:12Z",
-   "posted_hours_ago": 0.4,
-   "posted_precision": "exact",
-   "first_seen_utc": "2027-01-01T00:34Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2027-01-01T00:44:44Z",
+ "elapsed_s": 304.2,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -102,7 +51,7 @@
   },
   "direct:greenhouse": {
    "ok": 498,
-   "items": 39442,
+   "items": 39447,
    "errors": 21
   },
   "direct:ashby": {
@@ -121,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 19,
-   "items": 951,
-   "errors": 79
+   "ok": 16,
+   "items": 897,
+   "errors": 89
   },
   "direct:google": {
    "ok": 1,
@@ -141,9 +90,9 @@
    "errors": 80
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7041,
-   "errors": 3
+   "ok": 138,
+   "items": 7028,
+   "errors": 4
   },
   "direct:workable": {
    "ok": 78,
@@ -191,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1121,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -212,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 384,
+ "errors": 394,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 975,
+ "skipped_out_of_time": 968,
  "family_seconds": {
-  "jibe": 3535,
-  "workday": 1725,
-  "lever": 270,
-  "oracle": 130,
-  "successfactors": 52,
-  "ashby": 52,
-  "greenhouse": 41,
-  "eightfold": 35,
-  "smartrecruiters": 21,
-  "bamboohr": 16,
-  "icims": 15,
-  "avature": 13,
-  "rippling": 12,
-  "workable": 6,
-  "tiktok": 4,
+  "jibe": 3541,
+  "workday": 1667,
+  "lever": 161,
+  "oracle": 137,
+  "successfactors": 63,
+  "ashby": 55,
+  "greenhouse": 53,
+  "smartrecruiters": 26,
+  "bamboohr": 22,
+  "avature": 16,
+  "eightfold": 16,
+  "workable": 13,
+  "icims": 10,
+  "rippling": 8,
+  "tiktok": 5,
   "google": 3,
-  "ibm": 2,
   "deshaw": 2,
+  "ibm": 2,
+  "recruitee": 1,
   "amazon": 1,
   "talentbrew": 1,
-  "recruitee": 1,
-  "apple": 1
+  "apple": 0
  }
 }
