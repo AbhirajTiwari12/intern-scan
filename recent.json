@@ -1,25 +1,25 @@
 {
- "generated_utc": "2027-01-01T22:17:41Z",
+ "generated_utc": "2027-01-01T22:28:11Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2027-01-01T22:12:37Z",
-  "elapsed_s": 303.7,
-  "new_count": 10,
-  "errors": 397,
+  "run_utc": "2027-01-01T22:23:07Z",
+  "elapsed_s": 303.4,
+  "new_count": 0,
+  "errors": 431,
   "blocked_families": [],
-  "skipped_out_of_time": 960,
-  "direct_boards_ok": 1511,
-  "direct_boards_errors": 397,
+  "skipped_out_of_time": 978,
+  "direct_boards_ok": 1459,
+  "direct_boards_errors": 431,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
    "Arm",
    "Cursor",
-   "GM",
    "Google DeepMind",
    "Groq",
+   "Hugging Face",
    "NVIDIA",
    "SIG",
    "xAI"
@@ -449,9 +449,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": true,
+   "ok": false,
    "postings": 0,
-   "err": ""
+   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Intrinsic",
@@ -569,7 +569,7 @@
    "company": "Rippling",
    "ats": "rippling",
    "ok": true,
-   "postings": 736,
+   "postings": 737,
    "err": ""
   },
   {
@@ -708,9 +708,9 @@
   {
    "company": "GM",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 129,
-   "err": "rs.wd5.myworkdayjobs.com\", \"site\": \"Careers_GM\", \"tenant\": \"generalmotors\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   }
  ],
  "sections": [
