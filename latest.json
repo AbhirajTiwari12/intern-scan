@@ -1,12 +1,39 @@
 {
- "run_utc": "2027-01-01T11:59:58Z",
- "elapsed_s": 303.4,
- "new_count": 0,
- "new": [],
+ "run_utc": "2027-01-01T12:10:08Z",
+ "elapsed_s": 305.7,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "The Church of Jesus Christ of Latter-day Saints",
+   "title": "Software Engineer Technical Intern",
+   "location": "Riverton, UT; Lehi, UT",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379280",
+   "posted_utc": "2027-01-01T11:29Z",
+   "posted_hours_ago": 0.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2027-01-01T12:10Z",
+   "terms": [
+    "Summer 2027",
+    "Fall 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 19023,
+   "items": 19027,
    "errors": 0
   },
   "zapply": {
@@ -70,9 +97,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 16,
-   "items": 762,
-   "errors": 98
+   "ok": 17,
+   "items": 804,
+   "errors": 85
   },
   "direct:google": {
    "ok": 1,
@@ -90,14 +117,14 @@
    "errors": 80
   },
   "direct:lever": {
-   "ok": 138,
-   "items": 6934,
-   "errors": 4
+   "ok": 137,
+   "items": 6550,
+   "errors": 5
   },
   "direct:workable": {
-   "ok": 0,
-   "items": 0,
-   "errors": 84
+   "ok": 78,
+   "items": 268,
+   "errors": 6
   },
   "direct:eightfold": {
    "ok": 10,
@@ -161,32 +188,32 @@
   }
  },
  "blocked_families": [],
- "errors": 482,
+ "errors": 392,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 959,
+ "skipped_out_of_time": 971,
  "family_seconds": {
-  "workable": 5050,
-  "jibe": 3537,
-  "workday": 1783,
-  "lever": 139,
-  "oracle": 134,
-  "successfactors": 82,
-  "greenhouse": 47,
-  "ashby": 41,
-  "eightfold": 33,
-  "smartrecruiters": 29,
-  "bamboohr": 20,
-  "avature": 18,
-  "rippling": 7,
-  "tiktok": 5,
-  "deshaw": 3,
-  "google": 2,
-  "icims": 2,
-  "ibm": 2,
-  "recruitee": 1,
-  "apple": 1,
+  "jibe": 3539,
+  "workday": 1681,
+  "lever": 292,
+  "oracle": 122,
+  "ashby": 47,
+  "successfactors": 43,
+  "greenhouse": 40,
+  "eightfold": 25,
+  "smartrecruiters": 21,
+  "bamboohr": 14,
+  "avature": 14,
+  "rippling": 12,
+  "icims": 11,
+  "tiktok": 6,
+  "workable": 6,
+  "google": 3,
+  "deshaw": 2,
+  "ibm": 1,
+  "amazon": 1,
   "talentbrew": 1,
-  "amazon": 1
+  "recruitee": 1,
+  "apple": 1
  }
 }

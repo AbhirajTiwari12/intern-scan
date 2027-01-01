@@ -1,16 +1,16 @@
 {
- "generated_utc": "2027-01-01T12:05:02Z",
+ "generated_utc": "2027-01-01T12:15:13Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2027-01-01T11:59:58Z",
-  "elapsed_s": 303.4,
-  "new_count": 0,
-  "errors": 482,
+  "run_utc": "2027-01-01T12:10:08Z",
+  "elapsed_s": 305.7,
+  "new_count": 1,
+  "errors": 392,
   "blocked_families": [],
-  "skipped_out_of_time": 959,
-  "direct_boards_ok": 1427,
-  "direct_boards_errors": 482,
+  "skipped_out_of_time": 971,
+  "direct_boards_ok": 1505,
+  "direct_boards_errors": 392,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -21,8 +21,8 @@
    "GM",
    "Google DeepMind",
    "Groq",
-   "Hugging Face",
    "NVIDIA",
+   "Palantir",
    "SIG",
    "xAI"
   ]
@@ -451,9 +451,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": false,
+   "ok": true,
    "postings": 0,
-   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Intrinsic",
@@ -528,9 +528,9 @@
   {
    "company": "Palantir",
    "ats": "lever",
-   "ok": true,
+   "ok": false,
    "postings": 315,
-   "err": ""
+   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"palantir\"}: TimeoutError The read operation timed out"
   },
   {
    "company": "Periodic Labs",
@@ -742,8 +742,41 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 194,
+ "count": 195,
  "items": [
+  {
+   "company": "The Church of Jesus Christ of Latter-day Saints",
+   "title": "Software Engineer Technical Intern",
+   "location": "Riverton, UT; Lehi, UT",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379280",
+   "posted_utc": "2027-01-01T11:29Z",
+   "posted_hours_ago": 0.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2027-01-01T12:10Z",
+   "terms": [
+    "Summer 2027",
+    "Fall 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2027-01-01T12:15Z",
+   "due_hour_utc": "2027-01-01T13:00Z",
+   "due_half_hour_utc": "2027-01-01T12:30Z",
+   "fast": false,
+   "send_slot_utc": "2027-01-01T13:00Z"
+  },
   {
    "company": "ASTM International",
    "title": "Additive Manufacturing Data Analyst Intern",
