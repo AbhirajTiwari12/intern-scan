@@ -1,6 +1,6 @@
 {
- "run_utc": "2027-01-01T16:55:39Z",
- "elapsed_s": 305.6,
+ "run_utc": "2027-01-01T17:05:48Z",
+ "elapsed_s": 304.1,
  "new_count": 0,
  "new": [],
  "sources": {
@@ -56,7 +56,7 @@
   },
   "direct:ashby": {
    "ok": 385,
-   "items": 16558,
+   "items": 16532,
    "errors": 19
   },
   "direct:apple": {
@@ -70,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 18,
-   "items": 924,
-   "errors": 78
+   "ok": 13,
+   "items": 724,
+   "errors": 87
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +90,9 @@
    "errors": 80
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7042,
-   "errors": 3
+   "ok": 136,
+   "items": 6402,
+   "errors": 6
   },
   "direct:workable": {
    "ok": 78,
@@ -100,9 +100,9 @@
    "errors": 6
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 465,
-   "errors": 0
+   "ok": 9,
+   "items": 409,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 61,
@@ -140,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1110,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 382,
+ "errors": 396,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 977,
+ "skipped_out_of_time": 973,
  "family_seconds": {
-  "jibe": 3535,
-  "workday": 1773,
-  "lever": 209,
+  "jibe": 3536,
+  "workday": 1698,
+  "lever": 343,
   "oracle": 122,
-  "ashby": 44,
-  "greenhouse": 42,
-  "successfactors": 39,
-  "eightfold": 38,
-  "smartrecruiters": 20,
-  "icims": 14,
+  "eightfold": 60,
+  "successfactors": 50,
+  "greenhouse": 46,
+  "ashby": 38,
+  "smartrecruiters": 22,
+  "bamboohr": 19,
   "avature": 13,
-  "bamboohr": 13,
-  "rippling": 11,
-  "workable": 7,
-  "tiktok": 4,
+  "rippling": 12,
+  "icims": 11,
+  "workable": 9,
+  "tiktok": 5,
+  "ibm": 3,
   "google": 3,
-  "ibm": 2,
   "deshaw": 2,
-  "amazon": 1,
-  "talentbrew": 1,
   "recruitee": 1,
+  "talentbrew": 1,
+  "amazon": 1,
   "apple": 1
  }
 }
