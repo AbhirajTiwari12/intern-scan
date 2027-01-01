@@ -1,12 +1,63 @@
 {
- "run_utc": "2027-01-01T10:58:33Z",
- "elapsed_s": 303.1,
- "new_count": 0,
- "new": [],
+ "run_utc": "2027-01-01T11:08:51Z",
+ "elapsed_s": 303.4,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "ASTM International",
+   "title": "Additive Manufacturing Data Analyst Intern",
+   "location": "West Conshohocken, PA; United States",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099531856_92&requisitionId=9202099531856_92",
+   "posted_utc": "2027-01-01T10:54Z",
+   "posted_hours_ago": 0.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2027-01-01T11:08Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "ASTM International",
+   "title": "Additive Manufacturing Materials Data Intern",
+   "location": "West Conshohocken, PA; United States",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099523990_42&requisitionId=9202099523990_42",
+   "posted_utc": "2027-01-01T10:54Z",
+   "posted_hours_ago": 0.2,
+   "posted_precision": "exact",
+   "first_seen_utc": "2027-01-01T11:08Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 19017,
+   "items": 19022,
    "errors": 0
   },
   "zapply": {
@@ -51,12 +102,12 @@
   },
   "direct:greenhouse": {
    "ok": 498,
-   "items": 39435,
+   "items": 39436,
    "errors": 21
   },
   "direct:ashby": {
    "ok": 385,
-   "items": 16558,
+   "items": 16557,
    "errors": 19
   },
   "direct:apple": {
@@ -70,9 +121,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 21,
-   "items": 1126,
-   "errors": 93
+   "ok": 13,
+   "items": 836,
+   "errors": 101
   },
   "direct:google": {
    "ok": 1,
@@ -101,7 +152,7 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 465,
+   "items": 464,
    "errors": 0
   },
   "direct:rippling": {
@@ -140,9 +191,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1110,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +212,32 @@
   }
  },
  "blocked_families": [],
- "errors": 397,
+ "errors": 406,
  "baseline_sources": [],
  "baseline_boards": 0,
  "skipped_out_of_time": 959,
  "family_seconds": {
-  "jibe": 3539,
-  "workday": 1696,
-  "oracle": 130,
-  "lever": 106,
-  "greenhouse": 69,
-  "ashby": 50,
-  "successfactors": 46,
-  "smartrecruiters": 26,
-  "eightfold": 23,
-  "bamboohr": 22,
-  "avature": 15,
-  "rippling": 12,
-  "workable": 12,
-  "icims": 12,
-  "tiktok": 4,
+  "jibe": 3532,
+  "workday": 1709,
+  "lever": 190,
+  "oracle": 118,
+  "successfactors": 48,
+  "ashby": 29,
+  "greenhouse": 26,
+  "eightfold": 25,
+  "smartrecruiters": 19,
+  "bamboohr": 11,
+  "avature": 11,
+  "rippling": 11,
+  "workable": 6,
+  "tiktok": 3,
   "google": 2,
-  "ibm": 2,
-  "amazon": 1,
+  "ibm": 1,
   "deshaw": 1,
+  "icims": 1,
   "recruitee": 1,
-  "talentbrew": 1,
-  "apple": 1
+  "amazon": 1,
+  "apple": 0,
+  "talentbrew": 0
  }
 }
