@@ -1,12 +1,38 @@
 {
- "run_utc": "2027-01-01T20:30:22Z",
- "elapsed_s": 302.9,
- "new_count": 0,
- "new": [],
+ "run_utc": "2027-01-01T20:40:32Z",
+ "elapsed_s": 303.9,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Asbury Automotive Group",
+   "title": "Software Development Intern",
+   "location": "Sandy Springs, GA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.dayforcehcm.com/en-US/asburyauto/ASBURYCAREERSITE/jobs/88983",
+   "posted_utc": "2027-01-01T05:00Z",
+   "posted_hours_ago": 15.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2027-01-01T20:40Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
-   "items": 19010,
+   "items": 19011,
    "errors": 0
   },
   "zapply": {
@@ -70,9 +96,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 21,
-   "items": 1052,
-   "errors": 89
+   "ok": 18,
+   "items": 957,
+   "errors": 80
   },
   "direct:google": {
    "ok": 1,
@@ -161,32 +187,32 @@
   }
  },
  "blocked_families": [],
- "errors": 393,
+ "errors": 384,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 963,
+ "skipped_out_of_time": 975,
  "family_seconds": {
-  "jibe": 3554,
-  "workday": 1669,
-  "lever": 217,
-  "oracle": 156,
-  "successfactors": 78,
-  "greenhouse": 51,
-  "ashby": 42,
-  "eightfold": 41,
-  "smartrecruiters": 29,
-  "bamboohr": 23,
-  "avature": 17,
-  "workable": 14,
-  "rippling": 11,
-  "icims": 8,
-  "tiktok": 6,
-  "ibm": 4,
+  "jibe": 3539,
+  "workday": 1703,
+  "lever": 144,
+  "oracle": 130,
+  "greenhouse": 63,
+  "ashby": 43,
+  "successfactors": 42,
+  "eightfold": 35,
+  "smartrecruiters": 23,
+  "bamboohr": 17,
+  "avature": 15,
+  "rippling": 12,
+  "workable": 11,
+  "icims": 9,
+  "tiktok": 5,
   "google": 2,
-  "talentbrew": 2,
-  "deshaw": 1,
-  "amazon": 1,
+  "ibm": 2,
+  "deshaw": 2,
+  "amazon": 2,
   "recruitee": 1,
+  "talentbrew": 1,
   "apple": 1
  }
 }

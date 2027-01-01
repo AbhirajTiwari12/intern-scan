@@ -1,22 +1,21 @@
 {
- "generated_utc": "2027-01-01T20:35:25Z",
+ "generated_utc": "2027-01-01T20:45:36Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2027-01-01T20:30:22Z",
-  "elapsed_s": 302.9,
-  "new_count": 0,
-  "errors": 393,
+  "run_utc": "2027-01-01T20:40:32Z",
+  "elapsed_s": 303.9,
+  "new_count": 1,
+  "errors": 384,
   "blocked_families": [],
-  "skipped_out_of_time": 963,
-  "direct_boards_ok": 1512,
-  "direct_boards_errors": 393,
+  "skipped_out_of_time": 975,
+  "direct_boards_ok": 1509,
+  "direct_boards_errors": 384,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
    "Arm",
-   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -326,7 +325,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -345,9 +344,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": false,
+   "ok": true,
    "postings": 74,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Brex",
@@ -741,8 +740,40 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 166,
+ "count": 165,
  "items": [
+  {
+   "company": "Asbury Automotive Group",
+   "title": "Software Development Intern",
+   "location": "Sandy Springs, GA",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://jobs.dayforcehcm.com/en-US/asburyauto/ASBURYCAREERSITE/jobs/88983",
+   "posted_utc": "2027-01-01T05:00Z",
+   "posted_hours_ago": 15.7,
+   "posted_precision": "exact",
+   "first_seen_utc": "2027-01-01T20:40Z",
+   "terms": [
+    "N/A"
+   ],
+   "source": [
+    "simplify"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2027-01-01T20:45Z",
+   "due_hour_utc": "2027-01-01T21:00Z",
+   "due_half_hour_utc": "2027-01-01T21:00Z",
+   "fast": false,
+   "send_slot_utc": "2027-01-01T21:00Z"
+  },
   {
    "company": "SAP",
    "title": "SAP iXp Intern - Full-Stack Software Engineer",
@@ -5790,68 +5821,6 @@
    "critical": false,
    "section": "3",
    "published_utc": "2026-12-29T20:54Z",
-   "due_hour_utc": "2026-12-29T21:00Z",
-   "due_half_hour_utc": "2026-12-29T21:00Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-29T21:00Z"
-  },
-  {
-   "company": "TikTok",
-   "title": "[LIVE Campaign] Project Intern (TikTok Live - CCA) - 2027 Start",
-   "location": "Almaty, Almaty (Province), Kazakhstan",
-   "tier": "B",
-   "group": "1",
-   "crucial": true,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://lifeattiktok.com/search/7724268814356400437",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-29T20:39Z",
-   "terms": [],
-   "source": [
-    "direct:tiktok"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "1",
-   "published_utc": "2026-12-29T20:44Z",
-   "due_hour_utc": "2026-12-29T21:00Z",
-   "due_half_hour_utc": "2026-12-29T21:00Z",
-   "fast": true,
-   "send_slot_utc": "2026-12-29T21:00Z"
-  },
-  {
-   "company": "Sharp",
-   "title": "AI & Automation Intern",
-   "location": "Montvale, NJ",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://job-boards.greenhouse.io/sharpelectronics/jobs/4562130009",
-   "posted_utc": "2026-12-29T19:02Z",
-   "posted_hours_ago": 1.6,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-29T20:39Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-29T20:44Z",
    "due_hour_utc": "2026-12-29T21:00Z",
    "due_half_hour_utc": "2026-12-29T21:00Z",
    "fast": false,
