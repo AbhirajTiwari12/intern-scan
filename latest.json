@@ -1,8 +1,32 @@
 {
- "run_utc": "2027-01-01T02:37:23Z",
- "elapsed_s": 304.2,
- "new_count": 0,
- "new": [],
+ "run_utc": "2027-01-01T02:47:33Z",
+ "elapsed_s": 305.6,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Nestle",
+   "title": "2027 Science & Analytical Internship",
+   "location": "",
+   "tier": "G4",
+   "group": "4",
+   "crucial": false,
+   "group_label": "Group 4 (big non-tech company)",
+   "pursuing": false,
+   "url": "https://jobdetails.nestle.com/job/Marysville-2027-Science-&amp;-Analytical-Internship-OH-43040/1454356333/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2027-01-01T02:47Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 21,
-   "items": 1114,
-   "errors": 75
+   "ok": 15,
+   "items": 828,
+   "errors": 95
   },
   "direct:google": {
    "ok": 1,
@@ -101,7 +125,7 @@
   },
   "direct:eightfold": {
    "ok": 10,
-   "items": 465,
+   "items": 464,
    "errors": 0
   },
   "direct:rippling": {
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1121,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 379,
+ "errors": 400,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 977,
+ "skipped_out_of_time": 963,
  "family_seconds": {
-  "jibe": 3536,
-  "workday": 1765,
-  "lever": 167,
-  "oracle": 121,
-  "greenhouse": 46,
-  "ashby": 40,
-  "eightfold": 30,
-  "successfactors": 29,
+  "jibe": 3537,
+  "workday": 1721,
+  "lever": 143,
+  "oracle": 120,
+  "successfactors": 63,
+  "greenhouse": 52,
+  "ashby": 47,
   "smartrecruiters": 22,
-  "bamboohr": 14,
+  "eightfold": 21,
+  "icims": 19,
   "avature": 13,
-  "rippling": 12,
-  "icims": 12,
-  "workable": 6,
-  "tiktok": 3,
-  "google": 2,
+  "bamboohr": 13,
+  "rippling": 10,
+  "workable": 8,
+  "tiktok": 4,
+  "google": 3,
   "ibm": 2,
-  "deshaw": 1,
-  "amazon": 1,
+  "deshaw": 2,
   "recruitee": 1,
-  "apple": 1,
-  "talentbrew": 1
+  "amazon": 1,
+  "talentbrew": 1,
+  "apple": 0
  }
 }
