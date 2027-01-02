@@ -1,16 +1,16 @@
 {
- "generated_utc": "2027-01-02T04:26:08Z",
+ "generated_utc": "2027-01-02T04:36:34Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2027-01-02T04:21:04Z",
-  "elapsed_s": 304.2,
+  "run_utc": "2027-01-02T04:31:30Z",
+  "elapsed_s": 303.5,
   "new_count": 0,
-  "errors": 395,
+  "errors": 475,
   "blocked_families": [],
-  "skipped_out_of_time": 971,
-  "direct_boards_ok": 1502,
-  "direct_boards_errors": 395,
+  "skipped_out_of_time": 961,
+  "direct_boards_ok": 1432,
+  "direct_boards_errors": 475,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -21,7 +21,9 @@
    "GM",
    "Google DeepMind",
    "Groq",
+   "Hugging Face",
    "NVIDIA",
+   "Optiver",
    "SIG",
    "xAI"
   ]
@@ -233,9 +235,9 @@
   {
    "company": "Optiver",
    "ats": "greenhouse",
-   "ok": true,
+   "ok": false,
    "postings": 6,
-   "err": ""
+   "err": "direct:greenhouse {\"ats\": \"greenhouse\", \"slug\": \"optiverprivate\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Perplexity",
@@ -450,9 +452,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": true,
+   "ok": false,
    "postings": 0,
-   "err": ""
+   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Intrinsic",
