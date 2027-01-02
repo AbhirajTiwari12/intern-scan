@@ -1,16 +1,16 @@
 {
- "generated_utc": "2027-01-02T07:40:49Z",
+ "generated_utc": "2027-01-02T07:51:00Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2027-01-02T07:35:46Z",
-  "elapsed_s": 303.5,
+  "run_utc": "2027-01-02T07:45:56Z",
+  "elapsed_s": 304.0,
   "new_count": 0,
-  "errors": 473,
+  "errors": 515,
   "blocked_families": [],
-  "skipped_out_of_time": 902,
-  "direct_boards_ok": 1493,
-  "direct_boards_errors": 473,
+  "skipped_out_of_time": 840,
+  "direct_boards_ok": 1513,
+  "direct_boards_errors": 515,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -326,7 +326,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
+   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Astranis",
@@ -683,7 +683,7 @@
    "ats": "workday",
    "ok": false,
    "postings": 245,
-   "err": "wd3.myworkdayjobs.com\", \"site\": \"asmlext1\", \"tenant\": \"asml\"}: JSONDecodeError Expecting value: line 1 column 1 (char 0)"
+   "err": "\"host\": \"asml.wd3.myworkdayjobs.com\", \"site\": \"asmlext1\", \"tenant\": \"asml\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "d_model",
