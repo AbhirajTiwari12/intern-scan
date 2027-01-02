@@ -1,35 +1,8 @@
 {
- "run_utc": "2027-01-02T00:16:01Z",
- "elapsed_s": 303.4,
- "new_count": 1,
- "new": [
-  {
-   "company": "Greenheck Group",
-   "title": "Data Analyst Co-op",
-   "location": "Schofield, WI",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://greenheckgroup.myworkdayjobs.com/External/job/Schofield-WI/Data-Analyst-Co-op_JR104734-1",
-   "posted_utc": "2026-11-20T00:00Z",
-   "posted_hours_ago": 1032.3,
-   "posted_precision": "exact",
-   "first_seen_utc": "2027-01-02T00:16Z",
-   "terms": [
-    "Summer 2027"
-   ],
-   "source": [
-    "simplify",
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2027-01-02T00:26:10Z",
+ "elapsed_s": 305.4,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -77,9 +50,9 @@
    "errors": 0
   },
   "direct:greenhouse": {
-   "ok": 493,
-   "items": 39274,
-   "errors": 26
+   "ok": 498,
+   "items": 39436,
+   "errors": 21
   },
   "direct:ashby": {
    "ok": 385,
@@ -97,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 17,
-   "items": 830,
-   "errors": 78
+   "ok": 15,
+   "items": 837,
+   "errors": 99
   },
   "direct:google": {
    "ok": 1,
@@ -117,9 +90,9 @@
    "errors": 80
   },
   "direct:lever": {
-   "ok": 138,
-   "items": 7026,
-   "errors": 4
+   "ok": 139,
+   "items": 7043,
+   "errors": 3
   },
   "direct:workable": {
    "ok": 78,
@@ -167,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1110,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -188,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 389,
+ "errors": 403,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 978,
+ "skipped_out_of_time": 959,
  "family_seconds": {
-  "jibe": 3537,
-  "workday": 1722,
-  "greenhouse": 163,
-  "lever": 161,
-  "oracle": 133,
-  "successfactors": 66,
-  "ashby": 37,
-  "smartrecruiters": 26,
-  "bamboohr": 21,
-  "avature": 15,
-  "eightfold": 14,
-  "workable": 13,
-  "rippling": 8,
-  "tiktok": 6,
-  "ibm": 4,
-  "icims": 3,
-  "google": 2,
+  "jibe": 3538,
+  "workday": 1731,
+  "oracle": 126,
+  "lever": 114,
+  "greenhouse": 51,
+  "successfactors": 50,
+  "ashby": 49,
+  "eightfold": 45,
+  "smartrecruiters": 21,
+  "icims": 19,
+  "bamboohr": 14,
+  "avature": 13,
+  "rippling": 11,
+  "workable": 9,
+  "tiktok": 5,
+  "ibm": 3,
+  "google": 3,
   "deshaw": 2,
-  "talentbrew": 2,
-  "recruitee": 1,
   "amazon": 1,
+  "recruitee": 1,
+  "talentbrew": 1,
   "apple": 0
  }
 }
