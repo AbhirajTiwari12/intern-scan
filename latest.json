@@ -1,8 +1,32 @@
 {
- "run_utc": "2027-01-02T07:56:05Z",
- "elapsed_s": 304.2,
- "new_count": 0,
- "new": [],
+ "run_utc": "2027-01-02T08:06:14Z",
+ "elapsed_s": 303.1,
+ "new_count": 1,
+ "new": [
+  {
+   "company": "Corning",
+   "title": "Automation Engineering Intern",
+   "location": "",
+   "tier": "C",
+   "group": "1",
+   "crucial": false,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": false,
+   "url": "https://corningjobs.corning.com/job/Apodaca-Automation-Engineering-Intern-NLE-66614/1456053800/",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2027-01-02T08:06Z",
+   "terms": [],
+   "source": [
+    "direct:successfactors"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -70,9 +94,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 24,
-   "items": 895,
-   "errors": 232
+   "ok": 16,
+   "items": 791,
+   "errors": 133
   },
   "direct:google": {
    "ok": 1,
@@ -100,9 +124,9 @@
    "errors": 6
   },
   "direct:eightfold": {
-   "ok": 10,
-   "items": 463,
-   "errors": 0
+   "ok": 9,
+   "items": 407,
+   "errors": 1
   },
   "direct:rippling": {
    "ok": 61,
@@ -140,9 +164,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 57,
-   "items": 1085,
-   "errors": 3
+   "ok": 58,
+   "items": 1110,
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +185,32 @@
   }
  },
  "blocked_families": [],
- "errors": 538,
+ "errors": 439,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 817,
+ "skipped_out_of_time": 924,
  "family_seconds": {
   "jibe": 3537,
-  "workday": 1699,
-  "lever": 143,
-  "oracle": 123,
-  "successfactors": 68,
-  "greenhouse": 51,
-  "ashby": 40,
-  "eightfold": 29,
-  "smartrecruiters": 21,
-  "icims": 15,
-  "bamboohr": 15,
-  "avature": 13,
-  "rippling": 12,
+  "workday": 1678,
+  "lever": 195,
+  "oracle": 130,
+  "greenhouse": 47,
+  "successfactors": 47,
+  "eightfold": 42,
+  "ashby": 35,
+  "smartrecruiters": 22,
+  "avature": 14,
+  "bamboohr": 14,
+  "rippling": 13,
+  "icims": 11,
   "workable": 7,
-  "tiktok": 5,
-  "google": 3,
+  "tiktok": 3,
   "ibm": 3,
-  "deshaw": 1,
-  "recruitee": 1,
+  "google": 2,
+  "deshaw": 2,
   "amazon": 1,
+  "recruitee": 1,
   "apple": 1,
-  "talentbrew": 1
+  "talentbrew": 0
  }
 }
