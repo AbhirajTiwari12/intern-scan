@@ -1,8 +1,55 @@
 {
- "run_utc": "2027-01-02T00:57:11Z",
- "elapsed_s": 305.5,
- "new_count": 0,
- "new": [],
+ "run_utc": "2027-01-02T01:07:20Z",
+ "elapsed_s": 304.0,
+ "new_count": 2,
+ "new": [
+  {
+   "company": "Tesla",
+   "title": "Internship, SI Chip Thermal Design Engineer, SI Hardware (Winter/Spring 2027)",
+   "location": "Palo Alto, CA, United States",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": true,
+   "url": "https://www.tesla.com/careers/search/job/287360?utm_source=zapply",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2027-01-02T01:07Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  },
+  {
+   "company": "Tesla",
+   "title": "Internship, HR Partner, IT (Winter/Spring 2027)",
+   "location": "PALO ALTO, CA, United States",
+   "tier": "B",
+   "group": "1",
+   "crucial": true,
+   "group_label": "Group 1 (B to C tier)",
+   "pursuing": true,
+   "url": "https://www.tesla.com/careers/search/job/287343?utm_source=zapply",
+   "posted_utc": null,
+   "posted_hours_ago": null,
+   "posted_precision": "none",
+   "first_seen_utc": "2027-01-02T01:07Z",
+   "terms": [],
+   "source": [
+    "zapply"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false
+  }
+ ],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -51,7 +98,7 @@
   },
   "direct:greenhouse": {
    "ok": 498,
-   "items": 39439,
+   "items": 39440,
    "errors": 21
   },
   "direct:ashby": {
@@ -70,9 +117,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 27,
-   "items": 1229,
-   "errors": 69
+   "ok": 15,
+   "items": 894,
+   "errors": 92
   },
   "direct:google": {
    "ok": 1,
@@ -90,9 +137,9 @@
    "errors": 80
   },
   "direct:lever": {
-   "ok": 139,
-   "items": 7043,
-   "errors": 3
+   "ok": 137,
+   "items": 6562,
+   "errors": 5
   },
   "direct:workable": {
    "ok": 78,
@@ -140,9 +187,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1110,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -161,32 +208,32 @@
   }
  },
  "blocked_families": [],
- "errors": 373,
+ "errors": 399,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 977,
+ "skipped_out_of_time": 966,
  "family_seconds": {
   "jibe": 3536,
-  "workday": 1739,
-  "lever": 134,
-  "oracle": 123,
-  "ashby": 47,
-  "greenhouse": 45,
-  "successfactors": 35,
-  "eightfold": 25,
-  "smartrecruiters": 21,
-  "icims": 14,
-  "bamboohr": 13,
-  "avature": 13,
-  "rippling": 12,
-  "workable": 6,
+  "workday": 1680,
+  "lever": 226,
+  "oracle": 120,
+  "successfactors": 57,
+  "greenhouse": 51,
+  "ashby": 37,
+  "smartrecruiters": 22,
+  "eightfold": 20,
+  "bamboohr": 14,
+  "avature": 14,
+  "rippling": 13,
+  "icims": 10,
+  "workable": 7,
   "tiktok": 4,
-  "google": 3,
+  "ibm": 3,
+  "google": 2,
   "deshaw": 2,
-  "ibm": 2,
+  "recruitee": 1,
   "talentbrew": 1,
   "amazon": 1,
-  "apple": 1,
-  "recruitee": 1
+  "apple": 1
  }
 }
