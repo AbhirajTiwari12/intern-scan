@@ -1,21 +1,22 @@
 {
- "generated_utc": "2027-01-02T10:24:14Z",
+ "generated_utc": "2027-01-02T10:34:25Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2027-01-02T10:19:10Z",
-  "elapsed_s": 304.1,
+  "run_utc": "2027-01-02T10:29:19Z",
+  "elapsed_s": 305.5,
   "new_count": 0,
-  "errors": 355,
+  "errors": 383,
   "blocked_families": [],
-  "skipped_out_of_time": 980,
-  "direct_boards_ok": 1533,
-  "direct_boards_errors": 355,
+  "skipped_out_of_time": 969,
+  "direct_boards_ok": 1516,
+  "direct_boards_errors": 383,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
    "ASML",
    "Arm",
+   "Boston Dynamics",
    "Cursor",
    "GM",
    "Google DeepMind",
@@ -325,7 +326,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -344,9 +345,9 @@
   {
    "company": "Boston Dynamics",
    "ats": "workday",
-   "ok": true,
+   "ok": false,
    "postings": 74,
-   "err": ""
+   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
   },
   {
    "company": "Brex",
