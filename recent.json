@@ -1,16 +1,16 @@
 {
- "generated_utc": "2027-01-02T05:07:23Z",
+ "generated_utc": "2027-01-02T05:17:38Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2027-01-02T05:02:19Z",
-  "elapsed_s": 304.1,
+  "run_utc": "2027-01-02T05:12:32Z",
+  "elapsed_s": 305.5,
   "new_count": 0,
-  "errors": 398,
+  "errors": 399,
   "blocked_families": [],
-  "skipped_out_of_time": 964,
-  "direct_boards_ok": 1506,
-  "direct_boards_errors": 398,
+  "skipped_out_of_time": 967,
+  "direct_boards_ok": 1502,
+  "direct_boards_errors": 399,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -741,7 +741,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 159,
+ "count": 158,
  "items": [
   {
    "company": "Tesla",
@@ -5600,36 +5600,6 @@
    "due_half_hour_utc": "2026-12-30T05:30Z",
    "fast": true,
    "send_slot_utc": "2026-12-30T05:30Z"
-  },
-  {
-   "company": "AECOM",
-   "title": "Engineering Intern III",
-   "location": "Honolulu, HI, us",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jobs.smartrecruiters.com/AECOM2/744000169355199",
-   "posted_utc": "2026-12-30T04:55Z",
-   "posted_hours_ago": 0.1,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-30T05:03Z",
-   "terms": [],
-   "source": [
-    "direct:smartrecruiters"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-30T05:08Z",
-   "due_hour_utc": "2026-12-30T06:00Z",
-   "due_half_hour_utc": "2026-12-30T05:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-30T06:00Z"
   }
  ],
  "backfill_count": 12,
