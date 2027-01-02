@@ -1,16 +1,16 @@
 {
- "generated_utc": "2027-01-02T07:19:55Z",
+ "generated_utc": "2027-01-02T07:30:29Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2027-01-02T07:14:51Z",
-  "elapsed_s": 304.2,
-  "new_count": 1,
-  "errors": 450,
+  "run_utc": "2027-01-02T07:25:25Z",
+  "elapsed_s": 303.4,
+  "new_count": 0,
+  "errors": 536,
   "blocked_families": [],
-  "skipped_out_of_time": 915,
-  "direct_boards_ok": 1503,
-  "direct_boards_errors": 450,
+  "skipped_out_of_time": 816,
+  "direct_boards_ok": 1516,
+  "direct_boards_errors": 536,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -22,7 +22,6 @@
    "Google DeepMind",
    "Groq",
    "NVIDIA",
-   "Qualcomm",
    "SIG",
    "xAI"
   ]
@@ -327,7 +326,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -348,7 +347,7 @@
    "ats": "workday",
    "ok": false,
    "postings": 74,
-   "err": ".myworkdayjobs.com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ".com\", \"site\": \"Boston_Dynamics\", \"tenant\": \"bostondynamics\"}: JSONDecodeError Expecting value: line 1 column 1 (char 0)"
   },
   {
    "company": "Brex",
@@ -684,7 +683,7 @@
    "ats": "workday",
    "ok": false,
    "postings": 245,
-   "err": "t\": \"asml.wd3.myworkdayjobs.com\", \"site\": \"asmlext1\", \"tenant\": \"asml\"}: HTTPError HTTP Error 500: Internal Server Error"
+   "err": "wd3.myworkdayjobs.com\", \"site\": \"asmlext1\", \"tenant\": \"asml\"}: JSONDecodeError Expecting value: line 1 column 1 (char 0)"
   },
   {
    "company": "d_model",
@@ -696,9 +695,9 @@
   {
    "company": "Qualcomm",
    "ats": "eightfold",
-   "ok": false,
+   "ok": true,
    "postings": 64,
-   "err": "direct:eightfold {\"ats\": \"eightfold\", \"slug\": \"qualcomm\"}: HTTPError HTTP Error 429: TOO MANY REQUESTS"
+   "err": ""
   },
   {
    "company": "Reliable Robotics",

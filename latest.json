@@ -1,32 +1,8 @@
 {
- "run_utc": "2027-01-02T07:14:51Z",
- "elapsed_s": 304.2,
- "new_count": 1,
- "new": [
-  {
-   "company": "Relling",
-   "title": "Manufacturing Engineering Intern",
-   "location": "San Francisco",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://jobs.ashbyhq.com/Relling/a87ee9bf-1080-4793-afb9-052b54230e88",
-   "posted_utc": "2027-01-02T07:06Z",
-   "posted_hours_ago": 0.1,
-   "posted_precision": "exact",
-   "first_seen_utc": "2027-01-02T07:14Z",
-   "terms": [],
-   "source": [
-    "direct:ashby"
-   ],
-   "eligibility": "ok",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2027-01-02T07:25:25Z",
+ "elapsed_s": 303.4,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -94,9 +70,9 @@
    "errors": 0
   },
   "direct:workday": {
-   "ok": 13,
-   "items": 763,
-   "errors": 145
+   "ok": 26,
+   "items": 1060,
+   "errors": 231
   },
   "direct:google": {
    "ok": 1,
@@ -124,9 +100,9 @@
    "errors": 6
   },
   "direct:eightfold": {
-   "ok": 9,
-   "items": 399,
-   "errors": 1
+   "ok": 10,
+   "items": 463,
+   "errors": 0
   },
   "direct:rippling": {
    "ok": 61,
@@ -160,13 +136,13 @@
   },
   "direct:talentbrew": {
    "ok": 1,
-   "items": 44,
+   "items": 43,
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 59,
+   "ok": 58,
    "items": 1110,
-   "errors": 1
+   "errors": 2
   },
   "direct:ibm": {
    "ok": 1,
@@ -185,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 450,
+ "errors": 536,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 915,
+ "skipped_out_of_time": 816,
  "family_seconds": {
   "jibe": 3536,
-  "workday": 1675,
-  "lever": 200,
-  "oracle": 126,
-  "eightfold": 57,
-  "greenhouse": 48,
-  "ashby": 46,
-  "successfactors": 34,
-  "smartrecruiters": 22,
-  "icims": 15,
-  "bamboohr": 15,
-  "avature": 13,
-  "rippling": 13,
-  "workable": 7,
-  "tiktok": 3,
-  "ibm": 3,
+  "workday": 1782,
+  "oracle": 132,
+  "successfactors": 78,
+  "lever": 54,
+  "greenhouse": 51,
+  "ashby": 48,
+  "smartrecruiters": 26,
+  "eightfold": 24,
+  "bamboohr": 22,
+  "avature": 17,
+  "workable": 12,
+  "rippling": 8,
+  "tiktok": 4,
   "google": 3,
-  "deshaw": 1,
-  "amazon": 1,
+  "ibm": 2,
+  "icims": 2,
+  "deshaw": 2,
   "recruitee": 1,
   "talentbrew": 1,
+  "amazon": 1,
   "apple": 1
  }
 }
