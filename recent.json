@@ -1,16 +1,16 @@
 {
- "generated_utc": "2027-01-02T00:10:33Z",
+ "generated_utc": "2027-01-02T00:21:05Z",
  "window_hours": 72,
  "send_rule": "S = (now UTC - 10 min) rounded down to :00 or :30. Send every row of items and backfill whose send_slot_utc == S (backfill rows as one digest). Run at :20 (hourly) and :50 (crucial check).",
  "last_run": {
-  "run_utc": "2027-01-02T00:05:30Z",
+  "run_utc": "2027-01-02T00:16:01Z",
   "elapsed_s": 303.4,
-  "new_count": 0,
-  "errors": 478,
+  "new_count": 1,
+  "errors": 389,
   "blocked_families": [],
-  "skipped_out_of_time": 967,
-  "direct_boards_ok": 1423,
-  "direct_boards_errors": 478,
+  "skipped_out_of_time": 978,
+  "direct_boards_ok": 1501,
+  "direct_boards_errors": 389,
   "direct_boards_blocked": 0,
   "key_boards_failing": [
    "AMD",
@@ -21,9 +21,7 @@
    "GM",
    "Google DeepMind",
    "Groq",
-   "Hugging Face",
    "NVIDIA",
-   "Palantir",
    "SIG",
    "xAI"
   ]
@@ -328,7 +326,7 @@
    "ats": "workday",
    "ok": false,
    "postings": null,
-   "err": "\", \"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": "\"host\": \"arm.wd3.myworkdayjobs.com\", \"site\": \"Careers\", \"tenant\": \"arm\"}: HTTPError HTTP Error 422: Unprocessable Entity"
   },
   {
    "company": "Astranis",
@@ -452,9 +450,9 @@
   {
    "company": "Hugging Face",
    "ats": "workable",
-   "ok": false,
+   "ok": true,
    "postings": 0,
-   "err": "direct:workable {\"ats\": \"workable\", \"slug\": \"huggingface\"}: HTTPError HTTP Error 429: Too Many Requests"
+   "err": ""
   },
   {
    "company": "Intrinsic",
@@ -529,9 +527,9 @@
   {
    "company": "Palantir",
    "ats": "lever",
-   "ok": false,
+   "ok": true,
    "postings": 315,
-   "err": "direct:lever {\"ats\": \"lever\", \"slug\": \"palantir\"}: TimeoutError The read operation timed out"
+   "err": ""
   },
   {
    "company": "Periodic Labs",
@@ -743,7 +741,7 @@
   }
  ],
  "report_order": "Group items by their section field in the order of sections (critical, top, 1, 2, 3, 4), newest posted_utc (else first_seen_utc) first within each.",
- "count": 168,
+ "count": 163,
  "items": [
   {
    "company": "SAP",
@@ -5758,168 +5756,43 @@
    "due_half_hour_utc": "2026-12-30T01:00Z",
    "fast": false,
    "send_slot_utc": "2026-12-30T01:00Z"
-  },
-  {
-   "company": "Glydways",
-   "title": "Autonomy Software Engineering Intern",
-   "location": "Remote United States",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/2cQ?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-30T00:15Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-30T00:20Z",
-   "due_hour_utc": "2026-12-30T01:00Z",
-   "due_half_hour_utc": "2026-12-30T00:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-30T01:00Z"
-  },
-  {
-   "company": "Precision Strip",
-   "title": "Software Developer Intern",
-   "location": "Minster, OH",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://go.vansh.nyc/2cP?s=y",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2026-12-30T00:15Z",
-   "terms": [],
-   "source": [
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-30T00:20Z",
-   "due_hour_utc": "2026-12-30T01:00Z",
-   "due_half_hour_utc": "2026-12-30T00:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-30T01:00Z"
-  },
-  {
-   "company": "FHLBank Topeka",
-   "title": "Data Management and Analytics Intern",
-   "location": "Topeka, KS",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://fhlbtopeka.wd1.myworkdayjobs.com/FHLBT/job/Topeka-Kansas/Data-Management-and-Analytics-Intern_JR100410",
-   "posted_utc": "2026-12-29T00:00Z",
-   "posted_hours_ago": 24.3,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-30T00:15Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify",
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-30T00:20Z",
-   "due_hour_utc": "2026-12-30T01:00Z",
-   "due_half_hour_utc": "2026-12-30T00:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-30T01:00Z"
-  },
-  {
-   "company": "SWD INC",
-   "title": "Data Analytics/Business Intelligence Intern",
-   "location": "Addison, IL",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://swdinc.applytojob.com/apply/hbeJU2d74L/Data-AnalyticsBusiness-Intelligence-Intern-Spring-2027",
-   "posted_utc": "2026-12-29T23:33Z",
-   "posted_hours_ago": 0.7,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-30T00:15Z",
-   "terms": [
-    "Spring 2027"
-   ],
-   "source": [
-    "simplify"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-30T00:20Z",
-   "due_hour_utc": "2026-12-30T01:00Z",
-   "due_half_hour_utc": "2026-12-30T00:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-30T01:00Z"
-  },
-  {
-   "company": "Qualitest",
-   "title": "Enablement Intern - AI Center of Excellence",
-   "location": "Remote in USA; Remote United States",
-   "tier": "unrated",
-   "group": "3",
-   "crucial": false,
-   "group_label": "Group 3 (smaller company)",
-   "pursuing": false,
-   "url": "https://careers.quality-ai.com/job/Santa-Clara-ENABLEMENTCOE-Intern-(AI-CoE)-CA-95054/62724944/?ats=successfactors",
-   "posted_utc": "2026-12-29T23:50Z",
-   "posted_hours_ago": 0.4,
-   "posted_precision": "exact",
-   "first_seen_utc": "2026-12-30T00:15Z",
-   "terms": [
-    "N/A"
-   ],
-   "source": [
-    "simplify",
-    "vanshb03"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false,
-   "critical": false,
-   "section": "3",
-   "published_utc": "2026-12-30T00:20Z",
-   "due_hour_utc": "2026-12-30T01:00Z",
-   "due_half_hour_utc": "2026-12-30T00:30Z",
-   "fast": false,
-   "send_slot_utc": "2026-12-30T01:00Z"
   }
  ],
- "backfill_count": 13,
+ "backfill_count": 14,
  "backfill": [
+  {
+   "company": "Greenheck Group",
+   "title": "Data Analyst Co-op",
+   "location": "Schofield, WI",
+   "tier": "unrated",
+   "group": "3",
+   "crucial": false,
+   "group_label": "Group 3 (smaller company)",
+   "pursuing": false,
+   "url": "https://greenheckgroup.myworkdayjobs.com/External/job/Schofield-WI/Data-Analyst-Co-op_JR104734-1",
+   "posted_utc": "2026-11-20T00:00Z",
+   "posted_hours_ago": 1032.3,
+   "posted_precision": "exact",
+   "first_seen_utc": "2027-01-02T00:16Z",
+   "terms": [
+    "Summer 2027"
+   ],
+   "source": [
+    "simplify",
+    "vanshb03"
+   ],
+   "eligibility": "unknown",
+   "eligibility_note": "",
+   "citizen_heavy_company": false,
+   "dc_area": false,
+   "critical": false,
+   "section": "3",
+   "published_utc": "2027-01-02T00:21Z",
+   "due_hour_utc": "2027-01-02T01:00Z",
+   "due_half_hour_utc": "2027-01-02T00:30Z",
+   "fast": false,
+   "send_slot_utc": "2027-01-02T01:00Z"
+  },
   {
    "company": "City of Seattle",
    "title": "Data Analyst Intern",
