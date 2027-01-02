@@ -1,32 +1,8 @@
 {
- "run_utc": "2027-01-02T08:06:14Z",
- "elapsed_s": 303.1,
- "new_count": 1,
- "new": [
-  {
-   "company": "Corning",
-   "title": "Automation Engineering Intern",
-   "location": "",
-   "tier": "C",
-   "group": "1",
-   "crucial": false,
-   "group_label": "Group 1 (B to C tier)",
-   "pursuing": false,
-   "url": "https://corningjobs.corning.com/job/Apodaca-Automation-Engineering-Intern-NLE-66614/1456053800/",
-   "posted_utc": null,
-   "posted_hours_ago": null,
-   "posted_precision": "none",
-   "first_seen_utc": "2027-01-02T08:06Z",
-   "terms": [],
-   "source": [
-    "direct:successfactors"
-   ],
-   "eligibility": "unknown",
-   "eligibility_note": "",
-   "citizen_heavy_company": false,
-   "dc_area": false
-  }
- ],
+ "run_utc": "2027-01-02T08:16:24Z",
+ "elapsed_s": 305.3,
+ "new_count": 0,
+ "new": [],
  "sources": {
   "simplify": {
    "ok": 1,
@@ -80,7 +56,7 @@
   },
   "direct:ashby": {
    "ok": 385,
-   "items": 16568,
+   "items": 16567,
    "errors": 19
   },
   "direct:apple": {
@@ -95,8 +71,8 @@
   },
   "direct:workday": {
    "ok": 16,
-   "items": 791,
-   "errors": 133
+   "items": 867,
+   "errors": 118
   },
   "direct:google": {
    "ok": 1,
@@ -124,9 +100,9 @@
    "errors": 6
   },
   "direct:eightfold": {
-   "ok": 9,
-   "items": 407,
-   "errors": 1
+   "ok": 10,
+   "items": 463,
+   "errors": 0
   },
   "direct:rippling": {
    "ok": 61,
@@ -164,9 +140,9 @@
    "errors": 0
   },
   "direct:successfactors": {
-   "ok": 58,
+   "ok": 59,
    "items": 1110,
-   "errors": 2
+   "errors": 1
   },
   "direct:ibm": {
    "ok": 1,
@@ -185,32 +161,32 @@
   }
  },
  "blocked_families": [],
- "errors": 439,
+ "errors": 422,
  "baseline_sources": [],
  "baseline_boards": 0,
- "skipped_out_of_time": 924,
+ "skipped_out_of_time": 939,
  "family_seconds": {
-  "jibe": 3537,
-  "workday": 1678,
-  "lever": 195,
-  "oracle": 130,
-  "greenhouse": 47,
-  "successfactors": 47,
-  "eightfold": 42,
-  "ashby": 35,
-  "smartrecruiters": 22,
-  "avature": 14,
+  "jibe": 3538,
+  "workday": 1719,
+  "lever": 159,
+  "oracle": 123,
+  "greenhouse": 82,
+  "successfactors": 46,
+  "ashby": 42,
+  "eightfold": 28,
+  "smartrecruiters": 21,
+  "icims": 17,
   "bamboohr": 14,
-  "rippling": 13,
-  "icims": 11,
-  "workable": 7,
-  "tiktok": 3,
-  "ibm": 3,
-  "google": 2,
+  "avature": 14,
+  "rippling": 11,
+  "workable": 8,
+  "tiktok": 4,
+  "ibm": 4,
+  "google": 3,
   "deshaw": 2,
-  "amazon": 1,
+  "amazon": 2,
   "recruitee": 1,
-  "apple": 1,
-  "talentbrew": 0
+  "talentbrew": 1,
+  "apple": 1
  }
 }
